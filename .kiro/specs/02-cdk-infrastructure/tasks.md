@@ -28,14 +28,14 @@
 - [x] 2.3 Configure DynamoDB with on-demand billing, point-in-time recovery enabled
 - [x] 2.4 Configure S3 buckets with private access, versioning on media bucket, lifecycle rules on cache buckets (expire after 90 days)
 - [x] 2.5 Export table names, bucket names, and ARNs as stack outputs
-- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(02.2): CDK StorageStack"` then `git push`
+- [x] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(02.2): CDK StorageStack"` then `git push`
 
 ## Task 3: Create AuthStack
-- [~] 3.1 Create `packages/infrastructure/lib/stacks/auth-stack.ts` — Cognito user pool with single-user configuration
-- [~] 3.2 Configure user pool with email sign-in, no MFA (personal use), self-sign-up disabled
-- [~] 3.3 Create user pool client for the frontend SPA (no client secret, OAuth implicit grant)
-- [~] 3.4 Export user pool ID, client ID, and domain as stack outputs
-- [~] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(02.3): CDK AuthStack"` then `git push`
+- [x] 3.1 Create `packages/infrastructure/lib/stacks/auth-stack.ts` — Cognito user pool with single-user configuration
+- [x] 3.2 Configure user pool with email sign-in, no MFA (personal use), self-sign-up disabled
+- [x] 3.3 Create user pool client for the frontend SPA (no client secret, OAuth implicit grant)
+- [x] 3.4 Export user pool ID, client ID, and domain as stack outputs
+- [-] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(02.3): CDK AuthStack"` then `git push`
 
 ## Task 4: Create AIStack
 - [~] 4.1 Create `packages/infrastructure/lib/stacks/ai-stack.ts` — IAM roles for AI service access
