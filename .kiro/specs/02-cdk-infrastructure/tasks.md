@@ -64,4 +64,4 @@
 ## Task 7: Verify CDK synthesizes successfully
 - [x] 7.1 Run `cd packages/infrastructure && npx cdk synth` to verify all stacks synthesize without errors
 - [x] 7.2 Verify no hardcoded account IDs — all references use `Aws.ACCOUNT_ID` and `Aws.REGION` tokens
-- [-] 7.3 Git commit and push: `git add -A` then `git commit -m "feat(02.7): verify CDK synth"` then `git push`
+- [x] 7.3 Git commit and push: `git add -A` then `git commit -m "feat(02.7): verify CDK synth"` then `git push`
