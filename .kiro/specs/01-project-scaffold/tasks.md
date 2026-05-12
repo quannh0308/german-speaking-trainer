@@ -37,15 +37,15 @@
 - [x] 3.2 Create root `tsconfig.json` with strict mode, ES2022 target, project references
 - [x] 3.3 Create root `vitest.config.ts` with workspace configuration
 - [x] 3.4 Update `.gitignore` to include: `node_modules/`, `dist/`, `build/`, `.env`, `*.log`, `cdk.out/`
-- [-] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(01.3): install shared dependencies and config"` then `git push`
+- [x] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(01.3): install shared dependencies and config"` then `git push`
 
 ## Task 4: Create shared types package
-- [~] 4.1 Create `packages/shared/package.json` with name `@german-trainer/shared`
-- [~] 4.2 Create `packages/shared/src/types.ts` with TypeScript interfaces: `ContentItem`, `ContentSegment`, `Word`, `Score`, `Session`, `Exercise`, `LicenseType` (owned | cc-educational | public-domain | personal-use-only)
-- [~] 4.3 Create `packages/shared/src/constants.ts` with topic categories, difficulty levels, license definitions
-- [~] 4.4 Create `packages/shared/tsconfig.json`
-- [~] 4.5 Update root `package.json` workspaces to include `packages/shared`
-- [~] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(01.4): create shared types package"` then `git push`
+- [x] 4.1 Create `packages/shared/package.json` with name `@german-trainer/shared`
+- [x] 4.2 Create `packages/shared/src/types.ts` with TypeScript interfaces: `ContentItem`, `ContentSegment`, `Word`, `Score`, `Session`, `Exercise`, `LicenseType` (owned | cc-educational | public-domain | personal-use-only)
+- [x] 4.3 Create `packages/shared/src/constants.ts` with topic categories, difficulty levels, license definitions
+- [x] 4.4 Create `packages/shared/tsconfig.json`
+- [x] 4.5 Update root `package.json` workspaces to include `packages/shared`
+- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(01.4): create shared types package"` then `git push`
 
 ## Task 5: Verify project structure and TypeScript compilation
 - [~] 5.1 Run `npx tsc --noEmit` from root to verify TypeScript compiles
