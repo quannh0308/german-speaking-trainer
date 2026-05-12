@@ -43,16 +43,16 @@
 - [x] 4.3 Create IAM policy for Amazon Polly (SynthesizeSpeech with German neural voices)
 - [x] 4.4 Create IAM policy for Amazon Transcribe (StartTranscriptionJob, GetTranscriptionJob)
 - [x] 4.5 Export role ARNs as stack outputs
-- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(02.4): CDK AIStack"` then `git push`
+- [x] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(02.4): CDK AIStack"` then `git push`
 
 ## Task 5: Create APIStack
-- [~] 5.1 Create `packages/infrastructure/lib/stacks/api-stack.ts` — API Gateway REST API with Cognito authorizer
-- [~] 5.2 Create Lambda function scaffolds (placeholder handlers) for: content, sessions, scores, translate, tts, exercises
-- [~] 5.3 Wire API Gateway routes to Lambda functions: GET/POST /content, POST /sessions, GET /scores, POST /translate, POST /tts, POST/GET /exercises
-- [~] 5.4 Configure Lambda execution roles with least-privilege access to DynamoDB, S3, Bedrock, Polly, Transcribe
-- [~] 5.5 Add SQS queue for sync events (dual-write) with DLQ
-- [~] 5.6 Export API Gateway URL as stack output
-- [~] 5.7 Git commit and push: `git add -A` then `git commit -m "feat(02.5): CDK APIStack"` then `git push`
+- [x] 5.1 Create `packages/infrastructure/lib/stacks/api-stack.ts` — API Gateway REST API with Cognito authorizer
+- [x] 5.2 Create Lambda function scaffolds (placeholder handlers) for: content, sessions, scores, translate, tts, exercises
+- [x] 5.3 Wire API Gateway routes to Lambda functions: GET/POST /content, POST /sessions, GET /scores, POST /translate, POST /tts, POST/GET /exercises
+- [x] 5.4 Configure Lambda execution roles with least-privilege access to DynamoDB, S3, Bedrock, Polly, Transcribe
+- [x] 5.5 Add SQS queue for sync events (dual-write) with DLQ
+- [x] 5.6 Export API Gateway URL as stack output
+- [-] 5.7 Git commit and push: `git add -A` then `git commit -m "feat(02.5): CDK APIStack"` then `git push`
 
 ## Task 6: Create FrontendStack
 - [~] 6.1 Create `packages/infrastructure/lib/stacks/frontend-stack.ts` — S3 bucket for SPA static hosting

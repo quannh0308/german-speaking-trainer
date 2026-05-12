@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "description": "Backend Lambda functions for German Speaking Trainer",
-  "dependencies": {},
-  "devDependencies": {}
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.161"
+  }
 }

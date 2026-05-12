@@ -1,0 +1,360 @@
+import * as cdk from "aws-cdk-lib";
+import * as apigateway from "aws-cdk-lib/aws-apigateway";
+import * as iam from "aws-cdk-lib/aws-iam";
+import * as lambda from "aws-cdk-lib/aws-lambda";
+import { NodejsFunction } from "aws-cdk-lib/aws-lambda-nodejs";
+import * as sqs from "aws-cdk-lib/aws-sqs";
+import { Construct } from "constructs";
+import * as path from "path";
+import { StorageStack } from "./storage-stack";
+import { AuthStack } from "./auth-stack";
+import { AIStack } from "./ai-stack";
+
+/**
+ * Props for APIStack — accepts cross-stack references from Storage, Auth, and AI stacks.
+ */
+export interface APIStackProps extends cdk.StackProps {
+  storageStack: StorageStack;
+  authStack: AuthStack;
+  aiStack: AIStack;
+}
+
+/**
+ * APIStack — API Gateway REST API with Cognito authorizer for the German Speaking Trainer.
+ *
+ * Creates:
+ *  - REST API with "prod" stage
+ *  - Cognito authorizer linked to the AuthStack user pool
+ *  - Default CORS preflight configuration
+ *  - Lambda functions for content, sessions, scores, translate, tts, exercises
+ */
+export class APIStack extends cdk.Stack {
+  /** The API Gateway REST API. */
+  public readonly api: apigateway.RestApi;
+
+  /** The Cognito authorizer for protecting API routes. */
+  public readonly cognitoAuthorizer: apigateway.CognitoUserPoolsAuthorizer;
+
+  /** Lambda function for content API. */
+  public readonly contentFunction: NodejsFunction;
+
+  /** Lambda function for sessions API. */
+  public readonly sessionsFunction: NodejsFunction;
+
+  /** Lambda function for scores API. */
+  public readonly scoresFunction: NodejsFunction;
+
+  /** Lambda function for translate API. */
+  public readonly translateFunction: NodejsFunction;
+
+  /** Lambda function for TTS API. */
+  public readonly ttsFunction: NodejsFunction;
+
+  /** Lambda function for exercises API. */
+  public readonly exercisesFunction: NodejsFunction;
+
+  /** SQS Dead Letter Queue for failed sync messages. */
+  public readonly syncDlq: sqs.Queue;
+
+  /** SQS queue for sync events (dual-write). */
+  public readonly syncQueue: sqs.Queue;
+
+  constructor(scope: Construct, id: string, props: APIStackProps) {
+    super(scope, id, props);
+
+    const { storageStack } = props;
+
+    // --- SQS Queues for Dual-Write Sync ---
+
+    // Dead Letter Queue for failed sync messages
+    this.syncDlq = new sqs.Queue(this, "SyncDlq", {
+      queueName: `${this.stackName}-sync-dlq`,
+      retentionPeriod: cdk.Duration.days(14),
+    });
+
+    // Main sync queue with DLQ configuration
+    this.syncQueue = new sqs.Queue(this, "SyncQueue", {
+      queueName: `${this.stackName}-sync-queue`,
+      visibilityTimeout: cdk.Duration.seconds(60),
+      retentionPeriod: cdk.Duration.days(14),
+      deadLetterQueue: {
+        queue: this.syncDlq,
+        maxReceiveCount: 3,
+      },
+    });
+
+    // Cognito authorizer using the user pool from AuthStack
+    this.cognitoAuthorizer = new apigateway.CognitoUserPoolsAuthorizer(
+      this,
+      "CognitoAuthorizer",
+      {
+        cognitoUserPools: [props.authStack.userPool],
+        authorizerName: "GermanTrainerCognitoAuthorizer",
+      }
+    );
+
+    // REST API with prod stage and CORS preflight
+    this.api = new apigateway.RestApi(this, "GermanTrainerApi", {
+      restApiName: "GermanTrainerApi",
+      description: "German Speaking Trainer REST API",
+      deployOptions: {
+        stageName: "prod",
+      },
+      defaultCorsPreflightOptions: {
+        allowOrigins: apigateway.Cors.ALL_ORIGINS,
+        allowMethods: apigateway.Cors.ALL_METHODS,
+        allowHeaders: [
+          "Content-Type",
+          "Authorization",
+          "X-Amz-Date",
+          "X-Api-Key",
+          "X-Amz-Security-Token",
+        ],
+      },
+    });
+
+    // Shared environment variables for all Lambda functions
+    const sharedEnvironment: Record<string, string> = {
+      CONTENT_TABLE_NAME: storageStack.contentTable.tableName,
+      SCORES_TABLE_NAME: storageStack.scoresTable.tableName,
+      EXERCISES_TABLE_NAME: storageStack.exercisesTable.tableName,
+      TRANSLATIONS_TABLE_NAME: storageStack.translationsTable.tableName,
+      MEDIA_BUCKET_NAME: storageStack.mediaBucket.bucketName,
+      AUDIO_CACHE_BUCKET_NAME: storageStack.audioCacheBucket.bucketName,
+      RECORDINGS_BUCKET_NAME: storageStack.recordingsBucket.bucketName,
+      SYNC_BUCKET_NAME: storageStack.syncBucket.bucketName,
+      SYNC_QUEUE_URL: this.syncQueue.queueUrl,
+    };
+
+    // Shared Lambda defaults
+    const lambdaDefaults = {
+      runtime: lambda.Runtime.NODEJS_20_X,
+      memorySize: 128,
+      timeout: cdk.Duration.seconds(30),
+      environment: sharedEnvironment,
+      bundling: {
+        minify: true,
+        sourceMap: true,
+      },
+    };
+
+    // Path to handler source files
+    const handlersPath = path.join(__dirname, "../../../backend/src/handlers");
+
+    // Content Lambda
+    this.contentFunction = new NodejsFunction(this, "ContentFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-content`,
+      entry: path.join(handlersPath, "content.ts"),
+      handler: "handler",
+    });
+
+    // Sessions Lambda
+    this.sessionsFunction = new NodejsFunction(this, "SessionsFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-sessions`,
+      entry: path.join(handlersPath, "sessions.ts"),
+      handler: "handler",
+    });
+
+    // Scores Lambda
+    this.scoresFunction = new NodejsFunction(this, "ScoresFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-scores`,
+      entry: path.join(handlersPath, "scores.ts"),
+      handler: "handler",
+    });
+
+    // Translate Lambda
+    this.translateFunction = new NodejsFunction(this, "TranslateFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-translate`,
+      entry: path.join(handlersPath, "translate.ts"),
+      handler: "handler",
+    });
+
+    // TTS Lambda
+    this.ttsFunction = new NodejsFunction(this, "TtsFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-tts`,
+      entry: path.join(handlersPath, "tts.ts"),
+      handler: "handler",
+    });
+
+    // Exercises Lambda
+    this.exercisesFunction = new NodejsFunction(this, "ExercisesFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-exercises`,
+      entry: path.join(handlersPath, "exercises.ts"),
+      handler: "handler",
+    });
+
+    // --- API Gateway Route Wiring ---
+
+    const authorizerOptions = {
+      authorizer: this.cognitoAuthorizer,
+      authorizationType: apigateway.AuthorizationType.COGNITO,
+    };
+
+    // /content resource — GET and POST
+    const contentResource = this.api.root.addResource("content");
+    contentResource.addMethod(
+      "GET",
+      new apigateway.LambdaIntegration(this.contentFunction),
+      authorizerOptions
+    );
+    contentResource.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.contentFunction),
+      authorizerOptions
+    );
+
+    // /sessions resource — POST
+    const sessionsResource = this.api.root.addResource("sessions");
+    sessionsResource.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.sessionsFunction),
+      authorizerOptions
+    );
+
+    // /scores resource — GET
+    const scoresResource = this.api.root.addResource("scores");
+    scoresResource.addMethod(
+      "GET",
+      new apigateway.LambdaIntegration(this.scoresFunction),
+      authorizerOptions
+    );
+
+    // /translate resource — POST
+    const translateResource = this.api.root.addResource("translate");
+    translateResource.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.translateFunction),
+      authorizerOptions
+    );
+
+    // /tts resource — POST
+    const ttsResource = this.api.root.addResource("tts");
+    ttsResource.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.ttsFunction),
+      authorizerOptions
+    );
+
+    // /exercises resource — POST and GET
+    const exercisesResource = this.api.root.addResource("exercises");
+    exercisesResource.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.exercisesFunction),
+      authorizerOptions
+    );
+    exercisesResource.addMethod(
+      "GET",
+      new apigateway.LambdaIntegration(this.exercisesFunction),
+      authorizerOptions
+    );
+
+    // --- Lambda Execution Role Permissions (Least Privilege) ---
+
+    // contentFunction: read/write contentTable, read mediaBucket
+    storageStack.contentTable.grantReadWriteData(this.contentFunction);
+    storageStack.mediaBucket.grantRead(this.contentFunction);
+
+    // sessionsFunction: read/write scoresTable, read/write recordingsBucket, read contentTable
+    storageStack.scoresTable.grantReadWriteData(this.sessionsFunction);
+    storageStack.recordingsBucket.grantReadWrite(this.sessionsFunction);
+    storageStack.contentTable.grantReadData(this.sessionsFunction);
+
+    // scoresFunction: read scoresTable
+    storageStack.scoresTable.grantReadData(this.scoresFunction);
+
+    // translateFunction: read/write translationsTable
+    storageStack.translationsTable.grantReadWriteData(this.translateFunction);
+
+    // ttsFunction: read/write audioCacheBucket
+    storageStack.audioCacheBucket.grantReadWrite(this.ttsFunction);
+
+    // exercisesFunction: read/write exercisesTable, read contentTable
+    storageStack.exercisesTable.grantReadWriteData(this.exercisesFunction);
+    storageStack.contentTable.grantReadData(this.exercisesFunction);
+
+    // --- AI Service Permissions (inline policies per function) ---
+
+    // Bedrock permissions for translateFunction
+    this.translateFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        resources: ["arn:aws:bedrock:*::foundation-model/*"],
+      })
+    );
+
+    // Bedrock permissions for exercisesFunction
+    this.exercisesFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        resources: ["arn:aws:bedrock:*::foundation-model/*"],
+      })
+    );
+
+    // Bedrock permissions for sessionsFunction (scoring comparison)
+    this.sessionsFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        resources: ["arn:aws:bedrock:*::foundation-model/*"],
+      })
+    );
+
+    // Transcribe permissions for sessionsFunction (speech analysis)
+    this.sessionsFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: [
+          "transcribe:StartTranscriptionJob",
+          "transcribe:GetTranscriptionJob",
+          "transcribe:DeleteTranscriptionJob",
+        ],
+        resources: ["*"],
+      })
+    );
+
+    // Polly permissions for ttsFunction
+    this.ttsFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: [
+          "polly:SynthesizeSpeech",
+          "polly:DescribeVoices",
+          "polly:StartSpeechSynthesisTask",
+          "polly:GetSpeechSynthesisTask",
+        ],
+        resources: ["*"],
+      })
+    );
+
+    // --- SQS Send Permissions (all Lambdas publish sync events) ---
+    this.syncQueue.grantSendMessages(this.contentFunction);
+    this.syncQueue.grantSendMessages(this.sessionsFunction);
+    this.syncQueue.grantSendMessages(this.scoresFunction);
+    this.syncQueue.grantSendMessages(this.translateFunction);
+    this.syncQueue.grantSendMessages(this.ttsFunction);
+    this.syncQueue.grantSendMessages(this.exercisesFunction);
+
+    // --- Stack Outputs ---
+
+    new cdk.CfnOutput(this, "ApiGatewayUrl", {
+      value: this.api.url,
+      description: "API Gateway invoke URL (prod stage)",
+      exportName: `${this.stackName}-ApiGatewayUrl`,
+    });
+
+    new cdk.CfnOutput(this, "SyncQueueUrl", {
+      value: this.syncQueue.queueUrl,
+      description: "SQS Sync Queue URL",
+      exportName: `${this.stackName}-SyncQueueUrl`,
+    });
+
+    new cdk.CfnOutput(this, "SyncDlqUrl", {
+      value: this.syncDlq.queueUrl,
+      description: "SQS Sync Dead Letter Queue URL",
+      exportName: `${this.stackName}-SyncDlqUrl`,
+    });
+  }
+}
