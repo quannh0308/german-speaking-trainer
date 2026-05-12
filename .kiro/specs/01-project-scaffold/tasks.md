@@ -30,14 +30,14 @@
 - [x] 2.3 Create local data store directory structure with `.gitkeep` files: `data/content/media/`, `data/recordings/`, `data/tts-cache/`, `data/scores/sessions/`, `data/scores/weekly/`, `data/exercises/`, `data/translations/`, `data/config/`
 - [x] 2.4 Create `data/config/preferences.json` with default preferences (empty object)
 - [x] 2.5 Create `data/config/licensing.json` with disclaimer text and license type definitions
-- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(01.2): configure Git LFS and local data store"` then `git push`
+- [x] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(01.2): configure Git LFS and local data store"` then `git push`
 
 ## Task 3: Install shared dependencies
-- [~] 3.1 Install root dev dependencies: `typescript`, `vitest`, `@types/node`
-- [~] 3.2 Create root `tsconfig.json` with strict mode, ES2022 target, project references
-- [~] 3.3 Create root `vitest.config.ts` with workspace configuration
-- [~] 3.4 Update `.gitignore` to include: `node_modules/`, `dist/`, `build/`, `.env`, `*.log`, `cdk.out/`
-- [~] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(01.3): install shared dependencies and config"` then `git push`
+- [x] 3.1 Install root dev dependencies: `typescript`, `vitest`, `@types/node`
+- [x] 3.2 Create root `tsconfig.json` with strict mode, ES2022 target, project references
+- [x] 3.3 Create root `vitest.config.ts` with workspace configuration
+- [x] 3.4 Update `.gitignore` to include: `node_modules/`, `dist/`, `build/`, `.env`, `*.log`, `cdk.out/`
+- [-] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(01.3): install shared dependencies and config"` then `git push`
 
 ## Task 4: Create shared types package
 - [~] 4.1 Create `packages/shared/package.json` with name `@german-trainer/shared`
