@@ -35,15 +35,15 @@
 - [x] 3.2 Configure user pool with email sign-in, no MFA (personal use), self-sign-up disabled
 - [x] 3.3 Create user pool client for the frontend SPA (no client secret, OAuth implicit grant)
 - [x] 3.4 Export user pool ID, client ID, and domain as stack outputs
-- [-] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(02.3): CDK AuthStack"` then `git push`
+- [x] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(02.3): CDK AuthStack"` then `git push`
 
 ## Task 4: Create AIStack
-- [~] 4.1 Create `packages/infrastructure/lib/stacks/ai-stack.ts` — IAM roles for AI service access
-- [~] 4.2 Create IAM policy for Bedrock model invocation (Claude for translation/scoring/generation, Titan/Stability for images)
-- [~] 4.3 Create IAM policy for Amazon Polly (SynthesizeSpeech with German neural voices)
-- [~] 4.4 Create IAM policy for Amazon Transcribe (StartTranscriptionJob, GetTranscriptionJob)
-- [~] 4.5 Export role ARNs as stack outputs
-- [~] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(02.4): CDK AIStack"` then `git push`
+- [x] 4.1 Create `packages/infrastructure/lib/stacks/ai-stack.ts` — IAM roles for AI service access
+- [x] 4.2 Create IAM policy for Bedrock model invocation (Claude for translation/scoring/generation, Titan/Stability for images)
+- [x] 4.3 Create IAM policy for Amazon Polly (SynthesizeSpeech with German neural voices)
+- [x] 4.4 Create IAM policy for Amazon Transcribe (StartTranscriptionJob, GetTranscriptionJob)
+- [x] 4.5 Export role ARNs as stack outputs
+- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(02.4): CDK AIStack"` then `git push`
 
 ## Task 5: Create APIStack
 - [~] 5.1 Create `packages/infrastructure/lib/stacks/api-stack.ts` — API Gateway REST API with Cognito authorizer
