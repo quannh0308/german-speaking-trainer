@@ -1,0 +1,15 @@
+{
+  "name": "german-speaking-trainer",
+  "version": "0.0.1",
+  "private": true,
+  "description": "German Speaking Trainer — learn German through speaking practice",
+  "workspaces": [
+    "packages/frontend",
+    "packages/backend",
+    "packages/infrastructure",
+    "packages/cli"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
