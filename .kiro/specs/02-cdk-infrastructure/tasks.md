@@ -20,15 +20,15 @@
 - [x] 1.2 Create `packages/infrastructure/tsconfig.json` with CDK-compatible settings
 - [x] 1.3 Create `packages/infrastructure/bin/app.ts` — CDK app entry point that instantiates all stacks
 - [x] 1.4 Create `packages/infrastructure/cdk.json` with app entry point and context defaults
-- [-] 1.5 Git commit and push: `git add -A` then `git commit -m "feat(02.1): initialize CDK project"` then `git push`
+- [x] 1.5 Git commit and push: `git add -A` then `git commit -m "feat(02.1): initialize CDK project"` then `git push`
 
 ## Task 2: Create StorageStack
-- [~] 2.1 Create `packages/infrastructure/lib/stacks/storage-stack.ts` — DynamoDB tables: Content (PK: CONTENT#{id}, SK: META|SEG#{n}), Scores (PK: USER#{id}, SK: SCORE#...|SUMMARY#...), Exercises, Translations (cache)
-- [~] 2.2 Add S3 buckets: media bucket (audio/video/images), audio-cache bucket (TTS cache), recordings bucket (learner recordings), sync bucket (for dual-write sync)
-- [~] 2.3 Configure DynamoDB with on-demand billing, point-in-time recovery enabled
-- [~] 2.4 Configure S3 buckets with private access, versioning on media bucket, lifecycle rules on cache buckets (expire after 90 days)
-- [~] 2.5 Export table names, bucket names, and ARNs as stack outputs
-- [~] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(02.2): CDK StorageStack"` then `git push`
+- [x] 2.1 Create `packages/infrastructure/lib/stacks/storage-stack.ts` — DynamoDB tables: Content (PK: CONTENT#{id}, SK: META|SEG#{n}), Scores (PK: USER#{id}, SK: SCORE#...|SUMMARY#...), Exercises, Translations (cache)
+- [x] 2.2 Add S3 buckets: media bucket (audio/video/images), audio-cache bucket (TTS cache), recordings bucket (learner recordings), sync bucket (for dual-write sync)
+- [x] 2.3 Configure DynamoDB with on-demand billing, point-in-time recovery enabled
+- [x] 2.4 Configure S3 buckets with private access, versioning on media bucket, lifecycle rules on cache buckets (expire after 90 days)
+- [x] 2.5 Export table names, bucket names, and ARNs as stack outputs
+- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(02.2): CDK StorageStack"` then `git push`
 
 ## Task 3: Create AuthStack
 - [~] 3.1 Create `packages/infrastructure/lib/stacks/auth-stack.ts` — Cognito user pool with single-user configuration
