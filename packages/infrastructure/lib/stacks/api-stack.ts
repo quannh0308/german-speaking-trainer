@@ -94,6 +94,17 @@ export class APIStack extends cdk.Stack {
     );
 
     // REST API with prod stage and CORS preflight
+    //
+    // CORS Note: ALL_ORIGINS is used because the CloudFront distribution domain
+    // is dynamically generated at deploy time and the API stack is created before
+    // the Frontend stack, creating a circular dependency if we reference it directly.
+    // This is acceptable for a personal/single-user project.
+    //
+    // For production hardening, you would either:
+    //  1. Use a custom domain (e.g., api.yourdomain.com / app.yourdomain.com) so
+    //     origins are known ahead of time, or
+    //  2. Use a post-deploy script to update the CORS allowed origins with the
+    //     actual CloudFront domain after both stacks are deployed.
     this.api = new apigateway.RestApi(this, "GermanTrainerApi", {
       restApiName: "GermanTrainerApi",
       description: "German Speaking Trainer REST API",

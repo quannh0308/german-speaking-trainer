@@ -52,14 +52,14 @@
 - [x] 5.4 Configure Lambda execution roles with least-privilege access to DynamoDB, S3, Bedrock, Polly, Transcribe
 - [x] 5.5 Add SQS queue for sync events (dual-write) with DLQ
 - [x] 5.6 Export API Gateway URL as stack output
-- [-] 5.7 Git commit and push: `git add -A` then `git commit -m "feat(02.5): CDK APIStack"` then `git push`
+- [x] 5.7 Git commit and push: `git add -A` then `git commit -m "feat(02.5): CDK APIStack"` then `git push`
 
 ## Task 6: Create FrontendStack
-- [~] 6.1 Create `packages/infrastructure/lib/stacks/frontend-stack.ts` — S3 bucket for SPA static hosting
-- [~] 6.2 Add CloudFront distribution with S3 origin, HTTPS only, SPA routing (redirect 404 to index.html)
-- [~] 6.3 Configure CORS on API Gateway to allow CloudFront domain
-- [~] 6.4 Export CloudFront URL as stack output
-- [~] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(02.6): CDK FrontendStack"` then `git push`
+- [x] 6.1 Create `packages/infrastructure/lib/stacks/frontend-stack.ts` — S3 bucket for SPA static hosting
+- [x] 6.2 Add CloudFront distribution with S3 origin, HTTPS only, SPA routing (redirect 404 to index.html)
+- [x] 6.3 Configure CORS on API Gateway to allow CloudFront domain
+- [x] 6.4 Export CloudFront URL as stack output
+- [-] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(02.6): CDK FrontendStack"` then `git push`
 
 ## Task 7: Verify CDK synthesizes successfully
 - [~] 7.1 Run `cd packages/infrastructure && npx cdk synth` to verify all stacks synthesize without errors
