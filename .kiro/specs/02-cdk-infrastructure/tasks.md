@@ -59,9 +59,9 @@
 - [x] 6.2 Add CloudFront distribution with S3 origin, HTTPS only, SPA routing (redirect 404 to index.html)
 - [x] 6.3 Configure CORS on API Gateway to allow CloudFront domain
 - [x] 6.4 Export CloudFront URL as stack output
-- [-] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(02.6): CDK FrontendStack"` then `git push`
+- [x] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(02.6): CDK FrontendStack"` then `git push`
 
 ## Task 7: Verify CDK synthesizes successfully
-- [~] 7.1 Run `cd packages/infrastructure && npx cdk synth` to verify all stacks synthesize without errors
-- [~] 7.2 Verify no hardcoded account IDs — all references use `Aws.ACCOUNT_ID` and `Aws.REGION` tokens
-- [~] 7.3 Git commit and push: `git add -A` then `git commit -m "feat(02.7): verify CDK synth"` then `git push`
+- [x] 7.1 Run `cd packages/infrastructure && npx cdk synth` to verify all stacks synthesize without errors
+- [x] 7.2 Verify no hardcoded account IDs — all references use `Aws.ACCOUNT_ID` and `Aws.REGION` tokens
+- [-] 7.3 Git commit and push: `git add -A` then `git commit -m "feat(02.7): verify CDK synth"` then `git push`

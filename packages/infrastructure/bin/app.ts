@@ -35,7 +35,7 @@ const apiStack = new APIStack(app, `${appPrefix}-API`, {
 });
 
 // Frontend: CloudFront + S3 static hosting
-const frontendStack = new FrontendStack(app, `${appPrefix}-Frontend`, {
+void new FrontendStack(app, `${appPrefix}-Frontend`, {
   description: "German Trainer — CloudFront distribution and S3 static hosting",
   apiStack,
 });
