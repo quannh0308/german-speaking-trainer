@@ -1,0 +1,21 @@
+{
+  "disclaimer": "This application contains imported third-party content (YouTube, etc.) used for personal educational purposes only. Such content is NOT licensed for commercial redistribution. AI-generated content (text, audio, images) is fully owned and monetizable.",
+  "licenseTypes": {
+    "owned": {
+      "description": "Content you created or AI-generated",
+      "monetizable": true
+    },
+    "cc-educational": {
+      "description": "Creative Commons licensed for educational use",
+      "monetizable": false
+    },
+    "public-domain": {
+      "description": "Public domain content (e.g., Bundestag proceedings)",
+      "monetizable": true
+    },
+    "personal-use-only": {
+      "description": "Third-party content for personal educational use only",
+      "monetizable": false
+    }
+  }
+}

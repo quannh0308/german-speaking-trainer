@@ -22,15 +22,15 @@
 - [x] 1.4 Create `packages/infrastructure/package.json` with name `@german-trainer/infrastructure`
 - [x] 1.5 Create `packages/cli/package.json` with name `@german-trainer/cli`
 - [x] 1.6 Create `.nvmrc` with Node.js version 20
-- [-] 1.7 Git commit and push: `git add -A` then `git commit -m "feat(01.1): initialize monorepo with workspaces"` then `git push`
+- [x] 1.7 Git commit and push: `git add -A` then `git commit -m "feat(01.1): initialize monorepo with workspaces"` then `git push`
 
 ## Task 2: Configure Git LFS and local data store structure
-- [~] 2.1 Run `git lfs install` to initialize Git LFS in the repo
-- [~] 2.2 Create `.gitattributes` with LFS tracking rules for: `data/**/*.mp3`, `data/**/*.mp4`, `data/**/*.webm`, `data/**/*.wav`, `data/**/*.ogg`, `data/**/*.jpg`, `data/**/*.png`
-- [~] 2.3 Create local data store directory structure with `.gitkeep` files: `data/content/media/`, `data/recordings/`, `data/tts-cache/`, `data/scores/sessions/`, `data/scores/weekly/`, `data/exercises/`, `data/translations/`, `data/config/`
-- [~] 2.4 Create `data/config/preferences.json` with default preferences (empty object)
-- [~] 2.5 Create `data/config/licensing.json` with disclaimer text and license type definitions
-- [~] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(01.2): configure Git LFS and local data store"` then `git push`
+- [x] 2.1 Run `git lfs install` to initialize Git LFS in the repo
+- [x] 2.2 Create `.gitattributes` with LFS tracking rules for: `data/**/*.mp3`, `data/**/*.mp4`, `data/**/*.webm`, `data/**/*.wav`, `data/**/*.ogg`, `data/**/*.jpg`, `data/**/*.png`
+- [x] 2.3 Create local data store directory structure with `.gitkeep` files: `data/content/media/`, `data/recordings/`, `data/tts-cache/`, `data/scores/sessions/`, `data/scores/weekly/`, `data/exercises/`, `data/translations/`, `data/config/`
+- [x] 2.4 Create `data/config/preferences.json` with default preferences (empty object)
+- [x] 2.5 Create `data/config/licensing.json` with disclaimer text and license type definitions
+- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(01.2): configure Git LFS and local data store"` then `git push`
 
 ## Task 3: Install shared dependencies
 - [~] 3.1 Install root dev dependencies: `typescript`, `vitest`, `@types/node`
