@@ -52,4 +52,4 @@
 - [x] 5.2 Create a minimal test file `packages/shared/src/types.test.ts` that validates type exports
 - [x] 5.3 Run `npx vitest run` to verify test framework works
 - [x] 5.4 Create `README.md` with project overview, prerequisites, and getting started instructions
-- [-] 5.5 Git commit and push: `git add -A` then `git commit -m "feat(01.5): verify build and test setup"` then `git push`
+- [x] 5.5 Git commit and push: `git add -A` then `git commit -m "feat(01.5): verify build and test setup"` then `git push`

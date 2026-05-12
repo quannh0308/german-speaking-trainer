@@ -3,6 +3,13 @@
   "version": "0.0.1",
   "private": true,
   "description": "AWS CDK infrastructure for German Speaking Trainer",
-  "dependencies": {},
-  "devDependencies": {}
+  "dependencies": {
+    "aws-cdk-lib": "^2.253.1",
+    "constructs": "^10.6.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
 }
