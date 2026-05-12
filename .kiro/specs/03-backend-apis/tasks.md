@@ -22,14 +22,14 @@
 - [x] 1.4 Create `packages/backend/src/utils/dynamodb.ts` — DynamoDB document client singleton
 - [x] 1.5 Create `packages/backend/src/utils/s3.ts` — S3 client singleton with presigned URL helper
 - [x] 1.6 Create `packages/backend/src/utils/env.ts` — environment variable validation with Zod
-- [-] 1.7 Git commit and push: `git add -A` then `git commit -m "feat(03.1): backend project setup and utilities"` then `git push`
+- [x] 1.7 Git commit and push: `git add -A` then `git commit -m "feat(03.1): backend project setup and utilities"` then `git push`
 
 ## Task 2: Implement Content API handlers
-- [~] 2.1 Create `packages/backend/src/handlers/content-list.ts` — GET /content: query DynamoDB Content table with topic/difficulty filters, pagination via LastEvaluatedKey
-- [~] 2.2 Create `packages/backend/src/handlers/content-get.ts` — GET /content/{id}: fetch ContentItem META + all SEG# records, generate presigned URLs for media
-- [~] 2.3 Create `packages/backend/src/models/content.ts` — Zod schemas for ContentItem and ContentSegment validation
-- [~] 2.4 Write unit tests for content handlers with mocked DynamoDB responses
-- [~] 2.5 Git commit and push: `git add -A` then `git commit -m "feat(03.2): Content API handlers"` then `git push`
+- [x] 2.1 Create `packages/backend/src/handlers/content-list.ts` — GET /content: query DynamoDB Content table with topic/difficulty filters, pagination via LastEvaluatedKey
+- [x] 2.2 Create `packages/backend/src/handlers/content-get.ts` — GET /content/{id}: fetch ContentItem META + all SEG# records, generate presigned URLs for media
+- [x] 2.3 Create `packages/backend/src/models/content.ts` — Zod schemas for ContentItem and ContentSegment validation
+- [x] 2.4 Write unit tests for content handlers with mocked DynamoDB responses
+- [-] 2.5 Git commit and push: `git add -A` then `git commit -m "feat(03.2): Content API handlers"` then `git push`
 
 ## Task 3: Implement Session API handlers
 - [~] 3.1 Create `packages/backend/src/handlers/session-create.ts` — POST /sessions: create session record in DynamoDB, return session ID
