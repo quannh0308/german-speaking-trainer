@@ -13,6 +13,7 @@
     "sourceMap": true,
     "outDir": "dist"
   },
+  "files": [],
   "references": [
     { "path": "packages/shared" }
   ],

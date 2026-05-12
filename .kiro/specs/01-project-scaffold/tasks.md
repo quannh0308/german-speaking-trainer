@@ -45,11 +45,11 @@
 - [x] 4.3 Create `packages/shared/src/constants.ts` with topic categories, difficulty levels, license definitions
 - [x] 4.4 Create `packages/shared/tsconfig.json`
 - [x] 4.5 Update root `package.json` workspaces to include `packages/shared`
-- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(01.4): create shared types package"` then `git push`
+- [x] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(01.4): create shared types package"` then `git push`
 
 ## Task 5: Verify project structure and TypeScript compilation
-- [~] 5.1 Run `npx tsc --noEmit` from root to verify TypeScript compiles
-- [~] 5.2 Create a minimal test file `packages/shared/src/types.test.ts` that validates type exports
-- [~] 5.3 Run `npx vitest run` to verify test framework works
-- [~] 5.4 Create `README.md` with project overview, prerequisites, and getting started instructions
-- [~] 5.5 Git commit and push: `git add -A` then `git commit -m "feat(01.5): verify build and test setup"` then `git push`
+- [x] 5.1 Run `npx tsc --noEmit` from root to verify TypeScript compiles
+- [x] 5.2 Create a minimal test file `packages/shared/src/types.test.ts` that validates type exports
+- [x] 5.3 Run `npx vitest run` to verify test framework works
+- [x] 5.4 Create `README.md` with project overview, prerequisites, and getting started instructions
+- [-] 5.5 Git commit and push: `git add -A` then `git commit -m "feat(01.5): verify build and test setup"` then `git push`
