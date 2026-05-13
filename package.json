@@ -10,6 +10,11 @@
     "packages/cli",
     "packages/shared"
   ],
+  "scripts": {
+    "sync:push": "cd packages/cli && npx ts-node src/commands/sync-push.ts",
+    "sync:pull": "cd packages/cli && npx ts-node src/commands/sync-pull.ts",
+    "post-deploy": "cd packages/cli && npx ts-node src/commands/post-deploy.ts"
+  },
   "engines": {
     "node": ">=20.0.0"
   },

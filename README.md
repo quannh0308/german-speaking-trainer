@@ -60,6 +60,51 @@ GermanLearningApp/
 └── .gitattributes         # Git LFS tracking rules
 ```
 
+## Data Synchronization
+
+All data is stored both locally (in the `data/` directory, Git-tracked with LFS for binary files) and remotely in AWS (DynamoDB + S3). This dual-storage approach means you never lose data even if your AWS account is terminated.
+
+### Workflow
+
+1. **Deploy** — `cd packages/infrastructure && npx cdk deploy --all`
+2. **Post-deploy auto-import** — `npm run post-deploy` detects local data and automatically pushes it to the new AWS environment
+3. **Ongoing backup** — `npm run sync:pull` downloads the latest AWS state to your local store at any time
+
+### Available Commands
+
+| Command | Description |
+|---------|-------------|
+| `npm run sync:push` | Upload all local data to AWS (DynamoDB records + S3 objects) |
+| `npm run sync:pull` | Download all AWS data to local store (DynamoDB → JSON, S3 → files) |
+| `npm run post-deploy` | Auto-detect local data and run sync-push if content exists |
+
+### Incremental Sync
+
+By default, sync commands use **incremental mode** — they compare local file hashes against S3 ETags and skip unchanged files. This makes repeated syncs fast and bandwidth-efficient.
+
+To force a full re-sync (re-upload everything regardless of hash match), use the `--force` flag:
+
+```bash
+cd packages/cli
+npx ts-node src/commands/sync-push.ts --force
+```
+
+### Redeployment to a New AWS Account
+
+```bash
+# 1. Configure AWS CLI for the new account
+aws configure
+
+# 2. Deploy infrastructure
+cd packages/infrastructure
+npx cdk deploy --all
+
+# 3. Import all local data into the new environment
+npm run post-deploy
+```
+
+After this, the new AWS account has a complete copy of all your data — scores, recordings, content, exercises, and cached translations.
+
 ## License
 
 Private / Personal Use

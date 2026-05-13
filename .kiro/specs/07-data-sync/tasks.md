@@ -39,15 +39,15 @@
 - [x] 3.4 Implement incremental push: compute local file hash, compare with S3 ETag, skip unchanged files
 - [x] 3.5 Show progress with ora spinner: "Pushing to DynamoDB... (42/42)", "Uploading to S3... (15/128)"
 - [x] 3.6 Write unit tests for sync-push logic with mocked AWS responses
-- [-] 3.7 Git commit and push: `git add -A` then `git commit -m "feat(07.3): sync-push CLI"` then `git push`
+- [x] 3.7 Git commit and push: `git add -A` then `git commit -m "feat(07.3): sync-push CLI"` then `git push`
 
 ## Task 4: Implement post-deploy auto-import
-- [~] 4.1 Create `packages/cli/src/commands/post-deploy.ts` — detect if local `data/` directory has content, if so run sync-push automatically
-- [~] 4.2 Add npm script in root `package.json`: `"sync:push": "cd packages/cli && npx ts-node src/commands/sync-push.ts"`
-- [~] 4.3 Add npm script: `"sync:pull": "cd packages/cli && npx ts-node src/commands/sync-pull.ts"`
-- [~] 4.4 Add npm script: `"post-deploy": "cd packages/cli && npx ts-node src/commands/post-deploy.ts"`
-- [~] 4.5 Document sync workflow in README: deploy → post-deploy auto-imports → sync:pull for ongoing backup
-- [~] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(07.4): post-deploy auto-import"` then `git push`
+- [x] 4.1 Create `packages/cli/src/commands/post-deploy.ts` — detect if local `data/` directory has content, if so run sync-push automatically
+- [x] 4.2 Add npm script in root `package.json`: `"sync:push": "cd packages/cli && npx ts-node src/commands/sync-push.ts"`
+- [x] 4.3 Add npm script: `"sync:pull": "cd packages/cli && npx ts-node src/commands/sync-pull.ts"`
+- [x] 4.4 Add npm script: `"post-deploy": "cd packages/cli && npx ts-node src/commands/post-deploy.ts"`
+- [x] 4.5 Document sync workflow in README: deploy → post-deploy auto-imports → sync:pull for ongoing backup
+- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(07.4): post-deploy auto-import"` then `git push`
 
 ## Task 5: Write integration tests for sync cycle
 - [~] 5.1 Create `packages/cli/src/__tests__/sync-cycle.test.ts` — test with mocked AWS: write local data → sync-push → verify DynamoDB/S3 state → sync-pull to new directory → verify identical
