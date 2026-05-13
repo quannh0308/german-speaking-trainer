@@ -48,14 +48,14 @@
 - [x] 5.3 Implement waveform visualization during recording using Web Audio API (AnalyserNode → canvas or SVG bars)
 - [x] 5.4 Show recording controls: record button (start), stop button, countdown timer
 - [x] 5.5 Pause video playback when recording starts, resume segment replay option after recording
-- [-] 5.6 Git commit and push: `git add -A` then `git commit -m "feat(05.5): recording interface"` then `git push`
+- [x] 5.6 Git commit and push: `git add -A` then `git commit -m "feat(05.5): recording interface"` then `git push`
 
 ## Task 6: Implement recording upload and analysis flow
-- [~] 6.1 Create `packages/frontend/src/services/recording-flow.ts` — orchestrate: get presigned URL → upload audio blob to S3 → call analyze endpoint → return score
-- [~] 6.2 Show upload progress indicator in overlay during upload
-- [~] 6.3 Show "Analyzing..." spinner while waiting for Transcribe + Bedrock scoring
-- [~] 6.4 Handle errors gracefully: network failure, upload timeout, analysis failure — show retry button
-- [~] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(05.6): recording upload and analysis flow"` then `git push`
+- [x] 6.1 Create `packages/frontend/src/services/recording-flow.ts` — orchestrate: get presigned URL → upload audio blob to S3 → call analyze endpoint → return score
+- [x] 6.2 Show upload progress indicator in overlay during upload
+- [x] 6.3 Show "Analyzing..." spinner while waiting for Transcribe + Bedrock scoring
+- [x] 6.4 Handle errors gracefully: network failure, upload timeout, analysis failure — show retry button
+- [-] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(05.6): recording upload and analysis flow"` then `git push`
 
 ## Task 7: Implement score display in overlay
 - [~] 7.1 Create `packages/frontend/src/components/player/SegmentScore.tsx` — display overall segment score (percentage) with color coding (green >80%, yellow 50-80%, red <50%)
