@@ -40,15 +40,15 @@
 - [x] 4.2 Highlight current segment with distinct background color, auto-scroll to keep current segment visible
 - [x] 4.3 Render each word as clickable span (mirrors overlay behavior) for translation/TTS
 - [x] 4.4 Show segment index numbers and timestamps
-- [-] 4.5 Git commit and push: `git add -A` then `git commit -m "feat(05.4): transcript panel below video"` then `git push`
+- [x] 4.5 Git commit and push: `git add -A` then `git commit -m "feat(05.4): transcript panel below video"` then `git push`
 
 ## Task 5: Implement recording interface
-- [~] 5.1 Create `packages/frontend/src/components/player/RecordingOverlay.tsx` — recording UI rendered within the overlay when segment is paused for recording
-- [~] 5.2 Create `packages/frontend/src/hooks/useRecorder.ts` — custom hook wrapping MediaRecorder API: request microphone permission, start/stop recording, return audio Blob
-- [~] 5.3 Implement waveform visualization during recording using Web Audio API (AnalyserNode → canvas or SVG bars)
-- [~] 5.4 Show recording controls: record button (start), stop button, countdown timer
-- [~] 5.5 Pause video playback when recording starts, resume segment replay option after recording
-- [~] 5.6 Git commit and push: `git add -A` then `git commit -m "feat(05.5): recording interface"` then `git push`
+- [x] 5.1 Create `packages/frontend/src/components/player/RecordingOverlay.tsx` — recording UI rendered within the overlay when segment is paused for recording
+- [x] 5.2 Create `packages/frontend/src/hooks/useRecorder.ts` — custom hook wrapping MediaRecorder API: request microphone permission, start/stop recording, return audio Blob
+- [x] 5.3 Implement waveform visualization during recording using Web Audio API (AnalyserNode → canvas or SVG bars)
+- [x] 5.4 Show recording controls: record button (start), stop button, countdown timer
+- [x] 5.5 Pause video playback when recording starts, resume segment replay option after recording
+- [-] 5.6 Git commit and push: `git add -A` then `git commit -m "feat(05.5): recording interface"` then `git push`
 
 ## Task 6: Implement recording upload and analysis flow
 - [~] 6.1 Create `packages/frontend/src/services/recording-flow.ts` — orchestrate: get presigned URL → upload audio blob to S3 → call analyze endpoint → return score
