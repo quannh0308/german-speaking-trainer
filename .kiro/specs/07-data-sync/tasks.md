@@ -47,10 +47,10 @@
 - [x] 4.3 Add npm script: `"sync:pull": "cd packages/cli && npx ts-node src/commands/sync-pull.ts"`
 - [x] 4.4 Add npm script: `"post-deploy": "cd packages/cli && npx ts-node src/commands/post-deploy.ts"`
 - [x] 4.5 Document sync workflow in README: deploy → post-deploy auto-imports → sync:pull for ongoing backup
-- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(07.4): post-deploy auto-import"` then `git push`
+- [x] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(07.4): post-deploy auto-import"` then `git push`
 
 ## Task 5: Write integration tests for sync cycle
-- [~] 5.1 Create `packages/cli/src/__tests__/sync-cycle.test.ts` — test with mocked AWS: write local data → sync-push → verify DynamoDB/S3 state → sync-pull to new directory → verify identical
-- [~] 5.2 Test edge cases: empty local store, large files, special characters in filenames
-- [~] 5.3 Test idempotency: run sync-push twice, verify no duplicate writes
-- [~] 5.4 Git commit and push: `git add -A` then `git commit -m "feat(07.5): sync cycle integration tests"` then `git push`
+- [x] 5.1 Create `packages/cli/src/__tests__/sync-cycle.test.ts` — test with mocked AWS: write local data → sync-push → verify DynamoDB/S3 state → sync-pull to new directory → verify identical
+- [x] 5.2 Test edge cases: empty local store, large files, special characters in filenames
+- [x] 5.3 Test idempotency: run sync-push twice, verify no duplicate writes
+- [-] 5.4 Git commit and push: `git add -A` then `git commit -m "feat(07.5): sync cycle integration tests"` then `git push`
