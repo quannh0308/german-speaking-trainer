@@ -62,10 +62,10 @@
 - [x] 6.2 Store dismissal state in localStorage so it doesn't reappear after dismissal
 - [x] 6.3 Show banner on first launch (no localStorage key found)
 - [x] 6.4 Add disclaimer section to Settings page with full licensing explanation and ability to re-show banner
-- [-] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(04.6): licensing disclaimer banner"` then `git push`
+- [x] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(04.6): licensing disclaimer banner"` then `git push`
 
 ## Task 7: Verify frontend builds and renders
-- [~] 7.1 Run `cd packages/frontend && npm run build` to verify production build succeeds
-- [~] 7.2 Run `npx tsc --noEmit` to verify TypeScript compilation
-- [~] 7.3 Verify dev server starts and renders the app shell with routing
-- [~] 7.4 Git commit and push: `git add -A` then `git commit -m "feat(04.7): verify frontend build"` then `git push`
+- [x] 7.1 Run `cd packages/frontend && npm run build` to verify production build succeeds
+- [x] 7.2 Run `npx tsc --noEmit` to verify TypeScript compilation
+- [x] 7.3 Verify dev server starts and renders the app shell with routing
+- [-] 7.4 Git commit and push: `git add -A` then `git commit -m "feat(04.7): verify frontend build"` then `git push`
