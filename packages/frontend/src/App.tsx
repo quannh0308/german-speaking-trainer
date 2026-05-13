@@ -1,11 +1,18 @@
-import './App.css'
+import { Routes, Route } from 'react-router-dom'
+import Layout from './components/Layout'
+import ContentBrowser from './pages/ContentBrowser'
+import ScoresDashboard from './pages/ScoresDashboard'
+import Settings from './pages/Settings'
 
 function App() {
   return (
-    <div className="app">
-      <h1>German Speaking Trainer</h1>
-      <p>Welcome to the German Speaking Trainer application.</p>
-    </div>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<ContentBrowser />} />
+        <Route path="/scores" element={<ScoresDashboard />} />
+        <Route path="/settings" element={<Settings />} />
+      </Route>
+    </Routes>
   )
 }
 

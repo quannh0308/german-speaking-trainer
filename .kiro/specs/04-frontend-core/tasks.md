@@ -21,15 +21,15 @@
 - [x] 1.3 Configure Tailwind CSS with `tailwind.config.js` and `postcss.config.js`
 - [x] 1.4 Create `packages/frontend/src/main.tsx` entry point with React Router
 - [x] 1.5 Create `packages/frontend/vite.config.ts` with proxy configuration for local API development
-- [-] 1.6 Git commit and push: `git add -A` then `git commit -m "feat(04.1): initialize React Vite project"` then `git push`
+- [x] 1.6 Git commit and push: `git add -A` then `git commit -m "feat(04.1): initialize React Vite project"` then `git push`
 
 ## Task 2: Implement app shell and routing
-- [~] 2.1 Create `packages/frontend/src/components/Layout.tsx` — app shell with navigation bar (Content, Scores, Settings links)
-- [~] 2.2 Create `packages/frontend/src/pages/ContentBrowser.tsx` — placeholder page
-- [~] 2.3 Create `packages/frontend/src/pages/ScoresDashboard.tsx` — placeholder page
-- [~] 2.4 Create `packages/frontend/src/pages/Settings.tsx` — placeholder page
-- [~] 2.5 Create `packages/frontend/src/App.tsx` with React Router routes wrapping Layout
-- [~] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(04.2): app shell and routing"` then `git push`
+- [x] 2.1 Create `packages/frontend/src/components/Layout.tsx` — app shell with navigation bar (Content, Scores, Settings links)
+- [x] 2.2 Create `packages/frontend/src/pages/ContentBrowser.tsx` — placeholder page
+- [x] 2.3 Create `packages/frontend/src/pages/ScoresDashboard.tsx` — placeholder page
+- [x] 2.4 Create `packages/frontend/src/pages/Settings.tsx` — placeholder page
+- [x] 2.5 Create `packages/frontend/src/App.tsx` with React Router routes wrapping Layout
+- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(04.2): app shell and routing"` then `git push`
 
 ## Task 3: Implement Cognito authentication flow
 - [~] 3.1 Create `packages/frontend/src/services/auth.ts` — Amplify Auth configuration with Cognito user pool ID and client ID (from environment variables)
