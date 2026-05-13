@@ -53,4 +53,4 @@
 - [x] 5.1 Create `packages/cli/src/__tests__/sync-cycle.test.ts` — test with mocked AWS: write local data → sync-push → verify DynamoDB/S3 state → sync-pull to new directory → verify identical
 - [x] 5.2 Test edge cases: empty local store, large files, special characters in filenames
 - [x] 5.3 Test idempotency: run sync-push twice, verify no duplicate writes
-- [-] 5.4 Git commit and push: `git add -A` then `git commit -m "feat(07.5): sync cycle integration tests"` then `git push`
+- [x] 5.4 Git commit and push: `git add -A` then `git commit -m "feat(07.5): sync cycle integration tests"` then `git push`
