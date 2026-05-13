@@ -29,15 +29,15 @@
 - [x] 2.2 Create `packages/backend/src/handlers/content-get.ts` — GET /content/{id}: fetch ContentItem META + all SEG# records, generate presigned URLs for media
 - [x] 2.3 Create `packages/backend/src/models/content.ts` — Zod schemas for ContentItem and ContentSegment validation
 - [x] 2.4 Write unit tests for content handlers with mocked DynamoDB responses
-- [-] 2.5 Git commit and push: `git add -A` then `git commit -m "feat(03.2): Content API handlers"` then `git push`
+- [x] 2.5 Git commit and push: `git add -A` then `git commit -m "feat(03.2): Content API handlers"` then `git push`
 
 ## Task 3: Implement Session API handlers
-- [~] 3.1 Create `packages/backend/src/handlers/session-create.ts` — POST /sessions: create session record in DynamoDB, return session ID
-- [~] 3.2 Create `packages/backend/src/handlers/session-recording.ts` — POST /sessions/{id}/recordings: generate presigned S3 upload URL for audio recording
-- [~] 3.3 Create `packages/backend/src/handlers/session-analyze.ts` — POST /sessions/{id}/analyze: orchestrate Transcribe → Bedrock scoring → store results
-- [~] 3.4 Create `packages/backend/src/models/session.ts` — Zod schemas for session and recording validation
-- [~] 3.5 Write unit tests for session handlers
-- [~] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(03.3): Session API handlers"` then `git push`
+- [x] 3.1 Create `packages/backend/src/handlers/session-create.ts` — POST /sessions: create session record in DynamoDB, return session ID
+- [x] 3.2 Create `packages/backend/src/handlers/session-recording.ts` — POST /sessions/{id}/recordings: generate presigned S3 upload URL for audio recording
+- [x] 3.3 Create `packages/backend/src/handlers/session-analyze.ts` — POST /sessions/{id}/analyze: orchestrate Transcribe → Bedrock scoring → store results
+- [x] 3.4 Create `packages/backend/src/models/session.ts` — Zod schemas for session and recording validation
+- [x] 3.5 Write unit tests for session handlers
+- [-] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(03.3): Session API handlers"` then `git push`
 
 ## Task 4: Implement Speech Analysis Pipeline
 - [~] 4.1 Create `packages/backend/src/services/transcribe.ts` — submit transcription job to Amazon Transcribe, poll for completion, return transcribed text
