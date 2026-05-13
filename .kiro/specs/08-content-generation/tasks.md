@@ -62,9 +62,9 @@
 - [x] 6.2 Create `packages/cli/src/importers/bundestag-importer.ts` — Bundestag helper: download from Bundestag media library, auto-set `license: "public-domain"`
 - [x] 6.3 Create `packages/cli/src/importers/youtube-importer.ts` — YouTube helper: use yt-dlp to download video, auto-set `license: "personal-use-only"`, add warning about non-commercial use
 - [x] 6.4 Wire importers into main import-content command based on URL pattern detection
-- [-] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(08.6): source-specific import helpers"` then `git push`
+- [x] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(08.6): source-specific import helpers"` then `git push`
 
 ## Task 7: Verify content generation builds
-- [~] 7.1 Run `npx tsc --noEmit` across backend and CLI packages
-- [~] 7.2 Run `npx vitest run` to verify all tests pass
-- [~] 7.3 Git commit and push: `git add -A` then `git commit -m "feat(08.7): verify content generation build"` then `git push`
+- [x] 7.1 Run `npx tsc --noEmit` across backend and CLI packages
+- [x] 7.2 Run `npx vitest run` to verify all tests pass
+- [-] 7.3 Git commit and push: `git add -A` then `git commit -m "feat(08.7): verify content generation build"` then `git push`
