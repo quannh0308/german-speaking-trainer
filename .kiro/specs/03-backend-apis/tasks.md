@@ -51,15 +51,15 @@
 - [x] 5.1 Create `packages/backend/src/handlers/scores-summary.ts` — GET /scores/summary: fetch cumulative, weekly, and per-item score summaries from DynamoDB
 - [x] 5.2 Create `packages/backend/src/handlers/scores-content.ts` — GET /scores/content/{contentId}: fetch detailed score history for a content item
 - [x] 5.3 Write unit tests for score handlers
-- [-] 5.4 Git commit and push: `git add -A` then `git commit -m "feat(03.5): Score API handlers"` then `git push`
+- [x] 5.4 Git commit and push: `git add -A` then `git commit -m "feat(03.5): Score API handlers"` then `git push`
 
 ## Task 6: Implement Translation and TTS API handlers
-- [~] 6.1 Create `packages/backend/src/handlers/translate.ts` — POST /translate: invoke Bedrock for German-to-English translation, cache result in DynamoDB Translations table
-- [~] 6.2 Create `packages/backend/src/handlers/tts.ts` — POST /tts: invoke Polly with German neural voice, cache audio in S3 audio-cache bucket, return presigned URL
-- [~] 6.3 Create `packages/backend/src/services/translation-cache.ts` — check DynamoDB cache before calling Bedrock, store new translations
-- [~] 6.4 Create `packages/backend/src/services/tts-cache.ts` — check S3 cache (by text hash) before calling Polly, store new audio
-- [~] 6.5 Write unit tests for translation and TTS handlers
-- [~] 6.6 Git commit and push: `git add -A` then `git commit -m "feat(03.6): Translation and TTS API handlers"` then `git push`
+- [x] 6.1 Create `packages/backend/src/handlers/translate.ts` — POST /translate: invoke Bedrock for German-to-English translation, cache result in DynamoDB Translations table
+- [x] 6.2 Create `packages/backend/src/handlers/tts.ts` — POST /tts: invoke Polly with German neural voice, cache audio in S3 audio-cache bucket, return presigned URL
+- [x] 6.3 Create `packages/backend/src/services/translation-cache.ts` — check DynamoDB cache before calling Bedrock, store new translations
+- [x] 6.4 Create `packages/backend/src/services/tts-cache.ts` — check S3 cache (by text hash) before calling Polly, store new audio
+- [x] 6.5 Write unit tests for translation and TTS handlers
+- [-] 6.6 Git commit and push: `git add -A` then `git commit -m "feat(03.6): Translation and TTS API handlers"` then `git push`
 
 ## Task 7: Implement Exercise API handlers
 - [~] 7.1 Create `packages/backend/src/handlers/exercises-generate.ts` — POST /exercises/generate: invoke Bedrock to generate vocabulary, fill-blank, and listening exercises from session vocabulary
