@@ -29,15 +29,15 @@
 - [x] 2.3 Create `packages/frontend/src/pages/ScoresDashboard.tsx` — placeholder page
 - [x] 2.4 Create `packages/frontend/src/pages/Settings.tsx` — placeholder page
 - [x] 2.5 Create `packages/frontend/src/App.tsx` with React Router routes wrapping Layout
-- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(04.2): app shell and routing"` then `git push`
+- [x] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(04.2): app shell and routing"` then `git push`
 
 ## Task 3: Implement Cognito authentication flow
-- [~] 3.1 Create `packages/frontend/src/services/auth.ts` — Amplify Auth configuration with Cognito user pool ID and client ID (from environment variables)
-- [~] 3.2 Create `packages/frontend/src/hooks/useAuth.ts` — custom hook for login, logout, session state, token refresh
-- [~] 3.3 Create `packages/frontend/src/components/LoginPage.tsx` — simple login form (email + password)
-- [~] 3.4 Create `packages/frontend/src/components/ProtectedRoute.tsx` — route guard that redirects to login if not authenticated
-- [~] 3.5 Wrap all app routes with ProtectedRoute
-- [~] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(04.3): Cognito authentication flow"` then `git push`
+- [x] 3.1 Create `packages/frontend/src/services/auth.ts` — Amplify Auth configuration with Cognito user pool ID and client ID (from environment variables)
+- [x] 3.2 Create `packages/frontend/src/hooks/useAuth.ts` — custom hook for login, logout, session state, token refresh
+- [x] 3.3 Create `packages/frontend/src/components/LoginPage.tsx` — simple login form (email + password)
+- [x] 3.4 Create `packages/frontend/src/components/ProtectedRoute.tsx` — route guard that redirects to login if not authenticated
+- [x] 3.5 Wrap all app routes with ProtectedRoute
+- [-] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(04.3): Cognito authentication flow"` then `git push`
 
 ## Task 4: Create API client service layer
 - [~] 4.1 Create `packages/frontend/src/services/api.ts` — base API client with auth token injection, error handling, base URL configuration
