@@ -21,16 +21,16 @@
 - [x] 1.3 Create `packages/cli/src/utils/aws-clients.ts` — shared DynamoDB and S3 client initialization from environment/profile
 - [x] 1.4 Create `packages/cli/src/utils/local-store.ts` — helpers for reading/writing local data directory structure, path resolution
 - [x] 1.5 Create `packages/cli/src/utils/hash.ts` — MD5/SHA256 hash utility for comparing local vs remote files (ETag comparison)
-- [-] 1.6 Git commit and push: `git add -A` then `git commit -m "feat(07.1): CLI package setup and utilities"` then `git push`
+- [x] 1.6 Git commit and push: `git add -A` then `git commit -m "feat(07.1): CLI package setup and utilities"` then `git push`
 
 ## Task 2: Implement sync-pull CLI
-- [~] 2.1 Create `packages/cli/src/commands/sync-pull.ts` — main sync-pull command using Commander
-- [~] 2.2 Implement DynamoDB export: scan all tables (Content, Scores, Exercises, Translations) → write each record as a JSON file in the matching local directory
-- [~] 2.3 Implement S3 download: list all objects in media, audio-cache, recordings, and sync buckets → download each to matching local path under `data/`
-- [~] 2.4 Implement incremental pull: compare S3 ETag with local file hash, skip unchanged files
-- [~] 2.5 Show progress with ora spinner: "Pulling DynamoDB records... (42/42)", "Downloading S3 objects... (15/128)"
-- [~] 2.6 Write unit tests for sync-pull logic with mocked AWS responses
-- [~] 2.7 Git commit and push: `git add -A` then `git commit -m "feat(07.2): sync-pull CLI"` then `git push`
+- [x] 2.1 Create `packages/cli/src/commands/sync-pull.ts` — main sync-pull command using Commander
+- [x] 2.2 Implement DynamoDB export: scan all tables (Content, Scores, Exercises, Translations) → write each record as a JSON file in the matching local directory
+- [x] 2.3 Implement S3 download: list all objects in media, audio-cache, recordings, and sync buckets → download each to matching local path under `data/`
+- [x] 2.4 Implement incremental pull: compare S3 ETag with local file hash, skip unchanged files
+- [x] 2.5 Show progress with ora spinner: "Pulling DynamoDB records... (42/42)", "Downloading S3 objects... (15/128)"
+- [x] 2.6 Write unit tests for sync-pull logic with mocked AWS responses
+- [-] 2.7 Git commit and push: `git add -A` then `git commit -m "feat(07.2): sync-pull CLI"` then `git push`
 
 ## Task 3: Implement sync-push CLI
 - [~] 3.1 Create `packages/cli/src/commands/sync-push.ts` — main sync-push command using Commander
