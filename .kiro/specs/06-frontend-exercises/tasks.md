@@ -57,9 +57,9 @@
 - [x] 6.1 Create `packages/frontend/src/components/exercises/ExerciseResults.tsx` — summary screen: correct count, incorrect count, percentage, list of mistakes with corrections
 - [x] 6.2 Implement submit flow: collect all answers → call exercises-submit API → display results
 - [x] 6.3 Add "Back to Content" button to return to Content Browser after viewing results
-- [-] 6.4 Git commit and push: `git add -A` then `git commit -m "feat(06.6): exercise submission and results"` then `git push`
+- [x] 6.4 Git commit and push: `git add -A` then `git commit -m "feat(06.6): exercise submission and results"` then `git push`
 
 ## Task 7: Verify frontend build with all components
-- [~] 7.1 Run `cd packages/frontend && npm run build` to verify production build succeeds with all new components
-- [~] 7.2 Run `npx tsc --noEmit` to verify TypeScript compilation
-- [~] 7.3 Git commit and push: `git add -A` then `git commit -m "feat(06.7): verify full frontend build"` then `git push`
+- [x] 7.1 Run `cd packages/frontend && npm run build` to verify production build succeeds with all new components
+- [x] 7.2 Run `npx tsc --noEmit` to verify TypeScript compilation
+- [-] 7.3 Git commit and push: `git add -A` then `git commit -m "feat(06.7): verify full frontend build"` then `git push`
