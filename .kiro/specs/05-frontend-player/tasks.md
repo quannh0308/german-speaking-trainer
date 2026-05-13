@@ -27,13 +27,13 @@
 - [x] 2.2 Render current segment German text as subtitle-style text at bottom of overlay, with each word wrapped in a clickable span
 - [x] 2.3 Implement word click handler within overlay: highlight clicked word, trigger translation/TTS (delegates to translation components)
 - [x] 2.4 Style overlay: semi-transparent dark background behind text for readability, smooth transitions between segments
-- [-] 2.5 Git commit and push: `git add -A` then `git commit -m "feat(05.2): video overlay layer"` then `git push`
+- [x] 2.5 Git commit and push: `git add -A` then `git commit -m "feat(05.2): video overlay layer"` then `git push`
 
 ## Task 3: Implement audio-only fallback with cover image
-- [~] 3.1 Create `packages/frontend/src/components/player/CoverImagePlayer.tsx` — displays cover image (AI-generated or extracted thumbnail) at video dimensions
-- [~] 3.2 Apply same VideoOverlay component on top of cover image
-- [~] 3.3 Conditionally render CoverImagePlayer when content `mediaType === "audio-with-image"` vs MediaPlayer when `mediaType === "video"`
-- [~] 3.4 Git commit and push: `git add -A` then `git commit -m "feat(05.3): audio-only cover image fallback"` then `git push`
+- [x] 3.1 Create `packages/frontend/src/components/player/CoverImagePlayer.tsx` — displays cover image (AI-generated or extracted thumbnail) at video dimensions
+- [x] 3.2 Apply same VideoOverlay component on top of cover image
+- [x] 3.3 Conditionally render CoverImagePlayer when content `mediaType === "audio-with-image"` vs MediaPlayer when `mediaType === "video"`
+- [-] 3.4 Git commit and push: `git add -A` then `git commit -m "feat(05.3): audio-only cover image fallback"` then `git push`
 
 ## Task 4: Implement transcript display below video
 - [~] 4.1 Create `packages/frontend/src/components/player/TranscriptPanel.tsx` — scrollable panel below the video showing all segments
