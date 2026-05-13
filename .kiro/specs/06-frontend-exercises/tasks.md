@@ -20,15 +20,15 @@
 - [x] 1.2 Create `packages/frontend/src/hooks/useTranslation.ts` — custom hook: call translate API on word/phrase selection, cache results in memory
 - [x] 1.3 Position popover above/below the selected word using absolute positioning relative to the word span
 - [x] 1.4 Dismiss popover on click-outside or Escape key
-- [-] 1.5 Git commit and push: `git add -A` then `git commit -m "feat(06.1): inline translation popover"` then `git push`
+- [x] 1.5 Git commit and push: `git add -A` then `git commit -m "feat(06.1): inline translation popover"` then `git push`
 
 ## Task 2: Implement phrase selection and TTS playback
-- [~] 2.1 Create `packages/frontend/src/hooks/useWordSelection.ts` — detect single word click vs phrase selection (shift-click or click-drag across multiple word spans)
-- [~] 2.2 Highlight selected word(s) with distinct background color
-- [~] 2.3 Create `packages/frontend/src/hooks/useTTS.ts` — custom hook: call TTS API, receive presigned audio URL, play via Audio element
-- [~] 2.4 Auto-play TTS audio when a word or phrase is selected
-- [~] 2.5 Add manual "Play" button in popover for re-playing TTS
-- [~] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(06.2): phrase selection and TTS playback"` then `git push`
+- [x] 2.1 Create `packages/frontend/src/hooks/useWordSelection.ts` — detect single word click vs phrase selection (shift-click or click-drag across multiple word spans)
+- [x] 2.2 Highlight selected word(s) with distinct background color
+- [x] 2.3 Create `packages/frontend/src/hooks/useTTS.ts` — custom hook: call TTS API, receive presigned audio URL, play via Audio element
+- [x] 2.4 Auto-play TTS audio when a word or phrase is selected
+- [x] 2.5 Add manual "Play" button in popover for re-playing TTS
+- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(06.2): phrase selection and TTS playback"` then `git push`
 
 ## Task 3: Implement scoring dashboard page
 - [~] 3.1 Create `packages/frontend/src/pages/ScoresDashboard.tsx` — full implementation replacing placeholder

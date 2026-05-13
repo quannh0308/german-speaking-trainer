@@ -25,6 +25,8 @@ export interface UseWordInteractionReturn extends WordInteractionState {
   handleWordClick: (word: ContentWord, index: number) => void;
   /** Dismiss the active word selection and clear all state */
   dismiss: () => void;
+  /** Replay the last TTS audio without re-fetching (for the popover Play button) */
+  replayTTS: () => void;
 }
 
 /**
@@ -42,6 +44,8 @@ export function useWordInteraction(): UseWordInteractionReturn {
 
   // Track the current audio element so we can stop it on dismiss or new click
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  // Track the last TTS audio URL for replay without re-fetching
+  const lastAudioUrlRef = useRef<string | null>(null);
 
   const dismiss = useCallback(() => {
     setActiveWordIndex(null);
@@ -82,6 +86,7 @@ export function useWordInteraction(): UseWordInteractionReturn {
     setTtsLoading(true);
     getTTS(word.german)
       .then((result) => {
+        lastAudioUrlRef.current = result.audioUrl;
         const audio = new Audio(result.audioUrl);
         audioRef.current = audio;
         audio.play().catch(() => {
@@ -107,6 +112,22 @@ export function useWordInteraction(): UseWordInteractionReturn {
       });
   }, [activeWordIndex, dismiss]);
 
+  const replayTTS = useCallback(() => {
+    if (!lastAudioUrlRef.current) return;
+
+    // Stop any currently playing audio
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current = null;
+    }
+
+    const audio = new Audio(lastAudioUrlRef.current);
+    audioRef.current = audio;
+    audio.play().catch(() => {
+      // Browser may block autoplay; silently ignore
+    });
+  }, []);
+
   return {
     activeWordIndex,
     activeWord,
@@ -117,5 +138,6 @@ export function useWordInteraction(): UseWordInteractionReturn {
     ttsError,
     handleWordClick,
     dismiss,
+    replayTTS,
   };
 }

@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { ContentSegment, ContentWord } from '../../services/content-api';
+import { getWordSelectionClass, type SelectionRange } from '../../utils/word-selection-styles';
 
 /**
  * Formats a time in milliseconds to M:SS (e.g., "0:05", "1:23", "12:07").
@@ -22,6 +23,8 @@ export interface TranscriptPanelProps {
   activeWordIndex?: number | null;
   /** Index of the segment containing the active word */
   activeSegmentIndex?: number | null;
+  /** The current word/phrase selection range for highlighting */
+  selectionRange?: SelectionRange | null;
 }
 
 /**
@@ -43,6 +46,7 @@ export default function TranscriptPanel({
   onWordClick,
   activeWordIndex = null,
   activeSegmentIndex = null,
+  selectionRange = null,
 }: TranscriptPanelProps) {
   const segmentRefs = useRef<(HTMLLIElement | null)[]>([]);
   const isInitialRender = useRef(true);
@@ -93,6 +97,7 @@ export default function TranscriptPanel({
                   const isActiveWord =
                     activeSegmentIndex === segmentIndex &&
                     activeWordIndex === wordIndex;
+                  const selectionClass = getWordSelectionClass(wordIndex, segmentIndex, selectionRange);
                   return (
                     <span
                       key={`${word.german}-${wordIndex}`}
@@ -100,7 +105,8 @@ export default function TranscriptPanel({
                       tabIndex={0}
                       className={`inline-block mx-0.5 px-1 rounded cursor-pointer transition-colors duration-150
                         hover:bg-blue-200
-                        ${isActiveWord ? 'bg-blue-300 underline font-semibold' : ''}`}
+                        ${isActiveWord ? 'bg-blue-300 underline font-semibold' : ''}
+                        ${selectionClass}`}
                       onClick={() => onWordClick?.(word, wordIndex, segmentIndex)}
                       onKeyDown={(e) => {
                         if (e.key === 'Enter' || e.key === ' ') {
@@ -109,6 +115,7 @@ export default function TranscriptPanel({
                         }
                       }}
                       aria-label={`German word: ${word.german}`}
+                      aria-selected={selectionClass !== '' || undefined}
                     >
                       {word.german}
                     </span>
