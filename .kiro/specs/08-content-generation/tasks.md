@@ -35,15 +35,15 @@
 - [x] 3.2 Define image prompts derived from content topic and title (e.g., "German parliament building, political speech, photorealistic")
 - [x] 3.3 Store generated images in S3 media bucket as `{contentId}.jpg`
 - [x] 3.4 Write unit tests with mocked Bedrock image responses
-- [-] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(08.3): Bedrock image generation"` then `git push`
+- [x] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(08.3): Bedrock image generation"` then `git push`
 
 ## Task 4: Implement content generation orchestrator
-- [~] 4.1 Create `packages/backend/src/handlers/content-generate.ts` — POST /content/generate handler: orchestrate text → translation → audio → image → store
-- [~] 4.2 Implement pipeline: generate German text → generate English translations → generate Polly audio with timestamps → generate cover image → write ContentItem + ContentSegments to DynamoDB → upload media to S3
-- [~] 4.3 Set licensing metadata: `license: "owned"`, `monetizable: true`, `sourceAttribution: "AI-generated"`
-- [~] 4.4 Trigger dual-write sync event after storing
-- [~] 4.5 Write integration test for full generation pipeline with mocked AI services
-- [~] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(08.4): content generation orchestrator"` then `git push`
+- [x] 4.1 Create `packages/backend/src/handlers/content-generate.ts` — POST /content/generate handler: orchestrate text → translation → audio → image → store
+- [x] 4.2 Implement pipeline: generate German text → generate English translations → generate Polly audio with timestamps → generate cover image → write ContentItem + ContentSegments to DynamoDB → upload media to S3
+- [x] 4.3 Set licensing metadata: `license: "owned"`, `monetizable: true`, `sourceAttribution: "AI-generated"`
+- [x] 4.4 Trigger dual-write sync event after storing
+- [x] 4.5 Write integration test for full generation pipeline with mocked AI services
+- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(08.4): content generation orchestrator"` then `git push`
 
 ## Task 5: Implement CLI content import tool
 - [~] 5.1 Create `packages/cli/src/commands/import-content.ts` — Commander CLI accepting: `--url <media-url>` or `--file <local-path>`, `--transcript <path>` (optional), `--license <type>`, `--topic <topic>`, `--difficulty <level>`
