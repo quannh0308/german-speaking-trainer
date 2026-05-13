@@ -73,4 +73,4 @@
 - [x] 8.1 Create `packages/backend/src/services/dual-write.ts` — after each DynamoDB/S3 write, send SQS message to sync queue with operation details
 - [x] 8.2 Create `packages/backend/src/handlers/sync-worker.ts` — SQS-triggered Lambda that mirrors writes to the sync S3 bucket in local-store-compatible format
 - [x] 8.3 Write unit tests for dual-write service
-- [-] 8.4 Git commit and push: `git add -A` then `git commit -m "feat(03.8): dual-write sync handler"` then `git push`
+- [x] 8.4 Git commit and push: `git add -A` then `git commit -m "feat(03.8): dual-write sync handler"` then `git push`
