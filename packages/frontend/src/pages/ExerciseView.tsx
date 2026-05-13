@@ -2,12 +2,15 @@ import { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import {
   getExercises,
+  submitExercises,
   type Exercise,
   type ExerciseSet,
+  type ExerciseResult,
 } from '../services/exercises-api';
 import VocabularyExercise from '../components/exercises/VocabularyExercise';
 import FillBlankExercise from '../components/exercises/FillBlankExercise';
 import ListeningExercise from '../components/exercises/ListeningExercise';
+import ExerciseResults from '../components/exercises/ExerciseResults';
 
 /**
  * ExerciseView page — fetches an exercise set by ID and renders exercises
@@ -25,6 +28,10 @@ export default function ExerciseView() {
   const [answers, setAnswers] = useState<Record<string, string>>({});
   // Track which exercises have confirmed feedback (for text-input exercises)
   const [confirmedFeedback, setConfirmedFeedback] = useState<Record<string, boolean>>({});
+  // Submission state
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [submitResults, setSubmitResults] = useState<ExerciseResult[] | null>(null);
 
   useEffect(() => {
     if (!id) return;
@@ -67,8 +74,25 @@ export default function ExerciseView() {
   }
 
   function handleSubmit() {
-    // Navigate to results — the ExerciseResults component (task 6) will handle submission
-    navigate(`/exercises/${id}/results`, { state: { answers } });
+    if (!id) return;
+    setSubmitting(true);
+    setSubmitError(null);
+
+    const exerciseAnswers = Object.entries(answers).map(([exerciseId, answer]) => ({
+      exerciseId,
+      answer,
+    }));
+
+    submitExercises(id, exerciseAnswers)
+      .then((result) => {
+        setSubmitResults(result.results);
+      })
+      .catch((err) => {
+        setSubmitError(err instanceof Error ? err.message : 'Failed to submit exercises');
+      })
+      .finally(() => {
+        setSubmitting(false);
+      });
   }
 
   // --- Loading state ---
@@ -98,6 +122,18 @@ export default function ExerciseView() {
           </button>
         </div>
       </div>
+    );
+  }
+
+  // --- Results state (after successful submission) ---
+  if (submitResults) {
+    return (
+      <ExerciseResults
+        results={submitResults}
+        exercises={exercises}
+        answers={answers}
+        onBackToContent={() => navigate('/')}
+      />
     );
   }
 
@@ -170,14 +206,21 @@ export default function ExerciseView() {
             <button
               type="button"
               onClick={handleSubmit}
-              disabled={!allAnswered}
+              disabled={!allAnswered || submitting}
               className="rounded-lg bg-green-600 px-5 py-2 text-sm font-semibold text-white hover:bg-green-500 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
             >
-              Submit All
+              {submitting ? 'Submitting…' : 'Submit All'}
             </button>
           )}
         </div>
       </div>
+
+      {/* Submission error */}
+      {submitError && (
+        <div className="mt-4 rounded-lg bg-red-900/30 border border-red-700 p-3">
+          <p className="text-red-300 text-sm">{submitError}</p>
+        </div>
+      )}
 
       {/* Answer status dots */}
       <div className="flex justify-center gap-1.5 mt-6">

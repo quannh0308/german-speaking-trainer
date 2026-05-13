@@ -51,13 +51,13 @@
 - [x] 5.3 Create `packages/frontend/src/components/exercises/FillBlankExercise.tsx` — fill in the missing German word in a sentence
 - [x] 5.4 Create `packages/frontend/src/components/exercises/ListeningExercise.tsx` — play TTS audio, user types what they heard
 - [x] 5.5 Implement immediate feedback: green highlight for correct, red for incorrect with correct answer shown
-- [-] 5.6 Git commit and push: `git add -A` then `git commit -m "feat(06.5): exercise view components"` then `git push`
+- [x] 5.6 Git commit and push: `git add -A` then `git commit -m "feat(06.5): exercise view components"` then `git push`
 
 ## Task 6: Implement exercise submission and results
-- [~] 6.1 Create `packages/frontend/src/components/exercises/ExerciseResults.tsx` — summary screen: correct count, incorrect count, percentage, list of mistakes with corrections
-- [~] 6.2 Implement submit flow: collect all answers → call exercises-submit API → display results
-- [~] 6.3 Add "Back to Content" button to return to Content Browser after viewing results
-- [~] 6.4 Git commit and push: `git add -A` then `git commit -m "feat(06.6): exercise submission and results"` then `git push`
+- [x] 6.1 Create `packages/frontend/src/components/exercises/ExerciseResults.tsx` — summary screen: correct count, incorrect count, percentage, list of mistakes with corrections
+- [x] 6.2 Implement submit flow: collect all answers → call exercises-submit API → display results
+- [x] 6.3 Add "Back to Content" button to return to Content Browser after viewing results
+- [-] 6.4 Git commit and push: `git add -A` then `git commit -m "feat(06.6): exercise submission and results"` then `git push`
 
 ## Task 7: Verify frontend build with all components
 - [~] 7.1 Run `cd packages/frontend && npm run build` to verify production build succeeds with all new components
