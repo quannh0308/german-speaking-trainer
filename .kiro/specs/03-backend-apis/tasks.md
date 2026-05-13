@@ -37,15 +37,15 @@
 - [x] 3.3 Create `packages/backend/src/handlers/session-analyze.ts` — POST /sessions/{id}/analyze: orchestrate Transcribe → Bedrock scoring → store results
 - [x] 3.4 Create `packages/backend/src/models/session.ts` — Zod schemas for session and recording validation
 - [x] 3.5 Write unit tests for session handlers
-- [-] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(03.3): Session API handlers"` then `git push`
+- [x] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(03.3): Session API handlers"` then `git push`
 
 ## Task 4: Implement Speech Analysis Pipeline
-- [~] 4.1 Create `packages/backend/src/services/transcribe.ts` — submit transcription job to Amazon Transcribe, poll for completion, return transcribed text
-- [~] 4.2 Create `packages/backend/src/services/bedrock-scoring.ts` — invoke Bedrock with scoring prompt (compare transcribed vs expected text), parse JSON response with word-level scores
-- [~] 4.3 Create `packages/backend/src/services/scoring-engine.ts` — calculate word-level scores, text-length normalization, segment score, handle CORRECT/PARTIAL/INCORRECT ratings
-- [~] 4.4 Create `packages/backend/src/services/score-aggregator.ts` — aggregate per-item accumulated score, cumulative total, weekly rollup, write to DynamoDB
-- [~] 4.5 Write unit tests for scoring engine with various input scenarios (perfect match, partial, missing words)
-- [~] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(03.4): speech analysis pipeline"` then `git push`
+- [x] 4.1 Create `packages/backend/src/services/transcribe.ts` — submit transcription job to Amazon Transcribe, poll for completion, return transcribed text
+- [x] 4.2 Create `packages/backend/src/services/bedrock-scoring.ts` — invoke Bedrock with scoring prompt (compare transcribed vs expected text), parse JSON response with word-level scores
+- [x] 4.3 Create `packages/backend/src/services/scoring-engine.ts` — calculate word-level scores, text-length normalization, segment score, handle CORRECT/PARTIAL/INCORRECT ratings
+- [x] 4.4 Create `packages/backend/src/services/score-aggregator.ts` — aggregate per-item accumulated score, cumulative total, weekly rollup, write to DynamoDB
+- [x] 4.5 Write unit tests for scoring engine with various input scenarios (perfect match, partial, missing words)
+- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(03.4): speech analysis pipeline"` then `git push`
 
 ## Task 5: Implement Score API handlers
 - [~] 5.1 Create `packages/backend/src/handlers/scores-summary.ts` — GET /scores/summary: fetch cumulative, weekly, and per-item score summaries from DynamoDB
