@@ -46,16 +46,16 @@
 - [x] 4.4 Create `packages/frontend/src/services/scores-api.ts` — typed methods: getScoresSummary(), getContentScores(contentId)
 - [x] 4.5 Create `packages/frontend/src/services/translate-api.ts` — typed methods: translate(text), getTTS(text)
 - [x] 4.6 Create `packages/frontend/src/services/exercises-api.ts` — typed methods: generateExercises(sessionId), submitExercises(id, answers), getExercises(id)
-- [-] 4.7 Git commit and push: `git add -A` then `git commit -m "feat(04.4): API client service layer"` then `git push`
+- [x] 4.7 Git commit and push: `git add -A` then `git commit -m "feat(04.4): API client service layer"` then `git push`
 
 ## Task 5: Implement Content Browser page
-- [~] 5.1 Create `packages/frontend/src/components/TopicTabs.tsx` — tab bar for topic categories (Political/Economic, Science, Daily Life, All)
-- [~] 5.2 Create `packages/frontend/src/components/ContentCard.tsx` — card component showing: thumbnail, title, difficulty badge, progress bar (score/maxScore), licensing badge (monetizable green / personal-use yellow)
-- [~] 5.3 Create `packages/frontend/src/components/DifficultyBadge.tsx` — colored badge (beginner=green, intermediate=yellow, advanced=red)
-- [~] 5.4 Create `packages/frontend/src/components/LicenseBadge.tsx` — badge showing "Monetizable" (green) or "Personal Use" (yellow) based on content license field
-- [~] 5.5 Implement `ContentBrowser.tsx` page: fetch content list, render TopicTabs + grid of ContentCards, handle topic/difficulty filtering
-- [~] 5.6 Add loading states and empty states
-- [~] 5.7 Git commit and push: `git add -A` then `git commit -m "feat(04.5): Content Browser page"` then `git push`
+- [x] 5.1 Create `packages/frontend/src/components/TopicTabs.tsx` — tab bar for topic categories (Political/Economic, Science, Daily Life, All)
+- [x] 5.2 Create `packages/frontend/src/components/ContentCard.tsx` — card component showing: thumbnail, title, difficulty badge, progress bar (score/maxScore), licensing badge (monetizable green / personal-use yellow)
+- [x] 5.3 Create `packages/frontend/src/components/DifficultyBadge.tsx` — colored badge (beginner=green, intermediate=yellow, advanced=red)
+- [x] 5.4 Create `packages/frontend/src/components/LicenseBadge.tsx` — badge showing "Monetizable" (green) or "Personal Use" (yellow) based on content license field
+- [x] 5.5 Implement `ContentBrowser.tsx` page: fetch content list, render TopicTabs + grid of ContentCards, handle topic/difficulty filtering
+- [x] 5.6 Add loading states and empty states
+- [-] 5.7 Git commit and push: `git add -A` then `git commit -m "feat(04.5): Content Browser page"` then `git push`
 
 ## Task 6: Implement licensing disclaimer banner
 - [~] 6.1 Create `packages/frontend/src/components/DisclaimerBanner.tsx` — persistent dismissible banner with text: "This application contains imported third-party content used for personal educational purposes only. Such content is NOT licensed for commercial redistribution. AI-generated content is fully owned and monetizable."

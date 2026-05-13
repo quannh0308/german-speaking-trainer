@@ -10,12 +10,12 @@ const BASE_URL = import.meta.env.VITE_API_BASE_URL ?? '/api';
  * Custom error class for API responses with non-2xx status codes.
  */
 export class ApiError extends Error {
-  constructor(
-    public readonly status: number,
-    message: string,
-  ) {
+  readonly status: number;
+
+  constructor(status: number, message: string) {
     super(message);
     this.name = 'ApiError';
+    this.status = status;
   }
 }
 

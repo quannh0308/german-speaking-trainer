@@ -1,4 +1,64 @@
+import { useEffect, useState } from 'react';
+import TopicTabs from '../components/TopicTabs';
+import ContentCard from '../components/ContentCard';
+import { listContent } from '../services/content-api';
+import type { ContentItem } from '../services/content-api';
+
+const DIFFICULTIES = [
+  { label: 'All', value: null },
+  { label: 'Beginner', value: 'beginner' },
+  { label: 'Intermediate', value: 'intermediate' },
+  { label: 'Advanced', value: 'advanced' },
+] as const;
+
 function ContentBrowser() {
+  const [selectedTopic, setSelectedTopic] = useState<string | null>(null);
+  const [selectedDifficulty, setSelectedDifficulty] = useState<string | null>(null);
+  const [items, setItems] = useState<ContentItem[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function fetchContent() {
+      setLoading(true);
+      setError(null);
+
+      try {
+        const filters: Record<string, string> = {};
+        if (selectedTopic) {
+          filters.topic = selectedTopic;
+        }
+        if (selectedDifficulty) {
+          filters.difficulty = selectedDifficulty;
+        }
+
+        const response = await listContent(filters);
+
+        if (!cancelled) {
+          setItems(response.items);
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setError(
+            err instanceof Error ? err.message : 'Failed to load content'
+          );
+        }
+      } finally {
+        if (!cancelled) {
+          setLoading(false);
+        }
+      }
+    }
+
+    fetchContent();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedTopic, selectedDifficulty]);
+
   return (
     <div>
       <h2 className="text-2xl font-bold text-gray-900">Content Browser</h2>
@@ -6,8 +66,72 @@ function ContentBrowser() {
         Browse German speaking content by topic and difficulty. Select an item to
         start a speaking practice session.
       </p>
+
+      {/* Topic filter tabs */}
+      <div className="mt-6">
+        <TopicTabs
+          selectedTopic={selectedTopic}
+          onTopicChange={setSelectedTopic}
+        />
+      </div>
+
+      {/* Difficulty filter */}
+      <div className="flex gap-2 mb-6">
+        {DIFFICULTIES.map((d) => {
+          const isActive = selectedDifficulty === d.value;
+          return (
+            <button
+              key={d.label}
+              type="button"
+              onClick={() => setSelectedDifficulty(d.value)}
+              className={`px-3 py-1.5 text-xs font-medium rounded-full transition-colors ${
+                isActive
+                  ? 'bg-indigo-600 text-white'
+                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              }`}
+            >
+              {d.label}
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Loading state */}
+      {loading && (
+        <div className="flex items-center justify-center py-16">
+          <div className="h-8 w-8 animate-spin rounded-full border-4 border-indigo-600 border-t-transparent" />
+          <span className="ml-3 text-gray-600">Loading content...</span>
+        </div>
+      )}
+
+      {/* Error state */}
+      {!loading && error && (
+        <div className="rounded-md bg-red-50 p-4 text-sm text-red-700">
+          <p className="font-medium">Error loading content</p>
+          <p className="mt-1">{error}</p>
+        </div>
+      )}
+
+      {/* Empty state */}
+      {!loading && !error && items.length === 0 && (
+        <div className="text-center py-16 text-gray-500">
+          <p className="text-lg font-medium">No content found</p>
+          <p className="mt-1 text-sm">
+            Try adjusting your topic or difficulty filters.
+          </p>
+        </div>
+      )}
+
+      {/* Content grid */}
+      {!loading && !error && items.length > 0 && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {items.map((item) => (
+            <ContentCard key={item.id} item={item} />
+          ))}
+        </div>
+      )}
     </div>
-  )
+  );
 }
 
-export default ContentBrowser
+export default ContentBrowser;
