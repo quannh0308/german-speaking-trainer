@@ -30,16 +30,16 @@
 - [x] 2.4 Implement incremental pull: compare S3 ETag with local file hash, skip unchanged files
 - [x] 2.5 Show progress with ora spinner: "Pulling DynamoDB records... (42/42)", "Downloading S3 objects... (15/128)"
 - [x] 2.6 Write unit tests for sync-pull logic with mocked AWS responses
-- [-] 2.7 Git commit and push: `git add -A` then `git commit -m "feat(07.2): sync-pull CLI"` then `git push`
+- [x] 2.7 Git commit and push: `git add -A` then `git commit -m "feat(07.2): sync-pull CLI"` then `git push`
 
 ## Task 3: Implement sync-push CLI
-- [~] 3.1 Create `packages/cli/src/commands/sync-push.ts` — main sync-push command using Commander
-- [~] 3.2 Implement DynamoDB import: read all JSON files from local data directories → batch-write to corresponding DynamoDB tables
-- [~] 3.3 Implement S3 upload: read all binary files from `data/content/media/`, `data/recordings/`, `data/tts-cache/` → upload to corresponding S3 buckets
-- [~] 3.4 Implement incremental push: compute local file hash, compare with S3 ETag, skip unchanged files
-- [~] 3.5 Show progress with ora spinner: "Pushing to DynamoDB... (42/42)", "Uploading to S3... (15/128)"
-- [~] 3.6 Write unit tests for sync-push logic with mocked AWS responses
-- [~] 3.7 Git commit and push: `git add -A` then `git commit -m "feat(07.3): sync-push CLI"` then `git push`
+- [x] 3.1 Create `packages/cli/src/commands/sync-push.ts` — main sync-push command using Commander
+- [x] 3.2 Implement DynamoDB import: read all JSON files from local data directories → batch-write to corresponding DynamoDB tables
+- [x] 3.3 Implement S3 upload: read all binary files from `data/content/media/`, `data/recordings/`, `data/tts-cache/` → upload to corresponding S3 buckets
+- [x] 3.4 Implement incremental push: compute local file hash, compare with S3 ETag, skip unchanged files
+- [x] 3.5 Show progress with ora spinner: "Pushing to DynamoDB... (42/42)", "Uploading to S3... (15/128)"
+- [x] 3.6 Write unit tests for sync-push logic with mocked AWS responses
+- [-] 3.7 Git commit and push: `git add -A` then `git commit -m "feat(07.3): sync-push CLI"` then `git push`
 
 ## Task 4: Implement post-deploy auto-import
 - [~] 4.1 Create `packages/cli/src/commands/post-deploy.ts` — detect if local `data/` directory has content, if so run sync-push automatically
