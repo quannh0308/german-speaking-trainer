@@ -34,7 +34,7 @@ function getMotivationalMessage(percentage: number): string {
   if (percentage > 70) return 'Good effort!';
   if (percentage >= 50) return 'Keep practicing!';
   if (percentage >= 30) return 'Try again!';
-  return 'Don't give up!';
+  return "Don't give up!";
 }
 
 /** Radius and dimensions for the circular progress ring */

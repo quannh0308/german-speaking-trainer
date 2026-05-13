@@ -69,4 +69,4 @@
 - [x] 8.3 Add "Next Segment" button — advances to next segment playback
 - [x] 8.4 Add session progress indicator: "Segment 3 of 12" with progress bar
 - [x] 8.5 Handle session completion: show total session score, trigger exercise generation prompt
-- [-] 8.6 Git commit and push: `git add -A` then `git commit -m "feat(05.8): replay and re-record controls"` then `git push`
+- [x] 8.6 Git commit and push: `git add -A` then `git commit -m "feat(05.8): replay and re-record controls"` then `git push`
