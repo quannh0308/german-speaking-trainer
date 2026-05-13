@@ -61,12 +61,12 @@
 - [x] 7.1 Create `packages/frontend/src/components/player/SegmentScore.tsx` — display overall segment score (percentage) with color coding (green >80%, yellow 50-80%, red <50%)
 - [x] 7.2 Create `packages/frontend/src/components/player/WordFeedback.tsx` — render each word with color: green (correct), yellow (partial), red (incorrect)
 - [x] 7.3 Show score breakdown in overlay after analysis completes, with option to dismiss and continue
-- [-] 7.4 Git commit and push: `git add -A` then `git commit -m "feat(05.7): score display in overlay"` then `git push`
+- [x] 7.4 Git commit and push: `git add -A` then `git commit -m "feat(05.7): score display in overlay"` then `git push`
 
 ## Task 8: Implement replay and re-record controls
-- [~] 8.1 Add "Replay Segment" button — replays the current segment audio/video without re-recording
-- [~] 8.2 Add "Re-record" button — allows recording the same segment again, replaces previous score
-- [~] 8.3 Add "Next Segment" button — advances to next segment playback
-- [~] 8.4 Add session progress indicator: "Segment 3 of 12" with progress bar
-- [~] 8.5 Handle session completion: show total session score, trigger exercise generation prompt
-- [~] 8.6 Git commit and push: `git add -A` then `git commit -m "feat(05.8): replay and re-record controls"` then `git push`
+- [x] 8.1 Add "Replay Segment" button — replays the current segment audio/video without re-recording
+- [x] 8.2 Add "Re-record" button — allows recording the same segment again, replaces previous score
+- [x] 8.3 Add "Next Segment" button — advances to next segment playback
+- [x] 8.4 Add session progress indicator: "Segment 3 of 12" with progress bar
+- [x] 8.5 Handle session completion: show total session score, trigger exercise generation prompt
+- [-] 8.6 Git commit and push: `git add -A` then `git commit -m "feat(05.8): replay and re-record controls"` then `git push`
