@@ -45,13 +45,13 @@
 - [x] 4.3 Create `packages/backend/src/services/scoring-engine.ts` — calculate word-level scores, text-length normalization, segment score, handle CORRECT/PARTIAL/INCORRECT ratings
 - [x] 4.4 Create `packages/backend/src/services/score-aggregator.ts` — aggregate per-item accumulated score, cumulative total, weekly rollup, write to DynamoDB
 - [x] 4.5 Write unit tests for scoring engine with various input scenarios (perfect match, partial, missing words)
-- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(03.4): speech analysis pipeline"` then `git push`
+- [x] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(03.4): speech analysis pipeline"` then `git push`
 
 ## Task 5: Implement Score API handlers
-- [~] 5.1 Create `packages/backend/src/handlers/scores-summary.ts` — GET /scores/summary: fetch cumulative, weekly, and per-item score summaries from DynamoDB
-- [~] 5.2 Create `packages/backend/src/handlers/scores-content.ts` — GET /scores/content/{contentId}: fetch detailed score history for a content item
-- [~] 5.3 Write unit tests for score handlers
-- [~] 5.4 Git commit and push: `git add -A` then `git commit -m "feat(03.5): Score API handlers"` then `git push`
+- [x] 5.1 Create `packages/backend/src/handlers/scores-summary.ts` — GET /scores/summary: fetch cumulative, weekly, and per-item score summaries from DynamoDB
+- [x] 5.2 Create `packages/backend/src/handlers/scores-content.ts` — GET /scores/content/{contentId}: fetch detailed score history for a content item
+- [x] 5.3 Write unit tests for score handlers
+- [-] 5.4 Git commit and push: `git add -A` then `git commit -m "feat(03.5): Score API handlers"` then `git push`
 
 ## Task 6: Implement Translation and TTS API handlers
 - [~] 6.1 Create `packages/backend/src/handlers/translate.ts` — POST /translate: invoke Bedrock for German-to-English translation, cache result in DynamoDB Translations table
