@@ -37,16 +37,16 @@
 - [x] 3.3 Create `packages/frontend/src/components/LoginPage.tsx` — simple login form (email + password)
 - [x] 3.4 Create `packages/frontend/src/components/ProtectedRoute.tsx` — route guard that redirects to login if not authenticated
 - [x] 3.5 Wrap all app routes with ProtectedRoute
-- [-] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(04.3): Cognito authentication flow"` then `git push`
+- [x] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(04.3): Cognito authentication flow"` then `git push`
 
 ## Task 4: Create API client service layer
-- [~] 4.1 Create `packages/frontend/src/services/api.ts` — base API client with auth token injection, error handling, base URL configuration
-- [~] 4.2 Create `packages/frontend/src/services/content-api.ts` — typed methods: listContent(filters), getContent(id)
-- [~] 4.3 Create `packages/frontend/src/services/session-api.ts` — typed methods: createSession(contentId), uploadRecording(sessionId, blob), analyzeRecording(sessionId)
-- [~] 4.4 Create `packages/frontend/src/services/scores-api.ts` — typed methods: getScoresSummary(), getContentScores(contentId)
-- [~] 4.5 Create `packages/frontend/src/services/translate-api.ts` — typed methods: translate(text), getTTS(text)
-- [~] 4.6 Create `packages/frontend/src/services/exercises-api.ts` — typed methods: generateExercises(sessionId), submitExercises(id, answers), getExercises(id)
-- [~] 4.7 Git commit and push: `git add -A` then `git commit -m "feat(04.4): API client service layer"` then `git push`
+- [x] 4.1 Create `packages/frontend/src/services/api.ts` — base API client with auth token injection, error handling, base URL configuration
+- [x] 4.2 Create `packages/frontend/src/services/content-api.ts` — typed methods: listContent(filters), getContent(id)
+- [x] 4.3 Create `packages/frontend/src/services/session-api.ts` — typed methods: createSession(contentId), uploadRecording(sessionId, blob), analyzeRecording(sessionId)
+- [x] 4.4 Create `packages/frontend/src/services/scores-api.ts` — typed methods: getScoresSummary(), getContentScores(contentId)
+- [x] 4.5 Create `packages/frontend/src/services/translate-api.ts` — typed methods: translate(text), getTTS(text)
+- [x] 4.6 Create `packages/frontend/src/services/exercises-api.ts` — typed methods: generateExercises(sessionId), submitExercises(id, answers), getExercises(id)
+- [-] 4.7 Git commit and push: `git add -A` then `git commit -m "feat(04.4): API client service layer"` then `git push`
 
 ## Task 5: Implement Content Browser page
 - [~] 5.1 Create `packages/frontend/src/components/TopicTabs.tsx` — tab bar for topic categories (Political/Economic, Science, Daily Life, All)
