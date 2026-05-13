@@ -67,10 +67,10 @@
 - [x] 7.3 Create `packages/backend/src/handlers/exercises-get.ts` — GET /exercises/{id}: fetch exercise set
 - [x] 7.4 Create `packages/backend/src/models/exercise.ts` — Zod schemas for exercise types and answers
 - [x] 7.5 Write unit tests for exercise handlers
-- [-] 7.6 Git commit and push: `git add -A` then `git commit -m "feat(03.7): Exercise API handlers"` then `git push`
+- [x] 7.6 Git commit and push: `git add -A` then `git commit -m "feat(03.7): Exercise API handlers"` then `git push`
 
 ## Task 8: Implement dual-write sync handler
-- [~] 8.1 Create `packages/backend/src/services/dual-write.ts` — after each DynamoDB/S3 write, send SQS message to sync queue with operation details
-- [~] 8.2 Create `packages/backend/src/handlers/sync-worker.ts` — SQS-triggered Lambda that mirrors writes to the sync S3 bucket in local-store-compatible format
-- [~] 8.3 Write unit tests for dual-write service
-- [~] 8.4 Git commit and push: `git add -A` then `git commit -m "feat(03.8): dual-write sync handler"` then `git push`
+- [x] 8.1 Create `packages/backend/src/services/dual-write.ts` — after each DynamoDB/S3 write, send SQS message to sync queue with operation details
+- [x] 8.2 Create `packages/backend/src/handlers/sync-worker.ts` — SQS-triggered Lambda that mirrors writes to the sync S3 bucket in local-store-compatible format
+- [x] 8.3 Write unit tests for dual-write service
+- [-] 8.4 Git commit and push: `git add -A` then `git commit -m "feat(03.8): dual-write sync handler"` then `git push`
