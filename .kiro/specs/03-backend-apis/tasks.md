@@ -59,15 +59,15 @@
 - [x] 6.3 Create `packages/backend/src/services/translation-cache.ts` — check DynamoDB cache before calling Bedrock, store new translations
 - [x] 6.4 Create `packages/backend/src/services/tts-cache.ts` — check S3 cache (by text hash) before calling Polly, store new audio
 - [x] 6.5 Write unit tests for translation and TTS handlers
-- [-] 6.6 Git commit and push: `git add -A` then `git commit -m "feat(03.6): Translation and TTS API handlers"` then `git push`
+- [x] 6.6 Git commit and push: `git add -A` then `git commit -m "feat(03.6): Translation and TTS API handlers"` then `git push`
 
 ## Task 7: Implement Exercise API handlers
-- [~] 7.1 Create `packages/backend/src/handlers/exercises-generate.ts` — POST /exercises/generate: invoke Bedrock to generate vocabulary, fill-blank, and listening exercises from session vocabulary
-- [~] 7.2 Create `packages/backend/src/handlers/exercises-submit.ts` — POST /exercises/{id}/submit: validate answers, calculate correct/incorrect, store results
-- [~] 7.3 Create `packages/backend/src/handlers/exercises-get.ts` — GET /exercises/{id}: fetch exercise set
-- [~] 7.4 Create `packages/backend/src/models/exercise.ts` — Zod schemas for exercise types and answers
-- [~] 7.5 Write unit tests for exercise handlers
-- [~] 7.6 Git commit and push: `git add -A` then `git commit -m "feat(03.7): Exercise API handlers"` then `git push`
+- [x] 7.1 Create `packages/backend/src/handlers/exercises-generate.ts` — POST /exercises/generate: invoke Bedrock to generate vocabulary, fill-blank, and listening exercises from session vocabulary
+- [x] 7.2 Create `packages/backend/src/handlers/exercises-submit.ts` — POST /exercises/{id}/submit: validate answers, calculate correct/incorrect, store results
+- [x] 7.3 Create `packages/backend/src/handlers/exercises-get.ts` — GET /exercises/{id}: fetch exercise set
+- [x] 7.4 Create `packages/backend/src/models/exercise.ts` — Zod schemas for exercise types and answers
+- [x] 7.5 Write unit tests for exercise handlers
+- [-] 7.6 Git commit and push: `git add -A` then `git commit -m "feat(03.7): Exercise API handlers"` then `git push`
 
 ## Task 8: Implement dual-write sync handler
 - [~] 8.1 Create `packages/backend/src/services/dual-write.ts` — after each DynamoDB/S3 write, send SQS message to sync queue with operation details
