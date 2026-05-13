@@ -43,19 +43,19 @@
 - [x] 4.3 Set licensing metadata: `license: "owned"`, `monetizable: true`, `sourceAttribution: "AI-generated"`
 - [x] 4.4 Trigger dual-write sync event after storing
 - [x] 4.5 Write integration test for full generation pipeline with mocked AI services
-- [-] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(08.4): content generation orchestrator"` then `git push`
+- [x] 4.6 Git commit and push: `git add -A` then `git commit -m "feat(08.4): content generation orchestrator"` then `git push`
 
 ## Task 5: Implement CLI content import tool
-- [~] 5.1 Create `packages/cli/src/commands/import-content.ts` — Commander CLI accepting: `--url <media-url>` or `--file <local-path>`, `--transcript <path>` (optional), `--license <type>`, `--topic <topic>`, `--difficulty <level>`
-- [~] 5.2 Implement media download: if URL provided, download using node-fetch or spawn yt-dlp for YouTube URLs; preserve full video (mp4) for overlay playback
-- [~] 5.3 Implement audio extraction: use ffmpeg (spawned process) to extract audio track from video as mp3 for speech analysis
-- [~] 5.4 Implement auto-transcription: if no transcript provided, upload audio to S3 → call Transcribe → poll for results → parse word-level timestamps
-- [~] 5.5 Implement translation generation: send each segment to Bedrock for English translation
-- [~] 5.6 Implement thumbnail extraction: extract frame from video at 10% duration using ffmpeg, or generate via Bedrock if audio-only
-- [~] 5.7 Prompt user for license classification if not provided via flag (interactive CLI prompt)
-- [~] 5.8 Store all assets in both Local_Store (data/ directory) and Remote_Store (DynamoDB + S3) with full licensing metadata
-- [~] 5.9 Write unit tests for import pipeline logic
-- [~] 5.10 Git commit and push: `git add -A` then `git commit -m "feat(08.5): CLI content import tool"` then `git push`
+- [x] 5.1 Create `packages/cli/src/commands/import-content.ts` — Commander CLI accepting: `--url <media-url>` or `--file <local-path>`, `--transcript <path>` (optional), `--license <type>`, `--topic <topic>`, `--difficulty <level>`
+- [x] 5.2 Implement media download: if URL provided, download using node-fetch or spawn yt-dlp for YouTube URLs; preserve full video (mp4) for overlay playback
+- [x] 5.3 Implement audio extraction: use ffmpeg (spawned process) to extract audio track from video as mp3 for speech analysis
+- [x] 5.4 Implement auto-transcription: if no transcript provided, upload audio to S3 → call Transcribe → poll for results → parse word-level timestamps
+- [x] 5.5 Implement translation generation: send each segment to Bedrock for English translation
+- [x] 5.6 Implement thumbnail extraction: extract frame from video at 10% duration using ffmpeg, or generate via Bedrock if audio-only
+- [x] 5.7 Prompt user for license classification if not provided via flag (interactive CLI prompt)
+- [x] 5.8 Store all assets in both Local_Store (data/ directory) and Remote_Store (DynamoDB + S3) with full licensing metadata
+- [x] 5.9 Write unit tests for import pipeline logic
+- [-] 5.10 Git commit and push: `git add -A` then `git commit -m "feat(08.5): CLI content import tool"` then `git push`
 
 ## Task 6: Implement source-specific import helpers
 - [~] 6.1 Create `packages/cli/src/importers/dw-importer.ts` — Deutsche Welle helper: parse DW RSS feed or page URL, extract audio/video download link, auto-set `license: "cc-educational"`
