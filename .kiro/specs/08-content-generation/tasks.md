@@ -55,14 +55,14 @@
 - [x] 5.7 Prompt user for license classification if not provided via flag (interactive CLI prompt)
 - [x] 5.8 Store all assets in both Local_Store (data/ directory) and Remote_Store (DynamoDB + S3) with full licensing metadata
 - [x] 5.9 Write unit tests for import pipeline logic
-- [-] 5.10 Git commit and push: `git add -A` then `git commit -m "feat(08.5): CLI content import tool"` then `git push`
+- [x] 5.10 Git commit and push: `git add -A` then `git commit -m "feat(08.5): CLI content import tool"` then `git push`
 
 ## Task 6: Implement source-specific import helpers
-- [~] 6.1 Create `packages/cli/src/importers/dw-importer.ts` — Deutsche Welle helper: parse DW RSS feed or page URL, extract audio/video download link, auto-set `license: "cc-educational"`
-- [~] 6.2 Create `packages/cli/src/importers/bundestag-importer.ts` — Bundestag helper: download from Bundestag media library, auto-set `license: "public-domain"`
-- [~] 6.3 Create `packages/cli/src/importers/youtube-importer.ts` — YouTube helper: use yt-dlp to download video, auto-set `license: "personal-use-only"`, add warning about non-commercial use
-- [~] 6.4 Wire importers into main import-content command based on URL pattern detection
-- [~] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(08.6): source-specific import helpers"` then `git push`
+- [x] 6.1 Create `packages/cli/src/importers/dw-importer.ts` — Deutsche Welle helper: parse DW RSS feed or page URL, extract audio/video download link, auto-set `license: "cc-educational"`
+- [x] 6.2 Create `packages/cli/src/importers/bundestag-importer.ts` — Bundestag helper: download from Bundestag media library, auto-set `license: "public-domain"`
+- [x] 6.3 Create `packages/cli/src/importers/youtube-importer.ts` — YouTube helper: use yt-dlp to download video, auto-set `license: "personal-use-only"`, add warning about non-commercial use
+- [x] 6.4 Wire importers into main import-content command based on URL pattern detection
+- [-] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(08.6): source-specific import helpers"` then `git push`
 
 ## Task 7: Verify content generation builds
 - [~] 7.1 Run `npx tsc --noEmit` across backend and CLI packages

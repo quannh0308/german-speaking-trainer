@@ -9,6 +9,7 @@ import { generateImportTranslations, type TranslatedImportSegment } from "../uti
 import { extractThumbnail } from "../utils/thumbnail.js";
 import { promptLicense } from "../utils/prompt.js";
 import { storeImportedContent } from "../utils/import-store.js";
+import { detectImporter, type DetectedImporter } from "../importers/index.js";
 
 // --- Types ---
 
@@ -24,6 +25,7 @@ export interface ImportContentOptions {
   topic: TopicCategory;
   difficulty: DifficultyLevel;
   title?: string;
+  sourceAttribution?: string;
 }
 
 export interface ImportResult {
@@ -132,9 +134,8 @@ export async function importContent(options: ImportContentOptions): Promise<Impo
 
   // Step 6: Store assets in Local_Store and Remote_Store
   const title = options.title ?? `Imported content from ${source}`;
-  const sourceAttribution = options.url
-    ? new URL(options.url).hostname
-    : "local-file";
+  const sourceAttribution = options.sourceAttribution
+    ?? (options.url ? new URL(options.url).hostname : "local-file");
 
   await storeImportedContent({
     contentId,
@@ -201,7 +202,36 @@ program
       process.exit(1);
     }
 
-    // Prompt for license interactively if not provided via flag
+    // Detect source-specific importer based on URL pattern
+    let detected: DetectedImporter | null = null;
+    if (options.url) {
+      try {
+        detected = await detectImporter(options.url);
+      } catch {
+        // Detection failed — fall through to normal flow
+      }
+    }
+
+    if (detected) {
+      // Auto-set license and sourceAttribution from importer
+      options.license = detected.license;
+      options.sourceAttribution = detected.sourceAttribution;
+      if (detected.title && !options.title) {
+        options.title = detected.title;
+      }
+
+      // Print warning if present (e.g., YouTube non-commercial notice)
+      if (detected.warning) {
+        console.log(chalk.yellow(`\n${detected.warning}\n`));
+      }
+
+      console.log(
+        chalk.dim(`  Detected source: ${detected.source} — license auto-set to "${detected.license}"`)
+      );
+      needsLicensePrompt = false;
+    }
+
+    // Prompt for license interactively if not provided via flag and not auto-detected
     if (needsLicensePrompt) {
       options.license = await promptLicense();
     }
