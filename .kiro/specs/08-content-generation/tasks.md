@@ -20,15 +20,15 @@
 - [x] 1.2 Define generation prompts: include topic constraints, difficulty level (vocabulary complexity, sentence length), output format (German text + segment boundaries)
 - [x] 1.3 Create `packages/backend/src/services/translation-generator.ts` — invoke Bedrock to generate English translations for each segment
 - [x] 1.4 Write unit tests with mocked Bedrock responses
-- [-] 1.5 Git commit and push: `git add -A` then `git commit -m "feat(08.1): AI text generation service"` then `git push`
+- [x] 1.5 Git commit and push: `git add -A` then `git commit -m "feat(08.1): AI text generation service"` then `git push`
 
 ## Task 2: Implement Polly audio generation
-- [~] 2.1 Create `packages/backend/src/services/audio-generator.ts` — invoke Polly with German neural voice (Vicki), request speech marks for word-level timestamps
-- [~] 2.2 Parse Polly speech marks response to extract word start/end times
-- [~] 2.3 Generate per-segment audio clips (or single audio with segment boundaries from timestamps)
-- [~] 2.4 Store generated audio in S3 media bucket with content ID as key prefix
-- [~] 2.5 Write unit tests with mocked Polly responses
-- [~] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(08.2): Polly audio generation"` then `git push`
+- [x] 2.1 Create `packages/backend/src/services/audio-generator.ts` — invoke Polly with German neural voice (Vicki), request speech marks for word-level timestamps
+- [x] 2.2 Parse Polly speech marks response to extract word start/end times
+- [x] 2.3 Generate per-segment audio clips (or single audio with segment boundaries from timestamps)
+- [x] 2.4 Store generated audio in S3 media bucket with content ID as key prefix
+- [x] 2.5 Write unit tests with mocked Polly responses
+- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(08.2): Polly audio generation"` then `git push`
 
 ## Task 3: Implement Bedrock image generation
 - [~] 3.1 Create `packages/backend/src/services/image-generator.ts` — invoke Bedrock (Titan Image Generator or Stability AI) to generate contextual cover images
