@@ -28,14 +28,14 @@
 - [x] 2.3 Generate per-segment audio clips (or single audio with segment boundaries from timestamps)
 - [x] 2.4 Store generated audio in S3 media bucket with content ID as key prefix
 - [x] 2.5 Write unit tests with mocked Polly responses
-- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(08.2): Polly audio generation"` then `git push`
+- [x] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(08.2): Polly audio generation"` then `git push`
 
 ## Task 3: Implement Bedrock image generation
-- [~] 3.1 Create `packages/backend/src/services/image-generator.ts` — invoke Bedrock (Titan Image Generator or Stability AI) to generate contextual cover images
-- [~] 3.2 Define image prompts derived from content topic and title (e.g., "German parliament building, political speech, photorealistic")
-- [~] 3.3 Store generated images in S3 media bucket as `{contentId}.jpg`
-- [~] 3.4 Write unit tests with mocked Bedrock image responses
-- [~] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(08.3): Bedrock image generation"` then `git push`
+- [x] 3.1 Create `packages/backend/src/services/image-generator.ts` — invoke Bedrock (Titan Image Generator or Stability AI) to generate contextual cover images
+- [x] 3.2 Define image prompts derived from content topic and title (e.g., "German parliament building, political speech, photorealistic")
+- [x] 3.3 Store generated images in S3 media bucket as `{contentId}.jpg`
+- [x] 3.4 Write unit tests with mocked Bedrock image responses
+- [-] 3.5 Git commit and push: `git add -A` then `git commit -m "feat(08.3): Bedrock image generation"` then `git push`
 
 ## Task 4: Implement content generation orchestrator
 - [~] 4.1 Create `packages/backend/src/handlers/content-generate.ts` — POST /content/generate handler: orchestrate text → translation → audio → image → store
