@@ -55,14 +55,14 @@
 - [x] 5.4 Create `packages/frontend/src/components/LicenseBadge.tsx` — badge showing "Monetizable" (green) or "Personal Use" (yellow) based on content license field
 - [x] 5.5 Implement `ContentBrowser.tsx` page: fetch content list, render TopicTabs + grid of ContentCards, handle topic/difficulty filtering
 - [x] 5.6 Add loading states and empty states
-- [-] 5.7 Git commit and push: `git add -A` then `git commit -m "feat(04.5): Content Browser page"` then `git push`
+- [x] 5.7 Git commit and push: `git add -A` then `git commit -m "feat(04.5): Content Browser page"` then `git push`
 
 ## Task 6: Implement licensing disclaimer banner
-- [~] 6.1 Create `packages/frontend/src/components/DisclaimerBanner.tsx` — persistent dismissible banner with text: "This application contains imported third-party content used for personal educational purposes only. Such content is NOT licensed for commercial redistribution. AI-generated content is fully owned and monetizable."
-- [~] 6.2 Store dismissal state in localStorage so it doesn't reappear after dismissal
-- [~] 6.3 Show banner on first launch (no localStorage key found)
-- [~] 6.4 Add disclaimer section to Settings page with full licensing explanation and ability to re-show banner
-- [~] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(04.6): licensing disclaimer banner"` then `git push`
+- [x] 6.1 Create `packages/frontend/src/components/DisclaimerBanner.tsx` — persistent dismissible banner with text: "This application contains imported third-party content used for personal educational purposes only. Such content is NOT licensed for commercial redistribution. AI-generated content is fully owned and monetizable."
+- [x] 6.2 Store dismissal state in localStorage so it doesn't reappear after dismissal
+- [x] 6.3 Show banner on first launch (no localStorage key found)
+- [x] 6.4 Add disclaimer section to Settings page with full licensing explanation and ability to re-show banner
+- [-] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(04.6): licensing disclaimer banner"` then `git push`
 
 ## Task 7: Verify frontend builds and renders
 - [~] 7.1 Run `cd packages/frontend && npm run build` to verify production build succeeds
