@@ -68,4 +68,4 @@
 - [x] 7.1 Run `cd packages/frontend && npm run build` to verify production build succeeds
 - [x] 7.2 Run `npx tsc --noEmit` to verify TypeScript compilation
 - [x] 7.3 Verify dev server starts and renders the app shell with routing
-- [-] 7.4 Git commit and push: `git add -A` then `git commit -m "feat(04.7): verify frontend build"` then `git push`
+- [x] 7.4 Git commit and push: `git add -A` then `git commit -m "feat(04.7): verify frontend build"` then `git push`
