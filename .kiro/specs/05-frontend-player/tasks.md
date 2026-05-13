@@ -20,14 +20,14 @@
 - [x] 1.2 Implement segment-by-segment playback control: play current segment, auto-pause at segment end, next/previous segment navigation
 - [x] 1.3 Create `packages/frontend/src/hooks/useMediaPlayer.ts` — custom hook managing playback state, current segment index, time tracking
 - [x] 1.4 Handle media source loading: fetch presigned URL from API, set as video/audio src
-- [-] 1.5 Git commit and push: `git add -A` then `git commit -m "feat(05.1): video/audio player component"` then `git push`
+- [x] 1.5 Git commit and push: `git add -A` then `git commit -m "feat(05.1): video/audio player component"` then `git push`
 
 ## Task 2: Implement video overlay layer
-- [~] 2.1 Create `packages/frontend/src/components/player/VideoOverlay.tsx` — translucent overlay positioned absolutely over the video element
-- [~] 2.2 Render current segment German text as subtitle-style text at bottom of overlay, with each word wrapped in a clickable span
-- [~] 2.3 Implement word click handler within overlay: highlight clicked word, trigger translation/TTS (delegates to translation components)
-- [~] 2.4 Style overlay: semi-transparent dark background behind text for readability, smooth transitions between segments
-- [~] 2.5 Git commit and push: `git add -A` then `git commit -m "feat(05.2): video overlay layer"` then `git push`
+- [x] 2.1 Create `packages/frontend/src/components/player/VideoOverlay.tsx` — translucent overlay positioned absolutely over the video element
+- [x] 2.2 Render current segment German text as subtitle-style text at bottom of overlay, with each word wrapped in a clickable span
+- [x] 2.3 Implement word click handler within overlay: highlight clicked word, trigger translation/TTS (delegates to translation components)
+- [x] 2.4 Style overlay: semi-transparent dark background behind text for readability, smooth transitions between segments
+- [-] 2.5 Git commit and push: `git add -A` then `git commit -m "feat(05.2): video overlay layer"` then `git push`
 
 ## Task 3: Implement audio-only fallback with cover image
 - [~] 3.1 Create `packages/frontend/src/components/player/CoverImagePlayer.tsx` — displays cover image (AI-generated or extracted thumbnail) at video dimensions
