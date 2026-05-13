@@ -55,13 +55,13 @@
 - [x] 6.2 Show upload progress indicator in overlay during upload
 - [x] 6.3 Show "Analyzing..." spinner while waiting for Transcribe + Bedrock scoring
 - [x] 6.4 Handle errors gracefully: network failure, upload timeout, analysis failure — show retry button
-- [-] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(05.6): recording upload and analysis flow"` then `git push`
+- [x] 6.5 Git commit and push: `git add -A` then `git commit -m "feat(05.6): recording upload and analysis flow"` then `git push`
 
 ## Task 7: Implement score display in overlay
-- [~] 7.1 Create `packages/frontend/src/components/player/SegmentScore.tsx` — display overall segment score (percentage) with color coding (green >80%, yellow 50-80%, red <50%)
-- [~] 7.2 Create `packages/frontend/src/components/player/WordFeedback.tsx` — render each word with color: green (correct), yellow (partial), red (incorrect)
-- [~] 7.3 Show score breakdown in overlay after analysis completes, with option to dismiss and continue
-- [~] 7.4 Git commit and push: `git add -A` then `git commit -m "feat(05.7): score display in overlay"` then `git push`
+- [x] 7.1 Create `packages/frontend/src/components/player/SegmentScore.tsx` — display overall segment score (percentage) with color coding (green >80%, yellow 50-80%, red <50%)
+- [x] 7.2 Create `packages/frontend/src/components/player/WordFeedback.tsx` — render each word with color: green (correct), yellow (partial), red (incorrect)
+- [x] 7.3 Show score breakdown in overlay after analysis completes, with option to dismiss and continue
+- [-] 7.4 Git commit and push: `git add -A` then `git commit -m "feat(05.7): score display in overlay"` then `git push`
 
 ## Task 8: Implement replay and re-record controls
 - [~] 8.1 Add "Replay Segment" button — replays the current segment audio/video without re-recording
