@@ -28,15 +28,15 @@
 - [x] 2.3 Create `packages/frontend/src/hooks/useTTS.ts` — custom hook: call TTS API, receive presigned audio URL, play via Audio element
 - [x] 2.4 Auto-play TTS audio when a word or phrase is selected
 - [x] 2.5 Add manual "Play" button in popover for re-playing TTS
-- [-] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(06.2): phrase selection and TTS playback"` then `git push`
+- [x] 2.6 Git commit and push: `git add -A` then `git commit -m "feat(06.2): phrase selection and TTS playback"` then `git push`
 
 ## Task 3: Implement scoring dashboard page
-- [~] 3.1 Create `packages/frontend/src/pages/ScoresDashboard.tsx` — full implementation replacing placeholder
-- [~] 3.2 Create `packages/frontend/src/components/scores/CumulativeScore.tsx` — large display of total accumulated score vs total max score
-- [~] 3.3 Create `packages/frontend/src/components/scores/WeeklyChart.tsx` — bar chart showing daily/weekly scores (use simple SVG or a lightweight chart library)
-- [~] 3.4 Create `packages/frontend/src/components/scores/ContentScoreList.tsx` — list of all practiced content items with per-item score, max score, and completion percentage
-- [~] 3.5 Add "This Week" summary card: sessions completed, total score this week, streak count
-- [~] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(06.3): scoring dashboard page"` then `git push`
+- [x] 3.1 Create `packages/frontend/src/pages/ScoresDashboard.tsx` — full implementation replacing placeholder
+- [x] 3.2 Create `packages/frontend/src/components/scores/CumulativeScore.tsx` — large display of total accumulated score vs total max score
+- [x] 3.3 Create `packages/frontend/src/components/scores/WeeklyChart.tsx` — bar chart showing daily/weekly scores (use simple SVG or a lightweight chart library)
+- [x] 3.4 Create `packages/frontend/src/components/scores/ContentScoreList.tsx` — list of all practiced content items with per-item score, max score, and completion percentage
+- [x] 3.5 Add "This Week" summary card: sessions completed, total score this week, streak count
+- [-] 3.6 Git commit and push: `git add -A` then `git commit -m "feat(06.3): scoring dashboard page"` then `git push`
 
 ## Task 4: Implement post-session exercise prompt
 - [~] 4.1 Create `packages/frontend/src/components/exercises/ExercisePrompt.tsx` — modal shown after session completion with "Start Exercises" and "Skip" buttons

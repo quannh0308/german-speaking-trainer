@@ -47,6 +47,16 @@ export interface ContentScores {
   sessions: ContentSession[];
 }
 
+export interface WeeklyScoreEntry {
+  yearWeek: string;
+  weeklyScore: number;
+  sessionsCompleted: number;
+}
+
+export interface WeeklyScoresResponse {
+  weeks: WeeklyScoreEntry[];
+}
+
 // --- API Methods ---
 
 /**
@@ -61,4 +71,11 @@ export async function getScoresSummary(): Promise<ScoresSummary> {
  */
 export async function getContentScores(contentId: string): Promise<ContentScores> {
   return api.get<ContentScores>(`/scores/content/${encodeURIComponent(contentId)}`);
+}
+
+/**
+ * Get weekly score history for chart display.
+ */
+export async function getWeeklyScores(): Promise<WeeklyScoresResponse> {
+  return api.get<WeeklyScoresResponse>('/scores/weekly');
 }
