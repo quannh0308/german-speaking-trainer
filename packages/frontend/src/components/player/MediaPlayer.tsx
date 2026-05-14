@@ -1,5 +1,5 @@
 import { useRef, useCallback, useEffect, useImperativeHandle, forwardRef, useState, type RefObject } from 'react';
-import type { ContentSegment } from '../../services/content-api';
+import type { ContentSegment } from '../../services/api-provider';
 
 export interface MediaPlayerProps {
   /** URL to the media source (presigned S3 URL) */

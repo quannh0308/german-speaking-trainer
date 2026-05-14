@@ -1,4 +1,4 @@
-import type { Exercise, ExerciseResult } from '../../services/exercises-api';
+import type { Exercise, ExerciseResult } from '../../services/api-provider';
 
 export interface ExerciseResultsProps {
   results: ExerciseResult[];

@@ -1,4 +1,4 @@
-import type { ContentSegment, ContentWord } from '../../services/content-api';
+import type { ContentSegment, ContentWord } from '../../services/api-provider';
 import { getWordSelectionClassOverlay, type SelectionRange } from '../../utils/word-selection-styles';
 
 export interface SubtitleTextProps {

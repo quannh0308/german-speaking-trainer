@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { ContentSegment } from '../../services/content-api';
+import type { ContentSegment } from '../../services/api-provider';
 import Waveform from './Waveform';
 
 /** Recording lifecycle states */

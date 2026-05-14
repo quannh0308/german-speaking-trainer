@@ -1,7 +1,7 @@
 import { useState, useCallback, useRef } from 'react';
-import type { ContentWord } from '../services/content-api';
-import { translate, getTTS } from '../services/translate-api';
-import type { TranslationResult } from '../services/translate-api';
+import type { ContentWord } from '../services/api-provider';
+import { translate, getTTS } from '../services/api-provider';
+import type { TranslationResult } from '../services/api-provider';
 
 export interface WordInteractionState {
   /** Index of the currently active/highlighted word */

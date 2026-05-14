@@ -1,4 +1,4 @@
-import type { CumulativeScore as CumulativeScoreData } from '../../services/scores-api';
+import type { CumulativeScore as CumulativeScoreData } from '../../services/api-provider';
 
 interface CumulativeScoreProps {
   data: CumulativeScoreData;

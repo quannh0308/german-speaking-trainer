@@ -1,4 +1,4 @@
-import type { ContentItem } from '../services/content-api';
+import type { ContentItem } from '../services/api-provider';
 
 interface ContentCardProps {
   item: ContentItem;

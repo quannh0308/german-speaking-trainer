@@ -1,4 +1,4 @@
-import type { RecentScore } from '../../services/scores-api';
+import type { RecentScore } from '../../services/api-provider';
 
 interface ContentScoreListProps {
   scores: RecentScore[];

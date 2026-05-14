@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import type { ContentSegment, ContentWord } from '../../services/content-api';
+import type { ContentSegment, ContentWord } from '../../services/api-provider';
 import { getWordSelectionClass, type SelectionRange } from '../../utils/word-selection-styles';
 
 /**

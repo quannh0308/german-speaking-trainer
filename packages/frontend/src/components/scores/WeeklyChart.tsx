@@ -1,4 +1,4 @@
-import type { WeeklyScoreEntry } from '../../services/scores-api';
+import type { WeeklyScoreEntry } from '../../services/api-provider';
 
 interface WeeklyChartProps {
   data: WeeklyScoreEntry[];

@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { getContent, type ContentDetail } from '../services/content-api';
+import { getContent, type ContentDetail } from '../services/api-provider';
 
 /** Default presigned URL lifetime assumption: 55 minutes (refresh before 1-hour expiry) */
 const DEFAULT_URL_LIFETIME_MS = 55 * 60 * 1000;

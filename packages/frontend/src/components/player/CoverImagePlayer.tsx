@@ -1,6 +1,6 @@
 import { useRef, useCallback, useEffect, useImperativeHandle, forwardRef, useState } from 'react';
 import type { ReactNode, RefObject } from 'react';
-import type { ContentSegment } from '../../services/content-api';
+import type { ContentSegment } from '../../services/api-provider';
 import type { MediaPlayerHandle } from './MediaPlayer';
 import VideoOverlay from './VideoOverlay';
 

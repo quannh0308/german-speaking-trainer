@@ -1,5 +1,5 @@
 import { useTTS } from '../../hooks/useTTS';
-import type { Exercise } from '../../services/exercises-api';
+import type { Exercise } from '../../services/api-provider';
 
 export interface ListeningExerciseProps {
   exercise: Exercise;

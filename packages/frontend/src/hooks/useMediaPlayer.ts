@@ -1,6 +1,6 @@
 import { useRef, useState, useCallback, useMemo } from 'react';
 import type { MediaPlayerHandle } from '../components/player/MediaPlayer';
-import type { ContentSegment } from '../services/content-api';
+import type { ContentSegment } from '../services/api-provider';
 
 export interface UseMediaPlayerOptions {
   /** Array of content segments for the current media */

@@ -1,4 +1,4 @@
-import type { TranslationResult } from '../../services/translate-api';
+import type { TranslationResult } from '../../services/api-provider';
 import type { PopoverPosition } from '../../hooks/usePopoverPosition';
 
 export interface TranslationPopoverProps {

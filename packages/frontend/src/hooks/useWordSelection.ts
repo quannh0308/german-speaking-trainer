@@ -1,5 +1,5 @@
 import { useState, useCallback, useRef } from 'react';
-import type { ContentWord } from '../services/content-api';
+import type { ContentWord } from '../services/api-provider';
 
 export interface WordSelection {
   /** The selected words (single word or phrase) */
