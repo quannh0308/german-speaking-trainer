@@ -79,6 +79,15 @@ npm run sync:pull
 npm run sync:push
 ```
 
+## Credential Safety — NEVER COMMIT
+
+- **NEVER** commit AWS account IDs, credentials, tokens, or session keys
+- **NEVER** commit `.env` files with real values
+- **NEVER** hardcode account IDs in source code or CDK stacks (use `Aws.ACCOUNT_ID` token)
+- AWS access uses `ada credentials update --provider=conduit --role=IibsAdminAccess-DO-NOT-DELETE --once`
+- Credentials are ephemeral (session-based) — never persisted in repo
+- If you need to reference the account in scripts, use environment variables or `aws sts get-caller-identity`
+
 ## CDK Deployment
 
 ```bash

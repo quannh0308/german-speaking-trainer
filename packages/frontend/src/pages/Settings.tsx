@@ -129,10 +129,9 @@ function Settings() {
             Replay Onboarding
           </button>
         </div>
-          <p className="mt-2 text-xs text-gray-500">
-            Re-displays the licensing disclaimer banner at the top of the app.
-          </p>
-        </div>
+        <p className="mt-2 text-xs text-gray-500">
+          Re-displays the licensing disclaimer banner at the top of the app.
+        </p>
       </section>
     </div>
   )
