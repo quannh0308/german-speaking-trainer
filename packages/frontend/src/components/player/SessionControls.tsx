@@ -13,6 +13,10 @@ export interface SessionControlsProps {
   currentSegment: number;
   /** Total number of segments in the session */
   totalSegments: number;
+  /** Current playback speed */
+  playbackSpeed?: number;
+  /** Callback when speed changes */
+  onSpeedChange?: (speed: number) => void;
 }
 
 /**
@@ -33,9 +37,13 @@ export default function SessionControls({
   isLastSegment = false,
   currentSegment,
   totalSegments,
+  playbackSpeed = 1,
+  onSpeedChange,
 }: SessionControlsProps) {
   const progressPercent =
     totalSegments > 0 ? (currentSegment / totalSegments) * 100 : 0;
+
+  const speeds = [0.5, 0.75, 1, 1.25, 1.5];
 
   return (
     <div
@@ -97,6 +105,25 @@ export default function SessionControls({
           Next Segment
         </button>
       </div>
+
+      {/* Playback speed selector */}
+      {onSpeedChange && (
+        <div className="flex items-center justify-center gap-2" aria-label="Playback speed">
+          <span className="text-white/60 text-xs">Speed:</span>
+          {speeds.map(s => (
+            <button
+              key={s}
+              type="button"
+              onClick={() => onSpeedChange(s)}
+              className={`px-2 py-0.5 text-xs rounded ${s === playbackSpeed ? 'bg-blue-500 text-white font-bold' : 'text-white/60 hover:text-white'}`}
+              aria-label={`${s}x speed`}
+              aria-pressed={s === playbackSpeed}
+            >
+              {s}x
+            </button>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

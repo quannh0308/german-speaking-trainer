@@ -29,6 +29,7 @@ import SessionComplete from '../components/player/SessionComplete';
 import TranslationPopover from '../components/translation/TranslationPopover';
 import ExercisePrompt from '../components/exercises/ExercisePrompt';
 import { useExerciseGeneration } from '../hooks/useExerciseGeneration';
+import { useKeyboardShortcuts, SHORTCUTS } from '../hooks/useKeyboardShortcuts';
 import { saveSessionScore } from '../services/local-storage';
 import type { RecordingFlowStep } from '../services/recording-flow';
 
@@ -49,6 +50,21 @@ export default function SpeakingPlayer() {
   const [flowStep, setFlowStep] = useState<RecordingFlowStep>('getting-upload-url');
   const [uploadPercent, setUploadPercent] = useState(0);
   const [flowError, setFlowError] = useState<string | null>(null);
+
+  // Playback speed (persisted)
+  const [playbackSpeed, setPlaybackSpeed] = useState(() => {
+    const saved = localStorage.getItem('playback_speed');
+    return saved ? parseFloat(saved) : 1;
+  });
+
+  const handleSpeedChange = useCallback((speed: number) => {
+    setPlaybackSpeed(speed);
+    localStorage.setItem('playback_speed', String(speed));
+    if (playerRef.current) {
+      const el = document.querySelector('video, audio') as HTMLMediaElement | null;
+      if (el) el.playbackRate = speed;
+    }
+  }, []);
 
   // State machine
   const sm = useSessionStateMachine({ totalSegments: content?.segments.length ?? 0 });
@@ -87,6 +103,15 @@ export default function SpeakingPlayer() {
 
   // Exercise generation
   const { generate: generateExercises, loading: exerciseLoading } = useExerciseGeneration(sessionId);
+
+  // Keyboard shortcuts
+  const { showHelp, setShowHelp } = useKeyboardShortcuts({
+    onPlayPause: () => { if (sm.state === 'PLAYING') playerRef.current?.pause(); else if (sm.state === 'PAUSED_FOR_RECORDING') playerRef.current?.playSegment(); },
+    onRecord: () => { if (sm.state === 'PAUSED_FOR_RECORDING') handleStartRecording(); else if (sm.state === 'RECORDING') handleStopRecording(); },
+    onNextSegment: handleNextSegment,
+    onPreviousSegment: () => { if (sm.currentSegmentIndex > 0) sm.replaySegment(); },
+    onEscape: () => { wordInteraction.dismiss(); clearTranslation(); clearPosition(); },
+  });
 
   // Load content and create session
   useEffect(() => {
@@ -342,6 +367,8 @@ export default function SpeakingPlayer() {
           isLastSegment={sm.currentSegmentIndex >= content.segments.length - 1}
           currentSegment={sm.currentSegmentIndex + 1}
           totalSegments={content.segments.length}
+          playbackSpeed={playbackSpeed}
+          onSpeedChange={handleSpeedChange}
         />
       )}
 
@@ -378,6 +405,24 @@ export default function SpeakingPlayer() {
         onSkip={handleFinish}
         loading={exerciseLoading}
       />
+
+      {/* Keyboard shortcuts help */}
+      {showHelp && (
+        <div className="fixed inset-0 z-50 bg-black/70 flex items-center justify-center" onClick={() => setShowHelp(false)}>
+          <div className="bg-white rounded-lg p-6 max-w-sm" onClick={e => e.stopPropagation()}>
+            <h3 className="text-lg font-bold mb-3">Keyboard Shortcuts</h3>
+            <dl className="space-y-2">
+              {SHORTCUTS.map(s => (
+                <div key={s.key} className="flex justify-between">
+                  <dt><kbd className="px-2 py-0.5 bg-gray-100 rounded text-sm font-mono">{s.key}</kbd></dt>
+                  <dd className="text-sm text-gray-600">{s.description}</dd>
+                </div>
+              ))}
+            </dl>
+            <button type="button" onClick={() => setShowHelp(false)} className="mt-4 w-full py-2 bg-indigo-600 text-white rounded-lg text-sm">Close</button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
