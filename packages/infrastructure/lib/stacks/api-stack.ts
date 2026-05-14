@@ -138,7 +138,6 @@ export class APIStack extends cdk.Stack {
       SYNC_BUCKET_NAME: storageStack.syncBucket.bucketName,
       SYNC_QUEUE_URL: this.syncQueue.queueUrl,
       ALLOWED_ORIGIN: "*", // Override with CloudFront domain post-deploy for production
-      AWS_REGION: "us-east-1",
     };
 
     // Shared Lambda defaults
@@ -309,7 +308,7 @@ export class APIStack extends cdk.Stack {
     // Bedrock + Polly permissions for contentFunction (generation pipeline)
     this.contentFunction.addToRolePolicy(
       new iam.PolicyStatement({
-        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream", "bedrock:Converse"],
         resources: ["*"],
       })
     );
@@ -325,7 +324,7 @@ export class APIStack extends cdk.Stack {
     // Bedrock permissions for translateFunction
     this.translateFunction.addToRolePolicy(
       new iam.PolicyStatement({
-        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream", "bedrock:Converse"],
         resources: ["*"],
       })
     );
@@ -333,7 +332,7 @@ export class APIStack extends cdk.Stack {
     // Bedrock permissions for exercisesFunction
     this.exercisesFunction.addToRolePolicy(
       new iam.PolicyStatement({
-        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream", "bedrock:Converse"],
         resources: ["*"],
       })
     );
@@ -341,7 +340,7 @@ export class APIStack extends cdk.Stack {
     // Bedrock permissions for sessionsFunction (scoring comparison)
     this.sessionsFunction.addToRolePolicy(
       new iam.PolicyStatement({
-        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream", "bedrock:Converse"],
         resources: ["*"],
       })
     );

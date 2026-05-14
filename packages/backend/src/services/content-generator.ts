@@ -8,7 +8,7 @@
 
 import {
   BedrockRuntimeClient,
-  InvokeModelCommand,
+  ConverseCommand,
 } from "@aws-sdk/client-bedrock-runtime";
 
 const bedrockClient = new BedrockRuntimeClient({
@@ -247,50 +247,15 @@ export async function generateContent(
 ): Promise<ContentGenerationResult> {
   const prompt = buildGenerationPrompt(topic, difficulty);
 
-  const requestBody = JSON.stringify({
-    anthropic_version: "bedrock-2023-05-31",
-    max_tokens: 2048,
-    messages: [
-      {
-        role: "user",
-        content: prompt,
-      },
-    ],
-  });
-
-  const command = new InvokeModelCommand({
+  const command = new ConverseCommand({
     modelId: MODEL_ID,
-    contentType: "application/json",
-    accept: "application/json",
-    body: requestBody,
+    messages: [{ role: "user", content: [{ text: prompt }] }],
+    inferenceConfig: { maxTokens: 2048 },
   });
 
   const response = await bedrockClient.send(command);
 
-  // Decode the response body (handle Uint8Array, Buffer, ReadableStream, or string)
-  let responseBody: string;
-  const body = response.body;
-  if (typeof body === "string") {
-    responseBody = body;
-  } else if (body instanceof Uint8Array || Buffer.isBuffer(body)) {
-    responseBody = Buffer.from(body).toString("utf-8");
-  } else if (body && typeof (body as any).transformToByteArray === "function") {
-    const bytes = await (body as any).transformToByteArray();
-    responseBody = Buffer.from(bytes).toString("utf-8");
-  } else {
-    // Fallback: collect stream chunks
-    const chunks: Uint8Array[] = [];
-    for await (const chunk of body as any) {
-      chunks.push(typeof chunk === "string" ? Buffer.from(chunk) : chunk);
-    }
-    responseBody = Buffer.concat(chunks).toString("utf-8");
-  }
-  const responseJson = JSON.parse(responseBody) as {
-    content?: Array<{ type: string; text?: string }>;
-  };
-
-  // Extract text from the Messages API response
-  const textContent = responseJson.content?.find((c) => c.type === "text");
+  const textContent = response.output?.message?.content?.find((c) => c.text);
   if (!textContent?.text) {
     throw new Error(
       "Bedrock content generation response did not contain text content.",
