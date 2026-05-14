@@ -39,7 +39,7 @@ function makeEvent(overrides: Partial<APIGatewayProxyEvent> = {}): APIGatewayPro
     isBase64Encoded: false,
     body: null,
     stageVariables: null,
-    requestContext: {} as APIGatewayProxyEvent["requestContext"],
+    requestContext: { authorizer: { claims: { sub: "test-user-123" } } } as unknown as APIGatewayProxyEvent["requestContext"],
     resource: "",
     ...overrides,
   };

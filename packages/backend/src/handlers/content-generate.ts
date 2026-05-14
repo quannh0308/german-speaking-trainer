@@ -33,6 +33,7 @@ import {
   storeImageInS3,
 } from "../services/image-generator.js";
 import { sendSyncEvent } from "../services/dual-write.js";
+import { corsHeaders } from "../utils/cors.js";
 
 const VALID_TOPICS: Topic[] = ["political", "science", "daily"];
 const VALID_DIFFICULTIES: DifficultyLevel[] = [
@@ -262,8 +263,7 @@ function response(statusCode: number, body: unknown) {
     statusCode,
     headers: {
       "Content-Type": "application/json",
-      "Access-Control-Allow-Origin": "*",
-      "Access-Control-Allow-Headers": "Content-Type,Authorization",
+      ...corsHeaders(),
     },
     body: JSON.stringify(body),
   };

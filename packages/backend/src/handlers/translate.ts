@@ -15,6 +15,8 @@ import {
   cacheTranslation,
 } from "../services/translation-cache.js";
 import type { TranslationResult } from "../services/translation-cache.js";
+import { corsHeaders } from "../utils/cors.js";
+import { sanitizeInput } from "../utils/sanitize.js";
 
 const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
@@ -118,7 +120,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       });
     }
 
-    const normalizedText = text.trim();
+    const normalizedText = sanitizeInput(text.trim(), 1000);
 
     // Check cache first
     const cached = await getCachedTranslation(normalizedText);
@@ -191,8 +193,7 @@ function response(statusCode: number, body: unknown) {
     statusCode,
     headers: {
       "Content-Type": "application/json",
-      "Access-Control-Allow-Origin": "*",
-      "Access-Control-Allow-Headers": "Content-Type,Authorization",
+      ...corsHeaders(),
     },
     body: JSON.stringify(body),
   };

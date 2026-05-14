@@ -3,6 +3,7 @@ import { ScanCommand } from "@aws-sdk/lib-dynamodb";
 import type { ScanCommandInput } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
+import { corsHeaders } from "../utils/cors.js";
 
 const VALID_TOPICS = ["political", "science", "daily"] as const;
 const VALID_DIFFICULTIES = ["beginner", "intermediate", "advanced"] as const;

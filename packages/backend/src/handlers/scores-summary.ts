@@ -3,6 +3,7 @@ import { GetCommand, QueryCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { getCurrentISOWeek } from "../services/score-aggregator.js";
+import { corsHeaders } from "../utils/cors.js";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {

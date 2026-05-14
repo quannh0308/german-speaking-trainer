@@ -12,6 +12,7 @@ import {
   SynthesizeSpeechCommand,
 } from "@aws-sdk/client-polly";
 import { getCachedTtsUrl, cacheTtsAudio } from "../services/tts-cache.js";
+import { corsHeaders } from "../utils/cors.js";
 
 const pollyClient = new PollyClient({
   region: process.env.AWS_REGION || "us-east-1",
@@ -134,8 +135,7 @@ function response(statusCode: number, body: unknown) {
     statusCode,
     headers: {
       "Content-Type": "application/json",
-      "Access-Control-Allow-Origin": "*",
-      "Access-Control-Allow-Headers": "Content-Type,Authorization",
+      ...corsHeaders(),
     },
     body: JSON.stringify(body),
   };

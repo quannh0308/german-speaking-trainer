@@ -10,6 +10,7 @@ import type { APIGatewayProxyHandler } from "aws-lambda";
 import { GetCommand, UpdateCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
+import { corsHeaders } from "../utils/cors.js";
 
 /** A single submitted answer from the frontend. */
 interface SubmittedAnswer {

@@ -2,6 +2,7 @@ import type { APIGatewayProxyHandler } from "aws-lambda";
 import { QueryCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
+import { corsHeaders } from "../utils/cors.js";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
