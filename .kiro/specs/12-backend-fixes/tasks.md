@@ -16,14 +16,14 @@
 ---
 
 ## Task 1: Fix maxScore calculation inconsistency
-- [ ] 1.1 Audit `packages/backend/src/services/scoring-engine.ts` — document current maxScore formula (sum of word character lengths, no spaces)
-- [ ] 1.2 Audit `packages/backend/src/handlers/content-generate.ts` — document current maxScore formula used during generation
-- [ ] 1.3 Standardize on one formula: `maxScore = sum of germanText.replace(/\s/g, '').length for each segment` (character count excluding whitespace)
-- [ ] 1.4 Update content-generate.ts to use the standardized formula
-- [ ] 1.5 Update scoring-engine.ts to use the same standardized formula
-- [ ] 1.6 Update sample content JSON files in `data/content/` to use correct maxScore values
-- [ ] 1.7 Update all affected unit tests
-- [ ] 1.8 Git commit and push: `git add -A` then `git commit -m "fix(12.1): standardize maxScore calculation"` then `git push`
+- [x] 1.1 Audit `packages/backend/src/services/scoring-engine.ts` — document current maxScore formula (sum of word character lengths, no spaces)
+- [x] 1.2 Audit `packages/backend/src/handlers/content-generate.ts` — document current maxScore formula used during generation
+- [x] 1.3 Standardize on one formula: `maxScore = sum of germanText.replace(/\s/g, '').length for each segment` (character count excluding whitespace)
+- [x] 1.4 Update content-generate.ts to use the standardized formula
+- [x] 1.5 Update scoring-engine.ts to use the same standardized formula
+- [x] 1.6 Update sample content JSON files in `data/content/` to use correct maxScore values
+- [x] 1.7 Update all affected unit tests
+- [x] 1.8 Git commit and push: `git add -A` then `git commit -m "fix(12.1): standardize maxScore calculation"` then `git push`
 
 ## Task 2: Convert Transcribe to async pattern
 - [x] 2.1 Refactor `packages/backend/src/services/transcribe.ts` — replace synchronous polling with start-job + callback pattern
