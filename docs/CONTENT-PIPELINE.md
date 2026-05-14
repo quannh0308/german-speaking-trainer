@@ -1,0 +1,134 @@
+# Content Pipeline
+
+## Overview
+
+Content enters the system through two paths: AI generation and external import. Both produce the same standardized format stored in DynamoDB + S3 (remote) and `data/` directory (local).
+
+## AI Content Generation
+
+### Flow
+
+```
+POST /content/generate
+  → Bedrock (Claude): Generate German text + English translation
+  → Polly: Generate audio with word-level speech marks
+  → Bedrock (Titan/Stability): Generate cover image
+  → Store metadata in DynamoDB (ContentItem + ContentSegments)
+  → Store media in S3 (audio + image)
+  → Queue sync event (SQS) for local mirror
+```
+
+### Text Generation (Bedrock Claude)
+- Input: topic (`political`/`science`/`daily`) + difficulty level
+- Output: German paragraphs segmented for speaking practice, with English translations
+- Difficulty controls vocabulary complexity and sentence length
+
+### Audio Generation (Amazon Polly)
+- Voice: German neural voice (Vicki, de-DE)
+- Output: MP3 audio per segment + word-level speech marks (timestamps)
+- Speech marks provide `startTime`/`endTime` for each word
+
+### Image Generation (Bedrock)
+- Generates contextual thumbnail/cover images from content topic + title
+- Used in Content Browser grid and as visual during audio-only playback
+- Stored as JPEG in S3
+
+## External Content Import
+
+### CLI Tool
+
+```bash
+cd packages/cli
+npx ts-node src/commands/import-content.ts \
+  --url "https://..." \
+  --license personal-use-only \
+  --topic political \
+  --difficulty intermediate
+```
+
+### Import Flow
+
+```
+CLI: Download media (video/audio)
+  → Extract audio track (if video)
+  → Transcribe: Generate German transcript with timestamps
+  → Bedrock: Generate English translations per segment
+  → Bedrock: Generate thumbnail (or extract video frame)
+  → Prompt user for license classification
+  → Store in local data/ directory
+  → Store in DynamoDB + S3 (if AWS configured)
+```
+
+### Source-Specific Importers
+
+| Importer | Source | Method | License |
+|----------|--------|--------|---------|
+| `dw-importer.ts` | Deutsche Welle | Direct download from DW URLs | `cc-educational` |
+| `bundestag-importer.ts` | Bundestag media library | Download parliamentary recordings | `public-domain` |
+| `youtube-importer.ts` | YouTube | Download via yt-dlp | `personal-use-only` |
+
+### Video Import Specifics
+- Video files stored as-is (MP4) for overlay playback in frontend
+- Audio track separately extracted for speech analysis pipeline
+- Thumbnail auto-extracted from video frame (or AI-generated)
+
+## Licensing Model
+
+Defined in `data/config/licensing.json`:
+
+| License Type | Description | Monetizable |
+|-------------|-------------|:-----------:|
+| `owned` | AI-generated or user-created content | ✅ |
+| `cc-educational` | Creative Commons for educational use | ❌ |
+| `public-domain` | Public domain (e.g., Bundestag) | ✅ |
+| `personal-use-only` | Third-party (YouTube, etc.) — NOT redistributable | ❌ |
+
+Content items carry a `license` field and `monetizable` boolean. The frontend displays licensing badges.
+
+## Content JSON Schema
+
+Each content item is stored as `data/content/{contentId}.json`:
+
+```json
+{
+  "id": "sample-political-001",
+  "title": "Bundestagsrede zur Klimapolitik",
+  "topic": "political",
+  "difficulty": "intermediate",
+  "mediaType": "audio-with-image",
+  "mediaUrl": "content/media/sample-political-001.mp3",
+  "coverImageUrl": "content/media/sample-political-001.jpg",
+  "license": "owned",
+  "sourceAttribution": "AI-generated",
+  "monetizable": true,
+  "totalSegments": 3,
+  "maxScore": 150,
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "segments": [
+    {
+      "segmentIndex": 0,
+      "germanText": "Der Bundestag hat heute beschlossen",
+      "englishTranslation": "The parliament decided today",
+      "startTime": 0,
+      "endTime": 3500,
+      "words": [
+        { "german": "Der", "english": "The", "startTime": 0, "endTime": 300 },
+        { "german": "Bundestag", "english": "parliament", "startTime": 300, "endTime": 1200 }
+      ]
+    }
+  ]
+}
+```
+
+## Media File Formats
+
+| Type | Format | Storage |
+|------|--------|---------|
+| Source audio | MP3 | `data/content/media/{id}.mp3` |
+| Source video | MP4 | `data/content/media/{id}.mp4` |
+| Cover image | JPEG/PNG | `data/content/media/{id}.jpg` |
+| Segment audio | MP3 | `data/content/media/{id}/seg-{n}.mp3` |
+| TTS cache | MP3 | `data/tts-cache/{hash}.mp3` |
+| Recordings | WebM | `data/recordings/{sessionId}/seg-{n}.webm` |
+
+All binary media files are tracked by Git LFS (see `.gitattributes`).

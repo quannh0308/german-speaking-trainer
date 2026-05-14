@@ -1,0 +1,118 @@
+# Architecture
+
+## System Overview
+
+German Speaking Trainer is a serverless web application for learning German through speaking practice. It uses a React SPA frontend backed by AWS Lambda functions, with AI services for speech analysis, translation, and content generation.
+
+## High-Level Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                     Frontend (React SPA)                      │
+│  Content Browser │ Speaking Player │ Scoring │ Exercises      │
+└──────────────────────────┬──────────────────────────────────┘
+                           │ HTTPS
+┌──────────────────────────┴──────────────────────────────────┐
+│                  API Gateway (REST, Cognito auth)             │
+└──────────────────────────┬──────────────────────────────────┘
+                           │
+┌──────────────────────────┴──────────────────────────────────┐
+│                     Lambda Functions                          │
+│  Content │ Sessions │ Scores │ Exercises │ TTS │ Translate    │
+└──┬────────────┬──────────────┬───────────────┬──────────────┘
+   │            │              │               │
+┌──┴───┐  ┌────┴────┐  ┌─────┴─────┐  ┌─────┴──────┐
+│DynamoDB│ │   S3    │  │  Bedrock  │  │ Transcribe │
+│(4 tbl)│ │(4 bkt)  │  │ (Claude)  │  │  + Polly   │
+└────────┘ └─────────┘  └───────────┘  └────────────┘
+                           │
+                    ┌──────┴──────┐
+                    │  SQS Queue  │
+                    │ (dual-write)│
+                    └─────────────┘
+```
+
+## Technology Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | React 19 + TypeScript + Vite + Tailwind CSS 4 |
+| API | AWS API Gateway (REST) + Lambda (Node.js 20) |
+| Database | DynamoDB (4 tables, PAY_PER_REQUEST) |
+| Object Storage | S3 (4 buckets: media, audio-cache, recordings, sync) |
+| Speech Analysis | Amazon Transcribe + Bedrock (Claude) |
+| TTS | Amazon Polly (German neural voice) |
+| Translation | Amazon Bedrock (Claude) |
+| Content Generation | Bedrock (text) + Polly (audio) + Bedrock (images) |
+| Auth | Amazon Cognito (single-user pool) |
+| CDN | CloudFront (frontend hosting) |
+| Infrastructure | AWS CDK (TypeScript) |
+| Local Storage | JSON files + Git LFS for binary media |
+| Testing | Vitest + @testing-library/react |
+| Validation | Zod v4 |
+
+## Monorepo Structure
+
+```
+packages/
+├── frontend/          React SPA (Vite + Tailwind)
+├── backend/           Lambda handlers + services + models
+├── infrastructure/    CDK stacks (5 stacks)
+├── cli/               Data sync + content import tools
+└── shared/            Shared TypeScript types
+```
+
+## Component Relationships
+
+### Frontend → Backend
+- Frontend uses `api-provider.ts` to route calls to either real API (AWS mode) or mock API (local mode) based on `VITE_API_MODE` env var.
+- Real API calls go through API Gateway with Cognito JWT auth.
+
+### Backend → Storage
+- Lambda handlers read/write DynamoDB via `@aws-sdk/client-dynamodb`.
+- Media files served via S3 presigned URLs.
+- Dual-write service queues sync events to SQS for local store mirroring.
+
+### Backend → AI Services
+- Scoring: Transcribe (speech-to-text) → Bedrock (pronunciation comparison).
+- Translation: Bedrock (Claude) with caching in DynamoDB.
+- TTS: Polly (German neural voice) with S3 caching.
+- Content generation: Bedrock (text) → Polly (audio) → Bedrock (images).
+
+## Data Flow
+
+### Speaking Practice Flow
+```
+User records audio → S3 presigned upload → POST /sessions/{id}/analyze
+  → Transcribe (audio → text) → Bedrock (compare vs expected)
+  → Score calculated → DynamoDB write + SQS sync event → Response
+```
+
+### Content Generation Flow
+```
+POST /content/generate → Bedrock (generate German text + translation)
+  → Polly (generate audio with speech marks)
+  → Bedrock (generate cover image)
+  → Store in DynamoDB + S3 → Response
+```
+
+## Local vs AWS Mode
+
+| Aspect | Local Mode | AWS Mode |
+|--------|-----------|----------|
+| API calls | Mock API (in-memory + local JSON) | Real Lambda via API Gateway |
+| Data | `data/` directory (JSON files) | DynamoDB + S3 |
+| Auth | Always authenticated (mock user) | Cognito JWT |
+| Speech scoring | Simulated (80% score) | Real Transcribe + Bedrock |
+| TTS | Silent (returns empty audio URL) | Real Polly |
+| Env var | `VITE_API_MODE=local` | `VITE_API_MODE=aws` (default) |
+
+## Infrastructure Stacks
+
+| Stack | Resources |
+|-------|-----------|
+| `StorageStack` | 4 DynamoDB tables + 4 S3 buckets |
+| `APIStack` | API Gateway + Lambda functions + SQS queues |
+| `AuthStack` | Cognito User Pool + App Client |
+| `AIStack` | IAM policies for Bedrock, Transcribe, Polly |
+| `FrontendStack` | CloudFront distribution + S3 static hosting |

@@ -1,0 +1,147 @@
+# Deployment
+
+## Prerequisites
+
+- AWS CLI configured (`aws configure`)
+- AWS CDK CLI installed (`npm install -g aws-cdk`)
+- Node.js 20+
+- An AWS account (personal or Merlon burner account)
+
+## First-Time Setup
+
+### 1. Bootstrap CDK
+
+```bash
+cd packages/infrastructure
+npx cdk bootstrap aws://ACCOUNT_ID/REGION
+```
+
+### 2. Deploy All Stacks
+
+```bash
+npx cdk deploy --all
+```
+
+This deploys 5 stacks in dependency order:
+1. **StorageStack** — DynamoDB tables + S3 buckets
+2. **AuthStack** — Cognito User Pool
+3. **AIStack** — IAM policies for Bedrock/Transcribe/Polly
+4. **APIStack** — API Gateway + Lambda functions + SQS
+5. **FrontendStack** — CloudFront + S3 static hosting
+
+### 3. Note Stack Outputs
+
+After deployment, CDK prints outputs including:
+- API Gateway URL
+- CloudFront distribution URL
+- Cognito User Pool ID
+- Cognito App Client ID
+- S3 bucket names
+- DynamoDB table names
+
+### 4. Create Cognito User
+
+```bash
+aws cognito-idp admin-create-user \
+  --user-pool-id REGION_POOL_ID \
+  --username your@email.com \
+  --temporary-password TempPass123!
+
+aws cognito-idp admin-set-user-password \
+  --user-pool-id REGION_POOL_ID \
+  --username your@email.com \
+  --password YourPermanentPass123! \
+  --permanent
+```
+
+### 5. Import Local Data
+
+```bash
+npm run post-deploy
+```
+
+This detects existing content in `data/` and uploads it to the new AWS environment (DynamoDB + S3).
+
+## Post-Deploy Data Import
+
+The `post-deploy` command:
+1. Checks if `data/content/` has any JSON files
+2. If yes, runs `sync:push` to upload all local data to AWS
+3. Uploads content metadata → DynamoDB
+4. Uploads media files → S3
+5. Uses incremental mode (skips unchanged files via ETag comparison)
+
+## Budget Alerts
+
+Set up a billing alarm to avoid surprise charges:
+
+```bash
+aws budgets create-budget \
+  --account-id ACCOUNT_ID \
+  --budget '{
+    "BudgetName": "GermanTrainer-Monthly",
+    "BudgetLimit": {"Amount": "10", "Unit": "USD"},
+    "TimeUnit": "MONTHLY",
+    "BudgetType": "COST"
+  }' \
+  --notifications-with-subscribers '[{
+    "Notification": {"NotificationType": "ACTUAL", "ComparisonOperator": "GREATER_THAN", "Threshold": 80},
+    "Subscribers": [{"SubscriptionType": "EMAIL", "Address": "your@email.com"}]
+  }]'
+```
+
+Expected monthly costs (low usage):
+- DynamoDB: ~$0 (PAY_PER_REQUEST, free tier covers light use)
+- S3: ~$0.01-0.10 (small media files)
+- Lambda: ~$0 (free tier: 1M requests/month)
+- Bedrock: ~$0.01-1.00 per content generation/scoring session
+- Transcribe: ~$0.024/min of audio
+- Polly: ~$4/1M characters
+
+## Redeployment to New Account
+
+If you need to move to a different AWS account:
+
+```bash
+# 1. Configure new account
+aws configure --profile new-account
+
+# 2. Bootstrap CDK in new account
+cd packages/infrastructure
+npx cdk bootstrap aws://NEW_ACCOUNT_ID/REGION --profile new-account
+
+# 3. Deploy
+npx cdk deploy --all --profile new-account
+
+# 4. Import all data from local store
+npm run post-deploy
+```
+
+All data is preserved locally in `data/` — the new account gets a complete copy.
+
+## Teardown
+
+To destroy all AWS resources:
+
+```bash
+cd packages/infrastructure
+npx cdk destroy --all
+```
+
+This removes:
+- All DynamoDB tables (data is lost in AWS, but preserved locally)
+- All S3 buckets and objects
+- API Gateway, Lambda functions
+- Cognito User Pool
+- CloudFront distribution
+
+Your local `data/` directory retains everything. You can redeploy to any account at any time.
+
+## Stack Configuration
+
+All stacks use:
+- `RemovalPolicy.DESTROY` — resources deleted on stack teardown
+- `autoDeleteObjects: true` — S3 buckets emptied before deletion
+- No hardcoded account IDs — uses CDK tokens (`Aws.ACCOUNT_ID`, `Aws.REGION`)
+- PAY_PER_REQUEST billing for DynamoDB (no provisioned capacity)
+- Point-in-time recovery enabled on all DynamoDB tables
