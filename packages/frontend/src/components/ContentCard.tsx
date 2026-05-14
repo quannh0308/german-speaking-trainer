@@ -16,7 +16,7 @@ function ContentCard({ item, currentScore, onClick }: ContentCardProps) {
     <button
       type="button"
       onClick={onClick}
-      className="flex flex-col rounded-lg shadow-md bg-white overflow-hidden hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 text-left w-full"
+      className="flex flex-col rounded-lg shadow-md bg-white dark:bg-gray-800 overflow-hidden hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 text-left w-full"
     >
       {/* Thumbnail */}
       <div className="relative w-full h-40 bg-gray-200">
@@ -36,7 +36,7 @@ function ContentCard({ item, currentScore, onClick }: ContentCardProps) {
       {/* Card body */}
       <div className="flex flex-col gap-2 p-4 flex-1">
         {/* Title */}
-        <h3 className="text-sm font-semibold text-gray-900 line-clamp-2">
+        <h3 className="text-sm font-semibold text-gray-900 dark:text-gray-100 line-clamp-2">
           {item.title}
         </h3>
 
