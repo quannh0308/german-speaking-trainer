@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { ContentSegment } from '../../services/api-provider';
 import Waveform from './Waveform';
+import MicLevelIndicator from './MicLevelIndicator';
 
 /** Recording lifecycle states */
 export type RecordingState = 'ready' | 'recording' | 'stopped';
@@ -162,6 +163,13 @@ export default function RecordingOverlay({
           <span className="text-white/40 text-xs">Waveform</span>
         )}
       </div>
+
+      {/* Mic level indicator */}
+      {(recordingState === 'ready' || recordingState === 'recording') && (
+        <div className="w-full max-w-md">
+          <MicLevelIndicator stream={stream ?? null} showWarnings={recordingState === 'recording'} />
+        </div>
+      )}
 
       {/* Timer */}
       <div className="text-white text-sm font-mono tabular-nums" aria-label="Recording timer">
