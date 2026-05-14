@@ -20,7 +20,7 @@ const transcribeClient = new TranscribeClient({
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
     const env = getEnv();
-    const sessionsTable = env.SESSIONS_TABLE_NAME;
+    const sessionsTable = env.SCORES_TABLE_NAME;
     const recordingsBucket = env.RECORDINGS_BUCKET_NAME;
 
     const sessionId = event.pathParameters?.id;

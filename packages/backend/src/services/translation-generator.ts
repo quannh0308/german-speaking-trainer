@@ -250,7 +250,22 @@ export async function generateTranslations(
   const response = await bedrockClient.send(command);
 
   // Decode the response body
-  const responseBody = new TextDecoder().decode(response.body);
+  let responseBody: string;
+  const body = response.body;
+  if (typeof body === "string") {
+    responseBody = body;
+  } else if (body instanceof Uint8Array || Buffer.isBuffer(body)) {
+    responseBody = Buffer.from(body).toString("utf-8");
+  } else if (body && typeof (body as any).transformToByteArray === "function") {
+    const bytes = await (body as any).transformToByteArray();
+    responseBody = Buffer.from(bytes).toString("utf-8");
+  } else {
+    const chunks: Uint8Array[] = [];
+    for await (const chunk of body as any) {
+      chunks.push(typeof chunk === "string" ? Buffer.from(chunk) : chunk);
+    }
+    responseBody = Buffer.concat(chunks).toString("utf-8");
+  }
   const responseJson = JSON.parse(responseBody) as {
     content?: Array<{ type: string; text?: string }>;
   };

@@ -38,7 +38,7 @@ function buildKey(hash: string): string {
 export async function getCachedTtsUrl(
   text: string,
 ): Promise<string | null> {
-  const bucket = getEnv().TTS_CACHE_BUCKET_NAME;
+  const bucket = getEnv().AUDIO_CACHE_BUCKET_NAME;
   const hash = hashText(text);
   const key = buildKey(hash);
 
@@ -70,7 +70,7 @@ export async function cacheTtsAudio(
   text: string,
   audioBuffer: Uint8Array,
 ): Promise<string> {
-  const bucket = getEnv().TTS_CACHE_BUCKET_NAME;
+  const bucket = getEnv().AUDIO_CACHE_BUCKET_NAME;
   const hash = hashText(text);
   const key = buildKey(hash);
 

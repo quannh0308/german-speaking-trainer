@@ -304,6 +304,22 @@ export class APIStack extends cdk.Stack {
 
     // --- AI Service Permissions (inline policies per function) ---
 
+    // Bedrock + Polly permissions for contentFunction (generation pipeline)
+    this.contentFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        resources: ["arn:aws:bedrock:*::foundation-model/*"],
+      })
+    );
+    this.contentFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["polly:SynthesizeSpeech", "polly:StartSpeechSynthesisTask", "polly:GetSpeechSynthesisTask"],
+        resources: ["*"],
+      })
+    );
+    storageStack.mediaBucket.grantReadWrite(this.contentFunction);
+    storageStack.audioCacheBucket.grantReadWrite(this.contentFunction);
+
     // Bedrock permissions for translateFunction
     this.translateFunction.addToRolePolicy(
       new iam.PolicyStatement({

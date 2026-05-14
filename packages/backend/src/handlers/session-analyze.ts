@@ -11,7 +11,7 @@ import { sanitizeInput } from "../utils/sanitize.js";
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
     const env = getEnv();
-    const sessionsTable = env.SESSIONS_TABLE_NAME;
+    const sessionsTable = env.SCORES_TABLE_NAME;
     const recordingsBucket = env.RECORDINGS_BUCKET_NAME;
 
     // Extract session ID from path parameters

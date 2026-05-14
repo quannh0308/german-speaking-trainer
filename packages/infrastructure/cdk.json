@@ -32,6 +32,7 @@
     "@aws-cdk/core:target-partitions": [
       "aws",
       "aws-cn"
-    ]
+    ],
+    "@aws-cdk/aws-lambda-nodejs:sdkV3ExcludeSmithyPackages": true
   }
 }

@@ -8,7 +8,7 @@ import { corsHeaders } from "../utils/cors.js";
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
     const env = getEnv();
-    const tableName = env.SESSIONS_TABLE_NAME;
+    const tableName = env.SCORES_TABLE_NAME;
 
     // Parse request body
     if (!event.body) {

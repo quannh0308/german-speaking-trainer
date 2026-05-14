@@ -6,13 +6,13 @@ import { z } from "zod/v4";
  */
 const envSchema = z.object({
   CONTENT_TABLE_NAME: z.string().min(1),
-  SESSIONS_TABLE_NAME: z.string().min(1),
   SCORES_TABLE_NAME: z.string().min(1),
   EXERCISES_TABLE_NAME: z.string().min(1),
   TRANSLATIONS_TABLE_NAME: z.string().min(1),
   MEDIA_BUCKET_NAME: z.string().min(1),
+  AUDIO_CACHE_BUCKET_NAME: z.string().min(1),
   RECORDINGS_BUCKET_NAME: z.string().min(1),
-  TTS_CACHE_BUCKET_NAME: z.string().min(1),
+  SYNC_BUCKET_NAME: z.string().min(1),
   SYNC_QUEUE_URL: z.string().min(1),
   AWS_REGION: z.string().min(1),
   ALLOWED_ORIGIN: z.string().optional(),
