@@ -21,7 +21,7 @@ const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
 });
 
-const MODEL_ID = "anthropic.claude-3-haiku-20240307-v1:0";
+const MODEL_ID = "us.anthropic.claude-haiku-4-5-20251001-v1:0";
 
 /** A single vocabulary item from the session. */
 interface VocabularyItem {

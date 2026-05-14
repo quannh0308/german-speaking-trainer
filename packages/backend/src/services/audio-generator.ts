@@ -67,36 +67,22 @@ export interface SpeechMarksResult {
  * Collect a readable stream (or Uint8Array) into a Buffer.
  */
 async function streamToBuffer(
-  stream: ReadableStream | Blob | Uint8Array | undefined,
+  stream: any,
 ): Promise<Buffer> {
   if (!stream) {
     throw new Error("Polly response did not contain an audio stream.");
   }
-
-  // Handle Uint8Array / Buffer directly
-  if (stream instanceof Uint8Array) {
+  if (stream instanceof Uint8Array || Buffer.isBuffer(stream)) {
     return Buffer.from(stream);
   }
-
-  // Handle Blob (browser-like environments)
-  if (stream instanceof Blob) {
-    const arrayBuffer = await stream.arrayBuffer();
-    return Buffer.from(arrayBuffer);
+  if (typeof stream.transformToByteArray === "function") {
+    return Buffer.from(await stream.transformToByteArray());
   }
-
-  // Handle ReadableStream (Node.js SDK v3 returns this)
-  const reader = (stream as ReadableStream<Uint8Array>).getReader();
+  // Fallback for async iterables
   const chunks: Uint8Array[] = [];
-  let done = false;
-
-  while (!done) {
-    const result = await reader.read();
-    done = result.done;
-    if (result.value) {
-      chunks.push(result.value);
-    }
+  for await (const chunk of stream) {
+    chunks.push(typeof chunk === "string" ? Buffer.from(chunk) : chunk);
   }
-
   return Buffer.concat(chunks);
 }
 

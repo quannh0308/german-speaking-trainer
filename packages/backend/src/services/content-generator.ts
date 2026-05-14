@@ -15,7 +15,7 @@ const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
 });
 
-const MODEL_ID = "anthropic.claude-3-haiku-20240307-v1:0";
+const MODEL_ID = "us.anthropic.claude-haiku-4-5-20251001-v1:0";
 
 /** Supported topic categories for content generation */
 export type Topic = "political" | "science" | "daily";
@@ -262,7 +262,7 @@ export async function generateContent(
     modelId: MODEL_ID,
     contentType: "application/json",
     accept: "application/json",
-    body: new TextEncoder().encode(requestBody),
+    body: requestBody,
   });
 
   const response = await bedrockClient.send(command);

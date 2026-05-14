@@ -138,6 +138,7 @@ export class APIStack extends cdk.Stack {
       SYNC_BUCKET_NAME: storageStack.syncBucket.bucketName,
       SYNC_QUEUE_URL: this.syncQueue.queueUrl,
       ALLOWED_ORIGIN: "*", // Override with CloudFront domain post-deploy for production
+      AWS_REGION: "us-east-1",
     };
 
     // Shared Lambda defaults
@@ -149,6 +150,7 @@ export class APIStack extends cdk.Stack {
       bundling: {
         minify: true,
         sourceMap: true,
+        bundleAwsSDK: true,
       },
     };
 
@@ -308,7 +310,7 @@ export class APIStack extends cdk.Stack {
     this.contentFunction.addToRolePolicy(
       new iam.PolicyStatement({
         actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
-        resources: ["arn:aws:bedrock:*::foundation-model/*"],
+        resources: ["*"],
       })
     );
     this.contentFunction.addToRolePolicy(
@@ -324,7 +326,7 @@ export class APIStack extends cdk.Stack {
     this.translateFunction.addToRolePolicy(
       new iam.PolicyStatement({
         actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
-        resources: ["arn:aws:bedrock:*::foundation-model/*"],
+        resources: ["*"],
       })
     );
 
@@ -332,7 +334,7 @@ export class APIStack extends cdk.Stack {
     this.exercisesFunction.addToRolePolicy(
       new iam.PolicyStatement({
         actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
-        resources: ["arn:aws:bedrock:*::foundation-model/*"],
+        resources: ["*"],
       })
     );
 
@@ -340,7 +342,7 @@ export class APIStack extends cdk.Stack {
     this.sessionsFunction.addToRolePolicy(
       new iam.PolicyStatement({
         actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
-        resources: ["arn:aws:bedrock:*::foundation-model/*"],
+        resources: ["*"],
       })
     );
 
