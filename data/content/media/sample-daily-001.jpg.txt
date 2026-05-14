@@ -1,0 +1,10 @@
+PLACEHOLDER: sample-daily-001.jpg
+
+This file represents the cover image for "Im Supermarkt einkaufen".
+
+To generate real image:
+  1. Run content generation with AWS credentials
+  2. Amazon Bedrock (Titan Image Generator) creates a contextual thumbnail
+  3. Prompt: "German supermarket interior, bread counter, warm lighting, photorealistic"
+
+Expected format: JPEG, 512x512px, RGB

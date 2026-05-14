@@ -1,0 +1,16 @@
+PLACEHOLDER: sample-daily-001.mp3
+
+This file represents the audio for "Im Supermarkt einkaufen" (Shopping at the supermarket).
+
+To generate real audio:
+  1. Run `npm run generate` with AWS credentials configured
+  2. The content-generator service will call Amazon Polly (voice: Vicki, de-DE neural)
+  3. Polly generates speech marks for word-level timestamps
+  4. Audio is stored here and uploaded to S3
+
+Content spoken (3 segments, ~13 seconds total):
+  - "Guten Tag, ich möchte bitte zwei Brötchen und ein Brot."
+  - "Haben Sie auch frische Milch? Die kostet einen Euro fünfzig."
+  - "Danke schön, das ist alles. Kann ich mit Karte bezahlen?"
+
+Expected format: MP3, 44.1kHz, mono, ~13s duration

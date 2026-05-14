@@ -1,0 +1,16 @@
+PLACEHOLDER: sample-political-001.mp3
+
+This file represents the audio for "Der Bundestag entscheidet" (The Bundestag decides).
+
+To generate real audio:
+  1. Run `npm run generate` with AWS credentials configured
+  2. The content-generator service will call Amazon Polly (voice: Vicki, de-DE neural)
+  3. Polly generates speech marks for word-level timestamps
+  4. Audio is stored here and uploaded to S3
+
+Content spoken (3 segments, ~15 seconds total):
+  - "Der Bundestag ist das Parlament von Deutschland. Hier machen die Politiker neue Gesetze."
+  - "Heute sprechen wir über das Klimagesetz. Es ist sehr wichtig für die Umwelt."
+  - "Alle Parteien müssen zusammenarbeiten. Die Bürger wollen eine gute Lösung."
+
+Expected format: MP3, 44.1kHz, mono, ~15s duration

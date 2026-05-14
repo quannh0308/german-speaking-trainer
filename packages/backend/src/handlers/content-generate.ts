@@ -161,9 +161,9 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       };
     });
 
-    // Calculate max score: sum of character lengths across all segments
+    // Calculate max score: sum of character lengths excluding whitespace across all segments
     const maxScore = segmentRecords.reduce(
-      (sum, seg) => sum + seg.germanText.length,
+      (sum, seg) => sum + seg.germanText.replace(/\s/g, "").length,
       0,
     );
 

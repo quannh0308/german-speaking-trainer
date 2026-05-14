@@ -2,11 +2,11 @@ import { useEffect, useState } from 'react';
 import {
   getScoresSummary,
   getWeeklyScores,
-} from '../services/scores-api';
+} from '../services/api-provider';
 import type {
   ScoresSummary,
   WeeklyScoreEntry,
-} from '../services/scores-api';
+} from '../services/api-provider';
 import CumulativeScore from '../components/scores/CumulativeScore';
 import WeeklyChart from '../components/scores/WeeklyChart';
 import ContentScoreList from '../components/scores/ContentScoreList';

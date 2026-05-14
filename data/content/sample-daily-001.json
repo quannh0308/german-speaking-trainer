@@ -1,0 +1,80 @@
+{
+  "contentItem": {
+    "PK": "CONTENT#sample-daily-001",
+    "SK": "META",
+    "title": "Im Supermarkt einkaufen",
+    "topic": "daily",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "mediaUrl": "content/sample-daily-001.mp3",
+    "coverImageUrl": "content/sample-daily-001.jpg",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 144,
+    "createdAt": "2026-05-14T10:00:00.000Z"
+  },
+  "segments": [
+    {
+      "PK": "CONTENT#sample-daily-001",
+      "SK": "SEG#0000",
+      "germanText": "Guten Tag, ich möchte bitte zwei Brötchen und ein Brot.",
+      "englishTranslation": "Good day, I would like two rolls and a bread, please.",
+      "startTime": 0,
+      "endTime": 4200,
+      "words": [
+        { "german": "Guten", "english": "Good", "startTime": 0, "endTime": 500 },
+        { "german": "Tag", "english": "day", "startTime": 500, "endTime": 900 },
+        { "german": "ich", "english": "I", "startTime": 1000, "endTime": 1200 },
+        { "german": "möchte", "english": "would like", "startTime": 1200, "endTime": 1700 },
+        { "german": "bitte", "english": "please", "startTime": 1700, "endTime": 2100 },
+        { "german": "zwei", "english": "two", "startTime": 2100, "endTime": 2500 },
+        { "german": "Brötchen", "english": "rolls", "startTime": 2500, "endTime": 3100 },
+        { "german": "und", "english": "and", "startTime": 3100, "endTime": 3300 },
+        { "german": "ein", "english": "a", "startTime": 3300, "endTime": 3500 },
+        { "german": "Brot", "english": "bread", "startTime": 3500, "endTime": 4200 }
+      ]
+    },
+    {
+      "PK": "CONTENT#sample-daily-001",
+      "SK": "SEG#0001",
+      "germanText": "Haben Sie auch frische Milch? Die kostet einen Euro fünfzig.",
+      "englishTranslation": "Do you also have fresh milk? It costs one euro fifty.",
+      "startTime": 4500,
+      "endTime": 8800,
+      "words": [
+        { "german": "Haben", "english": "Have", "startTime": 4500, "endTime": 4900 },
+        { "german": "Sie", "english": "you", "startTime": 4900, "endTime": 5100 },
+        { "german": "auch", "english": "also", "startTime": 5100, "endTime": 5400 },
+        { "german": "frische", "english": "fresh", "startTime": 5400, "endTime": 5900 },
+        { "german": "Milch", "english": "milk", "startTime": 5900, "endTime": 6400 },
+        { "german": "Die", "english": "It", "startTime": 6600, "endTime": 6800 },
+        { "german": "kostet", "english": "costs", "startTime": 6800, "endTime": 7300 },
+        { "german": "einen", "english": "one", "startTime": 7300, "endTime": 7600 },
+        { "german": "Euro", "english": "euro", "startTime": 7600, "endTime": 7900 },
+        { "german": "fünfzig", "english": "fifty", "startTime": 7900, "endTime": 8800 }
+      ]
+    },
+    {
+      "PK": "CONTENT#sample-daily-001",
+      "SK": "SEG#0002",
+      "germanText": "Danke schön, das ist alles. Kann ich mit Karte bezahlen?",
+      "englishTranslation": "Thank you very much, that is all. Can I pay by card?",
+      "startTime": 9100,
+      "endTime": 13000,
+      "words": [
+        { "german": "Danke", "english": "Thank", "startTime": 9100, "endTime": 9500 },
+        { "german": "schön", "english": "you", "startTime": 9500, "endTime": 9900 },
+        { "german": "das", "english": "that", "startTime": 10100, "endTime": 10300 },
+        { "german": "ist", "english": "is", "startTime": 10300, "endTime": 10500 },
+        { "german": "alles", "english": "all", "startTime": 10500, "endTime": 11000 },
+        { "german": "Kann", "english": "Can", "startTime": 11200, "endTime": 11500 },
+        { "german": "ich", "english": "I", "startTime": 11500, "endTime": 11700 },
+        { "german": "mit", "english": "by", "startTime": 11700, "endTime": 11900 },
+        { "german": "Karte", "english": "card", "startTime": 11900, "endTime": 12400 },
+        { "german": "bezahlen", "english": "pay", "startTime": 12400, "endTime": 13000 }
+      ]
+    }
+  ]
+}

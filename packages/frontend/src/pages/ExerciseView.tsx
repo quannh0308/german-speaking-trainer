@@ -3,10 +3,8 @@ import { useParams, useNavigate } from 'react-router-dom';
 import {
   getExercises,
   submitExercises,
-  type Exercise,
-  type ExerciseSet,
-  type ExerciseResult,
-} from '../services/exercises-api';
+} from '../services/api-provider';
+import type { Exercise, ExerciseSet, ExerciseResult } from '../services/api-provider';
 import VocabularyExercise from '../components/exercises/VocabularyExercise';
 import FillBlankExercise from '../components/exercises/FillBlankExercise';
 import ListeningExercise from '../components/exercises/ListeningExercise';

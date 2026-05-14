@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { generateExercises } from '../services/exercises-api';
+import { generateExercises } from '../services/api-provider';
 
 export interface UseExerciseGenerationReturn {
   /** Trigger exercise generation for the given session */

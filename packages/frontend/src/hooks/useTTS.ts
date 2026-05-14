@@ -1,5 +1,5 @@
 import { useState, useCallback, useRef } from 'react';
-import { getTTS } from '../services/translate-api';
+import { getTTS } from '../services/api-provider';
 
 export interface UseTTSReturn {
   /** Whether a TTS request is in progress */

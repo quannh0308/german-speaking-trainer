@@ -1,0 +1,10 @@
+PLACEHOLDER: sample-political-001.jpg
+
+This file represents the cover image for "Der Bundestag entscheidet".
+
+To generate real image:
+  1. Run content generation with AWS credentials
+  2. Amazon Bedrock (Titan Image Generator) creates a contextual thumbnail
+  3. Prompt: "German Bundestag parliament building, Reichstag dome, Berlin, clear sky"
+
+Expected format: JPEG, 512x512px, RGB

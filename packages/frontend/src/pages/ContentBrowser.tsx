@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import TopicTabs from '../components/TopicTabs';
 import ContentCard from '../components/ContentCard';
-import { listContent } from '../services/content-api';
-import type { ContentItem } from '../services/content-api';
+import { listContent } from '../services/api-provider';
+import type { ContentItem } from '../services/api-provider';
 
 const DIFFICULTIES = [
   { label: 'All', value: null },
