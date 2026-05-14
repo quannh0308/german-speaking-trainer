@@ -88,6 +88,38 @@ export async function analyzeRecording(
   return result;
 }
 
+// --- Async Analysis (start + poll pattern) ---
+
+const pendingJobs = new Map<string, { sessionId: string; segmentIndex: number; expectedText: string; pollCount: number }>();
+let jobCounter = 0;
+
+export async function startAnalysis(
+  sessionId: string,
+  segmentIndex: number,
+  expectedText: string,
+): Promise<{ jobId: string; status: string }> {
+  const jobId = `mock-job-${++jobCounter}`;
+  pendingJobs.set(jobId, { sessionId, segmentIndex, expectedText, pollCount: 0 });
+  return { jobId, status: 'IN_PROGRESS' };
+}
+
+export async function getAnalysisStatus(
+  _sessionId: string,
+  jobId: string,
+): Promise<{ jobId: string; status: string; segmentIndex?: number; score?: number; maxScore?: number; wordScores?: Array<{ expected: string; spoken: string; score: number; feedback?: string }> }> {
+  const job = pendingJobs.get(jobId);
+  if (!job) return { jobId, status: 'FAILED' };
+
+  job.pollCount++;
+  // Complete after 1 poll
+  if (job.pollCount >= 1) {
+    const result = await analyzeRecording(job.sessionId, job.segmentIndex, job.expectedText);
+    pendingJobs.delete(jobId);
+    return { jobId, status: 'COMPLETED', segmentIndex: result.segmentIndex, score: result.score, maxScore: result.maxScore, wordScores: result.wordScores };
+  }
+  return { jobId, status: 'IN_PROGRESS' };
+}
+
 // --- Mock Scoring API ---
 
 export async function getScoresSummary(): Promise<ScoresSummary> {

@@ -135,18 +135,68 @@ function uploadToS3(
   });
 }
 
+interface AnalyzeStartResponse {
+  jobId: string;
+  status: string;
+}
+
+interface AnalyzeStatusResponse {
+  jobId: string;
+  status: string;
+  segmentIndex?: number;
+  transcribedText?: string;
+  score?: number;
+  maxScore?: number;
+  wordScores?: WordFeedback[];
+  error?: string;
+}
+
 /**
- * Step 3: Call the analyze endpoint to trigger speech analysis.
+ * Step 3: Start async analysis and poll for completion.
+ * Polls every 2s, max 30 attempts (60s timeout).
  */
 async function triggerAnalysis(
   sessionId: string,
   segmentIndex: number,
   expectedText: string,
 ): Promise<RecordingAnalysisResult> {
-  return api.post<RecordingAnalysisResult>(
+  // Start the async job
+  const startResponse = await api.post<AnalyzeStartResponse>(
     `/sessions/${encodeURIComponent(sessionId)}/analyze`,
     { segmentIndex, expectedText },
   );
+
+  const { jobId } = startResponse;
+  const maxAttempts = 30;
+  const pollInterval = 2000;
+
+  // Poll for completion
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    await sleep(pollInterval);
+
+    const status = await api.get<AnalyzeStatusResponse>(
+      `/sessions/${encodeURIComponent(sessionId)}/analyze/${encodeURIComponent(jobId)}`,
+    );
+
+    if (status.status === 'COMPLETED') {
+      return {
+        segmentIndex: status.segmentIndex!,
+        score: status.score!,
+        maxScore: status.maxScore!,
+        wordScores: status.wordScores!,
+      };
+    }
+
+    if (status.status === 'FAILED') {
+      throw new Error(`Analysis failed: ${status.error ?? 'Unknown error'}`);
+    }
+  }
+
+  throw new Error('Analysis timed out after 60 seconds');
+}
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 // --- Public API ---

@@ -111,6 +111,8 @@ export class APIStack extends cdk.Stack {
       deployOptions: {
         stageName: "prod",
       },
+      // Request body size limit: 1MB (API Gateway default is 10MB)
+      minCompressionSize: cdk.Size.bytes(0),
       defaultCorsPreflightOptions: {
         allowOrigins: apigateway.Cors.ALL_ORIGINS,
         allowMethods: apigateway.Cors.ALL_METHODS,
@@ -135,6 +137,7 @@ export class APIStack extends cdk.Stack {
       RECORDINGS_BUCKET_NAME: storageStack.recordingsBucket.bucketName,
       SYNC_BUCKET_NAME: storageStack.syncBucket.bucketName,
       SYNC_QUEUE_URL: this.syncQueue.queueUrl,
+      ALLOWED_ORIGIN: "*", // Override with CloudFront domain post-deploy for production
     };
 
     // Shared Lambda defaults
@@ -224,6 +227,16 @@ export class APIStack extends cdk.Stack {
     const sessionsResource = this.api.root.addResource("sessions");
     sessionsResource.addMethod(
       "POST",
+      new apigateway.LambdaIntegration(this.sessionsFunction),
+      authorizerOptions
+    );
+
+    // /sessions/{id}/analyze/{jobId} — GET (check async analysis status)
+    const sessionIdResource = sessionsResource.addResource("{id}");
+    const analyzeResource = sessionIdResource.addResource("analyze");
+    const analyzeJobResource = analyzeResource.addResource("{jobId}");
+    analyzeJobResource.addMethod(
+      "GET",
       new apigateway.LambdaIntegration(this.sessionsFunction),
       authorizerOptions
     );

@@ -15,6 +15,7 @@ const envSchema = z.object({
   TTS_CACHE_BUCKET_NAME: z.string().min(1),
   SYNC_QUEUE_URL: z.string().min(1),
   AWS_REGION: z.string().min(1),
+  ALLOWED_ORIGIN: z.string().optional(),
 });
 
 export type Env = z.infer<typeof envSchema>;

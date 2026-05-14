@@ -5,6 +5,8 @@ import { getEnv } from "../utils/env.js";
 import { transcribeAudio } from "../services/transcribe.js";
 import { scoreWithBedrock } from "../services/bedrock-scoring.js";
 import { calculateSegmentScore } from "../services/scoring-engine.js";
+import { corsHeaders } from "../utils/cors.js";
+import { sanitizeInput } from "../utils/sanitize.js";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -55,6 +57,9 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       return response(400, { error: "expectedText is required." });
     }
 
+    // Sanitize user input before passing to Bedrock
+    const sanitizedExpectedText = sanitizeInput(expectedText.trim());
+
     // Construct S3 key for the recording
     const recordingKey = `recordings/${sessionId}/seg-${segmentIndex}.webm`;
 
@@ -64,14 +69,14 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     // Step 2: Score with Bedrock (compare transcription vs expected text)
     const bedrockResult = await scoreWithBedrock(
       transcription.transcribedText,
-      expectedText.trim(),
+      sanitizedExpectedText,
     );
 
     // Step 3: Calculate the normalized segment score
     const segmentScore = calculateSegmentScore(
       segmentIndex,
       bedrockResult.wordScores,
-      expectedText.trim(),
+      sanitizedExpectedText,
     );
 
     // Step 4: Store the segment score result in the Sessions table
@@ -121,8 +126,7 @@ function response(statusCode: number, body: unknown) {
     statusCode,
     headers: {
       "Content-Type": "application/json",
-      "Access-Control-Allow-Origin": "*",
-      "Access-Control-Allow-Headers": "Content-Type,Authorization",
+      ...corsHeaders(),
     },
     body: JSON.stringify(body),
   };
