@@ -62,6 +62,35 @@ packages/
 └── shared/            Shared TypeScript types
 ```
 
+## Speaking Player Architecture (Spec 11)
+
+The core learning experience uses a state machine pattern:
+
+```
+┌──────┐    ┌─────────┐    ┌────────┐    ┌───────────┐    ┌─────────┐
+│ idle │───>│ playing │───>│ paused │───>│ recording │───>│ scoring │
+└──────┘    └─────────┘    └────────┘    └───────────┘    └────┬────┘
+                                                               │
+                                              ┌────────────────┘
+                                              ▼
+                                    ┌──────────────────┐
+                                    │ next segment OR  │
+                                    │ session complete  │
+                                    └──────────────────┘
+```
+
+Key components:
+- `useSessionStateMachine` — orchestrates segment-by-segment flow
+- `useKeyboardShortcuts` — Space (play/pause), R (record), Escape (cancel)
+- `SessionControls` — playback speed (0.5x–1.5x), mic level indicator
+- `session-recovery.ts` — localStorage checkpoint, resume prompt on reload
+
+## UX Layer (Spec 13)
+
+- **Dark mode**: CSS custom properties + system preference detection + manual toggle (Settings page)
+- **Onboarding**: First-time user detection via localStorage flag, guided walkthrough
+- **Session recovery**: Periodic checkpoint to localStorage, resume prompt if session interrupted
+
 ## Component Relationships
 
 ### Frontend → Backend
@@ -74,18 +103,26 @@ packages/
 - Dual-write service queues sync events to SQS for local store mirroring.
 
 ### Backend → AI Services
-- Scoring: Transcribe (speech-to-text) → Bedrock (pronunciation comparison).
+- Scoring: Transcribe (async start + poll) → Bedrock (pronunciation comparison).
 - Translation: Bedrock (Claude) with caching in DynamoDB.
 - TTS: Polly (German neural voice) with S3 caching.
 - Content generation: Bedrock (text) → Polly (audio) → Bedrock (images).
 
+### Security Layer (Spec 12)
+- **CORS**: `packages/backend/src/utils/cors.ts` — reads `ALLOWED_ORIGIN` env var (defaults to `*` for local dev, set to CloudFront domain in production)
+- **Input sanitization**: `packages/backend/src/utils/sanitize.ts` — strips control characters, limits string length before passing to Bedrock
+- **Request size limit**: API Gateway configured with 1MB max body
+- **Session ownership**: Recording handler validates session belongs to authenticated user
+
 ## Data Flow
 
-### Speaking Practice Flow
+### Speaking Practice Flow (Async)
 ```
 User records audio → S3 presigned upload → POST /sessions/{id}/analyze
-  → Transcribe (audio → text) → Bedrock (compare vs expected)
-  → Score calculated → DynamoDB write + SQS sync event → Response
+  → Returns 202 Accepted + jobId
+  → Frontend polls GET /sessions/{id}/analyze/{jobId} every 2s (max 30 attempts)
+  → Transcribe (audio → text, async job) → Bedrock (compare vs expected)
+  → Score calculated → DynamoDB write + SQS sync event → Poll returns result
 ```
 
 ### Content Generation Flow

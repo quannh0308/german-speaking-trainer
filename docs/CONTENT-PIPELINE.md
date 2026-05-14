@@ -132,3 +132,13 @@ Each content item is stored as `data/content/{contentId}.json`:
 | Recordings | WebM | `data/recordings/{sessionId}/seg-{n}.webm` |
 
 All binary media files are tracked by Git LFS (see `.gitattributes`).
+
+## Local Content Serving (No AWS)
+
+In local dev mode (`VITE_API_MODE=local`), the mock API serves content directly from `data/content/*.json`:
+- Content list/detail endpoints read JSON files from disk
+- Media URLs resolve to local file paths served by Vite's static file server
+- No network calls to AWS — fully offline capable
+- Sample content files (`sample-daily-001.json`, `sample-political-001.json`) included for development
+
+To add new local content, create a JSON file matching the schema above in `data/content/` with corresponding media files in `data/content/media/`.

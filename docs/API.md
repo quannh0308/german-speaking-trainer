@@ -144,7 +144,7 @@ Get a presigned URL to upload a recording.
 
 ### POST /sessions/{id}/analyze
 
-Trigger speech analysis for a recorded segment.
+Trigger speech analysis for a recorded segment. Returns immediately with a job ID (async pattern to avoid API Gateway 29s timeout).
 
 **Request Body:**
 ```json
@@ -154,29 +154,47 @@ Trigger speech analysis for a recorded segment.
 }
 ```
 
-**Response 200:**
+**Response 202 (Accepted):**
 ```json
 {
-  "segmentIndex": 0,
-  "score": 85,
-  "maxScore": 100,
-  "wordScores": [
-    { "expected": "Der", "spoken": "Der", "score": 1.0, "feedback": null },
-    { "expected": "Bundestag", "spoken": "Bundestag", "score": 0.5, "feedback": "Stress on second syllable" }
-  ],
-  "overallFeedback": "Good pronunciation overall"
+  "jobId": "string",
+  "status": "pending"
 }
 ```
 
 ### GET /sessions/{id}/analyze/{jobId}
 
-Poll async analysis job status.
+Poll async analysis job status. Frontend polls every 2s, max 30 attempts (60s timeout).
 
-**Response 200:**
+**Response 200 (pending):**
 ```json
 {
-  "status": "pending|complete|failed",
-  "result": { "..." }
+  "status": "pending"
+}
+```
+
+**Response 200 (complete):**
+```json
+{
+  "status": "complete",
+  "result": {
+    "segmentIndex": 0,
+    "score": 85,
+    "maxScore": 100,
+    "wordScores": [
+      { "expected": "Der", "spoken": "Der", "score": 1.0, "feedback": null },
+      { "expected": "Bundestag", "spoken": "Bundestag", "score": 0.5, "feedback": "Stress on second syllable" }
+    ],
+    "overallFeedback": "Good pronunciation overall"
+  }
+}
+```
+
+**Response 200 (failed):**
+```json
+{
+  "status": "failed",
+  "error": "Transcription timed out"
 }
 ```
 
@@ -337,6 +355,25 @@ Generate TTS audio for German text.
   "audioUrl": "string (presigned S3 URL to mp3)"
 }
 ```
+
+## Security
+
+### CORS
+All Lambda responses include CORS headers via `packages/backend/src/utils/cors.ts`:
+- **Local dev**: `Access-Control-Allow-Origin: *`
+- **Production**: `Access-Control-Allow-Origin: https://{cloudfront-domain}` (set via `ALLOWED_ORIGIN` env var)
+
+### Input Sanitization
+Endpoints that pass user input to Bedrock (translate, session-analyze, exercises-generate) apply sanitization via `packages/backend/src/utils/sanitize.ts`:
+- Strips control characters (U+0000–U+001F except newline/tab)
+- Limits string length (configurable, default 10,000 chars)
+- Prevents prompt injection attempts
+
+### Request Size Limit
+API Gateway enforces a **1MB** maximum request body size.
+
+### Session Ownership
+The `POST /sessions/{id}/recordings` handler validates that the session belongs to the authenticated user before generating a presigned upload URL.
 
 ## Error Responses
 

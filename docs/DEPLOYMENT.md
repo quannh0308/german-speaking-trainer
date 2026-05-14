@@ -7,6 +7,29 @@
 - Node.js 20+
 - An AWS account (personal or Merlon burner account)
 
+## Local-Only Mode (No AWS Required)
+
+The app runs fully locally without any AWS account:
+
+```bash
+npm install
+cd packages/frontend
+VITE_API_MODE=local npx vite
+```
+
+This provides:
+- Content browsing from `data/content/*.json`
+- Mock scoring (deterministic ~80% scores)
+- Mock auth (always authenticated)
+- Mock TTS (silent/placeholder)
+- Full UI including speaking player, exercises, dark mode, keyboard shortcuts
+
+**Limitations in local mode:**
+- No real speech-to-text (can't validate pronunciation)
+- No AI-generated feedback
+- No real TTS audio playback
+- Content must be manually created or pre-generated
+
 ## First-Time Setup
 
 ### 1. Bootstrap CDK

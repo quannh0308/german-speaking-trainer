@@ -71,10 +71,40 @@ npx vitest run --reporter=verbose
 | Utils | local-store, media-download, audio-extract, transcription, thumbnail, import-store, prompt |
 | Integration | sync-cycle |
 
-### `packages/frontend`
+### `packages/frontend` (~8 test files)
 
-- Component tests using @testing-library/react
-- Service mock tests
+| Area | Tests |
+|------|-------|
+| Services | mock-api, session-recovery |
+| Hooks | useKeyboardShortcuts, useSessionStateMachine |
+| Components | Onboarding, SpeakingPlayer |
+| Pages | SpeakingPlayer (integration) |
+
+## Testing Local Dev Mode
+
+The mock API (`packages/frontend/src/services/mock-api.ts`) simulates all backend endpoints:
+- Reads content from `data/content/*.json`
+- Returns deterministic scores (~80%) for recording analysis
+- Simulates async Transcribe pattern (immediate completion after 1 poll)
+- Bypasses auth (always returns mock user)
+
+To test local mode specifically:
+```bash
+cd packages/frontend
+VITE_API_MODE=local npx vitest run
+```
+
+## Testing Session State Machine
+
+The `useSessionStateMachine` hook has dedicated tests covering:
+- State transitions (idle → playing → paused → recording → scoring)
+- Segment advancement
+- Error recovery
+- Session completion
+
+```bash
+npx vitest run packages/frontend/src/hooks/useSessionStateMachine.test.ts
+```
 
 ## Mocking Patterns
 
@@ -148,3 +178,5 @@ describe('myHandler', () => {
 - Frontend tests require jsdom environment (configured globally)
 - No end-to-end tests yet (would require deployed infrastructure)
 - Transcribe/Polly responses are fully mocked — no contract testing against real AWS
+- Dark mode tests rely on `matchMedia` mock (jsdom doesn't support it natively)
+- Session recovery tests use fake timers for checkpoint intervals

@@ -69,6 +69,7 @@ npx vite
 | `AUDIO_CACHE_BUCKET` | S3 TTS cache bucket |
 | `RECORDINGS_BUCKET` | S3 recordings bucket |
 | `SYNC_QUEUE_URL` | SQS dual-write queue URL |
+| `ALLOWED_ORIGIN` | CORS allowed origin (CloudFront domain in prod, `*` locally) |
 
 ## Project Structure
 
@@ -150,3 +151,37 @@ npx ts-node src/commands/import-content.ts --url "https://..." --license persona
 - Backend: Lambda logs go to CloudWatch. Use `aws logs tail` for live tailing.
 - Local mode: All mock API logic is in `packages/frontend/src/services/mock-api.ts`.
 - Tests: Run `npx vitest --ui` for the Vitest UI dashboard.
+
+## Keyboard Shortcuts (Speaking Player)
+
+| Key | Action |
+|-----|--------|
+| `Space` | Play / Pause |
+| `R` | Start / Stop recording |
+| `Escape` | Cancel current recording |
+| `←` / `→` | Previous / Next segment |
+
+Implemented in `packages/frontend/src/hooks/useKeyboardShortcuts.ts`.
+
+## Dark Mode
+
+The app supports system preference detection and manual toggle:
+- CSS custom properties define all colors
+- Toggle in Settings page (`packages/frontend/src/pages/Settings.tsx`)
+- Preference stored in localStorage
+- Tailwind `dark:` variants used throughout components
+
+## Session Recovery
+
+If the browser tab crashes or is accidentally closed during a session:
+- `session-recovery.ts` checkpoints progress to localStorage every segment
+- On reload, a resume prompt appears if an incomplete session is detected
+- User can resume from last checkpoint or start fresh
+
+## Onboarding
+
+First-time users see a guided walkthrough (`packages/frontend/src/components/Onboarding.tsx`):
+- Detected via localStorage flag
+- Explains the speaking practice flow
+- Shows mic permission prompt
+- Dismissed permanently after completion

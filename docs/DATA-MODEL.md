@@ -183,3 +183,32 @@ When Lambda writes to DynamoDB or S3, it also sends a sync event to SQS. A sync 
 - `sync:push` overwrites AWS state with local state
 - `sync:pull` overwrites local state with AWS state
 - No automatic merge — user chooses direction
+
+## localStorage Schema (Frontend)
+
+The frontend uses localStorage for client-side persistence:
+
+| Key | Type | Purpose |
+|-----|------|---------|
+| `german-trainer:session-checkpoint` | JSON | Session recovery checkpoint (contentId, segmentIndex, scores so far) |
+| `german-trainer:onboarding-complete` | boolean | Whether onboarding has been dismissed |
+| `german-trainer:theme` | `"light"` \| `"dark"` \| `"system"` | Dark mode preference |
+| `german-trainer:playback-speed` | number | Last used playback speed (0.5–1.5) |
+
+### Session Checkpoint Format
+
+```json
+{
+  "sessionId": "string",
+  "contentId": "string",
+  "currentSegment": 3,
+  "segmentScores": [
+    { "segmentIndex": 0, "score": 85, "maxScore": 100 },
+    { "segmentIndex": 1, "score": 72, "maxScore": 100 },
+    { "segmentIndex": 2, "score": 91, "maxScore": 100 }
+  ],
+  "timestamp": "2026-05-14T10:30:00.000Z"
+}
+```
+
+Checkpoints are written after each segment completion. On page reload, if a checkpoint exists and is less than 24 hours old, the user is prompted to resume.
