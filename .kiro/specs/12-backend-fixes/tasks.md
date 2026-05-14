@@ -26,27 +26,27 @@
 - [ ] 1.8 Git commit and push: `git add -A` then `git commit -m "fix(12.1): standardize maxScore calculation"` then `git push`
 
 ## Task 2: Convert Transcribe to async pattern
-- [ ] 2.1 Refactor `packages/backend/src/services/transcribe.ts` — replace synchronous polling with start-job + callback pattern
-- [ ] 2.2 Create `packages/backend/src/handlers/session-analyze-start.ts` — starts Transcribe job, stores job ID in DynamoDB, returns 202 Accepted with job ID
-- [ ] 2.3 Create `packages/backend/src/handlers/session-analyze-status.ts` — GET endpoint that checks Transcribe job status and returns result when complete
-- [ ] 2.4 Update `packages/infrastructure/` CDK stack — add new Lambda for status endpoint, add API Gateway route `GET /sessions/{id}/analyze/{jobId}`
-- [ ] 2.5 Update frontend `recording-flow.ts` — poll status endpoint every 2s until complete (max 30 attempts = 60s timeout)
-- [ ] 2.6 Update mock API to simulate async pattern (immediate completion after 1 poll)
-- [ ] 2.7 Update all affected unit tests
-- [ ] 2.8 Git commit and push: `git add -A` then `git commit -m "fix(12.2): async Transcribe pattern"` then `git push`
+- [x] 2.1 Refactor `packages/backend/src/services/transcribe.ts` — replace synchronous polling with start-job + callback pattern
+- [x] 2.2 Create `packages/backend/src/handlers/session-analyze-start.ts` — starts Transcribe job, stores job ID in DynamoDB, returns 202 Accepted with job ID
+- [x] 2.3 Create `packages/backend/src/handlers/session-analyze-status.ts` — GET endpoint that checks Transcribe job status and returns result when complete
+- [x] 2.4 Update `packages/infrastructure/` CDK stack — add new Lambda for status endpoint, add API Gateway route `GET /sessions/{id}/analyze/{jobId}`
+- [x] 2.5 Update frontend `recording-flow.ts` — poll status endpoint every 2s until complete (max 30 attempts = 60s timeout)
+- [x] 2.6 Update mock API to simulate async pattern (immediate completion after 1 poll)
+- [x] 2.7 Update all affected unit tests
+- [x] 2.8 Git commit and push: `git add -A` then `git commit -m "fix(12.2): async Transcribe pattern"` then `git push`
 
 ## Task 3: Security hardening
-- [ ] 3.1 Create `packages/backend/src/utils/cors.ts` — CORS helper that reads allowed origin from environment variable `ALLOWED_ORIGIN` (defaults to `*` for local dev)
-- [ ] 3.2 Update all Lambda handlers to use the CORS helper instead of hardcoded `*`
-- [ ] 3.3 Update CDK stack to pass CloudFront domain as `ALLOWED_ORIGIN` env var to all Lambdas
-- [ ] 3.4 Create `packages/backend/src/utils/sanitize.ts` — input sanitization utility that strips control characters and limits string length
-- [ ] 3.5 Apply sanitization to all endpoints that pass user input to Bedrock prompts: translate, session-analyze, exercises-generate
-- [ ] 3.6 Add request body size validation (max 1MB) to API Gateway configuration in CDK
-- [ ] 3.7 Add session ownership validation to session-recording handler — verify session belongs to authenticated user before generating presigned URL
-- [ ] 3.8 Write unit tests for CORS helper and sanitization utility
-- [ ] 3.9 Git commit and push: `git add -A` then `git commit -m "fix(12.3): security hardening"` then `git push`
+- [x] 3.1 Create `packages/backend/src/utils/cors.ts` — CORS helper that reads allowed origin from environment variable `ALLOWED_ORIGIN` (defaults to `*` for local dev)
+- [x] 3.2 Update all Lambda handlers to use the CORS helper instead of hardcoded `*`
+- [x] 3.3 Update CDK stack to pass CloudFront domain as `ALLOWED_ORIGIN` env var to all Lambdas
+- [x] 3.4 Create `packages/backend/src/utils/sanitize.ts` — input sanitization utility that strips control characters and limits string length
+- [x] 3.5 Apply sanitization to all endpoints that pass user input to Bedrock prompts: translate, session-analyze, exercises-generate
+- [x] 3.6 Add request body size validation (max 1MB) to API Gateway configuration in CDK
+- [x] 3.7 Add session ownership validation to session-recording handler — verify session belongs to authenticated user before generating presigned URL
+- [x] 3.8 Write unit tests for CORS helper and sanitization utility
+- [x] 3.9 Git commit and push: `git add -A` then `git commit -m "fix(12.3): security hardening"` then `git push`
 
 ## Task 4: Verify backend fixes
-- [ ] 4.1 Run `npx tsc --noEmit` across backend and infrastructure packages
-- [ ] 4.2 Run `npx vitest run` — verify all tests pass
-- [ ] 4.3 Git commit and push: `git add -A` then `git commit -m "fix(12.4): verify backend fixes"` then `git push`
+- [x] 4.1 Run `npx tsc --noEmit` across backend and infrastructure packages
+- [x] 4.2 Run `npx vitest run` — verify all tests pass
+- [x] 4.3 Git commit and push: `git add -A` then `git commit -m "fix(12.4): verify backend fixes"` then `git push`
