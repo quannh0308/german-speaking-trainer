@@ -1,7 +1,15 @@
 import { NavLink, Outlet } from 'react-router-dom'
+import { useEffect } from 'react'
 import DisclaimerBanner from './DisclaimerBanner'
+import Onboarding from './Onboarding'
 
 function Layout() {
+  useEffect(() => {
+    const saved = localStorage.getItem('dark_mode');
+    const isDark = saved !== null ? saved === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.classList.toggle('dark', isDark);
+  }, []);
+
   const linkClasses = ({ isActive }: { isActive: boolean }) =>
     `px-3 py-2 rounded-md text-sm font-medium transition-colors ${
       isActive
@@ -10,8 +18,9 @@ function Layout() {
     }`
 
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50">
-      <nav className="bg-indigo-600 shadow-md">
+    <div className="min-h-screen flex flex-col bg-gray-50 dark:bg-gray-900">
+      <Onboarding />
+      <nav className="bg-indigo-600 dark:bg-indigo-900 shadow-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-8">

@@ -1,6 +1,26 @@
+import { resetOnboarding } from '../components/Onboarding'
+import { useState } from 'react'
+
 function Settings() {
+  const [darkMode, setDarkMode] = useState(() => {
+    const saved = localStorage.getItem('dark_mode');
+    if (saved !== null) return saved === 'true';
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  });
+
+  const toggleDarkMode = (enabled: boolean) => {
+    setDarkMode(enabled);
+    localStorage.setItem('dark_mode', String(enabled));
+    document.documentElement.classList.toggle('dark', enabled);
+  };
+
   const handleShowBanner = () => {
     localStorage.removeItem('disclaimer-dismissed')
+    window.location.reload()
+  }
+
+  const handleReplayOnboarding = () => {
+    resetOnboarding()
     window.location.reload()
   }
 
@@ -14,7 +34,24 @@ function Settings() {
       </div>
 
       <section>
-        <h3 className="text-xl font-semibold text-gray-900">
+        <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100">Appearance</h3>
+        <div className="mt-4 flex items-center gap-3">
+          <label className="text-sm text-gray-700 dark:text-gray-300">Dark Mode</label>
+          <button
+            type="button"
+            onClick={() => toggleDarkMode(!darkMode)}
+            className={`relative w-11 h-6 rounded-full transition-colors ${darkMode ? 'bg-indigo-600' : 'bg-gray-300'}`}
+            role="switch"
+            aria-checked={darkMode}
+            aria-label="Toggle dark mode"
+          >
+            <span className={`absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full transition-transform ${darkMode ? 'translate-x-5' : ''}`} />
+          </button>
+        </div>
+      </section>
+
+      <section>
+        <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100">
           Content Licensing
         </h3>
         <p className="mt-2 text-gray-600">
@@ -76,7 +113,7 @@ function Settings() {
           </div>
         </div>
 
-        <div className="mt-6">
+        <div className="mt-6 flex gap-3">
           <button
             type="button"
             onClick={handleShowBanner}
@@ -84,6 +121,14 @@ function Settings() {
           >
             Show Disclaimer Banner
           </button>
+          <button
+            type="button"
+            onClick={handleReplayOnboarding}
+            className="rounded-md bg-indigo-100 px-4 py-2 text-sm font-medium text-indigo-800 hover:bg-indigo-200 transition-colors"
+          >
+            Replay Onboarding
+          </button>
+        </div>
           <p className="mt-2 text-xs text-gray-500">
             Re-displays the licensing disclaimer banner at the top of the app.
           </p>
