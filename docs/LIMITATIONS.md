@@ -59,3 +59,11 @@
 3. **Why Browser Speech Recognition?** — Instant results (0 latency), free, no server cost. But only works on Chrome desktop for German. Acceptable tradeoff for MVP.
 
 4. **Why mock scoring fallback?** — Better UX to show approximate scores immediately than to show nothing or a loading spinner for 30s. Users can still practice the flow even when real scoring is unavailable.
+
+## Recently Addressed
+
+| Former Limitation | Resolution | Remaining Tradeoff |
+|---|---|---|
+| No phoneme-level scoring | SageMaker + Whisper + MFA (Spec 17) | Cold start 30-60s on first call |
+| Scoring timeout (29s) | Browser Speech API for instant scoring | Only works on Chrome desktop |
+| Slow Transcribe batch | Added streaming + browser fallback | iOS still uses batch (15-25s) |

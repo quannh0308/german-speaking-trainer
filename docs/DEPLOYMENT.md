@@ -168,3 +168,31 @@ All stacks use:
 - No hardcoded account IDs — uses CDK tokens (`Aws.ACCOUNT_ID`, `Aws.REGION`)
 - PAY_PER_REQUEST billing for DynamoDB (no provisioned capacity)
 - Point-in-time recovery enabled on all DynamoDB tables
+
+## Scoring Model Deployment
+
+### Prerequisites
+- Docker installed locally
+- AWS CLI configured with ECR access
+
+### Steps
+
+1. Build and push Docker container:
+```bash
+cd packages/scoring-model
+chmod +x build-and-push.sh
+./build-and-push.sh <account-id> us-east-1
+```
+
+2. Deploy SageMaker stack:
+```bash
+cd packages/infrastructure
+AWS_DEFAULT_REGION=us-east-1 npx cdk deploy GermanTrainer-Scoring
+```
+
+3. Verify endpoint:
+```bash
+aws sagemaker describe-endpoint --endpoint-name GermanTrainer-Scoring-endpoint --region us-east-1
+```
+
+**Note:** Docker is required for building the scoring container. The container is ~3-4GB due to ML models.

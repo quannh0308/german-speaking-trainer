@@ -153,3 +153,21 @@ POST /content/generate → Bedrock (generate German text + translation)
 | `AuthStack` | Cognito User Pool + App Client |
 | `AIStack` | IAM policies for Bedrock, Transcribe, Polly |
 | `FrontendStack` | CloudFront distribution + S3 static hosting |
+
+## Scoring Stack (GermanTrainer-Scoring)
+
+**Purpose:** Phoneme-level pronunciation assessment using ML models.
+
+**Components:**
+- ECR Repository: `german-trainer-scoring` (Docker container)
+- SageMaker Serverless Endpoint: Whisper + Montreal Forced Aligner
+- IAM Role: S3 read access to recordings bucket
+
+**Container:** Python 3.11 + Whisper tiny + MFA German models + Flask
+
+**Data Flow:**
+```
+Lambda → SageMaker InvokeEndpoint → Container reads audio from S3 → Whisper + MFA → Return scores
+```
+
+**Scaling:** Serverless (0 instances when idle, auto-scales on demand, max 2 concurrent)
