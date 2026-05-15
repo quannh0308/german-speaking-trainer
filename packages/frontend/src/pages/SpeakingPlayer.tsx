@@ -1,7 +1,7 @@
 import { useState, useCallback, useEffect, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { getContent, createSession, analyzeRecording } from '../services/api-provider';
-import type { ContentDetail, ContentSegment, ContentWord, AnalysisResult } from '../services/api-provider';
+import type { ContentDetail, ContentWord } from '../services/api-provider';
 import type { RecordingAnalysisResult } from '../services/recording-flow';
 import { useSessionStateMachine } from '../hooks/useSessionStateMachine';
 import { useRecorder } from '../hooks/useRecorder';
@@ -14,15 +14,11 @@ import { usePopoverPosition } from '../hooks/usePopoverPosition';
 import { useDismiss } from '../hooks/useDismiss';
 import ContentPlayer from '../components/player/ContentPlayer';
 import type { MediaPlayerHandle } from '../components/player/MediaPlayer';
-import VideoOverlay from '../components/player/VideoOverlay';
 import SubtitleText from '../components/player/SubtitleText';
 import TranscriptPanel from '../components/player/TranscriptPanel';
 import RecordingOverlay from '../components/player/RecordingOverlay';
-import Waveform from '../components/player/Waveform';
 import UploadProgress from '../components/player/UploadProgress';
 import RecordingError from '../components/player/RecordingError';
-import SegmentScore from '../components/player/SegmentScore';
-import WordFeedbackList from '../components/player/WordFeedback';
 import ScoreBreakdown from '../components/player/ScoreBreakdown';
 import SessionControls from '../components/player/SessionControls';
 import SessionComplete from '../components/player/SessionComplete';
@@ -44,11 +40,11 @@ export default function SpeakingPlayer() {
 
   // Score tracking
   const [segmentScores, setSegmentScores] = useState<Map<number, RecordingAnalysisResult>>(new Map());
-  const [showExercisePrompt, setShowExercisePrompt] = useState(false);
+  const [showExercisePrompt] = useState(false);
 
   // Recording flow state
   const [flowStep, setFlowStep] = useState<RecordingFlowStep>('getting-upload-url');
-  const [uploadPercent, setUploadPercent] = useState(0);
+  const [uploadPercent] = useState(0);
   const [flowError, setFlowError] = useState<string | null>(null);
 
   // Playback speed (persisted)
@@ -100,6 +96,11 @@ export default function SpeakingPlayer() {
     },
     popoverRef,
   });
+
+  // Handle next segment from score view
+  const handleNextSegment = useCallback(() => {
+    sm.nextSegment();
+  }, [sm]);
 
   // Exercise generation
   const { generate: generateExercises, loading: exerciseLoading } = useExerciseGeneration(sessionId);
@@ -184,11 +185,6 @@ export default function SpeakingPlayer() {
     }, 100);
   }, [recorder, sm, sessionId, content]);
 
-  // Handle next segment from score view
-  const handleNextSegment = useCallback(() => {
-    sm.nextSegment();
-  }, [sm]);
-
   // Handle re-record
   const handleReRecord = useCallback(() => {
     recorder.reset();
@@ -269,11 +265,6 @@ export default function SpeakingPlayer() {
   const currentScore = segmentScores.get(sm.currentSegmentIndex);
   const totalScore = Array.from(segmentScores.values()).reduce((s, r) => s + r.score, 0);
   const totalMaxScore = Array.from(segmentScores.values()).reduce((s, r) => s + r.maxScore, 0);
-
-  // Determine recording state for RecordingOverlay
-  const recordingState = sm.state === 'RECORDING' ? 'recording' as const
-    : sm.state === 'ANALYZING' ? 'stopped' as const
-    : 'ready' as const;
 
   return (
     <div className="flex flex-col h-full" ref={containerRef}>
@@ -361,7 +352,7 @@ export default function SpeakingPlayer() {
       {(sm.state === 'PAUSED_FOR_RECORDING' || sm.state === 'SHOWING_SCORE') && (
         <SessionControls
           onReplay={handleReplay}
-          replayDisabled={sm.state === 'RECORDING' || sm.state === 'ANALYZING'}
+          replayDisabled={false}
           onReRecord={handleReRecord}
           onNextSegment={handleNextSegment}
           isLastSegment={sm.currentSegmentIndex >= content.segments.length - 1}

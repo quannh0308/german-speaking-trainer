@@ -105,11 +105,20 @@ export const handler: APIGatewayProxyHandler = async (event) => {
 
     const audioResults = await generateSegmentAudio(audioInputs);
 
-    // Step 4: Generate cover image
-    const imageResult = await generateImage(
-      body.topic,
-      generated.title,
-    );
+    // Step 4: Generate cover image (optional — skip if model unavailable)
+    let imageStoreResult: { key: string } | null = null;
+    try {
+      const imageResult = await generateImage(
+        body.topic,
+        generated.title,
+      );
+      imageStoreResult = await storeImageInS3(
+        contentId,
+        imageResult.imageBuffer,
+      );
+    } catch (imgErr) {
+      console.warn("Image generation skipped:", (imgErr as Error).message);
+    }
 
     // Step 5: Store audio segments in S3
     for (const audioSeg of audioResults) {
@@ -120,12 +129,6 @@ export const handler: APIGatewayProxyHandler = async (event) => {
         audioSeg.segmentIndex,
       );
     }
-
-    // Store cover image in S3
-    const imageStoreResult = await storeImageInS3(
-      contentId,
-      imageResult.imageBuffer,
-    );
 
     // Step 6: Build and store ContentItem + ContentSegments in DynamoDB
     // Compute segment boundaries from audio timing
@@ -152,8 +155,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       });
 
       return {
-        PK: `CONTENT#${contentId}`,
-        SK: `SEG#${index}`,
+        pk: `CONTENT#${contentId}`,
+        sk: `SEG#${index}`,
         germanText: seg.germanText,
         englishTranslation: translatedSeg?.englishTranslation ?? "",
         startTime,
@@ -172,14 +175,15 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const mediaUrl = `content/${contentId}/seg-0.mp3`;
 
     const contentItem = {
-      PK: `CONTENT#${contentId}`,
-      SK: "META",
+      pk: `CONTENT#${contentId}`,
+      sk: "META",
+      id: contentId,
       title: generated.title,
       topic: body.topic,
       difficulty: body.difficulty,
       mediaType: "audio-with-image",
       mediaUrl,
-      coverImageUrl: imageStoreResult.key,
+      coverImageUrl: imageStoreResult?.key ?? "",
       license: "owned",
       sourceAttribution: "AI-generated",
       monetizable: true,
@@ -228,13 +232,15 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     }
 
     // Sync S3 writes (cover image + audio segments)
-    await sendSyncEvent({
-      type: "s3-write",
-      bucket: env.MEDIA_BUCKET_NAME,
-      key: imageStoreResult.key,
-      operation: "put",
-      timestamp: new Date().toISOString(),
-    });
+    if (imageStoreResult) {
+      await sendSyncEvent({
+        type: "s3-write",
+        bucket: env.MEDIA_BUCKET_NAME,
+        key: imageStoreResult.key,
+        operation: "put",
+        timestamp: new Date().toISOString(),
+      });
+    }
 
     for (const audioSeg of audioResults) {
       await sendSyncEvent({

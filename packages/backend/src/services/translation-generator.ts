@@ -16,7 +16,7 @@ const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
 });
 
-const MODEL_ID = "us.anthropic.claude-haiku-4-5-20251001-v1:0";
+const MODEL_ID = process.env.BEDROCK_MODEL_ID || "us.anthropic.claude-haiku-4-5-20251001-v1:0";
 
 /** Input segment for translation (German text with timing info) */
 export interface TranslationInput {

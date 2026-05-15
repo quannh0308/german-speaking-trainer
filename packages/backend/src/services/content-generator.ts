@@ -8,14 +8,14 @@
 
 import {
   BedrockRuntimeClient,
-  ConverseCommand,
+  InvokeModelCommand,
 } from "@aws-sdk/client-bedrock-runtime";
 
 const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
 });
 
-const MODEL_ID = "us.anthropic.claude-haiku-4-5-20251001-v1:0";
+const MODEL_ID = process.env.BEDROCK_MODEL_ID || "us.anthropic.claude-haiku-4-5-20251001-v1:0";
 
 /** Supported topic categories for content generation */
 export type Topic = "political" | "science" | "daily";
@@ -247,20 +247,29 @@ export async function generateContent(
 ): Promise<ContentGenerationResult> {
   const prompt = buildGenerationPrompt(topic, difficulty);
 
-  const command = new ConverseCommand({
+  const requestBody = JSON.stringify({
+    anthropic_version: "bedrock-2023-05-31",
+    max_tokens: 4096,
+    messages: [{ role: "user", content: prompt }],
+  });
+
+  const command = new InvokeModelCommand({
     modelId: MODEL_ID,
-    messages: [{ role: "user", content: [{ text: prompt }] }],
-    inferenceConfig: { maxTokens: 2048 },
+    contentType: "application/json",
+    accept: "application/json",
+    body: new TextEncoder().encode(requestBody),
   });
 
   const response = await bedrockClient.send(command);
 
-  const textContent = response.output?.message?.content?.find((c) => c.text);
-  if (!textContent?.text) {
+  const responseBody = Buffer.from(response.body).toString("utf-8");
+  const parsed = JSON.parse(responseBody);
+  const textContent = parsed.content?.[0]?.text;
+  if (!textContent) {
     throw new Error(
       "Bedrock content generation response did not contain text content.",
     );
   }
 
-  return parseGenerationResponse(textContent.text, topic, difficulty);
+  return parseGenerationResponse(textContent, topic, difficulty);
 }

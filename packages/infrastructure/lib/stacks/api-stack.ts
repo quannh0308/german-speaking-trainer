@@ -138,6 +138,7 @@ export class APIStack extends cdk.Stack {
       SYNC_BUCKET_NAME: storageStack.syncBucket.bucketName,
       SYNC_QUEUE_URL: this.syncQueue.queueUrl,
       ALLOWED_ORIGIN: "*", // Override with CloudFront domain post-deploy for production
+      BEDROCK_MODEL_ID: "arn:aws:bedrock:us-east-1:181194338862:inference-profile/us.anthropic.claude-sonnet-4-6",
     };
 
     // Shared Lambda defaults
@@ -162,6 +163,8 @@ export class APIStack extends cdk.Stack {
       functionName: `${this.stackName}-content`,
       entry: path.join(handlersPath, "content.ts"),
       handler: "handler",
+      timeout: cdk.Duration.seconds(120),
+      memorySize: 256,
     });
 
     // Sessions Lambda

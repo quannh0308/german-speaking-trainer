@@ -1,7 +1,3 @@
-// Force deploy: 2026-05-14T20:42
-// Disable global fetch so AWS SDK uses Node.js HTTP handler instead of web streams
-(globalThis as any).fetch = undefined;
-
 import { APIGatewayProxyHandler } from "aws-lambda";
 import { handler as listHandler } from "./content-list.js";
 import { handler as getHandler } from "./content-get.js";

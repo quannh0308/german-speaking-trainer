@@ -60,7 +60,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     }
 
     // Build scan with filter expressions
-    const filterExpressions: string[] = ["SK = :sk"];
+    const filterExpressions: string[] = ["sk = :sk"];
     const expressionAttributeValues: Record<string, unknown> = {
       ":sk": "META",
     };

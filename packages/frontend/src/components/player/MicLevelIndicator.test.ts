@@ -18,7 +18,6 @@ describe('MicLevelIndicator', () => {
   });
 
   it('creates AudioContext from stream', async () => {
-    const stream = { getTracks: () => [] } as unknown as MediaStream;
     // Import dynamically to get fresh module with mocks
     const { default: MicLevelIndicator } = await import('./MicLevelIndicator');
     expect(MicLevelIndicator).toBeDefined();
