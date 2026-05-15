@@ -58,7 +58,7 @@ export class ScoringStack extends cdk.Stack {
         variantName: "default",
         serverlessConfig: {
           maxConcurrency: 2,
-          memorySizeInMb: 4096,
+          memorySizeInMb: 3072,
         },
       }],
     });
