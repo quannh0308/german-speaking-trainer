@@ -162,3 +162,16 @@ aws s3 sync dist/ s3://<bucket-name>/
 - 100+ commits on main
 - Specs 01-17 implemented
 - All code under personal GitHub identity (quannh0308)
+
+## Future Roadmap (Not Yet Implemented)
+
+| Priority | Feature | Spec | Effort | Notes |
+|----------|---------|------|--------|-------|
+| 1 | **Phoneme-level scoring** | Spec 17 (partial) | 1-2 days | MFA had Docker dependency issues. Need alternative aligner or fix conda conflicts. |
+| 2 | **Exercises after sessions** | Spec 06 (UI exists) | 2 days | Backend exercise generation via Bedrock exists but not wired to player flow. |
+| 3 | **Spaced repetition** | Not specced | 3 days | Track weak words, resurface in future sessions. Needs new DynamoDB schema. |
+| 4 | **Video content import** | Spec 08 (partial) | 3 days | YouTube/DW import CLI, extract audio, generate timestamps. |
+| 5 | **Mobile-optimized UI** | Not specced | 2 days | Current UI works on mobile but not optimized (buttons too small, layout issues). |
+| 6 | **Multi-user registration** | Not specced | 1 day | Currently manual Cognito user creation. Need sign-up flow. |
+| 7 | **Offline mode** | Not specced | 5 days | Service worker + local audio cache for practice without internet. |
+| 8 | **Progress dashboard** | Not specced | 2 days | Weekly stats, streaks, weak areas visualization. |
