@@ -137,3 +137,23 @@ curl -X POST http://localhost:8080/invocations \
   ]
 }
 ```
+
+## Cost Optimization Notes
+
+### Current: Real-time Endpoint (always warm)
+- Instance: ml.m5.large (~$0.07/hr, ~$50/month)
+- On burner accounts: FREE (account pays, gets deleted weekly)
+- Latency: always 3-5s ✅
+
+### For Paid Accounts: Warm-up Ping Approach
+When moving to a personal paid AWS account, switch to serverless + warm-up ping:
+1. Change CDK back to `serverlessConfig` (scales to 0 when idle)
+2. Add a `/warm` API endpoint that pings SageMaker
+3. Frontend calls `/warm` when player page loads (background, non-blocking)
+4. By the time user finishes listening + recording (~30-60s), endpoint is warm
+5. Saves ~$50/month, 95% as reliable
+
+### Instance Type Selection
+- `ml.m5.large` (2 vCPU, 8GB RAM): sufficient for Whisper tiny + scoring
+- Whisper tiny model: 39M params, ~150MB RAM, ~2s inference on CPU
+- Could downgrade to `ml.t3.medium` for cheaper (~$0.03/hr) if latency acceptable

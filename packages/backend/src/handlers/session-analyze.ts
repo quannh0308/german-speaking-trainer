@@ -63,33 +63,54 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     // Construct S3 key for the recording (could be .webm or .ogg)
     const recordingKey = `recordings/${sessionId}/seg-${segmentIndex}.webm`;
 
-    // Scoring: use Transcribe directly (SageMaker serverless has 30-60s cold start, exceeds API Gateway 29s limit)
+    // Scoring: SageMaker (Whisper, always warm) → Transcribe fallback
     let transcription;
     let wordScores;
     let totalScore;
     let maxScore;
     let scoringMethodUsed = "transcribe-batch";
-    try {
-      transcription = await transcribeStreaming(recordingsBucket, recordingKey);
-      console.log("[Scoring] Streaming transcribe succeeded");
-      scoringMethodUsed = "transcribe-stream";
-    } catch (streamErr) {
-      console.warn("[Scoring] Streaming failed, falling back to batch:", (streamErr as Error).message);
-      transcription = await transcribeAudio(recordingsBucket, recordingKey);
-    }
 
-    // Confidence-based word scoring
-    const expectedWords = sanitizedExpectedText.split(/\s+/).filter(Boolean);
-    const spokenWords = transcription.words;
-    wordScores = expectedWords.map((expected, i) => {
-      const spoken = spokenWords[i];
-      if (!spoken) return { expected, spoken: "", score: 0, feedback: "word not spoken" };
-      const score = spoken.word.toLowerCase().replace(/[.,!?]/g, '') === expected.toLowerCase().replace(/[.,!?]/g, '')
-        ? spoken.confidence : 0.2;
-      return { expected, spoken: spoken.word, score, feedback: score >= 0.9 ? "excellent" : score >= 0.7 ? "good" : "needs improvement" };
-    });
-    maxScore = expectedWords.reduce((sum, w) => sum + w.length, 0);
-    totalScore = wordScores.reduce((sum, ws) => sum + ws.score * ws.expected.length, 0);
+    // Try SageMaker first (real-time endpoint, always warm, 3-5s)
+    try {
+      const sagemakerResult = await scorePronunciation(
+        recordingsBucket, recordingKey, sanitizedExpectedText, "de"
+      );
+      console.log("[Scoring] SageMaker succeeded");
+      scoringMethodUsed = "sagemaker";
+
+      const expectedWords = sanitizedExpectedText.split(/\s+/).filter(Boolean);
+      wordScores = sagemakerResult.words.map((w, i) => ({
+        expected: expectedWords[i] || w.word,
+        spoken: w.word,
+        score: w.wordScore,
+        feedback: w.wordScore >= 0.8 ? "excellent" : w.wordScore >= 0.5 ? "good" : "needs improvement",
+      }));
+      maxScore = expectedWords.reduce((sum, w) => sum + w.length, 0);
+      totalScore = wordScores.reduce((sum, ws) => sum + ws.score * ws.expected.length, 0);
+      transcription = { transcribedText: sagemakerResult.transcribedText };
+    } catch (sagemakerErr) {
+      console.warn("[Scoring] SageMaker failed, using Transcribe:", (sagemakerErr as Error).message);
+
+      // Fallback to Transcribe
+      try {
+        transcription = await transcribeStreaming(recordingsBucket, recordingKey);
+        scoringMethodUsed = "transcribe-stream";
+      } catch {
+        transcription = await transcribeAudio(recordingsBucket, recordingKey);
+      }
+
+      const expectedWords = sanitizedExpectedText.split(/\s+/).filter(Boolean);
+      const spokenWords = transcription.words;
+      wordScores = expectedWords.map((expected, i) => {
+        const spoken = spokenWords[i];
+        if (!spoken) return { expected, spoken: "", score: 0, feedback: "word not spoken" };
+        const score = spoken.word.toLowerCase().replace(/[.,!?]/g, '') === expected.toLowerCase().replace(/[.,!?]/g, '')
+          ? spoken.confidence : 0.2;
+        return { expected, spoken: spoken.word, score, feedback: score >= 0.9 ? "excellent" : score >= 0.7 ? "good" : "needs improvement" };
+      });
+      maxScore = expectedWords.reduce((sum, w) => sum + w.length, 0);
+      totalScore = wordScores.reduce((sum, ws) => sum + ws.score * ws.expected.length, 0);
+    }
 
     const segmentScore = { segmentIndex, score: totalScore, maxScore, wordScores, scoringMethod: scoringMethodUsed };
 
