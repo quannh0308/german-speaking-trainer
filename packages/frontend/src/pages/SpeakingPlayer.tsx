@@ -179,6 +179,7 @@ export default function SpeakingPlayer() {
       setSegIndex(i => i + 1);
       setWordScores([]);
       setSelectedWord(null);
+      setWordTranslation(null);
       setIsMock(false);
       setPhase('listen');
     }
@@ -187,7 +188,6 @@ export default function SpeakingPlayer() {
   // Re-record (try again)
   const tryAgain = useCallback(() => {
     setWordScores([]);
-    setSelectedWord(null);
     setIsMock(false);
     setPhase('speak');
   }, []);
@@ -324,9 +324,6 @@ export default function SpeakingPlayer() {
           <>
             <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">🎧 Listen</p>
             <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText)}</div>
-            {currentSegment.englishTranslation && (
-              <p className="text-sm text-gray-500 italic">{currentSegment.englishTranslation}</p>
-            )}
             <button onClick={playSegmentAudio} className="mt-3 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200">
               🔊 Listen Again
             </button>
