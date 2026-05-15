@@ -24,8 +24,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new GetCommand({
         TableName: env.EXERCISES_TABLE_NAME,
         Key: {
-          PK: `EXERCISE#${exerciseId}`,
-          SK: "META",
+          pk: `EXERCISE#${exerciseId}`,
+          sk: "META",
         },
       }),
     );

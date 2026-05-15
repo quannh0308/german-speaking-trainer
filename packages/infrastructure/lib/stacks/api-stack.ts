@@ -173,6 +173,8 @@ export class APIStack extends cdk.Stack {
       functionName: `${this.stackName}-sessions`,
       entry: path.join(handlersPath, "sessions.ts"),
       handler: "handler",
+      timeout: cdk.Duration.seconds(90),
+      memorySize: 256,
     });
 
     // Scores Lambda
@@ -227,6 +229,14 @@ export class APIStack extends cdk.Stack {
       authorizerOptions
     );
 
+    // /content/{id} — GET single content item
+    const contentIdResource = contentResource.addResource("{id}");
+    contentIdResource.addMethod(
+      "GET",
+      new apigateway.LambdaIntegration(this.contentFunction),
+      authorizerOptions
+    );
+
     // /sessions resource — POST
     const sessionsResource = this.api.root.addResource("sessions");
     sessionsResource.addMethod(
@@ -235,9 +245,26 @@ export class APIStack extends cdk.Stack {
       authorizerOptions
     );
 
-    // /sessions/{id}/analyze/{jobId} — GET (check async analysis status)
+    // /sessions/{id} — sub-resources
     const sessionIdResource = sessionsResource.addResource("{id}");
+
+    // /sessions/{id}/recordings — POST (get presigned upload URL)
+    const recordingsResource = sessionIdResource.addResource("recordings");
+    recordingsResource.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.sessionsFunction),
+      authorizerOptions
+    );
+
+    // /sessions/{id}/analyze — POST (start analysis)
     const analyzeResource = sessionIdResource.addResource("analyze");
+    analyzeResource.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.sessionsFunction),
+      authorizerOptions
+    );
+
+    // /sessions/{id}/analyze/{jobId} — GET (check async analysis status)
     const analyzeJobResource = analyzeResource.addResource("{jobId}");
     analyzeJobResource.addMethod(
       "GET",

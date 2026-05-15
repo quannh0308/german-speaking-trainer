@@ -239,8 +239,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new PutCommand({
         TableName: env.EXERCISES_TABLE_NAME,
         Item: {
-          PK: `EXERCISE#${exerciseId}`,
-          SK: "META",
+          pk: `EXERCISE#${exerciseId}`,
+          sk: "META",
           exerciseId,
           sessionId: sessionId.trim(),
           exercises,

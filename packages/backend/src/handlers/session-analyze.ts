@@ -84,8 +84,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new UpdateCommand({
         TableName: sessionsTable,
         Key: {
-          PK: `SESSION#${sessionId}`,
-          SK: "META",
+          pk: `SESSION#${sessionId}`,
+          sk: "META",
         },
         UpdateExpression:
           "SET #segments[#idx] = :segScore, #updatedAt = :now",

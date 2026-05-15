@@ -76,8 +76,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new PutCommand({
         TableName: sessionsTable,
         Item: {
-          PK: `SESSION#${sessionId}`,
-          SK: `JOB#${jobName}`,
+          pk: `SESSION#${sessionId}`,
+          sk: `JOB#${jobName}`,
           jobName,
           sessionId,
           segmentIndex,

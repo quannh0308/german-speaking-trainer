@@ -19,8 +19,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new GetCommand({
         TableName: tableName,
         Key: {
-          PK: `USER#${userId}`,
-          SK: "SUMMARY#CUMULATIVE",
+          pk: `USER#${userId}`,
+          sk: "SUMMARY#CUMULATIVE",
         },
       }),
     );
@@ -40,8 +40,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new GetCommand({
         TableName: tableName,
         Key: {
-          PK: `USER#${userId}`,
-          SK: `SUMMARY#WEEKLY#${yearWeek}`,
+          pk: `USER#${userId}`,
+          sk: `SUMMARY#WEEKLY#${yearWeek}`,
         },
       }),
     );
@@ -72,8 +72,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     );
 
     const recentScores = (recentScoresResult.Items ?? []).map((item) => ({
-      contentId: extractContentId(item.SK as string),
-      sessionId: extractSessionId(item.SK as string),
+      contentId: extractContentId(item.sk as string),
+      sessionId: extractSessionId(item.sk as string),
       totalScore: item.totalScore,
       maxScore: item.maxScore,
       completedAt: item.completedAt,

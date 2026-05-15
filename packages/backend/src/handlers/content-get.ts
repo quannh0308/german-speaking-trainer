@@ -20,7 +20,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const result = await docClient.send(
       new QueryCommand({
         TableName: tableName,
-        KeyConditionExpression: "PK = :pk",
+        KeyConditionExpression: "pk = :pk",
         ExpressionAttributeValues: {
           ":pk": `CONTENT#${contentId}`,
         },
@@ -30,16 +30,16 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const items = result.Items ?? [];
 
     // Separate META record from segment records
-    const metaRecord = items.find((item) => item.SK === "META");
+    const metaRecord = items.find((item) => item.sk === "META");
     if (!metaRecord) {
       return response(404, { error: "Content not found." });
     }
 
     const segments = items
-      .filter((item) => typeof item.SK === "string" && item.SK.startsWith("SEG#"))
+      .filter((item) => typeof item.sk === "string" && item.sk.startsWith("SEG#"))
       .sort((a, b) => {
-        const indexA = parseInt((a.SK as string).replace("SEG#", ""), 10);
-        const indexB = parseInt((b.SK as string).replace("SEG#", ""), 10);
+        const indexA = parseInt((a.sk as string).replace("SEG#", ""), 10);
+        const indexB = parseInt((b.sk as string).replace("SEG#", ""), 10);
         return indexA - indexB;
       });
 
@@ -56,11 +56,9 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     }
 
     return response(200, {
-      content: {
-        ...metaRecord,
-        mediaUrl: presignedMediaUrl ?? metaRecord.mediaUrl,
-        coverImageUrl: presignedCoverImageUrl ?? metaRecord.coverImageUrl,
-      },
+      ...metaRecord,
+      mediaUrl: presignedMediaUrl ?? metaRecord.mediaUrl,
+      coverImageUrl: presignedCoverImageUrl ?? metaRecord.coverImageUrl,
       segments,
     });
   } catch (err) {

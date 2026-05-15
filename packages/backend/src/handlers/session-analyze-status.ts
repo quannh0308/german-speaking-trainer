@@ -40,7 +40,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const jobRecord = await docClient.send(
       new GetCommand({
         TableName: sessionsTable,
-        Key: { PK: `SESSION#${sessionId}`, SK: `JOB#${jobId}` },
+        Key: { pk: `SESSION#${sessionId}`, sk: `JOB#${jobId}` },
       }),
     );
 
@@ -102,7 +102,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     await docClient.send(
       new UpdateCommand({
         TableName: sessionsTable,
-        Key: { PK: `SESSION#${sessionId}`, SK: "META" },
+        Key: { pk: `SESSION#${sessionId}`, sk: "META" },
         UpdateExpression: "SET #segments[#idx] = :segScore, #updatedAt = :now",
         ExpressionAttributeNames: {
           "#segments": "segments",

@@ -37,8 +37,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const createdAt = new Date().toISOString();
 
     const sessionRecord = {
-      PK: `SESSION#${sessionId}`,
-      SK: "META",
+      pk: `SESSION#${sessionId}`,
+      sk: "META",
       sessionId,
       userId,
       contentId: contentId.trim(),
@@ -55,7 +55,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     );
 
     return response(201, {
-      sessionId,
+      id: sessionId,
       contentId: contentId.trim(),
       status: "active",
       createdAt,
