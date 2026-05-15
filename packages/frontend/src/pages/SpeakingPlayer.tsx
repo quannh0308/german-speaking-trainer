@@ -196,7 +196,7 @@ export default function SpeakingPlayer() {
   const [wordTranslation, setWordTranslation] = useState<string | null>(null);
 
   const handleWordClick = useCallback(async (word: string, index: number) => {
-    setSelectedWord(prev => prev?.index === index ? null : { word, index });
+    setSelectedWord({ word, index });
     setWordTranslation(null);
 
     // TTS
@@ -213,7 +213,8 @@ export default function SpeakingPlayer() {
       const { api } = await import('../services/api');
       const result = await api.post<{ translation: string; partOfSpeech?: string }>('/translate', { text: word });
       setWordTranslation(result.partOfSpeech ? `${result.translation} (${result.partOfSpeech})` : result.translation);
-    } catch {
+    } catch (err) {
+      console.error('[Translate] Failed:', err);
       setWordTranslation('(translation unavailable)');
     }
   }, []);
@@ -393,22 +394,21 @@ export default function SpeakingPlayer() {
 
       {/* Word translation popover */}
       {selectedWord && (
-        <div className="bg-blue-50 rounded-lg p-3 text-center">
-          <span className="font-bold text-blue-900 text-lg">{selectedWord.word}</span>
-          {wordTranslation && (
-            <span className="text-blue-700 ml-2">= {wordTranslation}</span>
+        <div className="bg-blue-50 border-2 border-blue-200 rounded-lg p-4 text-center">
+          <span className="font-bold text-blue-900 text-xl">{selectedWord.word}</span>
+          {wordTranslation ? (
+            <span className="text-blue-700 text-lg ml-3">→ {wordTranslation}</span>
+          ) : (
+            <span className="text-blue-400 ml-3 animate-pulse">loading translation...</span>
           )}
-          {!wordTranslation && <span className="text-blue-400 ml-2 text-sm">translating...</span>}
         </div>
       )}
 
       {/* Full segment translation (always visible) */}
-      {currentSegment.englishTranslation && (
-        <div className="bg-gray-50 rounded-lg p-3 text-center text-sm text-gray-600 border border-gray-200">
-          <span className="text-xs uppercase text-gray-400 block mb-1">Translation</span>
-          {currentSegment.englishTranslation}
-        </div>
-      )}
+      <div className="bg-gray-50 rounded-lg p-3 text-center text-sm text-gray-600 border border-gray-200">
+        <span className="text-xs uppercase text-gray-400 block mb-1">📝 Segment Translation</span>
+        {currentSegment.englishTranslation || '(no translation available)'}
+      </div>
     </div>
   );
 }
