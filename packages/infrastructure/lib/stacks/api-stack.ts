@@ -382,6 +382,7 @@ export class APIStack extends cdk.Stack {
           "transcribe:StartTranscriptionJob",
           "transcribe:GetTranscriptionJob",
           "transcribe:DeleteTranscriptionJob",
+          "transcribe:StartStreamTranscription",
         ],
         resources: ["*"],
       })

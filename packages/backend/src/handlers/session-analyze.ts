@@ -2,6 +2,7 @@ import type { APIGatewayProxyHandler } from "aws-lambda";
 import { UpdateCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
+import { transcribeStreaming } from "../services/transcribe-streaming.js";
 import { transcribeAudio } from "../services/transcribe.js";
 import { corsHeaders } from "../utils/cors.js";
 import { sanitizeInput } from "../utils/sanitize.js";
@@ -58,11 +59,19 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     // Sanitize expected text
     const sanitizedExpectedText = sanitizeInput(expectedText.trim());
 
-    // Construct S3 key for the recording
+    // Construct S3 key for the recording (could be .webm or .ogg)
     const recordingKey = `recordings/${sessionId}/seg-${segmentIndex}.webm`;
 
-    // Step 1: Transcribe the audio recording (returns per-word confidence)
-    const transcription = await transcribeAudio(recordingsBucket, recordingKey);
+    // Step 1: Transcribe the audio recording
+    // Try streaming first (2-3s), fall back to batch (15-25s) if format unsupported
+    let transcription;
+    try {
+      transcription = await transcribeStreaming(recordingsBucket, recordingKey);
+      console.log("[Scoring] Streaming transcribe succeeded:", transcription.transcribedText.substring(0, 50));
+    } catch (streamErr) {
+      console.warn("[Scoring] Streaming failed, falling back to batch:", (streamErr as Error).message);
+      transcription = await transcribeAudio(recordingsBucket, recordingKey);
+    }
 
     // Step 2: Confidence-based pronunciation scoring
     // Align transcribed words to expected words and use Transcribe confidence as pronunciation score

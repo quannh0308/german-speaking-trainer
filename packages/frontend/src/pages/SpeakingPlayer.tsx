@@ -100,7 +100,10 @@ export default function SpeakingPlayer() {
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       streamRef.current = stream;
-      const recorder = new MediaRecorder(stream, { mimeType: 'audio/webm' });
+      const mimeType = MediaRecorder.isTypeSupported('audio/ogg;codecs=opus')
+        ? 'audio/ogg;codecs=opus'
+        : 'audio/webm;codecs=opus';
+      const recorder = new MediaRecorder(stream, { mimeType });
       mediaRecorderRef.current = recorder;
       recorder.start();
       setIsRecording(true);
@@ -130,11 +133,14 @@ export default function SpeakingPlayer() {
       try {
         const { api } = await import('../services/api');
 
+        // Determine content type from recording
+        const recordingType = blob.type || 'audio/webm';
+
         // Step 1: Get presigned upload URL
         console.log('[Scoring] Getting upload URL...');
         const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sessionId}/recordings`, {
           segmentIndex: segIndex,
-          contentType: 'audio/webm',
+          contentType: recordingType,
         });
         console.log('[Scoring] Upload URL received');
 
@@ -143,7 +149,7 @@ export default function SpeakingPlayer() {
         const uploadResult = await fetch(uploadResp.uploadUrl, {
           method: 'PUT',
           body: blob,
-          headers: { 'Content-Type': 'audio/webm' },
+          headers: { 'Content-Type': recordingType },
         });
         if (!uploadResult.ok) throw new Error(`Upload failed: ${uploadResult.status}`);
         console.log('[Scoring] Upload complete');
