@@ -42,7 +42,7 @@ export default function SpeakingPlayer() {
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
 
-  // Load content
+  // Load content + previous scores
   useEffect(() => {
     if (!contentId) return;
     (async () => {
@@ -51,6 +51,24 @@ export default function SpeakingPlayer() {
         setContent(detail);
         const session = await createSession(contentId).catch(() => null);
         if (session) { setSessionId(session.id); sessionIdRef.current = session.id; }
+
+        // Load previous scores for this content
+        try {
+          const { api } = await import('../services/api');
+          const result = await api.get<{ progress: Record<string, { totalScore: number; maxScore: number; segmentsCompleted: number }> }>('/scores');
+          const contentProgress = result.progress?.[contentId];
+          if (contentProgress && contentProgress.segmentsCompleted > 0) {
+            // Pre-fill segment scores (estimate per-segment from total)
+            const avgPct = contentProgress.maxScore > 0
+              ? Math.round((contentProgress.totalScore / contentProgress.maxScore) * 100) : 0;
+            const filled = Array.from({ length: contentProgress.segmentsCompleted }, () => avgPct);
+            setSegmentScores(filled);
+            // Start from first incomplete segment
+            const startSeg = Math.min(contentProgress.segmentsCompleted, detail.segments.length - 1);
+            setSegIndex(startSeg);
+          }
+        } catch { /* no previous scores, start fresh */ }
+
         setPhase('listen');
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Failed to load');
