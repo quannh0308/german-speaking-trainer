@@ -58,14 +58,23 @@ export async function scorePronunciation(
     Body: new TextEncoder().encode(payload),
   });
 
-  const response = await client.send(command);
+  // 15s timeout — if SageMaker is cold starting, fall back to Transcribe
+  const abortController = new AbortController();
+  const timeout = setTimeout(() => abortController.abort(), 15000);
 
-  const responseBody = new TextDecoder().decode(response.Body as Uint8Array);
-  const result = JSON.parse(responseBody) as SageMakerScoringResult;
+  try {
+    const response = await client.send(command, { abortSignal: abortController.signal });
+    clearTimeout(timeout);
+    const responseBody = new TextDecoder().decode(response.Body as Uint8Array);
+    const result = JSON.parse(responseBody) as SageMakerScoringResult;
 
-  if ((result as any).error) {
-    throw new Error(`SageMaker scoring error: ${(result as any).error}`);
+    if ((result as any).error) {
+      throw new Error(`SageMaker scoring error: ${(result as any).error}`);
+    }
+
+    return result;
+  } catch (err) {
+    clearTimeout(timeout);
+    throw err;
   }
-
-  return result;
 }
