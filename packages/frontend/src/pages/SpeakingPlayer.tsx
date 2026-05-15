@@ -30,6 +30,7 @@ export default function SpeakingPlayer() {
   const [isRecording, setIsRecording] = useState(false);
   const [wordScores, setWordScores] = useState<WordScore[]>([]);
   const [segmentScores, setSegmentScores] = useState<number[]>([]); // percentage per segment
+  const [sessionId, setSessionId] = useState<string | null>(null);
   const [isMock, setIsMock] = useState(false);
   const [selectedWord, setSelectedWord] = useState<{ word: string; index: number } | null>(null);
   const [recordingUrl, setRecordingUrl] = useState<string | null>(null);
@@ -46,7 +47,8 @@ export default function SpeakingPlayer() {
       try {
         const detail = await getContent(contentId);
         setContent(detail);
-        await createSession(contentId).catch(() => null);
+        const session = await createSession(contentId).catch(() => null);
+        if (session) setSessionId(session.id);
         setPhase('listen');
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Failed to load');
@@ -155,15 +157,38 @@ export default function SpeakingPlayer() {
       if (recordingUrl) URL.revokeObjectURL(recordingUrl);
       setRecordingUrl(URL.createObjectURL(blob));
 
-      // Use browser transcription for instant scoring (no server round-trip)
+      // Use browser transcription for instant scoring
       setTimeout(() => {
         const spokenText = recognizedTextRef.current;
-        console.log('[Scoring] Browser recognized:', spokenText);
+        console.log('[Scoring] Browser recognized:', JSON.stringify(spokenText));
 
         if (!currentSegment) { mockScore(); return; }
 
         const expectedWords = currentSegment.germanText.split(/\s+/).filter(Boolean);
         const spokenWords = spokenText.split(/\s+/).filter(Boolean);
+
+        // If speech recognition didn't work, use backend as fallback
+        if (!spokenText && sessionId) {
+          // Try backend scoring (async, may be slow)
+          (async () => {
+            try {
+              const { api } = await import('../services/api');
+              const recordingType = blob.type || 'audio/webm';
+              const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sessionId}/recordings`, { segmentIndex: segIndex, contentType: recordingType });
+              await fetch(uploadResp.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': recordingType } });
+              const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }> }>(`/sessions/${sessionId}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment.germanText });
+              const scores = result.wordScores.map(ws => ({ word: ws.expected, score: Math.round(ws.score * 100), feedback: ws.feedback, spoken: ws.spoken }));
+              setWordScores(scores);
+              setIsMock(false);
+              const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
+              setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
+              setPhase('score');
+            } catch { mockScore(); }
+          })();
+          return;
+        }
+
+        if (!spokenText) { mockScore(); return; }
 
         // Align spoken words to expected words
         const scores = expectedWords.map((expected, i) => {
@@ -199,7 +224,7 @@ export default function SpeakingPlayer() {
     };
 
     recorder.stop();
-  }, [segIndex, currentSegment, mockScore, recordingUrl]);
+  }, [segIndex, sessionId, currentSegment, mockScore, recordingUrl]);
 
   // Next segment
   const nextSegment = useCallback(() => {
