@@ -10,6 +10,13 @@ interface WordScore {
   score: number; // 0-100
 }
 
+// Points per difficulty
+const DIFFICULTY_POINTS: Record<string, number> = {
+  beginner: 15,
+  intermediate: 40,
+  advanced: 80,
+};
+
 export default function SpeakingPlayer() {
   const { id: contentId } = useParams<{ id: string }>();
   const navigate = useNavigate();
@@ -20,8 +27,10 @@ export default function SpeakingPlayer() {
   const [phase, setPhase] = useState<Phase>('loading');
   const [isRecording, setIsRecording] = useState(false);
   const [wordScores, setWordScores] = useState<WordScore[]>([]);
-  const [segmentScores, setSegmentScores] = useState<number[]>([]);
+  const [segmentScores, setSegmentScores] = useState<number[]>([]); // percentage per segment
   const [sessionId, setSessionId] = useState<string | null>(null);
+  const [isMock, setIsMock] = useState(false);
+  const [selectedWord, setSelectedWord] = useState<{ word: string; index: number } | null>(null);
 
   const audioRef = useRef<HTMLAudioElement>(null);
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
@@ -44,25 +53,28 @@ export default function SpeakingPlayer() {
   }, [contentId]);
 
   const currentSegment: ContentSegment | null = content?.segments[segIndex] ?? null;
+  const maxPoints = DIFFICULTY_POINTS[content?.difficulty ?? 'beginner'] ?? 15;
 
   // Play audio for current segment
-  useEffect(() => {
-    if (phase !== 'listen' || !content?.mediaUrl || !audioRef.current) return;
-    // Construct per-segment URL by replacing seg-0 with seg-{index}
+  const playSegmentAudio = useCallback(() => {
+    if (!content?.mediaUrl || !audioRef.current) return;
     const url = content.mediaUrl.replace(/seg-\d+/, `seg-${segIndex}`);
     audioRef.current.src = url;
-    audioRef.current.play().catch(() => {
-      // Autoplay blocked - user needs to interact first
-    });
-  }, [phase, segIndex, content?.mediaUrl]);
+    audioRef.current.play().catch(() => {});
+  }, [content?.mediaUrl, segIndex]);
+
+  useEffect(() => {
+    if (phase === 'listen') playSegmentAudio();
+  }, [phase, segIndex]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const handleAudioEnded = useCallback(() => {
     if (phase === 'listen') setPhase('speak');
   }, [phase]);
 
-  // Generate mock scores (fallback)
+  // Mock scoring fallback
   const mockScore = useCallback(() => {
     if (!currentSegment) return;
+    setIsMock(true);
     setPhase('scoring');
     setTimeout(() => {
       const words = currentSegment.germanText.split(/\s+/);
@@ -72,25 +84,24 @@ export default function SpeakingPlayer() {
       }));
       setWordScores(scores);
       const avg = Math.round(scores.reduce((s, w) => s + w.score, 0) / scores.length);
-      setSegmentScores(prev => [...prev, avg]);
+      setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, avg); return n; });
       setPhase('score');
-    }, 1500);
-  }, [currentSegment]);
+    }, 1000);
+  }, [currentSegment, segIndex]);
 
   // Start recording
   const startRecording = useCallback(async () => {
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       streamRef.current = stream;
-      const recorder = new MediaRecorder(stream);
+      const recorder = new MediaRecorder(stream, { mimeType: 'audio/webm' });
       mediaRecorderRef.current = recorder;
       recorder.start();
       setIsRecording(true);
     } catch {
-      // Mic access denied - skip to mock score
       mockScore();
     }
-  }, []);
+  }, [mockScore]);
 
   // Stop recording and score
   const stopRecording = useCallback(() => {
@@ -103,25 +114,33 @@ export default function SpeakingPlayer() {
         streamRef.current = null;
       }
       setIsRecording(false);
+      setIsMock(false);
       setPhase('scoring');
 
       const blob = e.data;
       try {
-        // Step 1: Get presigned upload URL
         const { api } = await import('../services/api');
+
+        // Step 1: Get presigned upload URL
+        console.log('[Scoring] Getting upload URL...');
         const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sessionId}/recordings`, {
           segmentIndex: segIndex,
           contentType: 'audio/webm',
         });
+        console.log('[Scoring] Upload URL received');
 
-        // Step 2: Upload recording to S3
-        await fetch(uploadResp.uploadUrl, {
+        // Step 2: Upload recording to S3 (no auth header!)
+        console.log('[Scoring] Uploading recording...');
+        const uploadResult = await fetch(uploadResp.uploadUrl, {
           method: 'PUT',
           body: blob,
           headers: { 'Content-Type': 'audio/webm' },
         });
+        if (!uploadResult.ok) throw new Error(`Upload failed: ${uploadResult.status}`);
+        console.log('[Scoring] Upload complete');
 
         // Step 3: Call analyze endpoint
+        console.log('[Scoring] Analyzing...');
         const result = await api.post<{
           segmentIndex: number;
           transcribedText: string;
@@ -132,19 +151,19 @@ export default function SpeakingPlayer() {
           segmentIndex: segIndex,
           expectedText: currentSegment?.germanText ?? '',
         });
+        console.log('[Scoring] Result:', result);
 
-        // Display real scores
         const scores = result.wordScores.map(ws => ({
           word: ws.word,
           score: Math.round((ws.score / Math.max(ws.maxScore, 1)) * 100),
         }));
         setWordScores(scores);
         const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
-        setSegmentScores(prev => [...prev, pct]);
+        setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
         setPhase('score');
       } catch (err) {
-        console.error('Scoring failed, using mock:', err);
-        mockScore(); // Fallback to mock if real scoring fails
+        console.error('[Scoring] Failed, using mock:', err);
+        mockScore();
       }
     };
 
@@ -159,23 +178,40 @@ export default function SpeakingPlayer() {
     } else {
       setSegIndex(i => i + 1);
       setWordScores([]);
+      setSelectedWord(null);
+      setIsMock(false);
       setPhase('listen');
     }
   }, [content, segIndex]);
 
-  // Skip recording (just show score)
-  const skipRecording = useCallback(() => {
-    mockScore();
-  }, [mockScore]);
+  // Re-record (try again)
+  const tryAgain = useCallback(() => {
+    setWordScores([]);
+    setSelectedWord(null);
+    setIsMock(false);
+    setPhase('speak');
+  }, []);
+
+  // Word click handler
+  const handleWordClick = useCallback((word: string, index: number) => {
+    setSelectedWord(prev => prev?.index === index ? null : { word, index });
+    // Use browser TTS as fallback
+    if ('speechSynthesis' in window) {
+      const utterance = new SpeechSynthesisUtterance(word);
+      utterance.lang = 'de-DE';
+      utterance.rate = 0.8;
+      speechSynthesis.speak(utterance);
+    }
+  }, []);
+
+  // --- RENDER ---
 
   if (error) {
     return (
       <div className="flex items-center justify-center h-full p-8">
         <div className="text-center">
           <p className="text-red-500 text-lg">{error}</p>
-          <button onClick={() => navigate('/')} className="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg">
-            Back to Library
-          </button>
+          <button onClick={() => navigate('/')} className="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg">Back to Library</button>
         </div>
       </div>
     );
@@ -191,115 +227,120 @@ export default function SpeakingPlayer() {
 
   // Session complete
   if (phase === 'complete') {
-    const totalScore = segmentScores.length > 0
-      ? Math.round(segmentScores.reduce((a, b) => a + b, 0) / segmentScores.length)
+    const totalPct = segmentScores.length > 0
+      ? Math.round(segmentScores.reduce((a, b) => a + (b ?? 0), 0) / segmentScores.length)
       : 0;
+    const totalPoints = segmentScores.reduce((sum, pct) => sum + Math.round(maxPoints * ((pct ?? 0) / 100)), 0);
+    const maxTotalPoints = content.segments.length * maxPoints;
+
     return (
       <div className="max-w-lg mx-auto p-6 text-center">
         <h2 className="text-2xl font-bold text-gray-900 mb-2">🎉 Session Complete!</h2>
-        <p className="text-gray-600 mb-6">{content.title}</p>
-        <div className="text-5xl font-bold text-indigo-600 mb-2">{totalScore}%</div>
-        <p className="text-gray-500 mb-6">Average Score</p>
+        <p className="text-gray-600 mb-4">{content.title}</p>
+        <div className="text-4xl font-bold text-indigo-600">{totalPoints} / {maxTotalPoints} pts</div>
+        <p className="text-gray-500 text-sm mb-6">({totalPct}% accuracy)</p>
         <div className="space-y-2 mb-8">
-          {segmentScores.map((score, i) => (
-            <div key={i} className="flex items-center gap-3">
-              <span className="text-sm text-gray-500 w-20">Segment {i + 1}</span>
-              <div className="flex-1 h-3 bg-gray-200 rounded-full overflow-hidden">
-                <div className="h-full bg-indigo-600 rounded-full" style={{ width: `${score}%` }} />
+          {segmentScores.map((pct, i) => {
+            const pts = Math.round(maxPoints * ((pct ?? 0) / 100));
+            return (
+              <div key={i} className="flex items-center gap-3">
+                <span className="text-sm text-gray-500 w-16">Seg {i + 1}</span>
+                <div className="flex-1 h-3 bg-gray-200 rounded-full overflow-hidden">
+                  <div className="h-full bg-indigo-600 rounded-full" style={{ width: `${pct ?? 0}%` }} />
+                </div>
+                <span className="text-sm font-medium w-20">{pts}/{maxPoints} pts</span>
               </div>
-              <span className="text-sm font-medium w-10">{score}%</span>
-            </div>
-          ))}
+            );
+          })}
         </div>
-        <button onClick={() => navigate('/')} className="px-6 py-3 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">
-          Back to Library
-        </button>
+        <button onClick={() => navigate('/')} className="px-6 py-3 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">Back to Library</button>
       </div>
     );
   }
 
+  // Render clickable words
+  const renderWords = (text: string, scores?: WordScore[]) => {
+    const words = text.split(/\s+/);
+    return words.map((word, i) => {
+      const ws = scores?.[i];
+      let colorClass = 'bg-gray-100 hover:bg-gray-200 text-gray-900';
+      if (ws) {
+        colorClass = ws.score >= 90 ? 'bg-green-100 text-green-800 hover:bg-green-200'
+          : ws.score >= 75 ? 'bg-yellow-100 text-yellow-800 hover:bg-yellow-200'
+          : 'bg-red-100 text-red-800 hover:bg-red-200';
+      }
+      return (
+        <button
+          key={i}
+          onClick={() => handleWordClick(word, i)}
+          className={`px-1.5 py-0.5 rounded text-base font-medium transition-colors ${colorClass} ${selectedWord?.index === i ? 'ring-2 ring-indigo-500' : ''}`}
+        >
+          {word}
+          {ws && <span className="text-xs ml-0.5 opacity-60">{ws.score}%</span>}
+        </button>
+      );
+    });
+  };
+
+  const segPoints = segmentScores[segIndex] != null
+    ? Math.round(maxPoints * (segmentScores[segIndex] / 100))
+    : null;
+
   return (
-    <div className="max-w-2xl mx-auto p-4 flex flex-col gap-6">
+    <div className="max-w-2xl mx-auto p-4 flex flex-col gap-4">
       {/* Header */}
       <div className="flex items-center justify-between">
-        <button onClick={() => navigate('/')} className="text-gray-500 hover:text-gray-700">
-          ← Back
-        </button>
-        <span className="text-sm text-gray-500">
-          Segment {segIndex + 1} / {content.segments.length}
-        </span>
+        <button onClick={() => navigate('/')} className="text-gray-500 hover:text-gray-700 text-sm">← Back</button>
+        <span className="text-sm text-gray-500">Segment {segIndex + 1} / {content.segments.length}</span>
+        {segPoints != null && <span className="text-sm font-medium text-indigo-600">{segPoints}/{maxPoints} pts</span>}
       </div>
 
-      {/* Title */}
-      <h1 className="text-xl font-bold text-gray-900">{content.title}</h1>
-
-      {/* Progress bar */}
+      {/* Title + Progress */}
+      <h1 className="text-lg font-bold text-gray-900">{content.title}</h1>
       <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
-        <div
-          className="h-full bg-indigo-600 rounded-full transition-all duration-300"
-          style={{ width: `${((segIndex + (phase === 'score' ? 1 : 0)) / content.segments.length) * 100}%` }}
-        />
+        <div className="h-full bg-indigo-600 rounded-full transition-all" style={{ width: `${((segIndex + (phase === 'score' ? 1 : 0)) / content.segments.length) * 100}%` }} />
       </div>
 
-      {/* Main content area */}
-      <div className="bg-white rounded-xl shadow-lg p-6 min-h-[300px] flex flex-col items-center justify-center gap-4">
+      {/* Main card */}
+      <div className="bg-white rounded-xl shadow-lg p-6 min-h-[280px] flex flex-col items-center justify-center gap-4">
+        <audio ref={audioRef} onEnded={handleAudioEnded} className="hidden" />
 
-        {/* LISTEN phase */}
+        {/* LISTEN */}
         {phase === 'listen' && (
           <>
-            <div className="text-center">
-              <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold mb-3">🎧 Listen</p>
-              <p className="text-xl font-medium text-gray-900 leading-relaxed">
-                {currentSegment.germanText}
-              </p>
-              {currentSegment.englishTranslation && (
-                <p className="text-sm text-gray-500 mt-2 italic">{currentSegment.englishTranslation}</p>
-              )}
-            </div>
-            <audio ref={audioRef} onEnded={handleAudioEnded} className="hidden" />
-            <button
-              onClick={() => { audioRef.current?.play(); }}
-              className="mt-4 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200"
-            >
-              ▶ Play Again
+            <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">🎧 Listen</p>
+            <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText)}</div>
+            {currentSegment.englishTranslation && (
+              <p className="text-sm text-gray-500 italic">{currentSegment.englishTranslation}</p>
+            )}
+            <button onClick={playSegmentAudio} className="mt-3 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200">
+              🔊 Listen Again
             </button>
           </>
         )}
 
-        {/* SPEAK phase */}
+        {/* SPEAK */}
         {phase === 'speak' && (
           <>
-            <p className="text-xs uppercase tracking-wide text-green-600 font-semibold">🎤 Your Turn — Speak!</p>
-            <p className="text-xl font-medium text-gray-900 leading-relaxed text-center">
-              {currentSegment.germanText}
-            </p>
-            <div className="flex gap-3 mt-4">
+            <p className="text-xs uppercase tracking-wide text-green-600 font-semibold">🎤 Your Turn</p>
+            <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText)}</div>
+            <div className="flex gap-3 mt-3">
               {!isRecording ? (
-                <button
-                  onClick={startRecording}
-                  className="px-6 py-3 bg-red-500 text-white rounded-full font-medium hover:bg-red-600 animate-pulse"
-                >
-                  🎙️ Start Recording
+                <button onClick={startRecording} className="px-5 py-2.5 bg-red-500 text-white rounded-full font-medium hover:bg-red-600 animate-pulse">
+                  🎙️ Record
                 </button>
               ) : (
-                <button
-                  onClick={stopRecording}
-                  className="px-6 py-3 bg-gray-800 text-white rounded-full font-medium hover:bg-gray-900"
-                >
-                  ⏹️ Stop Recording
+                <button onClick={stopRecording} className="px-5 py-2.5 bg-gray-800 text-white rounded-full font-medium hover:bg-gray-900">
+                  ⏹️ Stop
                 </button>
               )}
-              <button
-                onClick={skipRecording}
-                className="px-4 py-3 text-gray-500 text-sm hover:text-gray-700"
-              >
-                Skip →
-              </button>
+              <button onClick={playSegmentAudio} className="px-3 py-2.5 text-gray-500 text-sm hover:text-gray-700">🔊 Listen Again</button>
+              <button onClick={mockScore} className="px-3 py-2.5 text-gray-400 text-xs hover:text-gray-600">Skip</button>
             </div>
           </>
         )}
 
-        {/* SCORING phase */}
+        {/* SCORING */}
         {phase === 'scoring' && (
           <div className="text-center">
             <div className="animate-spin w-8 h-8 border-4 border-indigo-600 border-t-transparent rounded-full mx-auto mb-3" />
@@ -307,36 +348,45 @@ export default function SpeakingPlayer() {
           </div>
         )}
 
-        {/* SCORE phase */}
+        {/* SCORE */}
         {phase === 'score' && (
           <>
-            <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">📊 Score</p>
-            <div className="flex flex-wrap gap-1 justify-center">
-              {wordScores.map((ws, i) => (
-                <span
-                  key={i}
-                  className={`px-2 py-1 rounded text-sm font-medium ${
-                    ws.score >= 90 ? 'bg-green-100 text-green-800' :
-                    ws.score >= 75 ? 'bg-yellow-100 text-yellow-800' :
-                    'bg-red-100 text-red-800'
-                  }`}
-                >
-                  {ws.word}
-                </span>
-              ))}
+            <div className="flex items-center gap-2">
+              <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">📊 Score</p>
+              {isMock && <span className="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded">Mock</span>}
             </div>
-            <div className="text-3xl font-bold text-indigo-600 mt-2">
-              {segmentScores[segmentScores.length - 1]}%
+            <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText, wordScores)}</div>
+            {selectedWord && (
+              <div className="bg-gray-50 rounded-lg p-2 text-sm text-center">
+                <span className="font-medium">{selectedWord.word}</span>
+                <span className="text-gray-500 ml-2">— tap to hear pronunciation</span>
+              </div>
+            )}
+            <div className="flex items-baseline gap-2 mt-2">
+              <span className="text-3xl font-bold text-indigo-600">
+                {segmentScores[segIndex] != null ? Math.round(maxPoints * (segmentScores[segIndex] / 100)) : 0}/{maxPoints} pts
+              </span>
+              <span className="text-gray-500">({segmentScores[segIndex] ?? 0}%)</span>
             </div>
-            <button
-              onClick={nextSegment}
-              className="mt-4 px-6 py-3 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700"
-            >
-              {segIndex >= content.segments.length - 1 ? 'Finish Session' : 'Next Segment →'}
-            </button>
+            <div className="flex gap-3 mt-3">
+              <button onClick={tryAgain} className="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200">
+                🔄 Try Again
+              </button>
+              <button onClick={nextSegment} className="px-5 py-2.5 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">
+                {segIndex >= content.segments.length - 1 ? '🏆 Finish' : 'Next →'}
+              </button>
+            </div>
           </>
         )}
       </div>
+
+      {/* Translation popover */}
+      {selectedWord && phase !== 'score' && (
+        <div className="bg-blue-50 rounded-lg p-3 text-center text-sm">
+          <span className="font-medium text-blue-900">{selectedWord.word}</span>
+          <span className="text-blue-600 ml-2">🔊 (tap to hear)</span>
+        </div>
+      )}
     </div>
   );
 }
