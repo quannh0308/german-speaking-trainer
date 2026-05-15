@@ -31,8 +31,10 @@ export default function SpeakingPlayer() {
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [isMock, setIsMock] = useState(false);
   const [selectedWord, setSelectedWord] = useState<{ word: string; index: number } | null>(null);
+  const [recordingUrl, setRecordingUrl] = useState<string | null>(null);
 
   const audioRef = useRef<HTMLAudioElement>(null);
+  const myAudioRef = useRef<HTMLAudioElement>(null);
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
 
@@ -118,6 +120,9 @@ export default function SpeakingPlayer() {
       setPhase('scoring');
 
       const blob = e.data;
+      // Save recording for playback comparison
+      if (recordingUrl) URL.revokeObjectURL(recordingUrl);
+      setRecordingUrl(URL.createObjectURL(blob));
       try {
         const { api } = await import('../services/api');
 
@@ -180,6 +185,7 @@ export default function SpeakingPlayer() {
       setWordScores([]);
       setSelectedWord(null);
       setWordTranslation(null);
+      setRecordingUrl(null);
       setIsMock(false);
       setPhase('listen');
     }
@@ -319,6 +325,7 @@ export default function SpeakingPlayer() {
       {/* Main card */}
       <div className="bg-white rounded-xl shadow-lg p-6 min-h-[280px] flex flex-col items-center justify-center gap-4">
         <audio ref={audioRef} onEnded={handleAudioEnded} className="hidden" />
+        <audio ref={myAudioRef} className="hidden" />
 
         {/* LISTEN */}
         {phase === 'listen' && (
@@ -381,6 +388,16 @@ export default function SpeakingPlayer() {
               <span className="text-gray-500">({segmentScores[segIndex] ?? 0}%)</span>
             </div>
             <div className="flex gap-3 mt-3">
+              <button onClick={playSegmentAudio} className="px-3 py-2 bg-green-50 text-green-700 rounded-lg text-sm hover:bg-green-100 border border-green-200">
+                🔊 Correct
+              </button>
+              {recordingUrl && (
+                <button onClick={() => myAudioRef.current && (myAudioRef.current.src = recordingUrl, myAudioRef.current.play())} className="px-3 py-2 bg-orange-50 text-orange-700 rounded-lg text-sm hover:bg-orange-100 border border-orange-200">
+                  🎧 My Voice
+                </button>
+              )}
+            </div>
+            <div className="flex gap-3 mt-2">
               <button onClick={tryAgain} className="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200">
                 🔄 Try Again
               </button>
