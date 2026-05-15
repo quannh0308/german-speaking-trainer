@@ -380,18 +380,26 @@ export default function SpeakingPlayer() {
             </div>
             <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText, wordScores)}</div>
             {selectedWord && (
-              <div className="bg-gray-50 rounded-lg p-2 text-sm text-center">
-                <span className="font-medium">{selectedWord.word}</span>
-                {(() => {
-                  const ws = wordScores.find((_, i) => i === selectedWord.index);
-                  if (!ws) return null;
-                  return (
-                    <>
-                      {ws.spoken && <span className="text-gray-500 ml-2">You said: "{ws.spoken}"</span>}
-                      {ws.feedback && <span className="text-gray-500 ml-2">— {ws.feedback}</span>}
-                    </>
-                  );
-                })()}
+              <div className="bg-gray-50 rounded-lg p-3 text-sm text-center space-y-1">
+                <div>
+                  <span className="font-bold text-base">{selectedWord.word}</span>
+                  {(() => {
+                    const ws = wordScores.find((_, i) => i === selectedWord.index);
+                    if (!ws) return null;
+                    return (
+                      <>
+                        {ws.spoken && ws.spoken !== ws.word && <span className="text-red-600 ml-2">You said: "{ws.spoken}"</span>}
+                        {ws.feedback && <span className="text-gray-500 ml-2">— {ws.feedback}</span>}
+                      </>
+                    );
+                  })()}
+                </div>
+                <button
+                  onClick={() => { if ('speechSynthesis' in window) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(selectedWord.word); u.lang = 'de-DE'; u.rate = 0.7; speechSynthesis.speak(u); }}}
+                  className="px-3 py-1 bg-green-50 text-green-700 rounded text-xs hover:bg-green-100 border border-green-200"
+                >
+                  🔊 Hear correct pronunciation
+                </button>
               </div>
             )}
             <div className="flex items-baseline gap-2 mt-2">
@@ -402,11 +410,11 @@ export default function SpeakingPlayer() {
             </div>
             <div className="flex gap-3 mt-3">
               <button onClick={playSegmentAudio} className="px-3 py-2 bg-green-50 text-green-700 rounded-lg text-sm hover:bg-green-100 border border-green-200">
-                🔊 Correct
+                🔊 Correct Sentence
               </button>
               {recordingUrl && (
                 <button onClick={() => myAudioRef.current && (myAudioRef.current.src = recordingUrl, myAudioRef.current.play())} className="px-3 py-2 bg-orange-50 text-orange-700 rounded-lg text-sm hover:bg-orange-100 border border-orange-200">
-                  🎧 My Voice
+                  🎧 My Sentence
                 </button>
               )}
             </div>
