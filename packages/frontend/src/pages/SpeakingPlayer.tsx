@@ -96,10 +96,6 @@ export default function SpeakingPlayer() {
     }, 1000);
   }, [currentSegment, segIndex]);
 
-  const recognitionRef = useRef<any>(null);
-  const recognizedTextRef = useRef<string>('');
-
-  // Start recording + speech recognition in parallel
   const startRecording = useCallback(async () => {
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -111,40 +107,15 @@ export default function SpeakingPlayer() {
       mediaRecorderRef.current = recorder;
       recorder.start();
       setIsRecording(true);
-
-      // Start browser speech recognition in parallel (instant transcription)
-      const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-      if (SpeechRecognition) {
-        const recognition = new SpeechRecognition();
-        recognition.lang = 'de-DE';
-        recognition.continuous = true;
-        recognition.interimResults = false;
-        recognizedTextRef.current = '';
-        recognition.onresult = (event: any) => {
-          let text = '';
-          for (let i = 0; i < event.results.length; i++) {
-            text += event.results[i][0].transcript + ' ';
-          }
-          recognizedTextRef.current = text.trim();
-        };
-        recognition.start();
-        recognitionRef.current = recognition;
-      }
     } catch {
       mockScore();
     }
   }, [mockScore]);
 
-  // Stop recording and score — uses browser speech recognition (instant) with backend fallback
+  // Stop recording and score via backend (SageMaker/Transcribe)
   const stopRecording = useCallback(() => {
     const recorder = mediaRecorderRef.current;
     if (!recorder || recorder.state !== 'recording') return;
-
-    // Stop speech recognition
-    if (recognitionRef.current) {
-      recognitionRef.current.stop();
-      recognitionRef.current = null;
-    }
 
     recorder.ondataavailable = (e) => {
       if (streamRef.current) {
@@ -158,80 +129,36 @@ export default function SpeakingPlayer() {
       if (recordingUrl) URL.revokeObjectURL(recordingUrl);
       setRecordingUrl(URL.createObjectURL(blob));
 
-      // Use browser transcription for instant scoring
-      setTimeout(() => {
-        const spokenText = recognizedTextRef.current;
-        console.log('[Scoring] Browser recognized:', JSON.stringify(spokenText));
-
-        if (!currentSegment) { mockScore(); return; }
-
-        const expectedWords = currentSegment.germanText.split(/\s+/).filter(Boolean);
-        const spokenWords = spokenText.split(/\s+/).filter(Boolean);
-
-        // If speech recognition didn't work, use backend as fallback
-        if (!spokenText) {
-          // Try backend scoring (async, may be slow)
-          (async () => {
-            try {
-              const { api } = await import('../services/api');
-              // Ensure we have a session
-              let sid = sessionId;
-              if (!sid && contentId) {
-                const sess = await createSession(contentId).catch(() => null);
-                if (sess) { sid = sess.id; setSessionId(sess.id); }
-              }
-              if (!sid) { mockScore(); return; }
-
-              const recordingType = blob.type || 'audio/webm';
-              const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sid}/recordings`, { segmentIndex: segIndex, contentType: recordingType });
-              await fetch(uploadResp.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': recordingType } });
-              const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }>; scoringMethod?: string }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment.germanText });
-              const scores = result.wordScores.map(ws => ({ word: ws.expected, score: Math.round(ws.score * 100), feedback: ws.feedback, spoken: ws.spoken }));
-              setWordScores(scores);
-              setScoringMethod(result.scoringMethod || 'backend');
-              const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
-              setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
-              setPhase('score');
-            } catch { mockScore(); }
-          })();
-          return;
-        }
-
-        // Align spoken words to expected words
-        const scores = expectedWords.map((expected, i) => {
-          const spoken = spokenWords[i] || '';
-          const expectedClean = expected.toLowerCase().replace(/[.,!?;:]/g, '');
-          const spokenClean = spoken.toLowerCase().replace(/[.,!?;:]/g, '');
-
-          let score: number;
-          let feedback: string;
-          if (spokenClean === expectedClean) {
-            score = 1.0;
-            feedback = 'excellent';
-          } else if (spokenClean && expectedClean.startsWith(spokenClean.substring(0, 3))) {
-            score = 0.6;
-            feedback = 'close';
-          } else if (spoken === '') {
-            score = 0;
-            feedback = 'not spoken';
-          } else {
-            score = 0.2;
-            feedback = 'different word';
+      // Always use backend scoring (SageMaker/Transcribe)
+      (async () => {
+        try {
+          const { api } = await import('../services/api');
+          let sid = sessionId;
+          if (!sid && contentId) {
+            const sess = await createSession(contentId).catch(() => null);
+            if (sess) { sid = sess.id; setSessionId(sess.id); }
           }
+          if (!sid) { mockScore(); return; }
 
-          return { word: expected, score: Math.round(score * 100), feedback, spoken };
-        });
-
-        setWordScores(scores);
-        setScoringMethod(spokenText ? 'browser' : 'mock'); // Mark as mock only if no speech was recognized
-        const avgPct = scores.length > 0 ? Math.round(scores.reduce((s, w) => s + w.score, 0) / scores.length) : 0;
-        setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, avgPct); return n; });
-        setPhase('score');
-      }, 500); // Small delay to let final recognition results arrive
+          const recordingType = blob.type || 'audio/webm';
+          const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sid}/recordings`, { segmentIndex: segIndex, contentType: recordingType });
+          await fetch(uploadResp.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': recordingType } });
+          const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }>; scoringMethod?: string }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment?.germanText ?? '' });
+          const scores = result.wordScores.map(ws => ({ word: ws.expected, score: Math.round(ws.score * 100), feedback: ws.feedback, spoken: ws.spoken }));
+          setWordScores(scores);
+          setScoringMethod(result.scoringMethod || 'backend');
+          const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
+          setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
+          setPhase('score');
+        } catch (err) {
+          console.error('[Scoring] Backend failed:', err);
+          mockScore();
+        }
+      })();
     };
 
     recorder.stop();
-  }, [segIndex, sessionId, currentSegment, mockScore, recordingUrl]);
+  }, [segIndex, sessionId, contentId, currentSegment, mockScore, recordingUrl]);
 
   // Next segment
   const nextSegment = useCallback(() => {
