@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import TopicTabs from '../components/TopicTabs';
 import ContentCard from '../components/ContentCard';
 import { listContent } from '../services/api-provider';
@@ -12,6 +13,7 @@ const DIFFICULTIES = [
 ] as const;
 
 function ContentBrowser() {
+  const navigate = useNavigate();
   const [selectedTopic, setSelectedTopic] = useState<string | null>(null);
   const [selectedDifficulty, setSelectedDifficulty] = useState<string | null>(null);
   const [items, setItems] = useState<ContentItem[]>([]);
@@ -126,7 +128,7 @@ function ContentBrowser() {
       {!loading && !error && items.length > 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {items.map((item) => (
-            <ContentCard key={item.id} item={item} />
+            <ContentCard key={item.id} item={item} onClick={() => navigate(`/player/${item.id}`)} />
           ))}
         </div>
       )}
