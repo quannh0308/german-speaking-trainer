@@ -35,12 +35,13 @@ function buildTranslationPrompt(text: string, context?: string): string {
   return `Translate the following German word or phrase to English. Provide:
 1. The English translation
 2. The part of speech (noun, verb, adjective, adverb, preposition, conjunction, pronoun, article, interjection, or phrase)
-3. A short example sentence using the German word/phrase
+3. The IPA pronunciation of the German word/phrase
+4. A short example sentence using the German word/phrase
 
 German text: "${text}"${contextLine}
 
 Return ONLY valid JSON in this exact format:
-{ "translation": string, "partOfSpeech": string, "exampleUsage": string }`;
+{ "translation": string, "partOfSpeech": string, "ipa": string, "exampleUsage": string }`;
 }
 
 /**
@@ -88,6 +89,7 @@ function parseTranslationResponse(responseText: string): {
     translation: typeof obj.translation === "string" ? obj.translation : "",
     partOfSpeech:
       typeof obj.partOfSpeech === "string" ? obj.partOfSpeech : undefined,
+    ipa: typeof obj.ipa === "string" ? obj.ipa : undefined,
     exampleUsage:
       typeof obj.exampleUsage === "string" ? obj.exampleUsage : undefined,
   };
@@ -175,6 +177,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       text: normalizedText,
       translation: parsed.translation,
       ...(parsed.partOfSpeech && { partOfSpeech: parsed.partOfSpeech }),
+      ...(parsed.ipa && { ipa: parsed.ipa }),
       ...(parsed.exampleUsage && { exampleUsage: parsed.exampleUsage }),
     };
 

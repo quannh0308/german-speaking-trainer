@@ -209,8 +209,11 @@ export default function SpeakingPlayer() {
     // Fetch translation
     try {
       const { api } = await import('../services/api');
-      const result = await api.post<{ translation: string; partOfSpeech?: string }>('/translate', { text: word });
-      setWordTranslation(result.partOfSpeech ? `${result.translation} (${result.partOfSpeech})` : result.translation);
+      const result = await api.post<{ translation: string; partOfSpeech?: string; ipa?: string }>('/translate', { text: word });
+      const parts = [result.translation];
+      if (result.ipa) parts.unshift(`/${result.ipa}/`);
+      if (result.partOfSpeech) parts.push(`(${result.partOfSpeech})`);
+      setWordTranslation(parts.join(' '));
     } catch (err) {
       console.error('[Translate] Failed:', err);
       setWordTranslation('(translation unavailable)');
