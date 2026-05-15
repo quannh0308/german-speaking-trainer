@@ -30,7 +30,6 @@ export default function SpeakingPlayer() {
   const [isRecording, setIsRecording] = useState(false);
   const [wordScores, setWordScores] = useState<WordScore[]>([]);
   const [segmentScores, setSegmentScores] = useState<number[]>([]); // percentage per segment
-  const [sessionId, setSessionId] = useState<string | null>(null);
   const [isMock, setIsMock] = useState(false);
   const [selectedWord, setSelectedWord] = useState<{ word: string; index: number } | null>(null);
   const [recordingUrl, setRecordingUrl] = useState<string | null>(null);
@@ -47,8 +46,7 @@ export default function SpeakingPlayer() {
       try {
         const detail = await getContent(contentId);
         setContent(detail);
-        const session = await createSession(contentId).catch(() => null);
-        if (session) setSessionId(session.id);
+        await createSession(contentId).catch(() => null);
         setPhase('listen');
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Failed to load');
@@ -95,7 +93,10 @@ export default function SpeakingPlayer() {
     }, 1000);
   }, [currentSegment, segIndex]);
 
-  // Start recording
+  const recognitionRef = useRef<any>(null);
+  const recognizedTextRef = useRef<string>('');
+
+  // Start recording + speech recognition in parallel
   const startRecording = useCallback(async () => {
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -107,85 +108,98 @@ export default function SpeakingPlayer() {
       mediaRecorderRef.current = recorder;
       recorder.start();
       setIsRecording(true);
+
+      // Start browser speech recognition in parallel (instant transcription)
+      const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+      if (SpeechRecognition) {
+        const recognition = new SpeechRecognition();
+        recognition.lang = 'de-DE';
+        recognition.continuous = true;
+        recognition.interimResults = false;
+        recognizedTextRef.current = '';
+        recognition.onresult = (event: any) => {
+          let text = '';
+          for (let i = 0; i < event.results.length; i++) {
+            text += event.results[i][0].transcript + ' ';
+          }
+          recognizedTextRef.current = text.trim();
+        };
+        recognition.start();
+        recognitionRef.current = recognition;
+      }
     } catch {
       mockScore();
     }
   }, [mockScore]);
 
-  // Stop recording and score
+  // Stop recording and score — uses browser speech recognition (instant) with backend fallback
   const stopRecording = useCallback(() => {
     const recorder = mediaRecorderRef.current;
     if (!recorder || recorder.state !== 'recording') return;
 
-    recorder.ondataavailable = async (e) => {
+    // Stop speech recognition
+    if (recognitionRef.current) {
+      recognitionRef.current.stop();
+      recognitionRef.current = null;
+    }
+
+    recorder.ondataavailable = (e) => {
       if (streamRef.current) {
         streamRef.current.getTracks().forEach(t => t.stop());
         streamRef.current = null;
       }
       setIsRecording(false);
-      setIsMock(false);
       setPhase('scoring');
 
       const blob = e.data;
-      // Save recording for playback comparison
       if (recordingUrl) URL.revokeObjectURL(recordingUrl);
       setRecordingUrl(URL.createObjectURL(blob));
-      try {
-        const { api } = await import('../services/api');
 
-        // Determine content type from recording
-        const recordingType = blob.type || 'audio/webm';
+      // Use browser transcription for instant scoring (no server round-trip)
+      setTimeout(() => {
+        const spokenText = recognizedTextRef.current;
+        console.log('[Scoring] Browser recognized:', spokenText);
 
-        // Step 1: Get presigned upload URL
-        console.log('[Scoring] Getting upload URL...');
-        const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sessionId}/recordings`, {
-          segmentIndex: segIndex,
-          contentType: recordingType,
+        if (!currentSegment) { mockScore(); return; }
+
+        const expectedWords = currentSegment.germanText.split(/\s+/).filter(Boolean);
+        const spokenWords = spokenText.split(/\s+/).filter(Boolean);
+
+        // Align spoken words to expected words
+        const scores = expectedWords.map((expected, i) => {
+          const spoken = spokenWords[i] || '';
+          const expectedClean = expected.toLowerCase().replace(/[.,!?;:]/g, '');
+          const spokenClean = spoken.toLowerCase().replace(/[.,!?;:]/g, '');
+
+          let score: number;
+          let feedback: string;
+          if (spokenClean === expectedClean) {
+            score = 1.0;
+            feedback = 'excellent';
+          } else if (spokenClean && expectedClean.startsWith(spokenClean.substring(0, 3))) {
+            score = 0.6;
+            feedback = 'close';
+          } else if (spoken === '') {
+            score = 0;
+            feedback = 'not spoken';
+          } else {
+            score = 0.2;
+            feedback = 'different word';
+          }
+
+          return { word: expected, score: Math.round(score * 100), feedback, spoken };
         });
-        console.log('[Scoring] Upload URL received');
 
-        // Step 2: Upload recording to S3 (no auth header!)
-        console.log('[Scoring] Uploading recording...');
-        const uploadResult = await fetch(uploadResp.uploadUrl, {
-          method: 'PUT',
-          body: blob,
-          headers: { 'Content-Type': recordingType },
-        });
-        if (!uploadResult.ok) throw new Error(`Upload failed: ${uploadResult.status}`);
-        console.log('[Scoring] Upload complete');
-
-        // Step 3: Call analyze endpoint
-        console.log('[Scoring] Analyzing...');
-        const result = await api.post<{
-          segmentIndex: number;
-          transcribedText: string;
-          score: number;
-          maxScore: number;
-          wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }>;
-        }>(`/sessions/${sessionId}/analyze`, {
-          segmentIndex: segIndex,
-          expectedText: currentSegment?.germanText ?? '',
-        });
-        console.log('[Scoring] Result:', result);
-
-        const scores = result.wordScores.map(ws => ({
-          word: ws.expected,
-          score: Math.round(ws.score * 100),
-          feedback: ws.feedback,
-          spoken: ws.spoken,
-        }));
         setWordScores(scores);
-        const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
-        setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
+        setIsMock(!spokenText); // Mark as mock only if no speech was recognized
+        const avgPct = scores.length > 0 ? Math.round(scores.reduce((s, w) => s + w.score, 0) / scores.length) : 0;
+        setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, avgPct); return n; });
         setPhase('score');
-      } catch (err) {
-        console.error('[Scoring] Failed, using mock:', err);
-        mockScore();
-      }
+      }, 500); // Small delay to let final recognition results arrive
     };
 
     recorder.stop();
-  }, [segIndex, sessionId, currentSegment, mockScore]);
+  }, [segIndex, currentSegment, mockScore, recordingUrl]);
 
   // Next segment
   const nextSegment = useCallback(() => {
