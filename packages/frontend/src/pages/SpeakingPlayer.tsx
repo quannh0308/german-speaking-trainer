@@ -146,7 +146,7 @@ export default function SpeakingPlayer() {
           transcribedText: string;
           score: number;
           maxScore: number;
-          wordScores: Array<{ word: string; score: number; maxScore: number; correct: boolean }>;
+          wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }>;
         }>(`/sessions/${sessionId}/analyze`, {
           segmentIndex: segIndex,
           expectedText: currentSegment?.germanText ?? '',
@@ -154,8 +154,8 @@ export default function SpeakingPlayer() {
         console.log('[Scoring] Result:', result);
 
         const scores = result.wordScores.map(ws => ({
-          word: ws.word,
-          score: Math.round((ws.score / Math.max(ws.maxScore, 1)) * 100),
+          word: ws.expected,
+          score: Math.round(ws.score * 100),
         }));
         setWordScores(scores);
         const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
