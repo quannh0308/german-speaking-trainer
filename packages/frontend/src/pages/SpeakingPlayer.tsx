@@ -32,6 +32,7 @@ export default function SpeakingPlayer() {
   const [wordScores, setWordScores] = useState<WordScore[]>([]);
   const [segmentScores, setSegmentScores] = useState<number[]>([]); // percentage per segment
   const [sessionId, setSessionId] = useState<string | null>(null);
+  const sessionIdRef = useRef<string | null>(null);
   const [scoringMethod, setScoringMethod] = useState<string>('');
   const [selectedWord, setSelectedWord] = useState<{ word: string; index: number } | null>(null);
   const [recordingUrl, setRecordingUrl] = useState<string | null>(null);
@@ -49,7 +50,7 @@ export default function SpeakingPlayer() {
         const detail = await getContent(contentId);
         setContent(detail);
         const session = await createSession(contentId).catch(() => null);
-        if (session) setSessionId(session.id);
+        if (session) { setSessionId(session.id); sessionIdRef.current = session.id; }
         setPhase('listen');
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Failed to load');
@@ -133,11 +134,11 @@ export default function SpeakingPlayer() {
       (async () => {
         try {
           const { api } = await import('../services/api');
-          let sid = sessionId;
+          let sid = sessionIdRef.current;
           console.log('[Scoring] sessionId:', sid, 'contentId:', contentId);
           if (!sid && contentId) {
             const sess = await createSession(contentId).catch((e) => { console.error('[Scoring] createSession failed:', e); return null; });
-            if (sess) { sid = sess.id; setSessionId(sess.id); }
+            if (sess) { sid = sess.id; setSessionId(sess.id); sessionIdRef.current = sess.id; }
           }
           if (!sid) { setScoringMethod('mock: no session'); mockScore(); return; }
 
