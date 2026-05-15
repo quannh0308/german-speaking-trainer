@@ -196,3 +196,55 @@ aws sagemaker describe-endpoint --endpoint-name GermanTrainer-Scoring-endpoint -
 ```
 
 **Note:** Docker is required for building the scoring container. The container is ~3-4GB due to ML models.
+
+## Data Persistence & Account Recycling
+
+All data is stored in git (`data/` directory). When a burner account expires:
+
+### Before Account Expires
+```bash
+# Download latest data from AWS to local git
+python3 scripts/sync-data-local.py
+git add data/ && git commit -m "data: sync from AWS"
+git push origin main
+```
+
+### After Creating New Account
+```bash
+# 1. Get credentials for new account
+ada credentials update --provider=conduit --role=IibsAdminAccess-DO-NOT-DELETE --account=<NEW_ID> --once
+
+# 2. Bootstrap CDK
+cd packages/infrastructure && cdk bootstrap
+
+# 3. Deploy all stacks
+AWS_DEFAULT_REGION=us-east-1 npx cdk deploy --all --require-approval never
+
+# 4. Build and push scoring container
+cd packages/scoring-model && ./build-and-push.sh <NEW_ID> us-east-1
+
+# 5. Restore all data (DynamoDB + S3)
+python3 scripts/restore-data.py
+
+# 6. Build and deploy frontend
+cd packages/frontend && npm run build
+aws s3 sync dist/ s3://<new-frontend-bucket>/
+aws cloudfront create-invalidation --distribution-id <NEW_DIST_ID> --paths "/*"
+
+# 7. Create Cognito users
+# (manual step or add to restore script)
+```
+
+### What's Persisted in Git
+| Data | Location | Size |
+|------|----------|------|
+| Content metadata | `data/dynamodb/GermanTrainer-Storage-Content.json` | ~200KB |
+| User scores | `data/dynamodb/GermanTrainer-Storage-Scores.json` | ~50KB |
+| Translation cache | `data/dynamodb/GermanTrainer-Storage-Translations.json` | ~5KB |
+| Audio files (Polly) | `data/s3/germantrainer-storage-media/` | ~7MB |
+| User recordings | `data/s3/germantrainer-storage-recordings/` | ~1.5MB |
+| **Total** | | **~8.8MB** |
+
+### Scripts
+- `scripts/sync-data-local.py` — Download all AWS data to `data/` directory
+- `scripts/restore-data.py` — Upload `data/` directory to new AWS account

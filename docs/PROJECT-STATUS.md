@@ -130,26 +130,31 @@ An EnglishCentral-like German speaking practice app. Users listen to German audi
 
 **Cost optimization for paid accounts:** Switch SageMaker to serverless + warm-up ping on page load → saves $50/month.
 
-## Redeployment
+## Data Persistence
 
-All infrastructure is CDK-defined. To redeploy to a new account:
+All data is stored in git (`data/` directory, 8.8MB). Nothing is lost when accounts expire.
+
+- `scripts/sync-data-local.py` — Download AWS → local (run before account expires)
+- `scripts/restore-data.py` — Upload local → new AWS account (run after CDK deploy)
+
+## Redeployment (New Burner Account)
 
 ```bash
-# 1. Bootstrap CDK
-cdk bootstrap
+# 1. Bootstrap + deploy all CDK stacks
+cd packages/infrastructure && cdk bootstrap && npx cdk deploy --all
 
-# 2. Build and push scoring container
+# 2. Build + push scoring container to ECR
 cd packages/scoring-model && ./build-and-push.sh <account-id> us-east-1
 
-# 3. Deploy all stacks
-cd packages/infrastructure && npx cdk deploy --all
+# 3. Restore all data (content, scores, audio)
+python3 scripts/restore-data.py
 
-# 4. Build and sync frontend
+# 4. Build + deploy frontend
 cd packages/frontend && npm run build
 aws s3 sync dist/ s3://<bucket-name>/
 
-# 5. Generate content
-# (run content generation script or use the /content POST API)
+# 5. Create Cognito users (sumo/nami/papa/mama)
+# See docs/DEPLOYMENT.md for commands
 ```
 
 ## Git History
