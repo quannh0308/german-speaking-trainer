@@ -43,8 +43,8 @@ export async function getCachedTranslation(
     new GetCommand({
       TableName: tableName,
       Key: {
-        PK: pk,
-        SK: "TRANSLATION",
+        pk: pk,
+        sk: "TRANSLATION",
       },
     }),
   );
@@ -81,8 +81,8 @@ export async function cacheTranslation(
     new PutCommand({
       TableName: tableName,
       Item: {
-        PK: pk,
-        SK: "TRANSLATION",
+        pk: pk,
+        sk: "TRANSLATION",
         text: result.text,
         translation: result.translation,
         partOfSpeech: result.partOfSpeech,

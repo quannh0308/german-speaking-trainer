@@ -192,15 +192,29 @@ export default function SpeakingPlayer() {
     setPhase('speak');
   }, []);
 
-  // Word click handler
-  const handleWordClick = useCallback((word: string, index: number) => {
+  // Word click handler — TTS + translation
+  const [wordTranslation, setWordTranslation] = useState<string | null>(null);
+
+  const handleWordClick = useCallback(async (word: string, index: number) => {
     setSelectedWord(prev => prev?.index === index ? null : { word, index });
-    // Use browser TTS as fallback
+    setWordTranslation(null);
+
+    // TTS
     if ('speechSynthesis' in window) {
+      speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(word);
       utterance.lang = 'de-DE';
       utterance.rate = 0.8;
       speechSynthesis.speak(utterance);
+    }
+
+    // Fetch translation
+    try {
+      const { api } = await import('../services/api');
+      const result = await api.post<{ translation: string; partOfSpeech?: string }>('/translate', { text: word });
+      setWordTranslation(result.partOfSpeech ? `${result.translation} (${result.partOfSpeech})` : result.translation);
+    } catch {
+      setWordTranslation('(translation unavailable)');
     }
   }, []);
 
@@ -380,11 +394,22 @@ export default function SpeakingPlayer() {
         )}
       </div>
 
-      {/* Translation popover */}
-      {selectedWord && phase !== 'score' && (
-        <div className="bg-blue-50 rounded-lg p-3 text-center text-sm">
-          <span className="font-medium text-blue-900">{selectedWord.word}</span>
-          <span className="text-blue-600 ml-2">🔊 (tap to hear)</span>
+      {/* Word translation popover */}
+      {selectedWord && (
+        <div className="bg-blue-50 rounded-lg p-3 text-center">
+          <span className="font-bold text-blue-900 text-lg">{selectedWord.word}</span>
+          {wordTranslation && (
+            <span className="text-blue-700 ml-2">= {wordTranslation}</span>
+          )}
+          {!wordTranslation && <span className="text-blue-400 ml-2 text-sm">translating...</span>}
+        </div>
+      )}
+
+      {/* Full segment translation (always visible) */}
+      {currentSegment.englishTranslation && (
+        <div className="bg-gray-50 rounded-lg p-3 text-center text-sm text-gray-600 border border-gray-200">
+          <span className="text-xs uppercase text-gray-400 block mb-1">Translation</span>
+          {currentSegment.englishTranslation}
         </div>
       )}
     </div>
