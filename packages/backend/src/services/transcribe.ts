@@ -19,6 +19,8 @@ export interface TranscriptionResult {
   transcribedText: string;
   /** Confidence score from Transcribe (0-1) */
   confidence: number;
+  /** Per-word confidence and timing */
+  words: Array<{ word: string; confidence: number; startTime: number; endTime: number }>;
 }
 
 /** Maximum total polling time in milliseconds (~60s) */
@@ -156,7 +158,7 @@ async function fetchTranscript(
   // Extract the full transcript text
   const transcripts = transcriptJson.results?.transcripts;
   if (!transcripts || transcripts.length === 0) {
-    return { transcribedText: "", confidence: 0 };
+    return { transcribedText: "", confidence: 0, words: [] };
   }
 
   const transcribedText = transcripts
@@ -164,22 +166,28 @@ async function fetchTranscript(
     .join(" ")
     .trim();
 
-  // Calculate average confidence from items
+  // Extract per-word confidence and timing
   const items = transcriptJson.results?.items ?? [];
   const pronunciationItems = items.filter(
     (item) => item.type === "pronunciation" && item.alternatives?.length,
   );
 
+  const words = pronunciationItems.map((item) => {
+    const alt = item.alternatives?.[0];
+    return {
+      word: alt?.content ?? "",
+      confidence: alt?.confidence ? parseFloat(alt.confidence) : 0,
+      startTime: item.start_time ? parseFloat(item.start_time) : 0,
+      endTime: item.end_time ? parseFloat(item.end_time) : 0,
+    };
+  });
+
   let confidence = 0;
-  if (pronunciationItems.length > 0) {
-    const totalConfidence = pronunciationItems.reduce((sum, item) => {
-      const alt = item.alternatives?.[0];
-      return sum + (alt?.confidence ? parseFloat(alt.confidence) : 0);
-    }, 0);
-    confidence = totalConfidence / pronunciationItems.length;
+  if (words.length > 0) {
+    confidence = words.reduce((sum, w) => sum + w.confidence, 0) / words.length;
   }
 
-  return { transcribedText, confidence };
+  return { transcribedText, confidence, words };
 }
 
 /**
@@ -237,6 +245,8 @@ interface TranscribeOutput {
     transcripts?: Array<{ transcript: string }>;
     items?: Array<{
       type: string;
+      start_time?: string;
+      end_time?: string;
       alternatives?: Array<{
         confidence?: string;
         content?: string;

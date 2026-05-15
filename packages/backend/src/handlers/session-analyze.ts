@@ -3,8 +3,6 @@ import { UpdateCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { transcribeAudio } from "../services/transcribe.js";
-import { scoreWithBedrock } from "../services/bedrock-scoring.js";
-import { calculateSegmentScore } from "../services/scoring-engine.js";
 import { corsHeaders } from "../utils/cors.js";
 import { sanitizeInput } from "../utils/sanitize.js";
 
@@ -57,27 +55,41 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       return response(400, { error: "expectedText is required." });
     }
 
-    // Sanitize user input before passing to Bedrock
+    // Sanitize expected text
     const sanitizedExpectedText = sanitizeInput(expectedText.trim());
 
     // Construct S3 key for the recording
     const recordingKey = `recordings/${sessionId}/seg-${segmentIndex}.webm`;
 
-    // Step 1: Transcribe the audio recording
+    // Step 1: Transcribe the audio recording (returns per-word confidence)
     const transcription = await transcribeAudio(recordingsBucket, recordingKey);
 
-    // Step 2: Score with Bedrock (compare transcription vs expected text)
-    const bedrockResult = await scoreWithBedrock(
-      transcription.transcribedText,
-      sanitizedExpectedText,
-    );
+    // Step 2: Confidence-based pronunciation scoring
+    // Align transcribed words to expected words and use Transcribe confidence as pronunciation score
+    const expectedWords = sanitizedExpectedText.split(/\s+/).filter(Boolean);
+    const spokenWords = transcription.words; // [{word, confidence, startTime, endTime}]
 
-    // Step 3: Calculate the normalized segment score
-    const segmentScore = calculateSegmentScore(
-      segmentIndex,
-      bedrockResult.wordScores,
-      sanitizedExpectedText,
-    );
+    const wordScores = expectedWords.map((expected, i) => {
+      // Find matching spoken word (by position or fuzzy match)
+      const spoken = spokenWords[i];
+      if (!spoken) {
+        return { expected, spoken: "", score: 0, feedback: "word not spoken" };
+      }
+      // Use confidence as pronunciation quality score
+      const score = spoken.word.toLowerCase() === expected.toLowerCase()
+        ? spoken.confidence  // Correct word — confidence = pronunciation quality
+        : spoken.word.toLowerCase().replace(/[.,!?]/g, '') === expected.toLowerCase().replace(/[.,!?]/g, '')
+          ? spoken.confidence  // Match ignoring punctuation
+          : 0.2; // Wrong word entirely
+      const feedback = score >= 0.9 ? "excellent" : score >= 0.7 ? "good" : score >= 0.4 ? "needs improvement" : "not recognized";
+      return { expected, spoken: spoken.word, score, feedback };
+    });
+
+    // Calculate overall score
+    const maxScore = expectedWords.reduce((sum, w) => sum + w.length, 0);
+    const achievedScore = wordScores.reduce((sum, ws) => sum + ws.score * ws.expected.length, 0);
+
+    const segmentScore = { segmentIndex, score: achievedScore, maxScore, wordScores };
 
     // Step 4: Store the segment score (non-blocking — don't fail the response if storage fails)
     try {

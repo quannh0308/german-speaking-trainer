@@ -8,6 +8,8 @@ type Phase = 'loading' | 'listen' | 'speak' | 'scoring' | 'score' | 'complete';
 interface WordScore {
   word: string;
   score: number; // 0-100
+  feedback?: string;
+  spoken?: string;
 }
 
 // Points per difficulty
@@ -161,6 +163,8 @@ export default function SpeakingPlayer() {
         const scores = result.wordScores.map(ws => ({
           word: ws.expected,
           score: Math.round(ws.score * 100),
+          feedback: ws.feedback,
+          spoken: ws.spoken,
         }));
         setWordScores(scores);
         const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
@@ -378,7 +382,16 @@ export default function SpeakingPlayer() {
             {selectedWord && (
               <div className="bg-gray-50 rounded-lg p-2 text-sm text-center">
                 <span className="font-medium">{selectedWord.word}</span>
-                <span className="text-gray-500 ml-2">— tap to hear pronunciation</span>
+                {(() => {
+                  const ws = wordScores.find((_, i) => i === selectedWord.index);
+                  if (!ws) return null;
+                  return (
+                    <>
+                      {ws.spoken && <span className="text-gray-500 ml-2">You said: "{ws.spoken}"</span>}
+                      {ws.feedback && <span className="text-gray-500 ml-2">— {ws.feedback}</span>}
+                    </>
+                  );
+                })()}
               </div>
             )}
             <div className="flex items-baseline gap-2 mt-2">
