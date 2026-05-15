@@ -169,15 +169,23 @@ export default function SpeakingPlayer() {
         const spokenWords = spokenText.split(/\s+/).filter(Boolean);
 
         // If speech recognition didn't work, use backend as fallback
-        if (!spokenText && sessionId) {
+        if (!spokenText) {
           // Try backend scoring (async, may be slow)
           (async () => {
             try {
               const { api } = await import('../services/api');
+              // Ensure we have a session
+              let sid = sessionId;
+              if (!sid && contentId) {
+                const sess = await createSession(contentId).catch(() => null);
+                if (sess) { sid = sess.id; setSessionId(sess.id); }
+              }
+              if (!sid) { mockScore(); return; }
+
               const recordingType = blob.type || 'audio/webm';
-              const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sessionId}/recordings`, { segmentIndex: segIndex, contentType: recordingType });
+              const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sid}/recordings`, { segmentIndex: segIndex, contentType: recordingType });
               await fetch(uploadResp.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': recordingType } });
-              const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }> }>(`/sessions/${sessionId}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment.germanText });
+              const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }> }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment.germanText });
               const scores = result.wordScores.map(ws => ({ word: ws.expected, score: Math.round(ws.score * 100), feedback: ws.feedback, spoken: ws.spoken }));
               setWordScores(scores);
               setIsMock(false);
@@ -188,8 +196,6 @@ export default function SpeakingPlayer() {
           })();
           return;
         }
-
-        if (!spokenText) { mockScore(); return; }
 
         // Align spoken words to expected words
         const scores = expectedWords.map((expected, i) => {
