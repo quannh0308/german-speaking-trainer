@@ -81,7 +81,7 @@ export default function SpeakingPlayer() {
   // Mock scoring fallback
   const mockScore = useCallback(() => {
     if (!currentSegment) return;
-    setScoringMethod('mock');
+    setScoringMethod(prev => prev.startsWith('mock:') ? prev : 'mock');
     setPhase('scoring');
     setTimeout(() => {
       const words = currentSegment.germanText.split(/\s+/);
@@ -134,15 +134,20 @@ export default function SpeakingPlayer() {
         try {
           const { api } = await import('../services/api');
           let sid = sessionId;
+          console.log('[Scoring] sessionId:', sid, 'contentId:', contentId);
           if (!sid && contentId) {
-            const sess = await createSession(contentId).catch(() => null);
+            const sess = await createSession(contentId).catch((e) => { console.error('[Scoring] createSession failed:', e); return null; });
             if (sess) { sid = sess.id; setSessionId(sess.id); }
           }
-          if (!sid) { mockScore(); return; }
+          if (!sid) { setScoringMethod('mock: no session'); mockScore(); return; }
 
+          console.log('[Scoring] Uploading...');
           const recordingType = blob.type || 'audio/webm';
           const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sid}/recordings`, { segmentIndex: segIndex, contentType: recordingType });
-          await fetch(uploadResp.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': recordingType } });
+          console.log('[Scoring] Got upload URL, uploading to S3...');
+          const putResult = await fetch(uploadResp.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': recordingType } });
+          if (!putResult.ok) throw new Error(`S3 upload failed: ${putResult.status}`);
+          console.log('[Scoring] Upload done, analyzing...');
           const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }>; scoringMethod?: string }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment?.germanText ?? '' });
           const scores = result.wordScores.map(ws => ({ word: ws.expected, score: Math.round(ws.score * 100), feedback: ws.feedback, spoken: ws.spoken }));
           setWordScores(scores);
@@ -152,6 +157,7 @@ export default function SpeakingPlayer() {
           setPhase('score');
         } catch (err) {
           console.error('[Scoring] Backend failed:', err);
+          setScoringMethod('mock: ' + (err instanceof Error ? err.message : String(err)).substring(0, 50));
           mockScore();
         }
       })();
