@@ -32,7 +32,7 @@ export default function SpeakingPlayer() {
   const [wordScores, setWordScores] = useState<WordScore[]>([]);
   const [segmentScores, setSegmentScores] = useState<number[]>([]); // percentage per segment
   const [sessionId, setSessionId] = useState<string | null>(null);
-  const [isMock, setIsMock] = useState(false);
+  const [scoringMethod, setScoringMethod] = useState<string>('');
   const [selectedWord, setSelectedWord] = useState<{ word: string; index: number } | null>(null);
   const [recordingUrl, setRecordingUrl] = useState<string | null>(null);
 
@@ -81,7 +81,7 @@ export default function SpeakingPlayer() {
   // Mock scoring fallback
   const mockScore = useCallback(() => {
     if (!currentSegment) return;
-    setIsMock(true);
+    setScoringMethod('mock');
     setPhase('scoring');
     setTimeout(() => {
       const words = currentSegment.germanText.split(/\s+/);
@@ -188,7 +188,7 @@ export default function SpeakingPlayer() {
               const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }> }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment.germanText });
               const scores = result.wordScores.map(ws => ({ word: ws.expected, score: Math.round(ws.score * 100), feedback: ws.feedback, spoken: ws.spoken }));
               setWordScores(scores);
-              setIsMock(false);
+              setScoringMethod('backend');
               const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
               setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
               setPhase('score');
@@ -223,7 +223,7 @@ export default function SpeakingPlayer() {
         });
 
         setWordScores(scores);
-        setIsMock(!spokenText); // Mark as mock only if no speech was recognized
+        setScoringMethod(spokenText ? 'browser' : 'mock'); // Mark as mock only if no speech was recognized
         const avgPct = scores.length > 0 ? Math.round(scores.reduce((s, w) => s + w.score, 0) / scores.length) : 0;
         setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, avgPct); return n; });
         setPhase('score');
@@ -244,7 +244,7 @@ export default function SpeakingPlayer() {
       setSelectedWord(null);
       setWordTranslation(null);
       setRecordingUrl(null);
-      setIsMock(false);
+      setScoringMethod('backend');
       setPhase('listen');
     }
   }, [content, segIndex]);
@@ -252,7 +252,7 @@ export default function SpeakingPlayer() {
   // Re-record (try again)
   const tryAgain = useCallback(() => {
     setWordScores([]);
-    setIsMock(false);
+    setScoringMethod('backend');
     setPhase('speak');
   }, []);
 
@@ -430,7 +430,11 @@ export default function SpeakingPlayer() {
           <>
             <div className="flex items-center gap-2">
               <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">📊 Score</p>
-              {isMock && <span className="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded">Mock</span>}
+              {scoringMethod && <span className={`text-xs px-2 py-0.5 rounded ${
+                scoringMethod === 'mock' ? 'bg-yellow-100 text-yellow-700' :
+                scoringMethod === 'browser' ? 'bg-blue-100 text-blue-700' :
+                'bg-green-100 text-green-700'
+              }`}>{scoringMethod}</span>}
             </div>
             <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText, wordScores)}</div>
             {selectedWord && (
