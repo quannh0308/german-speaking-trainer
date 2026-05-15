@@ -10,6 +10,7 @@ interface WordScore {
   score: number; // 0-100
   feedback?: string;
   spoken?: string;
+  phonemes?: Array<{ phoneme: string; score: number }>;
 }
 
 // Points per difficulty
@@ -427,7 +428,7 @@ export default function SpeakingPlayer() {
             </div>
             <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText, wordScores)}</div>
             {selectedWord && (
-              <div className="bg-gray-50 rounded-lg p-3 text-sm text-center space-y-1">
+              <div className="bg-gray-50 rounded-lg p-3 text-sm text-center space-y-2">
                 <div>
                   <span className="font-bold text-base">{selectedWord.word}</span>
                   {(() => {
@@ -441,6 +442,24 @@ export default function SpeakingPlayer() {
                     );
                   })()}
                 </div>
+                {/* Phoneme breakdown */}
+                {(() => {
+                  const ws = wordScores.find((_, i) => i === selectedWord.index);
+                  if (!ws?.phonemes?.length) return null;
+                  return (
+                    <div className="flex flex-wrap gap-1 justify-center pt-1 border-t border-gray-200">
+                      {ws.phonemes.map((p, pi) => (
+                        <span key={pi} className={`px-1.5 py-0.5 rounded text-xs font-mono ${
+                          p.score >= 80 ? 'bg-green-100 text-green-800' :
+                          p.score >= 50 ? 'bg-yellow-100 text-yellow-800' :
+                          'bg-red-100 text-red-800'
+                        }`}>
+                          /{p.phoneme}/ {p.score}%
+                        </span>
+                      ))}
+                    </div>
+                  );
+                })()}
                 <button
                   onClick={() => { if ('speechSynthesis' in window) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(selectedWord.word); u.lang = 'de-DE'; u.rate = 0.7; speechSynthesis.speak(u); }}}
                   className="px-3 py-1 bg-green-50 text-green-700 rounded text-xs hover:bg-green-100 border border-green-200"
