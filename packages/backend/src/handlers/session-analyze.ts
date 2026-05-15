@@ -79,33 +79,35 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       sanitizedExpectedText,
     );
 
-    // Step 4: Store the segment score result in the Sessions table
-    await docClient.send(
-      new UpdateCommand({
-        TableName: sessionsTable,
-        Key: {
-          pk: `SESSION#${sessionId}`,
-          sk: "META",
-        },
-        UpdateExpression:
-          "SET #segments[#idx] = :segScore, #updatedAt = :now",
-        ExpressionAttributeNames: {
-          "#segments": "segments",
-          "#idx": String(segmentIndex),
-          "#updatedAt": "updatedAt",
-        },
-        ExpressionAttributeValues: {
-          ":segScore": {
-            segmentIndex: segmentScore.segmentIndex,
-            score: segmentScore.score,
-            maxScore: segmentScore.maxScore,
-            transcribedText: transcription.transcribedText,
-            analyzedAt: new Date().toISOString(),
+    // Step 4: Store the segment score (non-blocking — don't fail the response if storage fails)
+    try {
+      await docClient.send(
+        new UpdateCommand({
+          TableName: sessionsTable,
+          Key: {
+            pk: `SESSION#${sessionId}`,
+            sk: "META",
           },
-          ":now": new Date().toISOString(),
-        },
-      }),
-    );
+          UpdateExpression: "SET #updatedAt = :now, #lastScore = :segScore",
+          ExpressionAttributeNames: {
+            "#updatedAt": "updatedAt",
+            "#lastScore": `score_seg${segmentIndex}`,
+          },
+          ExpressionAttributeValues: {
+            ":segScore": {
+              segmentIndex: segmentScore.segmentIndex,
+              score: segmentScore.score,
+              maxScore: segmentScore.maxScore,
+              transcribedText: transcription.transcribedText,
+              analyzedAt: new Date().toISOString(),
+            },
+            ":now": new Date().toISOString(),
+          },
+        }),
+      );
+    } catch (storeErr) {
+      console.warn("Failed to store score (non-fatal):", storeErr);
+    }
 
     // Return the analysis result
     return response(200, {
