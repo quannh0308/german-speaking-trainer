@@ -1,121 +1,67 @@
 import type { APIGatewayProxyHandler } from "aws-lambda";
-import { GetCommand, QueryCommand } from "@aws-sdk/lib-dynamodb";
+import { ScanCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
-import { getCurrentISOWeek } from "../services/score-aggregator.js";
-import { corsHeaders } from "../utils/cors.js";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
     const env = getEnv();
     const tableName = env.SCORES_TABLE_NAME;
+    const userId = event.requestContext?.authorizer?.claims?.sub ?? "";
 
-    // Extract userId from authorizer claims or default
-    const userId =
-      event.requestContext?.authorizer?.claims?.sub ?? "default-user";
+    if (!userId) return response(401, { error: "Unauthorized" });
 
-    // 1. Fetch cumulative summary record
-    const cumulativeResult = await docClient.send(
-      new GetCommand({
+    // Scan all sessions for this user and aggregate scores per content
+    const items: any[] = [];
+    let lastKey: any;
+    do {
+      const result = await docClient.send(new ScanCommand({
         TableName: tableName,
-        Key: {
-          pk: `USER#${userId}`,
-          sk: "SUMMARY#CUMULATIVE",
-        },
-      }),
-    );
+        FilterExpression: "userId = :uid AND sk = :meta",
+        ExpressionAttributeValues: { ":uid": userId, ":meta": "META" },
+        ...(lastKey && { ExclusiveStartKey: lastKey }),
+      }));
+      items.push(...(result.Items ?? []));
+      lastKey = result.LastEvaluatedKey;
+    } while (lastKey);
 
-    const cumulative = cumulativeResult.Item
-      ? {
-          totalScore: cumulativeResult.Item.totalScore ?? 0,
-          totalMaxScore: cumulativeResult.Item.totalMaxScore ?? 0,
-          contentItemsCompleted:
-            cumulativeResult.Item.contentItemsCompleted ?? 0,
+    // Aggregate best scores per content item
+    const progressMap: Record<string, { totalScore: number; maxScore: number; segmentsCompleted: number }> = {};
+
+    for (const session of items) {
+      const contentId = session.contentId;
+      if (!contentId) continue;
+
+      // Count scored segments
+      let sessionScore = 0;
+      let sessionMax = 0;
+      let segsCompleted = 0;
+
+      for (const [key, val] of Object.entries(session)) {
+        if (key.startsWith('score_seg') && val && typeof val === 'object') {
+          const seg = val as any;
+          sessionScore += Number(seg.score) || 0;
+          sessionMax += Number(seg.maxScore) || 0;
+          segsCompleted++;
         }
-      : { totalScore: 0, totalMaxScore: 0, contentItemsCompleted: 0 };
+      }
 
-    // 2. Fetch current week's summary record
-    const yearWeek = getCurrentISOWeek();
-    const weeklyResult = await docClient.send(
-      new GetCommand({
-        TableName: tableName,
-        Key: {
-          pk: `USER#${userId}`,
-          sk: `SUMMARY#WEEKLY#${yearWeek}`,
-        },
-      }),
-    );
+      if (!progressMap[contentId] || sessionScore > progressMap[contentId].totalScore) {
+        progressMap[contentId] = { totalScore: Math.round(sessionScore), maxScore: sessionMax, segmentsCompleted: segsCompleted };
+      }
+    }
 
-    const weekly = weeklyResult.Item
-      ? {
-          yearWeek,
-          weeklyScore: weeklyResult.Item.weeklyScore ?? 0,
-          sessionsCompleted: weeklyResult.Item.sessionsCompleted ?? 0,
-        }
-      : { yearWeek, weeklyScore: 0, sessionsCompleted: 0 };
-
-    // 3. Query recent per-content scores (last 10)
-    const limit =
-      Number(event.queryStringParameters?.limit) || 10;
-
-    const recentScoresResult = await docClient.send(
-      new QueryCommand({
-        TableName: tableName,
-        KeyConditionExpression: "PK = :pk AND begins_with(SK, :skPrefix)",
-        ExpressionAttributeValues: {
-          ":pk": `USER#${userId}`,
-          ":skPrefix": "SCORE#CONTENT#",
-        },
-        ScanIndexForward: false,
-        Limit: limit,
-      }),
-    );
-
-    const recentScores = (recentScoresResult.Items ?? []).map((item) => ({
-      contentId: extractContentId(item.sk as string),
-      sessionId: extractSessionId(item.sk as string),
-      totalScore: item.totalScore,
-      maxScore: item.maxScore,
-      completedAt: item.completedAt,
-    }));
-
-    return response(200, {
-      cumulative,
-      weekly,
-      recentScores,
-    });
+    return response(200, { progress: progressMap });
   } catch (err) {
-    console.error("Error fetching score summary:", err);
+    console.error("Error fetching scores:", err);
     return response(500, { error: "Internal server error" });
   }
 };
 
-/**
- * Extracts contentId from SK format: SCORE#CONTENT#{contentId}#SESSION#{sessionId}
- */
-function extractContentId(sk: string): string {
-  const parts = sk.split("#");
-  // SK = SCORE#CONTENT#{contentId}#SESSION#{sessionId}
-  // parts = ["SCORE", "CONTENT", contentId, "SESSION", sessionId]
-  return parts[2] ?? "";
-}
-
-/**
- * Extracts sessionId from SK format: SCORE#CONTENT#{contentId}#SESSION#{sessionId}
- */
-function extractSessionId(sk: string): string {
-  const parts = sk.split("#");
-  return parts[4] ?? "";
-}
-
 function response(statusCode: number, body: unknown) {
   return {
     statusCode,
-    headers: {
-      "Content-Type": "application/json",
-      "Access-Control-Allow-Origin": "*",
-      "Access-Control-Allow-Headers": "Content-Type,Authorization",
-    },
+    headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "Content-Type,Authorization" },
     body: JSON.stringify(body),
   };
 }

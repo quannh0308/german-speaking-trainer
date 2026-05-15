@@ -5,6 +5,8 @@ import ContentCard from '../components/ContentCard';
 import { listContent } from '../services/api-provider';
 import type { ContentItem } from '../services/api-provider';
 
+type ProgressMap = Record<string, { totalScore: number; maxScore: number; segmentsCompleted: number }>;
+
 const DIFFICULTIES = [
   { label: 'All', value: null },
   { label: 'Beginner', value: 'beginner' },
@@ -19,6 +21,18 @@ function ContentBrowser() {
   const [items, setItems] = useState<ContentItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [progress, setProgress] = useState<ProgressMap>({});
+
+  // Fetch user progress
+  useEffect(() => {
+    (async () => {
+      try {
+        const { api } = await import('../services/api');
+        const result = await api.get<{ progress: ProgressMap }>('/scores');
+        setProgress(result.progress || {});
+      } catch { /* ignore */ }
+    })();
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -128,7 +142,7 @@ function ContentBrowser() {
       {!loading && !error && items.length > 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {items.map((item) => (
-            <ContentCard key={item.id} item={item} onClick={() => navigate(`/player/${item.id}`)} />
+            <ContentCard key={item.id} item={item} currentScore={progress[item.id]?.totalScore} onClick={() => navigate(`/player/${item.id}`)} />
           ))}
         </div>
       )}
