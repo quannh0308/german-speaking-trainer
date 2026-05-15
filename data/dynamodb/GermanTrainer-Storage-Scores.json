@@ -1,0 +1,794 @@
+[
+  {
+    "segments": [],
+    "sessionId": "84c97ee0-10f7-4244-9e22-5ea749d7728a",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:26:48.945Z",
+    "sk": "META",
+    "pk": "SESSION#84c97ee0-10f7-4244-9e22-5ea749d7728a"
+  },
+  {
+    "segments": [],
+    "sessionId": "3393f7e1-86ea-4c91-83f4-ab509be73da6",
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 21.493,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:13:26.982Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "updatedAt": "2026-05-15T19:13:26.982Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T19:12:48.231Z",
+    "sk": "META",
+    "pk": "SESSION#3393f7e1-86ea-4c91-83f4-ab509be73da6"
+  },
+  {
+    "segments": [],
+    "sessionId": "7a415215-033d-4f60-8ab5-1535ad4e4c19",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:25.392Z",
+    "sk": "META",
+    "pk": "SESSION#7a415215-033d-4f60-8ab5-1535ad4e4c19"
+  },
+  {
+    "segments": [],
+    "sessionId": "d2b30860-d351-408f-abad-c77f992213df",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:41.743Z",
+    "sk": "META",
+    "pk": "SESSION#d2b30860-d351-408f-abad-c77f992213df"
+  },
+  {
+    "segments": [],
+    "sessionId": "8c3240a5-66a8-4dbd-a128-b8f3450db1b1",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:30:00.705Z",
+    "sk": "META",
+    "pk": "SESSION#8c3240a5-66a8-4dbd-a128-b8f3450db1b1"
+  },
+  {
+    "segments": [],
+    "sessionId": "b8648655-11e7-4ac0-a293-43e78c08049f",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:49:56.123Z",
+    "sk": "META",
+    "pk": "SESSION#b8648655-11e7-4ac0-a293-43e78c08049f"
+  },
+  {
+    "segments": [],
+    "sessionId": "b8915115-6f09-4607-b33d-bf3d180e3c71",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T12:19:21.048Z",
+    "sk": "META",
+    "pk": "SESSION#b8915115-6f09-4607-b33d-bf3d180e3c71"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 9.18,
+      "transcribedText": "H. S. Brot mit Butter und Mammelader.",
+      "maxScore": 33.0,
+      "analyzedAt": "2026-05-15T19:33:30.952Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4.0,
+      "score": 1.48,
+      "transcribedText": "Um Aqu. Auch wir.",
+      "maxScore": 26.0,
+      "analyzedAt": "2026-05-15T19:34:00.653Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 10.540000000000001,
+      "transcribedText": "Gute Morgen, wie geht es das hier?",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:28:12.164Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 6.249999999999999,
+      "transcribedText": "Ich trinkere eine Tasse der Kaffee.",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:31:04.313Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 8.4,
+      "transcribedText": "Dann wust ich mich, a sn depressing.",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:32:00.649Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-15T19:27:57.277Z",
+    "segments": [],
+    "sessionId": "bdf821c3-6407-457b-966b-8f87f40a69ed",
+    "contentId": "dai-beg-696ba0",
+    "updatedAt": "2026-05-15T19:34:00.653Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#bdf821c3-6407-457b-966b-8f87f40a69ed"
+  },
+  {
+    "segments": [],
+    "sessionId": "752dfa2e-bf8d-48c8-adff-dd241c3b1266",
+    "contentId": "2552b999-political-beginner",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:12:51.899Z",
+    "sk": "META",
+    "pk": "SESSION#752dfa2e-bf8d-48c8-adff-dd241c3b1266"
+  },
+  {
+    "segments": [],
+    "sessionId": "da9a3c5a-7ff8-40bf-83c4-0f7cebc0da37",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:53:58.263Z",
+    "sk": "META",
+    "pk": "SESSION#da9a3c5a-7ff8-40bf-83c4-0f7cebc0da37"
+  },
+  {
+    "segments": [],
+    "sessionId": "aabc60a1-3639-4dc0-856d-c77d05591005",
+    "contentId": "dai-beg-696ba0",
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 5.3,
+      "transcribedText": "Ich trinkere eine Tassekaffe.",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:09:10.151Z"
+    },
+    "updatedAt": "2026-05-15T19:09:10.151Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T19:07:27.926Z",
+    "sk": "META",
+    "pk": "SESSION#aabc60a1-3639-4dc0-856d-c77d05591005"
+  },
+  {
+    "segments": [],
+    "sessionId": "53b13633-fa4e-4b78-b4ac-8bd64e54421c",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:12:43.051Z",
+    "sk": "META",
+    "pk": "SESSION#53b13633-fa4e-4b78-b4ac-8bd64e54421c"
+  },
+  {
+    "segments": [],
+    "sessionId": "e45f59f3-4f64-4f70-990e-d8350c1c2d9d",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "test-user",
+    "status": "active",
+    "createdAt": "2026-05-15T08:04:15.187Z",
+    "sk": "META",
+    "pk": "SESSION#e45f59f3-4f64-4f70-990e-d8350c1c2d9d"
+  },
+  {
+    "segments": [],
+    "sessionId": "8e580060-e9b9-40e6-89d9-f19de826b093",
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 21.269999999999996,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:39:25.279Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "updatedAt": "2026-05-15T19:39:25.279Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T19:39:11.516Z",
+    "sk": "META",
+    "pk": "SESSION#8e580060-e9b9-40e6-89d9-f19de826b093"
+  },
+  {
+    "segments": [],
+    "sessionId": "7af02240-d3b9-4d76-b19a-0b1585bd19e9",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:15.331Z",
+    "sk": "META",
+    "pk": "SESSION#7af02240-d3b9-4d76-b19a-0b1585bd19e9"
+  },
+  {
+    "segments": [],
+    "sessionId": "2f23987b-2f40-4787-8ff0-f336dc16c154",
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 15.37,
+      "transcribedText": "Guten Morgen, wie geht es es dir?",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:01:29.775Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "updatedAt": "2026-05-15T19:01:29.775Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T19:00:20.802Z",
+    "sk": "META",
+    "pk": "SESSION#2f23987b-2f40-4787-8ff0-f336dc16c154"
+  },
+  {
+    "segments": [],
+    "sessionId": "7408ae71-0549-472d-8a24-930a41480da2",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T17:54:48.511Z",
+    "sk": "META",
+    "pk": "SESSION#7408ae71-0549-472d-8a24-930a41480da2"
+  },
+  {
+    "segments": [],
+    "sessionId": "ac8b8e2d-ab59-4fff-90f3-74a58ef7d75c",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T17:45:13.888Z",
+    "sk": "META",
+    "pk": "SESSION#ac8b8e2d-ab59-4fff-90f3-74a58ef7d75c"
+  },
+  {
+    "segments": [],
+    "sessionId": "a61eb621-2b64-49b4-95d2-4edbf58325d9",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:32:07.885Z",
+    "sk": "META",
+    "pk": "SESSION#a61eb621-2b64-49b4-95d2-4edbf58325d9"
+  },
+  {
+    "segments": [],
+    "sessionId": "3e667e9d-0d84-43b4-918c-abc5dd2a921f",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T12:34:28.761Z",
+    "sk": "META",
+    "pk": "SESSION#3e667e9d-0d84-43b4-918c-abc5dd2a921f"
+  },
+  {
+    "segments": [],
+    "sessionId": "74eb6402-5701-4e3e-8f50-72b9d432e93c",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:32:15.355Z",
+    "sk": "META",
+    "pk": "SESSION#74eb6402-5701-4e3e-8f50-72b9d432e93c"
+  },
+  {
+    "segments": [],
+    "sessionId": "6e005f51-9dee-46e7-b586-cac21ea26d10",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T13:36:20.253Z",
+    "sk": "META",
+    "pk": "SESSION#6e005f51-9dee-46e7-b586-cac21ea26d10"
+  },
+  {
+    "segments": [],
+    "sessionId": "1cdcb739-452e-4661-89fd-2adef26c0b8c",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:25:35.490Z",
+    "sk": "META",
+    "pk": "SESSION#1cdcb739-452e-4661-89fd-2adef26c0b8c"
+  },
+  {
+    "segments": [],
+    "sessionId": "5bb8210e-1ce2-4edc-a399-dab0bb725cb3",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:54:18.593Z",
+    "sk": "META",
+    "pk": "SESSION#5bb8210e-1ce2-4edc-a399-dab0bb725cb3"
+  },
+  {
+    "segments": [],
+    "sessionId": "e5ee5cba-dcc0-46ef-beda-001aea02abe8",
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 17.29,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:39:53.881Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "updatedAt": "2026-05-15T19:39:53.881Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T19:39:42.658Z",
+    "sk": "META",
+    "pk": "SESSION#e5ee5cba-dcc0-46ef-beda-001aea02abe8"
+  },
+  {
+    "segments": [],
+    "sessionId": "71701c15-6a72-4001-a580-d1bc0a967f49",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T13:36:37.527Z",
+    "sk": "META",
+    "pk": "SESSION#71701c15-6a72-4001-a580-d1bc0a967f49"
+  },
+  {
+    "segments": [],
+    "sessionId": "e0adea5c-8e9b-4f64-a347-e9b6ec47446e",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T17:57:00.985Z",
+    "sk": "META",
+    "pk": "SESSION#e0adea5c-8e9b-4f64-a347-e9b6ec47446e"
+  },
+  {
+    "segments": [],
+    "sessionId": "0bfbec78-2d9b-404c-99fb-79a88bdba168",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T15:20:24.564Z",
+    "sk": "META",
+    "pk": "SESSION#0bfbec78-2d9b-404c-99fb-79a88bdba168"
+  },
+  {
+    "segments": [],
+    "sessionId": "be8d7880-72e4-408b-9399-a5bba7d864e5",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:19:12.818Z",
+    "sk": "META",
+    "pk": "SESSION#be8d7880-72e4-408b-9399-a5bba7d864e5"
+  },
+  {
+    "segments": [],
+    "sessionId": "b42a2b31-7a40-4c44-8ffe-44fc6f5bbe21",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:23:59.403Z",
+    "sk": "META",
+    "pk": "SESSION#b42a2b31-7a40-4c44-8ffe-44fc6f5bbe21"
+  },
+  {
+    "segments": [],
+    "sessionId": "4f77e264-503b-466c-8d3d-0d1d39a17daa",
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 20.67,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:39:00.896Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "updatedAt": "2026-05-15T19:39:00.896Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T19:38:44.563Z",
+    "sk": "META",
+    "pk": "SESSION#4f77e264-503b-466c-8d3d-0d1d39a17daa"
+  },
+  {
+    "segments": [],
+    "sessionId": "6a114762-e989-44f4-9450-a488707c8289",
+    "contentId": "2552b999-political-beginner",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:27:16.510Z",
+    "sk": "META",
+    "pk": "SESSION#6a114762-e989-44f4-9450-a488707c8289"
+  },
+  {
+    "segments": [],
+    "sessionId": "ffd959ed-aaab-4b55-bb76-64d960f7ca33",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:53:43.793Z",
+    "sk": "META",
+    "pk": "SESSION#ffd959ed-aaab-4b55-bb76-64d960f7ca33"
+  },
+  {
+    "segments": [],
+    "sessionId": "02c2bbe5-da7e-4187-8554-31aed1bd1341",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T13:42:06.210Z",
+    "sk": "META",
+    "pk": "SESSION#02c2bbe5-da7e-4187-8554-31aed1bd1341"
+  },
+  {
+    "segments": [],
+    "sessionId": "337ebf39-c9a2-4254-8c5f-2da7c395bada",
+    "contentId": "pol-beg-f1de8b",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:30:17.531Z",
+    "sk": "META",
+    "pk": "SESSION#337ebf39-c9a2-4254-8c5f-2da7c395bada"
+  },
+  {
+    "segments": [],
+    "sessionId": "d6deb9ab-fdf9-4e00-874a-c11416aaed2d",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:07:59.882Z",
+    "sk": "META",
+    "pk": "SESSION#d6deb9ab-fdf9-4e00-874a-c11416aaed2d"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 32.852000000000004,
+      "transcribedText": "Ich esse Brot mit Butter und Marmelade.",
+      "maxScore": 33.0,
+      "analyzedAt": "2026-05-15T13:40:38.511Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 24.166,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T13:37:32.615Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 24.898,
+      "transcribedText": "Ich trinke eine Tasse Kaffee.",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T13:39:06.917Z"
+    },
+    "updatedAt": "2026-05-15T13:40:38.511Z",
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 24.851000000000003,
+      "transcribedText": "Dann dusche ich mich schnell.",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T13:39:54.834Z"
+    },
+    "sk": "META",
+    "pk": "SESSION#undefined"
+  },
+  {
+    "segments": [],
+    "sessionId": "d6f0bb9c-c46b-4e16-bbb7-afcd768f8f34",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:30:23.392Z",
+    "sk": "META",
+    "pk": "SESSION#d6f0bb9c-c46b-4e16-bbb7-afcd768f8f34"
+  },
+  {
+    "segments": [],
+    "sessionId": "0abefd4a-1dbc-43ca-89bc-3258f674f710",
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 12.28,
+      "transcribedText": "Guten Morgen, wie geht es es dir?",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:41:19.832Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 10.959999999999999,
+      "transcribedText": "Ich trinke eine Tasse Café.",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-15T19:41:48.825Z"
+    },
+    "updatedAt": "2026-05-15T19:41:48.825Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T19:41:08.196Z",
+    "sk": "META",
+    "pk": "SESSION#0abefd4a-1dbc-43ca-89bc-3258f674f710"
+  },
+  {
+    "segments": [],
+    "sessionId": "009ea889-dd6b-4f61-929e-dfe6314c88b5",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:03:08.251Z",
+    "sk": "META",
+    "pk": "SESSION#009ea889-dd6b-4f61-929e-dfe6314c88b5"
+  },
+  {
+    "segments": [],
+    "sessionId": "bf9cf366-868c-49a1-9275-56c5d86e0cce",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T15:24:26.344Z",
+    "sk": "META",
+    "pk": "SESSION#bf9cf366-868c-49a1-9275-56c5d86e0cce"
+  },
+  {
+    "segments": [],
+    "sessionId": "53335d83-b395-48e7-b9aa-ee2f17b838b0",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:43.975Z",
+    "sk": "META",
+    "pk": "SESSION#53335d83-b395-48e7-b9aa-ee2f17b838b0"
+  },
+  {
+    "segments": [],
+    "sessionId": "4414a3d1-9fac-46af-9c82-77ee68c2a9b6",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T09:01:35.077Z",
+    "sk": "META",
+    "pk": "SESSION#4414a3d1-9fac-46af-9c82-77ee68c2a9b6"
+  },
+  {
+    "segments": [],
+    "sessionId": "2a7f2591-9d16-45af-90c2-c888c3e9529e",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T17:55:20.831Z",
+    "sk": "META",
+    "pk": "SESSION#2a7f2591-9d16-45af-90c2-c888c3e9529e"
+  },
+  {
+    "segments": [],
+    "sessionId": "ff729da4-15ac-4399-904f-bd946e2f38b7",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:31:22.399Z",
+    "sk": "META",
+    "pk": "SESSION#ff729da4-15ac-4399-904f-bd946e2f38b7"
+  },
+  {
+    "segments": [],
+    "sessionId": "b00772d3-de8b-4d22-9c4b-75e3756f4b1c",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:23:46.721Z",
+    "sk": "META",
+    "pk": "SESSION#b00772d3-de8b-4d22-9c4b-75e3756f4b1c"
+  },
+  {
+    "segments": [],
+    "sessionId": "6e9a186b-9a5e-438c-9b1b-94e449f2df40",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:08.994Z",
+    "sk": "META",
+    "pk": "SESSION#6e9a186b-9a5e-438c-9b1b-94e449f2df40"
+  },
+  {
+    "segments": [],
+    "sessionId": "e3ad8931-33e2-4937-acf9-df3612a4353a",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:50.585Z",
+    "sk": "META",
+    "pk": "SESSION#e3ad8931-33e2-4937-acf9-df3612a4353a"
+  },
+  {
+    "segments": [],
+    "sessionId": "5dfeda4e-d49e-4774-9ed4-a28729ad642a",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:03:49.788Z",
+    "sk": "META",
+    "pk": "SESSION#5dfeda4e-d49e-4774-9ed4-a28729ad642a"
+  },
+  {
+    "segments": [],
+    "sessionId": "23b4aba5-2a83-46fa-8c5e-21e98cfe9f36",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T12:19:16.418Z",
+    "sk": "META",
+    "pk": "SESSION#23b4aba5-2a83-46fa-8c5e-21e98cfe9f36"
+  },
+  {
+    "segments": [],
+    "sessionId": "e2a6abcc-b2b1-41c5-8458-d877bb8f6a19",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T17:56:33.376Z",
+    "sk": "META",
+    "pk": "SESSION#e2a6abcc-b2b1-41c5-8458-d877bb8f6a19"
+  },
+  {
+    "segments": [],
+    "sessionId": "d38d3481-2591-4604-823b-298dcb3fb11e",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T19:00:06.475Z",
+    "sk": "META",
+    "pk": "SESSION#d38d3481-2591-4604-823b-298dcb3fb11e"
+  },
+  {
+    "segments": [],
+    "sessionId": "1d6e6983-85da-4e40-a822-62a6757bfd6f",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:03:15.568Z",
+    "sk": "META",
+    "pk": "SESSION#1d6e6983-85da-4e40-a822-62a6757bfd6f"
+  },
+  {
+    "segments": [],
+    "sessionId": "a96ce218-63e1-429c-9b08-1827d8e36fe5",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:01:34.971Z",
+    "sk": "META",
+    "pk": "SESSION#a96ce218-63e1-429c-9b08-1827d8e36fe5"
+  },
+  {
+    "segments": [],
+    "sessionId": "89203482-afdd-45e3-b7b3-00aaf7212f17",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:31:14.316Z",
+    "sk": "META",
+    "pk": "SESSION#89203482-afdd-45e3-b7b3-00aaf7212f17"
+  },
+  {
+    "segments": [],
+    "sessionId": "e45d6cac-39b2-4788-9037-63647308dda6",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:00.435Z",
+    "sk": "META",
+    "pk": "SESSION#e45d6cac-39b2-4788-9037-63647308dda6"
+  },
+  {
+    "segments": [],
+    "sessionId": "4be1c9f9-896f-4fd8-8443-f3d0e3303595",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T09:02:47.671Z",
+    "sk": "META",
+    "pk": "SESSION#4be1c9f9-896f-4fd8-8443-f3d0e3303595"
+  },
+  {
+    "segments": [],
+    "sessionId": "0c80cb14-724f-44fe-b996-5ae9c186869f",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T12:13:28.331Z",
+    "sk": "META",
+    "pk": "SESSION#0c80cb14-724f-44fe-b996-5ae9c186869f"
+  },
+  {
+    "segments": [],
+    "sessionId": "d005ff50-f269-42a0-956d-a467261883b4",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T17:56:19.592Z",
+    "sk": "META",
+    "pk": "SESSION#d005ff50-f269-42a0-956d-a467261883b4"
+  },
+  {
+    "segments": [],
+    "sessionId": "35d5500a-8fda-4784-b25f-4a340bda85c0",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:12:33.883Z",
+    "sk": "META",
+    "pk": "SESSION#35d5500a-8fda-4784-b25f-4a340bda85c0"
+  },
+  {
+    "segments": [],
+    "sessionId": "a78b772a-13f5-4873-b32d-7da07ef4bcab",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T08:08:03.055Z",
+    "sk": "META",
+    "pk": "SESSION#a78b772a-13f5-4873-b32d-7da07ef4bcab"
+  },
+  {
+    "segments": [],
+    "sessionId": "eb23ed47-ad73-458b-8b74-7bcb36a2115c",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:27:00.863Z",
+    "sk": "META",
+    "pk": "SESSION#eb23ed47-ad73-458b-8b74-7bcb36a2115c"
+  },
+  {
+    "segments": [],
+    "sessionId": "146818e3-ed86-4dea-ab7b-2f90dc2b2c81",
+    "contentId": "pol-beg-f1de8b",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:30:04.337Z",
+    "sk": "META",
+    "pk": "SESSION#146818e3-ed86-4dea-ab7b-2f90dc2b2c81"
+  },
+  {
+    "segments": [],
+    "sessionId": "8be946b7-15a5-4d91-9f7f-dba76df8243e",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:05:32.561Z",
+    "sk": "META",
+    "pk": "SESSION#8be946b7-15a5-4d91-9f7f-dba76df8243e"
+  },
+  {
+    "segments": [],
+    "sessionId": "36dba3a5-3699-40c8-a4c6-2e21d99b9a35",
+    "contentId": "dai-beg-696ba0",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:03:36.275Z",
+    "sk": "META",
+    "pk": "SESSION#36dba3a5-3699-40c8-a4c6-2e21d99b9a35"
+  },
+  {
+    "segments": [],
+    "sessionId": "54d0ebf8-0d72-4e96-93f8-1274a57fcd09",
+    "contentId": "pol-int-d10f21",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-15T18:31:05.985Z",
+    "sk": "META",
+    "pk": "SESSION#54d0ebf8-0d72-4e96-93f8-1274a57fcd09"
+  },
+  {
+    "segments": [],
+    "sessionId": "c3706701-8eef-4f9b-8096-ab8a094cc546",
+    "contentId": "dai-beg-test",
+    "userId": "test-user",
+    "status": "active",
+    "createdAt": "2026-05-15T17:58:16.898Z",
+    "sk": "META",
+    "pk": "SESSION#c3706701-8eef-4f9b-8096-ab8a094cc546"
+  }
+]

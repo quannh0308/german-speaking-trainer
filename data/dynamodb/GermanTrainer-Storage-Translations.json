@@ -1,0 +1,82 @@
+[
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-15T19:41:52.982Z",
+    "ttl": 1781466112.0,
+    "sk": "TRANSLATION",
+    "text": "Ich",
+    "translation": "I",
+    "pk": "ich",
+    "exampleUsage": "Ich bin Student."
+  },
+  {
+    "partOfSpeech": "noun; adverb",
+    "createdAt": "2026-05-15T19:41:29.807Z",
+    "ttl": 1781466089.0,
+    "sk": "TRANSLATION",
+    "text": "Morgen,",
+    "translation": "tomorrow; morning",
+    "pk": "morgen,",
+    "exampleUsage": "Morgen gehe ich ins Kino."
+  },
+  {
+    "partOfSpeech": "article",
+    "createdAt": "2026-05-15T19:41:57.625Z",
+    "ttl": 1781466117.0,
+    "sk": "TRANSLATION",
+    "text": "eine",
+    "translation": "a, an (feminine singular indefinite article)",
+    "pk": "eine",
+    "exampleUsage": "Eine Katze sitzt auf dem Stuhl."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-15T19:41:24.657Z",
+    "ttl": 1781466084.0,
+    "sk": "TRANSLATION",
+    "text": "Guten",
+    "translation": "good",
+    "pk": "guten",
+    "exampleUsage": "Guten Morgen, wie geht es dir?"
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-15T19:41:55.085Z",
+    "ttl": 1781466115.0,
+    "sk": "TRANSLATION",
+    "text": "trinke",
+    "translation": "drink",
+    "pk": "trinke",
+    "exampleUsage": "Ich trinke jeden Morgen Kaffee."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-15T19:41:36.391Z",
+    "ttl": 1781466096.0,
+    "sk": "TRANSLATION",
+    "text": "wie",
+    "translation": "how",
+    "pk": "wie",
+    "exampleUsage": "Wie geht es dir?"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-15T19:41:54.691Z",
+    "ttl": 1781466114.0,
+    "sk": "TRANSLATION",
+    "text": "Tasse",
+    "translation": "cup",
+    "pk": "tasse",
+    "exampleUsage": "Ich trinke eine Tasse Kaffee am Morgen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-15T19:41:56.798Z",
+    "ttl": 1781466116.0,
+    "sk": "TRANSLATION",
+    "text": "Kaffee.",
+    "translation": "coffee",
+    "pk": "kaffee.",
+    "exampleUsage": "Ich trinke jeden Morgen eine Tasse Kaffee."
+  }
+]

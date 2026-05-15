@@ -14,5 +14,3 @@ build/
 # CDK
 cdk.out/
 
-# Local data sync (binary files, too large for git)
-data/

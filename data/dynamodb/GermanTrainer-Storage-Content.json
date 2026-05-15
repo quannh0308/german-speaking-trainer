@@ -1,0 +1,6128 @@
+[
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "political",
+    "maxScore": 382.0,
+    "createdAt": "2026-05-15T08:42:47.000Z",
+    "monetizable": true,
+    "difficulty": "intermediate",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#pol-int-d10f21",
+    "id": "pol-int-d10f21",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/pol-int-d10f21/seg-0.mp3",
+    "title": "Politische Diskussionen - Zwischenstufe"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "The government wants to introduce new laws against climate change.",
+    "pk": "CONTENT#pol-int-d10f21",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regierung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "möchte",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "neue",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Gesetze",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gegen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Klimawandel",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "einführen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Regierung möchte neue Gesetze gegen Klimawandel einführen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Which political party do you support in the next election?",
+    "pk": "CONTENT#pol-int-d10f21",
+    "words": [
+      {
+        "english": "",
+        "german": "Welche",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "politische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Partei",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "unterstützt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "du",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bei",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "nächsten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wahl?",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Welche politische Partei unterstützt du bei der nächsten Wahl?"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "The opposition criticizes the federal government's budget very harshly.",
+    "pk": "CONTENT#pol-int-d10f21",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Opposition",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "kritisiert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "den",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Finanzhaushalt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bundesregierung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sehr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "scharf.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Opposition kritisiert den Finanzhaushalt der Bundesregierung sehr scharf."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Democracy means that all citizens can and may have a say.",
+    "pk": "CONTENT#pol-int-d10f21",
+    "words": [
+      {
+        "english": "",
+        "german": "Demokratie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bedeutet,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dass",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "alle",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bürger",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mitbestimmen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "können",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dürfen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Demokratie bedeutet, dass alle Bürger mitbestimmen können und dürfen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Many people are protesting for more social reforms and better labor rights.",
+    "pk": "CONTENT#pol-int-d10f21",
+    "words": [
+      {
+        "english": "",
+        "german": "Viele",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Menschen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "demonstrieren",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "für",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mehr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sozialreformen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bessere",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Arbeitsrechte.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Viele Menschen demonstrieren für mehr Sozialreformen und bessere Arbeitsrechte."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "A country's foreign policy strongly influences international relations.",
+    "pk": "CONTENT#pol-int-d10f21",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Außenpolitik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eines",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Landes",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "beeinflusst",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "internationalen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Beziehungen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "stark.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Außenpolitik eines Landes beeinflusst die internationalen Beziehungen stark."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "daily",
+    "maxScore": 240.0,
+    "createdAt": "2026-05-15T08:41:45.000Z",
+    "monetizable": true,
+    "difficulty": "intermediate",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#dai-int-4a7762",
+    "id": "dai-int-4a7762",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/dai-int-4a7762/seg-0.mp3",
+    "title": "Alltägliche Aktivitäten und Routinen"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "I get up every morning at seven o'clock.",
+    "pk": "CONTENT#dai-int-4a7762",
+    "words": [
+      {
+        "english": "",
+        "german": "Ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "stehe",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "jeden",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Morgen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sieben",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Uhr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "auf.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Ich stehe jeden Morgen um sieben Uhr auf."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "For breakfast I drink coffee and eat rolls.",
+    "pk": "CONTENT#dai-int-4a7762",
+    "words": [
+      {
+        "english": "",
+        "german": "Zum",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Frühstück",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "trinke",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kaffee",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "esse",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Brötchen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Zum Frühstück trinke ich Kaffee und esse Brötchen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "My work day begins at nine o'clock in the office.",
+    "pk": "CONTENT#dai-int-4a7762",
+    "words": [
+      {
+        "english": "",
+        "german": "Mein",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Arbeitstag",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "beginnt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "neun",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Uhr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dem",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Büro.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Mein Arbeitstag beginnt um neun Uhr in dem Büro."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "At noon I like to eat salad or a sandwich.",
+    "pk": "CONTENT#dai-int-4a7762",
+    "words": [
+      {
+        "english": "",
+        "german": "Mittags",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "esse",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gerne",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Salat",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "oder",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ein",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sandwich.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Mittags esse ich gerne Salat oder ein Sandwich."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "After work I drive home by car.",
+    "pk": "CONTENT#dai-int-4a7762",
+    "words": [
+      {
+        "english": "",
+        "german": "Nach",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Arbeit",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "fahre",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mit",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dem",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Auto",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "nach",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Hause.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Nach der Arbeit fahre ich mit dem Auto nach Hause."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "In the evening I relax and watch a movie.",
+    "pk": "CONTENT#dai-int-4a7762",
+    "words": [
+      {
+        "english": "",
+        "german": "Am",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Abend",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "entspanne",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "schaue",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "einen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Film.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Am Abend entspanne ich mich und schaue einen Film."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "political",
+    "maxScore": 172.0,
+    "createdAt": "2026-05-15T08:42:37.000Z",
+    "monetizable": true,
+    "difficulty": "beginner",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#pol-beg-f1de8b",
+    "id": "pol-beg-f1de8b",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/pol-beg-f1de8b/seg-0.mp3",
+    "title": "Politik für Anfänger"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "The government makes the laws.",
+    "pk": "CONTENT#pol-beg-f1de8b",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regierung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "macht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Gesetze.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Regierung macht die Gesetze."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "The president is the head of state.",
+    "pk": "CONTENT#pol-beg-f1de8b",
+    "words": [
+      {
+        "english": "",
+        "german": "Der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Präsident",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ist",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Staatschef.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Der Präsident ist der Staatschef."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "We vote every four years.",
+    "pk": "CONTENT#pol-beg-f1de8b",
+    "words": [
+      {
+        "english": "",
+        "german": "Wir",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wählen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "alle",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "vier",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Jahre.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Wir wählen alle vier Jahre."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "The parliament has many representatives.",
+    "pk": "CONTENT#pol-beg-f1de8b",
+    "words": [
+      {
+        "english": "",
+        "german": "Das",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Parlament",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "hat",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "viele",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Abgeordnete.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Das Parlament hat viele Abgeordnete."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Politics is very important for us.",
+    "pk": "CONTENT#pol-beg-f1de8b",
+    "words": [
+      {
+        "english": "",
+        "german": "Politik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ist",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sehr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wichtig",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "für",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "uns.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Politik ist sehr wichtig für uns."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "Every citizen can cast their vote.",
+    "pk": "CONTENT#pol-beg-f1de8b",
+    "words": [
+      {
+        "english": "",
+        "german": "Jeder",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bürger",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "kann",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "seine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Stimme",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "geben.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Jeder Bürger kann seine Stimme geben."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "daily",
+    "maxScore": 156.0,
+    "createdAt": "2026-05-15T08:41:40.000Z",
+    "monetizable": true,
+    "difficulty": "beginner",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#dai-beg-696ba0",
+    "id": "dai-beg-696ba0",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/dai-beg-696ba0/seg-0.mp3",
+    "title": "Morgenroutine - Morning Routine"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "Good morning, how are you?",
+    "pk": "CONTENT#dai-beg-696ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Guten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Morgen,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "geht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "es",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dir?",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Guten Morgen, wie geht es dir?"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "I drink a cup of coffee.",
+    "pk": "CONTENT#dai-beg-696ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "trinke",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Tasse",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kaffee.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Ich trinke eine Tasse Kaffee."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "Then I shower quickly.",
+    "pk": "CONTENT#dai-beg-696ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Dann",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dusche",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "schnell.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Dann dusche ich mich schnell."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "I eat bread with butter and jam.",
+    "pk": "CONTENT#dai-beg-696ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "esse",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Brot",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mit",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Butter",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Marmelade.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Ich esse Brot mit Butter und Marmelade."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "At eight o'clock I go to work.",
+    "pk": "CONTENT#dai-beg-696ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "acht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Uhr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gehe",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Arbeit.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Um acht Uhr gehe ich zur Arbeit."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "I am ready for the day.",
+    "pk": "CONTENT#dai-beg-696ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bin",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "fertig",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "für",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "den",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Tag.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Ich bin fertig für den Tag."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 5.0,
+    "mediaType": "audio-with-image",
+    "topic": "daily",
+    "maxScore": 372.0,
+    "createdAt": "2026-05-15T08:41:59.000Z",
+    "monetizable": true,
+    "difficulty": "advanced",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#dai-adv-fcd076",
+    "id": "dai-adv-fcd076",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/dai-adv-fcd076/seg-0.mp3",
+    "title": "Berufliche Kommunikation und Zeitmanagement"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "Prioritizing tasks requires strategic thinking and self-discipline.",
+    "pk": "CONTENT#dai-adv-fcd076",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Priorisierung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "von",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Aufgaben",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erfordert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "strategisches",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Denken",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Selbstdisziplin.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Priorisierung von Aufgaben erfordert strategisches Denken und Selbstdisziplin."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "I regularly delegate responsibilities to avoid bottlenecks.",
+    "pk": "CONTENT#dai-adv-fcd076",
+    "words": [
+      {
+        "english": "",
+        "german": "Ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "delegiere",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "regelmäßig",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Verantwortungen,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Engpässe",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zu",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "vermeiden.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Ich delegiere regelmäßig Verantwortungen, um Engpässe zu vermeiden."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "Communication with my colleagues improves through transparent goal formulation.",
+    "pk": "CONTENT#dai-adv-fcd076",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kommunikation",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mit",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "meinen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kollegen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "verbessert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "durch",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "transparente",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Zielformulierung.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Kommunikation mit meinen Kollegen verbessert sich durch transparente Zielformulierung."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Interpersonal conflicts can be managed through empathy and active listening.",
+    "pk": "CONTENT#dai-adv-fcd076",
+    "words": [
+      {
+        "english": "",
+        "german": "Zwischenmenschliche",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Konflikte",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "lassen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "durch",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Empathie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "aktives",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Zuhören",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bewältigen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Zwischenmenschliche Konflikte lassen sich durch Empathie und aktives Zuhören bewältigen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "A balanced work-life balance contributes significantly to my professional performance.",
+    "pk": "CONTENT#dai-adv-fcd076",
+    "words": [
+      {
+        "english": "",
+        "german": "Eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ausgewogene",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Work-Life-Balance",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "trägt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wesentlich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zu",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "meiner",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "beruflichen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Leistung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bei.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Eine ausgewogene Work-Life-Balance trägt wesentlich zu meiner beruflichen Leistung bei."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 5.0,
+    "mediaType": "audio-with-image",
+    "topic": "science",
+    "maxScore": 354.0,
+    "createdAt": "2026-05-15T08:42:28.000Z",
+    "monetizable": true,
+    "difficulty": "advanced",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#sci-adv-ce496c",
+    "id": "sci-adv-ce496c",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/sci-adv-ce496c/seg-0.mp3",
+    "title": "Fortgeschrittene Wissenschaftliche Diskussion"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "Quantum mechanics describes the behavior of particles at the subatomic level.",
+    "pk": "CONTENT#sci-adv-ce496c",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Quantenmechanik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "beschreibt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "das",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Verhalten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "von",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Teilchen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "auf",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "subatomarer",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Ebene.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Quantenmechanik beschreibt das Verhalten von Teilchen auf subatomarer Ebene."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Photosynthesis allows plants to convert light energy into chemical energy.",
+    "pk": "CONTENT#sci-adv-ce496c",
+    "words": [
+      {
+        "english": "",
+        "german": "Photosynthese",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ermöglicht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "es",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Pflanzen,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Lichtenergie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "chemische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Energie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "umzuwandeln.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Photosynthese ermöglicht es Pflanzen, Lichtenergie in chemische Energie umzuwandeln."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "CRISPR technology is revolutionizing genetic engineering and gene editing.",
+    "pk": "CONTENT#sci-adv-ce496c",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "CRISPR-Technologie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "revolutioniert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Gentechnik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Genbearbeitung.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die CRISPR-Technologie revolutioniert die Gentechnik und Genbearbeitung."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Black holes form from the collapse of massive stars at the end of their lives.",
+    "pk": "CONTENT#sci-adv-ce496c",
+    "words": [
+      {
+        "english": "",
+        "german": "Schwarze",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Löcher",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "entstehen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "aus",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dem",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kollaps",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "massiver",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sterne",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "am",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Lebensende.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Schwarze Löcher entstehen aus dem Kollaps massiver Sterne am Lebensende."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Protein folding is crucial for biological function and enzymatic activity.",
+    "pk": "CONTENT#sci-adv-ce496c",
+    "words": [
+      {
+        "english": "",
+        "german": "Proteinfaltung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ist",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "entscheidend",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "für",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "biologische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Funktionen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "enzymatische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Aktivität.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Proteinfaltung ist entscheidend für biologische Funktionen und enzymatische Aktivität."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "science",
+    "maxScore": 406.0,
+    "createdAt": "2026-05-15T08:42:14.000Z",
+    "monetizable": true,
+    "difficulty": "intermediate",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#sci-int-020ba0",
+    "id": "sci-int-020ba0",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/sci-int-020ba0/seg-0.mp3",
+    "title": "Naturwissenschaften im Gespräch"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "Chemistry examines the structure and properties of substances.",
+    "pk": "CONTENT#sci-int-020ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Chemie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "untersucht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Struktur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Eigenschaften",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "von",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Stoffen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Chemie untersucht die Struktur und Eigenschaften von Stoffen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Photosynthesis is the process where plants convert light into energy.",
+    "pk": "CONTENT#sci-int-020ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Photosynthese",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ist",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Prozess,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bei",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dem",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Pflanzen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Licht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Energie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "umwandeln.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Photosynthese ist der Prozess, bei dem Pflanzen Licht in Energie umwandeln."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "The immune system protects our body from dangerous pathogens and infections.",
+    "pk": "CONTENT#sci-int-020ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Das",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Immunsystem",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "schützt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "unseren",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Körper",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "vor",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gefährlichen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Krankheitserregern",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Infektionen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Das Immunsystem schützt unseren Körper vor gefährlichen Krankheitserregern und Infektionen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Gravity is a fundamental force that attracts all objects.",
+    "pk": "CONTENT#sci-int-020ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Gravitation",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ist",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "fundamentale",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kraft,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "alle",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Objekte",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "anzieht.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Gravitation ist eine fundamentale Kraft, die alle Objekte anzieht."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Genetics explores how traits are inherited from parents to children.",
+    "pk": "CONTENT#sci-int-020ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Genetik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erforscht,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Merkmale",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "von",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Eltern",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "an",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kinder",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "vererbt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "werden.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Genetik erforscht, wie Merkmale von Eltern an Kinder vererbt werden."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "Climate change is mainly caused by human activities and greenhouse gases.",
+    "pk": "CONTENT#sci-int-020ba0",
+    "words": [
+      {
+        "english": "",
+        "german": "Klimawandel",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wird",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "hauptsächlich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "durch",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "menschliche",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Aktivitäten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Treibhausgase",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "verursacht.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Klimawandel wird hauptsächlich durch menschliche Aktivitäten und Treibhausgase verursacht."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 5.0,
+    "mediaType": "audio-with-image",
+    "topic": "political",
+    "maxScore": 392.0,
+    "createdAt": "2026-05-15T08:42:58.000Z",
+    "monetizable": true,
+    "difficulty": "advanced",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#pol-adv-63b88d",
+    "id": "pol-adv-63b88d",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/pol-adv-63b88d/seg-0.mp3",
+    "title": "Fortgeschrittene politische Diskussionen"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "The government coalition is negotiating a tax reform to combat inflation.",
+    "pk": "CONTENT#pol-adv-63b88d",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regierungskoalition",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "verhandelt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "über",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Steuerreform",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bekämpfung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Inflation.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Regierungskoalition verhandelt über eine Steuerreform zur Bekämpfung der Inflation."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Opposition parties criticize the current government's inadequate climate policy.",
+    "pk": "CONTENT#pol-adv-63b88d",
+    "words": [
+      {
+        "english": "",
+        "german": "Oppositionsparteien",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "kritisieren",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "unzureichende",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Klimapolitik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "aktuellen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regierung.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Oppositionsparteien kritisieren die unzureichende Klimapolitik der aktuellen Regierung."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "The Bundestag debates migration policy and its effects on the labor market.",
+    "pk": "CONTENT#pol-adv-63b88d",
+    "words": [
+      {
+        "english": "",
+        "german": "Der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bundestag",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "debattiert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "über",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Migrationspolitik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "deren",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Auswirkungen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "auf",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Arbeitsmarkt.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Der Bundestag debattiert über Migrationspolitik und deren Auswirkungen auf Arbeitsmarkt."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Social Democrats demand higher investments in education and digital infrastructure.",
+    "pk": "CONTENT#pol-adv-63b88d",
+    "words": [
+      {
+        "english": "",
+        "german": "Sozialdemokraten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "fordern",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "höhere",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Investitionen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bildung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "digitale",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Infrastruktur.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Sozialdemokraten fordern höhere Investitionen in Bildung und digitale Infrastruktur."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "The European Union plans new regulations for transparency in party financing.",
+    "pk": "CONTENT#pol-adv-63b88d",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Europäische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Union",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "plant",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "neue",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regulierungen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Transparenz",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "von",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Parteienfinanzierung.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Europäische Union plant neue Regulierungen zur Transparenz von Parteienfinanzierung."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 5.0,
+    "mediaType": "audio-with-image",
+    "topic": "science",
+    "maxScore": 361.0,
+    "createdAt": "2026-05-15T08:42:24.000Z",
+    "monetizable": true,
+    "difficulty": "advanced",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#sci-adv-9bca8f",
+    "id": "sci-adv-9bca8f",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/sci-adv-9bca8f/seg-0.mp3",
+    "title": "Fortgeschrittene Wissenschaftskommunikation"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "Quantum mechanics explains the behavior of particles at the subatomic level.",
+    "pk": "CONTENT#sci-adv-9bca8f",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Quantenmechanik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erklärt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "das",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Verhalten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "von",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Teilchen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "auf",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "subatomarer",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Ebene.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Quantenmechanik erklärt das Verhalten von Teilchen auf subatomarer Ebene."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Photosynthesis allows plants to convert light energy into chemical energy.",
+    "pk": "CONTENT#sci-adv-9bca8f",
+    "words": [
+      {
+        "english": "",
+        "german": "Photosynthese",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ermöglicht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "es",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Pflanzen,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Lichtenergie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "chemische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Energie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "umzuwandeln.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Photosynthese ermöglicht es Pflanzen, Lichtenergie in chemische Energie umzuwandeln."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "The gravitational wave was first detected in 2015 by LIGO detectors.",
+    "pk": "CONTENT#sci-adv-9bca8f",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Gravitationswelle",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wurde",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erstmals",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "2015",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "durch",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "LIGO-Detektoren",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "nachgewiesen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Gravitationswelle wurde erstmals 2015 durch LIGO-Detektoren nachgewiesen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Epigenetic modifications influence gene expression without altering the DNA sequence.",
+    "pk": "CONTENT#sci-adv-9bca8f",
+    "words": [
+      {
+        "english": "",
+        "german": "Epigenetische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Veränderungen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "beeinflussen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Genexpression",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ohne",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "DNA-Sequenzänderung.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Epigenetische Veränderungen beeinflussen die Genexpression ohne DNA-Sequenzänderung."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Bioluminescence results from a chemical reaction occurring in living organisms.",
+    "pk": "CONTENT#sci-adv-9bca8f",
+    "words": [
+      {
+        "english": "",
+        "german": "Biolumineszenz",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "entsteht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "durch",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "chemische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Reaktion",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "lebenden",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Organismen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Biolumineszenz entsteht durch eine chemische Reaktion in lebenden Organismen."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "political",
+    "maxScore": 199.0,
+    "createdAt": "2026-05-15T08:42:33.000Z",
+    "monetizable": true,
+    "difficulty": "beginner",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#pol-beg-e105cd",
+    "id": "pol-beg-e105cd",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/pol-beg-e105cd/seg-0.mp3",
+    "title": "Politik im Alltag"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "The government makes important decisions.",
+    "pk": "CONTENT#pol-beg-e105cd",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regierung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "macht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wichtige",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Entscheidungen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Regierung macht wichtige Entscheidungen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "We elect a new president.",
+    "pk": "CONTENT#pol-beg-e105cd",
+    "words": [
+      {
+        "english": "",
+        "german": "Wir",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wählen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "einen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "neuen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Präsidenten.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Wir wählen einen neuen Präsidenten."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "Parliament discusses new laws.",
+    "pk": "CONTENT#pol-beg-e105cd",
+    "words": [
+      {
+        "english": "",
+        "german": "Das",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Parlament",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "diskutiert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "neue",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Gesetze.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Das Parlament diskutiert neue Gesetze."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Politics is important for all citizens.",
+    "pk": "CONTENT#pol-beg-e105cd",
+    "words": [
+      {
+        "english": "",
+        "german": "Politik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ist",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "für",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "alle",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bürger",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wichtig.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Politik ist für alle Bürger wichtig."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "The elections are very democratic.",
+    "pk": "CONTENT#pol-beg-e105cd",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wahlen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sind",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sehr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "demokratisch.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Wahlen sind sehr demokratisch."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "Everyone can share their opinion.",
+    "pk": "CONTENT#pol-beg-e105cd",
+    "words": [
+      {
+        "english": "",
+        "german": "Jeder",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Mensch",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "darf",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "seine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Meinung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sagen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Jeder Mensch darf seine Meinung sagen."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "science",
+    "maxScore": 197.0,
+    "createdAt": "2026-05-15T08:42:08.000Z",
+    "monetizable": true,
+    "difficulty": "beginner",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#sci-beg-608153",
+    "id": "sci-beg-608153",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/sci-beg-608153/seg-0.mp3",
+    "title": "Wissenschaft für Anfänger"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "Science studies nature.",
+    "pk": "CONTENT#sci-beg-608153",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wissenschaft",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "studiert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Natur.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Wissenschaft studiert die Natur."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Water consists of hydrogen and oxygen.",
+    "pk": "CONTENT#sci-beg-608153",
+    "words": [
+      {
+        "english": "",
+        "german": "Wasser",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "besteht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "aus",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wasserstoff",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sauerstoff.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Wasser besteht aus Wasserstoff und Sauerstoff."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "The sun gives us light and heat.",
+    "pk": "CONTENT#sci-beg-608153",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sonne",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gibt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "uns",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Licht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wärme.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Sonne gibt uns Licht und Wärme."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Plants need sun to grow.",
+    "pk": "CONTENT#sci-beg-608153",
+    "words": [
+      {
+        "english": "",
+        "german": "Pflanzen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "brauchen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sonne",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zum",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wachsen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Pflanzen brauchen Sonne zum Wachsen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "The moon orbits Earth every month.",
+    "pk": "CONTENT#sci-beg-608153",
+    "words": [
+      {
+        "english": "",
+        "german": "Der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Mond",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "umkreist",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Erde",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "jeden",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Monat.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Der Mond umkreist die Erde jeden Monat."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "Animals and plants are living beings.",
+    "pk": "CONTENT#sci-beg-608153",
+    "words": [
+      {
+        "english": "",
+        "german": "Tiere",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Pflanzen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sind",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Lebewesen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Tiere und Pflanzen sind Lebewesen."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "science",
+    "maxScore": 171.0,
+    "createdAt": "2026-05-15T08:42:04.000Z",
+    "monetizable": true,
+    "difficulty": "beginner",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#sci-beg-59cecb",
+    "id": "sci-beg-59cecb",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/sci-beg-59cecb/seg-0.mp3",
+    "title": "Wissenschaft für Anfänger"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "The sun is very hot.",
+    "pk": "CONTENT#sci-beg-59cecb",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sonne",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ist",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sehr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "heiß.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Sonne ist sehr heiß."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Water has three different states.",
+    "pk": "CONTENT#sci-beg-59cecb",
+    "words": [
+      {
+        "english": "",
+        "german": "Wasser",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "hat",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "drei",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "verschiedene",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Zustände.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Wasser hat drei verschiedene Zustände."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "Plants need light to grow.",
+    "pk": "CONTENT#sci-beg-59cecb",
+    "words": [
+      {
+        "english": "",
+        "german": "Pflanzen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "brauchen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Licht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zum",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wachsen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Pflanzen brauchen Licht zum Wachsen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "The moon orbits the Earth.",
+    "pk": "CONTENT#sci-beg-59cecb",
+    "words": [
+      {
+        "english": "",
+        "german": "Der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Mond",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dreht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Erde.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Der Mond dreht sich um die Erde."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Animals breathe oxygen from the air.",
+    "pk": "CONTENT#sci-beg-59cecb",
+    "words": [
+      {
+        "english": "",
+        "german": "Tiere",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "atmen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sauerstoff",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "aus",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Luft.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Tiere atmen Sauerstoff aus der Luft."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "Rocks are very hard and heavy.",
+    "pk": "CONTENT#sci-beg-59cecb",
+    "words": [
+      {
+        "english": "",
+        "german": "Steine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sind",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sehr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "hart",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "schwer.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Steine sind sehr hart und schwer."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "daily",
+    "maxScore": 150.0,
+    "createdAt": "2026-05-15T08:41:35.000Z",
+    "monetizable": true,
+    "difficulty": "beginner",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#dai-beg-332123",
+    "id": "dai-beg-332123",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/dai-beg-332123/seg-0.mp3",
+    "title": "Alltägliche Gespräche für Anfänger"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "Good morning, how are you?",
+    "pk": "CONTENT#dai-beg-332123",
+    "words": [
+      {
+        "english": "",
+        "german": "Guten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Morgen,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "geht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "es",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dir?",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Guten Morgen, wie geht es dir?"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "I drink coffee every morning.",
+    "pk": "CONTENT#dai-beg-332123",
+    "words": [
+      {
+        "english": "",
+        "german": "Ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "trinke",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "jeden",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Morgen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kaffee.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Ich trinke jeden Morgen Kaffee."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "What do you like for breakfast?",
+    "pk": "CONTENT#dai-beg-332123",
+    "words": [
+      {
+        "english": "",
+        "german": "Was",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "isst",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "du",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zum",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Frühstück",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gerne?",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Was isst du zum Frühstück gerne?"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "I go to work at eight.",
+    "pk": "CONTENT#dai-beg-332123",
+    "words": [
+      {
+        "english": "",
+        "german": "Ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gehe",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Arbeit",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "acht.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Ich gehe zur Arbeit um acht."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "In the evening I like watching TV.",
+    "pk": "CONTENT#dai-beg-332123",
+    "words": [
+      {
+        "english": "",
+        "german": "Am",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Abend",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sehe",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "fern",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gerne.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Am Abend sehe ich fern gerne."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "Good night, see you tomorrow morning!",
+    "pk": "CONTENT#dai-beg-332123",
+    "words": [
+      {
+        "english": "",
+        "german": "Gute",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Nacht,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bis",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "morgen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "früh!",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Gute Nacht, bis morgen früh!"
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "science",
+    "maxScore": 347.0,
+    "createdAt": "2026-05-15T08:42:19.000Z",
+    "monetizable": true,
+    "difficulty": "intermediate",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#sci-int-7b3343",
+    "id": "sci-int-7b3343",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/sci-int-7b3343/seg-0.mp3",
+    "title": "Wissenschaft und Naturwissenschaften"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "Chemistry examines the structure and properties of substances.",
+    "pk": "CONTENT#sci-int-7b3343",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Chemie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "untersucht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Struktur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Eigenschaften",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "von",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Stoffen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Chemie untersucht die Struktur und Eigenschaften von Stoffen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Biologists research the diversity of life in nature.",
+    "pk": "CONTENT#sci-int-7b3343",
+    "words": [
+      {
+        "english": "",
+        "german": "Biologen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erforschen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Vielfalt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "des",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Lebens",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Natur.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Biologen erforschen die Vielfalt des Lebens in der Natur."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "Physics explains movement and energy in the universe.",
+    "pk": "CONTENT#sci-int-7b3343",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Physik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erklärt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bewegung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Energie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "im",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Universum.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Physik erklärt die Bewegung und Energie im Universum."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Microorganisms play an important role in many ecosystems.",
+    "pk": "CONTENT#sci-int-7b3343",
+    "words": [
+      {
+        "english": "",
+        "german": "Mikroorganismen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "spielen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wichtige",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Rolle",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "vielen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Ökosystemen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Mikroorganismen spielen eine wichtige Rolle in vielen Ökosystemen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Scientists use laboratory experiments to test their hypotheses.",
+    "pk": "CONTENT#sci-int-7b3343",
+    "words": [
+      {
+        "english": "",
+        "german": "Wissenschaftler",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "nutzen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Laborexperimente",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Überprüfung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ihrer",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Hypothesen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Wissenschaftler nutzen Laborexperimente zur Überprüfung ihrer Hypothesen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "Genetics investigates how traits are inherited between generations.",
+    "pk": "CONTENT#sci-int-7b3343",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Genetik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "untersucht,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Merkmale",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zwischen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Generationen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "vererbt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "werden.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Genetik untersucht, wie Merkmale zwischen Generationen vererbt werden."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "daily",
+    "maxScore": 217.0,
+    "createdAt": "2026-05-15T08:41:49.000Z",
+    "monetizable": true,
+    "difficulty": "intermediate",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#dai-int-bb15f7",
+    "id": "dai-int-bb15f7",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/dai-int-bb15f7/seg-0.mp3",
+    "title": "Alltägliche Aktivitäten - Morgenroutine"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "I wake up every morning at seven o'clock.",
+    "pk": "CONTENT#dai-int-bb15f7",
+    "words": [
+      {
+        "english": "",
+        "german": "Ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "stehe",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "jeden",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Morgen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sieben",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Uhr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "auf.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Ich stehe jeden Morgen um sieben Uhr auf."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "First I drink a cup of strong coffee.",
+    "pk": "CONTENT#dai-int-bb15f7",
+    "words": [
+      {
+        "english": "",
+        "german": "Zuerst",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "trinke",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Tasse",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "starken",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kaffee.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Zuerst trinke ich eine Tasse starken Kaffee."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "Then I shower and get dressed.",
+    "pk": "CONTENT#dai-int-bb15f7",
+    "words": [
+      {
+        "english": "",
+        "german": "Dann",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dusche",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ziehe",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "an.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Dann dusche ich mich und ziehe mich an."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "My breakfast consists of bread and jam.",
+    "pk": "CONTENT#dai-int-bb15f7",
+    "words": [
+      {
+        "english": "",
+        "german": "Mein",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Frühstück",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "besteht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "aus",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Brot",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Marmelade.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Mein Frühstück besteht aus Brot und Marmelade."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "At eight o'clock I drive to work.",
+    "pk": "CONTENT#dai-int-bb15f7",
+    "words": [
+      {
+        "english": "",
+        "german": "Um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "acht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Uhr",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "fahre",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ich",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Arbeit.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Um acht Uhr fahre ich zur Arbeit."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "The commute usually takes about twenty minutes.",
+    "pk": "CONTENT#dai-int-bb15f7",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Fahrt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dauert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "normalerweise",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "etwa",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zwanzig",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Minuten.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Fahrt dauert normalerweise etwa zwanzig Minuten."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 6.0,
+    "mediaType": "audio-with-image",
+    "topic": "political",
+    "maxScore": 335.0,
+    "createdAt": "2026-05-15T08:42:42.000Z",
+    "monetizable": true,
+    "difficulty": "intermediate",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#pol-int-e68272",
+    "id": "pol-int-e68272",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/pol-int-e68272/seg-0.mp3",
+    "title": "Politische Debatten und Wahlen"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "The government wants to introduce new climate protection laws.",
+    "pk": "CONTENT#pol-int-e68272",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regierung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "möchte",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "neue",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Gesetze",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zum",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Klimaschutz",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "einführen.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Regierung möchte neue Gesetze zum Klimaschutz einführen."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Which political party do you support in the next election?",
+    "pk": "CONTENT#pol-int-e68272",
+    "words": [
+      {
+        "english": "",
+        "german": "Welche",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "politische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Partei",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "unterstützt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "du",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bei",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "nächsten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wahl?",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Welche politische Partei unterstützt du bei der nächsten Wahl?"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "The chancellor gave an important speech in parliament.",
+    "pk": "CONTENT#pol-int-e68272",
+    "words": [
+      {
+        "english": "",
+        "german": "Der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kanzler",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "hat",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wichtige",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Rede",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "im",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Parlament",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gehalten.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Der Kanzler hat eine wichtige Rede im Parlament gehalten."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "The opposition strongly criticizes the government's new economic policy.",
+    "pk": "CONTENT#pol-int-e68272",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Opposition",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "kritisiert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "neue",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wirtschaftspolitik",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regierung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "stark.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Opposition kritisiert die neue Wirtschaftspolitik der Regierung stark."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Many citizens discuss immigration and integration in Germany.",
+    "pk": "CONTENT#pol-int-e68272",
+    "words": [
+      {
+        "english": "",
+        "german": "Viele",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bürger",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "diskutieren",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "über",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Einwanderung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Integration",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Deutschland.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Viele Bürger diskutieren über Einwanderung und Integration in Deutschland."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 5.0,
+    "sk": "SEG#5",
+    "englishTranslation": "Elections take place every four years in Germany.",
+    "pk": "CONTENT#pol-int-e68272",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Wahlen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "finden",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "alle",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "vier",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Jahre",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "in",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Deutschland",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "statt.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Wahlen finden alle vier Jahre in Deutschland statt."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 5.0,
+    "mediaType": "audio-with-image",
+    "topic": "daily",
+    "maxScore": 320.0,
+    "createdAt": "2026-05-15T08:41:54.000Z",
+    "monetizable": true,
+    "difficulty": "advanced",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#dai-adv-71f038",
+    "id": "dai-adv-71f038",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/dai-adv-71f038/seg-0.mp3",
+    "title": "Alltägliche Gespräche im Berufsleben"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "The project documentation requires a more precise presentation of our results.",
+    "pk": "CONTENT#dai-adv-71f038",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Projektdokumentation",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erfordert",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "eine",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "präzisere",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Darstellung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "unserer",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Ergebnisse.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Projektdokumentation erfordert eine präzisere Darstellung unserer Ergebnisse."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Could you specify the priorities for this week?",
+    "pk": "CONTENT#dai-adv-71f038",
+    "words": [
+      {
+        "english": "",
+        "german": "Könnten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Sie",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Prioritäten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "für",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "diese",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Woche",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "konkretisieren?",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Könnten Sie die Prioritäten für diese Woche konkretisieren?"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "The feedback from stakeholders indicates significant potential for improvement.",
+    "pk": "CONTENT#dai-adv-71f038",
+    "words": [
+      {
+        "english": "",
+        "german": "Das",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Feedback",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Stakeholder",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "deutet",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "auf",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erhebliche",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Verbesserungspotenziale",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "hin.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Das Feedback der Stakeholder deutet auf erhebliche Verbesserungspotenziale hin."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "We should reconsider capacity planning to avoid bottlenecks.",
+    "pk": "CONTENT#dai-adv-71f038",
+    "words": [
+      {
+        "english": "",
+        "german": "Wir",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "sollten",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Kapazitätsplanung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "überdenken,",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "um",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Engpässe",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zu",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "vermeiden.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Wir sollten die Kapazitätsplanung überdenken, um Engpässe zu vermeiden."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Consequently, we must reassess our strategic approach.",
+    "pk": "CONTENT#dai-adv-71f038",
+    "words": [
+      {
+        "english": "",
+        "german": "Infolgedessen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "müssen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "wir",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "unseren",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "strategischen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Ansatz",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "neu",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "bewerten.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Infolgedessen müssen wir unseren strategischen Ansatz neu bewerten."
+  },
+  {
+    "coverImageUrl": "",
+    "totalSegments": 5.0,
+    "mediaType": "audio-with-image",
+    "topic": "political",
+    "maxScore": 419.0,
+    "createdAt": "2026-05-15T08:42:52.000Z",
+    "monetizable": true,
+    "difficulty": "advanced",
+    "license": "owned",
+    "sk": "META",
+    "pk": "CONTENT#pol-adv-dc43e0",
+    "id": "pol-adv-dc43e0",
+    "sourceAttribution": "AI-generated",
+    "mediaUrl": "content/pol-adv-dc43e0/seg-0.mp3",
+    "title": "Politische Diskussionen auf fortgeschrittenem Niveau"
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 0.0,
+    "sk": "SEG#0",
+    "englishTranslation": "The government coalition is negotiating measures to combat inflation.",
+    "pk": "CONTENT#pol-adv-dc43e0",
+    "words": [
+      {
+        "english": "",
+        "german": "Die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Regierungskoalition",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "verhandelt",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "über",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Maßnahmen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Bekämpfung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Inflation.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Die Regierungskoalition verhandelt über Maßnahmen zur Bekämpfung der Inflation."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 1.0,
+    "sk": "SEG#1",
+    "englishTranslation": "Populist tendencies significantly threaten the democratic institutions of our country.",
+    "pk": "CONTENT#pol-adv-dc43e0",
+    "words": [
+      {
+        "english": "",
+        "german": "Populistische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Tendenzen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "gefährden",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "die",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "demokratischen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Institutionen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "unseres",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Landes",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erheblich.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Populistische Tendenzen gefährden die demokratischen Institutionen unseres Landes erheblich."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 2.0,
+    "sk": "SEG#2",
+    "englishTranslation": "The bill on climate neutrality failed due to lack of parliamentary majority.",
+    "pk": "CONTENT#pol-adv-dc43e0",
+    "words": [
+      {
+        "english": "",
+        "german": "Der",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Gesetzentwurf",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "zur",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Klimaneutralität",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "scheiterte",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "an",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "mangelnder",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "parlamentarischer",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Mehrheit.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Der Gesetzentwurf zur Klimaneutralität scheiterte an mangelnder parlamentarischer Mehrheit."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 3.0,
+    "sk": "SEG#3",
+    "englishTranslation": "Federalism enables decentralized decision-making at regional and national levels.",
+    "pk": "CONTENT#pol-adv-dc43e0",
+    "words": [
+      {
+        "english": "",
+        "german": "Föderalismus",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "ermöglicht",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "dezentralisierte",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Entscheidungsfindung",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "auf",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "regionaler",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "nationaler",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Ebene.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Föderalismus ermöglicht dezentralisierte Entscheidungsfindung auf regionaler und nationaler Ebene."
+  },
+  {
+    "startTime": 0.0,
+    "endTime": 5000.0,
+    "segmentIndex": 4.0,
+    "sk": "SEG#4",
+    "englishTranslation": "Foreign policy tensions require diplomatic negotiations and multilateral cooperation.",
+    "pk": "CONTENT#pol-adv-dc43e0",
+    "words": [
+      {
+        "english": "",
+        "german": "Außenpolitische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Spannungen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "erfordern",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "diplomatische",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Verhandlungen",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "und",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "multilaterale",
+        "startTime": 0.0,
+        "endTime": 500.0
+      },
+      {
+        "english": "",
+        "german": "Zusammenarbeit.",
+        "startTime": 0.0,
+        "endTime": 500.0
+      }
+    ],
+    "germanText": "Außenpolitische Spannungen erfordern diplomatische Verhandlungen und multilaterale Zusammenarbeit."
+  }
+]
