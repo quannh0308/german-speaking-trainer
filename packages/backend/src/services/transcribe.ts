@@ -23,12 +23,12 @@ export interface TranscriptionResult {
   words: Array<{ word: string; confidence: number; startTime: number; endTime: number }>;
 }
 
-/** Maximum total polling time in milliseconds (~60s) */
-const MAX_POLL_TIME_MS = 60_000;
+/** Maximum total polling time in milliseconds (~25s to stay under API Gateway 29s limit) */
+const MAX_POLL_TIME_MS = 25_000;
 /** Initial polling delay in milliseconds */
-const INITIAL_DELAY_MS = 1_000;
+const INITIAL_DELAY_MS = 500;
 /** Maximum polling delay in milliseconds */
-const MAX_DELAY_MS = 5_000;
+const MAX_DELAY_MS = 2_000;
 
 /**
  * Transcribe an audio recording from S3 to text.

@@ -130,7 +130,11 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       wordScores: segmentScore.wordScores,
     });
   } catch (err) {
-    console.error("Error analyzing session recording:", err);
+    const msg = err instanceof Error ? err.message : String(err);
+    console.error("Error analyzing session recording:", msg);
+    if (msg.includes("timed out")) {
+      return response(408, { error: "Analysis timed out. Please try a shorter recording." });
+    }
     return response(500, { error: "Internal server error" });
   }
 };
