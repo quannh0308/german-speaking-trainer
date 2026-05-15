@@ -77,6 +77,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       console.log("[Scoring] SageMaker phoneme scoring succeeded");
 
       // Map SageMaker result to our response format
+      const scoringMethodUsed = "sagemaker";
       const expectedWords = sanitizedExpectedText.split(/\s+/).filter(Boolean);
       wordScores = sagemakerResult.words.map((w, i) => ({
         expected: expectedWords[i] || w.word,
@@ -92,9 +93,11 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       console.warn("[Scoring] SageMaker failed, falling back to Transcribe:", (sagemakerErr as Error).message);
 
       // Fallback: Transcribe-based scoring
+      let scoringMethodUsed = "transcribe-batch";
       try {
         transcription = await transcribeStreaming(recordingsBucket, recordingKey);
         console.log("[Scoring] Streaming transcribe succeeded");
+        scoringMethodUsed = "transcribe-stream";
       } catch (streamErr) {
         console.warn("[Scoring] Streaming failed, falling back to batch:", (streamErr as Error).message);
         transcription = await transcribeAudio(recordingsBucket, recordingKey);
@@ -153,6 +156,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       score: segmentScore.score,
       maxScore: segmentScore.maxScore,
       wordScores: segmentScore.wordScores,
+      scoringMethod: scoringMethodUsed,
     });
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);

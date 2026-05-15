@@ -185,10 +185,10 @@ export default function SpeakingPlayer() {
               const recordingType = blob.type || 'audio/webm';
               const uploadResp = await api.post<{ uploadUrl: string }>(`/sessions/${sid}/recordings`, { segmentIndex: segIndex, contentType: recordingType });
               await fetch(uploadResp.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': recordingType } });
-              const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }> }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment.germanText });
+              const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }>; scoringMethod?: string }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment.germanText });
               const scores = result.wordScores.map(ws => ({ word: ws.expected, score: Math.round(ws.score * 100), feedback: ws.feedback, spoken: ws.spoken }));
               setWordScores(scores);
-              setScoringMethod('backend');
+              setScoringMethod(result.scoringMethod || 'backend');
               const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
               setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
               setPhase('score');
