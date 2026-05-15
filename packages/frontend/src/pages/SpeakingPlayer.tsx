@@ -61,15 +61,17 @@ export default function SpeakingPlayer() {
 
   // Play audio for current segment
   const playSegmentAudio = useCallback(() => {
-    if (!content?.mediaUrl || !audioRef.current) return;
-    const url = content.mediaUrl.replace(/seg-\d+/, `seg-${segIndex}`);
+    if (!audioRef.current || !currentSegment) return;
+    // Use per-segment presigned URL from backend
+    const url = (currentSegment as any).audioUrl || content?.mediaUrl;
+    if (!url) return;
     audioRef.current.src = url;
     audioRef.current.play().catch(() => {});
-  }, [content?.mediaUrl, segIndex]);
+  }, [currentSegment, content?.mediaUrl]);
 
   useEffect(() => {
     if (phase === 'listen') playSegmentAudio();
-  }, [phase, segIndex]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [phase, playSegmentAudio]);
 
   const handleAudioEnded = useCallback(() => {
     if (phase === 'listen') setPhase('speak');

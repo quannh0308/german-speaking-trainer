@@ -55,11 +55,20 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       presignedCoverImageUrl = await getPresignedGetUrl(mediaBucket, metaRecord.coverImageUrl as string);
     }
 
+    // Generate presigned URLs for each segment's audio
+    const segmentsWithAudio = await Promise.all(
+      segments.map(async (seg, i) => {
+        const audioKey = `content/${contentId}/seg-${i}.mp3`;
+        const audioUrl = await getPresignedGetUrl(mediaBucket, audioKey);
+        return { ...seg, audioUrl };
+      })
+    );
+
     return response(200, {
       ...metaRecord,
       mediaUrl: presignedMediaUrl ?? metaRecord.mediaUrl,
       coverImageUrl: presignedCoverImageUrl ?? metaRecord.coverImageUrl,
-      segments,
+      segments: segmentsWithAudio,
     });
   } catch (err) {
     console.error("Error fetching content:", err);
