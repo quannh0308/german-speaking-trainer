@@ -44,14 +44,14 @@ export interface AnalysisResult {
  */
 export async function createSession(contentId: string): Promise<Session> {
   const result = await api.post<{
-    sessionId: string;
+    id: string;
     contentId: string;
     status: string;
     createdAt: string;
   }>('/sessions', { contentId });
 
   return {
-    id: result.sessionId,
+    id: result.id,
     contentId: result.contentId,
     status: result.status,
     segmentScores: [],
