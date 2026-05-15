@@ -67,3 +67,11 @@
 | No phoneme-level scoring | SageMaker + Whisper + MFA (Spec 17) | Cold start 30-60s on first call |
 | Scoring timeout (29s) | Browser Speech API for instant scoring | Only works on Chrome desktop |
 | Slow Transcribe batch | Added streaming + browser fallback | iOS still uses batch (15-25s) |
+
+## UX / Frontend
+
+| Limitation | Impact | Fix |
+|---|---|---|
+| **No pagination on content browser** | All 100 items loaded at once. Will be slow at 500+ items. | Add infinite scroll or page buttons with nextToken from API |
+| **No search/filter by title** | Can only filter by topic + difficulty, not keyword search | Add text search on title field |
+| **No sorting** | Items shown in DynamoDB scan order (random) | Add sort by date, difficulty, or popularity |
