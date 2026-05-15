@@ -139,6 +139,7 @@ export class APIStack extends cdk.Stack {
       SYNC_QUEUE_URL: this.syncQueue.queueUrl,
       ALLOWED_ORIGIN: "*", // Override with CloudFront domain post-deploy for production
       BEDROCK_MODEL_ID: "arn:aws:bedrock:us-east-1:181194338862:inference-profile/us.anthropic.claude-sonnet-4-6",
+      SCORING_ENDPOINT_NAME: "GermanTrainer-Scoring-endpoint",
     };
 
     // Shared Lambda defaults
@@ -384,6 +385,14 @@ export class APIStack extends cdk.Stack {
           "transcribe:DeleteTranscriptionJob",
           "transcribe:StartStreamTranscription",
         ],
+        resources: ["*"],
+      })
+    );
+
+    // SageMaker InvokeEndpoint permission for phoneme scoring
+    this.sessionsFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["sagemaker:InvokeEndpoint"],
         resources: ["*"],
       })
     );

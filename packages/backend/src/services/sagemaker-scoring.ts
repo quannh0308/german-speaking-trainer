@@ -1,0 +1,71 @@
+/**
+ * SageMaker scoring service — invokes the phoneme scoring endpoint.
+ */
+
+import {
+  SageMakerRuntimeClient,
+  InvokeEndpointCommand,
+} from "@aws-sdk/client-sagemaker-runtime";
+
+const client = new SageMakerRuntimeClient({
+  region: process.env.AWS_REGION || "us-east-1",
+});
+
+const ENDPOINT_NAME = process.env.SCORING_ENDPOINT_NAME || "";
+
+export interface PhonemeScore {
+  phoneme: string;
+  score: number;
+  start: number;
+  end: number;
+}
+
+export interface WordPhonemeScore {
+  word: string;
+  wordScore: number;
+  phonemes: PhonemeScore[];
+}
+
+export interface SageMakerScoringResult {
+  transcribedText: string;
+  overallScore: number;
+  words: WordPhonemeScore[];
+}
+
+/**
+ * Invoke SageMaker endpoint for phoneme-level pronunciation scoring.
+ */
+export async function scorePronunciation(
+  bucket: string,
+  audioKey: string,
+  expectedText: string,
+  language: string = "de",
+): Promise<SageMakerScoringResult> {
+  if (!ENDPOINT_NAME) {
+    throw new Error("SCORING_ENDPOINT_NAME not configured");
+  }
+
+  const payload = JSON.stringify({
+    audio_s3_bucket: bucket,
+    audio_s3_key: audioKey,
+    expected_text: expectedText,
+    language,
+  });
+
+  const command = new InvokeEndpointCommand({
+    EndpointName: ENDPOINT_NAME,
+    ContentType: "application/json",
+    Body: new TextEncoder().encode(payload),
+  });
+
+  const response = await client.send(command);
+
+  const responseBody = new TextDecoder().decode(response.Body as Uint8Array);
+  const result = JSON.parse(responseBody) as SageMakerScoringResult;
+
+  if ((result as any).error) {
+    throw new Error(`SageMaker scoring error: ${(result as any).error}`);
+  }
+
+  return result;
+}

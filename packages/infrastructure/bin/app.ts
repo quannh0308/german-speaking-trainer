@@ -6,6 +6,7 @@ import { AuthStack } from "../lib/stacks/auth-stack";
 import { AIStack } from "../lib/stacks/ai-stack";
 import { APIStack } from "../lib/stacks/api-stack";
 import { FrontendStack } from "../lib/stacks/frontend-stack";
+import { ScoringStack } from "../lib/stacks/scoring-stack";
 
 const app = new cdk.App();
 
@@ -38,6 +39,12 @@ const apiStack = new APIStack(app, `${appPrefix}-API`, {
 void new FrontendStack(app, `${appPrefix}-Frontend`, {
   description: "German Trainer — CloudFront distribution and S3 static hosting",
   apiStack,
+});
+
+// Scoring: SageMaker Serverless Endpoint (Whisper + MFA)
+void new ScoringStack(app, `${appPrefix}-Scoring`, {
+  description: "German Trainer — SageMaker phoneme-level pronunciation scoring",
+  storageStack,
 });
 
 app.synth();
