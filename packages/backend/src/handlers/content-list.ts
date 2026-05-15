@@ -6,7 +6,7 @@ import { getEnv } from "../utils/env.js";
 
 const VALID_TOPICS = ["political", "science", "daily"] as const;
 const VALID_DIFFICULTIES = ["beginner", "intermediate", "advanced"] as const;
-const DEFAULT_LIMIT = 20;
+const DEFAULT_LIMIT = 100;
 const MAX_LIMIT = 100;
 
 export const handler: APIGatewayProxyHandler = async (event) => {
