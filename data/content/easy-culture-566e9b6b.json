@@ -1,0 +1,183 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-culture-566e9b6b",
+    "sk": "META",
+    "id": "easy-culture-566e9b6b",
+    "title": "Deutsche Feste und Traditionen",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "createdAt": "2026-05-17T19:08:36.901Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-culture-566e9b6b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Oktoberfest ist sehr beliebt.",
+      "englishTranslation": "The Oktoberfest is very popular.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Oktoberfest",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sehr",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "beliebt.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-culture-566e9b6b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir tanzen beim Karneval gerne.",
+      "englishTranslation": "We like to dance at Carnival.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "tanzen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beim",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Karneval",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gerne.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-culture-566e9b6b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Weihnachtsmärkte haben schöne Lichter.",
+      "englishTranslation": "The Christmas markets have beautiful lights.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Weihnachtsmärkte",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "haben",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "schöne",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Lichter.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-culture-566e9b6b",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Musik und Bier gehören dazu.",
+      "englishTranslation": "Music and beer belong to it.",
+      "words": [
+        {
+          "german": "Musik",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Bier",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gehören",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "dazu.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

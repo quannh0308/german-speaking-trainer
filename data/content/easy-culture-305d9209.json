@@ -1,0 +1,195 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-culture-305d9209",
+    "sk": "META",
+    "id": "easy-culture-305d9209",
+    "title": "Deutsche Feste und Bräuche",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 220,
+    "createdAt": "2026-05-17T19:08:29.590Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-culture-305d9209",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Oktoberfest bringt Menschen zusammen.",
+      "englishTranslation": "Oktoberfest brings people together.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Oktoberfest",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bringt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Menschen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zusammen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-culture-305d9209",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir tanzen beim Karneval in Köln.",
+      "englishTranslation": "We dance at Carnival in Cologne.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "tanzen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beim",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Karneval",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Köln.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-culture-305d9209",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Weihnachtsmärkte verkaufen Glühwein und Lebkuchen.",
+      "englishTranslation": "Christmas markets sell mulled wine and gingerbread.",
+      "words": [
+        {
+          "german": "Weihnachtsmärkte",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "verkaufen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Glühwein",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Lebkuchen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-culture-305d9209",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Die Musik spielt überall im Dorf.",
+      "englishTranslation": "The music plays everywhere in the village.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Musik",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "spielt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "überall",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Dorf.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

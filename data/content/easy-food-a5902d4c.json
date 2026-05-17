@@ -1,0 +1,201 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-food-a5902d4c",
+    "sk": "META",
+    "id": "easy-food-a5902d4c",
+    "title": "Im Bäckerei",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 230,
+    "createdAt": "2026-05-17T19:06:57.344Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-food-a5902d4c",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Brötchen sind sehr frisch heute.",
+      "englishTranslation": "The rolls are very fresh today.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Brötchen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sind",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sehr",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "frisch",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "heute.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-food-a5902d4c",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich möchte zwei Kaffee bitte.",
+      "englishTranslation": "I would like two coffees please.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "möchte",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zwei",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Kaffee",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "bitte.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-food-a5902d4c",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Kuchen kostet fünf Euro hier.",
+      "englishTranslation": "The cake costs five euros here.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Kuchen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kostet",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "fünf",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Euro",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "hier.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-food-a5902d4c",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wir kaufen Butter und Milch schnell.",
+      "englishTranslation": "We buy butter and milk quickly.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kaufen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Butter",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Milch",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "schnell.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

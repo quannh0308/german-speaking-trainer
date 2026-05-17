@@ -1,0 +1,207 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-culture-53310395",
+    "sk": "META",
+    "id": "easy-culture-53310395",
+    "title": "Deutsche Feste und Bräuche",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 240,
+    "createdAt": "2026-05-17T19:08:58.884Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-culture-53310395",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Oktoberfest findet in München statt.",
+      "englishTranslation": "Oktoberfest takes place in Munich.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Oktoberfest",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "findet",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "München",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "statt.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-culture-53310395",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Menschen trinken Bier und essen Leberkäse.",
+      "englishTranslation": "People drink beer and eat Leberkäse.",
+      "words": [
+        {
+          "german": "Menschen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trinken",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Bier",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "essen",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Leberkäse.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-culture-53310395",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Weihnachtsmarkt verkauft Kerzen und Spielzeug.",
+      "englishTranslation": "The Christmas market sells candles and toys.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Weihnachtsmarkt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "verkauft",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Kerzen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Spielzeug.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-culture-53310395",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Karneval bringt Musik, Tanz und Konfetti.",
+      "englishTranslation": "Carnival brings music, dancing and confetti.",
+      "words": [
+        {
+          "german": "Karneval",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bringt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Musik,",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Tanz",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Konfetti.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

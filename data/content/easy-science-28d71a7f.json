@@ -1,0 +1,201 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-science-28d71a7f",
+    "sk": "META",
+    "id": "easy-science-28d71a7f",
+    "title": "Die Natur und Tiere",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 230,
+    "createdAt": "2026-05-17T19:10:39.991Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-science-28d71a7f",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Vogel fliegt über den Baum.",
+      "englishTranslation": "The bird flies over the tree.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Vogel",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fliegt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "über",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Baum.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-science-28d71a7f",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Sonne macht das Wasser warm.",
+      "englishTranslation": "The sun makes the water warm.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sonne",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "macht",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "das",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Wasser",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "warm.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-science-28d71a7f",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Fische schwimmen im kalten Fluss.",
+      "englishTranslation": "Fish swim in the cold river.",
+      "words": [
+        {
+          "german": "Fische",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schwimmen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kalten",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Fluss.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-science-28d71a7f",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich trinke Wasser für meine Gesundheit.",
+      "englishTranslation": "I drink water for my health.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trinke",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Wasser",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "für",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "meine",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Gesundheit.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

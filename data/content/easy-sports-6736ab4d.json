@@ -1,0 +1,177 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-sports-6736ab4d",
+    "sk": "META",
+    "id": "easy-sports-6736ab4d",
+    "title": "Sport und Bewegung",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 190,
+    "createdAt": "2026-05-17T19:08:08.211Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-sports-6736ab4d",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich schwimme jeden Tag.",
+      "englishTranslation": "I swim every day.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schwimme",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "jeden",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Tag.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-sports-6736ab4d",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Du fährst Fahrrad im Park.",
+      "englishTranslation": "You ride a bike in the park.",
+      "words": [
+        {
+          "german": "Du",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fährst",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Fahrrad",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Park.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-sports-6736ab4d",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Er spielt Fußball mit Freunden.",
+      "englishTranslation": "He plays football with friends.",
+      "words": [
+        {
+          "german": "Er",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "spielt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Fußball",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mit",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Freunden.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-sports-6736ab4d",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wir wandern auf den Berg.",
+      "englishTranslation": "We hike up the mountain.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wandern",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "auf",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Berg.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

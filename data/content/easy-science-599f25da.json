@@ -1,0 +1,183 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-science-599f25da",
+    "sk": "META",
+    "id": "easy-science-599f25da",
+    "title": "Natur und Wetter",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "createdAt": "2026-05-17T19:10:27.300Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-science-599f25da",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Baum hat grüne Blätter.",
+      "englishTranslation": "The tree has green leaves.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Baum",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "hat",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "grüne",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Blätter.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-science-599f25da",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Sonne wärmt die Erde.",
+      "englishTranslation": "The sun warms the earth.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sonne",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wärmt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Erde.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-science-599f25da",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Vögel fliegen über das Wasser.",
+      "englishTranslation": "Birds fly over the water.",
+      "words": [
+        {
+          "german": "Vögel",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fliegen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "über",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "das",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Wasser.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-science-599f25da",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wir trinken Wasser jeden Tag.",
+      "englishTranslation": "We drink water every day.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trinken",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Wasser",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "jeden",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tag.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

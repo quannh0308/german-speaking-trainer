@@ -1,0 +1,183 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-sports-483a83af",
+    "sk": "META",
+    "id": "easy-sports-483a83af",
+    "title": "Sportarten und Aktivitäten",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "createdAt": "2026-05-17T19:07:53.447Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-sports-483a83af",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich spiele gerne Fußball.",
+      "englishTranslation": "I like to play football.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "spiele",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gerne",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Fußball.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-sports-483a83af",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Mein Freund schwimmt jeden Tag.",
+      "englishTranslation": "My friend swims every day.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Freund",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schwimmt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "jeden",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tag.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-sports-483a83af",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wir wandern in den Bergen.",
+      "englishTranslation": "We hike in the mountains.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wandern",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Bergen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-sports-483a83af",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Du fährst gerne mit dem Fahrrad.",
+      "englishTranslation": "You like to ride your bike.",
+      "words": [
+        {
+          "german": "Du",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fährst",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gerne",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mit",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "dem",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Fahrrad.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

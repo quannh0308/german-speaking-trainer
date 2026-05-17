@@ -1,0 +1,213 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-culture-ced52b81",
+    "sk": "META",
+    "id": "easy-culture-ced52b81",
+    "title": "Deutsche Feste und Bräuche",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 250,
+    "createdAt": "2026-05-17T19:08:33.263Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-culture-ced52b81",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Oktoberfest findet in München statt.",
+      "englishTranslation": "Oktoberfest takes place in Munich.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Oktoberfest",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "findet",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "München",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "statt.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-culture-ced52b81",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Viele Menschen trinken Bier und tanzen.",
+      "englishTranslation": "Many people drink beer and dance.",
+      "words": [
+        {
+          "german": "Viele",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Menschen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "trinken",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Bier",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "tanzen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-culture-ced52b81",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Im Dezember besuchen Familien den Weihnachtsmarkt.",
+      "englishTranslation": "In December families visit the Christmas market.",
+      "words": [
+        {
+          "german": "Im",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Dezember",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "besuchen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Familien",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Weihnachtsmarkt.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-culture-ced52b81",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Sie kaufen Spielzeug, Kerzen und süße Sachen.",
+      "englishTranslation": "They buy toys, candles and sweet things.",
+      "words": [
+        {
+          "german": "Sie",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kaufen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Spielzeug,",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Kerzen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "süße",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Sachen.",
+          "english": "",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

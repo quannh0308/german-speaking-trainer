@@ -1,0 +1,213 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-political-42194c00",
+    "sk": "META",
+    "id": "easy-political-42194c00",
+    "title": "Politik und Wirtschaft",
+    "topic": "political",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 250,
+    "createdAt": "2026-05-17T19:10:13.995Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-political-42194c00",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Bürger wählen einen neuen Präsidenten.",
+      "englishTranslation": "The citizens choose a new president.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Bürger",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wählen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "einen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "neuen",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Präsidenten.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-political-42194c00",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Europa hat viele verschiedene Länder und Staaten.",
+      "englishTranslation": "Europe has many different countries and states.",
+      "words": [
+        {
+          "german": "Europa",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hat",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "viele",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "verschiedene",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Länder",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Staaten.",
+          "english": "",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-political-42194c00",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Wirtschaft wächst oder fällt manchmal.",
+      "englishTranslation": "The economy grows or falls sometimes.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wirtschaft",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wächst",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "oder",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "fällt",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "manchmal.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-political-42194c00",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Regierungen machen Gesetze für alle Menschen.",
+      "englishTranslation": "Governments make laws for all people.",
+      "words": [
+        {
+          "german": "Regierungen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "machen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Gesetze",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "für",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "alle",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Menschen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

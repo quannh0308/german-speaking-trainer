@@ -1,0 +1,207 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-culture-608a0289",
+    "sk": "META",
+    "id": "easy-culture-608a0289",
+    "title": "Deutsche Feste und Bräuche",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 240,
+    "createdAt": "2026-05-17T19:08:51.518Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-culture-608a0289",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Im Dezember gibt es Weihnachtsmärkte.",
+      "englishTranslation": "In December there are Christmas markets.",
+      "words": [
+        {
+          "german": "Im",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Dezember",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gibt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "es",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Weihnachtsmärkte.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-culture-608a0289",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Menschen tanzen beim Karneval in Köln.",
+      "englishTranslation": "People dance at Carnival in Cologne.",
+      "words": [
+        {
+          "german": "Menschen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "tanzen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beim",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Karneval",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Köln.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-culture-608a0289",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Musik spielt überall auf den Straßen.",
+      "englishTranslation": "The music plays everywhere on the streets.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Musik",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "spielt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "überall",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "auf",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Straßen.",
+          "english": "",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-culture-608a0289",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Viele Leute feiern gerne deutsche Traditionen.",
+      "englishTranslation": "Many people like to celebrate German traditions.",
+      "words": [
+        {
+          "german": "Viele",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Leute",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "feiern",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gerne",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "deutsche",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Traditionen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-travel-8a9f0b82",
+    "sk": "META",
+    "id": "easy-travel-8a9f0b82",
+    "title": "Reise in Deutschland",
+    "topic": "travel",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 220,
+    "createdAt": "2026-05-17T19:06:04.354Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-travel-8a9f0b82",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich kaufe eine Fahrkarte.",
+      "englishTranslation": "I buy a ticket.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kaufe",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Fahrkarte.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-travel-8a9f0b82",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das Hotel hat ein Zimmer frei.",
+      "englishTranslation": "The hotel has a room available.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Hotel",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "hat",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Zimmer",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "frei.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-travel-8a9f0b82",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wo ist der Bahnhof hier?",
+      "englishTranslation": "Where is the train station here?",
+      "words": [
+        {
+          "german": "Wo",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "der",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Bahnhof",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "hier?",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-travel-8a9f0b82",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wir sehen den Dom und die Kirche.",
+      "englishTranslation": "We see the cathedral and the church.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sehen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Dom",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Kirche.",
+          "english": "",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

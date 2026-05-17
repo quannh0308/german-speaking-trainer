@@ -1,0 +1,177 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-daily-510304f7",
+    "sk": "META",
+    "id": "easy-daily-510304f7",
+    "title": "Mein Alltag",
+    "topic": "daily",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 190,
+    "createdAt": "2026-05-17T19:05:33.115Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-daily-510304f7",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich trinke morgens Kaffee.",
+      "englishTranslation": "I drink coffee in the morning.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trinke",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "morgens",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Kaffee.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-daily-510304f7",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Meine Schwester spielt gerne Tennis.",
+      "englishTranslation": "My sister likes to play tennis.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schwester",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "spielt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gerne",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tennis.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-daily-510304f7",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wir kaufen Obst im Markt.",
+      "englishTranslation": "We buy fruit at the market.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kaufen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Obst",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Markt.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-daily-510304f7",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Das Wetter ist heute sonnig.",
+      "englishTranslation": "The weather is sunny today.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wetter",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "heute",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "sonnig.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

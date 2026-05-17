@@ -1,0 +1,177 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-sports-49e88192",
+    "sk": "META",
+    "id": "easy-sports-49e88192",
+    "title": "Sportarten und Bewegung",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 190,
+    "createdAt": "2026-05-17T19:08:18.924Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-sports-49e88192",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich spiele gerne Fußball.",
+      "englishTranslation": "I like to play football.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "spiele",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gerne",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Fußball.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-sports-49e88192",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Du schwimmst im Wasser.",
+      "englishTranslation": "You swim in the water.",
+      "words": [
+        {
+          "german": "Du",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schwimmst",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Wasser.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-sports-49e88192",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wir fahren Fahrrad im Park.",
+      "englishTranslation": "We ride bicycles in the park.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fahren",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Fahrrad",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Park.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-sports-49e88192",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Anna wandert gerne in den Bergen.",
+      "englishTranslation": "Anna likes to hike in the mountains.",
+      "words": [
+        {
+          "german": "Anna",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wandert",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gerne",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Bergen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

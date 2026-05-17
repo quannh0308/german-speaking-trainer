@@ -1,0 +1,177 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-political-7ebd9a6d",
+    "sk": "META",
+    "id": "easy-political-7ebd9a6d",
+    "title": "Wahlen in Europa",
+    "topic": "political",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 190,
+    "createdAt": "2026-05-17T19:10:17.247Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-political-7ebd9a6d",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Bürger wählen neue Führung.",
+      "englishTranslation": "The citizens choose new leadership.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Bürger",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wählen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neue",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Führung.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-political-7ebd9a6d",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Brüssel macht Regeln für alle.",
+      "englishTranslation": "Brussels makes rules for everyone.",
+      "words": [
+        {
+          "german": "Brüssel",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "macht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Regeln",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "für",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "alle.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-political-7ebd9a6d",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Wirtschaft wächst langsam.",
+      "englishTranslation": "The economy grows slowly.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wirtschaft",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wächst",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "langsam.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-political-7ebd9a6d",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Menschen verdienen mehr Geld jetzt.",
+      "englishTranslation": "People earn more money now.",
+      "words": [
+        {
+          "german": "Menschen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "verdienen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mehr",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Geld",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "jetzt.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

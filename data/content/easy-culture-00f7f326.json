@@ -1,0 +1,207 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-culture-00f7f326",
+    "sk": "META",
+    "id": "easy-culture-00f7f326",
+    "title": "Deutschlands Feste",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 240,
+    "createdAt": "2026-05-17T19:08:22.408Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-culture-00f7f326",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Im Dezember öffnen Weihnachtsmärkte ihre Türen.",
+      "englishTranslation": "In December, Christmas markets open their doors.",
+      "words": [
+        {
+          "german": "Im",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Dezember",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "öffnen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Weihnachtsmärkte",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ihre",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Türen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-culture-00f7f326",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Menschen tanzen beim Karneval in Kostümen.",
+      "englishTranslation": "People dance at Carnival in costumes.",
+      "words": [
+        {
+          "german": "Menschen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "tanzen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beim",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Karneval",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Kostümen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-culture-00f7f326",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Musik und Bier spielen große Rollen.",
+      "englishTranslation": "Music and beer play big roles.",
+      "words": [
+        {
+          "german": "Musik",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Bier",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "spielen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "große",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Rollen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-culture-00f7f326",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Familien feiern zusammen alte deutsche Traditionen.",
+      "englishTranslation": "Families celebrate together old German traditions.",
+      "words": [
+        {
+          "german": "Familien",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "feiern",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zusammen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "alte",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "deutsche",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Traditionen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

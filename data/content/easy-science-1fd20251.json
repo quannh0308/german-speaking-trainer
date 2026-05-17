@@ -1,0 +1,159 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-science-1fd20251",
+    "sk": "META",
+    "id": "easy-science-1fd20251",
+    "title": "Der Baum und die Luft",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 160,
+    "createdAt": "2026-05-17T19:10:49.874Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-science-1fd20251",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Baum gibt Luft.",
+      "englishTranslation": "The tree gives air.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Baum",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gibt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Luft.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-science-1fd20251",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Sonne macht warm.",
+      "englishTranslation": "The sun makes it warm.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sonne",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "macht",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "warm.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-science-1fd20251",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Vogel fliegt hoch.",
+      "englishTranslation": "The bird flies high.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Vogel",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fliegt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "hoch.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-science-1fd20251",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wir trinken frisches Wasser.",
+      "englishTranslation": "We drink fresh water.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trinken",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "frisches",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Wasser.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

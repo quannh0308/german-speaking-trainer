@@ -1,0 +1,183 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#easy-science-697d3f34",
+    "sk": "META",
+    "id": "easy-science-697d3f34",
+    "title": "Der Wald und die Tiere",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "createdAt": "2026-05-17T19:10:53.093Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#easy-science-697d3f34",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ein Fuchs lebt im Wald.",
+      "englishTranslation": "A fox lives in the forest.",
+      "words": [
+        {
+          "german": "Ein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Fuchs",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "lebt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Wald.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#easy-science-697d3f34",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Regen fällt heute.",
+      "englishTranslation": "The rain falls today.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Regen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fällt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "heute.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#easy-science-697d3f34",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Bäume brauchen Wasser und Sonne.",
+      "englishTranslation": "Trees need water and sun.",
+      "words": [
+        {
+          "german": "Bäume",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "brauchen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Wasser",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sonne.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#easy-science-697d3f34",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich trinke Wasser für die Gesundheit.",
+      "englishTranslation": "I drink water for health.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trinke",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Wasser",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "für",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "die",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Gesundheit.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}
