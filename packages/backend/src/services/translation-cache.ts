@@ -14,6 +14,8 @@ export interface TranslationResult {
   translation: string;
   /** Part of speech (noun, verb, adjective, etc.) */
   partOfSpeech?: string;
+  /** IPA pronunciation */
+  ipa?: string;
   /** Example usage in a sentence */
   exampleUsage?: string;
 }
@@ -59,6 +61,9 @@ export async function getCachedTranslation(
     ...(result.Item.partOfSpeech && {
       partOfSpeech: result.Item.partOfSpeech as string,
     }),
+    ...(result.Item.ipa && {
+      ipa: result.Item.ipa as string,
+    }),
     ...(result.Item.exampleUsage && {
       exampleUsage: result.Item.exampleUsage as string,
     }),
@@ -86,6 +91,7 @@ export async function cacheTranslation(
         text: result.text,
         translation: result.translation,
         partOfSpeech: result.partOfSpeech,
+        ipa: result.ipa,
         exampleUsage: result.exampleUsage,
         createdAt: now,
         ttl,

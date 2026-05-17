@@ -5,6 +5,7 @@ import { api } from './api';
 export interface TranslationResult {
   translation: string;
   partOfSpeech?: string;
+  ipa?: string;
   exampleUsage?: string;
 }
 

@@ -14,7 +14,7 @@ import { detectImporter, type DetectedImporter } from "../importers/index.js";
 // --- Types ---
 
 export type LicenseType = "owned" | "cc-educational" | "public-domain" | "personal-use-only";
-export type TopicCategory = "political" | "science" | "daily";
+export type TopicCategory = "political" | "science" | "daily" | "travel" | "food" | "sports" | "culture" | "technology";
 export type DifficultyLevel = "beginner" | "intermediate" | "advanced";
 
 export interface ImportContentOptions {
@@ -42,7 +42,7 @@ export interface ImportResult {
 // --- Validation ---
 
 const VALID_LICENSES: LicenseType[] = ["owned", "cc-educational", "public-domain", "personal-use-only"];
-const VALID_TOPICS: TopicCategory[] = ["political", "science", "daily"];
+const VALID_TOPICS: TopicCategory[] = ["political", "science", "daily", "travel", "food", "sports", "culture", "technology"];
 const VALID_DIFFICULTIES: DifficultyLevel[] = ["beginner", "intermediate", "advanced"];
 
 /**

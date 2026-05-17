@@ -151,6 +151,18 @@ export async function getTTS(_text: string): Promise<TTSResult> {
 // --- Mock Translation ---
 
 export async function translate(text: string): Promise<TranslationResult> {
+  // Common IPA pronunciations for basic German words
+  const ipaMap: Record<string, string> = {
+    'ich': 'ɪç', 'du': 'duː', 'er': 'eːɐ̯', 'sie': 'ziː', 'wir': 'viːɐ̯',
+    'ist': 'ɪst', 'bin': 'bɪn', 'habe': 'haːbə', 'hat': 'hat', 'sind': 'zɪnt',
+    'und': 'ʊnt', 'oder': 'oːdɐ', 'aber': 'aːbɐ', 'nicht': 'nɪçt', 'kein': 'kaɪ̯n',
+    'gut': 'ɡuːt', 'schlecht': 'ʃlɛçt', 'groß': 'ɡʁoːs', 'klein': 'klaɪ̯n',
+    'ja': 'jaː', 'nein': 'naɪ̯n', 'danke': 'daŋkə', 'bitte': 'bɪtə',
+    'hallo': 'haloː', 'morgen': 'mɔʁɡn̩', 'heute': 'hɔɪ̯tə', 'guten': 'ɡuːtn̩',
+    'tag': 'taːk', 'nacht': 'naxt', 'haus': 'haʊ̯s', 'schule': 'ʃuːlə',
+    'wasser': 'vasɐ', 'brot': 'bʁoːt', 'milch': 'mɪlç', 'kaffee': 'kafeː',
+  };
+
   // Search local content for pre-stored translations
   const allContent = localListContent();
   for (const item of allContent.items) {
@@ -158,13 +170,15 @@ export async function translate(text: string): Promise<TranslationResult> {
     if (!detail) continue;
     for (const seg of detail.segments) {
       for (const word of seg.words) {
-        if (word.german.toLowerCase() === text.toLowerCase()) {
-          return { translation: word.english };
+        if (word.german.toLowerCase().replace(/[.,!?;:]$/, '') === text.toLowerCase().replace(/[.,!?;:]$/, '')) {
+          const cleanWord = text.toLowerCase().replace(/[.,!?;:]$/, '');
+          return { translation: word.english || text, ipa: ipaMap[cleanWord] };
         }
       }
     }
   }
-  return { translation: '[translation unavailable]' };
+  const cleanWord = text.toLowerCase().replace(/[.,!?;:]$/, '');
+  return { translation: '[translation unavailable]', ipa: ipaMap[cleanWord] };
 }
 
 // --- Mock Exercises ---

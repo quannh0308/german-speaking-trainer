@@ -3,7 +3,7 @@ import { z } from "zod/v4";
 /**
  * Enum values for content metadata fields.
  */
-export const TopicEnum = z.enum(["political", "science", "daily"]);
+export const TopicEnum = z.enum(["political", "science", "daily", "travel", "food", "sports", "culture", "technology"]);
 export const DifficultyEnum = z.enum(["beginner", "intermediate", "advanced"]);
 export const MediaTypeEnum = z.enum(["video", "audio-with-image"]);
 export const LicenseEnum = z.enum([

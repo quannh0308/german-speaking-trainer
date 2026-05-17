@@ -35,7 +35,7 @@ import {
 import { sendSyncEvent } from "../services/dual-write.js";
 import { corsHeaders } from "../utils/cors.js";
 
-const VALID_TOPICS: Topic[] = ["political", "science", "daily"];
+const VALID_TOPICS: Topic[] = ["political", "science", "daily", "travel", "food", "sports", "culture", "technology"];
 const VALID_DIFFICULTIES: DifficultyLevel[] = [
   "beginner",
   "intermediate",

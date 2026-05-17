@@ -50,6 +50,7 @@ Return ONLY valid JSON in this exact format:
 function parseTranslationResponse(responseText: string): {
   translation: string;
   partOfSpeech?: string;
+  ipa?: string;
   exampleUsage?: string;
 } {
   let jsonStr = responseText.trim();

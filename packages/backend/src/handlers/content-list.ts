@@ -4,7 +4,7 @@ import type { ScanCommandInput } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 
-const VALID_TOPICS = ["political", "science", "daily"] as const;
+const VALID_TOPICS = ["political", "science", "daily", "travel", "food", "sports", "culture", "technology"] as const;
 const VALID_DIFFICULTIES = ["beginner", "intermediate", "advanced"] as const;
 const DEFAULT_LIMIT = 100;
 const MAX_LIMIT = 100;

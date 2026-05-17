@@ -34,11 +34,21 @@ function ScoresDashboard() {
           setSummary(summaryResult);
           setWeeklyData(weeklyResult.weeks);
         }
-      } catch (err) {
+      } catch {
+        // Fall back to localStorage scores
         if (!cancelled) {
-          setError(
-            err instanceof Error ? err.message : 'Failed to load scores'
-          );
+          const stored = localStorage.getItem('mock-scores');
+          if (stored) {
+            const localSummary = JSON.parse(stored) as ScoresSummary;
+            setSummary(localSummary);
+          } else {
+            setSummary({
+              cumulative: { totalScore: 0, totalMaxScore: 0, contentItemsCompleted: 0 },
+              weekly: { yearWeek: new Date().toISOString().slice(0, 4) + '-W' + String(Math.ceil((Date.now() - new Date(new Date().getFullYear(), 0, 1).getTime()) / 604800000)).padStart(2, '0'), weeklyScore: 0, sessionsCompleted: 0 },
+              recentScores: [],
+            });
+          }
+          setWeeklyData([]);
         }
       } finally {
         if (!cancelled) {

@@ -18,7 +18,7 @@ const bedrockClient = new BedrockRuntimeClient({
 const MODEL_ID = process.env.BEDROCK_MODEL_ID || "us.anthropic.claude-haiku-4-5-20251001-v1:0";
 
 /** Supported topic categories for content generation */
-export type Topic = "political" | "science" | "daily";
+export type Topic = "political" | "science" | "daily" | "travel" | "food" | "sports" | "culture" | "technology";
 
 /** Supported difficulty levels */
 export type DifficultyLevel = "beginner" | "intermediate" | "advanced";
@@ -102,6 +102,16 @@ function getTopicDescription(topic: Topic): string {
       return "Science and technology topics such as climate research, space exploration, medical advances, engineering, or digital innovation in Germany";
     case "daily":
       return "Everyday life in Germany including culture, food, travel, social interactions, hobbies, shopping, or daily routines";
+    case "travel":
+      return "Traveling in Germany and German-speaking countries: airports, trains, hotels, asking for directions, sightseeing, booking tickets";
+    case "food":
+      return "German food and cooking: ordering at restaurants, traditional recipes, grocery shopping, Bäckerei, Biergarten, regional specialties";
+    case "sports":
+      return "Sports in Germany: Bundesliga football, hiking, cycling, winter sports, gym, fitness routines, sports events";
+    case "culture":
+      return "German culture and history: festivals (Oktoberfest, Karneval), music, literature, architecture, traditions, reunification";
+    case "technology":
+      return "Technology and digital life: smartphones, apps, social media, online shopping, smart home, German tech companies, startups";
   }
 }
 

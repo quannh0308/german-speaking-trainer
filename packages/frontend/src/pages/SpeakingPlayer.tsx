@@ -226,8 +226,8 @@ export default function SpeakingPlayer() {
 
     // Fetch translation
     try {
-      const { api } = await import('../services/api');
-      const result = await api.post<{ translation: string; partOfSpeech?: string; ipa?: string }>('/translate', { text: word });
+      const { translate } = await import('../services/api-provider');
+      const result = await translate(word);
       const parts = [result.translation];
       if (result.ipa) parts.unshift(`/${result.ipa}/`);
       if (result.partOfSpeech) parts.push(`(${result.partOfSpeech})`);

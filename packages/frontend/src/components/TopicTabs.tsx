@@ -5,9 +5,14 @@ interface TopicTab {
 
 const TOPICS: TopicTab[] = [
   { label: 'All', value: null },
-  { label: 'Political/Economic', value: 'political' },
-  { label: 'Science', value: 'science' },
   { label: 'Daily Life', value: 'daily' },
+  { label: 'Travel', value: 'travel' },
+  { label: 'Food', value: 'food' },
+  { label: 'Sports', value: 'sports' },
+  { label: 'Culture', value: 'culture' },
+  { label: 'Technology', value: 'technology' },
+  { label: 'Political', value: 'political' },
+  { label: 'Science', value: 'science' },
 ];
 
 interface TopicTabsProps {
@@ -17,7 +22,7 @@ interface TopicTabsProps {
 
 function TopicTabs({ selectedTopic, onTopicChange }: TopicTabsProps) {
   return (
-    <div className="flex gap-1 border-b border-gray-200 mb-6">
+    <div className="flex gap-1 overflow-x-auto border-b border-gray-200 mb-6 pb-px -mb-px">
       {TOPICS.map((tab) => {
         const isActive = selectedTopic === tab.value;
         return (

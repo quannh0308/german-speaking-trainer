@@ -12,6 +12,21 @@ const CONFIGS = [
   { topic: 'daily', difficulty: 'beginner', count: 8 },
   { topic: 'daily', difficulty: 'intermediate', count: 8 },
   { topic: 'daily', difficulty: 'advanced', count: 5 },
+  { topic: 'travel', difficulty: 'beginner', count: 5 },
+  { topic: 'travel', difficulty: 'intermediate', count: 5 },
+  { topic: 'travel', difficulty: 'advanced', count: 3 },
+  { topic: 'food', difficulty: 'beginner', count: 5 },
+  { topic: 'food', difficulty: 'intermediate', count: 5 },
+  { topic: 'food', difficulty: 'advanced', count: 3 },
+  { topic: 'sports', difficulty: 'beginner', count: 5 },
+  { topic: 'sports', difficulty: 'intermediate', count: 5 },
+  { topic: 'sports', difficulty: 'advanced', count: 3 },
+  { topic: 'culture', difficulty: 'beginner', count: 5 },
+  { topic: 'culture', difficulty: 'intermediate', count: 5 },
+  { topic: 'culture', difficulty: 'advanced', count: 3 },
+  { topic: 'technology', difficulty: 'beginner', count: 5 },
+  { topic: 'technology', difficulty: 'intermediate', count: 5 },
+  { topic: 'technology', difficulty: 'advanced', count: 3 },
   { topic: 'political', difficulty: 'beginner', count: 5 },
   { topic: 'political', difficulty: 'intermediate', count: 8 },
   { topic: 'political', difficulty: 'advanced', count: 5 },
@@ -27,7 +42,7 @@ Return ONLY valid JSON with this structure:
 Requirements:
 - ${difficulty === 'beginner' ? '3-4' : difficulty === 'intermediate' ? '4-5' : '5-6'} segments
 - Each segment: ${difficulty === 'beginner' ? '5-10' : difficulty === 'intermediate' ? '8-15' : '12-20'} words
-- Topic: ${topic === 'daily' ? 'everyday life, shopping, weather, family' : topic === 'political' ? 'German politics, Bundestag, elections, EU' : 'science, technology, environment, medicine'}
+- Topic: ${topic === 'daily' ? 'everyday life, shopping, weather, family' : topic === 'political' ? 'German politics, Bundestag, elections, EU' : topic === 'science' ? 'science, technology, environment, medicine' : topic === 'travel' ? 'airports, trains, hotels, directions, sightseeing' : topic === 'food' ? 'restaurants, recipes, grocery shopping, bakery' : topic === 'sports' ? 'football, hiking, cycling, gym, fitness' : topic === 'culture' ? 'festivals, music, traditions, history' : 'smartphones, apps, internet, computers'}
 - Words array must match germanText split by spaces
 - Return ONLY the JSON object, no markdown or explanation`;
 
