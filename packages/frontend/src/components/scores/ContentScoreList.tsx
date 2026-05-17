@@ -41,7 +41,7 @@ function ContentScoreList({ scores }: ContentScoreListProps) {
             <li
               key={item.contentId}
               className="py-4 first:pt-0 last:pb-0 cursor-pointer hover:bg-gray-50 -mx-2 px-2 rounded-lg transition-colors"
-              onClick={() => navigate(`/play/${item.contentId}`)}
+              onClick={() => navigate(`/player/${item.contentId}`)}
             >
               <div className="flex items-center justify-between">
                 <span className="text-sm font-medium text-gray-900 truncate max-w-[200px]">
