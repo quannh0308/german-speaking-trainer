@@ -37,6 +37,8 @@ export default function SpeakingPlayer() {
   const [selectedWord, setSelectedWord] = useState<{ word: string; index: number } | null>(null);
   const [recordingUrl, setRecordingUrl] = useState<string | null>(null);
 
+  const [autoplayBlocked, setAutoplayBlocked] = useState(false);
+
   const audioRef = useRef<HTMLAudioElement>(null);
   const myAudioRef = useRef<HTMLAudioElement>(null);
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
@@ -79,15 +81,61 @@ export default function SpeakingPlayer() {
   const currentSegment: ContentSegment | null = content?.segments[segIndex] ?? null;
   const maxPoints = DIFFICULTY_POINTS[content?.difficulty ?? 'beginner'] ?? 15;
 
+  // Fallback: use browser TTS when audio file is unavailable
+  const playTTSFallback = useCallback(() => {
+    if (!currentSegment || !('speechSynthesis' in window)) return;
+    speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(currentSegment.germanText);
+    utterance.lang = 'de-DE';
+    utterance.rate = 0.8;
+    utterance.onend = () => {
+      if (phase === 'listen') setPhase('speak');
+    };
+    speechSynthesis.speak(utterance);
+  }, [currentSegment, phase]);
+
   // Play audio for current segment
   const playSegmentAudio = useCallback(() => {
-    if (!audioRef.current || !currentSegment) return;
-    // Use per-segment presigned URL from backend
+    if (!currentSegment) return;
     const url = (currentSegment as any).audioUrl || content?.mediaUrl;
-    if (!url) return;
-    audioRef.current.src = url;
-    audioRef.current.play().catch(() => {});
-  }, [currentSegment, content?.mediaUrl]);
+
+    // No audio URL at all — use TTS fallback
+    if (!url) {
+      playTTSFallback();
+      return;
+    }
+
+    const el = audioRef.current;
+    if (!el) { playTTSFallback(); return; }
+    setAutoplayBlocked(false);
+
+    const doPlay = () => {
+      el.currentTime = 0;
+      el.play().then(() => {
+        setAutoplayBlocked(false);
+      }).catch(() => {
+        // Autoplay blocked by browser (iOS requires user gesture)
+        setAutoplayBlocked(true);
+      });
+    };
+
+    // Handle audio load errors (e.g. file doesn't exist in S3)
+    const handleError = () => {
+      el.removeEventListener('error', handleError);
+      playTTSFallback();
+    };
+
+    if (el.src === url || el.src === new URL(url, window.location.href).href) {
+      // Same source, just replay
+      doPlay();
+    } else {
+      el.src = url;
+      el.removeEventListener('error', handleError);
+      el.addEventListener('error', handleError, { once: true });
+      el.addEventListener('canplaythrough', doPlay, { once: true });
+      el.load();
+    }
+  }, [currentSegment, content?.mediaUrl, playTTSFallback]);
 
   useEffect(() => {
     if (phase === 'listen') playSegmentAudio();
@@ -337,7 +385,7 @@ export default function SpeakingPlayer() {
 
       {/* Main card */}
       <div className="bg-white rounded-xl shadow-lg p-6 min-h-[280px] flex flex-col items-center justify-center gap-4">
-        <audio ref={audioRef} onEnded={handleAudioEnded} className="hidden" />
+        <audio ref={audioRef} onEnded={handleAudioEnded} onError={playTTSFallback} className="hidden" />
         <audio ref={myAudioRef} className="hidden" />
 
         {/* LISTEN */}
@@ -345,9 +393,19 @@ export default function SpeakingPlayer() {
           <>
             <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">🎧 Listen</p>
             <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText)}</div>
-            <button onClick={playSegmentAudio} className="mt-3 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200">
-              🔊 Listen Again
-            </button>
+            {autoplayBlocked && (
+              <button onClick={playSegmentAudio} className="mt-3 px-5 py-3 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700 animate-pulse">
+                ▶️ Tap to Play
+              </button>
+            )}
+            <div className="flex gap-3 mt-3">
+              <button onClick={playSegmentAudio} className="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200">
+                🔊 Listen Again
+              </button>
+              <button onClick={() => setPhase('speak')} className="px-4 py-2 bg-green-50 text-green-700 rounded-lg text-sm hover:bg-green-100 border border-green-200">
+                ⏭️ Skip to Speak
+              </button>
+            </div>
           </>
         )}
 
