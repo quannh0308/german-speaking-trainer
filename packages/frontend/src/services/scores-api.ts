@@ -63,19 +63,19 @@ export interface WeeklyScoresResponse {
  * Get cumulative, weekly, and per-item score summary.
  */
 export async function getScoresSummary(): Promise<ScoresSummary> {
-  return api.get<ScoresSummary>('/scores/summary');
+  return api.get<ScoresSummary>('/scores');
 }
 
 /**
  * Get detailed scores for a specific content item, including all sessions.
  */
 export async function getContentScores(contentId: string): Promise<ContentScores> {
-  return api.get<ContentScores>(`/scores/content/${encodeURIComponent(contentId)}`);
+  return api.get<ContentScores>(`/scores?contentId=${encodeURIComponent(contentId)}`);
 }
 
 /**
  * Get weekly score history for chart display.
  */
 export async function getWeeklyScores(): Promise<WeeklyScoresResponse> {
-  return api.get<WeeklyScoresResponse>('/scores/weekly');
+  return api.get<WeeklyScoresResponse>('/scores?type=weekly');
 }

@@ -11,7 +11,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
 
     if (!userId) return response(401, { error: "Unauthorized" });
 
-    // Scan all sessions for this user and aggregate scores per content
+    // Scan all sessions for this user
     const items: any[] = [];
     let lastKey: any;
     do {
@@ -25,33 +25,71 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       lastKey = result.LastEvaluatedKey;
     } while (lastKey);
 
-    // Aggregate best scores per content item
-    const progressMap: Record<string, { totalScore: number; maxScore: number; segmentsCompleted: number }> = {};
+    // Aggregate scores
+    let totalScore = 0;
+    let totalMaxScore = 0;
+    const contentIds = new Set<string>();
+    const recentScores: any[] = [];
+    let thisWeekScore = 0;
+    let thisWeekSessions = 0;
+
+    const now = new Date();
+    const startOfWeek = new Date(now);
+    startOfWeek.setDate(now.getDate() - now.getDay());
+    startOfWeek.setHours(0, 0, 0, 0);
 
     for (const session of items) {
       const contentId = session.contentId;
       if (!contentId) continue;
+      contentIds.add(contentId);
 
-      // Count scored segments
       let sessionScore = 0;
       let sessionMax = 0;
-      let segsCompleted = 0;
 
       for (const [key, val] of Object.entries(session)) {
         if (key.startsWith('score_seg') && val && typeof val === 'object') {
           const seg = val as any;
           sessionScore += Number(seg.score) || 0;
           sessionMax += Number(seg.maxScore) || 0;
-          segsCompleted++;
         }
       }
 
-      if (!progressMap[contentId] || sessionScore > progressMap[contentId].totalScore) {
-        progressMap[contentId] = { totalScore: Math.round(sessionScore), maxScore: sessionMax, segmentsCompleted: segsCompleted };
+      totalScore += sessionScore;
+      totalMaxScore += sessionMax;
+
+      const completedAt = session.completedAt || session.createdAt || '';
+      if (completedAt && new Date(completedAt) >= startOfWeek) {
+        thisWeekScore += sessionScore;
+        thisWeekSessions++;
       }
+
+      recentScores.push({
+        contentId,
+        sessionId: session.pk || '',
+        totalScore: Math.round(sessionScore),
+        maxScore: sessionMax,
+        completedAt,
+      });
     }
 
-    return response(200, { progress: progressMap });
+    // Sort recent scores by date descending, take top 10
+    recentScores.sort((a, b) => (b.completedAt || '').localeCompare(a.completedAt || ''));
+
+    const yearWeek = `${now.getFullYear()}-W${String(Math.ceil((now.getTime() - new Date(now.getFullYear(), 0, 1).getTime()) / 604800000)).padStart(2, '0')}`;
+
+    return response(200, {
+      cumulative: {
+        totalScore: Math.round(totalScore),
+        totalMaxScore: Math.round(totalMaxScore),
+        contentItemsCompleted: contentIds.size,
+      },
+      weekly: {
+        yearWeek,
+        weeklyScore: Math.round(thisWeekScore),
+        sessionsCompleted: thisWeekSessions,
+      },
+      recentScores: recentScores.slice(0, 10),
+    });
   } catch (err) {
     console.error("Error fetching scores:", err);
     return response(500, { error: "Internal server error" });

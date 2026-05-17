@@ -3,10 +3,19 @@ import { handler as summaryHandler } from "./scores-summary.js";
 import { handler as contentHandler } from "./scores-content.js";
 
 export const handler: APIGatewayProxyHandler = async (event, context, callback) => {
-  const path = event.path || event.resource || "";
+  const params = event.queryStringParameters || {};
 
-  if (path.includes("/content/")) {
+  if (params.contentId) {
     return contentHandler(event, context, callback) as any;
+  }
+  if (params.type === 'weekly') {
+    // Return weekly data by calling summary and extracting weekly field
+    const result = await summaryHandler(event, context, callback) as any;
+    if (result.statusCode === 200) {
+      const body = JSON.parse(result.body);
+      return { ...result, body: JSON.stringify({ weeks: [body.weekly] }) };
+    }
+    return result;
   }
   return summaryHandler(event, context, callback) as any;
 };
