@@ -1,3 +1,4 @@
+import { useNavigate } from 'react-router-dom';
 import type { RecentScore } from '../../services/api-provider';
 
 interface ContentScoreListProps {
@@ -7,6 +8,7 @@ interface ContentScoreListProps {
 /** Aggregated score data per content item */
 interface ContentItemScore {
   contentId: string;
+  title?: string;
   totalScore: number;
   maxScore: number;
   percentage: number;
@@ -22,6 +24,7 @@ interface ContentItemScore {
  */
 function ContentScoreList({ scores }: ContentScoreListProps) {
   const aggregated = aggregateByContent(scores);
+  const navigate = useNavigate();
 
   return (
     <div className="rounded-lg bg-white p-6 shadow">
@@ -35,10 +38,14 @@ function ContentScoreList({ scores }: ContentScoreListProps) {
       ) : (
         <ul className="mt-4 divide-y divide-gray-100">
           {aggregated.map((item) => (
-            <li key={item.contentId} className="py-4 first:pt-0 last:pb-0">
+            <li
+              key={item.contentId}
+              className="py-4 first:pt-0 last:pb-0 cursor-pointer hover:bg-gray-50 -mx-2 px-2 rounded-lg transition-colors"
+              onClick={() => navigate(`/play/${item.contentId}`)}
+            >
               <div className="flex items-center justify-between">
                 <span className="text-sm font-medium text-gray-900 truncate max-w-[200px]">
-                  {item.contentId}
+                  {item.title || item.contentId}
                 </span>
                 <span className="ml-2 text-sm text-gray-600">
                   {item.totalScore} / {item.maxScore}
@@ -88,6 +95,7 @@ function aggregateByContent(scores: RecentScore[]): ContentItemScore[] {
 
       map.set(score.contentId, {
         contentId: score.contentId,
+        title: score.title,
         totalScore: score.totalScore,
         maxScore: score.maxScore,
         percentage,

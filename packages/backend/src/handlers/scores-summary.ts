@@ -1,5 +1,5 @@
 import type { APIGatewayProxyHandler } from "aws-lambda";
-import { ScanCommand } from "@aws-sdk/lib-dynamodb";
+import { ScanCommand, BatchGetCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 
@@ -74,6 +74,33 @@ export const handler: APIGatewayProxyHandler = async (event) => {
 
     // Sort recent scores by date descending, take top 10
     recentScores.sort((a, b) => (b.completedAt || '').localeCompare(a.completedAt || ''));
+
+    // Look up content titles
+    const uniqueContentIds = [...contentIds];
+    if (uniqueContentIds.length > 0) {
+      const contentTable = env.CONTENT_TABLE_NAME;
+      // BatchGet in chunks of 25
+      for (let i = 0; i < uniqueContentIds.length; i += 25) {
+        const batch = uniqueContentIds.slice(i, i + 25);
+        try {
+          const result = await docClient.send(new BatchGetCommand({
+            RequestItems: {
+              [contentTable]: {
+                Keys: batch.map(id => ({ pk: `CONTENT#${id}`, sk: 'META' })),
+                ProjectionExpression: 'pk, title',
+              },
+            },
+          }));
+          const items = result.Responses?.[contentTable] || [];
+          for (const item of items) {
+            const id = (item.pk as string).replace('CONTENT#', '');
+            for (const score of recentScores) {
+              if (score.contentId === id) score.title = item.title;
+            }
+          }
+        } catch { /* titles are optional, continue without them */ }
+      }
+    }
 
     const yearWeek = `${now.getFullYear()}-W${String(Math.ceil((now.getTime() - new Date(now.getFullYear(), 0, 1).getTime()) / 604800000)).padStart(2, '0')}`;
 

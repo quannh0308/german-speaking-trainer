@@ -20,6 +20,7 @@ export interface RecentScore {
   totalScore: number;
   maxScore: number;
   completedAt: string;
+  title?: string;
 }
 
 export interface ScoresSummary {
