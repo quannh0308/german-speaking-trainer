@@ -377,10 +377,22 @@ export default function SpeakingPlayer() {
         {segPoints != null && <span className="text-sm font-medium text-indigo-600">{segPoints}/{maxPoints} pts</span>}
       </div>
 
-      {/* Title + Progress */}
-      <h1 className="text-lg font-bold text-gray-900">{content.title}</h1>
-      <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
-        <div className="h-full bg-indigo-600 rounded-full transition-all" style={{ width: `${((segIndex + (phase === 'score' ? 1 : 0)) / content.segments.length) * 100}%` }} />
+      {/* Title + Segment Nav + Progress */}
+      <h1 className="text-xl font-bold text-gray-900">{content.title}</h1>
+      <div className="flex items-center gap-2">
+        <button
+          onClick={() => { setSegIndex(i => i - 1); setWordScores([]); setSelectedWord(null); setWordTranslation(null); setRecordingUrl(null); setPhase('listen'); }}
+          disabled={segIndex === 0}
+          className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100"
+        >← Prev</button>
+        <div className="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
+          <div className="h-full bg-indigo-600 rounded-full transition-all" style={{ width: `${((segIndex + (phase === 'score' ? 1 : 0)) / content.segments.length) * 100}%` }} />
+        </div>
+        <button
+          onClick={nextSegment}
+          disabled={segIndex >= content.segments.length - 1}
+          className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100"
+        >Next →</button>
       </div>
 
       {/* Main card */}
@@ -425,7 +437,6 @@ export default function SpeakingPlayer() {
                 </button>
               )}
               <button onClick={playSegmentAudio} className="px-3 py-2.5 text-gray-500 text-sm hover:text-gray-700">🔊 Listen Again</button>
-              <button onClick={mockScore} className="px-3 py-2.5 text-gray-400 text-xs hover:text-gray-600">Skip</button>
             </div>
           </>
         )}
