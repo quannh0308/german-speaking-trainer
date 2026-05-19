@@ -25,10 +25,10 @@ function ContentCard({ item, currentScore, onClick }: ContentCardProps) {
             src={item.coverImageUrl}
             alt={item.title}
             className="w-full h-full object-cover"
-            onError={(e) => { (e.target as HTMLImageElement).src = '/placeholder-lesson.svg'; }}
+            onError={(e) => { (e.target as HTMLImageElement).src = '/placeholder-lesson.svg?v=2'; }}
           />
         ) : (
-          <img src="/placeholder-lesson.svg" alt="German lesson" className="w-full h-full object-cover" />
+          <img src="/placeholder-lesson.svg?v=2" alt="German lesson" className="w-full h-full object-cover" />
         )}
       </div>
 
