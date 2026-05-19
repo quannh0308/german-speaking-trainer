@@ -383,7 +383,7 @@ export default function SpeakingPlayer() {
         <button
           onClick={() => { setSegIndex(i => i - 1); setWordScores([]); setSelectedWord(null); setWordTranslation(null); setRecordingUrl(null); setPhase('listen'); }}
           disabled={segIndex === 0}
-          className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100"
+          className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100 dark:hover:bg-gray-700"
         >← Prev</button>
         <div className="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
           <div className="h-full bg-indigo-600 rounded-full transition-all" style={{ width: `${((segIndex + (phase === 'score' ? 1 : 0)) / content.segments.length) * 100}%` }} />
@@ -391,7 +391,7 @@ export default function SpeakingPlayer() {
         <button
           onClick={nextSegment}
           disabled={segIndex >= content.segments.length - 1}
-          className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100"
+          className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100 dark:hover:bg-gray-700"
         >Next →</button>
       </div>
 
