@@ -23,6 +23,7 @@ export class StorageStack extends cdk.Stack {
   public readonly scoresTable: dynamodb.Table;
   public readonly exercisesTable: dynamodb.Table;
   public readonly translationsTable: dynamodb.Table;
+  public readonly drillsTable: dynamodb.Table;
 
   public readonly mediaBucket: s3.Bucket;
   public readonly audioCacheBucket: s3.Bucket;
@@ -65,6 +66,16 @@ export class StorageStack extends cdk.Stack {
     // Translations table — caches frequent translations
     this.translationsTable = new dynamodb.Table(this, "TranslationsTable", {
       tableName: `${cdk.Stack.of(this).stackName}-Translations`,
+      partitionKey: { name: "pk", type: dynamodb.AttributeType.STRING },
+      sortKey: { name: "sk", type: dynamodb.AttributeType.STRING },
+      billingMode: dynamodb.BillingMode.PAY_PER_REQUEST,
+      pointInTimeRecovery: true,
+      removalPolicy: cdk.RemovalPolicy.DESTROY,
+    });
+
+    // Drills table — grammar reviews, practice drills, and drill scores
+    this.drillsTable = new dynamodb.Table(this, "DrillsTable", {
+      tableName: `${cdk.Stack.of(this).stackName}-Drills`,
       partitionKey: { name: "pk", type: dynamodb.AttributeType.STRING },
       sortKey: { name: "sk", type: dynamodb.AttributeType.STRING },
       billingMode: dynamodb.BillingMode.PAY_PER_REQUEST,
@@ -158,6 +169,14 @@ export class StorageStack extends cdk.Stack {
     new cdk.CfnOutput(this, "TranslationsTableArn", {
       value: this.translationsTable.tableArn,
       exportName: `${this.stackName}-TranslationsTableArn`,
+    });
+    new cdk.CfnOutput(this, "DrillsTableName", {
+      value: this.drillsTable.tableName,
+      exportName: `${this.stackName}-DrillsTableName`,
+    });
+    new cdk.CfnOutput(this, "DrillsTableArn", {
+      value: this.drillsTable.tableArn,
+      exportName: `${this.stackName}-DrillsTableArn`,
     });
 
     // S3 bucket names

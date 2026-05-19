@@ -20,6 +20,7 @@ TABLES = [
     "GermanTrainer-Storage-Scores",
     "GermanTrainer-Storage-Exercises",
     "GermanTrainer-Storage-Translations",
+    "GermanTrainer-Storage-Drills",
 ]
 
 BUCKETS = [

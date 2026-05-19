@@ -9,6 +9,7 @@ const envSchema = z.object({
   SCORES_TABLE_NAME: z.string().min(1),
   EXERCISES_TABLE_NAME: z.string().min(1),
   TRANSLATIONS_TABLE_NAME: z.string().min(1),
+  DRILLS_TABLE_NAME: z.string().min(1),
   MEDIA_BUCKET_NAME: z.string().min(1),
   AUDIO_CACHE_BUCKET_NAME: z.string().min(1),
   RECORDINGS_BUCKET_NAME: z.string().min(1),

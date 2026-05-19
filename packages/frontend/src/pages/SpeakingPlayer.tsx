@@ -2,8 +2,10 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { getContent, createSession } from '../services/api-provider';
 import type { ContentDetail, ContentSegment } from '../services/api-provider';
+import GrammarReview from '../components/player/GrammarReview';
+import PracticeDrills from '../components/player/PracticeDrills';
 
-type Phase = 'loading' | 'listen' | 'speak' | 'scoring' | 'score' | 'complete';
+type Phase = 'loading' | 'listen' | 'speak' | 'scoring' | 'score' | 'grammar-review' | 'drills' | 'complete';
 
 interface WordScore {
   word: string;
@@ -38,6 +40,7 @@ export default function SpeakingPlayer() {
   const [recordingUrl, setRecordingUrl] = useState<string | null>(null);
 
   const [autoplayBlocked, setAutoplayBlocked] = useState(false);
+  const [drillScore, setDrillScore] = useState<{ total: number; max: number } | null>(null);
 
   const audioRef = useRef<HTMLAudioElement>(null);
   const myAudioRef = useRef<HTMLAudioElement>(null);
@@ -237,7 +240,7 @@ export default function SpeakingPlayer() {
   const nextSegment = useCallback(() => {
     if (!content) return;
     if (segIndex >= content.segments.length - 1) {
-      setPhase('complete');
+      setPhase('grammar-review');
     } else {
       setSegIndex(i => i + 1);
       setWordScores([]);
@@ -307,6 +310,16 @@ export default function SpeakingPlayer() {
     );
   }
 
+  // Grammar Review phase
+  if (phase === 'grammar-review') {
+    return <GrammarReview contentId={contentId!} onContinue={() => setPhase('drills')} />;
+  }
+
+  // Practice Drills phase
+  if (phase === 'drills') {
+    return <PracticeDrills contentId={contentId!} onComplete={(total, max) => { setDrillScore({ total, max }); setPhase('complete'); }} />;
+  }
+
   // Session complete
   if (phase === 'complete') {
     const totalPct = segmentScores.length > 0
@@ -317,20 +330,35 @@ export default function SpeakingPlayer() {
 
     return (
       <div className="max-w-lg mx-auto p-6 text-center">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">🎉 Session Complete!</h2>
-        <p className="text-gray-600 mb-4">{content.title}</p>
-        <div className="text-4xl font-bold text-indigo-600">{totalPoints} / {maxTotalPoints} pts</div>
-        <p className="text-gray-500 text-sm mb-6">({totalPct}% accuracy)</p>
+        <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">🎉 Lesson Complete!</h2>
+        <p className="text-gray-600 dark:text-gray-400 mb-4">{content.title}</p>
+
+        {/* Speaking Score */}
+        <div className="mb-4">
+          <p className="text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide">🎤 Speaking</p>
+          <div className="text-3xl font-bold text-indigo-600">{totalPoints} / {maxTotalPoints} pts</div>
+          <p className="text-gray-500 text-sm">({totalPct}% accuracy)</p>
+        </div>
+
+        {/* Drill Score */}
+        {drillScore && drillScore.max > 0 && (
+          <div className="mb-6">
+            <p className="text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide">🏋️ Drills</p>
+            <div className="text-3xl font-bold text-green-600">{drillScore.total} / {drillScore.max} pts</div>
+            <p className="text-gray-500 text-sm">({Math.round((drillScore.total / drillScore.max) * 100)}%)</p>
+          </div>
+        )}
+
         <div className="space-y-2 mb-8">
           {segmentScores.map((pct, i) => {
             const pts = Math.round(maxPoints * ((pct ?? 0) / 100));
             return (
               <div key={i} className="flex items-center gap-3">
-                <span className="text-sm text-gray-500 w-16">Seg {i + 1}</span>
-                <div className="flex-1 h-3 bg-gray-200 rounded-full overflow-hidden">
+                <span className="text-sm text-gray-500 w-20">Phrase {i + 1}</span>
+                <div className="flex-1 h-3 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
                   <div className="h-full bg-indigo-600 rounded-full" style={{ width: `${pct ?? 0}%` }} />
                 </div>
-                <span className="text-sm font-medium w-20">{pts}/{maxPoints} pts</span>
+                <span className="text-sm font-medium w-20 text-gray-700 dark:text-gray-300">{pts}/{maxPoints}</span>
               </div>
             );
           })}

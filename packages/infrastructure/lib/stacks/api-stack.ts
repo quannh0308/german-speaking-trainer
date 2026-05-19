@@ -53,6 +53,9 @@ export class APIStack extends cdk.Stack {
   /** Lambda function for exercises API. */
   public readonly exercisesFunction: NodejsFunction;
 
+  /** Lambda function for drills (grammar review + practice drills) API. */
+  public readonly drillsFunction: NodejsFunction;
+
   /** SQS Dead Letter Queue for failed sync messages. */
   public readonly syncDlq: sqs.Queue;
 
@@ -132,6 +135,7 @@ export class APIStack extends cdk.Stack {
       SCORES_TABLE_NAME: storageStack.scoresTable.tableName,
       EXERCISES_TABLE_NAME: storageStack.exercisesTable.tableName,
       TRANSLATIONS_TABLE_NAME: storageStack.translationsTable.tableName,
+      DRILLS_TABLE_NAME: storageStack.drillsTable.tableName,
       MEDIA_BUCKET_NAME: storageStack.mediaBucket.bucketName,
       AUDIO_CACHE_BUCKET_NAME: storageStack.audioCacheBucket.bucketName,
       RECORDINGS_BUCKET_NAME: storageStack.recordingsBucket.bucketName,
@@ -208,6 +212,16 @@ export class APIStack extends cdk.Stack {
       functionName: `${this.stackName}-exercises`,
       entry: path.join(handlersPath, "exercises.ts"),
       handler: "handler",
+    });
+
+    // Drills Lambda (grammar review + practice drills)
+    this.drillsFunction = new NodejsFunction(this, "DrillsFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-drills`,
+      entry: path.join(handlersPath, "drills.ts"),
+      handler: "handler",
+      timeout: cdk.Duration.seconds(60),
+      memorySize: 256,
     });
 
     // --- API Gateway Route Wiring ---
@@ -310,6 +324,18 @@ export class APIStack extends cdk.Stack {
       authorizerOptions
     );
 
+    // /lessons/{contentId}/grammar-review — POST
+    // /lessons/{contentId}/drills — POST
+    // /lessons/{contentId}/drills/submit — POST
+    const lessonsResource = this.api.root.addResource("lessons");
+    const lessonIdResource = lessonsResource.addResource("{contentId}");
+    const grammarReviewResource = lessonIdResource.addResource("grammar-review");
+    grammarReviewResource.addMethod("POST", new apigateway.LambdaIntegration(this.drillsFunction), authorizerOptions);
+    const drillsApiResource = lessonIdResource.addResource("drills");
+    drillsApiResource.addMethod("POST", new apigateway.LambdaIntegration(this.drillsFunction), authorizerOptions);
+    const drillsSubmitResource = drillsApiResource.addResource("submit");
+    drillsSubmitResource.addMethod("POST", new apigateway.LambdaIntegration(this.drillsFunction), authorizerOptions);
+
     // --- Lambda Execution Role Permissions (Least Privilege) ---
 
     // contentFunction: read/write contentTable, read mediaBucket
@@ -321,8 +347,9 @@ export class APIStack extends cdk.Stack {
     storageStack.recordingsBucket.grantReadWrite(this.sessionsFunction);
     storageStack.contentTable.grantReadData(this.sessionsFunction);
 
-    // scoresFunction: read scoresTable
+    // scoresFunction: read scoresTable + drillsTable for combined scores
     storageStack.scoresTable.grantReadData(this.scoresFunction);
+    storageStack.drillsTable.grantReadData(this.scoresFunction);
 
     // translateFunction: read/write translationsTable
     storageStack.translationsTable.grantReadWriteData(this.translateFunction);
@@ -333,6 +360,10 @@ export class APIStack extends cdk.Stack {
     // exercisesFunction: read/write exercisesTable, read contentTable
     storageStack.exercisesTable.grantReadWriteData(this.exercisesFunction);
     storageStack.contentTable.grantReadData(this.exercisesFunction);
+
+    // drillsFunction: read/write drillsTable, read contentTable
+    storageStack.drillsTable.grantReadWriteData(this.drillsFunction);
+    storageStack.contentTable.grantReadData(this.drillsFunction);
 
     // --- AI Service Permissions (inline policies per function) ---
 
@@ -362,6 +393,14 @@ export class APIStack extends cdk.Stack {
 
     // Bedrock permissions for exercisesFunction
     this.exercisesFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream", "bedrock:Converse"],
+        resources: ["*"],
+      })
+    );
+
+    // Bedrock permissions for drillsFunction
+    this.drillsFunction.addToRolePolicy(
       new iam.PolicyStatement({
         actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream", "bedrock:Converse"],
         resources: ["*"],
