@@ -32,6 +32,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const recentScores: any[] = [];
     let thisWeekScore = 0;
     let thisWeekSessions = 0;
+    const progressMap: Record<string, { totalScore: number; maxScore: number; segmentsCompleted: number }> = {};
 
     const now = new Date();
     const startOfWeek = new Date(now);
@@ -45,17 +46,24 @@ export const handler: APIGatewayProxyHandler = async (event) => {
 
       let sessionScore = 0;
       let sessionMax = 0;
+      let segCount = 0;
 
       for (const [key, val] of Object.entries(session)) {
         if (key.startsWith('score_seg') && val && typeof val === 'object') {
           const seg = val as any;
           sessionScore += Number(seg.score) || 0;
           sessionMax += Number(seg.maxScore) || 0;
+          segCount++;
         }
       }
 
       totalScore += sessionScore;
       totalMaxScore += sessionMax;
+
+      // Track best session per content for progress display
+      if (!progressMap[contentId] || sessionScore > progressMap[contentId].totalScore) {
+        progressMap[contentId] = { totalScore: Math.round(sessionScore), maxScore: sessionMax, segmentsCompleted: segCount };
+      }
 
       const completedAt = session.completedAt || session.createdAt || '';
       if (completedAt && new Date(completedAt) >= startOfWeek) {
@@ -116,6 +124,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
         sessionsCompleted: thisWeekSessions,
       },
       recentScores: recentScores.slice(0, 10),
+      progress: progressMap,
     });
   } catch (err) {
     console.error("Error fetching scores:", err);

@@ -1,5 +1,249 @@
 [
   {
+    "partOfSpeech": "noun (plural)",
+    "createdAt": "2026-05-17T21:16:28.335Z",
+    "ttl": 1781644588.0,
+    "sk": "TRANSLATION",
+    "text": "Arten.",
+    "translation": "types, kinds, species",
+    "ipa": "ˈaʁtən",
+    "pk": "arten.",
+    "exampleUsage": "Es gibt viele verschiedene Arten von Vögeln in diesem Wald."
+  },
+  {
+    "partOfSpeech": "interjection",
+    "createdAt": "2026-05-16T19:05:22.812Z",
+    "ttl": 1781550322.0,
+    "sk": "TRANSLATION",
+    "text": "bitte",
+    "translation": "please",
+    "pk": "bitte",
+    "exampleUsage": "Bitte, gib mir das Buch."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:40:52.624Z",
+    "ttl": 1781548852.0,
+    "sk": "TRANSLATION",
+    "text": "Mittagessen",
+    "translation": "lunch",
+    "pk": "mittagessen",
+    "exampleUsage": "Ich esse mein Mittagessen um 12 Uhr."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T05:39:51.177Z",
+    "ttl": 1781501991.0,
+    "sk": "TRANSLATION",
+    "text": "ist",
+    "translation": "is",
+    "pk": "ist",
+    "exampleUsage": "Das ist ein Buch."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-16T19:03:27.355Z",
+    "ttl": 1781550207.0,
+    "sk": "TRANSLATION",
+    "text": "besonders?",
+    "translation": "especially, particularly",
+    "pk": "besonders?",
+    "exampleUsage": "Mir gefällt besonders die rote Farbe."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T21:22:01.767Z",
+    "ttl": 1781644921.0,
+    "sk": "TRANSLATION",
+    "text": "Handy",
+    "translation": "mobile phone, cell phone",
+    "ipa": "ˈhɛndi",
+    "pk": "handy",
+    "exampleUsage": "Mein Handy ist kaputt."
+  },
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-17T21:47:58.928Z",
+    "ttl": 1781646478.0,
+    "sk": "TRANSLATION",
+    "text": "mir",
+    "translation": "me (dative form)",
+    "ipa": "[mɪʁ]",
+    "pk": "mir",
+    "exampleUsage": "Du gibst mir ein Buch. (You give me a book.)"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:51:51.831Z",
+    "ttl": 1781549511.0,
+    "sk": "TRANSLATION",
+    "text": "Basketball?",
+    "translation": "basketball",
+    "pk": "basketball?",
+    "exampleUsage": "Spielst du gerne Basketball?"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:37:24.456Z",
+    "ttl": 1781548644.0,
+    "sk": "TRANSLATION",
+    "text": "E-Mails",
+    "translation": "emails",
+    "pk": "e-mails",
+    "exampleUsage": "Ich habe heute viele E-Mails bekommen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:39:06.132Z",
+    "ttl": 1781548746.0,
+    "sk": "TRANSLATION",
+    "text": "Chef.",
+    "translation": "boss, chef, head",
+    "pk": "chef.",
+    "exampleUsage": "Der Chef hat mir einen neuen Auftrag gegeben."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T16:42:31.459Z",
+    "ttl": 1781628151.0,
+    "sk": "TRANSLATION",
+    "text": "abbauen",
+    "translation": "to reduce, to dismantle, to break down",
+    "pk": "abbauen",
+    "exampleUsage": "Die Firma muss ihre Mitarbeiterzahl abbauen."
+  },
+  {
+    "partOfSpeech": "proper noun",
+    "createdAt": "2026-05-16T10:44:22.842Z",
+    "ttl": 1781520262.0,
+    "sk": "TRANSLATION",
+    "text": "Charles",
+    "translation": "Charles",
+    "pk": "charles",
+    "exampleUsage": "Charles ist ein bekannter Name in vielen europäischen Ländern."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T22:10:35.440Z",
+    "ttl": 1781647835.0,
+    "sk": "TRANSLATION",
+    "text": "Anwendungen",
+    "translation": "applications",
+    "ipa": "[ˈanvɛndʊŋən]",
+    "pk": "anwendungen",
+    "exampleUsage": "Die Anwendungen dieser Software sind vielfältig."
+  },
+  {
+    "partOfSpeech": "noun; verb",
+    "createdAt": "2026-05-16T18:56:44.367Z",
+    "ttl": 1781549804.0,
+    "sk": "TRANSLATION",
+    "text": "stelle",
+    "translation": "place, position, put, set",
+    "pk": "stelle",
+    "exampleUsage": "Ich stelle die Vase auf den Tisch. (I put the vase on the table.)"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T19:06:25.318Z",
+    "ttl": 1781550385.0,
+    "sk": "TRANSLATION",
+    "text": "Essen",
+    "translation": "food",
+    "pk": "essen",
+    "exampleUsage": "Das Essen schmeckt sehr gut."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T18:38:59.246Z",
+    "ttl": 1781548739.0,
+    "sk": "TRANSLATION",
+    "text": "habe",
+    "translation": "have",
+    "pk": "habe",
+    "exampleUsage": "Ich habe ein Buch."
+  },
+  {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-16T18:39:02.847Z",
+    "ttl": 1781548742.0,
+    "sk": "TRANSLATION",
+    "text": "mit",
+    "translation": "with",
+    "pk": "mit",
+    "exampleUsage": "Ich gehe mit meinem Freund ins Kino."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:43:36.591Z",
+    "ttl": 1781628216.0,
+    "sk": "TRANSLATION",
+    "text": "Meditation",
+    "translation": "meditation",
+    "pk": "meditation",
+    "exampleUsage": "Tägliche Meditation hilft mir, mich zu entspannen."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T19:02:51.285Z",
+    "ttl": 1781550171.0,
+    "sk": "TRANSLATION",
+    "text": "nehme",
+    "translation": "take",
+    "pk": "nehme",
+    "exampleUsage": "Ich nehme ein Glas Wasser."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:41:54.127Z",
+    "ttl": 1781548914.0,
+    "sk": "TRANSLATION",
+    "text": "Projekten",
+    "translation": "projects",
+    "pk": "projekten",
+    "exampleUsage": "Wir arbeiten an mehreren Projekten gleichzeitig."
+  },
+  {
+    "partOfSpeech": "preposition; conjunction",
+    "createdAt": "2026-05-16T11:00:38.200Z",
+    "ttl": 1781521238.0,
+    "sk": "TRANSLATION",
+    "text": "um",
+    "translation": "around; (in order) to",
+    "pk": "um",
+    "exampleUsage": "Wir gehen um den Park herum. / Ich lerne, um bessere Noten zu bekommen."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-16T19:05:18.785Z",
+    "ttl": 1781550318.0,
+    "sk": "TRANSLATION",
+    "text": "sehr.",
+    "translation": "very",
+    "pk": "sehr.",
+    "exampleUsage": "Das Essen war sehr lecker."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:03:05.738Z",
+    "ttl": 1781521385.0,
+    "sk": "TRANSLATION",
+    "text": "Auto",
+    "translation": "car",
+    "pk": "auto",
+    "exampleUsage": "Mein Auto ist rot."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-17T16:36:49.394Z",
+    "ttl": 1781627809.0,
+    "sk": "TRANSLATION",
+    "text": "mehr",
+    "translation": "more",
+    "pk": "mehr",
+    "exampleUsage": "Ich möchte mehr Kaffee, bitte."
+  },
+  {
     "partOfSpeech": "pronoun",
     "createdAt": "2026-05-15T19:41:52.982Z",
     "ttl": 1781466112.0,
@@ -8,6 +252,189 @@
     "translation": "I",
     "pk": "ich",
     "exampleUsage": "Ich bin Student."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:03:07.528Z",
+    "ttl": 1781521387.0,
+    "sk": "TRANSLATION",
+    "text": "Hause.",
+    "translation": "home (dative case of 'Haus')",
+    "pk": "hause.",
+    "exampleUsage": "Ich gehe nach Hause."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:04:23.306Z",
+    "ttl": 1781521463.0,
+    "sk": "TRANSLATION",
+    "text": "Abend",
+    "translation": "evening",
+    "pk": "abend",
+    "exampleUsage": "Ich gehe jeden Abend spazieren."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T11:04:35.990Z",
+    "ttl": 1781521475.0,
+    "sk": "TRANSLATION",
+    "text": "schaue",
+    "translation": "look",
+    "pk": "schaue",
+    "exampleUsage": "Ich schaue aus dem Fenster."
+  },
+  {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-17T21:18:09.840Z",
+    "ttl": 1781644689.0,
+    "sk": "TRANSLATION",
+    "text": "von",
+    "translation": "of, from, by",
+    "ipa": "fɔn",
+    "pk": "von"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:50:43.667Z",
+    "ttl": 1781549443.0,
+    "sk": "TRANSLATION",
+    "text": "Tennisspiel",
+    "translation": "tennis match",
+    "pk": "tennisspiel",
+    "exampleUsage": "Das Tennisspiel war sehr spannend."
+  },
+  {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-16T11:02:47.565Z",
+    "ttl": 1781521367.0,
+    "sk": "TRANSLATION",
+    "text": "Nach",
+    "translation": "after",
+    "pk": "nach",
+    "exampleUsage": "Nach dem Essen gehen wir ins Kino."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T22:11:10.403Z",
+    "ttl": 1781647870.0,
+    "sk": "TRANSLATION",
+    "text": "Tochter",
+    "translation": "daughter",
+    "ipa": "ˈtɔxtɐ",
+    "pk": "tochter",
+    "exampleUsage": "Meine Tochter ist zehn Jahre alt."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T21:16:09.803Z",
+    "ttl": 1781644569.0,
+    "sk": "TRANSLATION",
+    "text": "entstehen",
+    "translation": "to arise, to emerge, to come into being",
+    "ipa": "ɛntˈʃteːən",
+    "pk": "entstehen",
+    "exampleUsage": "Aus dieser Situation entsteht ein neues Problem."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-16T18:38:39.983Z",
+    "ttl": 1781548719.0,
+    "sk": "TRANSLATION",
+    "text": "wichtiges",
+    "translation": "important",
+    "pk": "wichtiges",
+    "exampleUsage": "Das ist ein wichtiges Dokument."
+  },
+  {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-16T19:10:12.307Z",
+    "ttl": 1781550612.0,
+    "sk": "TRANSLATION",
+    "text": "durch",
+    "translation": "through",
+    "pk": "durch",
+    "exampleUsage": "Ich gehe durch den Park."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T19:00:22.776Z",
+    "ttl": 1781550022.0,
+    "sk": "TRANSLATION",
+    "text": "Woche",
+    "translation": "week",
+    "pk": "woche",
+    "exampleUsage": "Die nächste Woche beginnt am Montag."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T18:37:09.833Z",
+    "ttl": 1781548629.0,
+    "sk": "TRANSLATION",
+    "text": "überprüfe",
+    "translation": "check, verify, examine",
+    "pk": "überprüfe",
+    "exampleUsage": "Überprüfe bitte die Zahlen in diesem Dokument."
+  },
+  {
+    "partOfSpeech": "article/pronoun",
+    "createdAt": "2026-05-16T11:04:36.848Z",
+    "ttl": 1781521476.0,
+    "sk": "TRANSLATION",
+    "text": "einen",
+    "translation": "a, an, one (accusative singular masculine article/pronoun)",
+    "pk": "einen",
+    "exampleUsage": "Ich sehe einen Hund im Park."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:02:55.172Z",
+    "ttl": 1781521375.0,
+    "sk": "TRANSLATION",
+    "text": "Arbeit",
+    "translation": "work",
+    "pk": "arbeit",
+    "exampleUsage": "Ich habe viel Arbeit heute."
+  },
+  {
+    "partOfSpeech": "preposition + article",
+    "createdAt": "2026-05-16T11:04:22.934Z",
+    "ttl": 1781521462.0,
+    "sk": "TRANSLATION",
+    "text": "Am",
+    "translation": "at the / on the / in the (contraction of 'an' + 'dem')",
+    "pk": "am",
+    "exampleUsage": "Am Montag gehe ich ins Kino."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-16T18:41:53.224Z",
+    "ttl": 1781548913.0,
+    "sk": "TRANSLATION",
+    "text": "Nachmittags",
+    "translation": "in the afternoon",
+    "pk": "nachmittags",
+    "exampleUsage": "Nachmittags gehe ich gerne spazieren."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-17T16:34:54.572Z",
+    "ttl": 1781627694.0,
+    "sk": "TRANSLATION",
+    "text": "wichtig",
+    "translation": "important",
+    "pk": "wichtig",
+    "exampleUsage": "Diese Aufgabe ist sehr wichtig für unser Projekt."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T21:17:08.525Z",
+    "ttl": 1781644628.0,
+    "sk": "TRANSLATION",
+    "text": "Millionen",
+    "translation": "millions",
+    "ipa": "mɪˈliːoːnən",
+    "pk": "millionen",
+    "exampleUsage": "Es gibt Millionen von Menschen auf der Welt."
   },
   {
     "partOfSpeech": "noun; adverb",
@@ -20,6 +447,36 @@
     "exampleUsage": "Morgen gehe ich ins Kino."
   },
   {
+    "partOfSpeech": "conjunction",
+    "createdAt": "2026-05-16T10:55:38.559Z",
+    "ttl": 1781520938.0,
+    "sk": "TRANSLATION",
+    "text": "und",
+    "translation": "and",
+    "pk": "und",
+    "exampleUsage": "Ich mag Äpfel und Bananen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T10:55:40.219Z",
+    "ttl": 1781520940.0,
+    "sk": "TRANSLATION",
+    "text": "Brötchen.",
+    "translation": "bread roll",
+    "pk": "brötchen.",
+    "exampleUsage": "Zum Frühstück esse ich gerne ein Brötchen mit Butter und Marmelade."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:59:57.177Z",
+    "ttl": 1781549997.0,
+    "sk": "TRANSLATION",
+    "text": "fünfhundert",
+    "translation": "five hundred",
+    "pk": "fünfhundert",
+    "exampleUsage": "Das Buch kostet fünfhundert Euro."
+  },
+  {
     "partOfSpeech": "article",
     "createdAt": "2026-05-15T19:41:57.625Z",
     "ttl": 1781466117.0,
@@ -28,6 +485,517 @@
     "translation": "a, an (feminine singular indefinite article)",
     "pk": "eine",
     "exampleUsage": "Eine Katze sitzt auf dem Stuhl."
+  },
+  {
+    "partOfSpeech": "adjective/adverb",
+    "createdAt": "2026-05-17T22:10:43.434Z",
+    "ttl": 1781647843.0,
+    "sk": "TRANSLATION",
+    "text": "täglich.",
+    "translation": "daily",
+    "ipa": "[ˈtɛːklɪç]",
+    "pk": "täglich.",
+    "exampleUsage": "Ich trinke täglich einen Kaffee."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T18:37:26.676Z",
+    "ttl": 1781548646.0,
+    "sk": "TRANSLATION",
+    "text": "plane",
+    "translation": "to plan",
+    "pk": "plane",
+    "exampleUsage": "Ich plane einen Urlaub für nächsten Monat."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T05:36:42.315Z",
+    "ttl": 1781501802.0,
+    "sk": "TRANSLATION",
+    "text": "Mitgliedstaaten.",
+    "translation": "Member states",
+    "pk": "mitgliedstaaten.",
+    "exampleUsage": "Die Mitgliedstaaten der Europäischen Union haben sich auf ein neues Abkommen geeinigt."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T05:38:06.168Z",
+    "ttl": 1781501886.0,
+    "sk": "TRANSLATION",
+    "text": "sieben",
+    "translation": "seven",
+    "pk": "sieben",
+    "exampleUsage": "Ich habe sieben Äpfel gekauft."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-17T16:28:04.609Z",
+    "ttl": 1781627284.0,
+    "sk": "TRANSLATION",
+    "text": "gerne.",
+    "translation": "gladly, willingly, with pleasure",
+    "pk": "gerne.",
+    "exampleUsage": "Ich helfe dir gerne."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T21:11:57.867Z",
+    "ttl": 1781644317.0,
+    "sk": "TRANSLATION",
+    "text": "Bilder.",
+    "translation": "pictures",
+    "ipa": "ˈbɪldɐ",
+    "pk": "bilder.",
+    "exampleUsage": "Die Bilder an der Wand sind sehr schön."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-16T19:10:09.692Z",
+    "ttl": 1781550609.0,
+    "sk": "TRANSLATION",
+    "text": "hell",
+    "translation": "bright",
+    "pk": "hell",
+    "exampleUsage": "Das Zimmer ist sehr hell und freundlich."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-16T05:36:45.345Z",
+    "ttl": 1781501805.0,
+    "sk": "TRANSLATION",
+    "text": "Europäische",
+    "translation": "European",
+    "pk": "europäische",
+    "exampleUsage": "Die Europäische Union hat 27 Mitgliedstaaten."
+  },
+  {
+    "partOfSpeech": "adverb/interjection",
+    "createdAt": "2026-05-17T16:29:12.368Z",
+    "ttl": 1781627352.0,
+    "sk": "TRANSLATION",
+    "text": "früh!",
+    "translation": "early!",
+    "pk": "früh!",
+    "exampleUsage": "Früh! Wir müssen früh aufstehen."
+  },
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-16T05:40:21.886Z",
+    "ttl": 1781502021.0,
+    "sk": "TRANSLATION",
+    "text": "sich",
+    "translation": "oneself, himself, herself, itself, themselves, each other",
+    "pk": "sich",
+    "exampleUsage": "Er wäscht sich die Hände."
+  },
+  {
+    "partOfSpeech": "preposition, adverb",
+    "createdAt": "2026-05-17T21:18:12.869Z",
+    "ttl": 1781644692.0,
+    "sk": "TRANSLATION",
+    "text": "ab.",
+    "translation": "off; from; starting from",
+    "ipa": "ʔap",
+    "pk": "ab.",
+    "exampleUsage": "Ab morgen arbeite ich in einem neuen Büro."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:04:38.371Z",
+    "ttl": 1781521478.0,
+    "sk": "TRANSLATION",
+    "text": "Film.",
+    "translation": "film",
+    "pk": "film.",
+    "exampleUsage": "Ich schaue einen spannenden Film."
+  },
+  {
+    "partOfSpeech": "noun/numeral",
+    "createdAt": "2026-05-16T19:02:27.937Z",
+    "ttl": 1781550147.0,
+    "sk": "TRANSLATION",
+    "text": "zwei?",
+    "translation": "two?",
+    "pk": "zwei?",
+    "exampleUsage": "Zwei? Nein, ich möchte drei."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:01:39.314Z",
+    "ttl": 1781521299.0,
+    "sk": "TRANSLATION",
+    "text": "Sandwich.",
+    "translation": "sandwich",
+    "pk": "sandwich.",
+    "exampleUsage": "Ich esse gerne ein Sandwich zum Mittagessen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:38:12.548Z",
+    "ttl": 1781627892.0,
+    "sk": "TRANSLATION",
+    "text": "Schlaf",
+    "translation": "sleep",
+    "pk": "schlaf",
+    "exampleUsage": "Ich brauche mehr Schlaf."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-16T18:37:07.826Z",
+    "ttl": 1781548627.0,
+    "sk": "TRANSLATION",
+    "text": "Zuerst",
+    "translation": "first",
+    "pk": "zuerst",
+    "exampleUsage": "Zuerst müssen wir die Hausaufgaben machen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T22:09:27.023Z",
+    "ttl": 1781647767.0,
+    "sk": "TRANSLATION",
+    "text": "Computer",
+    "translation": "computer",
+    "ipa": "kɔmˈpjuːtɐ",
+    "pk": "computer",
+    "exampleUsage": "Ich arbeite jeden Tag am Computer."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T16:27:52.988Z",
+    "ttl": 1781627272.0,
+    "sk": "TRANSLATION",
+    "text": "sehe",
+    "translation": "see",
+    "pk": "sehe",
+    "exampleUsage": "Ich sehe einen Vogel im Baum."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-16T18:36:51.077Z",
+    "ttl": 1781548611.0,
+    "sk": "TRANSLATION",
+    "text": "morgens.",
+    "translation": "in the morning, mornings",
+    "pk": "morgens.",
+    "exampleUsage": "Morgens gehe ich immer joggen."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-16T18:50:46.535Z",
+    "ttl": 1781549446.0,
+    "sk": "TRANSLATION",
+    "text": "sehr",
+    "translation": "very",
+    "pk": "sehr",
+    "exampleUsage": "Das Essen war sehr lecker."
+  },
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-16T11:04:28.505Z",
+    "ttl": 1781521468.0,
+    "sk": "TRANSLATION",
+    "text": "mich",
+    "translation": "me",
+    "pk": "mich",
+    "exampleUsage": "Du kennst mich gut. (You know me well.)"
+  },
+  {
+    "partOfSpeech": "adjective (accusative singular masculine or nominative/accusative plural)",
+    "createdAt": "2026-05-17T16:38:21.320Z",
+    "ttl": 1781627901.0,
+    "sk": "TRANSLATION",
+    "text": "ganzen",
+    "translation": "whole, entire, all",
+    "pk": "ganzen",
+    "exampleUsage": "Ich habe den ganzen Tag gearbeitet."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T10:55:50.588Z",
+    "ttl": 1781520950.0,
+    "sk": "TRANSLATION",
+    "text": "Kaffee",
+    "translation": "coffee",
+    "pk": "kaffee",
+    "exampleUsage": "Ich trinke jeden Morgen eine Tasse Kaffee."
+  },
+  {
+    "partOfSpeech": "preposition + article contraction",
+    "createdAt": "2026-05-16T10:55:51.435Z",
+    "ttl": 1781520951.0,
+    "sk": "TRANSLATION",
+    "text": "Zum",
+    "translation": "to the / for the",
+    "pk": "zum",
+    "exampleUsage": "Ich gehe zum Markt."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:34:53.254Z",
+    "ttl": 1781627693.0,
+    "sk": "TRANSLATION",
+    "text": "Bewegung",
+    "translation": "movement",
+    "pk": "bewegung",
+    "exampleUsage": "Die Bewegung des Balles war sehr schnell."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T16:25:33.910Z",
+    "ttl": 1781627133.0,
+    "sk": "TRANSLATION",
+    "text": "gehe",
+    "translation": "go",
+    "pk": "gehe",
+    "exampleUsage": "Ich gehe ins Kino."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T10:55:41.024Z",
+    "ttl": 1781520941.0,
+    "sk": "TRANSLATION",
+    "text": "esse",
+    "translation": "eat",
+    "pk": "esse",
+    "exampleUsage": "Ich esse jeden Tag um 12 Uhr zu Mittag."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T22:07:15.119Z",
+    "ttl": 1781647635.0,
+    "sk": "TRANSLATION",
+    "text": "braucht",
+    "translation": "needs",
+    "ipa": "bʁaʊ̯xt",
+    "pk": "braucht",
+    "exampleUsage": "Er braucht ein neues Auto."
+  },
+  {
+    "partOfSpeech": "adverb, adjective, or particle (depending on context)",
+    "createdAt": "2026-05-16T05:38:07.118Z",
+    "ttl": 1781501887.0,
+    "sk": "TRANSLATION",
+    "text": "auf.",
+    "translation": "up; open",
+    "pk": "auf.",
+    "exampleUsage": "Mach die Tür auf! (Open the door!)"
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-17T16:44:29.456Z",
+    "ttl": 1781628269.0,
+    "sk": "TRANSLATION",
+    "text": "wirksam.",
+    "translation": "effective",
+    "pk": "wirksam.",
+    "exampleUsage": "Die neue Medizin ist sehr wirksam gegen die Krankheit."
+  },
+  {
+    "partOfSpeech": "adjective/pronoun",
+    "createdAt": "2026-05-17T22:10:34.477Z",
+    "ttl": 1781647834.0,
+    "sk": "TRANSLATION",
+    "text": "viele",
+    "translation": "many",
+    "ipa": "ˈfiːlə",
+    "pk": "viele",
+    "exampleUsage": "Viele Menschen besuchen das Museum jeden Tag."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-17T21:12:00.446Z",
+    "ttl": 1781644320.0,
+    "sk": "TRANSLATION",
+    "text": "neue",
+    "translation": "new",
+    "ipa": "[ˈnɔɪ̯ə]",
+    "pk": "neue",
+    "exampleUsage": "Sie hat ein neue Auto gekauft."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-17T21:18:43.591Z",
+    "ttl": 1781644723.0,
+    "sk": "TRANSLATION",
+    "text": "Natürliche",
+    "translation": "natural",
+    "ipa": "naˈtʏʁlɪçə",
+    "pk": "natürliche",
+    "exampleUsage": "Die natürliche Schönheit der Landschaft ist beeindruckend."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:42:30.960Z",
+    "ttl": 1781628150.0,
+    "sk": "TRANSLATION",
+    "text": "Stress",
+    "translation": "stress",
+    "pk": "stress",
+    "exampleUsage": "Der Stress bei der Arbeit macht mich krank."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:00:38.384Z",
+    "ttl": 1781521238.0,
+    "sk": "TRANSLATION",
+    "text": "neun",
+    "translation": "nine",
+    "pk": "neun",
+    "exampleUsage": "Ich habe neun Äpfel gekauft."
+  },
+  {
+    "partOfSpeech": "article/pronoun (dative)",
+    "createdAt": "2026-05-16T11:00:47.978Z",
+    "ttl": 1781521247.0,
+    "sk": "TRANSLATION",
+    "text": "dem",
+    "translation": "to the; to him; to it",
+    "pk": "dem",
+    "exampleUsage": "Ich gebe dem Kind ein Buch."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T18:36:57.854Z",
+    "ttl": 1781548617.0,
+    "sk": "TRANSLATION",
+    "text": "beginne",
+    "translation": "begin",
+    "pk": "beginne",
+    "exampleUsage": "Ich beginne meine Arbeit um neun Uhr."
+  },
+  {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-17T21:17:05.748Z",
+    "ttl": 1781644625.0,
+    "sk": "TRANSLATION",
+    "text": "Über",
+    "translation": "over, above, about, via",
+    "ipa": "ˈʔyːbɐ",
+    "pk": "über",
+    "exampleUsage": "Das Buch liegt über dem Tisch."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T19:02:19.967Z",
+    "ttl": 1781550139.0,
+    "sk": "TRANSLATION",
+    "text": "Tisch.",
+    "translation": "table",
+    "pk": "tisch.",
+    "exampleUsage": "Der Tisch ist aus Holz."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-16T11:02:27.864Z",
+    "ttl": 1781521347.0,
+    "sk": "TRANSLATION",
+    "text": "gerne",
+    "translation": "gladly, willingly, with pleasure",
+    "pk": "gerne",
+    "exampleUsage": "Ich helfe dir gerne bei deinen Hausaufgaben."
+  },
+  {
+    "partOfSpeech": "noun; interjection",
+    "createdAt": "2026-05-16T19:02:16.285Z",
+    "ttl": 1781550136.0,
+    "sk": "TRANSLATION",
+    "text": "Tag,",
+    "translation": "day; hello",
+    "pk": "tag,",
+    "exampleUsage": "Guten Tag! Wie geht es dir heute?"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:33:40.479Z",
+    "ttl": 1781627620.0,
+    "sk": "TRANSLATION",
+    "text": "Zitrone.",
+    "translation": "lemon",
+    "pk": "zitrone.",
+    "exampleUsage": "Ich möchte eine Zitrone für meinen Tee."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-17T16:38:27.426Z",
+    "ttl": 1781627907.0,
+    "sk": "TRANSLATION",
+    "text": "konzentriert",
+    "translation": "concentrated",
+    "pk": "konzentriert",
+    "exampleUsage": "Sie arbeitete konzentriert an ihrem Projekt."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T05:39:28.809Z",
+    "ttl": 1781501968.0,
+    "sk": "TRANSLATION",
+    "text": "Veränderung.",
+    "translation": "change",
+    "pk": "veränderung.",
+    "exampleUsage": "Die Veränderung in der Gesellschaft ist bemerkbar."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-17T22:09:56.264Z",
+    "ttl": 1781647796.0,
+    "sk": "TRANSLATION",
+    "text": "schnelles",
+    "translation": "fast, quick, rapid",
+    "ipa": "ˈʃnɛləs",
+    "pk": "schnelles",
+    "exampleUsage": "Das ist ein schnelles Auto."
+  },
+  {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-16T05:40:22.987Z",
+    "ttl": 1781502022.0,
+    "sk": "TRANSLATION",
+    "text": "an",
+    "translation": "at, on, to",
+    "pk": "an",
+    "exampleUsage": "Ich bin an der Schule."
+  },
+  {
+    "partOfSpeech": "noun (proper noun)",
+    "createdAt": "2026-05-16T10:44:21.073Z",
+    "ttl": 1781520261.0,
+    "sk": "TRANSLATION",
+    "text": "Darwin",
+    "translation": "Darwin",
+    "pk": "darwin",
+    "exampleUsage": "Darwin war ein berühmter Naturforscher des 19. Jahrhunderts."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:56:16.457Z",
+    "ttl": 1781549776.0,
+    "sk": "TRANSLATION",
+    "text": "Schlafzimmer",
+    "translation": "bedroom",
+    "pk": "schlafzimmer",
+    "exampleUsage": "Das Schlafzimmer ist sehr gemütlich und hell."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T10:56:52.576Z",
+    "ttl": 1781780212.0,
+    "sk": "TRANSLATION",
+    "text": "27",
+    "translation": "twenty-seven",
+    "ipa": "zɪebənʊntˈtsvantsɪk",
+    "pk": "27",
+    "exampleUsage": "Ich bin 27 Jahre alt."
+  },
+  {
+    "partOfSpeech": "article",
+    "createdAt": "2026-05-16T05:36:44.503Z",
+    "ttl": 1781501804.0,
+    "sk": "TRANSLATION",
+    "text": "Die",
+    "translation": "the",
+    "pk": "die",
+    "exampleUsage": "Die Katze ist schwarz."
   },
   {
     "partOfSpeech": "adjective",
@@ -41,6 +1009,98 @@
   },
   {
     "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T19:09:57.520Z",
+    "ttl": 1781550597.0,
+    "sk": "TRANSLATION",
+    "text": "wird",
+    "translation": "will (auxiliary verb indicating future tense or passive voice)",
+    "pk": "wird",
+    "exampleUsage": "Das Buch wird morgen gelesen. (The book will be read tomorrow.)"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:56:40.299Z",
+    "ttl": 1781549800.0,
+    "sk": "TRANSLATION",
+    "text": "Wohnzimmer",
+    "translation": "living room",
+    "pk": "wohnzimmer",
+    "exampleUsage": "Wir sitzen im Wohnzimmer und schauen fern."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T10:43:45.915Z",
+    "ttl": 1781520225.0,
+    "sk": "TRANSLATION",
+    "text": "Theorie",
+    "translation": "theory",
+    "pk": "theorie",
+    "exampleUsage": "Die Theorie besagt, dass Wasser bei 100 Grad Celsius kocht."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:02:31.081Z",
+    "ttl": 1781521351.0,
+    "sk": "TRANSLATION",
+    "text": "Salat",
+    "translation": "salad",
+    "pk": "salat",
+    "exampleUsage": "Ich esse gerne einen frischen Salat zum Mittagessen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:36:58.964Z",
+    "ttl": 1781548618.0,
+    "sk": "TRANSLATION",
+    "text": "Arbeitstag",
+    "translation": "working day",
+    "pk": "arbeitstag",
+    "exampleUsage": "Mein Arbeitstag beginnt um 8 Uhr morgens."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-17T21:18:36.165Z",
+    "ttl": 1781644716.0,
+    "sk": "TRANSLATION",
+    "text": "hier.",
+    "translation": "here",
+    "ipa": "hiːɐ̯",
+    "pk": "hier.",
+    "exampleUsage": "Ich wohne hier in Berlin."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T11:00:36.378Z",
+    "ttl": 1781521236.0,
+    "sk": "TRANSLATION",
+    "text": "beginnt",
+    "translation": "begins",
+    "pk": "beginnt",
+    "exampleUsage": "Der Film beginnt um 20 Uhr."
+  },
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-17T16:38:14.455Z",
+    "ttl": 1781627894.0,
+    "sk": "TRANSLATION",
+    "text": "mir,",
+    "translation": "me (to/for me)",
+    "pk": "mir,",
+    "exampleUsage": "Du gibst mir ein Buch."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T21:17:33.459Z",
+    "ttl": 1781644653.0,
+    "sk": "TRANSLATION",
+    "text": "Mensch",
+    "translation": "human; person; man",
+    "ipa": "[mɛnʃ]",
+    "pk": "mensch",
+    "exampleUsage": "Der Mensch ist ein soziales Wesen."
+  },
+  {
+    "partOfSpeech": "verb",
     "createdAt": "2026-05-15T19:41:55.085Z",
     "ttl": 1781466115.0,
     "sk": "TRANSLATION",
@@ -48,6 +1108,443 @@
     "translation": "drink",
     "pk": "trinke",
     "exampleUsage": "Ich trinke jeden Morgen Kaffee."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-16T18:50:40.857Z",
+    "ttl": 1781549440.0,
+    "sk": "TRANSLATION",
+    "text": "spannend.",
+    "translation": "exciting, thrilling, suspenseful",
+    "pk": "spannend.",
+    "exampleUsage": "Der Film war sehr spannend."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T10:43:42.068Z",
+    "ttl": 1781520222.0,
+    "sk": "TRANSLATION",
+    "text": "entwickelt.",
+    "translation": "developed",
+    "pk": "entwickelt.",
+    "exampleUsage": "Er hat eine neue Strategie entwickelt."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T19:00:24.541Z",
+    "ttl": 1781550024.0,
+    "sk": "TRANSLATION",
+    "text": "ziehe",
+    "translation": "pull, draw, move",
+    "pk": "ziehe",
+    "exampleUsage": "Ich ziehe an dem Seil, um die Tür zu öffnen."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T21:22:00.871Z",
+    "ttl": 1781644920.0,
+    "sk": "TRANSLATION",
+    "text": "zeigt",
+    "translation": "shows",
+    "ipa": "[tˈsaɪ̯kt]",
+    "pk": "zeigt",
+    "exampleUsage": "Er zeigt mir sein neues Auto."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T16:36:34.954Z",
+    "ttl": 1781627794.0,
+    "sk": "TRANSLATION",
+    "text": "empfiehlt",
+    "translation": "recommends",
+    "pk": "empfiehlt",
+    "exampleUsage": "Der Arzt empfiehlt mir, mehr Wasser zu trinken."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-16T18:55:31.054Z",
+    "ttl": 1781549731.0,
+    "sk": "TRANSLATION",
+    "text": "hell.",
+    "translation": "bright",
+    "pk": "hell.",
+    "exampleUsage": "Das Zimmer ist sehr hell und freundlich."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T11:02:57.864Z",
+    "ttl": 1781521377.0,
+    "sk": "TRANSLATION",
+    "text": "fahre",
+    "translation": "drive",
+    "pk": "fahre",
+    "exampleUsage": "Ich fahre jeden Tag zur Arbeit."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T05:40:21.107Z",
+    "ttl": 1781502021.0,
+    "sk": "TRANSLATION",
+    "text": "passen",
+    "translation": "to fit; to suit; to match",
+    "pk": "passen",
+    "exampleUsage": "Der Schlüssel passt nicht in das Schloss."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T21:16:50.975Z",
+    "ttl": 1781644610.0,
+    "sk": "TRANSLATION",
+    "text": "Jahre",
+    "translation": "years",
+    "ipa": "ˈjaːʁə",
+    "pk": "jahre",
+    "exampleUsage": "Ich lebe schon fünf Jahre in dieser Stadt."
+  },
+  {
+    "partOfSpeech": "article",
+    "createdAt": "2026-05-16T18:50:46.040Z",
+    "ttl": 1781549446.0,
+    "sk": "TRANSLATION",
+    "text": "Das",
+    "translation": "the (neuter singular nominative/accusative)",
+    "pk": "das",
+    "exampleUsage": "Das Buch ist interessant."
+  },
+  {
+    "partOfSpeech": "preposition + article",
+    "createdAt": "2026-05-16T18:56:42.302Z",
+    "ttl": 1781549802.0,
+    "sk": "TRANSLATION",
+    "text": "Im",
+    "translation": "in the (contraction of 'in' + 'dem')",
+    "pk": "im",
+    "exampleUsage": "Ich bin im Haus. (I am in the house.)"
+  },
+  {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-16T11:00:40.722Z",
+    "ttl": 1781521240.0,
+    "sk": "TRANSLATION",
+    "text": "in",
+    "translation": "in",
+    "pk": "in",
+    "exampleUsage": "Ich bin in der Schule."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T19:03:21.755Z",
+    "ttl": 1781550201.0,
+    "sk": "TRANSLATION",
+    "text": "empfehlen",
+    "translation": "to recommend",
+    "pk": "empfehlen",
+    "exampleUsage": "Ich empfehle dir dieses Restaurant."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:56:54.749Z",
+    "ttl": 1781549814.0,
+    "sk": "TRANSLATION",
+    "text": "Sofa",
+    "translation": "sofa",
+    "pk": "sofa",
+    "exampleUsage": "Ich sitze gerne auf meinem Sofa und lese ein Buch."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:00:40.854Z",
+    "ttl": 1781521240.0,
+    "sk": "TRANSLATION",
+    "text": "Uhr",
+    "translation": "clock; watch",
+    "pk": "uhr",
+    "exampleUsage": "Die Uhr an der Wand zeigt drei Uhr."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T21:18:08.069Z",
+    "ttl": 1781644688.0,
+    "sk": "TRANSLATION",
+    "text": "kommt",
+    "translation": "comes",
+    "ipa": "kɔmt",
+    "pk": "kommt",
+    "exampleUsage": "Er kommt morgen zu Besuch."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T19:04:47.122Z",
+    "ttl": 1781550287.0,
+    "sk": "TRANSLATION",
+    "text": "Rechnung",
+    "translation": "bill, invoice, calculation",
+    "pk": "rechnung",
+    "exampleUsage": "Die Rechnung für das Restaurant betrug 45 Euro."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:37:42.081Z",
+    "ttl": 1781627862.0,
+    "sk": "TRANSLATION",
+    "text": "Gemüse",
+    "translation": "vegetable",
+    "pk": "gemüse",
+    "exampleUsage": "Ich kaufe frisches Gemüse auf dem Markt."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T11:04:24.171Z",
+    "ttl": 1781521464.0,
+    "sk": "TRANSLATION",
+    "text": "entspanne",
+    "translation": "relax",
+    "pk": "entspanne",
+    "exampleUsage": "Entspanne dich nach einem langen Arbeitstag."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T10:44:22.461Z",
+    "ttl": 1781520262.0,
+    "sk": "TRANSLATION",
+    "text": "hat",
+    "translation": "has",
+    "pk": "hat",
+    "exampleUsage": "Er hat einen Hund."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T22:10:31.577Z",
+    "ttl": 1781647831.0,
+    "sk": "TRANSLATION",
+    "text": "nutzt",
+    "translation": "uses",
+    "ipa": "[nʊtst]",
+    "pk": "nutzt",
+    "exampleUsage": "Er nutzt sein Fahrrad jeden Tag."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-17T16:34:50.719Z",
+    "ttl": 1781627690.0,
+    "sk": "TRANSLATION",
+    "text": "Regelmäßige",
+    "translation": "regular",
+    "pk": "regelmäßige",
+    "exampleUsage": "Sie besucht regelmäßige Yoga-Kurse jeden Montag."
+  },
+  {
+    "partOfSpeech": "interjection, adjective",
+    "createdAt": "2026-05-16T19:06:24.194Z",
+    "ttl": 1781550384.0,
+    "sk": "TRANSLATION",
+    "text": "lecker!",
+    "translation": "delicious! / yummy!",
+    "pk": "lecker!",
+    "exampleUsage": "Das Essen sieht lecker aus! (The food looks delicious!)"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T10:48:39.282Z",
+    "ttl": 1781520519.0,
+    "sk": "TRANSLATION",
+    "text": "Affen",
+    "translation": "monkeys",
+    "pk": "affen",
+    "exampleUsage": "Die Affen im Zoo sind sehr verspielt."
+  },
+  {
+    "partOfSpeech": "possessive pronoun/article",
+    "createdAt": "2026-05-16T18:37:21.345Z",
+    "ttl": 1781548641.0,
+    "sk": "TRANSLATION",
+    "text": "meine",
+    "translation": "my",
+    "pk": "meine",
+    "exampleUsage": "Meine Katze ist sehr süß."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T18:36:57.657Z",
+    "ttl": 1781548617.0,
+    "sk": "TRANSLATION",
+    "text": "meinen",
+    "translation": "to mean; to think; to be of the opinion",
+    "pk": "meinen",
+    "exampleUsage": "Ich meine, dass wir eine gute Entscheidung treffen sollten."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T05:40:19.907Z",
+    "ttl": 1781502019.0,
+    "sk": "TRANSLATION",
+    "text": "Umwelt.",
+    "translation": "environment",
+    "pk": "umwelt.",
+    "exampleUsage": "Wir müssen die Umwelt schützen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T21:18:39.215Z",
+    "ttl": 1781644719.0,
+    "sk": "TRANSLATION",
+    "text": "Auslese",
+    "translation": "selection; late harvest (wine)",
+    "ipa": "[ˈaʊsˌleːzə]",
+    "pk": "auslese",
+    "exampleUsage": "Der Winzer produzierte eine exzellente Auslese aus seinen besten Trauben."
+  },
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-16T19:09:45.156Z",
+    "ttl": 1781550585.0,
+    "sk": "TRANSLATION",
+    "text": "uns",
+    "translation": "us",
+    "pk": "uns",
+    "exampleUsage": "Das gefällt uns sehr gut."
+  },
+  {
+    "partOfSpeech": "preposition, adverb, adjective",
+    "createdAt": "2026-05-17T16:38:31.270Z",
+    "ttl": 1781627911.0,
+    "sk": "TRANSLATION",
+    "text": "zu",
+    "translation": "to; at; too; closed",
+    "pk": "zu",
+    "exampleUsage": "Ich gehe zu dir nach Hause."
+  },
+  {
+    "partOfSpeech": "adjective/adverb",
+    "createdAt": "2026-05-17T16:28:00.780Z",
+    "ttl": 1781627280.0,
+    "sk": "TRANSLATION",
+    "text": "fern",
+    "translation": "far, distant",
+    "pk": "fern",
+    "exampleUsage": "Die ferne Berge sind sehr schön."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T21:11:47.947Z",
+    "ttl": 1781644307.0,
+    "sk": "TRANSLATION",
+    "text": "Evolution",
+    "translation": "evolution",
+    "ipa": "ɛvoˈluːtsioːn",
+    "pk": "evolution",
+    "exampleUsage": "Die Evolution der Arten wurde von Charles Darwin beschrieben."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-16T19:00:20.523Z",
+    "ttl": 1781550020.0,
+    "sk": "TRANSLATION",
+    "text": "Nächste",
+    "translation": "next",
+    "pk": "nächste",
+    "exampleUsage": "Die nächste Haltestelle ist in fünf Minuten."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-17T16:38:06.996Z",
+    "ttl": 1781627886.0,
+    "sk": "TRANSLATION",
+    "text": "Ausreichend",
+    "translation": "sufficient, adequate, enough",
+    "pk": "ausreichend",
+    "exampleUsage": "Die Menge an Wasser ist ausreichend für den Tag."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T18:59:54.499Z",
+    "ttl": 1781549994.0,
+    "sk": "TRANSLATION",
+    "text": "Miete",
+    "translation": "rent",
+    "pk": "miete",
+    "exampleUsage": "Die Miete für meine Wohnung ist sehr hoch."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:37:39.449Z",
+    "ttl": 1781627859.0,
+    "sk": "TRANSLATION",
+    "text": "Obst",
+    "translation": "fruit",
+    "pk": "obst",
+    "exampleUsage": "Ich kaufe frisches Obst auf dem Markt."
+  },
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-16T18:56:53.932Z",
+    "ttl": 1781549813.0,
+    "sk": "TRANSLATION",
+    "text": "mein",
+    "translation": "my",
+    "pk": "mein",
+    "exampleUsage": "Das ist mein Buch."
+  },
+  {
+    "partOfSpeech": "noun/adverb",
+    "createdAt": "2026-05-16T05:38:06.147Z",
+    "ttl": 1781501886.0,
+    "sk": "TRANSLATION",
+    "text": "Morgen",
+    "translation": "tomorrow",
+    "pk": "morgen",
+    "exampleUsage": "Morgen gehe ich ins Kino."
+  },
+  {
+    "partOfSpeech": "verb (past participle)",
+    "createdAt": "2026-05-16T18:53:22.521Z",
+    "ttl": 1781549602.0,
+    "sk": "TRANSLATION",
+    "text": "gefunden.",
+    "translation": "found",
+    "pk": "gefunden.",
+    "exampleUsage": "Ich habe meinen Schlüssel gefunden."
+  },
+  {
+    "partOfSpeech": "preposition/conjunction",
+    "createdAt": "2026-05-17T16:30:01.885Z",
+    "ttl": 1781627401.0,
+    "sk": "TRANSLATION",
+    "text": "bis",
+    "translation": "until",
+    "pk": "bis",
+    "exampleUsage": "Ich warte bis Montag auf deine Antwort."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T05:40:20.156Z",
+    "ttl": 1781502020.0,
+    "sk": "TRANSLATION",
+    "text": "Lebewesen",
+    "translation": "living being; organism; creature",
+    "pk": "lebewesen",
+    "exampleUsage": "Alle Lebewesen auf der Erde benötigen Wasser zum Überleben."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T22:07:15.725Z",
+    "ttl": 1781647635.0,
+    "sk": "TRANSLATION",
+    "text": "Internet.",
+    "translation": "Internet",
+    "ipa": "ˈɪntɐnɛt",
+    "pk": "internet.",
+    "exampleUsage": "Ich surfe gerne im Internet."
+  },
+  {
+    "partOfSpeech": "conjunction",
+    "createdAt": "2026-05-16T11:02:34.279Z",
+    "ttl": 1781521354.0,
+    "sk": "TRANSLATION",
+    "text": "oder",
+    "translation": "or",
+    "pk": "oder",
+    "exampleUsage": "Möchtest du Kaffee oder Tee?"
   },
   {
     "partOfSpeech": "adverb",
@@ -60,6 +1557,16 @@
     "exampleUsage": "Wie geht es dir?"
   },
   {
+    "partOfSpeech": "article, numeral",
+    "createdAt": "2026-05-16T11:02:36.322Z",
+    "ttl": 1781521356.0,
+    "sk": "TRANSLATION",
+    "text": "ein",
+    "translation": "a, an, one",
+    "pk": "ein",
+    "exampleUsage": "Ich habe ein Buch gelesen."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-15T19:41:54.691Z",
     "ttl": 1781466114.0,
@@ -70,6 +1577,36 @@
     "exampleUsage": "Ich trinke eine Tasse Kaffee am Morgen."
   },
   {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T18:50:42.472Z",
+    "ttl": 1781549442.0,
+    "sk": "TRANSLATION",
+    "text": "war",
+    "translation": "was",
+    "pk": "war",
+    "exampleUsage": "Das war ein schöner Tag."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T11:00:57.356Z",
+    "ttl": 1781521257.0,
+    "sk": "TRANSLATION",
+    "text": "Büro.",
+    "translation": "office",
+    "pk": "büro.",
+    "exampleUsage": "Ich arbeite in einem großen Büro in der Stadtmitte."
+  },
+  {
+    "partOfSpeech": "article",
+    "createdAt": "2026-05-16T11:02:50.460Z",
+    "ttl": 1781521370.0,
+    "sk": "TRANSLATION",
+    "text": "der",
+    "translation": "the",
+    "pk": "der",
+    "exampleUsage": "Der Mann ist groß."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-15T19:41:56.798Z",
     "ttl": 1781466116.0,
@@ -78,5 +1615,115 @@
     "translation": "coffee",
     "pk": "kaffee.",
     "exampleUsage": "Ich trinke jeden Morgen eine Tasse Kaffee."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T19:09:55.331Z",
+    "ttl": 1781550595.0,
+    "sk": "TRANSLATION",
+    "text": "Glühbirne",
+    "translation": "light bulb",
+    "pk": "glühbirne",
+    "exampleUsage": "Die Glühbirne im Wohnzimmer ist kaputt."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:25:50.815Z",
+    "ttl": 1781627150.0,
+    "sk": "TRANSLATION",
+    "text": "acht.",
+    "translation": "eight",
+    "pk": "acht.",
+    "exampleUsage": "Ich habe acht Äpfel gekauft."
+  },
+  {
+    "partOfSpeech": "preposition with article",
+    "createdAt": "2026-05-17T16:21:12.684Z",
+    "ttl": 1781626872.0,
+    "sk": "TRANSLATION",
+    "text": "zur",
+    "translation": "to the / at the",
+    "pk": "zur",
+    "exampleUsage": "Ich gehe zur Schule."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-17T16:38:26.054Z",
+    "ttl": 1781627906.0,
+    "sk": "TRANSLATION",
+    "text": "Tag",
+    "translation": "day",
+    "pk": "tag",
+    "exampleUsage": "Heute ist ein schöner Tag."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T16:38:13.323Z",
+    "ttl": 1781627893.0,
+    "sk": "TRANSLATION",
+    "text": "hilft",
+    "translation": "helps",
+    "pk": "hilft",
+    "exampleUsage": "Das Medikament hilft gegen die Kopfschmerzen."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-16T11:02:21.242Z",
+    "ttl": 1781521341.0,
+    "sk": "TRANSLATION",
+    "text": "Mittags",
+    "translation": "at noon; at midday; at lunchtime",
+    "pk": "mittags",
+    "exampleUsage": "Mittags gehe ich normalerweise nach Hause zum Essen."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-17T16:38:32.881Z",
+    "ttl": 1781627912.0,
+    "sk": "TRANSLATION",
+    "text": "bleiben.",
+    "translation": "to stay; to remain",
+    "pk": "bleiben.",
+    "exampleUsage": "Ich bleibe hier."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T19:02:17.477Z",
+    "ttl": 1781550137.0,
+    "sk": "TRANSLATION",
+    "text": "möchte",
+    "translation": "would like",
+    "pk": "möchte",
+    "exampleUsage": "Ich möchte einen Kaffee bitte."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-16T05:38:04.709Z",
+    "ttl": 1781501884.0,
+    "sk": "TRANSLATION",
+    "text": "stehe",
+    "translation": "stand",
+    "pk": "stehe",
+    "exampleUsage": "Ich stehe hier und warte auf dich."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-16T10:55:52.434Z",
+    "ttl": 1781520952.0,
+    "sk": "TRANSLATION",
+    "text": "Frühstück",
+    "translation": "breakfast",
+    "pk": "frühstück",
+    "exampleUsage": "Ich esse jeden Morgen ein gesundes Frühstück."
+  },
+  {
+    "partOfSpeech": "adjective, pronoun",
+    "createdAt": "2026-05-16T05:38:05.447Z",
+    "ttl": 1781501885.0,
+    "sk": "TRANSLATION",
+    "text": "jeden",
+    "translation": "every, each, any",
+    "pk": "jeden",
+    "exampleUsage": "Ich gehe jeden Tag ins Fitnessstudio."
   }
 ]
