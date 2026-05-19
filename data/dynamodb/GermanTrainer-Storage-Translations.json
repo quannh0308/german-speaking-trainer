@@ -22,6 +22,17 @@
   },
   {
     "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:51:23.348Z",
+    "ttl": 1781815883.0,
+    "sk": "TRANSLATION",
+    "text": "Regierung",
+    "translation": "government",
+    "ipa": "[ʁeˈɡiːʁʊŋ]",
+    "pk": "regierung",
+    "exampleUsage": "Die neue Regierung hat viele Reformen geplant."
+  },
+  {
+    "partOfSpeech": "noun",
     "createdAt": "2026-05-16T18:40:52.624Z",
     "ttl": 1781548852.0,
     "sk": "TRANSLATION",
@@ -52,6 +63,28 @@
   },
   {
     "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:43:53.709Z",
+    "ttl": 1781815433.0,
+    "sk": "TRANSLATION",
+    "text": "Markt.",
+    "translation": "market",
+    "ipa": "maʁkt",
+    "pk": "markt.",
+    "exampleUsage": "Ich gehe jeden Samstag zum Markt."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-19T20:50:30.289Z",
+    "ttl": 1781815830.0,
+    "sk": "TRANSLATION",
+    "text": "wichtig.",
+    "translation": "important",
+    "ipa": "ˈvɪçtɪk",
+    "pk": "wichtig.",
+    "exampleUsage": "Das ist eine wichtige Entscheidung."
+  },
+  {
+    "partOfSpeech": "noun",
     "createdAt": "2026-05-17T21:22:01.767Z",
     "ttl": 1781644921.0,
     "sk": "TRANSLATION",
@@ -60,6 +93,17 @@
     "ipa": "ˈhɛndi",
     "pk": "handy",
     "exampleUsage": "Mein Handy ist kaputt."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T21:39:19.908Z",
+    "ttl": 1781818759.0,
+    "sk": "TRANSLATION",
+    "text": "tanzen",
+    "translation": "to dance",
+    "ipa": "[ˈtantsən]",
+    "pk": "tanzen",
+    "exampleUsage": "Ich möchte heute Abend tanzen gehen."
   },
   {
     "partOfSpeech": "pronoun",
@@ -142,6 +186,17 @@
     "translation": "place, position, put, set",
     "pk": "stelle",
     "exampleUsage": "Ich stelle die Vase auf den Tisch. (I put the vase on the table.)"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:41:47.384Z",
+    "ttl": 1781818907.0,
+    "sk": "TRANSLATION",
+    "text": "Leute",
+    "translation": "people",
+    "ipa": "[ˈlɔɪ̯tə]",
+    "pk": "leute",
+    "exampleUsage": "Die Leute sind heute sehr freundlich."
   },
   {
     "partOfSpeech": "noun",
@@ -304,6 +359,28 @@
     "exampleUsage": "Das Tennisspiel war sehr spannend."
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:29:35.105Z",
+    "ttl": 1781814575.0,
+    "sk": "TRANSLATION",
+    "text": "Museum",
+    "translation": "museum",
+    "ipa": "muˈzeːʊm",
+    "pk": "museum",
+    "exampleUsage": "Wir besuchen das Museum am Wochenende."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-19T21:40:26.385Z",
+    "ttl": 1781818826.0,
+    "sk": "TRANSLATION",
+    "text": "überall",
+    "translation": "everywhere",
+    "ipa": "ˈʔyːbɐˌʔal",
+    "pk": "überall",
+    "exampleUsage": "Ich sehe Blumen überall im Garten."
+  },
+  {
     "partOfSpeech": "preposition",
     "createdAt": "2026-05-16T11:02:47.565Z",
     "ttl": 1781521367.0,
@@ -346,6 +423,17 @@
     "exampleUsage": "Das ist ein wichtiges Dokument."
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:37:07.850Z",
+    "ttl": 1781818627.0,
+    "sk": "TRANSLATION",
+    "text": "Dezember",
+    "translation": "December",
+    "ipa": "dɛˈtsɛmbɐ",
+    "pk": "dezember",
+    "exampleUsage": "Im Dezember feiern wir Weihnachten."
+  },
+  {
     "partOfSpeech": "preposition",
     "createdAt": "2026-05-16T19:10:12.307Z",
     "ttl": 1781550612.0,
@@ -364,6 +452,28 @@
     "translation": "week",
     "pk": "woche",
     "exampleUsage": "Die nächste Woche beginnt am Montag."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:24:34.710Z",
+    "ttl": 1781814274.0,
+    "sk": "TRANSLATION",
+    "text": "Innenstadt.",
+    "translation": "city center",
+    "ipa": "ˈɪnənʃtat",
+    "pk": "innenstadt.",
+    "exampleUsage": "Die Geschäfte in der Innenstadt sind sehr teuer."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:42:00.413Z",
+    "ttl": 1781818920.0,
+    "sk": "TRANSLATION",
+    "text": "Traditionen.",
+    "translation": "traditions",
+    "ipa": "tʁadiˈtsi̯oːnən",
+    "pk": "traditionen.",
+    "exampleUsage": "Unsere Familie pflegt viele alte Traditionen."
   },
   {
     "partOfSpeech": "verb",
@@ -424,6 +534,17 @@
     "translation": "important",
     "pk": "wichtig",
     "exampleUsage": "Diese Aufgabe ist sehr wichtig für unser Projekt."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T21:37:07.825Z",
+    "ttl": 1781818627.0,
+    "sk": "TRANSLATION",
+    "text": "gibt",
+    "translation": "gives",
+    "ipa": "[ɡɪpt]",
+    "pk": "gibt",
+    "exampleUsage": "Er gibt mir ein Buch."
   },
   {
     "partOfSpeech": "noun",
@@ -487,6 +608,17 @@
     "exampleUsage": "Eine Katze sitzt auf dem Stuhl."
   },
   {
+    "partOfSpeech": "interjection",
+    "createdAt": "2026-05-19T20:26:38.576Z",
+    "ttl": 1781814398.0,
+    "sk": "TRANSLATION",
+    "text": "bitte?",
+    "translation": "please? / pardon? / excuse me?",
+    "ipa": "ˈbɪtə",
+    "pk": "bitte?",
+    "exampleUsage": "Bitte? Ich habe dich nicht verstanden."
+  },
+  {
     "partOfSpeech": "adjective/adverb",
     "createdAt": "2026-05-17T22:10:43.434Z",
     "ttl": 1781647843.0,
@@ -508,6 +640,28 @@
     "exampleUsage": "Ich plane einen Urlaub für nächsten Monat."
   },
   {
+    "partOfSpeech": "adjective/past participle",
+    "createdAt": "2026-05-19T20:51:50.960Z",
+    "ttl": 1781815910.0,
+    "sk": "TRANSLATION",
+    "text": "kontrolliert",
+    "translation": "controlled",
+    "ipa": "kɔnˈtʁoːlɪɐ̯t",
+    "pk": "kontrolliert",
+    "exampleUsage": "Die Polizei kontrolliert den Verkehr auf der Autobahn."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-19T21:41:59.052Z",
+    "ttl": 1781818919.0,
+    "sk": "TRANSLATION",
+    "text": "deutsche",
+    "translation": "German",
+    "ipa": "[ˈdɔɪ̯tʃə]",
+    "pk": "deutsche",
+    "exampleUsage": "Sie spricht deutsche Sprache fließend."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-16T05:36:42.315Z",
     "ttl": 1781501802.0,
@@ -519,6 +673,17 @@
   },
   {
     "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:55:57.968Z",
+    "ttl": 1781816157.0,
+    "sk": "TRANSLATION",
+    "text": "Fahrrad",
+    "translation": "bicycle",
+    "ipa": "[ˈfaːɐ̯ʁat]",
+    "pk": "fahrrad",
+    "exampleUsage": "Ich fahre jeden Tag mit meinem Fahrrad zur Arbeit."
+  },
+  {
+    "partOfSpeech": "noun",
     "createdAt": "2026-05-16T05:38:06.168Z",
     "ttl": 1781501886.0,
     "sk": "TRANSLATION",
@@ -526,6 +691,17 @@
     "translation": "seven",
     "pk": "sieben",
     "exampleUsage": "Ich habe sieben Äpfel gekauft."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:26:22.314Z",
+    "ttl": 1781814382.0,
+    "sk": "TRANSLATION",
+    "text": "Hotel",
+    "translation": "hotel",
+    "ipa": "hoˈtɛl",
+    "pk": "hotel",
+    "exampleUsage": "Wir haben ein schönes Hotel in der Nähe des Strandes gebucht."
   },
   {
     "partOfSpeech": "adverb",
@@ -620,6 +796,28 @@
     "exampleUsage": "Zwei? Nein, ich möchte drei."
   },
   {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:26:31.430Z",
+    "ttl": 1781814391.0,
+    "sk": "TRANSLATION",
+    "text": "finde",
+    "translation": "find",
+    "ipa": "ˈfɪndə",
+    "pk": "finde",
+    "exampleUsage": "Ich finde meine Schlüssel nicht."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:29:37.836Z",
+    "ttl": 1781814577.0,
+    "sk": "TRANSLATION",
+    "text": "Nachmittag.",
+    "translation": "afternoon",
+    "ipa": "ˈnaːxmɪtaːk",
+    "pk": "nachmittag.",
+    "exampleUsage": "Ich treffe dich am Nachmittag."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-16T11:01:39.314Z",
     "ttl": 1781521299.0,
@@ -650,6 +848,28 @@
     "exampleUsage": "Zuerst müssen wir die Hausaufgaben machen."
   },
   {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-19T20:26:33.104Z",
+    "ttl": 1781814393.0,
+    "sk": "TRANSLATION",
+    "text": "Wo",
+    "translation": "where",
+    "ipa": "voː",
+    "pk": "wo",
+    "exampleUsage": "Wo ist das Bahnhof?"
+  },
+  {
+    "partOfSpeech": "pronoun, article",
+    "createdAt": "2026-05-19T20:52:46.794Z",
+    "ttl": 1781815966.0,
+    "sk": "TRANSLATION",
+    "text": "alle",
+    "translation": "all, everyone, everybody",
+    "ipa": "ˈalə",
+    "pk": "alle",
+    "exampleUsage": "Alle Studenten müssen zur Vorlesung kommen."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-17T22:09:27.023Z",
     "ttl": 1781647767.0,
@@ -661,6 +881,17 @@
     "exampleUsage": "Ich arbeite jeden Tag am Computer."
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:37:17.436Z",
+    "ttl": 1781818637.0,
+    "sk": "TRANSLATION",
+    "text": "Weihnachtsmärkte.",
+    "translation": "Christmas markets",
+    "ipa": "[ˈvaɪ̯naxtsˌmɛʁktə]",
+    "pk": "weihnachtsmärkte.",
+    "exampleUsage": "Die Weihnachtsmärkte in der Stadt sind sehr beliebt."
+  },
+  {
     "partOfSpeech": "verb",
     "createdAt": "2026-05-17T16:27:52.988Z",
     "ttl": 1781627272.0,
@@ -669,6 +900,17 @@
     "translation": "see",
     "pk": "sehe",
     "exampleUsage": "Ich sehe einen Vogel im Baum."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:53:41.471Z",
+    "ttl": 1781816021.0,
+    "sk": "TRANSLATION",
+    "text": "erfüllen.",
+    "translation": "to fulfill",
+    "ipa": "ɛɐ̯ˈfʏlən",
+    "pk": "erfüllen.",
+    "exampleUsage": "Ich erfülle meine Träume."
   },
   {
     "partOfSpeech": "adverb",
@@ -689,6 +931,17 @@
     "translation": "very",
     "pk": "sehr",
     "exampleUsage": "Das Essen war sehr lecker."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:44:33.599Z",
+    "ttl": 1781815473.0,
+    "sk": "TRANSLATION",
+    "text": "schmeckt",
+    "translation": "tastes",
+    "ipa": "ʃmɛkt",
+    "pk": "schmeckt",
+    "exampleUsage": "Das Essen schmeckt sehr gut."
   },
   {
     "partOfSpeech": "pronoun",
@@ -814,6 +1067,17 @@
     "exampleUsage": "Sie hat ein neue Auto gekauft."
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:40:36.998Z",
+    "ttl": 1781818836.0,
+    "sk": "TRANSLATION",
+    "text": "Straßen.",
+    "translation": "streets",
+    "ipa": "ˈʃtʁaːsən",
+    "pk": "straßen.",
+    "exampleUsage": "Die Straßen in der Stadt sind sehr belebt."
+  },
+  {
     "partOfSpeech": "adjective",
     "createdAt": "2026-05-17T21:18:43.591Z",
     "ttl": 1781644723.0,
@@ -855,6 +1119,17 @@
     "exampleUsage": "Ich gebe dem Kind ein Buch."
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:43:25.482Z",
+    "ttl": 1781815405.0,
+    "sk": "TRANSLATION",
+    "text": "Bäckerin",
+    "translation": "female baker",
+    "ipa": "ˈbɛkərɪn",
+    "pk": "bäckerin",
+    "exampleUsage": "Die Bäckerin backt jeden Morgen frisches Brot."
+  },
+  {
     "partOfSpeech": "verb",
     "createdAt": "2026-05-16T18:36:57.854Z",
     "ttl": 1781548617.0,
@@ -876,6 +1151,39 @@
     "exampleUsage": "Das Buch liegt über dem Tisch."
   },
   {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T21:41:52.299Z",
+    "ttl": 1781818912.0,
+    "sk": "TRANSLATION",
+    "text": "feiern",
+    "translation": "to celebrate",
+    "ipa": "[ˈfaɪ̯ɐn]",
+    "pk": "feiern",
+    "exampleUsage": "Wir feiern heute meinen Geburtstag."
+  },
+  {
+    "partOfSpeech": "adverb",
+    "createdAt": "2026-05-19T20:29:35.857Z",
+    "ttl": 1781814575.0,
+    "sk": "TRANSLATION",
+    "text": "heute",
+    "translation": "today",
+    "ipa": "[ˈhɔʏ̯tə]",
+    "pk": "heute",
+    "exampleUsage": "Heute ist ein schöner Tag."
+  },
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-19T20:53:31.679Z",
+    "ttl": 1781816011.0,
+    "sk": "TRANSLATION",
+    "text": "uns,",
+    "translation": "us",
+    "ipa": "ʊns",
+    "pk": "uns,",
+    "exampleUsage": "Das gefällt uns sehr gut."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-16T19:02:19.967Z",
     "ttl": 1781550139.0,
@@ -884,6 +1192,28 @@
     "translation": "table",
     "pk": "tisch.",
     "exampleUsage": "Der Tisch ist aus Holz."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:51:45.781Z",
+    "ttl": 1781815905.0,
+    "sk": "TRANSLATION",
+    "text": "Wirtschaft.",
+    "translation": "economy",
+    "ipa": "ˈvɪʁtʃaft",
+    "pk": "wirtschaft.",
+    "exampleUsage": "Die deutsche Wirtschaft wächst dieses Jahr."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:41:25.040Z",
+    "ttl": 1781815285.0,
+    "sk": "TRANSLATION",
+    "text": "Schule.",
+    "translation": "school",
+    "ipa": "[ˈʃuːlə]",
+    "pk": "schule.",
+    "exampleUsage": "Ich gehe jeden Tag zur Schule."
   },
   {
     "partOfSpeech": "adverb",
@@ -914,6 +1244,17 @@
     "translation": "lemon",
     "pk": "zitrone.",
     "exampleUsage": "Ich möchte eine Zitrone für meinen Tee."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:52:25.420Z",
+    "ttl": 1781815945.0,
+    "sk": "TRANSLATION",
+    "text": "Arbeitsplätze",
+    "translation": "workplaces",
+    "ipa": "ˈʔaʁbaɪ̯tsˌplɛtsə",
+    "pk": "arbeitsplätze",
+    "exampleUsage": "Die Fabrik schafft neue Arbeitsplätze für die Region."
   },
   {
     "partOfSpeech": "adjective",
@@ -978,6 +1319,28 @@
   },
   {
     "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:43:48.705Z",
+    "ttl": 1781815428.0,
+    "sk": "TRANSLATION",
+    "text": "Äpfel",
+    "translation": "apples",
+    "ipa": "[ˈɛpfəl]",
+    "pk": "äpfel",
+    "exampleUsage": "Ich kaufe drei Äpfel auf dem Markt."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:36:42.745Z",
+    "ttl": 1781815002.0,
+    "sk": "TRANSLATION",
+    "text": "sind",
+    "translation": "are",
+    "ipa": "[zɪnt]",
+    "pk": "sind",
+    "exampleUsage": "Sie sind sehr nett."
+  },
+  {
+    "partOfSpeech": "noun",
     "createdAt": "2026-05-19T10:56:52.576Z",
     "ttl": 1781780212.0,
     "sk": "TRANSLATION",
@@ -1038,6 +1401,17 @@
     "exampleUsage": "Die Theorie besagt, dass Wasser bei 100 Grad Celsius kocht."
   },
   {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:23:34.541Z",
+    "ttl": 1781814214.0,
+    "sk": "TRANSLATION",
+    "text": "kaufe",
+    "translation": "buy",
+    "ipa": "ˈkaʊ̯fə",
+    "pk": "kaufe",
+    "exampleUsage": "Ich kaufe ein neues Buch im Geschäft."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-16T11:02:31.081Z",
     "ttl": 1781521351.0,
@@ -1046,6 +1420,17 @@
     "translation": "salad",
     "pk": "salat",
     "exampleUsage": "Ich esse gerne einen frischen Salat zum Mittagessen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:39:23.517Z",
+    "ttl": 1781818763.0,
+    "sk": "TRANSLATION",
+    "text": "Karneval",
+    "translation": "carnival",
+    "ipa": "ˈkaɐ̯nəval",
+    "pk": "karneval",
+    "exampleUsage": "Der Karneval in Köln ist berühmt auf der ganzen Welt."
   },
   {
     "partOfSpeech": "noun",
@@ -1069,6 +1454,72 @@
     "exampleUsage": "Ich wohne hier in Berlin."
   },
   {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-19T21:37:13.628Z",
+    "ttl": 1781818633.0,
+    "sk": "TRANSLATION",
+    "text": "es",
+    "translation": "it",
+    "ipa": "[ɛs]",
+    "pk": "es",
+    "exampleUsage": "Es ist schön heute. (It is beautiful today.)"
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:23:31.050Z",
+    "ttl": 1781814211.0,
+    "sk": "TRANSLATION",
+    "text": "Schalter.",
+    "translation": "switch",
+    "ipa": "ˈʃaltɐ",
+    "pk": "schalter.",
+    "exampleUsage": "Bitte drücke den Schalter, um das Licht einzuschalten."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:50:49.773Z",
+    "ttl": 1781815849.0,
+    "sk": "TRANSLATION",
+    "text": "arbeiten",
+    "translation": "to work",
+    "ipa": "/ˈaʁbaɪ̯tən/",
+    "pk": "arbeiten",
+    "exampleUsage": "Ich arbeite jeden Tag im Büro."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-19T20:43:32.701Z",
+    "ttl": 1781815412.0,
+    "sk": "TRANSLATION",
+    "text": "frisches",
+    "translation": "fresh",
+    "ipa": "ˈfrɪʃəs",
+    "pk": "frisches",
+    "exampleUsage": "Ich kaufe frisches Gemüse auf dem Markt."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:50:47.361Z",
+    "ttl": 1781815847.0,
+    "sk": "TRANSLATION",
+    "text": "Menschen",
+    "translation": "people",
+    "ipa": "ˈmɛnʃən",
+    "pk": "menschen",
+    "exampleUsage": "Viele Menschen besuchen das Museum."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:26:37.658Z",
+    "ttl": 1781814397.0,
+    "sk": "TRANSLATION",
+    "text": "Bahnhof",
+    "translation": "train station",
+    "ipa": "ˈbaːnhoːf",
+    "pk": "bahnhof",
+    "exampleUsage": "Ich treffe dich am Bahnhof um 14 Uhr."
+  },
+  {
     "partOfSpeech": "verb",
     "createdAt": "2026-05-16T11:00:36.378Z",
     "ttl": 1781521236.0,
@@ -1087,6 +1538,17 @@
     "translation": "me (to/for me)",
     "pk": "mir,",
     "exampleUsage": "Du gibst mir ein Buch."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:50:49.589Z",
+    "ttl": 1781815849.0,
+    "sk": "TRANSLATION",
+    "text": "verdienen",
+    "translation": "to earn; to deserve",
+    "ipa": "fɛɐ̯ˈdiːnən",
+    "pk": "verdienen",
+    "exampleUsage": "Er verdient gutes Geld in seinem neuen Job."
   },
   {
     "partOfSpeech": "noun",
@@ -1131,6 +1593,17 @@
   },
   {
     "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:43:28.511Z",
+    "ttl": 1781815408.0,
+    "sk": "TRANSLATION",
+    "text": "verkauft",
+    "translation": "sold",
+    "ipa": "fɛɐ̯ˈkaʊ̯ft",
+    "pk": "verkauft",
+    "exampleUsage": "Er hat sein Auto verkauft."
+  },
+  {
+    "partOfSpeech": "verb",
     "createdAt": "2026-05-16T19:00:24.541Z",
     "ttl": 1781550024.0,
     "sk": "TRANSLATION",
@@ -1138,6 +1611,17 @@
     "translation": "pull, draw, move",
     "pk": "ziehe",
     "exampleUsage": "Ich ziehe an dem Seil, um die Tür zu öffnen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:43:22.508Z",
+    "ttl": 1781815402.0,
+    "sk": "TRANSLATION",
+    "text": "Kartoffeln.",
+    "translation": "potatoes",
+    "ipa": "karˈtɔfl̩n",
+    "pk": "kartoffeln.",
+    "exampleUsage": "Ich koche heute Kartoffeln zum Abendessen."
   },
   {
     "partOfSpeech": "verb",
@@ -1159,6 +1643,17 @@
     "translation": "recommends",
     "pk": "empfiehlt",
     "exampleUsage": "Der Arzt empfiehlt mir, mehr Wasser zu trinken."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T21:40:24.259Z",
+    "ttl": 1781818824.0,
+    "sk": "TRANSLATION",
+    "text": "spielt",
+    "translation": "plays",
+    "ipa": "[ʃpiːlt]",
+    "pk": "spielt",
+    "exampleUsage": "Das Kind spielt im Park."
   },
   {
     "partOfSpeech": "adjective",
@@ -1189,6 +1684,28 @@
     "translation": "to fit; to suit; to match",
     "pk": "passen",
     "exampleUsage": "Der Schlüssel passt nicht in das Schloss."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:23:36.628Z",
+    "ttl": 1781814216.0,
+    "sk": "TRANSLATION",
+    "text": "Fahrkarte",
+    "translation": "ticket",
+    "ipa": "ˈfaːɐ̯kartə",
+    "pk": "fahrkarte",
+    "exampleUsage": "Ich muss eine Fahrkarte für den Zug kaufen."
+  },
+  {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-19T20:43:53.218Z",
+    "ttl": 1781815433.0,
+    "sk": "TRANSLATION",
+    "text": "auf",
+    "translation": "on, onto, up, at",
+    "ipa": "aʊf",
+    "pk": "auf",
+    "exampleUsage": "Das Buch liegt auf dem Tisch."
   },
   {
     "partOfSpeech": "noun",
@@ -1252,6 +1769,17 @@
     "exampleUsage": "Ich sitze gerne auf meinem Sofa und lese ein Buch."
   },
   {
+    "partOfSpeech": "preposition",
+    "createdAt": "2026-05-19T20:53:00.866Z",
+    "ttl": 1781815980.0,
+    "sk": "TRANSLATION",
+    "text": "für",
+    "translation": "for",
+    "ipa": "fʏʁ",
+    "pk": "für",
+    "exampleUsage": "Das Buch ist für dich."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-16T11:00:40.854Z",
     "ttl": 1781521240.0,
@@ -1303,6 +1831,17 @@
     "exampleUsage": "Entspanne dich nach einem langen Arbeitstag."
   },
   {
+    "partOfSpeech": "preposition + article contraction",
+    "createdAt": "2026-05-19T21:39:26.599Z",
+    "ttl": 1781818766.0,
+    "sk": "TRANSLATION",
+    "text": "beim",
+    "translation": "at the, by the, during the",
+    "ipa": "[baɪ̯m]",
+    "pk": "beim",
+    "exampleUsage": "Ich habe ihn beim Einkaufen gesehen."
+  },
+  {
     "partOfSpeech": "verb",
     "createdAt": "2026-05-16T10:44:22.461Z",
     "ttl": 1781520262.0,
@@ -1311,6 +1850,17 @@
     "translation": "has",
     "pk": "hat",
     "exampleUsage": "Er hat einen Hund."
+  },
+  {
+    "partOfSpeech": "verb (past participle)",
+    "createdAt": "2026-05-19T20:56:12.804Z",
+    "ttl": 1781816172.0,
+    "sk": "TRANSLATION",
+    "text": "trainiert",
+    "translation": "trained",
+    "ipa": "tʁaɪ̯ˈniːɐ̯t",
+    "pk": "trainiert",
+    "exampleUsage": "Der Athlet trainiert jeden Tag im Fitnessstudio."
   },
   {
     "partOfSpeech": "verb",
@@ -1456,6 +2006,17 @@
     "exampleUsage": "Die Menge an Wasser ist ausreichend für den Tag."
   },
   {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:29:32.035Z",
+    "ttl": 1781814572.0,
+    "sk": "TRANSLATION",
+    "text": "besuchen",
+    "translation": "to visit",
+    "ipa": "bəˈzuːxən",
+    "pk": "besuchen",
+    "exampleUsage": "Ich besuche meine Großmutter jeden Sonntag."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-16T18:59:54.499Z",
     "ttl": 1781549994.0,
@@ -1496,6 +2057,39 @@
     "exampleUsage": "Morgen gehe ich ins Kino."
   },
   {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-19T20:53:32.428Z",
+    "ttl": 1781816012.0,
+    "sk": "TRANSLATION",
+    "text": "unsere",
+    "translation": "our",
+    "ipa": "ˈʊnzəʁə",
+    "pk": "unsere",
+    "exampleUsage": "Unsere Katze ist sehr süß."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:40:23.366Z",
+    "ttl": 1781818823.0,
+    "sk": "TRANSLATION",
+    "text": "Musik",
+    "translation": "music",
+    "ipa": "[muˈziːk]",
+    "pk": "musik",
+    "exampleUsage": "Ich höre gerne Musik am Abend."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:43:49.887Z",
+    "ttl": 1781815429.0,
+    "sk": "TRANSLATION",
+    "text": "kaufen",
+    "translation": "to buy",
+    "ipa": "/ˈkaʊfən/",
+    "pk": "kaufen",
+    "exampleUsage": "Ich möchte ein neues Buch kaufen."
+  },
+  {
     "partOfSpeech": "verb (past participle)",
     "createdAt": "2026-05-16T18:53:22.521Z",
     "ttl": 1781549602.0,
@@ -1527,6 +2121,39 @@
   },
   {
     "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:53:37.985Z",
+    "ttl": 1781816017.0,
+    "sk": "TRANSLATION",
+    "text": "Bedürfnisse",
+    "translation": "needs",
+    "ipa": "bəˈdʏʁfnɪsə",
+    "pk": "bedürfnisse",
+    "exampleUsage": "Die Bedürfnisse der Kinder sind wichtig für ihre Entwicklung."
+  },
+  {
+    "partOfSpeech": "pronoun",
+    "createdAt": "2026-05-19T20:29:31.090Z",
+    "ttl": 1781814571.0,
+    "sk": "TRANSLATION",
+    "text": "Wir",
+    "translation": "we",
+    "ipa": "vɪʁ",
+    "pk": "wir",
+    "exampleUsage": "Wir gehen ins Kino."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:56:09.440Z",
+    "ttl": 1781816169.0,
+    "sk": "TRANSLATION",
+    "text": "Mannschaft",
+    "translation": "team",
+    "ipa": "ˈmanʃaft",
+    "pk": "mannschaft",
+    "exampleUsage": "Die Mannschaft hat das Spiel gewonnen."
+  },
+  {
+    "partOfSpeech": "noun",
     "createdAt": "2026-05-17T22:07:15.725Z",
     "ttl": 1781647635.0,
     "sk": "TRANSLATION",
@@ -1535,6 +2162,17 @@
     "ipa": "ˈɪntɐnɛt",
     "pk": "internet.",
     "exampleUsage": "Ich surfe gerne im Internet."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-19T20:55:06.723Z",
+    "ttl": 1781816106.0,
+    "sk": "TRANSLATION",
+    "text": "beliebt.",
+    "translation": "popular, well-liked, beloved",
+    "ipa": "bəˈliːpt",
+    "pk": "beliebt.",
+    "exampleUsage": "Dieser Film ist sehr beliebt bei den Zuschauern."
   },
   {
     "partOfSpeech": "conjunction",
@@ -1597,6 +2235,17 @@
     "exampleUsage": "Ich arbeite in einem großen Büro in der Stadtmitte."
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:40:01.826Z",
+    "ttl": 1781818801.0,
+    "sk": "TRANSLATION",
+    "text": "Köln.",
+    "translation": "Cologne",
+    "ipa": "/kœln/",
+    "pk": "köln.",
+    "exampleUsage": "Ich bin in Köln geboren."
+  },
+  {
     "partOfSpeech": "article",
     "createdAt": "2026-05-16T11:02:50.460Z",
     "ttl": 1781521370.0,
@@ -1647,6 +2296,17 @@
     "exampleUsage": "Ich gehe zur Schule."
   },
   {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T20:24:31.697Z",
+    "ttl": 1781814271.0,
+    "sk": "TRANSLATION",
+    "text": "liegt",
+    "translation": "lies, is lying, is located",
+    "ipa": "[ˈliːkt]",
+    "pk": "liegt",
+    "exampleUsage": "Das Buch liegt auf dem Tisch."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-17T16:38:26.054Z",
     "ttl": 1781627906.0,
@@ -1687,6 +2347,17 @@
     "exampleUsage": "Ich bleibe hier."
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:50:27.633Z",
+    "ttl": 1781815827.0,
+    "sk": "TRANSLATION",
+    "text": "Wirtschaft",
+    "translation": "economy",
+    "ipa": "ˈvɪʁtʃaft",
+    "pk": "wirtschaft",
+    "exampleUsage": "Die Wirtschaft des Landes wächst jedes Jahr."
+  },
+  {
     "partOfSpeech": "verb",
     "createdAt": "2026-05-16T19:02:17.477Z",
     "ttl": 1781550137.0,
@@ -1725,5 +2396,16 @@
     "translation": "every, each, any",
     "pk": "jeden",
     "exampleUsage": "Ich gehe jeden Tag ins Fitnessstudio."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T20:53:29.179Z",
+    "ttl": 1781816009.0,
+    "sk": "TRANSLATION",
+    "text": "Geld",
+    "translation": "money",
+    "ipa": "[ɡɛlt]",
+    "pk": "geld",
+    "exampleUsage": "Ich habe nicht genug Geld für ein neues Auto."
   }
 ]

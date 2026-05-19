@@ -9,7 +9,7 @@ German Speaking Trainer is a serverless web application for learning German thro
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                     Frontend (React SPA)                      │
-│  Content Browser │ Speaking Player │ Scoring │ Exercises      │
+│  Content Browser │ Lesson Player │ Grammar Review │ Drills    │
 └──────────────────────────┬──────────────────────────────────┘
                            │ HTTPS
 ┌──────────────────────────┴──────────────────────────────────┐
@@ -18,19 +18,56 @@ German Speaking Trainer is a serverless web application for learning German thro
                            │
 ┌──────────────────────────┴──────────────────────────────────┐
 │                     Lambda Functions                          │
-│  Content │ Sessions │ Scores │ Exercises │ TTS │ Translate    │
+│  Content │ Sessions │ Scores │ Drills │ TTS │ Translate      │
 └──┬────────────┬──────────────┬───────────────┬──────────────┘
    │            │              │               │
 ┌──┴───┐  ┌────┴────┐  ┌─────┴─────┐  ┌─────┴──────┐
 │DynamoDB│ │   S3    │  │  Bedrock  │  │ Transcribe │
-│(4 tbl)│ │(4 bkt)  │  │ (Claude)  │  │  + Polly   │
+│(5 tbl)│ │(4 bkt)  │  │ (Claude)  │  │  + Polly   │
 └────────┘ └─────────┘  └───────────┘  └────────────┘
-                           │
-                    ┌──────┴──────┐
-                    │  SQS Queue  │
-                    │ (dual-write)│
-                    └─────────────┘
 ```
+
+## Lesson Flow
+
+```
+Browse → pick Lesson → Phrase 1 (listen→speak→score) → ... → Phrase N
+  → Grammar Review (AI analysis) → Practice Drills (exercises) → Lesson Complete
+```
+
+## Data Pipeline (Critical Architecture)
+
+The app uses ephemeral AWS accounts (1-week burner cycle). All data MUST persist in git.
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    Data Generation Scripts                    │
+│  generate-content.js │ generate-easy-100.js │                │
+│  generate-audio-easy.js │ generate-grammar-drills.js         │
+└──────────────────────────┬──────────────────────────────────┘
+                           │ writes to
+                           ▼
+┌─────────────────────────────────────────────────────────────┐
+│              AWS (DynamoDB + S3) — ephemeral                  │
+└──────────────────────────┬──────────────────────────────────┘
+                           │
+              ┌────────────┴────────────┐
+              ▼                         ▼
+┌──────────────────────┐  ┌──────────────────────┐
+│  sync-data-local.py  │  │   restore-data.py    │
+│  (AWS → git/local)   │  │  (git/local → AWS)   │
+└──────────────────────┘  └──────────────────────┘
+              │                         ▲
+              ▼                         │
+┌─────────────────────────────────────────────────────────────┐
+│                    data/ directory (in git)                   │
+│  dynamodb/*.json │ s3/media/**/*.mp3 │ s3/recordings/**      │
+└─────────────────────────────────────────────────────────────┘
+```
+
+**Scripts:**
+- `generate-grammar-drills.js` — pre-generates grammar reviews + practice drills for all lessons via Bedrock Claude. Cached in DynamoDB Drills table. Idempotent (skips existing).
+- `sync-data-local.py` — pulls ALL DynamoDB tables + S3 buckets to `data/` for git persistence
+- `restore-data.py` — pushes `data/` back to a fresh AWS account after recycling
 
 ## Technology Stack
 

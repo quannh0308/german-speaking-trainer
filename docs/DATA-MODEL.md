@@ -9,9 +9,20 @@ All tables use a single-table-style design with generic `pk`/`sk` partition and 
 | Table | Purpose |
 |-------|---------|
 | Content | Content metadata + segments |
-| Scores | Per-session scores + summaries |
-| Exercises | Generated exercises + results |
+| Scores | Per-session speaking scores |
+| Exercises | Legacy exercises (deprecated) |
 | Translations | Translation cache |
+| Drills | Grammar reviews, practice drills, drill scores |
+
+## Lesson Flow Terminology
+
+| Term | Meaning |
+|------|---------|
+| Topic | Category grouping (travel, food, sports...) |
+| Lesson | One content item with multiple phrases |
+| Phrase | One segment (sentence to listen + speak) |
+| Grammar Review | AI analysis shown after all phrases |
+| Practice Drills | Exercises after grammar review |
 
 ## Entity Types & Key Patterns
 
@@ -212,3 +223,42 @@ The frontend uses localStorage for client-side persistence:
 ```
 
 Checkpoints are written after each segment completion. On page reload, if a checkpoint exists and is less than 24 hours old, the user is prompted to resume.
+
+## Drills Table
+
+### Grammar Review (cached per lesson)
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `pk` | string | `LESSON#{contentId}` |
+| `sk` | string | `GRAMMAR` |
+| `data` | object | `{sentenceAnalysis, verbConjugation, nounCases, keyRule, commonMistakes}` |
+| `createdAt` | string | ISO timestamp |
+
+### Practice Drills (cached per lesson)
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `pk` | string | `LESSON#{contentId}` |
+| `sk` | string | `DRILLS` |
+| `data` | array | 6 exercises: `[{type, question, options, correctAnswer, hint, explanation}]` |
+| `createdAt` | string | ISO timestamp |
+
+### Drill Score (per user per lesson)
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `pk` | string | `DRILL_SCORE#{userId}#{contentId}` |
+| `sk` | string | ISO timestamp |
+| `totalScore` | number | Sum of per-exercise scores |
+| `maxScore` | number | exercises × 100 |
+| `perExercise` | array | `[{index, score, maxScore}]` |
+
+### Drill Scoring Rules
+
+| Attempts | Score |
+|----------|-------|
+| 1st correct | 100% |
+| 2nd correct | 66% |
+| 3rd correct | 33% |
+| Revealed (3 fails) | 0% |

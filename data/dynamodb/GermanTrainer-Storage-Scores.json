@@ -1,6 +1,16 @@
 [
   {
     "segments": [],
+    "sessionId": "fbbe1a7a-3edb-4a1c-96f1-da2717904064",
+    "contentId": "easy-culture-608a0289",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-19T21:35:03.592Z",
+    "sk": "META",
+    "pk": "SESSION#fbbe1a7a-3edb-4a1c-96f1-da2717904064"
+  },
+  {
+    "segments": [],
     "sessionId": "84c97ee0-10f7-4244-9e22-5ea749d7728a",
     "contentId": "dai-beg-696ba0",
     "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
@@ -394,6 +404,45 @@
     "pk": "SESSION#74eb6402-5701-4e3e-8f50-72b9d432e93c"
   },
   {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 17.38,
+      "transcribedText": "Das Kaffee smicked sehr gut heute.",
+      "maxScore": 30.0,
+      "analyzedAt": "2026-05-19T20:44:42.226Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 8.209999999999999,
+      "transcribedText": "Ich mostre Fisch mit Katopfen.",
+      "maxScore": 28.0,
+      "analyzedAt": "2026-05-19T20:43:17.084Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 13.260000000000002,
+      "transcribedText": "Die Beikeren verkauft frisches Brot.",
+      "maxScore": 32.0,
+      "analyzedAt": "2026-05-19T20:43:42.605Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 9.32,
+      "transcribedText": "Wir kaufen ein Afer auf der Mac.",
+      "maxScore": 26.0,
+      "analyzedAt": "2026-05-19T20:44:19.174Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:41:33.224Z",
+    "segments": [],
+    "sessionId": "55f32bf2-7378-42b7-9f27-9d05660e9c64",
+    "contentId": "easy-food-83998151",
+    "updatedAt": "2026-05-19T20:44:42.226Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#55f32bf2-7378-42b7-9f27-9d05660e9c64"
+  },
+  {
     "segments": [],
     "sessionId": "ba98a1d4-c03b-4429-bdf1-0093f7923333",
     "score_seg0": {
@@ -561,6 +610,45 @@
     "pk": "SESSION#5bb8210e-1ce2-4edc-a399-dab0bb725cb3"
   },
   {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 16.900000000000002,
+      "transcribedText": "Wir besuchen das Museum heute Nammitak.",
+      "maxScore": 36.0,
+      "analyzedAt": "2026-05-19T20:29:48.471Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 0.36,
+      "transcribedText": "Nunboard, Ages Kopf ARMSOUTER!",
+      "maxScore": 32.0,
+      "analyzedAt": "2026-05-19T20:24:23.922Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 7.409999999999999,
+      "transcribedText": "Das Hotel lege in den Stats.",
+      "maxScore": 29.0,
+      "analyzedAt": "2026-05-19T20:24:46.862Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 7.46,
+      "transcribedText": "Wohe finde ich den Bahnhof wieder仔 subir!",
+      "maxScore": 26.0,
+      "analyzedAt": "2026-05-19T20:29:13.834Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:22:57.531Z",
+    "segments": [],
+    "sessionId": "b4303bc8-2270-4d23-b10e-aac1e6ad3b7b",
+    "contentId": "easy-travel-93c5c341",
+    "updatedAt": "2026-05-19T20:29:48.471Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#b4303bc8-2270-4d23-b10e-aac1e6ad3b7b"
+  },
+  {
     "segments": [],
     "sessionId": "70d83dc1-625b-4f7e-8376-422947fce1a7",
     "contentId": "easy-technology-2161260d",
@@ -725,6 +813,84 @@
     "createdAt": "2026-05-15T18:53:43.793Z",
     "sk": "META",
     "pk": "SESSION#ffd959ed-aaab-4b55-bb76-64d960f7ca33"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 16.24,
+      "transcribedText": "Ich spiel gern Fußball, nach der Schule.",
+      "maxScore": 35.0,
+      "analyzedAt": "2026-05-19T20:41:20.281Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 14.04,
+      "transcribedText": "Ich stehe um sieben Uhr auf.",
+      "maxScore": 23.0,
+      "analyzedAt": "2026-05-19T20:40:09.316Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 16.42,
+      "transcribedText": "Meine Mutter trink, kaffee, am Morgen.",
+      "maxScore": 32.0,
+      "analyzedAt": "2026-05-19T20:40:24.949Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 16.87,
+      "transcribedText": "Das Wetter ist hartes sehr schön.",
+      "maxScore": 27.0,
+      "analyzedAt": "2026-05-19T20:40:37.654Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:39:47.536Z",
+    "segments": [],
+    "sessionId": "8b886f81-a28b-4198-8185-9414a99b8112",
+    "contentId": "easy-daily-a0128dc0",
+    "updatedAt": "2026-05-19T20:41:20.281Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#8b886f81-a28b-4198-8185-9414a99b8112"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 3.34,
+      "transcribedText": "Die mansef,52 Absatz.",
+      "maxScore": 31.0,
+      "analyzedAt": "2026-05-19T20:56:53.316Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 17.24,
+      "transcribedText": "Der Fußball ist sehr belieft.",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-19T20:55:02.607Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 9.790000000000001,
+      "transcribedText": "Ich schrimmer gern im Pool.",
+      "maxScore": 23.0,
+      "analyzedAt": "2026-05-19T20:55:41.886Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 8.68,
+      "transcribedText": "Wir fahren in Park.",
+      "maxScore": 23.0,
+      "analyzedAt": "2026-05-19T20:55:54.421Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:54:14.921Z",
+    "segments": [],
+    "sessionId": "ae8b6907-7df9-4451-944d-a690f0d5810f",
+    "contentId": "easy-sports-de42fec6",
+    "updatedAt": "2026-05-19T20:56:53.316Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#ae8b6907-7df9-4451-944d-a690f0d5810f"
   },
   {
     "segments": [],
@@ -975,6 +1141,16 @@
   },
   {
     "segments": [],
+    "sessionId": "7d0e4ded-80e1-4aae-84d4-73c46a58961a",
+    "contentId": "pol-beg-a2f50b",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-19T20:50:10.732Z",
+    "sk": "META",
+    "pk": "SESSION#7d0e4ded-80e1-4aae-84d4-73c46a58961a"
+  },
+  {
+    "segments": [],
     "sessionId": "dca50b10-542e-4779-9e4d-540758bb0112",
     "contentId": "easy-technology-2161260d",
     "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
@@ -1191,6 +1367,84 @@
   {
     "score_seg3": {
       "segmentIndex": 3.0,
+      "score": 18.66,
+      "transcribedText": "Die Tomaten sind sehr frisch.",
+      "maxScore": 25.0,
+      "analyzedAt": "2026-05-19T20:36:51.328Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 10.589999999999998,
+      "transcribedText": "Ich musste einen Kaffee bieder.",
+      "maxScore": 26.0,
+      "analyzedAt": "2026-05-19T20:36:03.236Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 8.190000000000001,
+      "transcribedText": "Das bröt kostet der Euryol.",
+      "maxScore": 22.0,
+      "analyzedAt": "2026-05-19T20:36:21.274Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 13.78,
+      "transcribedText": "Wir kaufen mich im Markt.",
+      "maxScore": 22.0,
+      "analyzedAt": "2026-05-19T20:36:33.514Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:31:48.240Z",
+    "segments": [],
+    "sessionId": "2290edbf-15ff-443b-beed-17b02fe0336d",
+    "contentId": "easy-food-6a307f20",
+    "updatedAt": "2026-05-19T20:36:51.328Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#2290edbf-15ff-443b-beed-17b02fe0336d"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 0.9700000000000001,
+      "transcribedText": "Vielen方 ambitioniert die Physik Junein zu אדe shorteren Tritzer hat einen",
+      "maxScore": 41.0,
+      "analyzedAt": "2026-05-19T21:44:44.748Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 1.25,
+      "transcribedText": "In December gift, als wenn las FDA skyszen.",
+      "maxScore": 33.0,
+      "analyzedAt": "2026-05-19T21:39:12.961Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 7.970000000000001,
+      "transcribedText": "Menschen, Tansen, Bayern, Kammel, in Köln.",
+      "maxScore": 33.0,
+      "analyzedAt": "2026-05-19T21:40:14.810Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 14.459999999999999,
+      "transcribedText": "Die Musik spielt überall auf, denn schraßen.",
+      "maxScore": 35.0,
+      "analyzedAt": "2026-05-19T21:41:39.005Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T21:36:56.134Z",
+    "segments": [],
+    "sessionId": "44937f76-2c33-4d23-b4b6-40cfe75692d1",
+    "contentId": "easy-culture-608a0289",
+    "updatedAt": "2026-05-19T21:44:44.748Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#44937f76-2c33-4d23-b4b6-40cfe75692d1"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3.0,
       "score": 11.11,
       "transcribedText": "Über Millionen, Jaja, Antesien, Nöier, Arten.",
       "maxScore": 37.0,
@@ -1300,6 +1554,59 @@
     "createdAt": "2026-05-15T18:57:00.435Z",
     "sk": "META",
     "pk": "SESSION#e45d6cac-39b2-4788-9037-63647308dda6"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 15.23,
+      "transcribedText": "Die Reggagon kontrolliert die Wiss-Afft.",
+      "maxScore": 38.0,
+      "analyzedAt": "2026-05-19T20:52:01.995Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4.0,
+      "score": 2.59,
+      "transcribedText": "Ab als Pläser sind vier alle Wistig.",
+      "maxScore": 32.0,
+      "analyzedAt": "2026-05-19T20:53:20.568Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5.0,
+      "score": 0.15,
+      "transcribedText": "Gar Buffujuns Ber clinically Aff dazu",
+      "maxScore": 39.0,
+      "analyzedAt": "2026-05-19T20:54:02.955Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 9.07,
+      "transcribedText": "Die Wursaf ist sehr wixtig.",
+      "maxScore": 28.0,
+      "analyzedAt": "2026-05-19T20:50:39.317Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 9.359999999999998,
+      "transcribedText": "Mention, Arbeiten und Fanden in Geld",
+      "maxScore": 33.0,
+      "analyzedAt": "2026-05-19T20:50:58.669Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 7.47,
+      "transcribedText": "Für Kaufeln und wir Kaufeln Produkte.",
+      "maxScore": 30.0,
+      "analyzedAt": "2026-05-19T20:51:14.756Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:50:20.823Z",
+    "segments": [],
+    "sessionId": "444001c0-a453-4222-908c-d5d579bf5a37",
+    "contentId": "pol-beg-a2f50b",
+    "updatedAt": "2026-05-19T20:54:02.955Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#444001c0-a453-4222-908c-d5d579bf5a37"
   },
   {
     "segments": [],
@@ -1457,6 +1764,16 @@
   },
   {
     "segments": [],
+    "sessionId": "de21d497-01ed-41ed-8b2a-0cef0ad45e3b",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-19T20:20:30.659Z",
+    "sk": "META",
+    "pk": "SESSION#de21d497-01ed-41ed-8b2a-0cef0ad45e3b"
+  },
+  {
+    "segments": [],
     "sessionId": "0ff53668-6a4e-4bd3-80f5-713d639c153e",
     "score_seg0": {
       "segmentIndex": 0.0,
@@ -1535,6 +1852,16 @@
     "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
     "sk": "META",
     "pk": "SESSION#5e0e1219-a163-4a1f-acc0-fa4fca23255e"
+  },
+  {
+    "segments": [],
+    "sessionId": "42f10bb6-b8cf-47dc-a8be-5ab156480acd",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-19T20:16:54.068Z",
+    "sk": "META",
+    "pk": "SESSION#42f10bb6-b8cf-47dc-a8be-5ab156480acd"
   },
   {
     "segments": [],
