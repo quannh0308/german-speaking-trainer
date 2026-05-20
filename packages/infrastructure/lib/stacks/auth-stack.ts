@@ -23,12 +23,11 @@ export class AuthStack extends cdk.Stack {
     this.userPool = new cognito.UserPool(this, "UserPool", {
       userPoolName: `${cdk.Stack.of(this).stackName}-UserPool`,
       selfSignUpEnabled: false,
-      signInAliases: { email: true },
-      autoVerify: { email: true },
-      accountRecovery: cognito.AccountRecovery.EMAIL_ONLY,
+      signInAliases: { username: true },
+      accountRecovery: cognito.AccountRecovery.NONE,
       mfa: cognito.Mfa.OFF,
       passwordPolicy: {
-        minLength: 8,
+        minLength: 6,
         requireLowercase: false,
         requireUppercase: false,
         requireDigits: false,
