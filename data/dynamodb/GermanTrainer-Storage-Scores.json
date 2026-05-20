@@ -374,6 +374,45 @@
     "pk": "SESSION#ac8b8e2d-ab59-4fff-90f3-74a58ef7d75c"
   },
   {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 8.450000000000001,
+      "transcribedText": "Wir sehen für ein Museum und Packs.",
+      "maxScore": 28.0,
+      "analyzedAt": "2026-05-19T21:59:05.532Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0.0,
+      "score": 2.7400000000000007,
+      "transcribedText": "Der Suffat um neun Uhr.",
+      "maxScore": 21.0,
+      "analyzedAt": "2026-05-19T21:56:55.657Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1.0,
+      "score": 1.5100000000000002,
+      "transcribedText": "1 Bucke placed Sch만fe schön auf Wiedersehen Leoke",
+      "maxScore": 36.0,
+      "analyzedAt": "2026-05-19T21:57:37.211Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2.0,
+      "score": 6.12,
+      "transcribedText": "Wo liegt die Ausstattbiete?",
+      "maxScore": 24.0,
+      "analyzedAt": "2026-05-19T21:58:48.559Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T21:56:04.660Z",
+    "segments": [],
+    "sessionId": "1a319ef9-c5d7-4618-b215-ac90b48f8d66",
+    "contentId": "easy-travel-ee5e35f3",
+    "updatedAt": "2026-05-19T21:59:05.532Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "sk": "META",
+    "pk": "SESSION#1a319ef9-c5d7-4618-b215-ac90b48f8d66"
+  },
+  {
     "segments": [],
     "sessionId": "a61eb621-2b64-49b4-95d2-4edbf58325d9",
     "contentId": "dai-beg-696ba0",
@@ -1201,6 +1240,16 @@
   },
   {
     "segments": [],
+    "sessionId": "e927459a-34fe-4d89-bfe8-d0a2dee4c28e",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-19T21:48:03.737Z",
+    "sk": "META",
+    "pk": "SESSION#e927459a-34fe-4d89-bfe8-d0a2dee4c28e"
+  },
+  {
+    "segments": [],
     "sessionId": "495cfe0a-8048-4932-ad86-d6e3e01394b5",
     "score_seg0": {
       "segmentIndex": 0.0,
@@ -1734,6 +1783,34 @@
   },
   {
     "segments": [],
+    "sessionId": "a117faf5-d5fb-4840-b4c4-b7d5f6647e2e",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-19T22:03:34.155Z",
+    "sk": "META",
+    "pk": "SESSION#a117faf5-d5fb-4840-b4c4-b7d5f6647e2e"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3.0,
+      "score": 5.64,
+      "transcribedText": "Meine Tochter Nues Filare und Ventungin-Taklish.",
+      "maxScore": 41.0,
+      "analyzedAt": "2026-05-19T21:51:32.875Z"
+    },
+    "segments": [],
+    "sessionId": "5a8de666-c893-4446-b4e6-ff0b405a104a",
+    "contentId": "easy-technology-2161260d",
+    "updatedAt": "2026-05-19T21:51:32.875Z",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-19T21:49:46.653Z",
+    "sk": "META",
+    "pk": "SESSION#5a8de666-c893-4446-b4e6-ff0b405a104a"
+  },
+  {
+    "segments": [],
     "sessionId": "eb23ed47-ad73-458b-8b74-7bcb36a2115c",
     "contentId": "dai-beg-696ba0",
     "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
@@ -1761,6 +1838,16 @@
     "createdAt": "2026-05-15T18:05:32.561Z",
     "sk": "META",
     "pk": "SESSION#8be946b7-15a5-4d91-9f7f-dba76df8243e"
+  },
+  {
+    "segments": [],
+    "sessionId": "0f058310-306e-44b6-b8d2-072d38c03ac4",
+    "contentId": "easy-travel-ee5e35f3",
+    "userId": "04f80448-3071-7049-9b19-9275ca1d65fb",
+    "status": "active",
+    "createdAt": "2026-05-19T21:55:54.856Z",
+    "sk": "META",
+    "pk": "SESSION#0f058310-306e-44b6-b8d2-072d38c03ac4"
   },
   {
     "segments": [],

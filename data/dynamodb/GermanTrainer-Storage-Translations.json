@@ -11,6 +11,17 @@
     "exampleUsage": "Es gibt viele verschiedene Arten von Vögeln in diesem Wald."
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:57:58.656Z",
+    "ttl": 1781819878.0,
+    "sk": "TRANSLATION",
+    "text": "Altstadt",
+    "translation": "old town",
+    "ipa": "[ˈaltʃtat]",
+    "pk": "altstadt",
+    "exampleUsage": "Die Altstadt von Heidelberg ist sehr sehenswert."
+  },
+  {
     "partOfSpeech": "interjection",
     "createdAt": "2026-05-16T19:05:22.812Z",
     "ttl": 1781550322.0,
@@ -155,6 +166,17 @@
     "translation": "to reduce, to dismantle, to break down",
     "pk": "abbauen",
     "exampleUsage": "Die Firma muss ihre Mitarbeiterzahl abbauen."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:56:13.164Z",
+    "ttl": 1781819773.0,
+    "sk": "TRANSLATION",
+    "text": "Zug",
+    "translation": "train",
+    "ipa": "[tsuːk]",
+    "pk": "zug",
+    "exampleUsage": "Der Zug fährt um 14 Uhr ab."
   },
   {
     "partOfSpeech": "proper noun",
@@ -816,6 +838,17 @@
     "ipa": "ˈnaːxmɪtaːk",
     "pk": "nachmittag.",
     "exampleUsage": "Ich treffe dich am Nachmittag."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T21:58:55.183Z",
+    "ttl": 1781819935.0,
+    "sk": "TRANSLATION",
+    "text": "sehen",
+    "translation": "to see",
+    "ipa": "ˈzeːən",
+    "pk": "sehen",
+    "exampleUsage": "Ich sehe einen Vogel im Baum."
   },
   {
     "partOfSpeech": "noun",
@@ -1925,6 +1958,17 @@
   },
   {
     "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:57:06.256Z",
+    "ttl": 1781819826.0,
+    "sk": "TRANSLATION",
+    "text": "buche",
+    "translation": "book",
+    "ipa": "ˈbuːxə",
+    "pk": "buche",
+    "exampleUsage": "Ich lese eine interessante Buche über Geschichte."
+  },
+  {
+    "partOfSpeech": "noun",
     "createdAt": "2026-05-16T05:40:19.907Z",
     "ttl": 1781502019.0,
     "sk": "TRANSLATION",
@@ -2256,6 +2300,17 @@
     "exampleUsage": "Der Mann ist groß."
   },
   {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-19T21:56:16.131Z",
+    "ttl": 1781819776.0,
+    "sk": "TRANSLATION",
+    "text": "fährt",
+    "translation": "drives/goes/travels",
+    "ipa": "[fɛːɐ̯t]",
+    "pk": "fährt",
+    "exampleUsage": "Sie fährt jeden Morgen zur Arbeit."
+  },
+  {
     "partOfSpeech": "noun",
     "createdAt": "2026-05-15T19:41:56.798Z",
     "ttl": 1781466116.0,
@@ -2294,6 +2349,17 @@
     "translation": "to the / at the",
     "pk": "zur",
     "exampleUsage": "Ich gehe zur Schule."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:57:18.879Z",
+    "ttl": 1781819838.0,
+    "sk": "TRANSLATION",
+    "text": "Nächte.",
+    "translation": "nights",
+    "ipa": "ˈnɛçtə",
+    "pk": "nächte.",
+    "exampleUsage": "Die Nächte sind lang und kalt im Winter."
   },
   {
     "partOfSpeech": "verb",
@@ -2376,6 +2442,17 @@
     "translation": "stand",
     "pk": "stehe",
     "exampleUsage": "Ich stehe hier und warte auf dich."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-19T21:59:08.569Z",
+    "ttl": 1781819948.0,
+    "sk": "TRANSLATION",
+    "text": "Museen",
+    "translation": "museums",
+    "ipa": "muˈzeːən",
+    "pk": "museen",
+    "exampleUsage": "Die Museen in Berlin sind sehr beeindruckend."
   },
   {
     "partOfSpeech": "noun",

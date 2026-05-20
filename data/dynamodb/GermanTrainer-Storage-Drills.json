@@ -13154,6 +13154,45 @@
     }
   },
   {
+    "maxScore": 600.0,
+    "sk": "2026-05-19T21:52:47.435Z",
+    "perExercise": [
+      {
+        "maxScore": 100.0,
+        "index": 0.0,
+        "score": 100.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 1.0,
+        "score": 100.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 2.0,
+        "score": 0.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 3.0,
+        "score": 0.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 4.0,
+        "score": 100.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 5.0,
+        "score": 100.0
+      }
+    ],
+    "completedAt": "2026-05-19T21:52:47.435Z",
+    "pk": "DRILL_SCORE#04f80448-3071-7049-9b19-9275ca1d65fb#easy-technology-2161260d",
+    "totalScore": 400.0
+  },
+  {
     "createdAt": "2026-05-19T21:15:07.420Z",
     "sk": "DRILLS",
     "pk": "LESSON#easy-science-9ce566a4",
@@ -20173,6 +20212,45 @@
         "example": "Das Hotel liegt in der Stadt (dative). BUT: Ich gehe in die Stadt (accusative - movement)."
       }
     }
+  },
+  {
+    "maxScore": 600.0,
+    "sk": "2026-05-19T22:00:47.445Z",
+    "perExercise": [
+      {
+        "maxScore": 100.0,
+        "index": 0.0,
+        "score": 100.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 1.0,
+        "score": 100.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 2.0,
+        "score": 100.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 3.0,
+        "score": 0.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 4.0,
+        "score": 100.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 5.0,
+        "score": 100.0
+      }
+    ],
+    "completedAt": "2026-05-19T22:00:47.445Z",
+    "pk": "DRILL_SCORE#04f80448-3071-7049-9b19-9275ca1d65fb#easy-travel-ee5e35f3",
+    "totalScore": 500.0
   },
   {
     "createdAt": "2026-05-19T21:39:06.097Z",
