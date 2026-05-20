@@ -87,7 +87,7 @@ export class StorageStack extends cdk.Stack {
 
     // Media bucket — stores audio, video, and image files (main content)
     this.mediaBucket = new s3.Bucket(this, "MediaBucket", {
-      bucketName: `${cdk.Stack.of(this).stackName.toLowerCase()}-media`,
+      bucketName: `germantrainer-v2-media`,
       blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
       encryption: s3.BucketEncryption.S3_MANAGED,
       versioned: true,
@@ -97,7 +97,7 @@ export class StorageStack extends cdk.Stack {
 
     // Audio cache bucket — stores TTS cache (Polly-generated audio)
     this.audioCacheBucket = new s3.Bucket(this, "AudioCacheBucket", {
-      bucketName: `${cdk.Stack.of(this).stackName.toLowerCase()}-audio-cache`,
+      bucketName: `germantrainer-v2-audio-cache`,
       blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
       encryption: s3.BucketEncryption.S3_MANAGED,
       lifecycleRules: [{
@@ -109,7 +109,7 @@ export class StorageStack extends cdk.Stack {
 
     // Recordings bucket — stores learner speech recordings
     this.recordingsBucket = new s3.Bucket(this, "RecordingsBucket", {
-      bucketName: `${cdk.Stack.of(this).stackName.toLowerCase()}-recordings`,
+      bucketName: `germantrainer-v2-recordings`,
       blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
       encryption: s3.BucketEncryption.S3_MANAGED,
       removalPolicy: cdk.RemovalPolicy.DESTROY,
@@ -123,7 +123,7 @@ export class StorageStack extends cdk.Stack {
 
     // Sync bucket — stores dual-write sync events/data
     this.syncBucket = new s3.Bucket(this, "SyncBucket", {
-      bucketName: `${cdk.Stack.of(this).stackName.toLowerCase()}-sync`,
+      bucketName: `germantrainer-v2-sync`,
       blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
       encryption: s3.BucketEncryption.S3_MANAGED,
       lifecycleRules: [{

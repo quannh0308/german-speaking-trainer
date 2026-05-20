@@ -24,9 +24,9 @@ TABLES = [
 ]
 
 BUCKETS = [
-    "germantrainer-storage-media",
-    "germantrainer-storage-recordings",
-    "germantrainer-storage-audio-cache",
+    "germantrainer-v2-media",
+    "germantrainer-v2-recordings",
+    "germantrainer-v2-audio-cache",
 ]
 
 
