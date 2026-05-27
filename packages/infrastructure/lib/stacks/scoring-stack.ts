@@ -50,15 +50,17 @@ export class ScoringStack extends cdk.Stack {
       },
     });
 
-    // Real-time Endpoint Config (always warm, 3-5s latency, ~$0.07/hr)
-    // Note: On burner accounts this is free. On paid accounts, consider warm-up ping approach instead.
+    // Serverless Endpoint Config (no instance quota needed, pay-per-invocation)
+    // Cold start ~30s first time, then warm for ~15min. Good for burner accounts.
     const endpointConfig = new sagemaker.CfnEndpointConfig(this, "ScoringEndpointConfig", {
-      endpointConfigName: `${this.stackName}-rt-config`,
+      endpointConfigName: `${this.stackName}-serverless-config`,
       productionVariants: [{
         modelName: model.modelName!,
         variantName: "default",
-        instanceType: "ml.m5.large",
-        initialInstanceCount: 1,
+        serverlessConfig: {
+          memorySizeInMb: 4096,
+          maxConcurrency: 5,
+        },
       }],
     });
     endpointConfig.addDependency(model);

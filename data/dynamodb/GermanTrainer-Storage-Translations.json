@@ -22,6 +22,17 @@
     "exampleUsage": "Die Altstadt von Heidelberg ist sehr sehenswert."
   },
   {
+    "partOfSpeech": "noun, verb",
+    "createdAt": "2026-05-23T07:02:29.710Z",
+    "ttl": 1782111749.0,
+    "sk": "TRANSLATION",
+    "text": "macht",
+    "translation": "power, force, makes, made",
+    "ipa": "[maxt]",
+    "pk": "macht",
+    "exampleUsage": "Die Regierung hat große Macht. (The government has great power.)"
+  },
+  {
     "partOfSpeech": "interjection",
     "createdAt": "2026-05-16T19:05:22.812Z",
     "ttl": 1781550322.0,
@@ -359,6 +370,17 @@
     "translation": "look",
     "pk": "schaue",
     "exampleUsage": "Ich schaue aus dem Fenster."
+  },
+  {
+    "partOfSpeech": "verb",
+    "createdAt": "2026-05-23T06:52:58.009Z",
+    "ttl": 1782111178.0,
+    "sk": "TRANSLATION",
+    "text": "verbindet",
+    "translation": "connects",
+    "ipa": "fɛɐ̯ˈbɪndət",
+    "pk": "verbindet",
+    "exampleUsage": "Die Brücke verbindet die beiden Ufer des Flusses."
   },
   {
     "partOfSpeech": "preposition",
@@ -799,6 +821,17 @@
   },
   {
     "partOfSpeech": "noun",
+    "createdAt": "2026-05-23T06:55:27.208Z",
+    "ttl": 1782111327.0,
+    "sk": "TRANSLATION",
+    "text": "Internet",
+    "translation": "Internet",
+    "ipa": "ˈɪntɐnɛt",
+    "pk": "internet",
+    "exampleUsage": "Ich surfe gerne im Internet."
+  },
+  {
+    "partOfSpeech": "noun",
     "createdAt": "2026-05-16T11:04:38.371Z",
     "ttl": 1781521478.0,
     "sk": "TRANSLATION",
@@ -944,6 +977,17 @@
     "ipa": "ɛɐ̯ˈfʏlən",
     "pk": "erfüllen.",
     "exampleUsage": "Ich erfülle meine Träume."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-23T07:02:04.516Z",
+    "ttl": 1782111724.0,
+    "sk": "TRANSLATION",
+    "text": "Gesetze.",
+    "translation": "laws",
+    "ipa": "ɡəˈzɛtsə",
+    "pk": "gesetze.",
+    "exampleUsage": "Die Gesetze eines Landes regeln das Zusammenleben der Menschen."
   },
   {
     "partOfSpeech": "adverb",
@@ -1404,6 +1448,17 @@
     "exampleUsage": "Guten Morgen, wie geht es dir?"
   },
   {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-23T06:55:34.616Z",
+    "ttl": 1782111334.0,
+    "sk": "TRANSLATION",
+    "text": "Welt.",
+    "translation": "world",
+    "ipa": "vɛlt",
+    "pk": "welt.",
+    "exampleUsage": "Die Welt ist sehr groß."
+  },
+  {
     "partOfSpeech": "verb",
     "createdAt": "2026-05-16T19:09:57.520Z",
     "ttl": 1781550597.0,
@@ -1464,6 +1519,17 @@
     "ipa": "ˈkaɐ̯nəval",
     "pk": "karneval",
     "exampleUsage": "Der Karneval in Köln ist berühmt auf der ganzen Welt."
+  },
+  {
+    "partOfSpeech": "adjective",
+    "createdAt": "2026-05-23T06:55:32.547Z",
+    "ttl": 1782111332.0,
+    "sk": "TRANSLATION",
+    "text": "ganze",
+    "translation": "whole, entire, all",
+    "ipa": "[ˈɡantsə]",
+    "pk": "ganze",
+    "exampleUsage": "Die ganze Familie kommt zum Abendessen."
   },
   {
     "partOfSpeech": "noun",
@@ -2309,6 +2375,17 @@
     "ipa": "[fɛːɐ̯t]",
     "pk": "fährt",
     "exampleUsage": "Sie fährt jeden Morgen zur Arbeit."
+  },
+  {
+    "partOfSpeech": "noun",
+    "createdAt": "2026-05-21T20:21:29.827Z",
+    "ttl": 1781986889.0,
+    "sk": "TRANSLATION",
+    "text": "Sachen.",
+    "translation": "things",
+    "ipa": "ˈzaxən",
+    "pk": "sachen.",
+    "exampleUsage": "Ich habe viele Sachen zu erledigen."
   },
   {
     "partOfSpeech": "noun",

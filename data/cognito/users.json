@@ -1,0 +1,56 @@
+{
+    "Users": [
+        {
+            "Username": "nami",
+            "Attributes": [
+                {
+                    "Name": "sub",
+                    "Value": "a4d83488-70d1-70fd-f23a-961b5c356356"
+                }
+            ],
+            "UserCreateDate": "2026-05-20T21:57:44.495000+00:00",
+            "UserLastModifiedDate": "2026-05-20T21:57:44.978000+00:00",
+            "Enabled": true,
+            "UserStatus": "CONFIRMED"
+        },
+        {
+            "Username": "papa",
+            "Attributes": [
+                {
+                    "Name": "sub",
+                    "Value": "64687428-1081-70a6-a9b3-e762b7ec5b08"
+                }
+            ],
+            "UserCreateDate": "2026-05-20T21:57:42.529000+00:00",
+            "UserLastModifiedDate": "2026-05-20T21:57:42.946000+00:00",
+            "Enabled": true,
+            "UserStatus": "CONFIRMED"
+        },
+        {
+            "Username": "mama",
+            "Attributes": [
+                {
+                    "Name": "sub",
+                    "Value": "f4a8f408-60e1-706e-d4aa-b4e879b735ae"
+                }
+            ],
+            "UserCreateDate": "2026-05-20T21:57:43.480000+00:00",
+            "UserLastModifiedDate": "2026-05-20T21:57:43.867000+00:00",
+            "Enabled": true,
+            "UserStatus": "CONFIRMED"
+        },
+        {
+            "Username": "sumo",
+            "Attributes": [
+                {
+                    "Name": "sub",
+                    "Value": "1488b4c8-8021-7057-32a9-83a85ec89516"
+                }
+            ],
+            "UserCreateDate": "2026-05-20T21:57:45.493000+00:00",
+            "UserLastModifiedDate": "2026-05-20T21:57:46.013000+00:00",
+            "Enabled": true,
+            "UserStatus": "CONFIRMED"
+        }
+    ]
+}

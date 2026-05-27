@@ -45,12 +45,17 @@ npx cdk bootstrap aws://ACCOUNT_ID/REGION
 npx cdk deploy --all
 ```
 
-This deploys 5 stacks in dependency order:
+This deploys 5 core stacks in dependency order:
 1. **StorageStack** — DynamoDB tables + S3 buckets
 2. **AuthStack** — Cognito User Pool
 3. **AIStack** — IAM policies for Bedrock/Transcribe/Polly
 4. **APIStack** — API Gateway + Lambda functions + SQS
 5. **FrontendStack** — CloudFront + S3 static hosting
+
+Plus 1 optional stack (requires Docker):
+6. **ScoringStack** — SageMaker endpoint for fast pronunciation scoring (~3-5s)
+
+> ⚠️ **Without the ScoringStack**, pronunciation scoring falls back to Transcribe batch (15-30s, poor UX). Deploy it for the fast "sagemaker" scoring path.
 
 ### 3. Note Stack Outputs
 
@@ -169,11 +174,15 @@ All stacks use:
 - PAY_PER_REQUEST billing for DynamoDB (no provisioned capacity)
 - Point-in-time recovery enabled on all DynamoDB tables
 
-## Scoring Model Deployment
+## Scoring Model Deployment (SageMaker — Stack 6)
+
+**Current account:** 179904150443 (Merlon burner, us-east-1)
+
+Without this stack, the app falls back to Transcribe batch scoring (15-30s delay, shows "transcribe-batch" badge). With it, scoring takes 3-5s and shows "sagemaker" badge.
 
 ### Prerequisites
-- Docker installed locally
-- AWS CLI configured with ECR access
+- Docker installed and running
+- AWS CLI configured with ECR access for account 179904150443
 
 ### Steps
 
@@ -181,13 +190,13 @@ All stacks use:
 ```bash
 cd packages/scoring-model
 chmod +x build-and-push.sh
-./build-and-push.sh <account-id> us-east-1
+./build-and-push.sh 179904150443 us-east-1
 ```
 
 2. Deploy SageMaker stack:
 ```bash
 cd packages/infrastructure
-AWS_DEFAULT_REGION=us-east-1 npx cdk deploy GermanTrainer-Scoring
+npx cdk deploy GermanTrainer-Scoring
 ```
 
 3. Verify endpoint:
@@ -195,7 +204,7 @@ AWS_DEFAULT_REGION=us-east-1 npx cdk deploy GermanTrainer-Scoring
 aws sagemaker describe-endpoint --endpoint-name GermanTrainer-Scoring-endpoint --region us-east-1
 ```
 
-**Note:** Docker is required for building the scoring container. The container is ~3-4GB due to ML models.
+**Note:** Docker image is ~3-4GB (Whisper + Montreal Forced Aligner). Build takes 5-10 min. The SageMaker endpoint costs ~$0.07/hr (free on burner accounts).
 
 ## Data Persistence & Account Recycling
 

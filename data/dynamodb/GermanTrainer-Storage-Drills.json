@@ -6554,6 +6554,45 @@
     }
   },
   {
+    "maxScore": 600.0,
+    "sk": "2026-05-23T06:59:56.972Z",
+    "perExercise": [
+      {
+        "maxScore": 100.0,
+        "index": 0.0,
+        "score": 66.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 1.0,
+        "score": 0.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 2.0,
+        "score": 0.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 3.0,
+        "score": 0.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 4.0,
+        "score": 100.0
+      },
+      {
+        "maxScore": 100.0,
+        "index": 5.0,
+        "score": 100.0
+      }
+    ],
+    "completedAt": "2026-05-23T06:59:56.972Z",
+    "pk": "DRILL_SCORE#64687428-1081-70a6-a9b3-e762b7ec5b08#easy-technology-d3a064dc",
+    "totalScore": 266.0
+  },
+  {
     "createdAt": "2026-05-19T21:02:42.143Z",
     "sk": "DRILLS",
     "pk": "LESSON#pol-beg-a2f50b",

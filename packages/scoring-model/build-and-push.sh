@@ -4,7 +4,7 @@
 
 set -e
 
-ACCOUNT_ID=${1:-181194338862}
+ACCOUNT_ID=${1:-179904150443}
 REGION=${2:-us-east-1}
 REPO_NAME="german-trainer-scoring"
 IMAGE_TAG="latest"
