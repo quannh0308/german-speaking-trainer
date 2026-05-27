@@ -23,7 +23,7 @@ TABLES = [
     "GermanTrainer-Storage-Drills",
 ]
 
-BUCKETS = [
+BUCKET_PREFIXES = [
     "germantrainer-v2-media",
     "germantrainer-v2-recordings",
     "germantrainer-v2-audio-cache",
@@ -66,8 +66,20 @@ def sync_s3():
     """Download all S3 bucket contents."""
     s3 = boto3.client("s3", region_name=REGION)
 
-    for bucket_name in BUCKETS:
-        bucket_dir = DATA_DIR / "s3" / bucket_name
+    for bucket_prefix in BUCKET_PREFIXES:
+        # Find actual bucket (may have account ID suffix)
+        all_buckets = s3.list_buckets()["Buckets"]
+        bucket_name = None
+        for b in all_buckets:
+            if b["Name"].startswith(bucket_prefix):
+                bucket_name = b["Name"]
+                break
+        if not bucket_name:
+            print(f"⚠️  No bucket matching {bucket_prefix}* found, skipping")
+            continue
+
+        # Always save locally under the prefix (without account suffix) for portability
+        bucket_dir = DATA_DIR / "s3" / bucket_prefix
         bucket_dir.mkdir(parents=True, exist_ok=True)
 
         print(f"📥 Syncing s3://{bucket_name}/...")
@@ -91,6 +103,23 @@ def sync_s3():
         print(f"   ✅ {count} files → {bucket_dir}")
 
 
+def sync_cognito():
+    """Export Cognito users (needed for userId remapping on restore)."""
+    cognito = boto3.client("cognito-idp", region_name=REGION)
+    pools = cognito.list_user_pools(MaxResults=10)["UserPools"]
+    pool_id = next((p["Id"] for p in pools if p["Name"].startswith("GermanTrainer")), None)
+    if not pool_id:
+        print("⚠️  No GermanTrainer user pool found, skipping Cognito export")
+        return
+
+    users = cognito.list_users(UserPoolId=pool_id)
+    cognito_dir = DATA_DIR / "cognito"
+    cognito_dir.mkdir(parents=True, exist_ok=True)
+    out_file = cognito_dir / "users.json"
+    out_file.write_text(json.dumps(users, indent=2, default=str))
+    print(f"📥 Cognito users exported: {len(users['Users'])} users → {out_file}")
+
+
 def main():
     print("=" * 60)
     print("German Trainer — Data Sync (Remote → Local)")
@@ -101,6 +130,8 @@ def main():
     sync_dynamodb()
     print()
     sync_s3()
+    print()
+    sync_cognito()
 
     print()
     print("=" * 60)

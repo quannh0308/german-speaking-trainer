@@ -23,11 +23,17 @@ TABLES = [
     "GermanTrainer-Storage-Drills",
 ]
 
-BUCKETS = [
+BUCKET_PREFIXES = [
     "germantrainer-v2-media",
     "germantrainer-v2-recordings",
     "germantrainer-v2-audio-cache",
 ]
+
+
+def get_account_id():
+    """Get current AWS account ID."""
+    sts = boto3.client("sts", region_name=REGION)
+    return sts.get_caller_identity()["Account"]
 
 
 def restore_dynamodb():
@@ -55,22 +61,30 @@ def restore_dynamodb():
 
 
 def restore_s3():
-    """Upload local files back to S3 buckets."""
+    """Upload local files back to S3 buckets (account-suffixed names)."""
     s3 = boto3.client("s3", region_name=REGION)
+    account_id = get_account_id()
 
-    for bucket_name in BUCKETS:
-        bucket_dir = DATA_DIR / "s3" / bucket_name
+    for prefix in BUCKET_PREFIXES:
+        bucket_name = f"{prefix}-{account_id}"
+        # Local dir uses prefix without account suffix
+        bucket_dir = DATA_DIR / "s3" / prefix
+        # Fallback: try with account suffix locally
         if not bucket_dir.exists():
-            print(f"⏭️  Skipping {bucket_name} (no local data)")
+            bucket_dir = DATA_DIR / "s3" / bucket_name
+        if not bucket_dir.exists():
+            print(f"⏭️  Skipping {bucket_name} (no local data at {prefix})")
             continue
 
-        print(f"📤 Restoring s3://{bucket_name}/...")
+        print(f"📤 Restoring s3://{bucket_name}/ (from {bucket_dir.name})...")
         count = 0
 
         for local_path in bucket_dir.rglob("*"):
             if local_path.is_file():
                 key = str(local_path.relative_to(bucket_dir))
                 content_type = "audio/mpeg" if key.endswith(".mp3") else "application/octet-stream"
+                if key.endswith(".webm"):
+                    content_type = "audio/webm"
                 s3.upload_file(str(local_path), bucket_name, key, ExtraArgs={"ContentType": content_type})
                 count += 1
 
