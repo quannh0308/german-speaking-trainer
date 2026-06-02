@@ -1,6 +1,21 @@
 # AWS Account Rotation Runbook
 
+⛔ **FULL MIGRATION ONLY — NO PARTIAL DEPLOYS** ⛔
+
 When the burner AWS account expires, follow these steps to migrate to a new one.
+
+## Pre-flight Checklist (verify ALL are done before calling it "done")
+
+- [ ] CDK bootstrapped on new account
+- [ ] Docker scoring image built and pushed to ECR
+- [ ] ALL 6 CDK stacks deployed (Storage, Auth, AI, API, Frontend, **Scoring**)
+- [ ] DynamoDB data imported with user sub remapping
+- [ ] S3 media + recordings uploaded
+- [ ] Cognito users recreated with correct passwords
+- [ ] Frontend built with new API URL/Pool ID/Client ID
+- [ ] Frontend deployed to S3 + CloudFront invalidated
+- [ ] **Tested: login works, scores use SageMaker (not Transcribe)**
+- [ ] Data committed to git
 
 ## Prerequisites
 
@@ -21,26 +36,25 @@ cd packages/infrastructure
 AWS_DEFAULT_REGION=us-east-1 npx cdk bootstrap aws://<NEW_ACCOUNT_ID>/us-east-1
 ```
 
-## Step 3: Deploy All Stacks (except Scoring)
+## Step 3: Build Scoring Docker Image FIRST
 
-```bash
-AWS_DEFAULT_REGION=us-east-1 npx cdk deploy GermanTrainer-Storage GermanTrainer-Auth GermanTrainer-AI GermanTrainer-Frontend GermanTrainer-API --require-approval never
-```
-
-> **Note:** S3 bucket names include `${ACCOUNT_ID}` suffix and Cognito domain uses account prefix — no conflicts with old account.
-
-## Step 4: Build & Push Scoring Docker Image
+⚠️ **DO THIS BEFORE CDK DEPLOY** — the Scoring stack references this image.
 
 ```bash
 cd packages/scoring-model
 bash build-and-push.sh <NEW_ACCOUNT_ID> us-east-1
 ```
 
-Then deploy the Scoring stack:
+## Step 4: Deploy ALL 6 Stacks (NO EXCEPTIONS)
+
 ```bash
 cd packages/infrastructure
-AWS_DEFAULT_REGION=us-east-1 npx cdk deploy GermanTrainer-Scoring --require-approval never
+AWS_DEFAULT_REGION=us-east-1 npx cdk deploy --all --require-approval never
 ```
+
+> ⛔ **NEVER skip the Scoring stack.** Without it, pronunciation scoring falls back to Transcribe (word-level only) and users get low scores. There is NO partial migration — deploy ALL 6 stacks every time.
+
+> **Note:** S3 bucket names include `${ACCOUNT_ID}` suffix and Cognito domain uses account prefix — no conflicts with old account.
 
 ## Step 5: Restore Data
 
@@ -132,8 +146,9 @@ git add data/ && git commit -m "data: sync from account <NEW_ACCOUNT_ID>"
 
 | Issue | Cause | Fix |
 |-------|-------|-----|
+| **Low pronunciation scores** | **Scoring stack not deployed → falls back to Transcribe (word-level only)** | **Deploy Scoring stack (Step 3+4). NEVER skip it.** |
 | S3 bucket "already exists" | Old account still owns the name | Bucket names now include account ID suffix |
 | Cognito domain "already exists" | Old account still owns the prefix | Domain now uses account-specific prefix |
 | Scores/progress missing after login | Cognito sub (UUID) changes on user recreation | Run `scripts/remap-user-ids.py` (Step 7) |
-| SageMaker stack fails | Docker image not in new ECR | Build & push first (Step 4) |
+| SageMaker stack fails | Docker image not in new ECR | Build & push first (Step 3) |
 | CDK deploy targets wrong region | AWS_DEFAULT_REGION not set | Always prefix with `AWS_DEFAULT_REGION=us-east-1` |
