@@ -41,6 +41,8 @@ export default function SpeakingPlayer() {
 
   const [autoplayBlocked, setAutoplayBlocked] = useState(false);
   const [drillScore, setDrillScore] = useState<{ total: number; max: number } | null>(null);
+  const [instantScore, setInstantScore] = useState<number | null>(null); // % from the most recent attempt (current segment)
+  const [scoreError, setScoreError] = useState<string | null>(null);
 
   const audioRef = useRef<HTMLAudioElement>(null);
   const myAudioRef = useRef<HTMLAudioElement>(null);
@@ -148,23 +150,14 @@ export default function SpeakingPlayer() {
     if (phase === 'listen') setPhase('speak');
   }, [phase]);
 
-  // Mock scoring fallback
-  const mockScore = useCallback(() => {
-    if (!currentSegment) return;
-    setScoringMethod(prev => prev.startsWith('mock:') ? prev : 'mock');
-    setPhase('scoring');
-    setTimeout(() => {
-      const words = currentSegment.germanText.split(/\s+/);
-      const scores = words.map(word => ({
-        word,
-        score: Math.floor(Math.random() * 30) + 70,
-      }));
-      setWordScores(scores);
-      const avg = Math.round(scores.reduce((s, w) => s + w.score, 0) / scores.length);
-      setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, avg); return n; });
-      setPhase('score');
-    }, 1000);
-  }, [currentSegment, segIndex]);
+  // Scoring failed — do NOT fabricate a score. Surface the real error so the
+  // displayed number always reflects an actual attempt.
+  const scoreFailed = useCallback((reason: string) => {
+    setWordScores([]);
+    setInstantScore(null);
+    setScoreError(reason);
+    setPhase('score');
+  }, []);
 
   const startRecording = useCallback(async () => {
     try {
@@ -178,9 +171,10 @@ export default function SpeakingPlayer() {
       recorder.start();
       setIsRecording(true);
     } catch {
-      mockScore();
+      setScoringMethod('mic blocked');
+      scoreFailed('Microphone unavailable. Allow mic access and try again.');
     }
-  }, [mockScore]);
+  }, [scoreFailed]);
 
   // Stop recording and score via backend (SageMaker/Transcribe)
   const stopRecording = useCallback(() => {
@@ -209,7 +203,7 @@ export default function SpeakingPlayer() {
             const sess = await createSession(contentId).catch((e) => { console.error('[Scoring] createSession failed:', e); return null; });
             if (sess) { sid = sess.id; setSessionId(sess.id); sessionIdRef.current = sess.id; }
           }
-          if (!sid) { setScoringMethod('mock: no session'); mockScore(); return; }
+          if (!sid) { setScoringMethod('no session'); scoreFailed('Could not start a scoring session. Check your connection and try again.'); return; }
 
           console.log('[Scoring] Uploading...');
           const recordingType = blob.type || 'audio/webm';
@@ -223,18 +217,21 @@ export default function SpeakingPlayer() {
           setWordScores(scores);
           setScoringMethod(result.scoringMethod || 'backend');
           const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
-          setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
+          setScoreError(null);
+          setInstantScore(pct); // this attempt's score (may be lower than the recorded best)
+          setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; }); // keep only the highest
           setPhase('score');
         } catch (err) {
           console.error('[Scoring] Backend failed:', err);
-          setScoringMethod('mock: ' + (err instanceof Error ? err.message : String(err)).substring(0, 50));
-          mockScore();
+          const msg = (err instanceof Error ? err.message : String(err)).substring(0, 80);
+          setScoringMethod('error');
+          scoreFailed(`Scoring failed: ${msg}`);
         }
       })();
     };
 
     recorder.stop();
-  }, [segIndex, sessionId, contentId, currentSegment, mockScore, recordingUrl]);
+  }, [segIndex, sessionId, contentId, currentSegment, scoreFailed, recordingUrl]);
 
   // Next segment
   const nextSegment = useCallback(() => {
@@ -248,6 +245,8 @@ export default function SpeakingPlayer() {
       setWordTranslation(null);
       setRecordingUrl(null);
       setScoringMethod('backend');
+      setInstantScore(null);
+      setScoreError(null);
       setPhase('listen');
     }
   }, [content, segIndex]);
@@ -256,6 +255,8 @@ export default function SpeakingPlayer() {
   const tryAgain = useCallback(() => {
     setWordScores([]);
     setScoringMethod('backend');
+    setInstantScore(null);
+    setScoreError(null);
     setPhase('speak');
   }, []);
 
@@ -266,13 +267,27 @@ export default function SpeakingPlayer() {
     setSelectedWord({ word, index });
     setWordTranslation(null);
 
-    // TTS
-    if ('speechSynthesis' in window) {
-      speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(word);
-      utterance.lang = 'de-DE';
-      utterance.rate = 0.8;
-      speechSynthesis.speak(utterance);
+    // iOS requires Audio to be created & play() called within user gesture.
+    // Create a silent audio element NOW (synchronous), then swap src when TTS resolves.
+    const audio = new Audio();
+    // Unlock iOS audio context with a silent play in the gesture stack
+    audio.play().catch(() => {});
+
+    // Try API-based TTS (Polly — reliable on all browsers)
+    try {
+      const { getTTS } = await import('../services/api-provider');
+      const { audioUrl } = await getTTS(word);
+      audio.src = audioUrl;
+      audio.play().catch(() => {});
+    } catch {
+      // Fallback: browser speechSynthesis
+      if ('speechSynthesis' in window) {
+        speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(word);
+        utterance.lang = 'de-DE';
+        utterance.rate = 0.8;
+        speechSynthesis.speak(utterance);
+      }
     }
 
     // Fetch translation
@@ -409,7 +424,7 @@ export default function SpeakingPlayer() {
       <h1 className="text-xl font-bold text-gray-900">{content.title}</h1>
       <div className="flex items-center gap-2">
         <button
-          onClick={() => { setSegIndex(i => i - 1); setWordScores([]); setSelectedWord(null); setWordTranslation(null); setRecordingUrl(null); setPhase('listen'); }}
+          onClick={() => { setSegIndex(i => i - 1); setWordScores([]); setSelectedWord(null); setWordTranslation(null); setRecordingUrl(null); setInstantScore(null); setScoreError(null); setPhase('listen'); }}
           disabled={segIndex === 0}
           className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100 dark:hover:bg-gray-700"
         >← Prev</button>
@@ -483,7 +498,7 @@ export default function SpeakingPlayer() {
             <div className="flex items-center gap-2">
               <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">📊 Score</p>
               {scoringMethod && <span className={`text-xs px-2 py-0.5 rounded ${
-                scoringMethod === 'mock' ? 'bg-yellow-100 text-yellow-700' :
+                (scoringMethod === 'error' || scoringMethod === 'mic blocked' || scoringMethod === 'no session') ? 'bg-red-100 text-red-700' :
                 scoringMethod === 'browser' ? 'bg-blue-100 text-blue-700' :
                 'bg-green-100 text-green-700'
               }`}>{scoringMethod}</span>}
@@ -530,12 +545,35 @@ export default function SpeakingPlayer() {
                 </button>
               </div>
             )}
-            <div className="flex items-baseline gap-2 mt-2">
-              <span className="text-3xl font-bold text-indigo-600">
-                {segmentScores[segIndex] != null ? Math.round(maxPoints * (segmentScores[segIndex] / 100)) : 0}/{maxPoints} pts
-              </span>
-              <span className="text-gray-500">({segmentScores[segIndex] ?? 0}%)</span>
-            </div>
+            {scoreError ? (
+              <div className="mt-2 px-4 py-3 bg-red-50 border border-red-200 rounded-lg text-center">
+                <p className="text-red-700 font-medium">⚠️ No score recorded</p>
+                <p className="text-red-600 text-sm mt-1">{scoreError}</p>
+              </div>
+            ) : (() => {
+              const best = segmentScores[segIndex] ?? null;
+              const instant = instantScore ?? best ?? 0;
+              const instantPts = Math.round(maxPoints * (instant / 100));
+              const bestPts = best != null ? Math.round(maxPoints * (best / 100)) : instantPts;
+              const isNewBest = best != null && instant >= best;
+              return (
+                <div className="flex flex-col items-center gap-1 mt-2">
+                  {/* This attempt — the instant/current score */}
+                  <div className="flex items-baseline gap-2">
+                    <span className="text-xs uppercase tracking-wide text-gray-400">This attempt</span>
+                    <span className="text-3xl font-bold text-indigo-600">{instantPts}/{maxPoints} pts</span>
+                    <span className="text-gray-500">({instant}%)</span>
+                  </div>
+                  {/* Recorded best — always shown alongside */}
+                  <div className="flex items-baseline gap-2 text-sm">
+                    <span className="uppercase tracking-wide text-gray-400">Best</span>
+                    <span className="font-semibold text-gray-700 dark:text-gray-300">{bestPts}/{maxPoints} pts</span>
+                    <span className="text-gray-400">({best ?? 0}%)</span>
+                    {isNewBest && <span className="text-green-600 font-medium">🎉 new best!</span>}
+                  </div>
+                </div>
+              );
+            })()}
             <div className="flex gap-3 mt-3">
               <button onClick={playSegmentAudio} className="px-3 py-2 bg-green-50 text-green-700 rounded-lg text-sm hover:bg-green-100 border border-green-200">
                 🔊 Correct Sentence
