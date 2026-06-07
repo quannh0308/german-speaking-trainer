@@ -242,7 +242,7 @@ export default function SpeakingPlayer() {
     if (!content) return;
     // Accumulate vocabulary from completed segment
     if (contentId && currentSegment?.words) {
-      addWordsFromContent(contentId, currentSegment.words.map(w => ({ german: w.german })));
+      addWordsFromContent(contentId, currentSegment.words.map(w => ({ german: w.german, english: w.english })));
     }
     if (segIndex >= content.segments.length - 1) {
       setPhase('grammar-review');

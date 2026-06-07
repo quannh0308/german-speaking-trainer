@@ -26,14 +26,14 @@ function saveBank(words: VocabWord[]) {
 export function useVocabularyBank() {
   const [vocabulary, setVocabulary] = useState<VocabWord[]>(loadBank);
 
-  const addWordsFromContent = useCallback((contentId: string, words: { german: string }[]) => {
+  const addWordsFromContent = useCallback((contentId: string, words: { german: string; english?: string }[]) => {
     setVocabulary(prev => {
       const existing = new Set(prev.map(w => w.german.toLowerCase()));
       const newWords: VocabWord[] = words
         .filter(w => !existing.has(w.german.toLowerCase()))
         .map(w => ({
           german: w.german,
-          english: '',
+          english: w.english || '',
           contentId,
           firstSeen: new Date().toISOString(),
           timesReviewed: 0,

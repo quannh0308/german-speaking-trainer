@@ -1,0 +1,171 @@
+{
+  "id": "goethe-a1-mock-1",
+  "level": "A1",
+  "title": "Goethe A1 Mock Exam 1",
+  "timeLimit": 60,
+  "sections": [
+    {
+      "id": "hoeren",
+      "name": "Hören",
+      "nameEn": "Listening",
+      "questions": [
+        {
+          "id": "h1",
+          "type": "listening",
+          "audioText": "Der Zug nach München fährt um neun Uhr dreißig ab.",
+          "question": "Wann fährt der Zug ab?",
+          "options": ["Um 9:30 Uhr", "Um 9:00 Uhr", "Um 10:30 Uhr"],
+          "correctAnswer": 0,
+          "points": 2
+        },
+        {
+          "id": "h2",
+          "type": "listening",
+          "audioText": "Guten Tag, ich hätte gerne zwei Brötchen und einen Kaffee.",
+          "question": "Was möchte die Person?",
+          "options": ["Zwei Brötchen und einen Tee", "Zwei Brötchen und einen Kaffee", "Ein Brötchen und einen Kaffee"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h3",
+          "type": "listening",
+          "audioText": "Das Wetter ist heute schön. Es sind zwanzig Grad und die Sonne scheint.",
+          "question": "Wie ist das Wetter?",
+          "options": ["Es regnet", "Es ist sonnig und warm", "Es schneit"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h4",
+          "type": "listening",
+          "audioText": "Entschuldigung, wo ist die nächste Apotheke? Gehen Sie geradeaus und dann links.",
+          "question": "Wohin soll die Person gehen?",
+          "options": ["Rechts und dann geradeaus", "Geradeaus und dann links", "Links und dann rechts"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h5",
+          "type": "listening",
+          "audioText": "Ich arbeite von Montag bis Freitag. Am Wochenende habe ich frei.",
+          "question": "Wann arbeitet die Person nicht?",
+          "options": ["Am Montag", "Am Wochenende", "Am Freitag"],
+          "correctAnswer": 1,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "name": "Lesen",
+      "nameEn": "Reading",
+      "questions": [
+        {
+          "id": "l1",
+          "type": "reading",
+          "text": "Öffnungszeiten: Montag bis Freitag 8:00–18:00 Uhr. Samstag 9:00–14:00 Uhr. Sonntag geschlossen.",
+          "question": "Wann kann man am Samstag kommen?",
+          "options": ["Von 8 bis 18 Uhr", "Von 9 bis 14 Uhr", "Gar nicht"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l2",
+          "type": "reading",
+          "text": "Liebe Maria, ich komme am Dienstag um 15 Uhr zu dir. Wir können zusammen Kaffee trinken. Bis dann! Deine Anna",
+          "question": "Was möchte Anna am Dienstag machen?",
+          "options": ["Arbeiten gehen", "Maria besuchen und Kaffee trinken", "Ins Kino gehen"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l3",
+          "type": "reading",
+          "text": "Zimmer frei! Schönes Zimmer in 3er-WG. 20 m², Küche und Bad zusammen. 350 Euro warm. Nähe U-Bahn.",
+          "question": "Was kostet das Zimmer?",
+          "options": ["250 Euro", "350 Euro", "450 Euro"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l4",
+          "type": "reading",
+          "text": "Achtung! Der Deutschkurs am Mittwoch fällt aus. Der nächste Kurs ist am Freitag um 10 Uhr im Raum 205.",
+          "question": "Wann ist der nächste Deutschkurs?",
+          "options": ["Am Mittwoch", "Am Freitag um 10 Uhr", "Am Montag"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l5",
+          "type": "reading",
+          "text": "Mein Name ist Thomas. Ich bin 28 Jahre alt und komme aus Berlin. Ich bin Lehrer und spreche Deutsch und Englisch.",
+          "question": "Was ist Thomas von Beruf?",
+          "options": ["Student", "Arzt", "Lehrer"],
+          "correctAnswer": 2,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "name": "Schreiben",
+      "nameEn": "Writing",
+      "questions": [
+        {
+          "id": "s1",
+          "type": "writing-form",
+          "instruction": "Füllen Sie das Anmeldeformular aus.",
+          "fields": [
+            { "label": "Vorname", "key": "firstName", "placeholder": "Ihr Vorname" },
+            { "label": "Nachname", "key": "lastName", "placeholder": "Ihr Nachname" },
+            { "label": "Straße und Hausnummer", "key": "street", "placeholder": "z.B. Berliner Str. 5" },
+            { "label": "Postleitzahl und Stadt", "key": "city", "placeholder": "z.B. 10115 Berlin" },
+            { "label": "Telefonnummer", "key": "phone", "placeholder": "z.B. 030 12345678" }
+          ],
+          "points": 5
+        },
+        {
+          "id": "s2",
+          "type": "writing-message",
+          "instruction": "Schreiben Sie eine kurze Nachricht an Ihren Freund. Sie können nicht zum Abendessen kommen. Schreiben Sie: Warum können Sie nicht kommen? Wann haben Sie Zeit? Was möchten Sie stattdessen machen?",
+          "keywords": ["nicht kommen", "kann nicht", "leider", "Zeit", "Woche", "treffen", "Tag", "morgen", "arbeiten", "krank"],
+          "minSentences": 3,
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "name": "Sprechen",
+      "nameEn": "Speaking",
+      "questions": [
+        {
+          "id": "sp1",
+          "type": "speaking",
+          "instruction": "Stellen Sie sich vor. Sagen Sie: Ihren Namen, woher Sie kommen, wo Sie wohnen, und was Sie beruflich machen.",
+          "expectedTopics": ["Name", "Herkunft", "Wohnort", "Beruf"],
+          "exampleAnswer": "Ich heiße Maria. Ich komme aus Spanien. Ich wohne in Berlin. Ich bin Studentin.",
+          "points": 5
+        },
+        {
+          "id": "sp2",
+          "type": "speaking",
+          "instruction": "Stellen Sie Fragen zum Thema 'Einkaufen'. Fragen Sie nach: dem Preis, der Größe, und der Farbe.",
+          "expectedTopics": ["Preis", "Größe", "Farbe"],
+          "exampleAnswer": "Was kostet das? Haben Sie das in Größe M? Gibt es das auch in Blau?",
+          "points": 5
+        },
+        {
+          "id": "sp3",
+          "type": "speaking",
+          "instruction": "Situation: Sie sind im Restaurant. Bestellen Sie ein Getränk und ein Essen. Fragen Sie nach der Rechnung.",
+          "expectedTopics": ["Getränk", "Essen", "Rechnung"],
+          "exampleAnswer": "Ich hätte gerne ein Wasser und eine Suppe, bitte. Kann ich bitte die Rechnung haben?",
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,6 @@
+import { useEffect } from 'react'
 import { Routes, Route } from 'react-router-dom'
+import { seedVocabularyBank } from './hooks/useVocabularySeed'
 import Layout from './components/Layout'
 import ProtectedRoute from './components/ProtectedRoute'
 import LoginPage from './components/LoginPage'
@@ -15,8 +17,14 @@ import JourneyPage from './pages/JourneyPage'
 import ProfilePage from './pages/ProfilePage'
 import ConversationsPage from './pages/ConversationsPage'
 import DialogPlayer from './pages/DialogPlayer'
+import ExamsPage from './pages/ExamsPage'
+import ExamSession from './pages/ExamSession'
+import WritingPage from './pages/WritingPage'
+import WritingExercise from './pages/WritingExercise'
 
 function App() {
+  useEffect(() => { seedVocabularyBank() }, [])
+
   return (
     <Routes>
       <Route path="/login" element={<LoginPage />} />
@@ -34,6 +42,10 @@ function App() {
           <Route path="/journey" element={<JourneyPage />} />
           <Route path="/conversations" element={<ConversationsPage />} />
           <Route path="/conversations/:dialogId" element={<DialogPlayer />} />
+          <Route path="/writing" element={<WritingPage />} />
+          <Route path="/writing/:type" element={<WritingExercise />} />
+          <Route path="/exams" element={<ExamsPage />} />
+          <Route path="/exams/:examId" element={<ExamSession />} />
           <Route path="/profile" element={<ProfilePage />} />
         </Route>
       </Route>

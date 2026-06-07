@@ -44,6 +44,12 @@ function Layout() {
                 <NavLink to="/conversations" className={linkClasses}>
                   Conversations
                 </NavLink>
+                <NavLink to="/exams" className={linkClasses}>
+                  Exams
+                </NavLink>
+                <NavLink to="/writing" className={linkClasses}>
+                  Writing
+                </NavLink>
                 <NavLink to="/settings" className={linkClasses}>
                   Settings
                 </NavLink>
