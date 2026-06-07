@@ -50,7 +50,8 @@ export default function DrillSession() {
     let correct = false;
     if (question.type === 'sentence-builder') {
       const validAnswers = Array.isArray(question.answer) ? question.answer : [question.answer];
-      correct = validAnswers.some((a: string) => a.toLowerCase() === answer.toLowerCase());
+      const strip = (s: string) => s.toLowerCase().replace(/[?.!,;:'"]/g, '').trim();
+      correct = validAnswers.some((a: string) => strip(a) === strip(answer));
     } else {
       const expected = Array.isArray(question.answer) ? question.answer[0] : question.answer;
       correct = expected.toLowerCase() === answer.toLowerCase();
