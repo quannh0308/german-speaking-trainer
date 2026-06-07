@@ -120,19 +120,20 @@ export default function VocabularyPage() {
             <p className="text-3xl font-bold mb-6 dark:text-white">{current.german}</p>
             <button onClick={() => speak(current.german)} className="text-indigo-600 text-sm mb-4 hover:underline block mx-auto">🔊 Listen</button>
             {!revealed ? (
-              <form onSubmit={e => { e.preventDefault(); setRevealed(true); }} className="flex gap-2">
+              <form onSubmit={e => {
+                e.preventDefault();
+                const input = (document.getElementById("vocab-answer") as HTMLInputElement)?.value || "";
+                const correct = input.trim().toLowerCase() === (current.english || "").trim().toLowerCase();
+                setSelectedAnswer({ opt: input, correct });
+                setRevealed(true);
+              }} className="flex gap-2">
                 <input type="text" id="vocab-answer" autoFocus className="flex-1 px-3 py-2 border rounded-lg dark:bg-gray-700 dark:border-gray-600 dark:text-white" placeholder="Type translation..." />
                 <button type="submit" className="px-4 py-2 bg-indigo-600 text-white rounded-lg">Check</button>
               </form>
             ) : (
               <div>
-                <p className="text-sm text-gray-500 mb-1">Correct answer:</p>
-                <p className="text-lg font-bold text-green-700 dark:text-green-400 mb-3">{current.english || "(unknown)"}</p>
-                <p className="text-sm text-gray-500 mb-2">Did you get it right?</p>
-                <div className="flex gap-3 justify-center">
-                  <button onClick={() => setSelectedAnswer({ opt: "typed", correct: false })} className="px-5 py-2 bg-red-100 text-red-700 rounded-lg font-medium">u274c No</button>
-                  <button onClick={() => setSelectedAnswer({ opt: "typed", correct: true })} className="px-5 py-2 bg-green-100 text-green-700 rounded-lg font-medium">u2705 Yes</button>
-                </div>
+                <p className="text-sm text-gray-500 mb-1">Your answer: <span className="font-medium dark:text-white">{selectedAnswer?.opt || ""}</span></p>
+                <p className="text-sm text-gray-500 mb-1">Correct answer: <span className="font-bold text-green-700 dark:text-green-400">{current.english || "(unknown)"}</span></p>
               </div>
             )}
           </div>
