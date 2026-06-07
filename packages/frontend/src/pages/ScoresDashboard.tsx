@@ -35,11 +35,14 @@ function ScoresDashboard() {
           setWeeklyData(weeklyResult.weeks);
         }
       } catch {
-        // Fall back to localStorage scores
+        // Fall back to localStorage scores (rounded)
         if (!cancelled) {
           const stored = localStorage.getItem('mock-scores');
           if (stored) {
             const localSummary = JSON.parse(stored) as ScoresSummary;
+            localSummary.cumulative.totalScore = Math.round(localSummary.cumulative.totalScore);
+            localSummary.cumulative.totalMaxScore = Math.round(localSummary.cumulative.totalMaxScore);
+            localSummary.recentScores = localSummary.recentScores.map(s => ({ ...s, totalScore: Math.round(s.totalScore) }));
             setSummary(localSummary);
           } else {
             setSummary({
