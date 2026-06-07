@@ -1,8 +1,9 @@
-import { useState, useMemo, useCallback } from 'react';
+import { useState, useMemo, useCallback, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useVocabularyBank } from '../hooks/useVocabularyBank';
 import { useSpacedRepetition } from '../hooks/useSpacedRepetition';
 import { useTTS } from '../hooks/useTTS';
+import { saveActivityScore } from '../services/activity-scores';
 
 type Tab = 'all' | 'new' | 'learning' | 'mastered';
 type Mode = 'list' | 'practice';
@@ -20,6 +21,8 @@ export default function VocabularyPage() {
   const [flashcardIdx, setFlashcardIdx] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<{opt: string; correct: boolean} | null>(null);
   const [revealed, setRevealed] = useState(false);
+  const [correctCount, setCorrectCount] = useState(0);
+  const scoreSavedRef = useRef(false);
 
   const dueCount = getDueWords().length;
 
@@ -40,6 +43,7 @@ export default function VocabularyPage() {
   const handlePracticeAnswer = useCallback((correct: boolean) => {
     const word = practiceWords[flashcardIdx];
     if (!word) return;
+    if (correct) setCorrectCount(c => c + 1);
     const newMastery = correct
       ? Math.min(3, word.mastery + 1) as 0|1|2|3
       : Math.max(0, word.mastery - 1) as 0|1|2|3;
@@ -69,13 +73,38 @@ export default function VocabularyPage() {
     const correct = c.english || c.german;
     return [correct, ...wrong].sort(() => Math.random() - 0.5);
   }, [flashcardIdx, practiceWords]);
+
+  const listenOptions = useMemo(() => {
+    const c = practiceWords[flashcardIdx];
+    if (!c) return [];
+    const others = practiceWords.filter(w => w.german !== c.german);
+    const wrong = [...others].sort(() => Math.random() - 0.5).slice(0, 3).map(w => w.german);
+    return [c.german, ...wrong].sort(() => Math.random() - 0.5);
+  }, [flashcardIdx, practiceWords]);
+
+  // Auto-play audio for listen-and-pick game type
+  const lastSpokenIdx = useRef(-1);
+  useEffect(() => {
+    if (mode === 'practice') {
+      const gameType = flashcardIdx % 3;
+      const current = practiceWords[flashcardIdx];
+      if (gameType === 2 && current && lastSpokenIdx.current !== flashcardIdx) {
+        lastSpokenIdx.current = flashcardIdx;
+        speak(current.german);
+      }
+    }
+  }, [flashcardIdx, mode, practiceWords, speak]);
   if (mode === 'practice') {
     const current = practiceWords[flashcardIdx];
     if (!current) {
+      if (!scoreSavedRef.current) {
+        scoreSavedRef.current = true;
+        saveActivityScore('vocabulary', correctCount, practiceWords.length, { wordsReviewed: practiceWords.length, mode: 'rotating' });
+      }
       return (
         <div className="text-center py-16">
           <p className="text-xl mb-4 dark:text-white">Practice complete! 🎉</p>
-          <button onClick={() => { if (selectedAnswer) return; setMode('list'); setFlashcardIdx(0); }}
+          <button onClick={() => { if (selectedAnswer) return; setMode('list'); setFlashcardIdx(0); setCorrectCount(0); scoreSavedRef.current = false; }}
             className="px-4 py-2 bg-indigo-600 text-white rounded-md">
             Back to List
           </button>
@@ -145,7 +174,7 @@ export default function VocabularyPage() {
             <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">Listen and pick the correct word:</p>
             <button onClick={() => speak(current.german)} className="text-4xl mb-6 block mx-auto hover:scale-110 transition">🔊</button>
             <div className="grid grid-cols-2 gap-3">
-              {[current.german, ...practiceWords.filter(w => w.german !== current.german).sort(() => Math.random() - 0.5).slice(0, 3).map(w => w.german)].sort(() => Math.random() - 0.5).map((word, i) => (
+              {listenOptions.map((word, i) => (
                 <button key={i} onClick={() => {
                   if (selectedAnswer) return;
                   const correct = word === current.german;

@@ -7,204 +7,301 @@ import type {
   ScoresSummary,
   WeeklyScoreEntry,
 } from '../services/api-provider';
+import { getActivitySummaries, getActivityHistory } from '../services/activity-scores';
+import type { ActivitySummary, ActivityScore, ActivityType } from '../services/activity-scores';
 import CumulativeScore from '../components/scores/CumulativeScore';
 import WeeklyChart from '../components/scores/WeeklyChart';
 import ContentScoreList from '../components/scores/ContentScoreList';
 
+const ACTIVITY_META: Record<string, { icon: string; label: string }> = {
+  speaking: { icon: '🗣️', label: 'Speaking' },
+  vocabulary: { icon: '📚', label: 'Vocabulary' },
+  grammar: { icon: '📝', label: 'Grammar' },
+  dialog: { icon: '💬', label: 'Conversations' },
+  exam: { icon: '🎓', label: 'Exams' },
+  writing: { icon: '✍️', label: 'Writing' },
+};
+
+const WEIGHTS: Record<string, number> = {
+  speaking: 0.3,
+  vocabulary: 0.2,
+  grammar: 0.2,
+  dialog: 0.15,
+  exam: 0.1,
+  writing: 0.05,
+};
+
+function relativeTime(iso: string): string {
+  if (!iso) return 'Never';
+  const diff = Date.now() - new Date(iso).getTime();
+  const mins = Math.floor(diff / 60000);
+  if (mins < 1) return 'Just now';
+  if (mins < 60) return `${mins}m ago`;
+  const hrs = Math.floor(mins / 60);
+  if (hrs < 24) return `${hrs}h ago`;
+  const days = Math.floor(hrs / 24);
+  if (days < 7) return `${days}d ago`;
+  return `${Math.floor(days / 7)}w ago`;
+}
+
+function scoreColor(score: number): string {
+  if (score > 80) return 'text-green-600 dark:text-green-400';
+  if (score > 50) return 'text-yellow-600 dark:text-yellow-400';
+  return 'text-red-600 dark:text-red-400';
+}
+
 function ScoresDashboard() {
   const [summary, setSummary] = useState<ScoresSummary | null>(null);
   const [weeklyData, setWeeklyData] = useState<WeeklyScoreEntry[]>([]);
+  const [activityData, setActivityData] = useState<Record<string, ActivitySummary>>({});
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [expandedType, setExpandedType] = useState<string | null>(null);
+  const [historyData, setHistoryData] = useState<ActivityScore[]>([]);
+  const [historyLoading, setHistoryLoading] = useState(false);
+  const [speakingOpen, setSpeakingOpen] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
 
-    async function fetchScores() {
+    async function fetchAll() {
       setLoading(true);
-      setError(null);
-
       try {
-        const [summaryResult, weeklyResult] = await Promise.all([
+        const [summaryResult, weeklyResult, activities] = await Promise.allSettled([
           getScoresSummary(),
           getWeeklyScores(),
+          getActivitySummaries(),
         ]);
 
-        if (!cancelled) {
-          setSummary(summaryResult);
-          setWeeklyData(weeklyResult.weeks);
-        }
-      } catch {
-        // Fall back to localStorage scores (rounded)
-        if (!cancelled) {
+        if (cancelled) return;
+
+        if (summaryResult.status === 'fulfilled') {
+          setSummary(summaryResult.value);
+        } else {
           const stored = localStorage.getItem('mock-scores');
           if (stored) {
             const localSummary = JSON.parse(stored) as ScoresSummary;
             localSummary.cumulative.totalScore = Math.round(localSummary.cumulative.totalScore);
             localSummary.cumulative.totalMaxScore = Math.round(localSummary.cumulative.totalMaxScore);
-            localSummary.recentScores = localSummary.recentScores.map(s => ({ ...s, totalScore: Math.round(s.totalScore) }));
             setSummary(localSummary);
-            // Compute weekly from recentScores
-            const weeks: Record<string, { weeklyScore: number; sessionsCompleted: number }> = {};
-            for (const s of localSummary.recentScores || []) {
-              const d = new Date(s.completedAt);
-              const oneJan = new Date(d.getFullYear(), 0, 1);
-              const wk = Math.ceil(((d.getTime() - oneJan.getTime()) / 86400000 + oneJan.getDay() + 1) / 7);
-              const key = `${d.getFullYear()}-W${String(wk).padStart(2, '0')}`;
-              if (!weeks[key]) weeks[key] = { weeklyScore: 0, sessionsCompleted: 0 };
-              weeks[key].weeklyScore += Math.round(s.totalScore);
-              weeks[key].sessionsCompleted++;
-            }
-            setWeeklyData(Object.entries(weeks).map(([yearWeek, v]) => ({ yearWeek, ...v })).sort((a, b) => a.yearWeek.localeCompare(b.yearWeek)));
-          } else {
-            setSummary({
-              cumulative: { totalScore: 0, totalMaxScore: 0, contentItemsCompleted: 0 },
-              weekly: { yearWeek: new Date().toISOString().slice(0, 4) + '-W' + String(Math.ceil((Date.now() - new Date(new Date().getFullYear(), 0, 1).getTime()) / 604800000)).padStart(2, '0'), weeklyScore: 0, sessionsCompleted: 0 },
-              recentScores: [],
-            });
-            setWeeklyData([]);
           }
         }
-      } finally {
-        if (!cancelled) {
-          setLoading(false);
+
+        if (weeklyResult.status === 'fulfilled') {
+          setWeeklyData(weeklyResult.value.weeks);
         }
+
+        if (activities.status === 'fulfilled') {
+          setActivityData(activities.value);
+        }
+      } finally {
+        if (!cancelled) setLoading(false);
       }
     }
 
-    fetchScores();
-
-    return () => {
-      cancelled = true;
-    };
+    fetchAll();
+    return () => { cancelled = true; };
   }, []);
 
-  // Loading state
+  async function toggleHistory(type: string) {
+    if (expandedType === type) {
+      setExpandedType(null);
+      return;
+    }
+    setExpandedType(type);
+    setHistoryLoading(true);
+    try {
+      const history = await getActivityHistory(type as ActivityType, 10);
+      setHistoryData(history);
+    } catch {
+      setHistoryData([]);
+    } finally {
+      setHistoryLoading(false);
+    }
+  }
+
   if (loading) {
     return (
       <div className="flex items-center justify-center py-16">
         <div className="h-8 w-8 animate-spin rounded-full border-4 border-indigo-600 border-t-transparent" />
-        <span className="ml-3 text-gray-600">Loading scores...</span>
+        <span className="ml-3 text-gray-600 dark:text-gray-300">Loading scores...</span>
       </div>
     );
   }
 
-  // Error state
-  if (error) {
-    return (
-      <div className="rounded-md bg-red-50 p-4 text-sm text-red-700">
-        <p className="font-medium">Error loading scores</p>
-        <p className="mt-1">{error}</p>
-      </div>
-    );
+  // Compute overall weighted score
+  const speakingAvg = summary && summary.cumulative.totalMaxScore > 0
+    ? Math.round((summary.cumulative.totalScore / summary.cumulative.totalMaxScore) * 100)
+    : 0;
+
+  const categoryScores: Record<string, number> = { speaking: speakingAvg };
+  for (const [type, s] of Object.entries(activityData)) {
+    categoryScores[type] = s.averageScore;
   }
 
-  // No data yet
-  if (!summary) {
-    return (
-      <div className="text-center py-16 text-gray-500">
-        <p className="text-lg font-medium">No score data available</p>
-        <p className="mt-1 text-sm">
-          Complete a speaking session to start tracking your progress.
-        </p>
-      </div>
-    );
+  let weightedSum = 0;
+  let weightTotal = 0;
+  for (const [type, weight] of Object.entries(WEIGHTS)) {
+    const score = categoryScores[type];
+    if (score !== undefined && score > 0) {
+      weightedSum += score * weight;
+      weightTotal += weight;
+    }
   }
+  const overallScore = weightTotal > 0 ? Math.round(weightedSum / weightTotal) : 0;
 
-  const percentage =
-    summary.cumulative.totalMaxScore > 0
-      ? Math.round(
-          (summary.cumulative.totalScore / summary.cumulative.totalMaxScore) *
-            100
-        )
-      : 0;
+  // SVG ring for overall
+  const radius = 54;
+  const strokeWidth = 10;
+  const circumference = 2 * Math.PI * radius;
+  const strokeDashoffset = circumference - (overallScore / 100) * circumference;
 
-  // Calculate streak: consecutive weeks with non-zero scores from most recent
-  const streakCount = calculateStreak(weeklyData);
+  // Build card data for all 6 types
+  const cardTypes = ['speaking', 'vocabulary', 'grammar', 'dialog', 'exam', 'writing'];
 
   return (
     <div>
-      <h2 className="text-2xl font-bold text-gray-900">Scores Dashboard</h2>
-      <p className="mt-2 text-gray-600">
-        Track your pronunciation scores, view weekly progress, and see detailed
-        breakdowns per content item.
+      <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">Scores Dashboard</h2>
+      <p className="mt-2 text-gray-600 dark:text-gray-400">
+        Track your progress across all learning activities.
       </p>
 
-      {/* Top row: Cumulative score + This Week summary */}
-      <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
-        <CumulativeScore data={summary.cumulative} />
-
-        {/* This Week summary card */}
-        <div className="rounded-lg bg-white p-6 shadow">
-          <h3 className="text-lg font-semibold text-gray-900">This Week</h3>
-          <div className="mt-4 grid grid-cols-3 gap-4">
-            <div>
-              <p className="text-sm text-gray-500">Score</p>
-              <p className="text-2xl font-bold text-indigo-600">
-                {summary.weekly.weeklyScore}
-              </p>
-            </div>
-            <div>
-              <p className="text-sm text-gray-500">Sessions</p>
-              <p className="text-2xl font-bold text-gray-900">
-                {summary.weekly.sessionsCompleted}
-              </p>
-            </div>
-            <div>
-              <p className="text-sm text-gray-500">Streak</p>
-              <p className="text-2xl font-bold text-orange-500">
-                {streakCount} {streakCount === 1 ? 'week' : 'weeks'}
-              </p>
+      {/* Overall Score */}
+      <div className="mt-8 rounded-lg bg-white dark:bg-gray-800 p-6 shadow">
+        <h3 className="text-lg font-semibold text-gray-900 dark:text-gray-100">Overall Score</h3>
+        <div className="mt-4 flex items-center gap-6">
+          <div className="relative flex-shrink-0">
+            <svg width="128" height="128" viewBox="0 0 128 128" className="transform -rotate-90" aria-hidden="true">
+              <circle cx="64" cy="64" r={radius} fill="none" stroke="currentColor" strokeWidth={strokeWidth} className="text-gray-200 dark:text-gray-700" />
+              <circle cx="64" cy="64" r={radius} fill="none" stroke="#4f46e5" strokeWidth={strokeWidth} strokeLinecap="round" strokeDasharray={circumference} strokeDashoffset={strokeDashoffset} className="transition-all duration-500" />
+            </svg>
+            <div className="absolute inset-0 flex items-center justify-center">
+              <span className="text-2xl font-bold text-indigo-600 dark:text-indigo-400">{overallScore}%</span>
             </div>
           </div>
-          <div className="mt-4">
-            <p className="text-sm text-gray-500">Overall Progress</p>
-            <div className="mt-1 h-2 w-full rounded-full bg-gray-200">
-              <div
-                className="h-2 rounded-full bg-indigo-600 transition-all"
-                style={{ width: `${Math.min(percentage, 100)}%` }}
-              />
-            </div>
-            <p className="mt-1 text-xs text-gray-500">{percentage}% complete</p>
+          <div>
+            <p className="text-sm text-gray-500 dark:text-gray-400">Weighted average across all activities</p>
+            <p className="mt-1 text-xs text-gray-400 dark:text-gray-500">
+              Speaking 30% · Vocabulary 20% · Grammar 20% · Conversations 15% · Exams 10% · Writing 5%
+            </p>
           </div>
         </div>
       </div>
 
-      {/* Weekly chart */}
-      <div className="mt-6">
-        <WeeklyChart data={weeklyData} />
+      {/* Category Cards Grid */}
+      <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+        {cardTypes.map(type => {
+          const meta = ACTIVITY_META[type];
+          const actSummary = type === 'speaking'
+            ? { type: 'speaking', totalAttempts: summary?.cumulative.contentItemsCompleted ?? 0, averageScore: speakingAvg, bestScore: speakingAvg, lastAttempt: '' }
+            : activityData[type];
+          const hasData = actSummary && actSummary.totalAttempts > 0;
+          const avg = hasData ? actSummary.averageScore : 0;
+          const isExpanded = expandedType === type;
+
+          return (
+            <div key={type} className="rounded-lg bg-white dark:bg-gray-800 shadow overflow-hidden">
+              <button
+                onClick={() => type !== 'speaking' && toggleHistory(type)}
+                className="w-full p-4 text-left hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors"
+              >
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-3">
+                    <span className="text-2xl">{meta.icon}</span>
+                    <div>
+                      <p className="font-semibold text-gray-900 dark:text-gray-100">{meta.label}</p>
+                      {hasData ? (
+                        <p className="text-xs text-gray-500 dark:text-gray-400">
+                          {actSummary.totalAttempts} sessions · Best: {actSummary.bestScore}%
+                          {actSummary.lastAttempt && ` · ${relativeTime(actSummary.lastAttempt)}`}
+                        </p>
+                      ) : (
+                        <p className="text-xs text-gray-400 dark:text-gray-500">-- No data yet</p>
+                      )}
+                    </div>
+                  </div>
+                  <span className={`text-2xl font-bold ${hasData ? scoreColor(avg) : 'text-gray-300 dark:text-gray-600'}`}>
+                    {hasData ? `${avg}%` : '--'}
+                  </span>
+                </div>
+              </button>
+
+              {/* Expanded history */}
+              {isExpanded && type !== 'speaking' && (
+                <div className="border-t border-gray-100 dark:border-gray-700 px-4 py-3 bg-gray-50 dark:bg-gray-850">
+                  {historyLoading ? (
+                    <p className="text-sm text-gray-500">Loading history...</p>
+                  ) : historyData.length === 0 ? (
+                    <p className="text-sm text-gray-400">No recent activity</p>
+                  ) : (
+                    <div className="space-y-1">
+                      {historyData.map((h, i) => (
+                        <div key={i} className="flex justify-between text-sm">
+                          <span className="text-gray-600 dark:text-gray-300">
+                            {new Date(h.completedAt).toLocaleDateString()}
+                          </span>
+                          <span className={scoreColor(Math.round((h.score / h.maxScore) * 100))}>
+                            {Math.round((h.score / h.maxScore) * 100)}%
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          );
+        })}
       </div>
 
-      {/* Content score list */}
+      {/* Speaking Details (collapsible) */}
       <div className="mt-6">
-        <ContentScoreList scores={summary.recentScores} />
+        <button
+          onClick={() => setSpeakingOpen(!speakingOpen)}
+          className="flex items-center gap-2 text-sm font-medium text-indigo-600 dark:text-indigo-400 hover:text-indigo-800"
+        >
+          <span className={`transition-transform ${speakingOpen ? 'rotate-90' : ''}`}>▶</span>
+          Speaking Details
+        </button>
+
+        {speakingOpen && summary && (
+          <div className="mt-4 space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <CumulativeScore data={summary.cumulative} />
+              <div className="rounded-lg bg-white dark:bg-gray-800 p-6 shadow">
+                <h3 className="text-lg font-semibold text-gray-900 dark:text-gray-100">This Week</h3>
+                <div className="mt-4 grid grid-cols-3 gap-4">
+                  <div>
+                    <p className="text-sm text-gray-500 dark:text-gray-400">Score</p>
+                    <p className="text-2xl font-bold text-indigo-600 dark:text-indigo-400">{summary.weekly.weeklyScore}</p>
+                  </div>
+                  <div>
+                    <p className="text-sm text-gray-500 dark:text-gray-400">Sessions</p>
+                    <p className="text-2xl font-bold text-gray-900 dark:text-gray-100">{summary.weekly.sessionsCompleted}</p>
+                  </div>
+                  <div>
+                    <p className="text-sm text-gray-500 dark:text-gray-400">Streak</p>
+                    <p className="text-2xl font-bold text-orange-500">{calculateStreak(weeklyData)} weeks</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <WeeklyChart data={weeklyData} />
+            <ContentScoreList scores={summary.recentScores} />
+          </div>
+        )}
       </div>
     </div>
   );
 }
 
-/**
- * Calculate streak: count consecutive weeks with non-zero scores,
- * starting from the most recent week and going backwards.
- * Weekly data is sorted by yearWeek (e.g., "2024-W01", "2024-W02").
- */
 function calculateStreak(weeklyData: WeeklyScoreEntry[]): number {
   if (weeklyData.length === 0) return 0;
-
-  // Sort descending by yearWeek so most recent is first
-  const sorted = [...weeklyData].sort((a, b) =>
-    b.yearWeek.localeCompare(a.yearWeek)
-  );
-
+  const sorted = [...weeklyData].sort((a, b) => b.yearWeek.localeCompare(a.yearWeek));
   let streak = 0;
   for (const entry of sorted) {
-    if (entry.weeklyScore > 0) {
-      streak++;
-    } else {
-      break;
-    }
+    if (entry.weeklyScore > 0) streak++;
+    else break;
   }
-
   return streak;
 }
 
