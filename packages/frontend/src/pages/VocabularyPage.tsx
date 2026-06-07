@@ -156,8 +156,12 @@ export default function VocabularyPage() {
           </div>
         )}
 
-        <button onClick={() => { if (selectedAnswer) return; setMode('list'); setFlashcardIdx(0); }}
-          className="mt-4 text-sm text-gray-500 hover:underline">Cancel</button>
+        <div className="flex gap-4 justify-center mt-4">
+          <button onClick={() => { setSelectedAnswer(null); setRevealed(false); setFlashcardIdx(i => i + 1); }}
+            className="text-sm text-indigo-500 hover:underline">Skip u2192</button>
+          <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
+            className="text-sm text-gray-500 hover:underline">Cancel</button>
+        </div>
       </div>
     );
   }
