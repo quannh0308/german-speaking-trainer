@@ -85,7 +85,7 @@ export default function PracticeDrills({ contentId, onComplete }: Props) {
   if (loading) return (
     <div className="text-center py-8">
       <div className="animate-spin w-8 h-8 border-4 border-indigo-600 border-t-transparent rounded-full mx-auto mb-3" />
-      <p className="text-gray-500 dark:text-gray-400">Generating practice drills...</p>
+      <p className="text-gray-500 dark:text-gray-400">Loading practice drills...</p>
     </div>
   );
 
