@@ -1,264 +1,151 @@
-# Data Model
+# Data Model & Storage Architecture
 
-## DynamoDB Design
+_Last updated: 2026-06-07_
 
-All tables use a single-table-style design with generic `pk`/`sk` partition and sort keys. Billing is PAY_PER_REQUEST with point-in-time recovery enabled.
+## Principles
 
-### Tables
+1. **ALL data persisted in AWS** (DynamoDB/S3) — single source of truth
+2. **S3 only for binary audio** — never for structured data
+3. **Bucket names never hardcoded** — resolved from CDK stack outputs
+4. **localStorage is CACHE only** — for offline/performance, never primary
+5. **Audio is regeneratable** — Polly is deterministic (same text + voice = same output)
 
-| Table | Purpose |
-|-------|---------|
-| Content | Content metadata + segments |
-| Scores | Per-session speaking scores |
-| Exercises | Legacy exercises (deprecated) |
-| Translations | Translation cache |
-| Drills | Grammar reviews, practice drills, drill scores |
+---
 
-## Lesson Flow Terminology
+## DynamoDB Tables
 
-| Term | Meaning |
-|------|---------|
-| Topic | Category grouping (travel, food, sports...) |
-| Lesson | One content item with multiple phrases |
-| Phrase | One segment (sentence to listen + speak) |
-| Grammar Review | AI analysis shown after all phrases |
-| Practice Drills | Exercises after grammar review |
+### `GermanTrainer-Storage-Content` (universal content store)
 
-## Entity Types & Key Patterns
+| PK | SK | What |
+|----|-----|------|
+| `CONTENT#{id}` | `META` | Content item metadata (title, englishTitle, topic, difficulty, voice, tone, totalSegments, maxScore) |
+| `CONTENT#{id}` | `SEG#{n}` | Segment (germanText, englishTranslation, words[{german, english, startTime, endTime}]) |
+| `GRAMMAR#{id}` | `META` | Grammar drill metadata (title, englishTitle, level, topic, description) |
+| `GRAMMAR#{id}` | `DRILL#{n}` | Individual question (type, prompt, options, answer, explanation) |
+| `DIALOG#{id}` | `META` | Dialog metadata (scenario, scenarioEmoji, level, characters[{name, voice}]) |
+| `DIALOG#{id}` | `TURN#{n}` | Turn (speaker, german, english, prompt?, expected?, alternatives?) |
+| `EXAM#{id}` | `META` | Exam metadata (level, title, timeLimit) |
+| `EXAM#{id}` | `SECTION#{sectionId}` | Section with embedded questions array |
+| `WRITING#{level}` | `EX#{id}` | Writing exercise (type, words/sentence/english, answer, hint, alternatives) |
+| `EXERCISE#{contentId}` | `SET#{setId}` | Pre-generated exercise set (exercises array) |
+| `VOCAB#` | `SEED#{word}` | Vocabulary seed entry (german, english, contentId, partOfSpeech?) |
+| `CURRICULUM#{level}` | `UNIT#{unitId}` | Curriculum unit (title, englishTitle, lessons array) |
 
-### ContentItem
+### `GermanTrainer-Storage-Scores` (user state)
 
-Stores content metadata.
+| PK | SK | What |
+|----|-----|------|
+| `USER#{userId}` | `SCORE#{contentId}#{timestamp}` | Speaking session score |
+| `USER#{userId}` | `SUMMARY#{contentId}` | Best score per content |
+| `USER#{userId}` | `STREAK` | Streak (current, longest, todayCount, dailyGoal, lastActiveDate, totalXP, badges[]) |
+| `USER#{userId}` | `SRS#{word}` | Spaced repetition state (interval, ease, nextReview, repetitions) |
+| `USER#{userId}` | `PROGRESS#{unitId}` | Curriculum progress (lessonsCompleted[], testScore) |
+| `SESSION#{id}` | `META` | Session metadata (contentId, userId, status, createdAt) |
+| `SESSION#{id}` | `SEG#{n}` | Per-segment score (score, wordScores[], method) |
 
-| Field | Type | Description |
-|-------|------|-------------|
-| `PK` | string | `CONTENT#{contentId}` |
-| `SK` | string | `META` |
-| `title` | string | Content title |
-| `topic` | enum | `political` \| `science` \| `daily` |
-| `difficulty` | enum | `beginner` \| `intermediate` \| `advanced` |
-| `mediaType` | enum | `video` \| `audio-with-image` |
-| `mediaUrl` | string | S3 key for media file |
-| `coverImageUrl` | string | S3 key for cover image |
-| `license` | enum | `owned` \| `cc-educational` \| `public-domain` \| `personal-use-only` |
-| `sourceAttribution` | string | Source description |
-| `monetizable` | boolean | Whether content can be commercialized |
-| `totalSegments` | number | Number of segments |
-| `maxScore` | number | Maximum achievable score |
-| `createdAt` | string | ISO 8601 datetime |
+### `GermanTrainer-Storage-Translations` (cache)
 
-### ContentSegment
+| PK | SK | What |
+|----|-----|------|
+| `WORD#{german}` | `LANG#en` | Translation cache (english, ipa, partOfSpeech) |
 
-Stores individual speaking segments within a content item.
+---
 
-| Field | Type | Description |
-|-------|------|-------------|
-| `PK` | string | `CONTENT#{contentId}` |
-| `SK` | string | `SEG#{segmentIndex}` |
-| `germanText` | string | German text for this segment |
-| `englishTranslation` | string | English translation |
-| `startTime` | number | Start time in ms |
-| `endTime` | number | End time in ms |
-| `words` | array | Word-level data (german, english, startTime, endTime) |
+## S3 Bucket: `germantrainer-v2-media-{accountId}`
 
-### Score
-
-Per-session score record.
-
-| Field | Type | Description |
-|-------|------|-------------|
-| `PK` | string | `USER#{userId}` |
-| `SK` | string | `SCORE#CONTENT#{contentId}#SESSION#{sessionId}` |
-| `segmentScores` | array | `[{ segmentIndex, score, maxScore }]` |
-| `totalScore` | number | Sum of segment scores |
-| `maxScore` | number | Maximum possible score |
-| `completedAt` | string | ISO 8601 datetime |
-
-### ScoreSummary (Weekly)
-
-| Field | Type | Description |
-|-------|------|-------------|
-| `PK` | string | `USER#{userId}` |
-| `SK` | string | `SUMMARY#WEEKLY#{yearWeek}` |
-| `weeklyScore` | number | Total score for the week |
-| `sessionsCompleted` | number | Sessions completed that week |
-
-### ScoreSummary (Cumulative)
-
-| Field | Type | Description |
-|-------|------|-------------|
-| `PK` | string | `USER#{userId}` |
-| `SK` | string | `SUMMARY#CUMULATIVE` |
-| `totalScore` | number | All-time total score |
-| `totalMaxScore` | number | All-time max possible |
-| `contentItemsCompleted` | number | Unique items completed |
-
-### Session
-
-Active or completed speaking session.
-
-| Field | Type | Description |
-|-------|------|-------------|
-| `PK` | string | `USER#{userId}` |
-| `SK` | string | `SESSION#{sessionId}` |
-| `sessionId` | string | Unique session ID |
-| `userId` | string | User ID |
-| `contentId` | string | Associated content item |
-| `status` | enum | `active` \| `completed` |
-| `segments` | array | `[{ segmentIndex, score, maxScore, transcribedText, analyzedAt }]` |
-| `createdAt` | string | ISO 8601 datetime |
-| `updatedAt` | string | ISO 8601 datetime (optional) |
-
-### Exercise (ExerciseSet)
-
-Generated exercise set for a session.
-
-| Field | Type | Description |
-|-------|------|-------------|
-| `PK` | string | `EXERCISE#{exerciseId}` |
-| `SK` | string | `META` |
-| `exerciseId` | string | Unique exercise set ID |
-| `sessionId` | string | Associated session |
-| `exercises` | array | Array of exercise objects (vocabulary, fill-blank, listening) |
-| `results` | array | Submitted answers + grading (optional) |
-| `createdAt` | string | ISO 8601 datetime |
-| `submittedAt` | string | ISO 8601 datetime (optional) |
-
-## Local File Format
-
-The `data/` directory mirrors all DynamoDB + S3 data:
+**Contains only binary audio files.** Path convention:
 
 ```
-data/
-├── content/
-│   ├── {contentId}.json          # ContentItem + segments (full record)
-│   └── media/
-│       ├── {contentId}.mp3       # Audio (Git LFS)
-│       ├── {contentId}.mp4       # Video (Git LFS)
-│       ├── {contentId}.jpg       # Cover image (Git LFS)
-│       └── {contentId}/
-│           └── seg-{n}.mp3       # Per-segment audio (Git LFS)
-├── recordings/
-│   └── {sessionId}/
-│       └── seg-{n}.webm          # Learner recordings (Git LFS)
-├── tts-cache/
-│   └── {hash}.mp3                # Cached TTS audio (Git LFS)
-├── scores/
-│   ├── sessions/
-│   │   └── {sessionId}.json      # Session score records
-│   ├── cumulative.json           # Running totals
-│   └── weekly/
-│       └── {year}-W{week}.json   # Weekly summaries
-├── exercises/
-│   └── {exerciseId}.json         # Exercise sets + results
-├── translations/
-│   └── cache.json                # Translation cache
-└── config/
-    ├── preferences.json          # User preferences
-    └── licensing.json            # License type definitions
+content/{contentId}/seg-{n}.mp3     — Polly native speaker audio
+recordings/{userId}/{sessionId}/seg-{n}.webm — user speech recordings
 ```
 
-## Git LFS Tracking
+### Why S3 and not DynamoDB for audio:
+- Binary data, 50-200KB per file
+- DynamoDB item limit is 400KB
+- S3 is cheaper for large objects
+- Served directly to browser via pre-signed URLs or CloudFront
 
-Binary media files are tracked by Git LFS (configured in `.gitattributes`):
+### Account migration for S3:
+- **Audio files: REGENERATE** (Polly is deterministic, ~$0.50, ~5 min)
+- **User recordings: download + re-upload** (non-regeneratable user data)
 
-```
-data/**/*.mp3   filter=lfs diff=lfs merge=lfs -text
-data/**/*.mp4   filter=lfs diff=lfs merge=lfs -text
-data/**/*.webm  filter=lfs diff=lfs merge=lfs -text
-data/**/*.wav   filter=lfs diff=lfs merge=lfs -text
-data/**/*.ogg   filter=lfs diff=lfs merge=lfs -text
-data/**/*.jpg   filter=lfs diff=lfs merge=lfs -text
-data/**/*.png   filter=lfs diff=lfs merge=lfs -text
-```
+---
 
-## Sync Mechanism
+## Account Migration Procedure
 
-### Dual-Write (Lambda → SQS → Sync Worker)
-When Lambda writes to DynamoDB or S3, it also sends a sync event to SQS. A sync worker Lambda processes these events and writes to the sync S3 bucket for later pull.
+```bash
+# ===== BEFORE old account expires =====
 
-### sync:push (Local → AWS)
-- Reads all JSON files → batch-writes to DynamoDB
-- Reads all binary files → uploads to S3
-- Incremental: compares local file hashes against S3 ETags, skips unchanged
-- `--force` flag re-uploads everything
+# 1. Export all DynamoDB data
+npm run sync:pull              # Content/Grammar/Dialogs/Exams/Writing/Exercises/Vocab/Curriculum → data/
+npm run progress:export        # User scores/streaks/SRS/progress → data/progress-backup.json
 
-### sync:pull (AWS → Local)
-- Scans all DynamoDB tables → writes JSON files locally
-- Lists all S3 objects → downloads to matching local paths
-- Preserves S3 key structure as directory structure
+# 2. Save user recordings (non-regeneratable)
+aws s3 sync s3://OLD_BUCKET/recordings/ ./data/s3-recordings/
 
-## Conflict Resolution
+# 3. Commit & push
+git add -A && git commit -m "chore: pre-migration data export" && git push
 
-- **Local is authoritative** (last-write-wins from local perspective)
-- `sync:push` overwrites AWS state with local state
-- `sync:pull` overwrites local state with AWS state
-- No automatic merge — user chooses direction
 
-## localStorage Schema (Frontend)
+# ===== AFTER new burner account created =====
 
-The frontend uses localStorage for client-side persistence:
+# 1. Deploy infrastructure
+ada credentials update --account NEW_ACCOUNT --role IibsAdminAccess-DO-NOT-DELETE --once
+cdk deploy                     # Creates tables + buckets + Lambda + API Gateway
 
-| Key | Type | Purpose |
-|-----|------|---------|
-| `german-trainer:session-checkpoint` | JSON | Session recovery checkpoint (contentId, segmentIndex, scores so far) |
-| `german-trainer:onboarding-complete` | boolean | Whether onboarding has been dismissed |
-| `german-trainer:theme` | `"light"` \| `"dark"` \| `"system"` | Dark mode preference |
-| `german-trainer:playback-speed` | number | Last used playback speed (0.5–1.5) |
+# 2. Import all data
+npm run sync:push              # data/ → DynamoDB (all content types)
+npm run progress:import        # progress-backup.json → Scores table
 
-### Session Checkpoint Format
+# 3. Regenerate audio (~$0.50, ~5 min)
+node scripts/generate-audio-v2.js
 
-```json
-{
-  "sessionId": "string",
-  "contentId": "string",
-  "currentSegment": 3,
-  "segmentScores": [
-    { "segmentIndex": 0, "score": 85, "maxScore": 100 },
-    { "segmentIndex": 1, "score": 72, "maxScore": 100 },
-    { "segmentIndex": 2, "score": 91, "maxScore": 100 }
-  ],
-  "timestamp": "2026-05-14T10:30:00.000Z"
-}
+# 4. Restore user recordings
+aws s3 sync ./data/s3-recordings/ s3://NEW_BUCKET/recordings/
+
+# 5. Deploy frontend
+npm run deploy:frontend
+
+# 6. Verify
+aws dynamodb scan --table-name GermanTrainer-Storage-Content --select COUNT
+aws dynamodb scan --table-name GermanTrainer-Storage-Scores --select COUNT
+aws s3 ls s3://NEW_BUCKET/content/ | wc -l
 ```
 
-Checkpoints are written after each segment completion. On page reload, if a checkpoint exists and is less than 24 hours old, the user is prompted to resume.
+**Total migration time: ~10 minutes. Zero data loss.**
 
-## Drills Table
+---
 
-### Grammar Review (cached per lesson)
+## What Is NOT Stored in AWS (cache/derived only)
 
-| Field | Type | Description |
-|-------|------|-------------|
-| `pk` | string | `LESSON#{contentId}` |
-| `sk` | string | `GRAMMAR` |
-| `data` | object | `{sentenceAnalysis, verbConjugation, nounCases, keyRule, commonMistakes}` |
-| `createdAt` | string | ISO timestamp |
+| Data | Where | Why |
+|------|-------|-----|
+| localStorage vocabulary bank | Browser | Cache of DynamoDB VOCAB# entries + words from speaking sessions |
+| localStorage streak/XP | Browser | Cache of USER# STREAK row. Synced back to DynamoDB on write. |
+| localStorage SRS state | Browser | Cache of USER# SRS# rows. Synced back on write. |
 
-### Practice Drills (cached per lesson)
+These are write-through caches: write to both localStorage (instant UI) AND DynamoDB (persistence). On load: read from DynamoDB, populate localStorage.
 
-| Field | Type | Description |
-|-------|------|-------------|
-| `pk` | string | `LESSON#{contentId}` |
-| `sk` | string | `DRILLS` |
-| `data` | array | 6 exercises: `[{type, question, options, correctAnswer, hint, explanation}]` |
-| `createdAt` | string | ISO timestamp |
+---
 
-### Drill Score (per user per lesson)
+## API Endpoints
 
-| Field | Type | Description |
-|-------|------|-------------|
-| `pk` | string | `DRILL_SCORE#{userId}#{contentId}` |
-| `sk` | string | ISO timestamp |
-| `totalScore` | number | Sum of per-exercise scores |
-| `maxScore` | number | exercises × 100 |
-| `perExercise` | array | `[{index, score, maxScore}]` |
-
-### Drill Scoring Rules
-
-| Attempts | Score |
-|----------|-------|
-| 1st correct | 100% |
-| 2nd correct | 66% |
-| 3rd correct | 33% |
-| Revealed (3 fails) | 0% |
+| Endpoint | Method | Source Table |
+|----------|--------|--------------|
+| `/content` | GET | Content (PK prefix CONTENT#) |
+| `/content/{id}` | GET | Content (CONTENT#{id}) |
+| `/grammar` | GET | Content (PK prefix GRAMMAR#) |
+| `/grammar/{id}` | GET | Content (GRAMMAR#{id}) |
+| `/dialogs` | GET | Content (PK prefix DIALOG#) |
+| `/dialogs/{id}` | GET | Content (DIALOG#{id}) |
+| `/exams` | GET | Content (PK prefix EXAM#) |
+| `/exams/{id}` | GET | Content (EXAM#{id}) |
+| `/writing/{level}` | GET | Content (WRITING#{level}) |
+| `/exercises/{contentId}` | GET | Content (EXERCISE#{contentId}) |
+| `/vocabulary/seed` | GET | Content (PK prefix VOCAB#) |
+| `/curriculum/{level}` | GET | Content (CURRICULUM#{level}) |
+| `/scores` | GET/POST | Scores |
+| `/translate` | POST | Translations (cache) + Bedrock (miss) |
+| `/tts` | POST | Polly → S3 |
+| `/sessions/{id}/analyze` | POST | Transcribe + SageMaker/Bedrock → Scores |
