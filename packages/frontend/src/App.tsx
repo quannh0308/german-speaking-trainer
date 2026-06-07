@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import { seedVocabularyBank } from './hooks/useVocabularySeed'
+import { cleanupVocabulary } from './hooks/useVocabCleanup'
 import { migrateScores } from './hooks/useScoreMigration'
 import Layout from './components/Layout'
 import ProtectedRoute from './components/ProtectedRoute'
@@ -24,7 +25,7 @@ import WritingPage from './pages/WritingPage'
 import WritingExercise from './pages/WritingExercise'
 
 function App() {
-  useEffect(() => { migrateScores(); seedVocabularyBank(); }, [])
+  useEffect(() => { migrateScores(); seedVocabularyBank(); cleanupVocabulary(); }, [])
 
   return (
     <Routes>
