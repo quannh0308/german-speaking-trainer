@@ -50,7 +50,7 @@ export default function DrillSession() {
     let correct = false;
     if (question.type === 'sentence-builder') {
       const validAnswers = Array.isArray(question.answer) ? question.answer : [question.answer];
-      const strip = (s: string) => s.toLowerCase().replace(/[?.!,;:'"]/g, '').trim();
+      const strip = (s: string) => s.toLowerCase().replace(/[?.!,;:'"]/g, '').replace(/\s+/g, ' ').trim();
       correct = validAnswers.some((a: string) => strip(a) === strip(answer));
     } else {
       const expected = Array.isArray(question.answer) ? question.answer[0] : question.answer;
@@ -170,7 +170,7 @@ export default function DrillSession() {
               ))}
             </div>
             <div className="flex flex-wrap gap-2 justify-center mb-4">
-              {question!.options.filter((w: string) => !sentenceWords.includes(w) || sentenceWords.filter((x: string) => x === w).length < question!.options!.filter((x: string) => x === w).length)
+              {question!.options.filter((w: string) => !/^[?.!,;:]$/.test(w) && !sentenceWords.includes(w) || sentenceWords.filter((x: string) => x === w).length < question!.options!.filter((x: string) => x === w).length)
                 .map((w: string, i: number) => (
                   <button key={i} onClick={() => setSentenceWords(ws => [...ws, w])}
                     className="px-3 py-1.5 bg-gray-100 dark:bg-gray-700 rounded text-sm font-medium dark:text-white hover:bg-gray-200 dark:hover:bg-gray-600">
