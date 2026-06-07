@@ -60,6 +60,14 @@ export default function VocabularyPage() {
     );
   }
 
+  const practiceOptions = useMemo(() => {
+    const c = practiceWords[flashcardIdx];
+    if (!c) return [];
+    const others = practiceWords.filter(w => w.german !== c.german && w.english);
+    const wrong = [...others].sort(() => Math.random() - 0.5).slice(0, 3).map(w => w.english || w.german);
+    const correct = c.english || c.german;
+    return [correct, ...wrong].sort(() => Math.random() - 0.5);
+  }, [flashcardIdx, practiceWords]);
   if (mode === 'practice') {
     const current = practiceWords[flashcardIdx];
     if (!current) {
@@ -77,13 +85,6 @@ export default function VocabularyPage() {
     // Rotate game types based on index
     const gameType = flashcardIdx % 3; // 0=multiple-choice, 1=type-answer, 2=listen-pick
 
-    // Get 3 random wrong answers from other words
-    const options = useMemo(() => {
-      const others = practiceWords.filter(w => w.german !== current.german && w.english);
-      const wrong = [...others].sort(() => Math.random() - 0.5).slice(0, 3).map(w => w.english || w.german);
-      const correct = current.english || current.german;
-      return [correct, ...wrong].sort(() => Math.random() - 0.5);
-    }, [flashcardIdx]);
     return (
       <div className="max-w-md mx-auto py-8 text-center">
         <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
@@ -97,7 +98,7 @@ export default function VocabularyPage() {
             <p className="text-3xl font-bold mb-6 dark:text-white">{current.german}</p>
             <button onClick={() => speak(current.german)} className="text-indigo-600 text-sm mb-6 hover:underline block mx-auto">🔊 Listen</button>
             <div className="grid grid-cols-1 gap-3">
-              {options.map((opt, i) => (
+              {practiceOptions.map((opt, i) => (
                 <button key={i} onClick={() => {
                   const correct = opt === (current.english || current.german);
                   handlePracticeAnswer(correct);
