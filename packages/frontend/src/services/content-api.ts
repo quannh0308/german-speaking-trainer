@@ -50,6 +50,7 @@ export interface ContentListResponse {
   total: number;
   page: number;
   pageSize: number;
+  totalPages?: number;
 }
 
 // --- API Methods ---

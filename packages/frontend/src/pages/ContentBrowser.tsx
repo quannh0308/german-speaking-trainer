@@ -22,6 +22,9 @@ function ContentBrowser() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [progress, setProgress] = useState<ProgressMap>({});
+  const [page, setPage] = useState(1);
+  const [totalPages, setTotalPages] = useState(1);
+  const [total, setTotal] = useState(0);
 
   // Fetch user progress
   useEffect(() => {
@@ -49,11 +52,15 @@ function ContentBrowser() {
         if (selectedDifficulty) {
           filters.difficulty = selectedDifficulty;
         }
+        filters.page = String(page);
+        filters.pageSize = '20';
 
         const response = await listContent(filters);
 
         if (!cancelled) {
           setItems(response.items);
+          setTotal(response.total ?? response.items.length);
+          setTotalPages(response.totalPages ?? 1);
         }
       } catch (err) {
         if (!cancelled) {
@@ -73,7 +80,7 @@ function ContentBrowser() {
     return () => {
       cancelled = true;
     };
-  }, [selectedTopic, selectedDifficulty]);
+  }, [selectedTopic, selectedDifficulty, page]);
 
   type PracticeStatus = 'new' | 'in-progress' | 'completed';
 
@@ -103,7 +110,7 @@ function ContentBrowser() {
 
   return (
     <div>
-      <h2 className="text-2xl font-bold text-gray-900">Content Browser ({sortedItems.length})</h2>
+      <h2 className="text-2xl font-bold text-gray-900">Content Browser ({total})</h2>
       <p className="mt-2 text-gray-600">
         Browse German speaking content by topic and difficulty. Select an item to
         start a speaking practice session.
@@ -113,7 +120,7 @@ function ContentBrowser() {
       <div className="mt-6">
         <TopicTabs
           selectedTopic={selectedTopic}
-          onTopicChange={setSelectedTopic}
+          onTopicChange={(t: string | null) => { setSelectedTopic(t); setPage(1); }}
         />
       </div>
 
@@ -125,7 +132,7 @@ function ContentBrowser() {
             <button
               key={d.label}
               type="button"
-              onClick={() => setSelectedDifficulty(d.value)}
+              onClick={() => { setSelectedDifficulty(d.value); setPage(1); }}
               className={`px-3 py-1.5 text-xs font-medium rounded-full transition-colors ${
                 isActive
                   ? 'bg-indigo-600 text-white'
@@ -165,7 +172,7 @@ function ContentBrowser() {
       )}
 
       {/* Content grid */}
-      {!loading && !error && items.length > 0 && (
+      {!loading && !error && items.length > 0 && (<>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {sortedItems.map((item) => (
             <div key={item.id} className="relative">
@@ -174,7 +181,30 @@ function ContentBrowser() {
             </div>
           ))}
         </div>
-      )}
+
+        {/* Pagination */}
+        {totalPages > 1 && (
+          <div className="flex items-center justify-center gap-4 mt-6">
+            <button
+              onClick={() => setPage(p => Math.max(1, p - 1))}
+              disabled={page <= 1}
+              className="px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-700 disabled:opacity-40 hover:bg-gray-200 dark:hover:bg-gray-600 font-medium"
+            >
+              ← Previous
+            </button>
+            <span className="text-sm text-gray-600 dark:text-gray-400">
+              Page {page} of {totalPages}
+            </span>
+            <button
+              onClick={() => setPage(p => Math.min(totalPages, p + 1))}
+              disabled={page >= totalPages}
+              className="px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-700 disabled:opacity-40 hover:bg-gray-200 dark:hover:bg-gray-600 font-medium"
+            >
+              Next →
+            </button>
+          </div>
+        )}
+      </>)}
     </div>
   );
 }
