@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relations-ed0e648c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-ed0e648c-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "each other",
+            "ersatzschlüssel",
+            "can",
+            "fließt"
+          ],
+          "correctAnswer": "each other"
+        },
+        {
+          "id": "vocab-v3-relations-ed0e648c-darf",
+          "type": "vocabulary",
+          "question": "What does \"Darf\" mean?",
+          "options": [
+            "geschichte",
+            "schulformen",
+            "May",
+            "erkältet"
+          ],
+          "correctAnswer": "May"
+        },
+        {
+          "id": "vocab-v3-relations-ed0e648c-schulzeit",
+          "type": "vocabulary",
+          "question": "What does \"Schulzeit\" mean?",
+          "options": [
+            "now",
+            "theorie",
+            "school time",
+            "email"
+          ],
+          "correctAnswer": "school time"
+        },
+        {
+          "id": "vocab-v3-relations-ed0e648c-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "is(compound)",
+            "sturm",
+            "for the",
+            "internationale"
+          ],
+          "correctAnswer": "for the"
+        },
+        {
+          "id": "fill-v3-relations-ed0e648c-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Glückwunsch zum Geburtstag!",
+          "options": [
+            "Menschen",
+            "Welche",
+            "Herzlichen"
+          ],
+          "correctAnswer": "Herzlichen"
+        },
+        {
+          "id": "fill-v3-relations-ed0e648c-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ich mich vorstellen?",
+          "options": [
+            "Darf",
+            "Herzlichen",
+            "tiefste"
+          ],
+          "correctAnswer": "Darf"
+        },
+        {
+          "id": "trans-v3-relations-ed0e648c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"May I introduce myself?\"",
+          "correctAnswer": "Darf ich mich vorstellen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-ed0e648c-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "seite",
+            "steht",
+            "beste",
+            "each other"
+          ],
+          "correctAnswer": "each other"
+        },
+        {
+          "id": "vocab-v3-relations-ed0e648c-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "beobachte",
+            "erde",
+            "I",
+            "sprechen"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-relations-ed0e648c-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "reicht",
+            "he(compound)",
+            "welche",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-relations-ed0e648c-vorstellen",
+          "type": "vocabulary",
+          "question": "What does \"vorstellen\" mean?",
+          "options": [
+            "geplant",
+            "two",
+            "to buy",
+            "introduce"
+          ],
+          "correctAnswer": "introduce"
+        },
+        {
+          "id": "fill-v3-relations-ed0e648c-s0-w1",
+          "type": "fill-blank",
+          "question": "Darf ich ___ vorstellen?",
+          "options": [
+            "Kaution",
+            "mich",
+            "beim"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "fill-v3-relations-ed0e648c-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir kennen uns ___ der Schulzeit.",
+          "options": [
+            "Hauptstraße",
+            "geklingelt",
+            "seit"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "trans-v3-relations-ed0e648c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Happy birthday!\"",
+          "correctAnswer": "Herzlichen Glückwunsch zum Geburtstag!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-fe970728",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-fe970728-man",
+          "type": "vocabulary",
+          "question": "What does \"man\" mean?",
+          "options": [
+            "man",
+            "grundschule",
+            "spielst",
+            "the"
+          ],
+          "correctAnswer": "man"
+        },
+        {
+          "id": "vocab-v3-shopping-fe970728-gesucht",
+          "type": "vocabulary",
+          "question": "What does \"gesucht.\" mean?",
+          "options": [
+            "zusammen",
+            "gesucht",
+            "kosten",
+            "moment"
+          ],
+          "correctAnswer": "gesucht"
+        },
+        {
+          "id": "vocab-v3-shopping-fe970728-wintermantel",
+          "type": "vocabulary",
+          "question": "What does \"Wintermantel\" mean?",
+          "options": [
+            "pause",
+            "gedanken",
+            "fange",
+            "wintermantel"
+          ],
+          "correctAnswer": "wintermantel"
+        },
+        {
+          "id": "vocab-v3-shopping-fe970728-ihn",
+          "type": "vocabulary",
+          "question": "What does \"ihn\" mean?",
+          "options": [
+            "sonnenlicht",
+            "zum",
+            "alle",
+            "ihn"
+          ],
+          "correctAnswer": "ihn"
+        },
+        {
+          "id": "fill-v3-shopping-fe970728-s0-w0",
+          "type": "fill-blank",
+          "question": "___ habe ich nach dem perfekten Wintermantel gesucht.",
+          "options": [
+            "dauern",
+            "Monatelang",
+            "Natürlich"
+          ],
+          "correctAnswer": "Monatelang"
+        },
+        {
+          "id": "fill-v3-shopping-fe970728-s1-w0",
+          "type": "fill-blank",
+          "question": "In ___ kleinen Laden am Marktplatz fand ich ihn endlich.",
+          "options": [
+            "einem",
+            "null",
+            "konkretes"
+          ],
+          "correctAnswer": "einem"
+        },
+        {
+          "id": "trans-v3-shopping-fe970728-s0",
+          "type": "listening",
+          "question": "Translate to German: \"For months I searched for the perfect winter coat.\"",
+          "correctAnswer": "Monatelang habe ich nach dem perfekten Wintermantel gesucht."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-fe970728-ihn",
+          "type": "vocabulary",
+          "question": "What does \"ihn\" mean?",
+          "options": [
+            "ihn",
+            "police",
+            "but",
+            "am"
+          ],
+          "correctAnswer": "ihn"
+        },
+        {
+          "id": "vocab-v3-shopping-fe970728-monatelang",
+          "type": "vocabulary",
+          "question": "What does \"Monatelang\" mean?",
+          "options": [
+            "reichen",
+            "monatelang",
+            "freitag",
+            "unsere"
+          ],
+          "correctAnswer": "monatelang"
+        },
+        {
+          "id": "vocab-v3-shopping-fe970728-endlich",
+          "type": "vocabulary",
+          "question": "What does \"endlich.\" mean?",
+          "options": [
+            "girokonto",
+            "gebe",
+            "I(compound)",
+            "setze"
+          ],
+          "correctAnswer": "I(compound)"
+        },
+        {
+          "id": "vocab-v3-shopping-fe970728-schätze",
+          "type": "vocabulary",
+          "question": "What does \"Schätze\" mean?",
+          "options": [
+            "schaden",
+            "sprechen",
+            "heißen",
+            "schätze"
+          ],
+          "correctAnswer": "schätze"
+        },
+        {
+          "id": "fill-v3-shopping-fe970728-s2-w1",
+          "type": "fill-blank",
+          "question": "Er passte wie ___ und kostete fast nichts.",
+          "options": [
+            "Putzplan",
+            "angegossen",
+            "Dank"
+          ],
+          "correctAnswer": "angegossen"
+        },
+        {
+          "id": "fill-v3-shopping-fe970728-s1-w1",
+          "type": "fill-blank",
+          "question": "In einem ___ Laden am Marktplatz fand ich ihn endlich.",
+          "options": [
+            "kleinen",
+            "durch",
+            "Förderungen"
+          ],
+          "correctAnswer": "kleinen"
+        },
+        {
+          "id": "trans-v3-shopping-fe970728-s2",
+          "type": "listening",
+          "question": "Translate to German: \"It fit like a glove and cost almost nothing.\"",
+          "correctAnswer": "Er passte wie angegossen und kostete fast nichts."
+        }
+      ]
+    }
+  ]
+}

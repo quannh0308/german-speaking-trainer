@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ entscheidet sich alles.",
           "options": [
-            "Heute",
-            "wollen",
-            "Parlament"
+            "Grüßen",
+            "Monat",
+            "Heute"
           ],
           "correctAnswer": "Heute"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Das ___ wartet auf das Ergebnis.",
           "options": [
-            "bezahlen",
-            "Brötchen",
-            "Land"
+            "Land",
+            "Tresor",
+            "auf"
           ],
           "correctAnswer": "Land"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-political-d6625422-s1-w1",
-          "type": "fill-blank",
-          "question": "Das Land ___ auf das Ergebnis.",
-          "options": [
-            "wartet",
-            "Parlament",
-            "neue"
-          ],
-          "correctAnswer": "wartet"
-        },
-        {
           "id": "fill-v2-political-d6625422-s0-w1",
           "type": "fill-blank",
           "question": "Heute ___ sich alles.",
           "options": [
-            "Lösung",
-            "entscheidet",
-            "Guten"
+            "fühle",
+            "Artikel",
+            "entscheidet"
           ],
           "correctAnswer": "entscheidet"
+        },
+        {
+          "id": "fill-v2-political-d6625422-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Spannung ist ___ auszuhalten.",
+          "options": [
+            "kaum",
+            "achtzehn",
+            "entwerten"
+          ],
+          "correctAnswer": "kaum"
         },
         {
           "id": "trans-v2-political-d6625422-s2",

@@ -1,0 +1,145 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-workplace-09edb253",
+    "sk": "META",
+    "id": "v3-workplace-09edb253",
+    "title": "Erster Arbeitstag",
+    "englishTitle": "First Day at Work",
+    "topic": "workplace",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.282Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-workplace-09edb253",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Heute beginnt ein neues Kapitel.",
+      "englishTranslation": "Today a new chapter begins.",
+      "words": [
+        {
+          "german": "Heute",
+          "english": "today",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "beginnt",
+          "english": "beginnt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neues",
+          "english": "neues",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Kapitel.",
+          "english": "kapitel",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-09edb253",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Alle sind freundlich und hilfsbereit.",
+      "englishTranslation": "Everyone is friendly and helpful.",
+      "words": [
+        {
+          "german": "Alle",
+          "english": "alle",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "freundlich",
+          "english": "I(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "hilfsbereit.",
+          "english": "hilfsbereit",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-09edb253",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich werde jeden Tag besser.",
+      "englishTranslation": "I will get better every day.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "werde",
+          "english": "werde",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "jeden",
+          "english": "jeden",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Tag",
+          "english": "tag",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "besser.",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

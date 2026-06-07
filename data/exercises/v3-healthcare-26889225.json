@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-26889225",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-26889225-tablette",
+          "type": "vocabulary",
+          "question": "What does \"Tablette\" mean?",
+          "options": [
+            "nächstes",
+            "tablet",
+            "salary",
+            "draußen"
+          ],
+          "correctAnswer": "tablet"
+        },
+        {
+          "id": "vocab-v3-healthcare-26889225-kopfschmerzen",
+          "type": "vocabulary",
+          "question": "What does \"Kopfschmerzen\" mean?",
+          "options": [
+            "headache",
+            "private",
+            "jedem",
+            "traum"
+          ],
+          "correctAnswer": "headache"
+        },
+        {
+          "id": "vocab-v3-healthcare-26889225-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "a",
+            "satz",
+            "account",
+            "ereignete"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-healthcare-26889225-arzt",
+          "type": "vocabulary",
+          "question": "What does \"Arzt\" mean?",
+          "options": [
+            "doctor",
+            "vielen",
+            "epochen",
+            "werbungskosten"
+          ],
+          "correctAnswer": "doctor"
+        },
+        {
+          "id": "fill-v3-healthcare-26889225-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ verschreibt mir Tabletten.",
+          "options": [
+            "zusammen",
+            "Arzt",
+            "entdeckte"
+          ],
+          "correctAnswer": "Arzt"
+        },
+        {
+          "id": "fill-v3-healthcare-26889225-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Kopfschmerzen seit gestern.",
+          "options": [
+            "habe",
+            "ebenfalls",
+            "etwas"
+          ],
+          "correctAnswer": "habe"
+        },
+        {
+          "id": "trans-v3-healthcare-26889225-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I have had a headache since yesterday.\"",
+          "correctAnswer": "Ich habe Kopfschmerzen seit gestern."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-26889225-mir",
+          "type": "vocabulary",
+          "question": "What does \"mir\" mean?",
+          "options": [
+            "beschützen",
+            "still",
+            "me",
+            "laws"
+          ],
+          "correctAnswer": "me"
+        },
+        {
+          "id": "vocab-v3-healthcare-26889225-täglich",
+          "type": "vocabulary",
+          "question": "What does \"täglich\" mean?",
+          "options": [
+            "personalausweis",
+            "entdeckte",
+            "daily",
+            "party"
+          ],
+          "correctAnswer": "daily"
+        },
+        {
+          "id": "vocab-v3-healthcare-26889225-tabletten",
+          "type": "vocabulary",
+          "question": "What does \"Tabletten\" mean?",
+          "options": [
+            "vielen",
+            "fliegst",
+            "to learn(compound)",
+            "tablets"
+          ],
+          "correctAnswer": "tablets"
+        },
+        {
+          "id": "vocab-v3-healthcare-26889225-dreimal",
+          "type": "vocabulary",
+          "question": "What does \"dreimal\" mean?",
+          "options": [
+            "good",
+            "wichtigste",
+            "three times",
+            "go"
+          ],
+          "correctAnswer": "three times"
+        },
+        {
+          "id": "fill-v3-healthcare-26889225-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich habe ___ seit gestern.",
+          "options": [
+            "öffnet",
+            "Kaufe",
+            "Kopfschmerzen"
+          ],
+          "correctAnswer": "Kopfschmerzen"
+        },
+        {
+          "id": "fill-v3-healthcare-26889225-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Arzt ___ mir Tabletten.",
+          "options": [
+            "Anspruch",
+            "verschreibt",
+            "vielen"
+          ],
+          "correctAnswer": "verschreibt"
+        },
+        {
+          "id": "trans-v3-healthcare-26889225-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I have to take a tablet three times daily.\"",
+          "correctAnswer": "Ich muss dreimal täglich eine Tablette nehmen."
+        }
+      ]
+    }
+  ]
+}

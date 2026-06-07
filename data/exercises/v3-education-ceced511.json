@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-ceced511",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-ceced511-das",
+          "type": "vocabulary",
+          "question": "What does \"Das\" mean?",
+          "options": [
+            "rente",
+            "stieg",
+            "nur",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-education-ceced511-neun",
+          "type": "vocabulary",
+          "question": "What does \"neun\" mean?",
+          "options": [
+            "mache",
+            "I(compound)",
+            "neun",
+            "schlüssel"
+          ],
+          "correctAnswer": "neun"
+        },
+        {
+          "id": "vocab-v3-education-ceced511-ausbildungssystem",
+          "type": "vocabulary",
+          "question": "What does \"Ausbildungssystem\" mean?",
+          "options": [
+            "Can",
+            "where(compound)",
+            "at",
+            "ausbildungssystem"
+          ],
+          "correctAnswer": "ausbildungssystem"
+        },
+        {
+          "id": "vocab-v3-education-ceced511-schulformen",
+          "type": "vocabulary",
+          "question": "What does \"Schulformen.\" mean?",
+          "options": [
+            "schulformen",
+            "and",
+            "retten",
+            "kehrt"
+          ],
+          "correctAnswer": "schulformen"
+        },
+        {
+          "id": "fill-v3-education-ceced511-s0-w0",
+          "type": "fill-blank",
+          "question": "In ___ besteht Schulpflicht für neun Jahre.",
+          "options": [
+            "andere",
+            "mehr",
+            "Deutschland"
+          ],
+          "correctAnswer": "Deutschland"
+        },
+        {
+          "id": "fill-v3-education-ceced511-s1-w0",
+          "type": "fill-blank",
+          "question": "___ der Grundschule gibt es drei weiterführende Schulformen.",
+          "options": [
+            "Nach",
+            "Bezüglich",
+            "runtergehen"
+          ],
+          "correctAnswer": "Nach"
+        },
+        {
+          "id": "trans-v3-education-ceced511-s0",
+          "type": "listening",
+          "question": "Translate to German: \"In Germany there is compulsory education for nine years.\"",
+          "correctAnswer": "In Deutschland besteht Schulpflicht für neun Jahre."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-ceced511-schulformen",
+          "type": "vocabulary",
+          "question": "What does \"Schulformen.\" mean?",
+          "options": [
+            "hiking",
+            "quittung",
+            "schulformen",
+            "alle"
+          ],
+          "correctAnswer": "schulformen"
+        },
+        {
+          "id": "vocab-v3-education-ceced511-deutschland",
+          "type": "vocabulary",
+          "question": "What does \"Deutschland\" mean?",
+          "options": [
+            "good",
+            "deutschland",
+            "ärztliche",
+            "Call"
+          ],
+          "correctAnswer": "deutschland"
+        },
+        {
+          "id": "vocab-v3-education-ceced511-praxis",
+          "type": "vocabulary",
+          "question": "What does \"Praxis.\" mean?",
+          "options": [
+            "how(compound)",
+            "jede",
+            "praxis",
+            "über"
+          ],
+          "correctAnswer": "praxis"
+        },
+        {
+          "id": "vocab-v3-education-ceced511-nach",
+          "type": "vocabulary",
+          "question": "What does \"Nach\" mean?",
+          "options": [
+            "to/after",
+            "gladly",
+            "total",
+            "karte"
+          ],
+          "correctAnswer": "to/after"
+        },
+        {
+          "id": "fill-v3-education-ceced511-s2-w1",
+          "type": "fill-blank",
+          "question": "Das duale ___ kombiniert Theorie und Praxis.",
+          "options": [
+            "Aber",
+            "bewahrt",
+            "Ausbildungssystem"
+          ],
+          "correctAnswer": "Ausbildungssystem"
+        },
+        {
+          "id": "fill-v3-education-ceced511-s1-w1",
+          "type": "fill-blank",
+          "question": "Nach der ___ gibt es drei weiterführende Schulformen.",
+          "options": [
+            "weiß",
+            "Grundschule",
+            "dir"
+          ],
+          "correctAnswer": "Grundschule"
+        },
+        {
+          "id": "trans-v3-education-ceced511-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The dual training system combines theory and practice.\"",
+          "correctAnswer": "Das duale Ausbildungssystem kombiniert Theorie und Praxis."
+        }
+      ]
+    }
+  ]
+}

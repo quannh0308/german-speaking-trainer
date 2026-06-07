@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-sports-6736ab4d-s0-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ jeden Tag.",
-          "options": [
-            "schwimme",
-            "möchte",
-            "zwei"
-          ],
-          "correctAnswer": "schwimme"
-        },
-        {
           "id": "fill-easy-sports-6736ab4d-s3-w0",
           "type": "fill-blank",
           "question": "Wir ___ auf den Berg.",
           "options": [
-            "Brötchen",
             "wandern",
-            "Karte"
+            "bisschen",
+            "stehenbleibt"
           ],
           "correctAnswer": "wandern"
+        },
+        {
+          "id": "fill-easy-sports-6736ab4d-s2-w0",
+          "type": "fill-blank",
+          "question": "Er ___ Fußball mit Freunden.",
+          "options": [
+            "spielt",
+            "soll",
+            "bis"
+          ],
+          "correctAnswer": "spielt"
         },
         {
           "id": "trans-easy-sports-6736ab4d-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-sports-6736ab4d-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich schwimme ___ Tag.",
+          "options": [
+            "jeden",
+            "leer",
+            "runtergehen"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
           "id": "fill-easy-sports-6736ab4d-s1-w1",
           "type": "fill-blank",
           "question": "Du fährst ___ im Park.",
           "options": [
+            "braucht",
             "Fahrrad",
-            "zusammenarbeiten",
-            "möchte"
+            "Aber"
           ],
           "correctAnswer": "Fahrrad"
-        },
-        {
-          "id": "fill-easy-sports-6736ab4d-s2-w1",
-          "type": "fill-blank",
-          "question": "Er spielt ___ mit Freunden.",
-          "options": [
-            "zusammenarbeiten",
-            "Bundestag",
-            "Fußball"
-          ],
-          "correctAnswer": "Fußball"
         },
         {
           "id": "trans-easy-sports-6736ab4d-s2",

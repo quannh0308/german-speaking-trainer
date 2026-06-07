@@ -1,0 +1,187 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-15b2886d",
+    "sk": "META",
+    "id": "v3-housing-15b2886d",
+    "title": "Energiesparen",
+    "englishTitle": "Saving Energy",
+    "topic": "housing",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Daniel",
+    "tone": "poetic",
+    "createdAt": "2026-06-07T18:09:14.609Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-15b2886d",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Wohnung hat drei Zimmer und einen Balkon.",
+      "englishTranslation": "The apartment has three rooms and a balcony.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wohnung",
+          "english": "apartment",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "hat",
+          "english": "has",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "drei",
+          "english": "three",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Zimmer",
+          "english": "rooms",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Balkon",
+          "english": "balcony",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-housing-15b2886d",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Miete beträgt achthundert Euro im Monat.",
+      "englishTranslation": "The rent is eight hundred euros per month.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Miete",
+          "english": "rent",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beträgt",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "achthundert",
+          "english": "eight hundred",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Euro",
+          "english": "euros",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "im",
+          "english": "per",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Monat",
+          "english": "month",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-housing-15b2886d",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich suche eine ruhige Wohnung in der Nähe.",
+      "englishTranslation": "I am looking for a quiet apartment nearby.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "suche",
+          "english": "am looking for",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ruhige",
+          "english": "quiet",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Wohnung",
+          "english": "apartment",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Nähe",
+          "english": "vicinity",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ]
+    }
+  ]
+}

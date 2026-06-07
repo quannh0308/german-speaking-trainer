@@ -1,0 +1,163 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-workplace-6c974d93",
+    "sk": "META",
+    "id": "v3-workplace-6c974d93",
+    "title": "Der Drucker",
+    "englishTitle": "The Printer",
+    "topic": "workplace",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 180,
+    "voiceId": "Hannah",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.281Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-workplace-6c974d93",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Drucker spinnt mal wieder.",
+      "englishTranslation": "The printer is acting up again.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Drucker",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "spinnt",
+          "english": "spinnt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mal",
+          "english": "mal",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wieder.",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-6c974d93",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Es blinkt rot aber niemand weiß warum.",
+      "englishTranslation": "It blinks red but nobody knows why.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "es",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "blinkt",
+          "english": "blinkt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "rot",
+          "english": "rot",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "aber",
+          "english": "but",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "niemand",
+          "english": "niemand",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "weiß",
+          "english": "weiß",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "warum.",
+          "english": "why",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-6c974d93",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich drucke einfach im anderen Stockwerk.",
+      "englishTranslation": "I'll just print on another floor.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "drucke",
+          "english": "drucke",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "einfach",
+          "english": "einfach",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "anderen",
+          "english": "anderen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Stockwerk.",
+          "english": "stockwerk",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-8ae149b9",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-8ae149b9-jahren",
+          "type": "vocabulary",
+          "question": "What does \"Jahren.\" mean?",
+          "options": [
+            "zeit",
+            "jahren",
+            "vielen",
+            "please"
+          ],
+          "correctAnswer": "jahren"
+        },
+        {
+          "id": "vocab-v3-housing-8ae149b9-das",
+          "type": "vocabulary",
+          "question": "What does \"Das\" mean?",
+          "options": [
+            "the",
+            "geehrte",
+            "weiß",
+            "tod"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-housing-8ae149b9-dem",
+          "type": "vocabulary",
+          "question": "What does \"dem\" mean?",
+          "options": [
+            "to learn(compound)",
+            "konjunktiv",
+            "bestanden",
+            "dem"
+          ],
+          "correctAnswer": "dem"
+        },
+        {
+          "id": "vocab-v3-housing-8ae149b9-jede",
+          "type": "vocabulary",
+          "question": "What does \"Jede\" mean?",
+          "options": [
+            "beispiel",
+            "jede",
+            "gesucht",
+            "halfen"
+          ],
+          "correctAnswer": "jede"
+        },
+        {
+          "id": "fill-v3-housing-8ae149b9-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Haus bewahrt Erinnerungen wie ein Tresor.",
+          "options": [
+            "Dieses",
+            "Glück",
+            "Bus"
+          ],
+          "correctAnswer": "Dieses"
+        },
+        {
+          "id": "fill-v3-housing-8ae149b9-s2-w0",
+          "type": "fill-blank",
+          "question": "Im ___ fanden wir alte Briefe aus dem Krieg.",
+          "options": [
+            "anrufen",
+            "Dachboden",
+            "lieber"
+          ],
+          "correctAnswer": "Dachboden"
+        },
+        {
+          "id": "trans-v3-housing-8ae149b9-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My grandparents' house has stood for a hundred years.\"",
+          "correctAnswer": "Das Haus meiner Großeltern steht seit hundert Jahren."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-8ae149b9-tresor",
+          "type": "vocabulary",
+          "question": "What does \"Tresor.\" mean?",
+          "options": [
+            "honig",
+            "bread",
+            "tresor",
+            "greift"
+          ],
+          "correctAnswer": "tresor"
+        },
+        {
+          "id": "vocab-v3-housing-8ae149b9-jede",
+          "type": "vocabulary",
+          "question": "What does \"Jede\" mean?",
+          "options": [
+            "Bundestag",
+            "stärke",
+            "jede",
+            "retten"
+          ],
+          "correctAnswer": "jede"
+        },
+        {
+          "id": "vocab-v3-housing-8ae149b9-haus",
+          "type": "vocabulary",
+          "question": "What does \"Haus\" mean?",
+          "options": [
+            "reichtum",
+            "nächstes",
+            "meinen",
+            "house"
+          ],
+          "correctAnswer": "house"
+        },
+        {
+          "id": "vocab-v3-housing-8ae149b9-dem",
+          "type": "vocabulary",
+          "question": "What does \"dem\" mean?",
+          "options": [
+            "zeit",
+            "dem",
+            "the",
+            "autobahn"
+          ],
+          "correctAnswer": "dem"
+        },
+        {
+          "id": "fill-v3-housing-8ae149b9-s3-w1",
+          "type": "fill-blank",
+          "question": "Dieses ___ bewahrt Erinnerungen wie ein Tresor.",
+          "options": [
+            "Haus",
+            "Alle",
+            "ruhige"
+          ],
+          "correctAnswer": "Haus"
+        },
+        {
+          "id": "fill-v3-housing-8ae149b9-s1-w1",
+          "type": "fill-blank",
+          "question": "Jede ___ knarrt auf ihre eigene Art.",
+          "options": [
+            "Treppenstufe",
+            "Parlament",
+            "eingezogen"
+          ],
+          "correctAnswer": "Treppenstufe"
+        },
+        {
+          "id": "trans-v3-housing-8ae149b9-s2",
+          "type": "listening",
+          "question": "Translate to German: \"In the attic we found old letters from the war.\"",
+          "correctAnswer": "Im Dachboden fanden wir alte Briefe aus dem Krieg."
+        }
+      ]
+    }
+  ]
+}

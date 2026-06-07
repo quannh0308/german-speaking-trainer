@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ Jahr jogge ich jeden Tag.",
           "options": [
+            "Konto",
             "Dieses",
-            "möchte",
-            "Der"
+            "läuft"
           ],
           "correctAnswer": "Dieses"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ Couch ruft schon.",
           "options": [
-            "Meine",
-            "und",
-            "schön"
+            "Haus",
+            "stehenbleibt",
+            "Meine"
           ],
           "correctAnswer": "Meine"
         },
@@ -38,23 +38,23 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-sports-46730ca5-s2-w1",
+          "id": "fill-v2-sports-46730ca5-s0-w1",
           "type": "fill-blank",
-          "question": "Meine ___ ruft schon.",
+          "question": "Dieses ___ jogge ich jeden Tag.",
           "options": [
-            "Couch",
-            "wir",
-            "Danke"
+            "kurz",
+            "Jahr",
+            "konkretes"
           ],
-          "correctAnswer": "Couch"
+          "correctAnswer": "Jahr"
         },
         {
           "id": "fill-v2-sports-46730ca5-s1-w1",
           "type": "fill-blank",
           "question": "Es ist erst der ___ Januar.",
           "options": [
-            "alles",
             "die",
+            "Gute",
             "dritte"
           ],
           "correctAnswer": "dritte"

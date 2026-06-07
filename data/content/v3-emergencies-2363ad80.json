@@ -1,0 +1,270 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-2363ad80",
+    "sk": "META",
+    "id": "v3-emergencies-2363ad80",
+    "title": "Notruf wählen",
+    "englishTitle": "Dialing Emergency",
+    "topic": "emergencies",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 340,
+    "voiceId": "Daniel",
+    "tone": "instructional",
+    "createdAt": "2026-06-07T18:09:02.305Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-2363ad80",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Bei Feuer oder Unfall wählen Sie die eins eins zwei.",
+      "englishTranslation": "For fire or accident dial one one two.",
+      "words": [
+        {
+          "german": "Bei",
+          "english": "bei",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Feuer",
+          "english": "fire",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "oder",
+          "english": "or",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Unfall",
+          "english": "accident",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wählen",
+          "english": "wählen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "zwei.",
+          "english": "zwei",
+          "startTime": 4500,
+          "endTime": 5000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-2363ad80",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Sagen Sie wo Sie sind und was passiert ist.",
+      "englishTranslation": "Say where you are and what happened.",
+      "words": [
+        {
+          "german": "Sagen",
+          "english": "to say",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wo",
+          "english": "where",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "was",
+          "english": "what",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "passiert",
+          "english": "passiert",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "ist.",
+          "english": "is",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-2363ad80",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Bleiben Sie ruhig und sprechen Sie langsam.",
+      "englishTranslation": "Stay calm and speak slowly.",
+      "words": [
+        {
+          "german": "Bleiben",
+          "english": "bleiben",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ruhig",
+          "english": "ruhig",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "sprechen",
+          "english": "sprechen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "langsam.",
+          "english": "langsam",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-2363ad80",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Legen Sie nicht auf bis die Leitstelle sagt.",
+      "englishTranslation": "Don't hang up until the control center says so.",
+      "words": [
+        {
+          "german": "Legen",
+          "english": "legen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "bis",
+          "english": "bis",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Leitstelle",
+          "english": "leitstelle",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "sagt.",
+          "english": "sagt",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

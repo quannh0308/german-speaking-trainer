@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-502eb979",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-502eb979-gebe",
+          "type": "vocabulary",
+          "question": "What does \"gebe\" mean?",
+          "options": [
+            "traum",
+            "gebe",
+            "a",
+            "a(compound)"
+          ],
+          "correctAnswer": "gebe"
+        },
+        {
+          "id": "vocab-v3-hobbies-502eb979-kilometer",
+          "type": "vocabulary",
+          "question": "What does \"Kilometer\" mean?",
+          "options": [
+            "vereinskategorie",
+            "a(compound)",
+            "he(compound)",
+            "her"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-hobbies-502eb979-jeder",
+          "type": "vocabulary",
+          "question": "What does \"Jeder\" mean?",
+          "options": [
+            "alte",
+            "bereitschaftsdienst",
+            "rolls",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-hobbies-502eb979-schritt",
+          "type": "vocabulary",
+          "question": "What does \"Schritt\" mean?",
+          "options": [
+            "schritt",
+            "here",
+            "bier",
+            "funktioniert"
+          ],
+          "correctAnswer": "schritt"
+        },
+        {
+          "id": "fill-v3-hobbies-502eb979-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ nicht auf!",
+          "options": [
+            "Brötchen",
+            "gebe",
+            "Können"
+          ],
+          "correctAnswer": "gebe"
+        },
+        {
+          "id": "fill-v3-hobbies-502eb979-s2-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist so nah und doch so fern.",
+          "options": [
+            "Ziel",
+            "Grüßen",
+            "Gute"
+          ],
+          "correctAnswer": "Ziel"
+        },
+        {
+          "id": "trans-v3-hobbies-502eb979-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Kilometer thirty-five and my legs are burning.\"",
+          "correctAnswer": "Kilometer fünfunddreißig und meine Beine brennen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-502eb979-brennen",
+          "type": "vocabulary",
+          "question": "What does \"brennen.\" mean?",
+          "options": [
+            "brennen",
+            "ihm",
+            "a(compound)",
+            "anlagemöglichkeit"
+          ],
+          "correctAnswer": "brennen"
+        },
+        {
+          "id": "vocab-v3-hobbies-502eb979-selbst",
+          "type": "vocabulary",
+          "question": "What does \"selbst.\" mean?",
+          "options": [
+            "findet",
+            "selbst",
+            "to come(compound)",
+            "geht"
+          ],
+          "correctAnswer": "selbst"
+        },
+        {
+          "id": "vocab-v3-hobbies-502eb979-gebe",
+          "type": "vocabulary",
+          "question": "What does \"gebe\" mean?",
+          "options": [
+            "gebe",
+            "diese",
+            "verben",
+            "delay"
+          ],
+          "correctAnswer": "gebe"
+        },
+        {
+          "id": "vocab-v3-hobbies-502eb979-kampf",
+          "type": "vocabulary",
+          "question": "What does \"Kampf\" mean?",
+          "options": [
+            "kampf",
+            "eingang",
+            "to come",
+            "how"
+          ],
+          "correctAnswer": "kampf"
+        },
+        {
+          "id": "fill-v3-hobbies-502eb979-s0-w1",
+          "type": "fill-blank",
+          "question": "Kilometer ___ und meine Beine brennen.",
+          "options": [
+            "Ersparnisse",
+            "nein",
+            "fünfunddreißig"
+          ],
+          "correctAnswer": "fünfunddreißig"
+        },
+        {
+          "id": "fill-v3-hobbies-502eb979-s1-w1",
+          "type": "fill-blank",
+          "question": "Jeder ___ ist ein Kampf gegen mich selbst.",
+          "options": [
+            "Schritt",
+            "Gleis",
+            "Drei"
+          ],
+          "correctAnswer": "Schritt"
+        },
+        {
+          "id": "trans-v3-hobbies-502eb979-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The finish line is so close yet so far.\"",
+          "correctAnswer": "Das Ziel ist so nah und doch so fern."
+        }
+      ]
+    }
+  ]
+}

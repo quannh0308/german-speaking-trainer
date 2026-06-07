@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-culture-ce48192f-s3-w0",
+          "id": "fill-easy-culture-ce48192f-s2-w0",
           "type": "fill-blank",
-          "question": "___ Menschen tragen bunte Kostüme beim Fest.",
+          "question": "___ bringt Musik, Tanz und Freude.",
           "options": [
-            "Bundestag",
-            "Viele",
-            "Brot"
+            "Hände",
+            "Kann",
+            "Karneval"
           ],
-          "correctAnswer": "Viele"
+          "correctAnswer": "Karneval"
         },
         {
           "id": "fill-easy-culture-ce48192f-s1-w0",
           "type": "fill-blank",
           "question": "Im ___ öffnen Weihnachtsmärkte in allen Städten.",
           "options": [
-            "die",
-            "Deutschland",
-            "Dezember"
+            "kleinen",
+            "Dezember",
+            "Ihnen"
           ],
           "correctAnswer": "Dezember"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-culture-ce48192f-s3-w1",
+          "type": "fill-blank",
+          "question": "Viele ___ tragen bunte Kostüme beim Fest.",
+          "options": [
+            "Fernverkehrszüge",
+            "Vergessen",
+            "Menschen"
+          ],
+          "correctAnswer": "Menschen"
+        },
+        {
           "id": "fill-easy-culture-ce48192f-s0-w1",
           "type": "fill-blank",
           "question": "Das Oktoberfest ___ in München statt.",
           "options": [
-            "möchte",
             "findet",
-            "Karte"
+            "allen",
+            "schicken"
           ],
           "correctAnswer": "findet"
-        },
-        {
-          "id": "fill-easy-culture-ce48192f-s1-w1",
-          "type": "fill-blank",
-          "question": "Im Dezember ___ Weihnachtsmärkte in allen Städten.",
-          "options": [
-            "öffnen",
-            "müssen",
-            "Brötchen"
-          ],
-          "correctAnswer": "öffnen"
         },
         {
           "id": "trans-easy-culture-ce48192f-s2",

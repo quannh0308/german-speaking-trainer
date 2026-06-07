@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-19b6fcc4",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-19b6fcc4-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "window",
+            "wächst",
+            "today",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-education-19b6fcc4-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "legen",
+            "I",
+            "zeugnisse",
+            "meinen"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-education-19b6fcc4-schnell",
+          "type": "vocabulary",
+          "question": "What does \"schnell.\" mean?",
+          "options": [
+            "kaufe",
+            "work together",
+            "fast/quick",
+            "schulformen"
+          ],
+          "correctAnswer": "fast/quick"
+        },
+        {
+          "id": "vocab-v3-education-19b6fcc4-seite",
+          "type": "vocabulary",
+          "question": "What does \"Seite.\" mean?",
+          "options": [
+            "seite",
+            "klingt",
+            "schlägt",
+            "bezahlen"
+          ],
+          "correctAnswer": "seite"
+        },
+        {
+          "id": "fill-v3-education-19b6fcc4-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ langsam die Seite.",
+          "options": [
+            "öffne",
+            "verstehe",
+            "hole"
+          ],
+          "correctAnswer": "öffne"
+        },
+        {
+          "id": "fill-v3-education-19b6fcc4-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Herz schlägt so schnell.",
+          "options": [
+            "ihrem",
+            "Mein",
+            "Worte"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v3-education-19b6fcc4-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Today the grades are being published.\"",
+          "correctAnswer": "Heute werden die Noten veröffentlicht."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-19b6fcc4-mein",
+          "type": "vocabulary",
+          "question": "What does \"Mein\" mean?",
+          "options": [
+            "my",
+            "wählen",
+            "hin",
+            "ihrem"
+          ],
+          "correctAnswer": "my"
+        },
+        {
+          "id": "vocab-v3-education-19b6fcc4-heute",
+          "type": "vocabulary",
+          "question": "What does \"Heute\" mean?",
+          "options": [
+            "wochen",
+            "schnecken",
+            "today",
+            "my"
+          ],
+          "correctAnswer": "today"
+        },
+        {
+          "id": "vocab-v3-education-19b6fcc4-öffne",
+          "type": "vocabulary",
+          "question": "What does \"öffne\" mean?",
+          "options": [
+            "öffne",
+            "angegossen",
+            "warte",
+            "I(compound)"
+          ],
+          "correctAnswer": "öffne"
+        },
+        {
+          "id": "vocab-v3-education-19b6fcc4-geschafft",
+          "type": "vocabulary",
+          "question": "What does \"geschafft!\" mean?",
+          "options": [
+            "I(compound)",
+            "geschafft",
+            "vorsorgeuntersuchungen",
+            "stolz"
+          ],
+          "correctAnswer": "geschafft"
+        },
+        {
+          "id": "fill-v3-education-19b6fcc4-s0-w1",
+          "type": "fill-blank",
+          "question": "Heute ___ die Noten veröffentlicht.",
+          "options": [
+            "kaufe",
+            "werden",
+            "Uhr"
+          ],
+          "correctAnswer": "werden"
+        },
+        {
+          "id": "fill-v3-education-19b6fcc4-s3-w1",
+          "type": "fill-blank",
+          "question": "Bestanden! Ich ___ es geschafft!",
+          "options": [
+            "habe",
+            "Hast",
+            "Epochen"
+          ],
+          "correctAnswer": "habe"
+        },
+        {
+          "id": "trans-v3-education-19b6fcc4-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I slowly open the page.\"",
+          "correctAnswer": "Ich öffne langsam die Seite."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-eb0ffa24",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-eb0ffa24-bahnhof",
+          "type": "vocabulary",
+          "question": "What does \"Bahnhof?\" mean?",
+          "options": [
+            "bahnhof",
+            "beide",
+            "essen",
+            "today"
+          ],
+          "correctAnswer": "bahnhof"
+        },
+        {
+          "id": "vocab-v3-transportation-eb0ffa24-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "zum",
+            "benötigen",
+            "luft",
+            "ohne"
+          ],
+          "correctAnswer": "zum"
+        },
+        {
+          "id": "vocab-v3-transportation-eb0ffa24-fuß",
+          "type": "vocabulary",
+          "question": "What does \"Fuß.\" mean?",
+          "options": [
+            "vorsorgeuntersuchungen",
+            "sturm",
+            "haben",
+            "fuß"
+          ],
+          "correctAnswer": "fuß"
+        },
+        {
+          "id": "vocab-v3-transportation-eb0ffa24-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "to give(compound)",
+            "I",
+            "entwerten",
+            "erstes"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-transportation-eb0ffa24-s2-w0",
+          "type": "fill-blank",
+          "question": "Es ___ ungefähr zehn Minuten zu Fuß.",
+          "options": [
+            "sind",
+            "danach",
+            "ausgegeben"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "fill-v3-transportation-eb0ffa24-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Sie geradeaus und dann links.",
+          "options": [
+            "kombiniert",
+            "eigene",
+            "Gehen"
+          ],
+          "correctAnswer": "Gehen"
+        },
+        {
+          "id": "trans-v3-transportation-eb0ffa24-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Excuse me, how do I get to the train station?\"",
+          "correctAnswer": "Entschuldigung, wie komme ich zum Bahnhof?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-eb0ffa24-wie",
+          "type": "vocabulary",
+          "question": "What does \"wie\" mean?",
+          "options": [
+            "ihre",
+            "how",
+            "gebäude",
+            "offer"
+          ],
+          "correctAnswer": "how"
+        },
+        {
+          "id": "vocab-v3-transportation-eb0ffa24-dann",
+          "type": "vocabulary",
+          "question": "What does \"dann\" mean?",
+          "options": [
+            "erkennst",
+            "niemals",
+            "dann",
+            "früherkennung"
+          ],
+          "correctAnswer": "dann"
+        },
+        {
+          "id": "vocab-v3-transportation-eb0ffa24-entschuldigung",
+          "type": "vocabulary",
+          "question": "What does \"Entschuldigung,\" mean?",
+          "options": [
+            "getragenes",
+            "gar",
+            "helfen",
+            "entschuldigung"
+          ],
+          "correctAnswer": "entschuldigung"
+        },
+        {
+          "id": "vocab-v3-transportation-eb0ffa24-komme",
+          "type": "vocabulary",
+          "question": "What does \"komme\" mean?",
+          "options": [
+            "mich",
+            "werbungskosten",
+            "komme",
+            "mal"
+          ],
+          "correctAnswer": "komme"
+        },
+        {
+          "id": "fill-v3-transportation-eb0ffa24-s0-w1",
+          "type": "fill-blank",
+          "question": "Entschuldigung, wie ___ ich zum Bahnhof?",
+          "options": [
+            "komme",
+            "Feuer",
+            "verändert"
+          ],
+          "correctAnswer": "komme"
+        },
+        {
+          "id": "fill-v3-transportation-eb0ffa24-s2-w1",
+          "type": "fill-blank",
+          "question": "Es sind ___ zehn Minuten zu Fuß.",
+          "options": [
+            "kommen",
+            "aus",
+            "ungefähr"
+          ],
+          "correctAnswer": "ungefähr"
+        },
+        {
+          "id": "trans-v3-transportation-eb0ffa24-s2",
+          "type": "listening",
+          "question": "Translate to German: \"It's about ten minutes on foot.\"",
+          "correctAnswer": "Es sind ungefähr zehn Minuten zu Fuß."
+        }
+      ]
+    }
+  ]
+}

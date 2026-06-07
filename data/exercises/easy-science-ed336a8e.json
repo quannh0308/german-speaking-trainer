@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-science-ed336a8e-s3-w0",
+          "id": "fill-easy-science-ed336a8e-s0-w0",
           "type": "fill-blank",
-          "question": "Ich ___ ein Apfel.",
+          "question": "Der ___ hat grüne Blätter.",
           "options": [
-            "wichtig",
-            "für",
-            "esse"
+            "macht",
+            "Für",
+            "Baum"
           ],
-          "correctAnswer": "esse"
+          "correctAnswer": "Baum"
         },
         {
-          "id": "fill-easy-science-ed336a8e-s2-w0",
+          "id": "fill-easy-science-ed336a8e-s1-w0",
           "type": "fill-blank",
-          "question": "Der ___ kommt heute.",
+          "question": "Die ___ trinkt Wasser.",
           "options": [
-            "das",
-            "Karte",
-            "Regen"
+            "wandern",
+            "Katze",
+            "pro"
           ],
-          "correctAnswer": "Regen"
+          "correctAnswer": "Katze"
         },
         {
           "id": "trans-easy-science-ed336a8e-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Der Baum hat ___ Blätter.",
           "options": [
-            "gute",
+            "Vereinskategorie",
             "grüne",
-            "Sie"
+            "stieg"
           ],
           "correctAnswer": "grüne"
         },
         {
-          "id": "fill-easy-science-ed336a8e-s1-w1",
+          "id": "fill-easy-science-ed336a8e-s3-w1",
           "type": "fill-blank",
-          "question": "Die Katze ___ Wasser.",
+          "question": "Ich esse ein ___",
           "options": [
-            "Parlament",
-            "Kann",
-            "trinkt"
+            "Apfel",
+            "Kinderbetreuung",
+            "bringt"
           ],
-          "correctAnswer": "trinkt"
+          "correctAnswer": "Apfel"
         },
         {
           "id": "trans-easy-science-ed336a8e-s2",

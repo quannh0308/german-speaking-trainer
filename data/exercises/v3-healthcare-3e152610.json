@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-3e152610",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-3e152610-anmelden",
+          "type": "vocabulary",
+          "question": "What does \"anmelden.\" mean?",
+          "options": [
+            "anmelden",
+            "alle",
+            "he(compound)",
+            "gebühren"
+          ],
+          "correctAnswer": "anmelden"
+        },
+        {
+          "id": "vocab-v3-healthcare-3e152610-ebenfalls",
+          "type": "vocabulary",
+          "question": "What does \"ebenfalls.\" mean?",
+          "options": [
+            "rente",
+            "ebenfalls",
+            "passiert",
+            "schreibtisch"
+          ],
+          "correctAnswer": "ebenfalls"
+        },
+        {
+          "id": "vocab-v3-healthcare-3e152610-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "for",
+            "to come(compound)",
+            "am looking for",
+            "he(compound)"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-healthcare-3e152610-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "formular",
+            "spät",
+            "zahn",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-healthcare-3e152610-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ mich für eine Operation anmelden.",
+          "options": [
+            "Hals",
+            "Lampe",
+            "muss"
+          ],
+          "correctAnswer": "muss"
+        },
+        {
+          "id": "fill-v3-healthcare-3e152610-s1-w0",
+          "type": "fill-blank",
+          "question": "___ füllen Sie dieses Formular vollständig aus.",
+          "options": [
+            "bin",
+            "Prozent",
+            "Bitte"
+          ],
+          "correctAnswer": "Bitte"
+        },
+        {
+          "id": "trans-v3-healthcare-3e152610-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I need to register for an operation.\"",
+          "correctAnswer": "Ich muss mich für eine Operation anmelden."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-3e152610-formular",
+          "type": "vocabulary",
+          "question": "What does \"Formular\" mean?",
+          "options": [
+            "formular",
+            "kalt",
+            "regal",
+            "weh"
+          ],
+          "correctAnswer": "formular"
+        },
+        {
+          "id": "vocab-v3-healthcare-3e152610-muss",
+          "type": "vocabulary",
+          "question": "What does \"muss\" mean?",
+          "options": [
+            "very",
+            "must",
+            "oft",
+            "work together"
+          ],
+          "correctAnswer": "must"
+        },
+        {
+          "id": "vocab-v3-healthcare-3e152610-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "today",
+            "interessen",
+            "for",
+            "or"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-healthcare-3e152610-morgen",
+          "type": "vocabulary",
+          "question": "What does \"morgen\" mean?",
+          "options": [
+            "tomorrow",
+            "quittung",
+            "fünfunddreißig",
+            "to give(compound)"
+          ],
+          "correctAnswer": "tomorrow"
+        },
+        {
+          "id": "fill-v3-healthcare-3e152610-s3-w1",
+          "type": "fill-blank",
+          "question": "Der Eingriff ist für ___ früh geplant.",
+          "options": [
+            "morgen",
+            "erlaubt",
+            "finden"
+          ],
+          "correctAnswer": "morgen"
+        },
+        {
+          "id": "fill-v3-healthcare-3e152610-s2-w1",
+          "type": "fill-blank",
+          "question": "Ihre ___ benötigen wir ebenfalls.",
+          "options": [
+            "Versicherungskarte",
+            "Kilowattstunden",
+            "Konto"
+          ],
+          "correctAnswer": "Versicherungskarte"
+        },
+        {
+          "id": "trans-v3-healthcare-3e152610-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We also need your insurance card.\"",
+          "correctAnswer": "Ihre Versicherungskarte benötigen wir ebenfalls."
+        }
+      ]
+    }
+  ]
+}

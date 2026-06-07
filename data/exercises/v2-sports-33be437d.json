@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Wir ___ die ganze Nacht.",
           "options": [
-            "bezahlen",
             "tanzen",
-            "einen"
+            "dann",
+            "mitteilen"
           ],
           "correctAnswer": "tanzen"
         },
         {
-          "id": "fill-v2-sports-33be437d-s1-w0",
+          "id": "fill-v2-sports-33be437d-s0-w0",
           "type": "fill-blank",
-          "question": "___ Hand liegt auf meiner.",
+          "question": "Wir ___ zusammen Tango.",
           "options": [
-            "für",
-            "Brot",
-            "Deine"
+            "innerhalb",
+            "lernen",
+            "Immatrikulation"
           ],
-          "correctAnswer": "Deine"
+          "correctAnswer": "lernen"
         },
         {
           "id": "trans-v2-sports-33be437d-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Wir lernen ___ Tango.",
           "options": [
-            "bitte",
-            "Brötchen",
-            "zusammen"
+            "getragenes",
+            "zusammen",
+            "sehen"
           ],
           "correctAnswer": "zusammen"
         },
         {
-          "id": "fill-v2-sports-33be437d-s1-w1",
+          "id": "fill-v2-sports-33be437d-s3-w1",
           "type": "fill-blank",
-          "question": "Deine ___ liegt auf meiner.",
+          "question": "Wir tanzen die ___ Nacht.",
           "options": [
-            "wichtig",
-            "Hand",
-            "ein"
+            "ganze",
+            "wächst",
+            "ihre"
           ],
-          "correctAnswer": "Hand"
+          "correctAnswer": "ganze"
         },
         {
           "id": "trans-v2-sports-33be437d-s2",

@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-daily-c7213f62-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Schwester spielt gerne Musik.",
+          "options": [
+            "zunehmend",
+            "Herz",
+            "Meine"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
           "id": "fill-easy-daily-c7213f62-s0-w0",
           "type": "fill-blank",
           "question": "Ich ___ Kaffee am Morgen.",
           "options": [
-            "gute",
-            "schön",
-            "trinke"
+            "Beine",
+            "trinke",
+            "Nach"
           ],
           "correctAnswer": "trinke"
-        },
-        {
-          "id": "fill-easy-daily-c7213f62-s3-w0",
-          "type": "fill-blank",
-          "question": "Wir ___ Brot und Käse.",
-          "options": [
-            "für",
-            "sprechen",
-            "kaufen"
-          ],
-          "correctAnswer": "kaufen"
         },
         {
           "id": "trans-easy-daily-c7213f62-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Ich trinke ___ am Morgen.",
           "options": [
-            "Kaffee",
-            "Bundestag",
-            "schön"
+            "warten",
+            "Zusammen",
+            "Kaffee"
           ],
           "correctAnswer": "Kaffee"
         },
         {
-          "id": "fill-easy-daily-c7213f62-s3-w1",
+          "id": "fill-easy-daily-c7213f62-s2-w1",
           "type": "fill-blank",
-          "question": "Wir kaufen ___ und Käse.",
+          "question": "Der Regen ___ heute Nachmittag.",
           "options": [
-            "kostet",
-            "Heute",
-            "Brot"
+            "kommt",
+            "Kaufdatum",
+            "langsam"
           ],
-          "correctAnswer": "Brot"
+          "correctAnswer": "kommt"
         },
         {
           "id": "trans-easy-daily-c7213f62-s2",

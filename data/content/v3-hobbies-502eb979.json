@@ -1,0 +1,228 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-hobbies-502eb979",
+    "sk": "META",
+    "id": "v3-hobbies-502eb979",
+    "title": "Der Marathon",
+    "englishTitle": "The Marathon",
+    "topic": "hobbies",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 270,
+    "voiceId": "Daniel",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.301Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-hobbies-502eb979",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Kilometer fünfunddreißig und meine Beine brennen.",
+      "englishTranslation": "Kilometer thirty-five and my legs are burning.",
+      "words": [
+        {
+          "german": "Kilometer",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fünfunddreißig",
+          "english": "fünfunddreißig",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "meine",
+          "english": "meine",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Beine",
+          "english": "beine",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "brennen.",
+          "english": "brennen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-502eb979",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jeder Schritt ist ein Kampf gegen mich selbst.",
+      "englishTranslation": "Every step is a fight against myself.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schritt",
+          "english": "schritt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Kampf",
+          "english": "kampf",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "gegen",
+          "english": "gegen",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "selbst.",
+          "english": "selbst",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-502eb979",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Das Ziel ist so nah und doch so fern.",
+      "englishTranslation": "The finish line is so close yet so far.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Ziel",
+          "english": "ziel",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "so",
+          "english": "so",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "nah",
+          "english": "nah",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "doch",
+          "english": "doch",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "so",
+          "english": "so",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "fern.",
+          "english": "fern",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-502eb979",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich gebe nicht auf!",
+      "englishTranslation": "I won't give up!",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gebe",
+          "english": "gebe",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auf!",
+          "english": "on",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

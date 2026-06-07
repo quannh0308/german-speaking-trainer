@@ -1,0 +1,192 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-fd76ab07",
+    "sk": "META",
+    "id": "v3-emergencies-fd76ab07",
+    "title": "Das Erdbeben",
+    "englishTitle": "The Earthquake",
+    "topic": "emergencies",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 210,
+    "voiceId": "Hannah",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.306Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-fd76ab07",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Boden fängt plötzlich an zu zittern!",
+      "englishTranslation": "The ground suddenly starts to shake!",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Boden",
+          "english": "boden",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fängt",
+          "english": "fängt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "plötzlich",
+          "english": "I(compound)",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "an",
+          "english": "at",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "zittern!",
+          "english": "zittern",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-fd76ab07",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Gläser fallen vom Regal!",
+      "englishTranslation": "Glasses are falling from the shelf!",
+      "words": [
+        {
+          "german": "Gläser",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fallen",
+          "english": "fallen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "vom",
+          "english": "vom",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Regal!",
+          "english": "regal",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-fd76ab07",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Schnell unter den Tisch!",
+      "englishTranslation": "Quick, under the table!",
+      "words": [
+        {
+          "german": "Schnell",
+          "english": "fast/quick",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "unter",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Tisch!",
+          "english": "tisch",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-fd76ab07",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Nach zwanzig Sekunden ist alles still.",
+      "englishTranslation": "After twenty seconds everything is quiet.",
+      "words": [
+        {
+          "german": "Nach",
+          "english": "to/after",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "zwanzig",
+          "english": "zwanzig",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Sekunden",
+          "english": "sekunden",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "alles",
+          "english": "alles",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "still.",
+          "english": "still",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

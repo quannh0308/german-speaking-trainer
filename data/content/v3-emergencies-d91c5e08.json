@@ -1,0 +1,157 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-d91c5e08",
+    "sk": "META",
+    "id": "v3-emergencies-d91c5e08",
+    "title": "Schlüssel vergessen",
+    "englishTitle": "Forgot Keys",
+    "topic": "emergencies",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 170,
+    "voiceId": "Vicki",
+    "tone": "conversational",
+    "createdAt": "2026-06-07T18:09:02.305Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-d91c5e08",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Oh nein, meine Schlüssel sind drin!",
+      "englishTranslation": "Oh no, my keys are inside!",
+      "words": [
+        {
+          "german": "Oh",
+          "english": "oh",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "nein,",
+          "english": "no",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "meine",
+          "english": "meine",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Schlüssel",
+          "english": "schlüssel",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "drin!",
+          "english": "drin",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-d91c5e08",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Hast du vielleicht einen Ersatzschlüssel?",
+      "englishTranslation": "Do you maybe have a spare key?",
+      "words": [
+        {
+          "german": "Hast",
+          "english": "hast",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "vielleicht",
+          "english": "vielleicht",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Ersatzschlüssel?",
+          "english": "ersatzschlüssel",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-d91c5e08",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich muss wohl den Schlüsseldienst rufen.",
+      "englishTranslation": "I'll probably have to call the locksmith.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "muss",
+          "english": "must",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wohl",
+          "english": "wohl",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Schlüsseldienst",
+          "english": "schlüsseldienst",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "rufen.",
+          "english": "to call",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

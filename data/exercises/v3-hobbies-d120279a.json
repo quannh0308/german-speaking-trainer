@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-d120279a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-d120279a-war",
+          "type": "vocabulary",
+          "question": "What does \"war\" mean?",
+          "options": [
+            "allen",
+            "war",
+            "bier",
+            "help"
+          ],
+          "correctAnswer": "war"
+        },
+        {
+          "id": "vocab-v3-hobbies-d120279a-als",
+          "type": "vocabulary",
+          "question": "What does \"als\" mean?",
+          "options": [
+            "als",
+            "heilt",
+            "geheimnis",
+            "licht"
+          ],
+          "correctAnswer": "als"
+        },
+        {
+          "id": "vocab-v3-hobbies-d120279a-war",
+          "type": "vocabulary",
+          "question": "What does \"war\" mean?",
+          "options": [
+            "mir",
+            "schulformen",
+            "anzeige",
+            "war"
+          ],
+          "correctAnswer": "war"
+        },
+        {
+          "id": "vocab-v3-hobbies-d120279a-als",
+          "type": "vocabulary",
+          "question": "What does \"Als\" mean?",
+          "options": [
+            "als",
+            "fresh",
+            "gedanken",
+            "mann"
+          ],
+          "correctAnswer": "als"
+        },
+        {
+          "id": "fill-v3-hobbies-d120279a-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich war ___ als ich mein erstes Konzert besuchte.",
+          "options": [
+            "sechzehn",
+            "Nehmen",
+            "prägt"
+          ],
+          "correctAnswer": "sechzehn"
+        },
+        {
+          "id": "fill-v3-hobbies-d120279a-s2-w0",
+          "type": "fill-blank",
+          "question": "Als die ___ spielte vergaß ich alles um mich herum.",
+          "options": [
+            "Band",
+            "bestimmten",
+            "Konzert"
+          ],
+          "correctAnswer": "Band"
+        },
+        {
+          "id": "trans-v3-hobbies-d120279a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I was sixteen when I attended my first concert.\"",
+          "correctAnswer": "Ich war sechzehn als ich mein erstes Konzert besuchte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-d120279a-erstes",
+          "type": "vocabulary",
+          "question": "What does \"erstes\" mean?",
+          "options": [
+            "erstes",
+            "bestehen",
+            "konzert",
+            "gebühren"
+          ],
+          "correctAnswer": "erstes"
+        },
+        {
+          "id": "vocab-v3-hobbies-d120279a-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "war",
+            "vielen",
+            "I",
+            "geplant"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-hobbies-d120279a-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "freut",
+            "I",
+            "leitstelle",
+            "go"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-hobbies-d120279a-halle",
+          "type": "vocabulary",
+          "question": "What does \"Halle\" mean?",
+          "options": [
+            "halle",
+            "alle",
+            "fünfunddreißig",
+            "nur"
+          ],
+          "correctAnswer": "halle"
+        },
+        {
+          "id": "fill-v3-hobbies-d120279a-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich war sechzehn als ich ___ erstes Konzert besuchte.",
+          "options": [
+            "Quadratmeter",
+            "beste",
+            "mein"
+          ],
+          "correctAnswer": "mein"
+        },
+        {
+          "id": "fill-v3-hobbies-d120279a-s3-w1",
+          "type": "fill-blank",
+          "question": "Diese ___ hat mein Leben verändert.",
+          "options": [
+            "produktiv",
+            "Kopfschmerzen",
+            "Nacht"
+          ],
+          "correctAnswer": "Nacht"
+        },
+        {
+          "id": "trans-v3-hobbies-d120279a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"When the band played I forgot everything around me.\"",
+          "correctAnswer": "Als die Band spielte vergaß ich alles um mich herum."
+        }
+      ]
+    }
+  ]
+}

@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-travel-35b6fb6e-s0-w0",
+          "id": "fill-easy-travel-35b6fb6e-s3-w0",
           "type": "fill-blank",
-          "question": "Der Zug ___ um neun Uhr.",
+          "question": "Das ___ liegt links von hier.",
           "options": [
-            "Umwelt",
-            "wir",
-            "fährt"
+            "Lesen",
+            "Museum",
+            "anmelden"
           ],
-          "correctAnswer": "fährt"
+          "correctAnswer": "Museum"
         },
         {
-          "id": "fill-easy-travel-35b6fb6e-s1-w0",
+          "id": "fill-easy-travel-35b6fb6e-s2-w0",
           "type": "fill-blank",
-          "question": "Wo ist das ___ hier?",
+          "question": "Ich ___ eine Fahrkarte online.",
           "options": [
-            "wollen",
-            "Hotel",
-            "neue"
+            "Kasse",
+            "etwas",
+            "buche"
           ],
-          "correctAnswer": "Hotel"
+          "correctAnswer": "buche"
         },
         {
           "id": "trans-easy-travel-35b6fb6e-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-travel-35b6fb6e-s2-w1",
+          "id": "fill-easy-travel-35b6fb6e-s0-w1",
           "type": "fill-blank",
-          "question": "Ich buche ___ Fahrkarte online.",
+          "question": "Der Zug fährt um ___ Uhr.",
           "options": [
-            "das",
-            "eine",
-            "Der"
+            "andere",
+            "neun",
+            "Fernverkehrszüge"
           ],
-          "correctAnswer": "eine"
+          "correctAnswer": "neun"
         },
         {
-          "id": "fill-easy-travel-35b6fb6e-s3-w1",
+          "id": "fill-easy-travel-35b6fb6e-s1-w1",
           "type": "fill-blank",
-          "question": "Das Museum ___ links von hier.",
+          "question": "Wo ist das Hotel ___",
           "options": [
-            "liegt",
-            "Milch",
-            "über"
+            "Brötchen",
+            "war",
+            "hier"
           ],
-          "correctAnswer": "liegt"
+          "correctAnswer": "hier"
         },
         {
           "id": "trans-easy-travel-35b6fb6e-s2",

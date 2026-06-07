@@ -1,0 +1,235 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-2c580502",
+    "sk": "META",
+    "id": "v3-emergencies-2c580502",
+    "title": "Notfallnummern",
+    "englishTitle": "Emergency Numbers",
+    "topic": "emergencies",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 300,
+    "voiceId": "Vicki",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.307Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-2c580502",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die europaweite Notrufnummer ist die eins eins zwei.",
+      "englishTranslation": "The Europe-wide emergency number is one one two.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "europaweite",
+          "english": "europaweite",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Notrufnummer",
+          "english": "he(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "zwei.",
+          "english": "zwei",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-2c580502",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Für die Polizei gilt in Deutschland die eins eins null.",
+      "englishTranslation": "For the police in Germany it's one one zero.",
+      "words": [
+        {
+          "german": "Für",
+          "english": "for",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Polizei",
+          "english": "police",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gilt",
+          "english": "gilt",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Deutschland",
+          "english": "deutschland",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "null.",
+          "english": "null",
+          "startTime": 4500,
+          "endTime": 5000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-2c580502",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der ärztliche Bereitschaftsdienst ist unter eins eins sechs eins eins sieben erreichbar.",
+      "englishTranslation": "The medical on-call service is reachable at one one six one one seven.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ärztliche",
+          "english": "ärztliche",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Bereitschaftsdienst",
+          "english": "bereitschaftsdienst",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "unter",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "sechs",
+          "english": "sechs",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 4500,
+          "endTime": 5000
+        },
+        {
+          "german": "sieben",
+          "english": "sieben",
+          "startTime": 5000,
+          "endTime": 5500
+        },
+        {
+          "german": "erreichbar.",
+          "english": "erreichbar",
+          "startTime": 5500,
+          "endTime": 6000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-fa0a42f9",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-fa0a42f9-ihnen",
+          "type": "vocabulary",
+          "question": "What does \"Ihnen\" mean?",
+          "options": [
+            "fragen",
+            "ziel",
+            "you",
+            "mal"
+          ],
+          "correctAnswer": "you"
+        },
+        {
+          "id": "vocab-v3-workplace-fa0a42f9-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "klopft",
+            "Can",
+            "gewartet",
+            "neue"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-workplace-fa0a42f9-unterlagen",
+          "type": "vocabulary",
+          "question": "What does \"Unterlagen\" mean?",
+          "options": [
+            "deutschen",
+            "beim",
+            "documents",
+            "lassen"
+          ],
+          "correctAnswer": "documents"
+        },
+        {
+          "id": "vocab-v3-workplace-fa0a42f9-wir",
+          "type": "vocabulary",
+          "question": "What does \"wir\" mean?",
+          "options": [
+            "we",
+            "trinke",
+            "abgabe",
+            "wände"
+          ],
+          "correctAnswer": "we"
+        },
+        {
+          "id": "fill-v3-workplace-fa0a42f9-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Ihnen die Unterlagen per E-Mail.",
+          "options": [
+            "Kantine",
+            "brauchst",
+            "schicke"
+          ],
+          "correctAnswer": "schicke"
+        },
+        {
+          "id": "fill-v3-workplace-fa0a42f9-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ beginnt um neun Uhr.",
+          "options": [
+            "Meeting",
+            "Bringen",
+            "Münzen"
+          ],
+          "correctAnswer": "Meeting"
+        },
+        {
+          "id": "trans-v3-workplace-fa0a42f9-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The meeting starts at nine o clock.\"",
+          "correctAnswer": "Das Meeting beginnt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-fa0a42f9-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "dritten",
+            "o clock",
+            "I",
+            "abwasch"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-workplace-fa0a42f9-email",
+          "type": "vocabulary",
+          "question": "What does \"E-Mail\" mean?",
+          "options": [
+            "email",
+            "durchschnittliche",
+            "danach",
+            "door"
+          ],
+          "correctAnswer": "email"
+        },
+        {
+          "id": "vocab-v3-workplace-fa0a42f9-per",
+          "type": "vocabulary",
+          "question": "What does \"per\" mean?",
+          "options": [
+            "music",
+            "zwischen",
+            "by",
+            "absetzen"
+          ],
+          "correctAnswer": "by"
+        },
+        {
+          "id": "vocab-v3-workplace-fa0a42f9-den",
+          "type": "vocabulary",
+          "question": "What does \"den\" mean?",
+          "options": [
+            "erstellen",
+            "he(compound)",
+            "the",
+            "prescription"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-workplace-fa0a42f9-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich schicke ___ die Unterlagen per E-Mail.",
+          "options": [
+            "Körper",
+            "Ihre",
+            "Ihnen"
+          ],
+          "correctAnswer": "Ihnen"
+        },
+        {
+          "id": "fill-v3-workplace-fa0a42f9-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Meeting ___ um neun Uhr.",
+          "options": [
+            "beginnt",
+            "Zahnarzt",
+            "Gemäß"
+          ],
+          "correctAnswer": "beginnt"
+        },
+        {
+          "id": "trans-v3-workplace-fa0a42f9-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can we reschedule the appointment?\"",
+          "correctAnswer": "Können wir den Termin verschieben?"
+        }
+      ]
+    }
+  ]
+}

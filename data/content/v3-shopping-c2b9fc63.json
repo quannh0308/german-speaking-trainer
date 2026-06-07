@@ -1,0 +1,187 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-c2b9fc63",
+    "sk": "META",
+    "id": "v3-shopping-c2b9fc63",
+    "title": "Im Supermarkt",
+    "englishTitle": "At the Supermarket",
+    "topic": "shopping",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 220,
+    "voiceId": "Daniel",
+    "tone": "instructional",
+    "createdAt": "2026-06-07T18:09:02.284Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-c2b9fc63",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Nehmen Sie einen Einkaufswagen am Eingang.",
+      "englishTranslation": "Take a shopping cart at the entrance.",
+      "words": [
+        {
+          "german": "Nehmen",
+          "english": "nehmen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Einkaufswagen",
+          "english": "einkaufswagen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "am",
+          "english": "am",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Eingang.",
+          "english": "eingang",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-c2b9fc63",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Obst und Gemüse finden Sie links.",
+      "englishTranslation": "You'll find fruit and vegetables on the left.",
+      "words": [
+        {
+          "german": "Obst",
+          "english": "obst",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Gemüse",
+          "english": "gemüse",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "finden",
+          "english": "finden",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "links.",
+          "english": "links",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-c2b9fc63",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "An der Kasse können Sie bar oder mit Karte zahlen.",
+      "englishTranslation": "At the checkout you can pay cash or by card.",
+      "words": [
+        {
+          "german": "An",
+          "english": "at",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Kasse",
+          "english": "checkout",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "können",
+          "english": "can",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "bar",
+          "english": "bar",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "oder",
+          "english": "or",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Karte",
+          "english": "karte",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "zahlen.",
+          "english": "to pay",
+          "startTime": 4500,
+          "endTime": 5000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

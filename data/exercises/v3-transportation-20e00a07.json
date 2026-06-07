@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-20e00a07",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-20e00a07-ein",
+          "type": "vocabulary",
+          "question": "What does \"Ein\" mean?",
+          "options": [
+            "a",
+            "nächsten",
+            "kostet",
+            "Call"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-transportation-20e00a07-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit\" mean?",
+          "options": [
+            "with",
+            "geplant",
+            "rechte",
+            "very"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-transportation-20e00a07-reise",
+          "type": "vocabulary",
+          "question": "What does \"Reise\" mean?",
+          "options": [
+            "dativ",
+            "reise",
+            "setze",
+            "zehn"
+          ],
+          "correctAnswer": "reise"
+        },
+        {
+          "id": "vocab-v3-transportation-20e00a07-stunden",
+          "type": "vocabulary",
+          "question": "What does \"Stunden\" mean?",
+          "options": [
+            "hart",
+            "tisch",
+            "unsere",
+            "stunden"
+          ],
+          "correctAnswer": "stunden"
+        },
+        {
+          "id": "fill-v3-transportation-20e00a07-s2-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ Mann erzählt mir seine Lebensgeschichte.",
+          "options": [
+            "alter",
+            "gelernt",
+            "anrufst"
+          ],
+          "correctAnswer": "alter"
+        },
+        {
+          "id": "fill-v3-transportation-20e00a07-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ die Landschaft die vorbeizieht.",
+          "options": [
+            "Natürlich",
+            "acht",
+            "beobachte"
+          ],
+          "correctAnswer": "beobachte"
+        },
+        {
+          "id": "trans-v3-transportation-20e00a07-s0",
+          "type": "listening",
+          "question": "Translate to German: \"From Hamburg to Munich it's six hours by train.\"",
+          "correctAnswer": "Von Hamburg nach München sind es sechs Stunden mit dem Zug."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-20e00a07-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "he(compound)",
+            "reichen",
+            "love",
+            "mich"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "vocab-v3-transportation-20e00a07-vorbeizieht",
+          "type": "vocabulary",
+          "question": "What does \"vorbeizieht.\" mean?",
+          "options": [
+            "als",
+            "vorbeizieht",
+            "bus",
+            "nadeln"
+          ],
+          "correctAnswer": "vorbeizieht"
+        },
+        {
+          "id": "vocab-v3-transportation-20e00a07-stunden",
+          "type": "vocabulary",
+          "question": "What does \"Stunden\" mean?",
+          "options": [
+            "stunden",
+            "zwanzig",
+            "beratung",
+            "a"
+          ],
+          "correctAnswer": "stunden"
+        },
+        {
+          "id": "vocab-v3-transportation-20e00a07-mann",
+          "type": "vocabulary",
+          "question": "What does \"Mann\" mean?",
+          "options": [
+            "verben",
+            "werbungskosten",
+            "mann",
+            "nächsten"
+          ],
+          "correctAnswer": "mann"
+        },
+        {
+          "id": "fill-v3-transportation-20e00a07-s3-w1",
+          "type": "fill-blank",
+          "question": "Am Ende der ___ fühle ich mich reicher.",
+          "options": [
+            "füllen",
+            "Gedanken",
+            "Reise"
+          ],
+          "correctAnswer": "Reise"
+        },
+        {
+          "id": "fill-v3-transportation-20e00a07-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich beobachte die ___ die vorbeizieht.",
+          "options": [
+            "E-Mail",
+            "Landschaft",
+            "Monatsmieten"
+          ],
+          "correctAnswer": "Landschaft"
+        },
+        {
+          "id": "trans-v3-transportation-20e00a07-s2",
+          "type": "listening",
+          "question": "Translate to German: \"An old man tells me his life story.\"",
+          "correctAnswer": "Ein alter Mann erzählt mir seine Lebensgeschichte."
+        }
+      ]
+    }
+  ]
+}

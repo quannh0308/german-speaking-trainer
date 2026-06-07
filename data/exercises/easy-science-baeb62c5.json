@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-science-baeb62c5-s0-w0",
+          "id": "fill-easy-science-baeb62c5-s3-w0",
           "type": "fill-blank",
-          "question": "Der ___ hat grüne Blätter.",
+          "question": "Der ___ fällt heute.",
           "options": [
-            "Baum",
-            "Guten",
-            "Alle"
+            "Regen",
+            "effizient",
+            "Diebstahls"
           ],
-          "correctAnswer": "Baum"
+          "correctAnswer": "Regen"
         },
         {
-          "id": "fill-easy-science-baeb62c5-s1-w0",
+          "id": "fill-easy-science-baeb62c5-s2-w0",
           "type": "fill-blank",
-          "question": "Die ___ trinkt Wasser.",
+          "question": "___ Kopf tut weh.",
           "options": [
-            "Katze",
-            "Bundestag",
-            "Der"
+            "Mein",
+            "ärztliche",
+            "sondern"
           ],
-          "correctAnswer": "Katze"
+          "correctAnswer": "Mein"
         },
         {
           "id": "trans-easy-science-baeb62c5-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-science-baeb62c5-s0-w1",
-          "type": "fill-blank",
-          "question": "Der Baum hat ___ Blätter.",
-          "options": [
-            "von",
-            "grüne",
-            "Brot"
-          ],
-          "correctAnswer": "grüne"
-        },
-        {
           "id": "fill-easy-science-baeb62c5-s1-w1",
           "type": "fill-blank",
           "question": "Die Katze ___ Wasser.",
           "options": [
-            "Alle",
+            "Warum",
             "trinkt",
-            "gute"
+            "Faden"
           ],
           "correctAnswer": "trinkt"
+        },
+        {
+          "id": "fill-easy-science-baeb62c5-s2-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ tut weh.",
+          "options": [
+            "Quantität",
+            "Kopf",
+            "neues"
+          ],
+          "correctAnswer": "Kopf"
         },
         {
           "id": "trans-easy-science-baeb62c5-s2",

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-67481ad4",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-67481ad4-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "nächste",
+            "toast",
+            "reichen",
+            "would like"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-v3-finance-67481ad4-zwei",
+          "type": "vocabulary",
+          "question": "What does \"zwei\" mean?",
+          "options": [
+            "two",
+            "landschaft",
+            "May",
+            "romantik"
+          ],
+          "correctAnswer": "two"
+        },
+        {
+          "id": "vocab-v3-finance-67481ad4-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "schlinge",
+            "möglichkeiten",
+            "I",
+            "you"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-67481ad4-karte",
+          "type": "vocabulary",
+          "question": "What does \"Karte\" mean?",
+          "options": [
+            "kauf",
+            "erkältet",
+            "card",
+            "aus"
+          ],
+          "correctAnswer": "card"
+        },
+        {
+          "id": "fill-v3-finance-67481ad4-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Konto eröffnen.",
+          "options": [
+            "möchte",
+            "Bezüglich",
+            "gern"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-v3-finance-67481ad4-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ dauert zwei Werktage.",
+          "options": [
+            "Dein",
+            "Größe",
+            "Überweisung"
+          ],
+          "correctAnswer": "Überweisung"
+        },
+        {
+          "id": "trans-v3-finance-67481ad4-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to open an account.\"",
+          "correctAnswer": "Ich möchte ein Konto eröffnen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-67481ad4-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "desire",
+            "I",
+            "he(compound)",
+            "wiederholen"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-67481ad4-kann",
+          "type": "vocabulary",
+          "question": "What does \"Kann\" mean?",
+          "options": [
+            "Can",
+            "must",
+            "hölle",
+            "fallen"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-finance-67481ad4-dauert",
+          "type": "vocabulary",
+          "question": "What does \"dauert\" mean?",
+          "options": [
+            "fängt",
+            "eingezogen",
+            "takes",
+            "jeden"
+          ],
+          "correctAnswer": "takes"
+        },
+        {
+          "id": "vocab-v3-finance-67481ad4-zwei",
+          "type": "vocabulary",
+          "question": "What does \"zwei\" mean?",
+          "options": [
+            "two",
+            "ice",
+            "mülltonnen",
+            "fühlte"
+          ],
+          "correctAnswer": "two"
+        },
+        {
+          "id": "fill-v3-finance-67481ad4-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ein ___ eröffnen.",
+          "options": [
+            "Konto",
+            "Reise",
+            "treffen"
+          ],
+          "correctAnswer": "Konto"
+        },
+        {
+          "id": "fill-v3-finance-67481ad4-s2-w1",
+          "type": "fill-blank",
+          "question": "Kann ich mit ___ bezahlen?",
+          "options": [
+            "besteht",
+            "Freundschaften",
+            "Karte"
+          ],
+          "correctAnswer": "Karte"
+        },
+        {
+          "id": "trans-v3-finance-67481ad4-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can I pay by card?\"",
+          "correctAnswer": "Kann ich mit Karte bezahlen?"
+        }
+      ]
+    }
+  ]
+}

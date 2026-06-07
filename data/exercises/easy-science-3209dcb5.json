@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Die ___ scheint heute hell.",
           "options": [
-            "wichtig",
-            "Die",
-            "Sonne"
+            "Sonne",
+            "Kampf",
+            "versuche"
           ],
           "correctAnswer": "Sonne"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Wir ___ Wasser für die Gesundheit.",
           "options": [
+            "geteilt",
             "trinken",
-            "Klimagesetz",
-            "Die"
+            "Jahre"
           ],
           "correctAnswer": "trinken"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-science-3209dcb5-s0-w1",
-          "type": "fill-blank",
-          "question": "Der Baum ___ sehr grün.",
-          "options": [
-            "wächst",
-            "Brot",
-            "Klimagesetz"
-          ],
-          "correctAnswer": "wächst"
-        },
-        {
           "id": "fill-easy-science-3209dcb5-s1-w1",
           "type": "fill-blank",
           "question": "Vögel ___ über das Wasser.",
           "options": [
-            "Tag",
-            "wollen",
+            "Gemüse",
+            "Rauchmelder",
             "fliegen"
           ],
           "correctAnswer": "fliegen"
+        },
+        {
+          "id": "fill-easy-science-3209dcb5-s3-w1",
+          "type": "fill-blank",
+          "question": "Die Sonne ___ heute hell.",
+          "options": [
+            "fand",
+            "scheint",
+            "kostete"
+          ],
+          "correctAnswer": "scheint"
         },
         {
           "id": "trans-easy-science-3209dcb5-s2",

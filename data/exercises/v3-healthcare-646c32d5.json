@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-646c32d5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-646c32d5-sonnenlicht",
+          "type": "vocabulary",
+          "question": "What does \"Sonnenlicht.\" mean?",
+          "options": [
+            "luft",
+            "heilung",
+            "etwas",
+            "sonnenlicht"
+          ],
+          "correctAnswer": "sonnenlicht"
+        },
+        {
+          "id": "vocab-v3-healthcare-646c32d5-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "the",
+            "tausend",
+            "ausbildungssystem",
+            "unterschied"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-healthcare-646c32d5-kehrt",
+          "type": "vocabulary",
+          "question": "What does \"kehrt\" mean?",
+          "options": [
+            "send",
+            "werden",
+            "kehrt",
+            "eis"
+          ],
+          "correctAnswer": "kehrt"
+        },
+        {
+          "id": "vocab-v3-healthcare-646c32d5-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "vier",
+            "genitiv",
+            "sparziel",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-healthcare-646c32d5-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Atemzug ist ein kleines Wunder.",
+          "options": [
+            "Jeder",
+            "Eingriff",
+            "Reise"
+          ],
+          "correctAnswer": "Jeder"
+        },
+        {
+          "id": "fill-v3-healthcare-646c32d5-s1-w0",
+          "type": "fill-blank",
+          "question": "___ kehrt die Kraft zurück wie Sonnenlicht.",
+          "options": [
+            "Ende",
+            "wiederholen",
+            "Langsam"
+          ],
+          "correctAnswer": "Langsam"
+        },
+        {
+          "id": "trans-v3-healthcare-646c32d5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The body heals like the earth in spring.\"",
+          "correctAnswer": "Der Körper heilt wie die Erde im Frühling."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-646c32d5-jeder",
+          "type": "vocabulary",
+          "question": "What does \"Jeder\" mean?",
+          "options": [
+            "urlaubstage",
+            "drücken",
+            "he(compound)",
+            "öffnen"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-healthcare-646c32d5-frühling",
+          "type": "vocabulary",
+          "question": "What does \"Frühling.\" mean?",
+          "options": [
+            "alle",
+            "he(compound)",
+            "bar",
+            "frühling"
+          ],
+          "correctAnswer": "frühling"
+        },
+        {
+          "id": "vocab-v3-healthcare-646c32d5-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "is",
+            "gedanken",
+            "erde",
+            "kostenlos"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-healthcare-646c32d5-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "a",
+            "plastikblumen",
+            "schaffen",
+            "haustiere"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "fill-v3-healthcare-646c32d5-s2-w1",
+          "type": "fill-blank",
+          "question": "Jeder ___ ist ein kleines Wunder.",
+          "options": [
+            "fast",
+            "Atemzug",
+            "Reisenden"
+          ],
+          "correctAnswer": "Atemzug"
+        },
+        {
+          "id": "fill-v3-healthcare-646c32d5-s1-w1",
+          "type": "fill-blank",
+          "question": "Langsam ___ die Kraft zurück wie Sonnenlicht.",
+          "options": [
+            "ihm",
+            "bot",
+            "kehrt"
+          ],
+          "correctAnswer": "kehrt"
+        },
+        {
+          "id": "trans-v3-healthcare-646c32d5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Every breath is a small miracle.\"",
+          "correctAnswer": "Jeder Atemzug ist ein kleines Wunder."
+        }
+      ]
+    }
+  ]
+}

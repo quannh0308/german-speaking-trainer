@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-062467bb",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-062467bb-wasser",
+          "type": "vocabulary",
+          "question": "What does \"Wasser\" mean?",
+          "options": [
+            "geteilt",
+            "weh",
+            "he(compound)",
+            "emergency"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-housing-062467bb-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "to/after",
+            "rettest",
+            "I",
+            "budget"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-housing-062467bb-boden",
+          "type": "vocabulary",
+          "question": "What does \"Boden\" mean?",
+          "options": [
+            "climate law",
+            "schulformen",
+            "I",
+            "boden"
+          ],
+          "correctAnswer": "boden"
+        },
+        {
+          "id": "vocab-v3-housing-062467bb-gefahr",
+          "type": "vocabulary",
+          "question": "What does \"Gefahr.\" mean?",
+          "options": [
+            "size",
+            "at",
+            "gefahr",
+            "wahl"
+          ],
+          "correctAnswer": "gefahr"
+        },
+        {
+          "id": "fill-v3-housing-062467bb-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Möbel sind in Gefahr.",
+          "options": [
+            "Herz",
+            "fünfzehn",
+            "Meine"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-v3-housing-062467bb-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ sofort den Vermieter anrufen.",
+          "options": [
+            "Auto",
+            "muss",
+            "Neues"
+          ],
+          "correctAnswer": "muss"
+        },
+        {
+          "id": "trans-v3-housing-062467bb-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Water is dripping from the ceiling!\"",
+          "correctAnswer": "Wasser tropft von der Decke!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-062467bb-sofort",
+          "type": "vocabulary",
+          "question": "What does \"sofort\" mean?",
+          "options": [
+            "immediately",
+            "zurück",
+            "total",
+            "voll"
+          ],
+          "correctAnswer": "immediately"
+        },
+        {
+          "id": "vocab-v3-housing-062467bb-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "he(compound)",
+            "beträge",
+            "the",
+            "verbrauchen"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-housing-062467bb-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "beide",
+            "is",
+            "wärmeverlust",
+            "trägt"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-housing-062467bb-sind",
+          "type": "vocabulary",
+          "question": "What does \"sind\" mean?",
+          "options": [
+            "fresh",
+            "machte",
+            "gedanken",
+            "are"
+          ],
+          "correctAnswer": "are"
+        },
+        {
+          "id": "fill-v3-housing-062467bb-s3-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ sind in Gefahr.",
+          "options": [
+            "halfen",
+            "Möbel",
+            "Türen"
+          ],
+          "correctAnswer": "Möbel"
+        },
+        {
+          "id": "fill-v3-housing-062467bb-s0-w1",
+          "type": "fill-blank",
+          "question": "Wasser ___ von der Decke!",
+          "options": [
+            "Gewährleistung",
+            "tropft",
+            "Unterlagen"
+          ],
+          "correctAnswer": "tropft"
+        },
+        {
+          "id": "trans-v3-housing-062467bb-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I must call the landlord immediately.\"",
+          "correctAnswer": "Ich muss sofort den Vermieter anrufen."
+        }
+      ]
+    }
+  ]
+}

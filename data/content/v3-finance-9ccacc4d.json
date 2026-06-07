@@ -1,0 +1,175 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-9ccacc4d",
+    "sk": "META",
+    "id": "v3-finance-9ccacc4d",
+    "title": "Sparen lernen",
+    "englishTitle": "Learning to Save",
+    "topic": "finance",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 200,
+    "voiceId": "Hannah",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.304Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-9ccacc4d",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Auch kleine Beträge machen einen Unterschied.",
+      "englishTranslation": "Even small amounts make a difference.",
+      "words": [
+        {
+          "german": "Auch",
+          "english": "also",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kleine",
+          "english": "kleine",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Beträge",
+          "english": "beträge",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "machen",
+          "english": "to make",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Unterschied.",
+          "english": "unterschied",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-finance-9ccacc4d",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Setze dir ein konkretes Sparziel.",
+      "englishTranslation": "Set yourself a concrete savings goal.",
+      "words": [
+        {
+          "german": "Setze",
+          "english": "setze",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "dir",
+          "english": "dir",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "konkretes",
+          "english": "konkretes",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sparziel.",
+          "english": "sparziel",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-finance-9ccacc4d",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "In einem Jahr wirst du stolz auf dich sein.",
+      "englishTranslation": "In one year you will be proud of yourself.",
+      "words": [
+        {
+          "german": "In",
+          "english": "in",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "einem",
+          "english": "a",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Jahr",
+          "english": "jahr",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wirst",
+          "english": "wirst",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "stolz",
+          "english": "stolz",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "dich",
+          "english": "dich",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "sein.",
+          "english": "his",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-493af6ca",
+    "sk": "META",
+    "id": "v3-housing-493af6ca",
+    "title": "Zuhause",
+    "englishTitle": "Home",
+    "topic": "housing",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 240,
+    "voiceId": "Vicki",
+    "tone": "poetic",
+    "createdAt": "2026-06-07T18:09:02.280Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-493af6ca",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Zuhause ist wo das Herz zur Ruhe kommt.",
+      "englishTranslation": "Home is where the heart finds peace.",
+      "words": [
+        {
+          "german": "Zuhause",
+          "english": "zuhause",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wo",
+          "english": "where",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Herz",
+          "english": "herz",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zur",
+          "english": "zur",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Ruhe",
+          "english": "ruhe",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "kommt.",
+          "english": "kommt",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-493af6ca",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Vier Wände die mich vor der Welt beschützen.",
+      "englishTranslation": "Four walls that protect me from the world.",
+      "words": [
+        {
+          "german": "Vier",
+          "english": "vier",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wände",
+          "english": "wände",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "vor",
+          "english": "vor",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Welt",
+          "english": "welt",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "beschützen.",
+          "english": "beschützen",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-493af6ca",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Im Licht der Lampe finde ich mich selbst.",
+      "englishTranslation": "In the light of the lamp I find myself.",
+      "words": [
+        {
+          "german": "Im",
+          "english": "im",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Licht",
+          "english": "licht",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Lampe",
+          "english": "lampe",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "finde",
+          "english": "finde",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "selbst.",
+          "english": "selbst",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

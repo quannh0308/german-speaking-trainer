@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-2363ad80",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-2363ad80-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "treppen",
+            "spare",
+            "money",
+            "She/They"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "vocab-v3-emergencies-2363ad80-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "and",
+            "seine",
+            "jahre",
+            "already"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "vocab-v3-emergencies-2363ad80-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "She/They",
+            "When",
+            "neues",
+            "großeltern"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "vocab-v3-emergencies-2363ad80-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "dann",
+            "She/They",
+            "on",
+            "kehrt"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "fill-v3-emergencies-2363ad80-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Sie nicht auf bis die Leitstelle sagt.",
+          "options": [
+            "Legen",
+            "besteht",
+            "Tage"
+          ],
+          "correctAnswer": "Legen"
+        },
+        {
+          "id": "fill-v3-emergencies-2363ad80-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Sie ruhig und sprechen Sie langsam.",
+          "options": [
+            "Frühling",
+            "Handtasche",
+            "Bleiben"
+          ],
+          "correctAnswer": "Bleiben"
+        },
+        {
+          "id": "trans-v3-emergencies-2363ad80-s0",
+          "type": "listening",
+          "question": "Translate to German: \"For fire or accident dial one one two.\"",
+          "correctAnswer": "Bei Feuer oder Unfall wählen Sie die eins eins zwei."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-2363ad80-passiert",
+          "type": "vocabulary",
+          "question": "What does \"passiert\" mean?",
+          "options": [
+            "to say",
+            "inbegriffen",
+            "passiert",
+            "train"
+          ],
+          "correctAnswer": "passiert"
+        },
+        {
+          "id": "vocab-v3-emergencies-2363ad80-bis",
+          "type": "vocabulary",
+          "question": "What does \"bis\" mean?",
+          "options": [
+            "where(compound)",
+            "bis",
+            "richtig",
+            "he(compound)"
+          ],
+          "correctAnswer": "bis"
+        },
+        {
+          "id": "vocab-v3-emergencies-2363ad80-unfall",
+          "type": "vocabulary",
+          "question": "What does \"Unfall\" mean?",
+          "options": [
+            "einbauküche",
+            "brauchen",
+            "accident",
+            "gemeinsame"
+          ],
+          "correctAnswer": "accident"
+        },
+        {
+          "id": "vocab-v3-emergencies-2363ad80-wählen",
+          "type": "vocabulary",
+          "question": "What does \"wählen\" mean?",
+          "options": [
+            "wählen",
+            "kopfschmerzen",
+            "I(compound)",
+            "beginnen"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "fill-v3-emergencies-2363ad80-s2-w1",
+          "type": "fill-blank",
+          "question": "Bleiben Sie ___ und sprechen Sie langsam.",
+          "options": [
+            "ruhig",
+            "Spiele",
+            "ausgegeben"
+          ],
+          "correctAnswer": "ruhig"
+        },
+        {
+          "id": "fill-v3-emergencies-2363ad80-s0-w1",
+          "type": "fill-blank",
+          "question": "Bei Feuer ___ Unfall wählen Sie die eins eins zwei.",
+          "options": [
+            "oder",
+            "Körper",
+            "empfiehlt"
+          ],
+          "correctAnswer": "oder"
+        },
+        {
+          "id": "trans-v3-emergencies-2363ad80-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Stay calm and speak slowly.\"",
+          "correctAnswer": "Bleiben Sie ruhig und sprechen Sie langsam."
+        }
+      ]
+    }
+  ]
+}

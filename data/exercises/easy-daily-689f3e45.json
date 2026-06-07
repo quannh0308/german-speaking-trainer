@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-daily-689f3e45-s0-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ Milch und Brot.",
-          "options": [
-            "kaufe",
-            "zwei",
-            "machen"
-          ],
-          "correctAnswer": "kaufe"
-        },
-        {
           "id": "fill-easy-daily-689f3e45-s1-w0",
           "type": "fill-blank",
           "question": "___ Tochter spielt gerne Fußball.",
           "options": [
+            "längst",
             "Meine",
-            "Parlament",
-            "Umwelt"
+            "Gemäß"
           ],
           "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-easy-daily-689f3e45-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Milch und Brot.",
+          "options": [
+            "Bildschirm",
+            "kaufe",
+            "zwölf"
+          ],
+          "correctAnswer": "kaufe"
         },
         {
           "id": "trans-easy-daily-689f3e45-s0",
@@ -38,23 +38,23 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-daily-689f3e45-s1-w1",
+          "id": "fill-easy-daily-689f3e45-s2-w1",
           "type": "fill-blank",
-          "question": "Meine ___ spielt gerne Fußball.",
+          "question": "Das Wetter ist ___ sehr warm.",
           "options": [
-            "Tochter",
-            "Milch",
-            "ein"
+            "Bleiben",
+            "Wickeln",
+            "heute"
           ],
-          "correctAnswer": "Tochter"
+          "correctAnswer": "heute"
         },
         {
           "id": "fill-easy-daily-689f3e45-s0-w1",
           "type": "fill-blank",
           "question": "Ich kaufe ___ und Brot.",
           "options": [
-            "Bürger",
-            "Sie",
+            "einunddreißigste",
+            "Farben",
             "Milch"
           ],
           "correctAnswer": "Milch"

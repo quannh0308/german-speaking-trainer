@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-philosophy-b265d262-s1-w0",
-          "type": "fill-blank",
-          "question": "Und ___ eine andere.",
-          "options": [
-            "öffnet",
-            "möchte",
-            "Der"
-          ],
-          "correctAnswer": "öffnet"
-        },
-        {
           "id": "fill-v2-philosophy-b265d262-s3-w0",
           "type": "fill-blank",
           "question": "Nur ___ bleibt uns.",
           "options": [
             "vorwärts",
-            "Tag",
-            "Deutschland"
+            "unterstützen",
+            "weitere"
           ],
           "correctAnswer": "vorwärts"
+        },
+        {
+          "id": "fill-v2-philosophy-b265d262-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ nicht zurück.",
+          "options": [
+            "können",
+            "mehr",
+            "Geburtstag"
+          ],
+          "correctAnswer": "können"
         },
         {
           "id": "trans-v2-philosophy-b265d262-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Jede ___ schließt eine Tür.",
           "options": [
-            "Wahl",
-            "Parteien",
-            "und"
+            "Heilung",
+            "Wärme",
+            "Wahl"
           ],
           "correctAnswer": "Wahl"
         },
@@ -53,8 +53,8 @@
           "type": "fill-blank",
           "question": "Und öffnet ___ andere.",
           "options": [
-            "Kann",
-            "Brötchen",
+            "Mit",
+            "Unfall",
             "eine"
           ],
           "correctAnswer": "eine"

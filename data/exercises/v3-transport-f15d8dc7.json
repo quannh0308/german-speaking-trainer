@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transport-f15d8dc7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transport-f15d8dc7-verspätung",
+          "type": "vocabulary",
+          "question": "What does \"Verspätung\" mean?",
+          "options": [
+            "sechs",
+            "erstatten",
+            "delay",
+            "grundschule"
+          ],
+          "correctAnswer": "delay"
+        },
+        {
+          "id": "vocab-v3-transport-f15d8dc7-zug",
+          "type": "vocabulary",
+          "question": "What does \"Zug\" mean?",
+          "options": [
+            "has",
+            "what",
+            "wände",
+            "train"
+          ],
+          "correctAnswer": "train"
+        },
+        {
+          "id": "vocab-v3-transport-f15d8dc7-berlin",
+          "type": "vocabulary",
+          "question": "What does \"Berlin\" mean?",
+          "options": [
+            "fünfzig",
+            "Berlin",
+            "always",
+            "nur"
+          ],
+          "correctAnswer": "Berlin"
+        },
+        {
+          "id": "vocab-v3-transport-f15d8dc7-gerne",
+          "type": "vocabulary",
+          "question": "What does \"gerne\" mean?",
+          "options": [
+            "like",
+            "freut",
+            "vorbei",
+            "punkt"
+          ],
+          "correctAnswer": "like"
+        },
+        {
+          "id": "fill-v3-transport-f15d8dc7-s0-w0",
+          "type": "fill-blank",
+          "question": "___ fährt der nächste Zug nach Berlin?",
+          "options": [
+            "Wann",
+            "Haustür",
+            "renne"
+          ],
+          "correctAnswer": "Wann"
+        },
+        {
+          "id": "fill-v3-transport-f15d8dc7-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne eine Fahrkarte nach München.",
+          "options": [
+            "hätte",
+            "Jetzt",
+            "Schulzeit"
+          ],
+          "correctAnswer": "hätte"
+        },
+        {
+          "id": "trans-v3-transport-f15d8dc7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"When does the next train to Berlin leave?\"",
+          "correctAnswer": "Wann fährt der nächste Zug nach Berlin?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transport-f15d8dc7-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "rücksendung",
+            "geduld",
+            "The",
+            "he(compound)"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-transport-f15d8dc7-nach",
+          "type": "vocabulary",
+          "question": "What does \"nach\" mean?",
+          "options": [
+            "to",
+            "in(compound)",
+            "Good",
+            "anfrage"
+          ],
+          "correctAnswer": "to"
+        },
+        {
+          "id": "vocab-v3-transport-f15d8dc7-münchen",
+          "type": "vocabulary",
+          "question": "What does \"München\" mean?",
+          "options": [
+            "professionell",
+            "also",
+            "reicht",
+            "Munich"
+          ],
+          "correctAnswer": "Munich"
+        },
+        {
+          "id": "vocab-v3-transport-f15d8dc7-zug",
+          "type": "vocabulary",
+          "question": "What does \"Zug\" mean?",
+          "options": [
+            "theorie",
+            "train",
+            "stolz",
+            "mache"
+          ],
+          "correctAnswer": "train"
+        },
+        {
+          "id": "fill-v3-transport-f15d8dc7-s0-w1",
+          "type": "fill-blank",
+          "question": "Wann ___ der nächste Zug nach Berlin?",
+          "options": [
+            "andere",
+            "fährt",
+            "Fenster"
+          ],
+          "correctAnswer": "fährt"
+        },
+        {
+          "id": "fill-v3-transport-f15d8dc7-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich hätte ___ eine Fahrkarte nach München.",
+          "options": [
+            "danach",
+            "hilfsbereit",
+            "gerne"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "trans-v3-transport-f15d8dc7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The flight is two hours delayed.\"",
+          "correctAnswer": "Der Flug hat zwei Stunden Verspätung."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-de4d4f3b",
+    "sk": "META",
+    "id": "v3-education-de4d4f3b",
+    "title": "Neue Mitschüler",
+    "englishTitle": "New Classmates",
+    "topic": "education",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "voiceId": "Daniel",
+    "tone": "conversational",
+    "createdAt": "2026-06-07T18:09:02.292Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-de4d4f3b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Woher kommst du?",
+      "englishTranslation": "Where are you from?",
+      "words": [
+        {
+          "german": "Woher",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kommst",
+          "english": "kommst",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "du?",
+          "english": "you",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-education-de4d4f3b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich lerne seit drei Monaten Deutsch.",
+      "englishTranslation": "I've been learning German for three months.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "lerne",
+          "english": "lerne",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "seit",
+          "english": "seit",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "drei",
+          "english": "drei",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Monaten",
+          "english": "monaten",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Deutsch.",
+          "english": "deutsch",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-education-de4d4f3b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wollen wir zusammen lernen?",
+      "englishTranslation": "Do you want to study together?",
+      "words": [
+        {
+          "german": "Wollen",
+          "english": "want",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zusammen",
+          "english": "zusammen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "lernen?",
+          "english": "to learn",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-education-de4d4f3b",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Meine Nummer ist null eins sieben zwei.",
+      "englishTranslation": "My number is zero one seven two.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "meine",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Nummer",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "null",
+          "english": "null",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eins",
+          "english": "eins",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sieben",
+          "english": "sieben",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "zwei.",
+          "english": "zwei",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

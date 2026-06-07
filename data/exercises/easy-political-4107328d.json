@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-political-4107328d-s3-w0",
+          "type": "fill-blank",
+          "question": "___ arbeitet zusammen für den Frieden.",
+          "options": [
+            "Jeder",
+            "Europa",
+            "wirklich"
+          ],
+          "correctAnswer": "Europa"
+        },
+        {
           "id": "fill-easy-political-4107328d-s0-w0",
           "type": "fill-blank",
           "question": "Die ___ wählen einen neuen Präsidenten.",
           "options": [
-            "Brötchen",
-            "fünfzig",
+            "Wie",
+            "alt",
             "Bürger"
           ],
           "correctAnswer": "Bürger"
-        },
-        {
-          "id": "fill-easy-political-4107328d-s1-w0",
-          "type": "fill-blank",
-          "question": "Das ___ macht wichtige Gesetze.",
-          "options": [
-            "ich",
-            "Parlament",
-            "ein"
-          ],
-          "correctAnswer": "Parlament"
         },
         {
           "id": "trans-easy-political-4107328d-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-political-4107328d-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Bürger ___ einen neuen Präsidenten.",
+          "options": [
+            "wählen",
+            "gehen",
+            "Mein"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
           "id": "fill-easy-political-4107328d-s1-w1",
           "type": "fill-blank",
           "question": "Das Parlament ___ wichtige Gesetze.",
           "options": [
+            "beginnen",
             "macht",
-            "frische",
-            "Guten"
+            "sondern"
           ],
           "correctAnswer": "macht"
-        },
-        {
-          "id": "fill-easy-political-4107328d-s3-w1",
-          "type": "fill-blank",
-          "question": "Europa ___ zusammen für den Frieden.",
-          "options": [
-            "arbeitet",
-            "Guten",
-            "bitte"
-          ],
-          "correctAnswer": "arbeitet"
         },
         {
           "id": "trans-easy-political-4107328d-s2",

@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Der ___ hält zwei Tage.",
           "options": [
-            "Umwelt",
-            "sprechen",
-            "Akku"
+            "springe",
+            "Akku",
+            "unsere"
           ],
           "correctAnswer": "Akku"
         },
         {
-          "id": "fill-v2-technology-53dafdf6-s0-w0",
+          "id": "fill-v2-technology-53dafdf6-s1-w0",
           "type": "fill-blank",
-          "question": "___ neues Handy ist schnell.",
+          "question": "Die ___ macht tolle Fotos.",
           "options": [
-            "Karte",
-            "Mein",
-            "alles"
+            "Kamera",
+            "Vereinskategorie",
+            "Dank"
           ],
-          "correctAnswer": "Mein"
+          "correctAnswer": "Kamera"
         },
         {
           "id": "trans-v2-technology-53dafdf6-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Mein ___ Handy ist schnell.",
           "options": [
-            "Alle",
-            "Brot",
-            "neues"
+            "bestehen",
+            "neues",
+            "Gemüse"
           ],
           "correctAnswer": "neues"
         },
         {
-          "id": "fill-v2-technology-53dafdf6-s2-w1",
+          "id": "fill-v2-technology-53dafdf6-s1-w1",
           "type": "fill-blank",
-          "question": "Der Akku ___ zwei Tage.",
+          "question": "Die Kamera ___ tolle Fotos.",
           "options": [
-            "hält",
-            "Die",
-            "zwei"
+            "Gedanken",
+            "für",
+            "macht"
           ],
-          "correctAnswer": "hält"
+          "correctAnswer": "macht"
         },
         {
           "id": "trans-v2-technology-53dafdf6-s2",

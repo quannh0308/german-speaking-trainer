@@ -1,0 +1,175 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-5817d5d9",
+    "sk": "META",
+    "id": "v3-education-5817d5d9",
+    "title": "Nie zu spät",
+    "englishTitle": "Never Too Late",
+    "topic": "education",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 200,
+    "voiceId": "Hannah",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.294Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-5817d5d9",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Es ist nie zu spät etwas Neues zu lernen.",
+      "englishTranslation": "It's never too late to learn something new.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "es",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nie",
+          "english": "never",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "spät",
+          "english": "spät",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "etwas",
+          "english": "etwas",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Neues",
+          "english": "neues",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "lernen.",
+          "english": "to learn",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-education-5817d5d9",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Meine Oma studiert mit siebzig noch.",
+      "englishTranslation": "My grandma is still studying at seventy.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "meine",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Oma",
+          "english": "oma",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "studiert",
+          "english": "studiert",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "siebzig",
+          "english": "siebzig",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "noch.",
+          "english": "still",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-education-5817d5d9",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Jeder Tag bringt neue Möglichkeiten.",
+      "englishTranslation": "Every day brings new opportunities.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Tag",
+          "english": "tag",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bringt",
+          "english": "bringt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neue",
+          "english": "neue",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Möglichkeiten.",
+          "english": "möglichkeiten",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

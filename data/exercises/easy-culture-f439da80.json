@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-culture-f439da80-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ bringt Menschen zusammen.",
+          "options": [
+            "Ende",
+            "benötigen",
+            "Oktoberfest"
+          ],
+          "correctAnswer": "Oktoberfest"
+        },
+        {
           "id": "fill-easy-culture-f439da80-s3-w0",
           "type": "fill-blank",
           "question": "Die ___ erklingt überall im Dezember.",
           "options": [
-            "Der",
-            "Lösung",
+            "Ergebnisse",
+            "reduziert",
             "Musik"
           ],
           "correctAnswer": "Musik"
-        },
-        {
-          "id": "fill-easy-culture-f439da80-s2-w0",
-          "type": "fill-blank",
-          "question": "___ verkaufen Glühwein und Nüsse.",
-          "options": [
-            "ich",
-            "Brötchen",
-            "Weihnachtsmärkte"
-          ],
-          "correctAnswer": "Weihnachtsmärkte"
         },
         {
           "id": "trans-easy-culture-f439da80-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-culture-f439da80-s2-w1",
-          "type": "fill-blank",
-          "question": "Weihnachtsmärkte ___ Glühwein und Nüsse.",
-          "options": [
-            "verkaufen",
-            "Klimagesetz",
-            "frische"
-          ],
-          "correctAnswer": "verkaufen"
-        },
-        {
           "id": "fill-easy-culture-f439da80-s1-w1",
           "type": "fill-blank",
           "question": "Wir tanzen ___ Karneval in Köln.",
           "options": [
-            "Milch",
-            "Die",
-            "beim"
+            "Menschen",
+            "beim",
+            "anrufst"
           ],
           "correctAnswer": "beim"
+        },
+        {
+          "id": "fill-easy-culture-f439da80-s3-w1",
+          "type": "fill-blank",
+          "question": "Die Musik ___ überall im Dezember.",
+          "options": [
+            "erklingt",
+            "Zehn",
+            "gestern"
+          ],
+          "correctAnswer": "erklingt"
         },
         {
           "id": "trans-easy-culture-f439da80-s2",

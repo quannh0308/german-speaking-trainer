@@ -1,0 +1,198 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-56a77886",
+    "sk": "META",
+    "id": "v3-finance-56a77886",
+    "title": "Unerwartete Rechnung",
+    "englishTitle": "Unexpected Bill",
+    "topic": "finance",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 220,
+    "voiceId": "Vicki",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.303Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-56a77886",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Tausend Euro für die Heizungsreparatur!",
+      "englishTranslation": "A thousand euros for the heating repair!",
+      "words": [
+        {
+          "german": "Tausend",
+          "english": "tausend",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Euro",
+          "english": "euro",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Heizungsreparatur!",
+          "english": "heizungsreparatur",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-finance-56a77886",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das war nicht in meinem Budget.",
+      "englishTranslation": "That was not in my budget.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "war",
+          "english": "war",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "meinem",
+          "english": "meinem",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Budget.",
+          "english": "budget",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-finance-56a77886",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich muss sofort einen Plan machen.",
+      "englishTranslation": "I must make a plan immediately.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "muss",
+          "english": "must",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sofort",
+          "english": "immediately",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Plan",
+          "english": "plan",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "machen.",
+          "english": "to make",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-finance-56a77886",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Meine Ersparnisse reichen gerade so.",
+      "englishTranslation": "My savings are just barely enough.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "meine",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Ersparnisse",
+          "english": "ersparnisse",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "reichen",
+          "english": "reichen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gerade",
+          "english": "gerade",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "so.",
+          "english": "so",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

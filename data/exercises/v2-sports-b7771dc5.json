@@ -9,8 +9,8 @@
           "type": "fill-blank",
           "question": "___ ist Freiheit für den Geist.",
           "options": [
-            "Alle",
-            "Deutschland",
+            "fand",
+            "durch",
             "Sport"
           ],
           "correctAnswer": "Sport"
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Im ___ finden wir Klarheit.",
           "options": [
-            "Alle",
-            "Schweiß",
-            "frische"
+            "tropft",
+            "Vielleicht",
+            "Schweiß"
           ],
           "correctAnswer": "Schweiß"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-sports-b7771dc5-s0-w1",
-          "type": "fill-blank",
-          "question": "Sport ist ___ für den Geist.",
-          "options": [
-            "Die",
-            "müssen",
-            "Freiheit"
-          ],
-          "correctAnswer": "Freiheit"
-        },
-        {
           "id": "fill-v2-sports-b7771dc5-s2-w1",
           "type": "fill-blank",
           "question": "Der Körper ___ die Seele.",
           "options": [
-            "trägt",
-            "sehr",
-            "sprechen"
+            "reicht",
+            "besteht",
+            "trägt"
           ],
           "correctAnswer": "trägt"
+        },
+        {
+          "id": "fill-v2-sports-b7771dc5-s1-w1",
+          "type": "fill-blank",
+          "question": "Im Schweiß ___ wir Klarheit.",
+          "options": [
+            "ziemlich",
+            "finden",
+            "Spiele"
+          ],
+          "correctAnswer": "finden"
         },
         {
           "id": "trans-v2-sports-b7771dc5-s2",

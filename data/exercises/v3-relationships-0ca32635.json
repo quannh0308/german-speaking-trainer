@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-0ca32635",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-0ca32635-was",
+          "type": "vocabulary",
+          "question": "What does \"was\" mean?",
+          "options": [
+            "fünf",
+            "what",
+            "ruht",
+            "he(compound)"
+          ],
+          "correctAnswer": "what"
+        },
+        {
+          "id": "vocab-v3-relationships-0ca32635-ihren",
+          "type": "vocabulary",
+          "question": "What does \"Ihren\" mean?",
+          "options": [
+            "he(compound)",
+            "tomorrow",
+            "verdient",
+            "ihren"
+          ],
+          "correctAnswer": "ihren"
+        },
+        {
+          "id": "vocab-v3-relationships-0ca32635-erzählen",
+          "type": "vocabulary",
+          "question": "What does \"Erzählen\" mean?",
+          "options": [
+            "appointment",
+            "erzählen",
+            "warten",
+            "he(compound)"
+          ],
+          "correctAnswer": "erzählen"
+        },
+        {
+          "id": "vocab-v3-relationships-0ca32635-woher",
+          "type": "vocabulary",
+          "question": "What does \"woher\" mean?",
+          "options": [
+            "meisten",
+            "he(compound)",
+            "to/after",
+            "punkt"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-relationships-0ca32635-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Sie Ihr Gegenüber nach seinen Interessen.",
+          "options": [
+            "sprechen",
+            "Fragen",
+            "fange"
+          ],
+          "correctAnswer": "Fragen"
+        },
+        {
+          "id": "fill-v3-relationships-0ca32635-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Sie kurz was Sie beruflich machen.",
+          "options": [
+            "Erzählen",
+            "dokumentiert",
+            "Wenigstens"
+          ],
+          "correctAnswer": "Erzählen"
+        },
+        {
+          "id": "trans-v3-relationships-0ca32635-s0",
+          "type": "listening",
+          "question": "Translate to German: \"First say your name and where you come from.\"",
+          "correctAnswer": "Sagen Sie zuerst Ihren Namen und woher Sie kommen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-0ca32635-sagen",
+          "type": "vocabulary",
+          "question": "What does \"Sagen\" mean?",
+          "options": [
+            "fließt",
+            "heizungsreparatur",
+            "send",
+            "to say"
+          ],
+          "correctAnswer": "to say"
+        },
+        {
+          "id": "vocab-v3-relationships-0ca32635-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "kopf",
+            "She/They",
+            "ausgedacht",
+            "anderen"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "vocab-v3-relationships-0ca32635-kurz",
+          "type": "vocabulary",
+          "question": "What does \"kurz\" mean?",
+          "options": [
+            "tasten",
+            "kurz",
+            "zweizimmerwohnung",
+            "already"
+          ],
+          "correctAnswer": "kurz"
+        },
+        {
+          "id": "vocab-v3-relationships-0ca32635-zuerst",
+          "type": "vocabulary",
+          "question": "What does \"zuerst\" mean?",
+          "options": [
+            "reichen",
+            "formular",
+            "how(compound)",
+            "zuerst"
+          ],
+          "correctAnswer": "zuerst"
+        },
+        {
+          "id": "fill-v3-relationships-0ca32635-s0-w1",
+          "type": "fill-blank",
+          "question": "Sagen Sie ___ Ihren Namen und woher Sie kommen.",
+          "options": [
+            "Schnecken",
+            "zuerst",
+            "sagte"
+          ],
+          "correctAnswer": "zuerst"
+        },
+        {
+          "id": "fill-v3-relationships-0ca32635-s1-w1",
+          "type": "fill-blank",
+          "question": "Erzählen Sie ___ was Sie beruflich machen.",
+          "options": [
+            "Schulpflicht",
+            "kurz",
+            "kaufen"
+          ],
+          "correctAnswer": "kurz"
+        },
+        {
+          "id": "trans-v3-relationships-0ca32635-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Ask the other person about their interests.\"",
+          "correctAnswer": "Fragen Sie Ihr Gegenüber nach seinen Interessen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-2e36857d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-2e36857d-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "onlinekäufen",
+            "tut",
+            "door",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-2e36857d-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "versicherungskarte",
+            "ausbildungssystem",
+            "would like",
+            "egal"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-v3-finance-2e36857d-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "boden",
+            "money",
+            "I",
+            "einmal"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-2e36857d-karte",
+          "type": "vocabulary",
+          "question": "What does \"Karte\" mean?",
+          "options": [
+            "card",
+            "meine",
+            "Good",
+            "he(compound)"
+          ],
+          "correctAnswer": "card"
+        },
+        {
+          "id": "fill-v3-finance-2e36857d-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Konto eröffnen.",
+          "options": [
+            "möchte",
+            "durchschnittliche",
+            "Heilung"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-v3-finance-2e36857d-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ dauert zwei Werktage.",
+          "options": [
+            "Überweisung",
+            "Bist",
+            "vorbei"
+          ],
+          "correctAnswer": "Überweisung"
+        },
+        {
+          "id": "trans-v3-finance-2e36857d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to open an account.\"",
+          "correctAnswer": "Ich möchte ein Konto eröffnen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-2e36857d-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "would like",
+            "faden",
+            "punkt",
+            "dann"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-v3-finance-2e36857d-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "I(compound)",
+            "an",
+            "unsere",
+            "meine"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "vocab-v3-finance-2e36857d-konto",
+          "type": "vocabulary",
+          "question": "What does \"Konto\" mean?",
+          "options": [
+            "egal",
+            "zurück",
+            "so",
+            "account"
+          ],
+          "correctAnswer": "account"
+        },
+        {
+          "id": "vocab-v3-finance-2e36857d-werktage",
+          "type": "vocabulary",
+          "question": "What does \"Werktage\" mean?",
+          "options": [
+            "unabhängig",
+            "email",
+            "business days",
+            "geplant"
+          ],
+          "correctAnswer": "business days"
+        },
+        {
+          "id": "fill-v3-finance-2e36857d-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ein ___ eröffnen.",
+          "options": [
+            "ruht",
+            "Konto",
+            "Freut"
+          ],
+          "correctAnswer": "Konto"
+        },
+        {
+          "id": "fill-v3-finance-2e36857d-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Überweisung ___ zwei Werktage.",
+          "options": [
+            "zwei",
+            "vollständig",
+            "dauert"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "trans-v3-finance-2e36857d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can I pay by card?\"",
+          "correctAnswer": "Kann ich mit Karte bezahlen?"
+        }
+      ]
+    }
+  ]
+}

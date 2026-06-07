@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-technology-f0b07945-s2-w0",
+          "id": "fill-v2-technology-f0b07945-s1-w0",
           "type": "fill-blank",
-          "question": "___ ist weniger mehr.",
+          "question": "Das ___ stiehlt unsere Zeit.",
           "options": [
-            "Manchmal",
-            "Guten",
-            "Milch"
+            "Unterlagen",
+            "knarrt",
+            "Handy"
           ],
-          "correctAnswer": "Manchmal"
+          "correctAnswer": "Handy"
         },
         {
           "id": "fill-v2-technology-f0b07945-s0-w0",
           "type": "fill-blank",
           "question": "___ wir so viel Technik?",
           "options": [
-            "Brauchen",
-            "Tag",
-            "Lösung"
+            "Jetzt",
+            "fern",
+            "Brauchen"
           ],
           "correctAnswer": "Brauchen"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-technology-f0b07945-s1-w1",
-          "type": "fill-blank",
-          "question": "Das Handy ___ unsere Zeit.",
-          "options": [
-            "Brot",
-            "stiehlt",
-            "zwei"
-          ],
-          "correctAnswer": "stiehlt"
-        },
-        {
           "id": "fill-v2-technology-f0b07945-s0-w1",
           "type": "fill-blank",
           "question": "Brauchen wir so ___ Technik?",
           "options": [
             "viel",
-            "müssen",
-            "Klimagesetz"
+            "vierzehn",
+            "treffen"
           ],
           "correctAnswer": "viel"
+        },
+        {
+          "id": "fill-v2-technology-f0b07945-s2-w1",
+          "type": "fill-blank",
+          "question": "Manchmal ist ___ mehr.",
+          "options": [
+            "Woche",
+            "folgen",
+            "weniger"
+          ],
+          "correctAnswer": "weniger"
         },
         {
           "id": "trans-v2-technology-f0b07945-s2",

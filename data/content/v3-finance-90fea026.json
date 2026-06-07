@@ -1,0 +1,139 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-90fea026",
+    "sk": "META",
+    "id": "v3-finance-90fea026",
+    "title": "Rente",
+    "englishTitle": "Pension",
+    "topic": "finance",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Vicki",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:14.614Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-90fea026",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich möchte ein Konto eröffnen.",
+      "englishTranslation": "I would like to open an account.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "möchte",
+          "english": "would like",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "an",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Konto",
+          "english": "account",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eröffnen",
+          "english": "open",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-finance-90fea026",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Überweisung dauert zwei Werktage.",
+      "englishTranslation": "The transfer takes two business days.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Überweisung",
+          "english": "transfer",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "dauert",
+          "english": "takes",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zwei",
+          "english": "two",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Werktage",
+          "english": "business days",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-finance-90fea026",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Kann ich mit Karte bezahlen?",
+      "englishTranslation": "Can I pay by card?",
+      "words": [
+        {
+          "german": "Kann",
+          "english": "Can",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Karte",
+          "english": "card",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "bezahlen",
+          "english": "pay",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    }
+  ]
+}

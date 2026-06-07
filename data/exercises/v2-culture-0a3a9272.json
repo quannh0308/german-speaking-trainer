@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ Menschen feierten.",
           "options": [
-            "auch",
-            "wollen",
-            "Viele"
+            "Viele",
+            "Kaution",
+            "Steuererklärung"
           ],
           "correctAnswer": "Viele"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ wurde wieder eins.",
           "options": [
-            "sehr",
-            "alles",
-            "Deutschland"
+            "überlebt",
+            "Deutschland",
+            "vergaß"
           ],
           "correctAnswer": "Deutschland"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-culture-0a3a9272-s0-w1",
-          "type": "fill-blank",
-          "question": "Die Mauer ___ neunzehnachtundneunzig.",
-          "options": [
-            "und",
-            "von",
-            "fiel"
-          ],
-          "correctAnswer": "fiel"
-        },
-        {
           "id": "fill-v2-culture-0a3a9272-s2-w1",
           "type": "fill-blank",
           "question": "Viele ___ feierten.",
           "options": [
-            "machen",
-            "möchte",
-            "Menschen"
+            "war",
+            "Menschen",
+            "treffen"
           ],
           "correctAnswer": "Menschen"
+        },
+        {
+          "id": "fill-v2-culture-0a3a9272-s1-w1",
+          "type": "fill-blank",
+          "question": "Deutschland ___ wieder eins.",
+          "options": [
+            "Treppen",
+            "Schlinge",
+            "wurde"
+          ],
+          "correctAnswer": "wurde"
         },
         {
           "id": "trans-v2-culture-0a3a9272-s2",

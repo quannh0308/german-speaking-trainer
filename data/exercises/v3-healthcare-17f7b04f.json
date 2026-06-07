@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-17f7b04f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-17f7b04f-tablette",
+          "type": "vocabulary",
+          "question": "What does \"Tablette\" mean?",
+          "options": [
+            "abend",
+            "beträgt",
+            "art",
+            "tablet"
+          ],
+          "correctAnswer": "tablet"
+        },
+        {
+          "id": "vocab-v3-healthcare-17f7b04f-gestern",
+          "type": "vocabulary",
+          "question": "What does \"gestern\" mean?",
+          "options": [
+            "rent",
+            "yesterday",
+            "entschädigung",
+            "he(compound)"
+          ],
+          "correctAnswer": "yesterday"
+        },
+        {
+          "id": "vocab-v3-healthcare-17f7b04f-dreimal",
+          "type": "vocabulary",
+          "question": "What does \"dreimal\" mean?",
+          "options": [
+            "three times",
+            "rolls",
+            "fluss",
+            "leite"
+          ],
+          "correctAnswer": "three times"
+        },
+        {
+          "id": "vocab-v3-healthcare-17f7b04f-nehmen",
+          "type": "vocabulary",
+          "question": "What does \"nehmen\" mean?",
+          "options": [
+            "a",
+            "fünfzig",
+            "take",
+            "essen"
+          ],
+          "correctAnswer": "take"
+        },
+        {
+          "id": "fill-v3-healthcare-17f7b04f-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ dreimal täglich eine Tablette nehmen.",
+          "options": [
+            "Eis",
+            "muss",
+            "gewütet"
+          ],
+          "correctAnswer": "muss"
+        },
+        {
+          "id": "fill-v3-healthcare-17f7b04f-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ verschreibt mir Tabletten.",
+          "options": [
+            "Tausend",
+            "meistens",
+            "Arzt"
+          ],
+          "correctAnswer": "Arzt"
+        },
+        {
+          "id": "trans-v3-healthcare-17f7b04f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I have had a headache since yesterday.\"",
+          "correctAnswer": "Ich habe Kopfschmerzen seit gestern."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-17f7b04f-habe",
+          "type": "vocabulary",
+          "question": "What does \"habe\" mean?",
+          "options": [
+            "love",
+            "have",
+            "verliere",
+            "the"
+          ],
+          "correctAnswer": "have"
+        },
+        {
+          "id": "vocab-v3-healthcare-17f7b04f-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "The",
+            "his",
+            "egal",
+            "übernehmen"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-healthcare-17f7b04f-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "dank",
+            "personalausweis",
+            "since",
+            "ausgaben"
+          ],
+          "correctAnswer": "since"
+        },
+        {
+          "id": "vocab-v3-healthcare-17f7b04f-nehmen",
+          "type": "vocabulary",
+          "question": "What does \"nehmen\" mean?",
+          "options": [
+            "bleibt",
+            "siebzig",
+            "take",
+            "return"
+          ],
+          "correctAnswer": "take"
+        },
+        {
+          "id": "fill-v3-healthcare-17f7b04f-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich muss ___ täglich eine Tablette nehmen.",
+          "options": [
+            "Bahnhof",
+            "dreimal",
+            "lernen"
+          ],
+          "correctAnswer": "dreimal"
+        },
+        {
+          "id": "fill-v3-healthcare-17f7b04f-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich habe ___ seit gestern.",
+          "options": [
+            "Beratung",
+            "Kopfschmerzen",
+            "oder"
+          ],
+          "correctAnswer": "Kopfschmerzen"
+        },
+        {
+          "id": "trans-v3-healthcare-17f7b04f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I have to take a tablet three times daily.\"",
+          "correctAnswer": "Ich muss dreimal täglich eine Tablette nehmen."
+        }
+      ]
+    }
+  ]
+}

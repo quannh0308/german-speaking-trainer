@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-technology-6a86a45a-s0-w0",
-          "type": "fill-blank",
-          "question": "___ Handy hat viele Apps.",
-          "options": [
-            "mit",
-            "die",
-            "Mein"
-          ],
-          "correctAnswer": "Mein"
-        },
-        {
           "id": "fill-easy-technology-6a86a45a-s1-w0",
           "type": "fill-blank",
           "question": "Ich ___ Dinge im Internet.",
           "options": [
-            "kaufe",
-            "wir",
-            "Klimagesetz"
+            "Freund",
+            "Kaufdatum",
+            "kaufe"
           ],
           "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-technology-6a86a45a-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Handy hat viele Apps.",
+          "options": [
+            "Für",
+            "Mein",
+            "unsere"
+          ],
+          "correctAnswer": "Mein"
         },
         {
           "id": "trans-easy-technology-6a86a45a-s0",
@@ -38,23 +38,23 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-technology-6a86a45a-s0-w1",
+          "id": "fill-easy-technology-6a86a45a-s3-w1",
           "type": "fill-blank",
-          "question": "Mein ___ hat viele Apps.",
+          "question": "Die Website ___ neue Produkte.",
           "options": [
-            "Handy",
-            "Guten",
-            "über"
+            "Frühstück",
+            "Minuten",
+            "zeigt"
           ],
-          "correctAnswer": "Handy"
+          "correctAnswer": "zeigt"
         },
         {
           "id": "fill-easy-technology-6a86a45a-s2-w1",
           "type": "fill-blank",
           "question": "Der Computer ist ___ schnell.",
           "options": [
-            "Heute",
-            "Lösung",
+            "passte",
+            "zurückgeben",
             "sehr"
           ],
           "correctAnswer": "sehr"

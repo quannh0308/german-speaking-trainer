@@ -1,0 +1,252 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-8ae149b9",
+    "sk": "META",
+    "id": "v3-housing-8ae149b9",
+    "title": "Das alte Haus",
+    "englishTitle": "The Old House",
+    "topic": "housing",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 310,
+    "voiceId": "Daniel",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:02.279Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-8ae149b9",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Haus meiner Großeltern steht seit hundert Jahren.",
+      "englishTranslation": "My grandparents' house has stood for a hundred years.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Haus",
+          "english": "house",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "meiner",
+          "english": "he(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Großeltern",
+          "english": "großeltern",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "steht",
+          "english": "steht",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "seit",
+          "english": "seit",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "hundert",
+          "english": "hundert",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Jahren.",
+          "english": "jahren",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-8ae149b9",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jede Treppenstufe knarrt auf ihre eigene Art.",
+      "englishTranslation": "Every stair step creaks in its own way.",
+      "words": [
+        {
+          "german": "Jede",
+          "english": "jede",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Treppenstufe",
+          "english": "treppenstufe",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "knarrt",
+          "english": "knarrt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ihre",
+          "english": "ihre",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "eigene",
+          "english": "eigene",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Art.",
+          "english": "art",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-8ae149b9",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Im Dachboden fanden wir alte Briefe aus dem Krieg.",
+      "englishTranslation": "In the attic we found old letters from the war.",
+      "words": [
+        {
+          "german": "Im",
+          "english": "im",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Dachboden",
+          "english": "dachboden",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fanden",
+          "english": "fanden",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "alte",
+          "english": "alte",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Briefe",
+          "english": "briefe",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "aus",
+          "english": "aus",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "dem",
+          "english": "dem",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Krieg.",
+          "english": "krieg",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-housing-8ae149b9",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Dieses Haus bewahrt Erinnerungen wie ein Tresor.",
+      "englishTranslation": "This house preserves memories like a vault.",
+      "words": [
+        {
+          "german": "Dieses",
+          "english": "dieses",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Haus",
+          "english": "house",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bewahrt",
+          "english": "bewahrt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Erinnerungen",
+          "english": "erinnerungen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wie",
+          "english": "how",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Tresor.",
+          "english": "tresor",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

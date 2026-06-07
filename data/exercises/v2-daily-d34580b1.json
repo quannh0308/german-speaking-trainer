@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-daily-d34580b1-s0-w0",
+          "id": "fill-v2-daily-d34580b1-s2-w0",
           "type": "fill-blank",
-          "question": "Wir ___ zusammen.",
+          "question": "Du ___ so schön.",
           "options": [
-            "frühstücken",
-            "Kann",
-            "das"
+            "dauern",
+            "lächelst",
+            "Ergebnisse"
           ],
-          "correctAnswer": "frühstücken"
+          "correctAnswer": "lächelst"
         },
         {
           "id": "fill-v2-daily-d34580b1-s1-w0",
           "type": "fill-blank",
           "question": "Die ___ scheint ins Zimmer.",
           "options": [
-            "Sonne",
-            "wollen",
-            "Alle"
+            "gut",
+            "einem",
+            "Sonne"
           ],
           "correctAnswer": "Sonne"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-daily-d34580b1-s0-w1",
+          "type": "fill-blank",
+          "question": "Wir frühstücken ___",
+          "options": [
+            "Wasser",
+            "zusammen",
+            "gelernt"
+          ],
+          "correctAnswer": "zusammen"
+        },
+        {
           "id": "fill-v2-daily-d34580b1-s1-w1",
           "type": "fill-blank",
           "question": "Die Sonne ___ ins Zimmer.",
           "options": [
-            "wir",
-            "Sie",
+            "Warum",
+            "Heute",
             "scheint"
           ],
           "correctAnswer": "scheint"
-        },
-        {
-          "id": "fill-v2-daily-d34580b1-s2-w1",
-          "type": "fill-blank",
-          "question": "Du lächelst so ___",
-          "options": [
-            "ein",
-            "schön",
-            "zusammenarbeiten"
-          ],
-          "correctAnswer": "schön"
         },
         {
           "id": "trans-v2-daily-d34580b1-s2",

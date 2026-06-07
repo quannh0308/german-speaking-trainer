@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ kann kochen lernen.",
           "options": [
-            "schön",
-            "Guten",
-            "Jeder"
+            "Karte",
+            "Jeder",
+            "jedem"
           ],
           "correctAnswer": "Jeder"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ mit einfachen Rezepten an.",
           "options": [
-            "Fang",
-            "bitte",
-            "zwei"
+            "Kapitel",
+            "alte",
+            "Fang"
           ],
           "correctAnswer": "Fang"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-food-29d769dd-s1-w1",
-          "type": "fill-blank",
-          "question": "Fang mit ___ Rezepten an.",
-          "options": [
-            "Danke",
-            "einfachen",
-            "von"
-          ],
-          "correctAnswer": "einfachen"
-        },
-        {
           "id": "fill-v2-food-29d769dd-s0-w1",
           "type": "fill-blank",
           "question": "Jeder ___ kochen lernen.",
           "options": [
-            "zwei",
-            "das",
-            "kann"
+            "kann",
+            "eigenen",
+            "Notrufnummer"
           ],
           "correctAnswer": "kann"
+        },
+        {
+          "id": "fill-v2-food-29d769dd-s1-w1",
+          "type": "fill-blank",
+          "question": "Fang mit ___ Rezepten an.",
+          "options": [
+            "Marktstand",
+            "einfachen",
+            "Anlage"
+          ],
+          "correctAnswer": "einfachen"
         },
         {
           "id": "trans-v2-food-29d769dd-s2",

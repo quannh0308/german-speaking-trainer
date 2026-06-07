@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-v2-culture-76b8eb53-s1-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ Bier ist viel.",
+          "options": [
+            "Liter",
+            "Schlinge",
+            "wirst"
+          ],
+          "correctAnswer": "Liter"
+        },
+        {
           "id": "fill-v2-culture-76b8eb53-s3-w0",
           "type": "fill-blank",
           "question": "___ alle tanzen auf den Tischen.",
           "options": [
-            "das",
+            "besser",
             "Aber",
-            "gute"
+            "reichen"
           ],
           "correctAnswer": "Aber"
-        },
-        {
-          "id": "fill-v2-culture-76b8eb53-s0-w0",
-          "type": "fill-blank",
-          "question": "Die ___ ist zu eng.",
-          "options": [
-            "Gesetze",
-            "Lederhose",
-            "Milch"
-          ],
-          "correctAnswer": "Lederhose"
         },
         {
           "id": "trans-v2-culture-76b8eb53-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Die ___ ist zu eng.",
           "options": [
-            "sprechen",
-            "Alle",
-            "Lederhose"
+            "Bitte",
+            "Lederhose",
+            "Minuten"
           ],
           "correctAnswer": "Lederhose"
         },
         {
-          "id": "fill-v2-culture-76b8eb53-s3-w1",
+          "id": "fill-v2-culture-76b8eb53-s1-w1",
           "type": "fill-blank",
-          "question": "Aber ___ tanzen auf den Tischen.",
+          "question": "Ein Liter ___ ist viel.",
           "options": [
-            "Parteien",
-            "sehr",
-            "alle"
+            "Schmidt",
+            "Bier",
+            "musste"
           ],
-          "correctAnswer": "alle"
+          "correctAnswer": "Bier"
         },
         {
           "id": "trans-v2-culture-76b8eb53-s2",

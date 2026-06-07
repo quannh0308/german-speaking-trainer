@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transport-501cd2bd",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transport-501cd2bd-münchen",
+          "type": "vocabulary",
+          "question": "What does \"München\" mean?",
+          "options": [
+            "schnecken",
+            "to play",
+            "Munich",
+            "fang"
+          ],
+          "correctAnswer": "Munich"
+        },
+        {
+          "id": "vocab-v3-transport-501cd2bd-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "want",
+            "I",
+            "leitstelle",
+            "geht"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-transport-501cd2bd-berlin",
+          "type": "vocabulary",
+          "question": "What does \"Berlin\" mean?",
+          "options": [
+            "hälfte",
+            "trinke",
+            "vorsorge",
+            "Berlin"
+          ],
+          "correctAnswer": "Berlin"
+        },
+        {
+          "id": "vocab-v3-transport-501cd2bd-verspätung",
+          "type": "vocabulary",
+          "question": "What does \"Verspätung\" mean?",
+          "options": [
+            "schnecken",
+            "fertig",
+            "delay",
+            "angegossen"
+          ],
+          "correctAnswer": "delay"
+        },
+        {
+          "id": "fill-v3-transport-501cd2bd-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ hat zwei Stunden Verspätung.",
+          "options": [
+            "zugleich",
+            "Flug",
+            "weiterführende"
+          ],
+          "correctAnswer": "Flug"
+        },
+        {
+          "id": "fill-v3-transport-501cd2bd-s0-w0",
+          "type": "fill-blank",
+          "question": "___ fährt der nächste Zug nach Berlin?",
+          "options": [
+            "Wann",
+            "Krankenkasse",
+            "teilen"
+          ],
+          "correctAnswer": "Wann"
+        },
+        {
+          "id": "trans-v3-transport-501cd2bd-s0",
+          "type": "listening",
+          "question": "Translate to German: \"When does the next train to Berlin leave?\"",
+          "correctAnswer": "Wann fährt der nächste Zug nach Berlin?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transport-501cd2bd-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "he(compound)",
+            "prescription",
+            "autobahn",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-transport-501cd2bd-nach",
+          "type": "vocabulary",
+          "question": "What does \"nach\" mean?",
+          "options": [
+            "piano",
+            "brauche",
+            "stehe",
+            "to"
+          ],
+          "correctAnswer": "to"
+        },
+        {
+          "id": "vocab-v3-transport-501cd2bd-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "leer",
+            "fünfunddreißig",
+            "a",
+            "onlinekäufen"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-transport-501cd2bd-zug",
+          "type": "vocabulary",
+          "question": "What does \"Zug\" mean?",
+          "options": [
+            "läuft",
+            "heißen",
+            "train",
+            "he(compound)"
+          ],
+          "correctAnswer": "train"
+        },
+        {
+          "id": "fill-v3-transport-501cd2bd-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich hätte ___ eine Fahrkarte nach München.",
+          "options": [
+            "Brot",
+            "rettest",
+            "gerne"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "fill-v3-transport-501cd2bd-s0-w1",
+          "type": "fill-blank",
+          "question": "Wann ___ der nächste Zug nach Berlin?",
+          "options": [
+            "Ruhe",
+            "fährt",
+            "Feuer"
+          ],
+          "correctAnswer": "fährt"
+        },
+        {
+          "id": "trans-v3-transport-501cd2bd-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The flight is two hours delayed.\"",
+          "correctAnswer": "Der Flug hat zwei Stunden Verspätung."
+        }
+      ]
+    }
+  ]
+}

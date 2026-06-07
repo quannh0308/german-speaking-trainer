@@ -1,0 +1,151 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-9eb1fd44",
+    "sk": "META",
+    "id": "v3-housing-9eb1fd44",
+    "title": "Erste eigene Wohnung",
+    "englishTitle": "First Own Apartment",
+    "topic": "housing",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Vicki",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.278Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-9eb1fd44",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Endlich habe ich meinen eigenen Platz.",
+      "englishTranslation": "Finally I have my own place.",
+      "words": [
+        {
+          "german": "Endlich",
+          "english": "I(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "habe",
+          "english": "have",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "meinen",
+          "english": "meinen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eigenen",
+          "english": "eigenen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Platz.",
+          "english": "platz",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-9eb1fd44",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jedes Möbelstück erzählt meine Geschichte.",
+      "englishTranslation": "Every piece of furniture tells my story.",
+      "words": [
+        {
+          "german": "Jedes",
+          "english": "jedes",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Möbelstück",
+          "english": "möbelstück",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "erzählt",
+          "english": "erzählt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "meine",
+          "english": "meine",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Geschichte.",
+          "english": "geschichte",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-9eb1fd44",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich gestalte mein Leben selbst.",
+      "englishTranslation": "I shape my own life.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gestalte",
+          "english": "gestalte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mein",
+          "english": "my",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Leben",
+          "english": "leben",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "selbst.",
+          "english": "selbst",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-a5830f33",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-a5830f33-tagen",
+          "type": "vocabulary",
+          "question": "What does \"Tagen.\" mean?",
+          "options": [
+            "perfekte",
+            "kopf",
+            "leer",
+            "tagen"
+          ],
+          "correctAnswer": "tagen"
+        },
+        {
+          "id": "vocab-v3-healthcare-a5830f33-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "erde",
+            "ruht",
+            "bringen",
+            "seit"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "vocab-v3-healthcare-a5830f33-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "wohl",
+            "obst",
+            "abgabe",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-healthcare-a5830f33-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "a",
+            "ausstellungsstücke",
+            "perfekten",
+            "elternzeit"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "fill-v3-healthcare-a5830f33-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ untersucht mich gründlich.",
+          "options": [
+            "ziehen",
+            "Plastikblumen",
+            "Arzt"
+          ],
+          "correctAnswer": "Arzt"
+        },
+        {
+          "id": "fill-v3-healthcare-a5830f33-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Hals tut weh seit drei Tagen.",
+          "options": [
+            "Mein",
+            "Zusammen",
+            "Werbungskosten"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v3-healthcare-a5830f33-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I have an appointment at ten o'clock.\"",
+          "correctAnswer": "Ich habe einen Termin um zehn Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-a5830f33-untersucht",
+          "type": "vocabulary",
+          "question": "What does \"untersucht\" mean?",
+          "options": [
+            "family",
+            "untersucht",
+            "zählt",
+            "at(compound)"
+          ],
+          "correctAnswer": "untersucht"
+        },
+        {
+          "id": "vocab-v3-healthcare-a5830f33-mein",
+          "type": "vocabulary",
+          "question": "What does \"Mein\" mean?",
+          "options": [
+            "budget",
+            "letzten",
+            "neunzig",
+            "my"
+          ],
+          "correctAnswer": "my"
+        },
+        {
+          "id": "vocab-v3-healthcare-a5830f33-uhr",
+          "type": "vocabulary",
+          "question": "What does \"Uhr.\" mean?",
+          "options": [
+            "uhr",
+            "kleines",
+            "nadeln",
+            "nur"
+          ],
+          "correctAnswer": "uhr"
+        },
+        {
+          "id": "vocab-v3-healthcare-a5830f33-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "to buy",
+            "climate law",
+            "reichen",
+            "a"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "fill-v3-healthcare-a5830f33-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ tut weh seit drei Tagen.",
+          "options": [
+            "piept",
+            "Girokonto",
+            "Hals"
+          ],
+          "correctAnswer": "Hals"
+        },
+        {
+          "id": "fill-v3-healthcare-a5830f33-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich habe ___ Termin um zehn Uhr.",
+          "options": [
+            "sagt",
+            "einen",
+            "Regal"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "trans-v3-healthcare-a5830f33-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The doctor examines me thoroughly.\"",
+          "correctAnswer": "Der Arzt untersucht mich gründlich."
+        }
+      ]
+    }
+  ]
+}

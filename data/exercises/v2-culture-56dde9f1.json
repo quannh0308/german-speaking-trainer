@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ Wort öffnet eine Tür.",
           "options": [
-            "Jedes",
-            "Bundestag",
-            "Brötchen"
+            "alter",
+            "Monat",
+            "Jedes"
           ],
           "correctAnswer": "Jedes"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ sind der beste Lehrer.",
           "options": [
-            "bezahlen",
-            "Fehler",
-            "frische"
+            "Band",
+            "Zeugnisse",
+            "Fehler"
           ],
           "correctAnswer": "Fehler"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-culture-56dde9f1-s2-w1",
+          "type": "fill-blank",
+          "question": "Sprechen ___ mutig.",
+          "options": [
+            "öffne",
+            "macht",
+            "Glückwunsch"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
           "id": "fill-v2-culture-56dde9f1-s1-w1",
           "type": "fill-blank",
           "question": "Fehler ___ der beste Lehrer.",
           "options": [
-            "Milch",
-            "fünfzig",
-            "sind"
+            "schließen",
+            "sind",
+            "professionell"
           ],
           "correctAnswer": "sind"
-        },
-        {
-          "id": "fill-v2-culture-56dde9f1-s0-w1",
-          "type": "fill-blank",
-          "question": "Jedes ___ öffnet eine Tür.",
-          "options": [
-            "wollen",
-            "gute",
-            "Wort"
-          ],
-          "correctAnswer": "Wort"
         },
         {
           "id": "trans-v2-culture-56dde9f1-s2",

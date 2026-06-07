@@ -1,0 +1,216 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-transportation-d8ff3b38",
+    "sk": "META",
+    "id": "v3-transportation-d8ff3b38",
+    "title": "Letzter Zug",
+    "englishTitle": "Last Train",
+    "topic": "transportation",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 250,
+    "voiceId": "Daniel",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.290Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-transportation-d8ff3b38",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der letzte Zug fährt in drei Minuten!",
+      "englishTranslation": "The last train leaves in three minutes!",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "letzte",
+          "english": "letzte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Zug",
+          "english": "train",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "fährt",
+          "english": "fährt",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "drei",
+          "english": "drei",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Minuten!",
+          "english": "minuten",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-d8ff3b38",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich renne die Treppen hinunter zum Gleis.",
+      "englishTranslation": "I run down the stairs to the platform.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "renne",
+          "english": "renne",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Treppen",
+          "english": "treppen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "hinunter",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zum",
+          "english": "zum",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Gleis.",
+          "english": "gleis",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-d8ff3b38",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Türen schließen sich langsam.",
+      "englishTranslation": "The doors are slowly closing.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Türen",
+          "english": "türen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schließen",
+          "english": "schließen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sich",
+          "english": "sich",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "langsam.",
+          "english": "langsam",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-d8ff3b38",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich springe im letzten Moment hinein!",
+      "englishTranslation": "I jump in at the last moment!",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "springe",
+          "english": "springe",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "letzten",
+          "english": "letzten",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Moment",
+          "english": "moment",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "hinein!",
+          "english": "a(compound)",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

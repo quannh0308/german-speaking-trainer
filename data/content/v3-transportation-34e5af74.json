@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-transportation-34e5af74",
+    "sk": "META",
+    "id": "v3-transportation-34e5af74",
+    "title": "Fahrgemeinschaft",
+    "englishTitle": "Carpool",
+    "topic": "transportation",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 190,
+    "voiceId": "Vicki",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.289Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-transportation-34e5af74",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Fährst du morgen auch zur Arbeit?",
+      "englishTranslation": "Are you also driving to work tomorrow?",
+      "words": [
+        {
+          "german": "Fährst",
+          "english": "fährst",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "morgen",
+          "english": "tomorrow",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auch",
+          "english": "also",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zur",
+          "english": "zur",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Arbeit?",
+          "english": "work",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-34e5af74",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir können uns die Spritkosten teilen.",
+      "englishTranslation": "We can split the gas costs.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "We",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "können",
+          "english": "can",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "uns",
+          "english": "uns",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Spritkosten",
+          "english": "spritkosten",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "teilen.",
+          "english": "teilen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-34e5af74",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich hole dich um halb acht ab.",
+      "englishTranslation": "I'll pick you up at half past seven.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hole",
+          "english": "hole",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "dich",
+          "english": "dich",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "um",
+          "english": "um",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "halb",
+          "english": "halb",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "acht",
+          "english": "acht",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "ab.",
+          "english": "ab",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

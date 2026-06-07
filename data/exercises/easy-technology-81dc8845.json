@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Ich ___ mein Handy täglich.",
           "options": [
+            "Konzert",
             "nutze",
-            "möchte",
-            "Bundestag"
+            "einmal"
           ],
           "correctAnswer": "nutze"
         },
@@ -21,8 +21,8 @@
           "question": "___ helfen mir beim Einkaufen online.",
           "options": [
             "Apps",
-            "Parteien",
-            "neue"
+            "brauchen",
+            "fast"
           ],
           "correctAnswer": "Apps"
         },
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-technology-81dc8845-s1-w1",
+          "id": "fill-easy-technology-81dc8845-s3-w1",
           "type": "fill-blank",
-          "question": "Apps ___ mir beim Einkaufen online.",
+          "question": "Das Internet ___ die ganze Welt.",
           "options": [
-            "bitte",
-            "Brot",
-            "helfen"
+            "Entschädigung",
+            "lässt",
+            "verbindet"
           ],
-          "correctAnswer": "helfen"
+          "correctAnswer": "verbindet"
         },
         {
           "id": "fill-easy-technology-81dc8845-s0-w1",
           "type": "fill-blank",
           "question": "Ich nutze ___ Handy täglich.",
           "options": [
+            "Nähe",
             "mein",
-            "wollen",
-            "möchte"
+            "Noten"
           ],
           "correctAnswer": "mein"
         },

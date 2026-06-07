@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-culture-0a2587ba-s1-w0",
+          "id": "fill-easy-culture-0a2587ba-s3-w0",
           "type": "fill-blank",
-          "question": "___ verkaufen Glühwein und Spielzeug.",
+          "question": "___ zeigt bayerische Kultur und Bier.",
           "options": [
-            "und",
-            "Umwelt",
-            "Weihnachtsmärkte"
+            "Genehmigung",
+            "Gefahr",
+            "Oktoberfest"
           ],
-          "correctAnswer": "Weihnachtsmärkte"
+          "correctAnswer": "Oktoberfest"
         },
         {
-          "id": "fill-easy-culture-0a2587ba-s0-w0",
+          "id": "fill-easy-culture-0a2587ba-s2-w0",
           "type": "fill-blank",
-          "question": "Der ___ bringt Musik und Freude.",
+          "question": "Im ___ schmücken wir den Baum.",
           "options": [
-            "Karneval",
-            "Kann",
-            "alles"
+            "lieber",
+            "Qualität",
+            "Dezember"
           ],
-          "correctAnswer": "Karneval"
+          "correctAnswer": "Dezember"
         },
         {
           "id": "trans-easy-culture-0a2587ba-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Der Karneval ___ Musik und Freude.",
           "options": [
-            "sehr",
-            "ist",
-            "bringt"
+            "bringt",
+            "entwerten",
+            "kleine"
           ],
           "correctAnswer": "bringt"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Weihnachtsmärkte ___ Glühwein und Spielzeug.",
           "options": [
-            "Haben",
-            "frische",
-            "verkaufen"
+            "verkaufen",
+            "Marktstand",
+            "Natürlich"
           ],
           "correctAnswer": "verkaufen"
         },

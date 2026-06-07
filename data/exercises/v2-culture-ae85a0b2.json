@@ -9,8 +9,8 @@
           "type": "fill-blank",
           "question": "___ liegt im Auge des Betrachters.",
           "options": [
-            "bezahlen",
-            "die",
+            "Obst",
+            "Abend",
             "Schönheit"
           ],
           "correctAnswer": "Schönheit"
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ Bild erzählt eine Geschichte.",
           "options": [
-            "Alle",
-            "Jedes",
-            "fünfzig"
+            "geteilt",
+            "Regen",
+            "Jedes"
           ],
           "correctAnswer": "Jedes"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-culture-ae85a0b2-s0-w1",
-          "type": "fill-blank",
-          "question": "Kunst ___ aus was Worte nicht können.",
-          "options": [
-            "Euro",
-            "bitte",
-            "drückt"
-          ],
-          "correctAnswer": "drückt"
-        },
-        {
           "id": "fill-v2-culture-ae85a0b2-s1-w1",
           "type": "fill-blank",
           "question": "Jedes ___ erzählt eine Geschichte.",
           "options": [
-            "Bundestag",
             "Bild",
-            "Deutschland"
+            "Schulpflicht",
+            "Nahverkehrsmitteln"
           ],
           "correctAnswer": "Bild"
+        },
+        {
+          "id": "fill-v2-culture-ae85a0b2-s2-w1",
+          "type": "fill-blank",
+          "question": "Schönheit ___ im Auge des Betrachters.",
+          "options": [
+            "bleibe",
+            "absetzen",
+            "liegt"
+          ],
+          "correctAnswer": "liegt"
         },
         {
           "id": "trans-v2-culture-ae85a0b2-s2",

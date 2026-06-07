@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-travel-1c66c19d-s3-w0",
+          "id": "fill-easy-travel-1c66c19d-s0-w0",
           "type": "fill-blank",
-          "question": "Wo ist die ___ bitte?",
+          "question": "Das ___ kommt um neun Uhr.",
           "options": [
-            "Euro",
-            "Guten",
-            "Bushaltestelle"
+            "Stunden",
+            "Schulpflicht",
+            "Flugzeug"
           ],
-          "correctAnswer": "Bushaltestelle"
+          "correctAnswer": "Flugzeug"
         },
         {
-          "id": "fill-easy-travel-1c66c19d-s1-w0",
+          "id": "fill-easy-travel-1c66c19d-s2-w0",
           "type": "fill-blank",
-          "question": "Ich ___ ein Zimmer im Hotel.",
+          "question": "Der Zug ___ nach Berlin heute.",
           "options": [
-            "buche",
-            "und",
-            "Lösung"
+            "gibt",
+            "etwas",
+            "fährt"
           ],
-          "correctAnswer": "buche"
+          "correctAnswer": "fährt"
         },
         {
           "id": "trans-easy-travel-1c66c19d-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-travel-1c66c19d-s0-w1",
+          "id": "fill-easy-travel-1c66c19d-s3-w1",
           "type": "fill-blank",
-          "question": "Das Flugzeug ___ um neun Uhr.",
+          "question": "Wo ist die Bushaltestelle ___",
           "options": [
-            "Kann",
-            "kommt",
-            "die"
+            "bitte",
+            "Schulpflicht",
+            "stolz"
           ],
-          "correctAnswer": "kommt"
+          "correctAnswer": "bitte"
         },
         {
-          "id": "fill-easy-travel-1c66c19d-s1-w1",
+          "id": "fill-easy-travel-1c66c19d-s2-w1",
           "type": "fill-blank",
-          "question": "Ich buche ein ___ im Hotel.",
+          "question": "Der Zug fährt ___ Berlin heute.",
           "options": [
-            "Zimmer",
-            "alles",
-            "Die"
+            "nach",
+            "tanzt",
+            "dann"
           ],
-          "correctAnswer": "Zimmer"
+          "correctAnswer": "nach"
         },
         {
           "id": "trans-easy-travel-1c66c19d-s2",

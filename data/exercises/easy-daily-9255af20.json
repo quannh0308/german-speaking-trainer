@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-daily-9255af20-s0-w0",
+          "id": "fill-easy-daily-9255af20-s3-w0",
           "type": "fill-blank",
-          "question": "Ich ___ Brot zum Frühstück.",
+          "question": "Wir ___ Äpfel auf dem Markt.",
           "options": [
-            "Deutschland",
-            "esse",
-            "frische"
+            "fünfzehn",
+            "Kaufe",
+            "kaufen"
           ],
-          "correctAnswer": "esse"
+          "correctAnswer": "kaufen"
         },
         {
-          "id": "fill-easy-daily-9255af20-s1-w0",
+          "id": "fill-easy-daily-9255af20-s2-w0",
           "type": "fill-blank",
-          "question": "___ Tochter spielt gern Musik.",
+          "question": "Das ___ ist heute sehr kalt.",
           "options": [
-            "Brötchen",
-            "gute",
-            "Meine"
+            "finden",
+            "nehmen",
+            "Wetter"
           ],
-          "correctAnswer": "Meine"
+          "correctAnswer": "Wetter"
         },
         {
           "id": "trans-easy-daily-9255af20-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Wir kaufen ___ auf dem Markt.",
           "options": [
+            "für",
             "Äpfel",
-            "ein",
-            "bitte"
+            "Ihnen"
           ],
           "correctAnswer": "Äpfel"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Das Wetter ist ___ sehr kalt.",
           "options": [
+            "gelernt",
             "heute",
-            "bezahlen",
-            "Danke"
+            "Tod"
           ],
           "correctAnswer": "heute"
         },

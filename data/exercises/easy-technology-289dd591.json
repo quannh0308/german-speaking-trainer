@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-technology-289dd591-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ online Kleidung und Bücher.",
+          "options": [
+            "Lampe",
+            "Von",
+            "kaufen"
+          ],
+          "correctAnswer": "kaufen"
+        },
+        {
           "id": "fill-easy-technology-289dd591-s0-w0",
           "type": "fill-blank",
           "question": "Ich ___ mein Smartphone täglich.",
           "options": [
-            "und",
+            "schaffen",
             "nutze",
-            "eine"
+            "Reihe"
           ],
           "correctAnswer": "nutze"
-        },
-        {
-          "id": "fill-easy-technology-289dd591-s1-w0",
-          "type": "fill-blank",
-          "question": "Die App ___ mir neue Produkte.",
-          "options": [
-            "zeigt",
-            "zusammenarbeiten",
-            "wir"
-          ],
-          "correctAnswer": "zeigt"
         },
         {
           "id": "trans-easy-technology-289dd591-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-technology-289dd591-s3-w1",
+          "id": "fill-easy-technology-289dd591-s0-w1",
           "type": "fill-blank",
-          "question": "Der Computer ___ sehr schnell.",
+          "question": "Ich nutze ___ Smartphone täglich.",
           "options": [
-            "Guten",
-            "funktioniert",
-            "Hier"
+            "Wissen",
+            "kleinen",
+            "mein"
           ],
-          "correctAnswer": "funktioniert"
+          "correctAnswer": "mein"
         },
         {
-          "id": "fill-easy-technology-289dd591-s2-w1",
+          "id": "fill-easy-technology-289dd591-s1-w1",
           "type": "fill-blank",
-          "question": "Wir kaufen ___ Kleidung und Bücher.",
+          "question": "Die App zeigt mir ___ Produkte.",
           "options": [
-            "online",
-            "Brot",
-            "das"
+            "Kopf",
+            "neue",
+            "Herzlichen"
           ],
-          "correctAnswer": "online"
+          "correctAnswer": "neue"
         },
         {
           "id": "trans-easy-technology-289dd591-s2",

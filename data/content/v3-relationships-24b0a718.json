@@ -1,0 +1,181 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relationships-24b0a718",
+    "sk": "META",
+    "id": "v3-relationships-24b0a718",
+    "title": "Geschäftspartner",
+    "englishTitle": "Business Partners",
+    "topic": "relationships",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 210,
+    "voiceId": "Hannah",
+    "tone": "formal",
+    "createdAt": "2026-06-07T18:09:02.296Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relationships-24b0a718",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Es freut mich sehr Sie persönlich kennenzulernen.",
+      "englishTranslation": "I am very pleased to meet you in person.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "es",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "freut",
+          "english": "freut",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sehr",
+          "english": "very",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "persönlich",
+          "english": "I(compound)",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "kennenzulernen.",
+          "english": "to learn(compound)",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-24b0a718",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Unsere Zusammenarbeit war bisher äußerst produktiv.",
+      "englishTranslation": "Our collaboration has been extremely productive so far.",
+      "words": [
+        {
+          "german": "Unsere",
+          "english": "unsere",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Zusammenarbeit",
+          "english": "zusammenarbeit",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "war",
+          "english": "war",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "bisher",
+          "english": "he(compound)",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "äußerst",
+          "english": "äußerst",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "produktiv.",
+          "english": "produktiv",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-24b0a718",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich freue mich auf die weitere gemeinsame Arbeit.",
+      "englishTranslation": "I look forward to further joint work.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "freue",
+          "english": "freue",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "weitere",
+          "english": "weitere",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "gemeinsame",
+          "english": "gemeinsame",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Arbeit.",
+          "english": "work",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

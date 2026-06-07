@@ -1,0 +1,151 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergency-fac3c010",
+    "sk": "META",
+    "id": "v3-emergency-fac3c010",
+    "title": "Evakuierung",
+    "englishTitle": "Evacuation",
+    "topic": "emergency",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Vicki",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:14.615Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergency-fac3c010",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Rufen Sie bitte einen Krankenwagen!",
+      "englishTranslation": "Please call an ambulance!",
+      "words": [
+        {
+          "german": "Rufen",
+          "english": "Call",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bitte",
+          "english": "please",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "einen",
+          "english": "an",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Krankenwagen",
+          "english": "ambulance",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-emergency-fac3c010",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Es gibt einen Unfall auf der Autobahn.",
+      "englishTranslation": "There is an accident on the highway.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "There",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gibt",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "einen",
+          "english": "an",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Unfall",
+          "english": "accident",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Autobahn",
+          "english": "highway",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-emergency-fac3c010",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wo ist der nächste Notausgang?",
+      "englishTranslation": "Where is the nearest emergency exit?",
+      "words": [
+        {
+          "german": "Wo",
+          "english": "Where",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nächste",
+          "english": "nearest",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Notausgang",
+          "english": "emergency exit",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergency-a2dbd444",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-a2dbd444-krankenwagen",
+          "type": "vocabulary",
+          "question": "What does \"Krankenwagen\" mean?",
+          "options": [
+            "egal",
+            "zusammen",
+            "ambulance",
+            "krankenkasse"
+          ],
+          "correctAnswer": "ambulance"
+        },
+        {
+          "id": "vocab-v3-emergency-a2dbd444-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "an",
+            "my",
+            "herrscht",
+            "zum"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "vocab-v3-emergency-a2dbd444-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "essen",
+            "immatrikulation",
+            "please",
+            "the"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-emergency-a2dbd444-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "tee",
+            "isst",
+            "werden",
+            "is"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "fill-v3-emergency-a2dbd444-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ einen Unfall auf der Autobahn.",
+          "options": [
+            "gebe",
+            "vorbei",
+            "gibt"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "fill-v3-emergency-a2dbd444-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ist der ___ Notausgang?",
+          "options": [
+            "dritten",
+            "nervös",
+            "nächste"
+          ],
+          "correctAnswer": "nächste"
+        },
+        {
+          "id": "trans-v3-emergency-a2dbd444-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Please call an ambulance!\"",
+          "correctAnswer": "Rufen Sie bitte einen Krankenwagen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-a2dbd444-unfall",
+          "type": "vocabulary",
+          "question": "What does \"Unfall\" mean?",
+          "options": [
+            "he(compound)",
+            "accident",
+            "dritten",
+            "nun"
+          ],
+          "correctAnswer": "accident"
+        },
+        {
+          "id": "vocab-v3-emergency-a2dbd444-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "leitstelle",
+            "nase",
+            "the",
+            "is(compound)"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergency-a2dbd444-nächste",
+          "type": "vocabulary",
+          "question": "What does \"nächste\" mean?",
+          "options": [
+            "bringen",
+            "nearest",
+            "wäre",
+            "girokonto"
+          ],
+          "correctAnswer": "nearest"
+        },
+        {
+          "id": "vocab-v3-emergency-a2dbd444-krankenwagen",
+          "type": "vocabulary",
+          "question": "What does \"Krankenwagen\" mean?",
+          "options": [
+            "werden",
+            "today",
+            "ambulance",
+            "nächste"
+          ],
+          "correctAnswer": "ambulance"
+        },
+        {
+          "id": "fill-v3-emergency-a2dbd444-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo ist der nächste ___",
+          "options": [
+            "Internationale",
+            "Notausgang",
+            "Nacht"
+          ],
+          "correctAnswer": "Notausgang"
+        },
+        {
+          "id": "fill-v3-emergency-a2dbd444-s1-w1",
+          "type": "fill-blank",
+          "question": "Es gibt ___ Unfall auf der Autobahn.",
+          "options": [
+            "Fahrkarte",
+            "einen",
+            "bald"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "trans-v3-emergency-a2dbd444-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the nearest emergency exit?\"",
+          "correctAnswer": "Wo ist der nächste Notausgang?"
+        }
+      ]
+    }
+  ]
+}

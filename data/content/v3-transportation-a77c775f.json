@@ -1,0 +1,228 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-transportation-a77c775f",
+    "sk": "META",
+    "id": "v3-transportation-a77c775f",
+    "title": "Fahrkarte kaufen",
+    "englishTitle": "Buying a Ticket",
+    "topic": "transportation",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 270,
+    "voiceId": "Vicki",
+    "tone": "instructional",
+    "createdAt": "2026-06-07T18:09:02.288Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-transportation-a77c775f",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Wählen Sie Ihr Ziel auf dem Bildschirm.",
+      "englishTranslation": "Select your destination on the screen.",
+      "words": [
+        {
+          "german": "Wählen",
+          "english": "wählen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Ihr",
+          "english": "your/her",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Ziel",
+          "english": "ziel",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "dem",
+          "english": "dem",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Bildschirm.",
+          "english": "bildschirm",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-a77c775f",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Drücken Sie auf Einzelfahrkarte oder Tageskarte.",
+      "englishTranslation": "Press single ticket or day pass.",
+      "words": [
+        {
+          "german": "Drücken",
+          "english": "drücken",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Einzelfahrkarte",
+          "english": "einzelfahrkarte",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "oder",
+          "english": "or",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Tageskarte.",
+          "english": "tageskarte",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-a77c775f",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Sie können mit Münzen oder Karte bezahlen.",
+      "englishTranslation": "You can pay with coins or card.",
+      "words": [
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "können",
+          "english": "can",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Münzen",
+          "english": "münzen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "oder",
+          "english": "or",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Karte",
+          "english": "karte",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "bezahlen.",
+          "english": "bezahlen",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-a77c775f",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Vergessen Sie nicht die Fahrkarte zu entwerten.",
+      "englishTranslation": "Don't forget to validate the ticket.",
+      "words": [
+        {
+          "german": "Vergessen",
+          "english": "vergessen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Fahrkarte",
+          "english": "ticket",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "entwerten.",
+          "english": "entwerten",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

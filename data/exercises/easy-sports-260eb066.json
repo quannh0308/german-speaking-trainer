@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-sports-260eb066-s1-w0",
-          "type": "fill-blank",
-          "question": "Du ___ Fahrrad durch die Stadt.",
-          "options": [
-            "fährst",
-            "Bundestag",
-            "kostet"
-          ],
-          "correctAnswer": "fährst"
-        },
-        {
           "id": "fill-easy-sports-260eb066-s0-w0",
           "type": "fill-blank",
           "question": "Ich ___ gerne im Pool.",
           "options": [
-            "Kann",
-            "das",
-            "schwimme"
+            "Milch",
+            "schwimme",
+            "Qualität"
           ],
           "correctAnswer": "schwimme"
+        },
+        {
+          "id": "fill-easy-sports-260eb066-s3-w0",
+          "type": "fill-blank",
+          "question": "Sie ___ Fußball mit ihren Freunden.",
+          "options": [
+            "spielen",
+            "professionell",
+            "Sei"
+          ],
+          "correctAnswer": "spielen"
         },
         {
           "id": "trans-easy-sports-260eb066-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-sports-260eb066-s2-w1",
-          "type": "fill-blank",
-          "question": "Wir wandern ___ Sonntag in den Bergen.",
-          "options": [
-            "kostet",
-            "frische",
-            "jeden"
-          ],
-          "correctAnswer": "jeden"
-        },
-        {
           "id": "fill-easy-sports-260eb066-s3-w1",
           "type": "fill-blank",
           "question": "Sie spielen ___ mit ihren Freunden.",
           "options": [
-            "zwei",
-            "Die",
+            "Gute",
+            "Schmidt",
             "Fußball"
           ],
           "correctAnswer": "Fußball"
+        },
+        {
+          "id": "fill-easy-sports-260eb066-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir wandern ___ Sonntag in den Bergen.",
+          "options": [
+            "vermisst",
+            "Tomaten",
+            "jeden"
+          ],
+          "correctAnswer": "jeden"
         },
         {
           "id": "trans-easy-sports-260eb066-s2",

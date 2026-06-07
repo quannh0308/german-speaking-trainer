@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Wir ___ fünf Euro für alles.",
           "options": [
-            "schön",
-            "frische",
-            "bezahlen"
+            "bezahlen",
+            "variieren",
+            "produktiv"
           ],
           "correctAnswer": "bezahlen"
         },
         {
-          "id": "fill-easy-food-2839f7f7-s2-w0",
+          "id": "fill-easy-food-2839f7f7-s0-w0",
           "type": "fill-blank",
-          "question": "Der ___ schmeckt sehr süß und lecker.",
+          "question": "Die ___ hat frisches Brot heute.",
           "options": [
-            "Danke",
-            "Kuchen",
-            "Karte"
+            "letzte",
+            "Bäckerei",
+            "ihr"
           ],
-          "correctAnswer": "Kuchen"
+          "correctAnswer": "Bäckerei"
         },
         {
           "id": "trans-easy-food-2839f7f7-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-food-2839f7f7-s3-w1",
+          "id": "fill-easy-food-2839f7f7-s0-w1",
           "type": "fill-blank",
-          "question": "Wir bezahlen ___ Euro für alles.",
+          "question": "Die Bäckerei hat ___ Brot heute.",
           "options": [
-            "und",
-            "fünf",
-            "Der"
+            "mindestens",
+            "komplett",
+            "frisches"
           ],
-          "correctAnswer": "fünf"
+          "correctAnswer": "frisches"
         },
         {
-          "id": "fill-easy-food-2839f7f7-s2-w1",
+          "id": "fill-easy-food-2839f7f7-s1-w1",
           "type": "fill-blank",
-          "question": "Der Kuchen ___ sehr süß und lecker.",
+          "question": "Ich nehme ___ Kaffee und ein Croissant.",
           "options": [
-            "Deutschland",
-            "schmeckt",
-            "Brötchen"
+            "niemals",
+            "Spazierengehen",
+            "zwei"
           ],
-          "correctAnswer": "schmeckt"
+          "correctAnswer": "zwei"
         },
         {
           "id": "trans-easy-food-2839f7f7-s2",

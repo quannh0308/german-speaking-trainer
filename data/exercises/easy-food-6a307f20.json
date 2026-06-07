@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-food-6a307f20-s0-w0",
+          "id": "fill-easy-food-6a307f20-s3-w0",
           "type": "fill-blank",
-          "question": "Ich ___ einen Kaffee bitte.",
+          "question": "Die ___ sind sehr frisch.",
           "options": [
-            "möchte",
-            "Brot",
-            "Guten"
+            "Tomaten",
+            "Bereitschaftsdienst",
+            "sollte"
           ],
-          "correctAnswer": "möchte"
+          "correctAnswer": "Tomaten"
         },
         {
-          "id": "fill-easy-food-6a307f20-s1-w0",
+          "id": "fill-easy-food-6a307f20-s2-w0",
           "type": "fill-blank",
-          "question": "Das ___ kostet drei Euro.",
+          "question": "Wir ___ Milch im Markt.",
           "options": [
-            "Bundestag",
-            "ein",
-            "Brot"
+            "Spiele",
+            "kaufen",
+            "Grüßen"
           ],
-          "correctAnswer": "Brot"
+          "correctAnswer": "kaufen"
         },
         {
           "id": "trans-easy-food-6a307f20-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Die Tomaten ___ sehr frisch.",
           "options": [
-            "Guten",
             "sind",
-            "Karte"
+            "Abgabe",
+            "fehlenden"
           ],
           "correctAnswer": "sind"
         },
         {
-          "id": "fill-easy-food-6a307f20-s2-w1",
+          "id": "fill-easy-food-6a307f20-s0-w1",
           "type": "fill-blank",
-          "question": "Wir kaufen ___ im Markt.",
+          "question": "Ich möchte ___ Kaffee bitte.",
           "options": [
-            "Hier",
-            "Brot",
-            "Milch"
+            "einen",
+            "Lesen",
+            "kaufen"
           ],
-          "correctAnswer": "Milch"
+          "correctAnswer": "einen"
         },
         {
           "id": "trans-easy-food-6a307f20-s2",

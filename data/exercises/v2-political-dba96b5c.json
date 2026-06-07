@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-political-dba96b5c-s2-w0",
+          "id": "fill-v2-political-dba96b5c-s0-w0",
           "type": "fill-blank",
-          "question": "Die ___ kritisiert.",
+          "question": "Die ___ hat einen Plan.",
           "options": [
-            "Bürger",
-            "möchte",
-            "Opposition"
+            "jede",
+            "Schmidt",
+            "Regierung"
           ],
-          "correctAnswer": "Opposition"
+          "correctAnswer": "Regierung"
         },
         {
-          "id": "fill-v2-political-dba96b5c-s3-w0",
+          "id": "fill-v2-political-dba96b5c-s1-w0",
           "type": "fill-blank",
-          "question": "___ Debatte beginnt im Parlament.",
+          "question": "___ Gesetze kommen im Herbst.",
           "options": [
-            "Brötchen",
-            "Eine",
-            "das"
+            "Geräusche",
+            "Türen",
+            "Neue"
           ],
-          "correctAnswer": "Eine"
+          "correctAnswer": "Neue"
         },
         {
           "id": "trans-v2-political-dba96b5c-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-political-dba96b5c-s0-w1",
+          "id": "fill-v2-political-dba96b5c-s2-w1",
           "type": "fill-blank",
-          "question": "Die Regierung hat ___ Plan.",
+          "question": "Die Opposition ___",
           "options": [
-            "einen",
-            "ein",
-            "möchte"
+            "sind",
+            "kleinen",
+            "kritisiert"
           ],
-          "correctAnswer": "einen"
+          "correctAnswer": "kritisiert"
         },
         {
           "id": "fill-v2-political-dba96b5c-s1-w1",
           "type": "fill-blank",
           "question": "Neue ___ kommen im Herbst.",
           "options": [
-            "Gesetze",
-            "für",
-            "möchte"
+            "Hände",
+            "Schnell",
+            "Gesetze"
           ],
           "correctAnswer": "Gesetze"
         },

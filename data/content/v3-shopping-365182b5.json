@@ -1,0 +1,145 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-365182b5",
+    "sk": "META",
+    "id": "v3-shopping-365182b5",
+    "title": "Im Kaufhaus",
+    "englishTitle": "At the Store",
+    "topic": "shopping",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Daniel",
+    "tone": "instructional",
+    "createdAt": "2026-06-07T18:09:14.610Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-365182b5",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Haben Sie das in einer anderen Größe?",
+      "englishTranslation": "Do you have this in another size?",
+      "words": [
+        {
+          "german": "Haben",
+          "english": "Have",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "das",
+          "english": "this",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einer",
+          "english": "another",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "anderen",
+          "english": "other",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Größe",
+          "english": "size",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-shopping-365182b5",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich möchte das zurückgeben.",
+      "englishTranslation": "I would like to return this.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "möchte",
+          "english": "would like",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "das",
+          "english": "this",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zurückgeben",
+          "english": "return",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-shopping-365182b5",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wo finde ich die Milch?",
+      "englishTranslation": "Where can I find the milk?",
+      "words": [
+        {
+          "german": "Wo",
+          "english": "Where",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "finde",
+          "english": "find",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Milch",
+          "english": "milk",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    }
+  ]
+}

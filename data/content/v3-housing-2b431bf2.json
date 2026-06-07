@@ -1,0 +1,193 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-2b431bf2",
+    "sk": "META",
+    "id": "v3-housing-2b431bf2",
+    "title": "Energieeffizienz",
+    "englishTitle": "Energy Efficiency",
+    "topic": "housing",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 230,
+    "voiceId": "Hannah",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.279Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-2b431bf2",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Gebäude mit Energieausweis Klasse A verbrauchen unter fünfzig Kilowattstunden pro Quadratmeter.",
+      "englishTranslation": "Buildings with energy certificate class A consume under fifty kilowatt hours per square meter.",
+      "words": [
+        {
+          "german": "Gebäude",
+          "english": "gebäude",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Energieausweis",
+          "english": "energieausweis",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Klasse",
+          "english": "klasse",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "A",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "verbrauchen",
+          "english": "verbrauchen",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "unter",
+          "english": "he(compound)",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "fünfzig",
+          "english": "fünfzig",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Kilowattstunden",
+          "english": "kilowattstunden",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "pro",
+          "english": "pro",
+          "startTime": 4500,
+          "endTime": 5000
+        },
+        {
+          "german": "Quadratmeter.",
+          "english": "he(compound)",
+          "startTime": 5000,
+          "endTime": 5500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-2b431bf2",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Dreifachverglasung reduziert den Wärmeverlust um sechzig Prozent.",
+      "englishTranslation": "Triple glazing reduces heat loss by sixty percent.",
+      "words": [
+        {
+          "german": "Dreifachverglasung",
+          "english": "dreifachverglasung",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "reduziert",
+          "english": "reduziert",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Wärmeverlust",
+          "english": "wärmeverlust",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "um",
+          "english": "um",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sechzig",
+          "english": "sechzig",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Prozent.",
+          "english": "prozent",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-2b431bf2",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Staatliche Förderungen unterstützen energetische Sanierungen.",
+      "englishTranslation": "Government subsidies support energy renovations.",
+      "words": [
+        {
+          "german": "Staatliche",
+          "english": "staatliche",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Förderungen",
+          "english": "förderungen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "unterstützen",
+          "english": "unterstützen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "energetische",
+          "english": "energetische",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sanierungen.",
+          "english": "sanierungen",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

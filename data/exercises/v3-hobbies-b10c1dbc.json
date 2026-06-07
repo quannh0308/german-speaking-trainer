@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-b10c1dbc",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-b10c1dbc-wiederholen",
+          "type": "vocabulary",
+          "question": "What does \"Wiederholen\" mean?",
+          "options": [
+            "eins",
+            "immatrikulation",
+            "wiederholen",
+            "zwanzig"
+          ],
+          "correctAnswer": "wiederholen"
+        },
+        {
+          "id": "vocab-v3-hobbies-b10c1dbc-ziehen",
+          "type": "vocabulary",
+          "question": "What does \"Ziehen\" mean?",
+          "options": [
+            "vielleicht",
+            "solution",
+            "ziehen",
+            "schulformen"
+          ],
+          "correctAnswer": "ziehen"
+        },
+        {
+          "id": "vocab-v3-hobbies-b10c1dbc-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "She/They",
+            "senf",
+            "bringt",
+            "angegossen"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "vocab-v3-hobbies-b10c1dbc-den",
+          "type": "vocabulary",
+          "question": "What does \"den\" mean?",
+          "options": [
+            "den",
+            "oft",
+            "sale",
+            "to learn(compound)"
+          ],
+          "correctAnswer": "den"
+        },
+        {
+          "id": "fill-v3-hobbies-b10c1dbc-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie die Nadeln in beide Hände.",
+          "options": [
+            "Ausgaben",
+            "Nehmen",
+            "Vereinskategorie"
+          ],
+          "correctAnswer": "Nehmen"
+        },
+        {
+          "id": "fill-v3-hobbies-b10c1dbc-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Sie den Faden um die rechte Nadel.",
+          "options": [
+            "Wickeln",
+            "Glück",
+            "Familie"
+          ],
+          "correctAnswer": "Wickeln"
+        },
+        {
+          "id": "trans-v3-hobbies-b10c1dbc-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Take the needles in both hands.\"",
+          "correctAnswer": "Nehmen Sie die Nadeln in beide Hände."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-b10c1dbc-fertig",
+          "type": "vocabulary",
+          "question": "What does \"fertig\" mean?",
+          "options": [
+            "bank",
+            "solution",
+            "interessen",
+            "fertig"
+          ],
+          "correctAnswer": "fertig"
+        },
+        {
+          "id": "vocab-v3-hobbies-b10c1dbc-nehmen",
+          "type": "vocabulary",
+          "question": "What does \"Nehmen\" mean?",
+          "options": [
+            "to/after",
+            "fühle",
+            "nehmen",
+            "he(compound)"
+          ],
+          "correctAnswer": "nehmen"
+        },
+        {
+          "id": "vocab-v3-hobbies-b10c1dbc-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "empfiehlt",
+            "She/They",
+            "to come(compound)",
+            "he(compound)"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "vocab-v3-hobbies-b10c1dbc-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "the",
+            "on",
+            "or",
+            "ice"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-hobbies-b10c1dbc-s0-w1",
+          "type": "fill-blank",
+          "question": "Nehmen Sie die ___ in beide Hände.",
+          "options": [
+            "Nadeln",
+            "wichtig",
+            "sagt"
+          ],
+          "correctAnswer": "Nadeln"
+        },
+        {
+          "id": "fill-v3-hobbies-b10c1dbc-s1-w1",
+          "type": "fill-blank",
+          "question": "Wickeln Sie den ___ um die rechte Nadel.",
+          "options": [
+            "Faden",
+            "wirklich",
+            "spät"
+          ],
+          "correctAnswer": "Faden"
+        },
+        {
+          "id": "trans-v3-hobbies-b10c1dbc-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Pull the loop through the stitch.\"",
+          "correctAnswer": "Ziehen Sie die Schlinge durch die Masche."
+        }
+      ]
+    }
+  ]
+}

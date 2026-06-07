@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-hobbies-6565dd5b",
+    "sk": "META",
+    "id": "v3-hobbies-6565dd5b",
+    "title": "Schwimmen",
+    "englishTitle": "Swimming",
+    "topic": "hobbies",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:14.614Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-hobbies-6565dd5b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Am Wochenende gehe ich gern wandern.",
+      "englishTranslation": "On weekends I like to go hiking.",
+      "words": [
+        {
+          "german": "Am",
+          "english": "On",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wochenende",
+          "english": "weekend",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gehe",
+          "english": "go",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gern",
+          "english": "gladly",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "wandern",
+          "english": "hiking",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-6565dd5b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich spiele seit fünf Jahren Klavier.",
+      "englishTranslation": "I have been playing piano for five years.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "spiele",
+          "english": "play",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "seit",
+          "english": "for",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "fünf",
+          "english": "five",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Jahren",
+          "english": "years",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Klavier",
+          "english": "piano",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-6565dd5b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Hast du Lust, mit mir schwimmen zu gehen?",
+      "englishTranslation": "Do you want to go swimming with me?",
+      "words": [
+        {
+          "german": "Hast",
+          "english": "Have",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Lust",
+          "english": "desire",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "mir",
+          "english": "me",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "schwimmen",
+          "english": "swimming",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "gehen",
+          "english": "go",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ]
+    }
+  ]
+}

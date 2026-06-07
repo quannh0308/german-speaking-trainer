@@ -1,0 +1,252 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-75e32bcd",
+    "sk": "META",
+    "id": "v3-shopping-75e32bcd",
+    "title": "Schnäppchenjäger",
+    "englishTitle": "Bargain Hunter",
+    "topic": "shopping",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 310,
+    "voiceId": "Vicki",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:02.286Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-75e32bcd",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich spare fünf Euro und fahre dafür zehn Kilometer.",
+      "englishTranslation": "I save five euros and drive ten kilometers for it.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "spare",
+          "english": "spare",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fünf",
+          "english": "fünf",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Euro",
+          "english": "euro",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "fahre",
+          "english": "fahre",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "dafür",
+          "english": "dafür",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "zehn",
+          "english": "zehn",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Kilometer.",
+          "english": "he(compound)",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-75e32bcd",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das Angebot war so gut, ich musste drei kaufen.",
+      "englishTranslation": "The offer was so good, I had to buy three.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Angebot",
+          "english": "offer",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "war",
+          "english": "war",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "so",
+          "english": "so",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gut,",
+          "english": "good",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "musste",
+          "english": "musste",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "drei",
+          "english": "drei",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "kaufen.",
+          "english": "to buy",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-75e32bcd",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Mein Schrank ist voll aber ich brauche alles.",
+      "englishTranslation": "My closet is full but I need everything.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schrank",
+          "english": "schrank",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "voll",
+          "english": "voll",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "aber",
+          "english": "but",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "brauche",
+          "english": "brauche",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "alles.",
+          "english": "alles",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-75e32bcd",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Nächste Woche ist wieder Sale.",
+      "englishTranslation": "Next week there's another sale.",
+      "words": [
+        {
+          "german": "Nächste",
+          "english": "nächste",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Woche",
+          "english": "woche",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wieder",
+          "english": "he(compound)",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sale.",
+          "english": "sale",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

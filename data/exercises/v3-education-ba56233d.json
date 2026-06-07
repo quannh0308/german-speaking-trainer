@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-ba56233d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-ba56233d-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "how",
+            "Can",
+            "he(compound)",
+            "leid"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-education-ba56233d-freitag",
+          "type": "vocabulary",
+          "question": "What does \"Freitag\" mean?",
+          "options": [
+            "etwas",
+            "Friday",
+            "zurück",
+            "nachricht"
+          ],
+          "correctAnswer": "Friday"
+        },
+        {
+          "id": "vocab-v3-education-ba56233d-jeden",
+          "type": "vocabulary",
+          "question": "What does \"jeden\" mean?",
+          "options": [
+            "abend",
+            "bicycle",
+            "every",
+            "platz"
+          ],
+          "correctAnswer": "every"
+        },
+        {
+          "id": "vocab-v3-education-ba56233d-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "still",
+            "verdient",
+            "how(compound)",
+            "The"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "fill-v3-education-ba56233d-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ jeden Tag eine Stunde Deutsch.",
+          "options": [
+            "Kaufdatum",
+            "sollte",
+            "lerne"
+          ],
+          "correctAnswer": "lerne"
+        },
+        {
+          "id": "fill-v3-education-ba56233d-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist am Freitag.",
+          "options": [
+            "nervös",
+            "Steuerberater",
+            "Prüfung"
+          ],
+          "correctAnswer": "Prüfung"
+        },
+        {
+          "id": "trans-v3-education-ba56233d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I study German for one hour every day.\"",
+          "correctAnswer": "Ich lerne jeden Tag eine Stunde Deutsch."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-ba56233d-stunde",
+          "type": "vocabulary",
+          "question": "What does \"Stunde\" mean?",
+          "options": [
+            "hour",
+            "account",
+            "parliament",
+            "echtes"
+          ],
+          "correctAnswer": "hour"
+        },
+        {
+          "id": "vocab-v3-education-ba56233d-prüfung",
+          "type": "vocabulary",
+          "question": "What does \"Prüfung\" mean?",
+          "options": [
+            "exam",
+            "perfekte",
+            "gebühren",
+            "parties"
+          ],
+          "correctAnswer": "exam"
+        },
+        {
+          "id": "vocab-v3-education-ba56233d-deutsch",
+          "type": "vocabulary",
+          "question": "What does \"Deutsch\" mean?",
+          "options": [
+            "German",
+            "drin",
+            "schnecken",
+            "wegen"
+          ],
+          "correctAnswer": "German"
+        },
+        {
+          "id": "vocab-v3-education-ba56233d-wiederholen",
+          "type": "vocabulary",
+          "question": "What does \"wiederholen\" mean?",
+          "options": [
+            "who",
+            "tomorrow",
+            "steht",
+            "repeat"
+          ],
+          "correctAnswer": "repeat"
+        },
+        {
+          "id": "fill-v3-education-ba56233d-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich lerne ___ Tag eine Stunde Deutsch.",
+          "options": [
+            "jeden",
+            "Fang",
+            "singen"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "fill-v3-education-ba56233d-s2-w1",
+          "type": "fill-blank",
+          "question": "Können Sie das ___ wiederholen?",
+          "options": [
+            "bitte",
+            "ausgegeben",
+            "Guten"
+          ],
+          "correctAnswer": "bitte"
+        },
+        {
+          "id": "trans-v3-education-ba56233d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can you please repeat that?\"",
+          "correctAnswer": "Können Sie das bitte wiederholen?"
+        }
+      ]
+    }
+  ]
+}

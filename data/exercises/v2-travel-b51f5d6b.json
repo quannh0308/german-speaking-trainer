@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-travel-b51f5d6b-s2-w0",
+          "id": "fill-v2-travel-b51f5d6b-s0-w0",
           "type": "fill-blank",
-          "question": "___ Moment vergesse ich nie.",
+          "question": "Wir ___ Hand in Hand.",
           "options": [
-            "Diesen",
-            "Guten",
-            "Milch"
+            "Karte",
+            "Tür",
+            "gehen"
           ],
-          "correctAnswer": "Diesen"
+          "correctAnswer": "gehen"
         },
         {
           "id": "fill-v2-travel-b51f5d6b-s1-w0",
           "type": "fill-blank",
           "question": "Die ___ leuchtet nachts.",
           "options": [
-            "Stadt",
-            "frische",
-            "eine"
+            "zur",
+            "fünf",
+            "Stadt"
           ],
           "correctAnswer": "Stadt"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-travel-b51f5d6b-s2-w1",
-          "type": "fill-blank",
-          "question": "Diesen ___ vergesse ich nie.",
-          "options": [
-            "Hier",
-            "Moment",
-            "alles"
-          ],
-          "correctAnswer": "Moment"
-        },
-        {
           "id": "fill-v2-travel-b51f5d6b-s1-w1",
           "type": "fill-blank",
           "question": "Die Stadt ___ nachts.",
           "options": [
-            "Klimagesetz",
-            "Danke",
-            "leuchtet"
+            "leuchtet",
+            "Gedanken",
+            "Heute"
           ],
           "correctAnswer": "leuchtet"
+        },
+        {
+          "id": "fill-v2-travel-b51f5d6b-s2-w1",
+          "type": "fill-blank",
+          "question": "Diesen ___ vergesse ich nie.",
+          "options": [
+            "Gemüse",
+            "bleibe",
+            "Moment"
+          ],
+          "correctAnswer": "Moment"
         },
         {
           "id": "trans-v2-travel-b51f5d6b-s2",

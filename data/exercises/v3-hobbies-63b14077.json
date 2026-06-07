@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-63b14077",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-63b14077-jeden",
+          "type": "vocabulary",
+          "question": "What does \"jeden\" mean?",
+          "options": [
+            "jeden",
+            "ihm",
+            "reichen",
+            "feuerwehr"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "vocab-v3-hobbies-63b14077-wochenende",
+          "type": "vocabulary",
+          "question": "What does \"Wochenende\" mean?",
+          "options": [
+            "how(compound)",
+            "play",
+            "wochenende",
+            "still"
+          ],
+          "correctAnswer": "wochenende"
+        },
+        {
+          "id": "vocab-v3-hobbies-63b14077-haben",
+          "type": "vocabulary",
+          "question": "What does \"haben\" mean?",
+          "options": [
+            "haben",
+            "eins",
+            "renne",
+            "girokonto"
+          ],
+          "correctAnswer": "haben"
+        },
+        {
+          "id": "vocab-v3-hobbies-63b14077-wir",
+          "type": "vocabulary",
+          "question": "What does \"Wir\" mean?",
+          "options": [
+            "selbst",
+            "bier",
+            "Good",
+            "We"
+          ],
+          "correctAnswer": "We"
+        },
+        {
+          "id": "fill-v3-hobbies-63b14077-s0-w0",
+          "type": "fill-blank",
+          "question": "___ du auch im Fußballverein?",
+          "options": [
+            "Spielst",
+            "Kräutern",
+            "müssen"
+          ],
+          "correctAnswer": "Spielst"
+        },
+        {
+          "id": "fill-v3-hobbies-63b14077-s2-w0",
+          "type": "fill-blank",
+          "question": "Am ___ haben wir immer Spiele.",
+          "options": [
+            "Wochenende",
+            "tropft",
+            "anmelden"
+          ],
+          "correctAnswer": "Wochenende"
+        },
+        {
+          "id": "trans-v3-hobbies-63b14077-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Do you also play in the football club?\"",
+          "correctAnswer": "Spielst du auch im Fußballverein?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-63b14077-wir",
+          "type": "vocabulary",
+          "question": "What does \"Wir\" mean?",
+          "options": [
+            "nächstes",
+            "nine",
+            "sei",
+            "We"
+          ],
+          "correctAnswer": "We"
+        },
+        {
+          "id": "vocab-v3-hobbies-63b14077-jeden",
+          "type": "vocabulary",
+          "question": "What does \"jeden\" mean?",
+          "options": [
+            "jeden",
+            "ruht",
+            "tee",
+            "a(compound)"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "vocab-v3-hobbies-63b14077-spielst",
+          "type": "vocabulary",
+          "question": "What does \"Spielst\" mean?",
+          "options": [
+            "spielst",
+            "beispiel",
+            "bewegung",
+            "in(compound)"
+          ],
+          "correctAnswer": "spielst"
+        },
+        {
+          "id": "vocab-v3-hobbies-63b14077-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "herz",
+            "sieben",
+            "and",
+            "reden"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "fill-v3-hobbies-63b14077-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir trainieren ___ Dienstag und Donnerstag.",
+          "options": [
+            "wie",
+            "gewartet",
+            "jeden"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "fill-v3-hobbies-63b14077-s0-w1",
+          "type": "fill-blank",
+          "question": "Spielst du ___ im Fußballverein?",
+          "options": [
+            "Überweisung",
+            "Masche",
+            "auch"
+          ],
+          "correctAnswer": "auch"
+        },
+        {
+          "id": "trans-v3-hobbies-63b14077-s2",
+          "type": "listening",
+          "question": "Translate to German: \"On weekends we always have games.\"",
+          "correctAnswer": "Am Wochenende haben wir immer Spiele."
+        }
+      ]
+    }
+  ]
+}

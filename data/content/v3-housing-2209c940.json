@@ -1,0 +1,210 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-2209c940",
+    "sk": "META",
+    "id": "v3-housing-2209c940",
+    "title": "Der Handwerker",
+    "englishTitle": "The Repairman",
+    "topic": "housing",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 240,
+    "voiceId": "Hannah",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:02.277Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-2209c940",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Handwerker kommt zwischen acht und fünfzehn Uhr.",
+      "englishTranslation": "The repairman comes between eight and three o'clock.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Handwerker",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kommt",
+          "english": "kommt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zwischen",
+          "english": "zwischen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "acht",
+          "english": "acht",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "fünfzehn",
+          "english": "fünfzehn",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Uhr.",
+          "english": "uhr",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-2209c940",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich warte den ganzen Tag.",
+      "englishTranslation": "I wait all day.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "warte",
+          "english": "warte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ganzen",
+          "english": "ganzen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tag.",
+          "english": "tag",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-2209c940",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Er klopft um vierzehn Uhr neunundfünfzig.",
+      "englishTranslation": "He knocks at two fifty-nine.",
+      "words": [
+        {
+          "german": "Er",
+          "english": "He",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "klopft",
+          "english": "klopft",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "um",
+          "english": "um",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "vierzehn",
+          "english": "vierzehn",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Uhr",
+          "english": "uhr",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "neunundfünfzig.",
+          "english": "neunundfünfzig",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-housing-2209c940",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Natürlich fehlt ihm ein Werkzeug.",
+      "englishTranslation": "Of course he's missing a tool.",
+      "words": [
+        {
+          "german": "Natürlich",
+          "english": "I(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fehlt",
+          "english": "fehlt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ihm",
+          "english": "ihm",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Werkzeug.",
+          "english": "werkzeug",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

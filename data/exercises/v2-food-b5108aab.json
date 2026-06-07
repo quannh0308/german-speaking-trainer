@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Man ist was man ___",
           "options": [
+            "gern",
             "isst",
-            "Bürger",
-            "das"
+            "meinen"
           ],
           "correctAnswer": "isst"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ verbindet Menschen.",
           "options": [
-            "Essen",
-            "kostet",
-            "Brötchen"
+            "anrufst",
+            "durch",
+            "Essen"
           ],
           "correctAnswer": "Essen"
         },
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-food-b5108aab-s1-w1",
+          "id": "fill-v2-food-b5108aab-s0-w1",
           "type": "fill-blank",
-          "question": "Essen ___ Menschen.",
+          "question": "Man ist was man ___",
           "options": [
-            "verbindet",
-            "Die",
-            "Tag"
+            "Draußen",
+            "isst",
+            "rief"
           ],
-          "correctAnswer": "verbindet"
+          "correctAnswer": "isst"
         },
         {
           "id": "fill-v2-food-b5108aab-s2-w1",
           "type": "fill-blank",
           "question": "Jede ___ ist ein Geschenk.",
           "options": [
-            "Bürger",
             "Mahlzeit",
-            "bitte"
+            "gesucht",
+            "gleichzeitig"
           ],
           "correctAnswer": "Mahlzeit"
         },

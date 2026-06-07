@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ bleibt wie es ist.",
           "options": [
-            "ist",
-            "Bundestag",
-            "Nichts"
+            "rufen",
+            "Nichts",
+            "Email"
           ],
           "correctAnswer": "Nichts"
         },
@@ -32,10 +32,21 @@
           "question": "Nichts ___ wie es ist.",
           "options": [
             "bleibt",
-            "ist",
-            "Euro"
+            "unter",
+            "sechzig"
           ],
           "correctAnswer": "bleibt"
+        },
+        {
+          "id": "fill-v2-philosophy-06f5681f-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich sitze am ___ und denke.",
+          "options": [
+            "Fluss",
+            "Lächeln",
+            "Sparziel"
+          ],
+          "correctAnswer": "Fluss"
         },
         {
           "id": "trans-v2-philosophy-06f5681f-s2",

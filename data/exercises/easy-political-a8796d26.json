@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-political-a8796d26-s3-w0",
-          "type": "fill-blank",
-          "question": "___ verdienen Geld für ihre Arbeit.",
-          "options": [
-            "wollen",
-            "Arbeiter",
-            "Der"
-          ],
-          "correctAnswer": "Arbeiter"
-        },
-        {
           "id": "fill-easy-political-a8796d26-s1-w0",
           "type": "fill-blank",
           "question": "___ hat viele verschiedene Länder und Staaten.",
           "options": [
+            "Gläser",
             "Europa",
-            "Politiker",
-            "auch"
+            "weg"
           ],
           "correctAnswer": "Europa"
+        },
+        {
+          "id": "fill-easy-political-a8796d26-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wählen einen neuen Präsidenten.",
+          "options": [
+            "Ihnen",
+            "Bürger",
+            "gibt"
+          ],
+          "correctAnswer": "Bürger"
         },
         {
           "id": "trans-easy-political-a8796d26-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-political-a8796d26-s0-w1",
+          "id": "fill-easy-political-a8796d26-s3-w1",
           "type": "fill-blank",
-          "question": "Die Bürger ___ einen neuen Präsidenten.",
+          "question": "Arbeiter ___ Geld für ihre Arbeit.",
           "options": [
-            "zusammenarbeiten",
-            "mit",
-            "wählen"
+            "verdienen",
+            "kostenlos",
+            "nein"
           ],
-          "correctAnswer": "wählen"
+          "correctAnswer": "verdienen"
         },
         {
           "id": "fill-easy-political-a8796d26-s2-w1",
           "type": "fill-blank",
           "question": "Die Wirtschaft ___ in diesem Jahr.",
           "options": [
-            "zwei",
-            "Tag",
-            "wächst"
+            "Der",
+            "wächst",
+            "bei"
           ],
           "correctAnswer": "wächst"
         },

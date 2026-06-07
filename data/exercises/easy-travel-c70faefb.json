@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-travel-c70faefb-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ die Kathedrale morgen.",
+          "options": [
+            "besichtigen",
+            "Möbelstück",
+            "lerne"
+          ],
+          "correctAnswer": "besichtigen"
+        },
+        {
           "id": "fill-easy-travel-c70faefb-s2-w0",
           "type": "fill-blank",
           "question": "Wo ___ ich das Museum hier?",
           "options": [
-            "Haben",
-            "zwei",
-            "finde"
+            "warte",
+            "finde",
+            "Dank"
           ],
           "correctAnswer": "finde"
-        },
-        {
-          "id": "fill-easy-travel-c70faefb-s1-w0",
-          "type": "fill-blank",
-          "question": "Das ___ liegt in der Innenstadt.",
-          "options": [
-            "Guten",
-            "Hotel",
-            "schön"
-          ],
-          "correctAnswer": "Hotel"
         },
         {
           "id": "trans-easy-travel-c70faefb-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-travel-c70faefb-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich kaufe ___ Fahrkarte am Schalter.",
+          "options": [
+            "eine",
+            "Wunder",
+            "kurz"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
           "id": "fill-easy-travel-c70faefb-s2-w1",
           "type": "fill-blank",
           "question": "Wo finde ich das ___ hier?",
           "options": [
-            "Guten",
-            "schön",
-            "Museum"
+            "Museum",
+            "Formular",
+            "sechzig"
           ],
           "correctAnswer": "Museum"
-        },
-        {
-          "id": "fill-easy-travel-c70faefb-s1-w1",
-          "type": "fill-blank",
-          "question": "Das Hotel ___ in der Innenstadt.",
-          "options": [
-            "Guten",
-            "wir",
-            "liegt"
-          ],
-          "correctAnswer": "liegt"
         },
         {
           "id": "trans-easy-travel-c70faefb-s2",

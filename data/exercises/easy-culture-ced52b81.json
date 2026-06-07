@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-culture-ced52b81-s0-w0",
-          "type": "fill-blank",
-          "question": "Das ___ findet in München statt.",
-          "options": [
-            "Euro",
-            "Oktoberfest",
-            "Heute"
-          ],
-          "correctAnswer": "Oktoberfest"
-        },
-        {
           "id": "fill-easy-culture-ced52b81-s3-w0",
           "type": "fill-blank",
           "question": "Sie ___ Spielzeug, Kerzen und süße Sachen.",
           "options": [
-            "mit",
+            "vier",
             "kaufen",
-            "Kann"
+            "bringt"
           ],
           "correctAnswer": "kaufen"
+        },
+        {
+          "id": "fill-easy-culture-ced52b81-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ findet in München statt.",
+          "options": [
+            "versuche",
+            "Masche",
+            "Oktoberfest"
+          ],
+          "correctAnswer": "Oktoberfest"
         },
         {
           "id": "trans-easy-culture-ced52b81-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-culture-ced52b81-s3-w1",
-          "type": "fill-blank",
-          "question": "Sie kaufen ___ Kerzen und süße Sachen.",
-          "options": [
-            "Bürger",
-            "Guten",
-            "Spielzeug"
-          ],
-          "correctAnswer": "Spielzeug"
-        },
-        {
           "id": "fill-easy-culture-ced52b81-s2-w1",
           "type": "fill-blank",
           "question": "Im Dezember ___ Familien den Weihnachtsmarkt.",
           "options": [
+            "Hälfte",
             "besuchen",
-            "eine",
-            "Guten"
+            "weg"
           ],
           "correctAnswer": "besuchen"
+        },
+        {
+          "id": "fill-easy-culture-ced52b81-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Oktoberfest ___ in München statt.",
+          "options": [
+            "findet",
+            "beliebteste",
+            "regnete"
+          ],
+          "correctAnswer": "findet"
         },
         {
           "id": "trans-easy-culture-ced52b81-s2",

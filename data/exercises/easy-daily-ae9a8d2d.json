@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-daily-ae9a8d2d-s0-w0",
+          "id": "fill-easy-daily-ae9a8d2d-s3-w0",
           "type": "fill-blank",
-          "question": "Ich ___ morgens Kaffee.",
+          "question": "Wir ___ Brot im Geschäft.",
           "options": [
-            "frische",
-            "mit",
-            "trinke"
+            "Möbel",
+            "voller",
+            "kaufen"
           ],
-          "correctAnswer": "trinke"
+          "correctAnswer": "kaufen"
         },
         {
-          "id": "fill-easy-daily-ae9a8d2d-s1-w0",
+          "id": "fill-easy-daily-ae9a8d2d-s2-w0",
           "type": "fill-blank",
-          "question": "___ Schwester spielt gerne Musik.",
+          "question": "Der ___ kommt heute.",
           "options": [
-            "Karte",
-            "Meine",
-            "Umwelt"
+            "E-Mail",
+            "Regen",
+            "Lampe"
           ],
-          "correctAnswer": "Meine"
+          "correctAnswer": "Regen"
         },
         {
           "id": "trans-easy-daily-ae9a8d2d-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-daily-ae9a8d2d-s1-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ spielt gerne Musik.",
+          "options": [
+            "weil",
+            "Schwester",
+            "Schulzeit"
+          ],
+          "correctAnswer": "Schwester"
+        },
+        {
           "id": "fill-easy-daily-ae9a8d2d-s3-w1",
           "type": "fill-blank",
           "question": "Wir kaufen ___ im Geschäft.",
           "options": [
-            "Parlament",
-            "Karte",
-            "Brot"
+            "weh",
+            "Brot",
+            "Haustür"
           ],
           "correctAnswer": "Brot"
-        },
-        {
-          "id": "fill-easy-daily-ae9a8d2d-s2-w1",
-          "type": "fill-blank",
-          "question": "Der Regen ___ heute.",
-          "options": [
-            "möchte",
-            "bezahlen",
-            "kommt"
-          ],
-          "correctAnswer": "kommt"
         },
         {
           "id": "trans-easy-daily-ae9a8d2d-s2",

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-09edb253",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-09edb253-jeden",
+          "type": "vocabulary",
+          "question": "What does \"jeden\" mean?",
+          "options": [
+            "is",
+            "jeden",
+            "acht",
+            "zeugnisse"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "vocab-v3-workplace-09edb253-heute",
+          "type": "vocabulary",
+          "question": "What does \"Heute\" mean?",
+          "options": [
+            "he(compound)",
+            "today",
+            "dokumentiert",
+            "dritten"
+          ],
+          "correctAnswer": "today"
+        },
+        {
+          "id": "vocab-v3-workplace-09edb253-alle",
+          "type": "vocabulary",
+          "question": "What does \"Alle\" mean?",
+          "options": [
+            "vierhundert",
+            "a(compound)",
+            "frühling",
+            "alle"
+          ],
+          "correctAnswer": "alle"
+        },
+        {
+          "id": "vocab-v3-workplace-09edb253-tag",
+          "type": "vocabulary",
+          "question": "What does \"Tag\" mean?",
+          "options": [
+            "nichts",
+            "machte",
+            "tag",
+            "with"
+          ],
+          "correctAnswer": "tag"
+        },
+        {
+          "id": "fill-v3-workplace-09edb253-s0-w0",
+          "type": "fill-blank",
+          "question": "___ beginnt ein neues Kapitel.",
+          "options": [
+            "Heute",
+            "Bildschirm",
+            "Bewerbungsfrist"
+          ],
+          "correctAnswer": "Heute"
+        },
+        {
+          "id": "fill-v3-workplace-09edb253-s1-w0",
+          "type": "fill-blank",
+          "question": "___ sind freundlich und hilfsbereit.",
+          "options": [
+            "ausgedacht",
+            "sagte",
+            "Alle"
+          ],
+          "correctAnswer": "Alle"
+        },
+        {
+          "id": "trans-v3-workplace-09edb253-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Today a new chapter begins.\"",
+          "correctAnswer": "Heute beginnt ein neues Kapitel."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-09edb253-sind",
+          "type": "vocabulary",
+          "question": "What does \"sind\" mean?",
+          "options": [
+            "seinen",
+            "benötigen",
+            "are",
+            "and"
+          ],
+          "correctAnswer": "are"
+        },
+        {
+          "id": "vocab-v3-workplace-09edb253-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "heilt",
+            "äußerst",
+            "and",
+            "wirst"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "vocab-v3-workplace-09edb253-neues",
+          "type": "vocabulary",
+          "question": "What does \"neues\" mean?",
+          "options": [
+            "kühlschrank",
+            "with",
+            "neues",
+            "wächst"
+          ],
+          "correctAnswer": "neues"
+        },
+        {
+          "id": "vocab-v3-workplace-09edb253-besser",
+          "type": "vocabulary",
+          "question": "What does \"besser.\" mean?",
+          "options": [
+            "klasse",
+            "spielte",
+            "he(compound)",
+            "private"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-workplace-09edb253-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich werde ___ Tag besser.",
+          "options": [
+            "Zehn",
+            "Kauf",
+            "jeden"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "fill-v3-workplace-09edb253-s0-w1",
+          "type": "fill-blank",
+          "question": "Heute ___ ein neues Kapitel.",
+          "options": [
+            "beginnt",
+            "links",
+            "kaufen"
+          ],
+          "correctAnswer": "beginnt"
+        },
+        {
+          "id": "trans-v3-workplace-09edb253-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I will get better every day.\"",
+          "correctAnswer": "Ich werde jeden Tag besser."
+        }
+      ]
+    }
+  ]
+}

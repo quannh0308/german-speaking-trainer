@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-2099a5bc",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-2099a5bc-herr",
+          "type": "vocabulary",
+          "question": "What does \"Herr\" mean?",
+          "options": [
+            "herr",
+            "ticket",
+            "hätte",
+            "drucke"
+          ],
+          "correctAnswer": "herr"
+        },
+        {
+          "id": "vocab-v3-education-2099a5bc-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "bringen",
+            "zum",
+            "for",
+            "stück"
+          ],
+          "correctAnswer": "zum"
+        },
+        {
+          "id": "vocab-v3-education-2099a5bc-schmidt",
+          "type": "vocabulary",
+          "question": "What does \"Schmidt\" mean?",
+          "options": [
+            "schmidt",
+            "testdaf",
+            "freitag",
+            "Have"
+          ],
+          "correctAnswer": "schmidt"
+        },
+        {
+          "id": "vocab-v3-education-2099a5bc-lehrer",
+          "type": "vocabulary",
+          "question": "What does \"Lehrer\" mean?",
+          "options": [
+            "geht",
+            "teacher",
+            "boden",
+            "so"
+          ],
+          "correctAnswer": "teacher"
+        },
+        {
+          "id": "fill-v3-education-2099a5bc-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Schmidt war mein Deutschlehrer in der achten Klasse.",
+          "options": [
+            "Boden",
+            "Herr",
+            "Wer"
+          ],
+          "correctAnswer": "Herr"
+        },
+        {
+          "id": "fill-v3-education-2099a5bc-s1-w0",
+          "type": "fill-blank",
+          "question": "Er ___ jede Stunde zu einem Abenteuer.",
+          "options": [
+            "Das",
+            "machte",
+            "Beratung"
+          ],
+          "correctAnswer": "machte"
+        },
+        {
+          "id": "trans-v3-education-2099a5bc-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Mr. Schmidt was my German teacher in eighth grade.\"",
+          "correctAnswer": "Herr Schmidt war mein Deutschlehrer in der achten Klasse."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-2099a5bc-achten",
+          "type": "vocabulary",
+          "question": "What does \"achten\" mean?",
+          "options": [
+            "achten",
+            "never",
+            "brauche",
+            "keinen"
+          ],
+          "correctAnswer": "achten"
+        },
+        {
+          "id": "vocab-v3-education-2099a5bc-abenteuer",
+          "type": "vocabulary",
+          "question": "What does \"Abenteuer.\" mean?",
+          "options": [
+            "zuhören",
+            "hamburg",
+            "beratung",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-education-2099a5bc-lehrer",
+          "type": "vocabulary",
+          "question": "What does \"Lehrer\" mean?",
+          "options": [
+            "teacher",
+            "politicians",
+            "klopft",
+            "fand"
+          ],
+          "correctAnswer": "teacher"
+        },
+        {
+          "id": "vocab-v3-education-2099a5bc-machte",
+          "type": "vocabulary",
+          "question": "What does \"machte\" mean?",
+          "options": [
+            "stärken",
+            "he(compound)",
+            "machte",
+            "boden"
+          ],
+          "correctAnswer": "machte"
+        },
+        {
+          "id": "fill-v3-education-2099a5bc-s1-w1",
+          "type": "fill-blank",
+          "question": "Er machte ___ Stunde zu einem Abenteuer.",
+          "options": [
+            "fliegst",
+            "Möglichkeiten",
+            "jede"
+          ],
+          "correctAnswer": "jede"
+        },
+        {
+          "id": "fill-v3-education-2099a5bc-s2-w1",
+          "type": "fill-blank",
+          "question": "Durch ihn ___ ich meine Liebe zum Lesen.",
+          "options": [
+            "Elternteile",
+            "entdeckte",
+            "etwas"
+          ],
+          "correctAnswer": "entdeckte"
+        },
+        {
+          "id": "trans-v3-education-2099a5bc-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Through him I discovered my love of reading.\"",
+          "correctAnswer": "Durch ihn entdeckte ich meine Liebe zum Lesen."
+        }
+      ]
+    }
+  ]
+}

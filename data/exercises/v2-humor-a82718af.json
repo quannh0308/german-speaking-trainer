@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-humor-a82718af-s0-w0",
-          "type": "fill-blank",
-          "question": "Das ___ hat dreißig Seiten.",
-          "options": [
-            "Formular",
-            "und",
-            "möchte"
-          ],
-          "correctAnswer": "Formular"
-        },
-        {
           "id": "fill-v2-humor-a82718af-s1-w0",
           "type": "fill-blank",
           "question": "Ich ___ kein einziges Wort.",
           "options": [
-            "Brötchen",
-            "Tag",
+            "sehen",
+            "mich",
             "verstehe"
           ],
           "correctAnswer": "verstehe"
+        },
+        {
+          "id": "fill-v2-humor-a82718af-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ hat dreißig Seiten.",
+          "options": [
+            "eingegangen",
+            "Formular",
+            "müssen"
+          ],
+          "correctAnswer": "Formular"
         },
         {
           "id": "trans-v2-humor-a82718af-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Das Formular hat ___ Seiten.",
           "options": [
-            "dreißig",
-            "für",
-            "wollen"
+            "Namen",
+            "Kapitel",
+            "dreißig"
           ],
           "correctAnswer": "dreißig"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Ich verstehe ___ einziges Wort.",
           "options": [
-            "Tag",
-            "Brot",
-            "kein"
+            "kein",
+            "Team",
+            "Gerät"
           ],
           "correctAnswer": "kein"
         },

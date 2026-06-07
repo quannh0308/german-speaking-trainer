@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergency-105da5de",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-105da5de-krankenwagen",
+          "type": "vocabulary",
+          "question": "What does \"Krankenwagen\" mean?",
+          "options": [
+            "from",
+            "teacher",
+            "ambulance",
+            "sechs"
+          ],
+          "correctAnswer": "ambulance"
+        },
+        {
+          "id": "vocab-v3-emergency-105da5de-auf",
+          "type": "vocabulary",
+          "question": "What does \"auf\" mean?",
+          "options": [
+            "beste",
+            "on",
+            "deutsch",
+            "dafür"
+          ],
+          "correctAnswer": "on"
+        },
+        {
+          "id": "vocab-v3-emergency-105da5de-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "bestanden",
+            "the",
+            "epochen",
+            "weil"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergency-105da5de-autobahn",
+          "type": "vocabulary",
+          "question": "What does \"Autobahn\" mean?",
+          "options": [
+            "honig",
+            "quiet",
+            "highway",
+            "gladly"
+          ],
+          "correctAnswer": "highway"
+        },
+        {
+          "id": "fill-v3-emergency-105da5de-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie bitte einen Krankenwagen!",
+          "options": [
+            "Stück",
+            "Rufen",
+            "Vereine"
+          ],
+          "correctAnswer": "Rufen"
+        },
+        {
+          "id": "fill-v3-emergency-105da5de-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ einen Unfall auf der Autobahn.",
+          "options": [
+            "finden",
+            "gibt",
+            "Hilfe"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "trans-v3-emergency-105da5de-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Please call an ambulance!\"",
+          "correctAnswer": "Rufen Sie bitte einen Krankenwagen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-105da5de-krankenwagen",
+          "type": "vocabulary",
+          "question": "What does \"Krankenwagen\" mean?",
+          "options": [
+            "licht",
+            "ambulance",
+            "you",
+            "Bundestag"
+          ],
+          "correctAnswer": "ambulance"
+        },
+        {
+          "id": "vocab-v3-emergency-105da5de-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "an",
+            "tomorrow",
+            "dir",
+            "kauf"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "vocab-v3-emergency-105da5de-notausgang",
+          "type": "vocabulary",
+          "question": "What does \"Notausgang\" mean?",
+          "options": [
+            "nichts",
+            "emergency exit",
+            "lerne",
+            "durch"
+          ],
+          "correctAnswer": "emergency exit"
+        },
+        {
+          "id": "vocab-v3-emergency-105da5de-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "he(compound)",
+            "alte",
+            "is",
+            "to pay"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "fill-v3-emergency-105da5de-s1-w1",
+          "type": "fill-blank",
+          "question": "Es gibt ___ Unfall auf der Autobahn.",
+          "options": [
+            "von",
+            "ganzen",
+            "einen"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "fill-v3-emergency-105da5de-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo ist der nächste ___",
+          "options": [
+            "Notausgang",
+            "Gemäß",
+            "ausgedacht"
+          ],
+          "correctAnswer": "Notausgang"
+        },
+        {
+          "id": "trans-v3-emergency-105da5de-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the nearest emergency exit?\"",
+          "correctAnswer": "Wo ist der nächste Notausgang?"
+        }
+      ]
+    }
+  ]
+}

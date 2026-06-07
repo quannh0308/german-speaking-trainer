@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Oh ___ schon wieder Montag.",
           "options": [
-            "Bundestag",
-            "von",
+            "Bereitschaftsdienst",
+            "Seite",
             "toll"
           ],
           "correctAnswer": "toll"
         },
         {
-          "id": "fill-v2-daily-f72708c6-s1-w0",
+          "id": "fill-v2-daily-f72708c6-s3-w0",
           "type": "fill-blank",
-          "question": "Der ___ klingelt viel zu früh.",
+          "question": "___ eine Freude.",
           "options": [
-            "zusammenarbeiten",
-            "Wecker",
-            "machen"
+            "Welch",
+            "spinnt",
+            "Erste-Hilfe-Kurs"
           ],
-          "correctAnswer": "Wecker"
+          "correctAnswer": "Welch"
         },
         {
           "id": "trans-v2-daily-f72708c6-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-daily-f72708c6-s0-w1",
+          "id": "fill-v2-daily-f72708c6-s3-w1",
           "type": "fill-blank",
-          "question": "Oh toll, ___ wieder Montag.",
+          "question": "Welch ___ Freude.",
           "options": [
-            "müssen",
-            "schon",
-            "kostet"
+            "eine",
+            "vom",
+            "gepflanzt"
           ],
-          "correctAnswer": "schon"
+          "correctAnswer": "eine"
         },
         {
-          "id": "fill-v2-daily-f72708c6-s1-w1",
+          "id": "fill-v2-daily-f72708c6-s2-w1",
           "type": "fill-blank",
-          "question": "Der Wecker ___ viel zu früh.",
+          "question": "Mein ___ ruft schon an.",
           "options": [
-            "Brötchen",
-            "und",
-            "klingelt"
+            "werden",
+            "Chef",
+            "Tresor"
           ],
-          "correctAnswer": "klingelt"
+          "correctAnswer": "Chef"
         },
         {
           "id": "trans-v2-daily-f72708c6-s2",

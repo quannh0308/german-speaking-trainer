@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-food-f92b5771-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ schmeckt sehr lecker heute.",
+          "options": [
+            "Suppe",
+            "dem",
+            "Kraft"
+          ],
+          "correctAnswer": "Suppe"
+        },
+        {
           "id": "fill-easy-food-f92b5771-s2-w0",
           "type": "fill-blank",
           "question": "Wir ___ Äpfel auf dem Markt.",
           "options": [
             "kaufen",
-            "schön",
-            "Guten"
+            "ihrem",
+            "Farben"
           ],
           "correctAnswer": "kaufen"
-        },
-        {
-          "id": "fill-easy-food-f92b5771-s0-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ einen Kaffee, bitte.",
-          "options": [
-            "möchte",
-            "Parteien",
-            "Lösung"
-          ],
-          "correctAnswer": "möchte"
         },
         {
           "id": "trans-easy-food-f92b5771-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-food-f92b5771-s3-w1",
-          "type": "fill-blank",
-          "question": "Die Suppe ___ sehr lecker heute.",
-          "options": [
-            "Heute",
-            "schmeckt",
-            "sprechen"
-          ],
-          "correctAnswer": "schmeckt"
-        },
-        {
           "id": "fill-easy-food-f92b5771-s2-w1",
           "type": "fill-blank",
           "question": "Wir kaufen ___ auf dem Markt.",
           "options": [
-            "Guten",
-            "Haben",
-            "Äpfel"
+            "Äpfel",
+            "bewahrt",
+            "achten"
           ],
           "correctAnswer": "Äpfel"
+        },
+        {
+          "id": "fill-easy-food-f92b5771-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ___ Kaffee, bitte.",
+          "options": [
+            "freundlichen",
+            "leer",
+            "einen"
+          ],
+          "correctAnswer": "einen"
         },
         {
           "id": "trans-easy-food-f92b5771-s2",

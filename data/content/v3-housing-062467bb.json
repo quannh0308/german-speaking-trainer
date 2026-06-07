@@ -1,0 +1,192 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-062467bb",
+    "sk": "META",
+    "id": "v3-housing-062467bb",
+    "title": "Wasserschaden",
+    "englishTitle": "Water Damage",
+    "topic": "housing",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 210,
+    "voiceId": "Daniel",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.278Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-062467bb",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Wasser tropft von der Decke!",
+      "englishTranslation": "Water is dripping from the ceiling!",
+      "words": [
+        {
+          "german": "Wasser",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "tropft",
+          "english": "tropft",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "von",
+          "english": "from",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Decke!",
+          "english": "decke",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-062467bb",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der ganze Boden ist nass.",
+      "englishTranslation": "The entire floor is wet.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ganze",
+          "english": "ganze",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Boden",
+          "english": "boden",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "nass.",
+          "english": "nass",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-062467bb",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich muss sofort den Vermieter anrufen.",
+      "englishTranslation": "I must call the landlord immediately.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "muss",
+          "english": "must",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sofort",
+          "english": "immediately",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Vermieter",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "anrufen.",
+          "english": "anrufen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-housing-062467bb",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Meine Möbel sind in Gefahr.",
+      "englishTranslation": "My furniture is in danger.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "meine",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Möbel",
+          "english": "möbel",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Gefahr.",
+          "english": "gefahr",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

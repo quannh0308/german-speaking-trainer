@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-travel-8c773540-s2-w0",
+          "id": "fill-easy-travel-8c773540-s3-w0",
           "type": "fill-blank",
-          "question": "Wo ist das ___ bitte?",
+          "question": "Das ___ öffnet morgen um zehn.",
           "options": [
-            "Hotel",
-            "alles",
-            "ein"
+            "dass",
+            "Museum",
+            "durchschnittliche"
           ],
-          "correctAnswer": "Hotel"
+          "correctAnswer": "Museum"
         },
         {
           "id": "fill-easy-travel-8c773540-s0-w0",
           "type": "fill-blank",
           "question": "Ich ___ ein Flugticket online.",
           "options": [
+            "eingetragene",
             "buche",
-            "Euro",
-            "alles"
+            "Fuß"
           ],
           "correctAnswer": "buche"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-travel-8c773540-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich buche ein ___ online.",
+          "options": [
+            "Flugticket",
+            "Bist",
+            "Elternzeit"
+          ],
+          "correctAnswer": "Flugticket"
+        },
+        {
           "id": "fill-easy-travel-8c773540-s3-w1",
           "type": "fill-blank",
           "question": "Das Museum ___ morgen um zehn.",
           "options": [
+            "Heute",
             "öffnet",
-            "zusammenarbeiten",
-            "einen"
+            "gewartet"
           ],
           "correctAnswer": "öffnet"
-        },
-        {
-          "id": "fill-easy-travel-8c773540-s2-w1",
-          "type": "fill-blank",
-          "question": "Wo ist das Hotel ___",
-          "options": [
-            "Guten",
-            "bitte",
-            "und"
-          ],
-          "correctAnswer": "bitte"
         },
         {
           "id": "trans-easy-travel-8c773540-s2",

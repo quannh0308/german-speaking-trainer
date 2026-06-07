@@ -1,0 +1,246 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-hobbies-b10c1dbc",
+    "sk": "META",
+    "id": "v3-hobbies-b10c1dbc",
+    "title": "Stricken lernen",
+    "englishTitle": "Learning to Knit",
+    "topic": "hobbies",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 300,
+    "voiceId": "Vicki",
+    "tone": "instructional",
+    "createdAt": "2026-06-07T18:09:02.299Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-hobbies-b10c1dbc",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Nehmen Sie die Nadeln in beide Hände.",
+      "englishTranslation": "Take the needles in both hands.",
+      "words": [
+        {
+          "german": "Nehmen",
+          "english": "nehmen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Nadeln",
+          "english": "nadeln",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "beide",
+          "english": "beide",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Hände.",
+          "english": "hände",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-b10c1dbc",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wickeln Sie den Faden um die rechte Nadel.",
+      "englishTranslation": "Wrap the thread around the right needle.",
+      "words": [
+        {
+          "german": "Wickeln",
+          "english": "wickeln",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Faden",
+          "english": "faden",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "um",
+          "english": "um",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "rechte",
+          "english": "rechte",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Nadel.",
+          "english": "nadel",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-b10c1dbc",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ziehen Sie die Schlinge durch die Masche.",
+      "englishTranslation": "Pull the loop through the stitch.",
+      "words": [
+        {
+          "german": "Ziehen",
+          "english": "ziehen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Schlinge",
+          "english": "schlinge",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "durch",
+          "english": "durch",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Masche.",
+          "english": "masche",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-b10c1dbc",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wiederholen Sie das bis die Reihe fertig ist.",
+      "englishTranslation": "Repeat until the row is done.",
+      "words": [
+        {
+          "german": "Wiederholen",
+          "english": "wiederholen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "bis",
+          "english": "bis",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Reihe",
+          "english": "reihe",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "fertig",
+          "english": "fertig",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "ist.",
+          "english": "is",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

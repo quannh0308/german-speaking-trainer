@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-1ad3662f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-1ad3662f-kantine",
+          "type": "vocabulary",
+          "question": "What does \"Kantine?\" mean?",
+          "options": [
+            "kantine",
+            "ruhig",
+            "to go(compound)",
+            "genehmigung"
+          ],
+          "correctAnswer": "kantine"
+        },
+        {
+          "id": "vocab-v3-workplace-1ad3662f-kommst",
+          "type": "vocabulary",
+          "question": "What does \"Kommst\" mean?",
+          "options": [
+            "to call",
+            "studenten",
+            "kommst",
+            "äußerst"
+          ],
+          "correctAnswer": "kommst"
+        },
+        {
+          "id": "vocab-v3-workplace-1ad3662f-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "heutige",
+            "beide",
+            "geehrte",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-workplace-1ad3662f-kaffee",
+          "type": "vocabulary",
+          "question": "What does \"Kaffee\" mean?",
+          "options": [
+            "zurück",
+            "arbeiten",
+            "now",
+            "kaffee"
+          ],
+          "correctAnswer": "kaffee"
+        },
+        {
+          "id": "fill-v3-workplace-1ad3662f-s0-w0",
+          "type": "fill-blank",
+          "question": "___ du mit in die Kantine?",
+          "options": [
+            "Kommst",
+            "fünfunddreißig",
+            "Brot"
+          ],
+          "correctAnswer": "Kommst"
+        },
+        {
+          "id": "fill-v3-workplace-1ad3662f-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist heute ziemlich gut.",
+          "options": [
+            "Personalausweis",
+            "Sagen",
+            "Essen"
+          ],
+          "correctAnswer": "Essen"
+        },
+        {
+          "id": "trans-v3-workplace-1ad3662f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Are you coming to the cafeteria?\"",
+          "correctAnswer": "Kommst du mit in die Kantine?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-1ad3662f-heute",
+          "type": "vocabulary",
+          "question": "What does \"heute\" mean?",
+          "options": [
+            "unterschied",
+            "letzten",
+            "today",
+            "fast/quick"
+          ],
+          "correctAnswer": "today"
+        },
+        {
+          "id": "vocab-v3-workplace-1ad3662f-gut",
+          "type": "vocabulary",
+          "question": "What does \"gut.\" mean?",
+          "options": [
+            "duale",
+            "good",
+            "bei",
+            "nächsten"
+          ],
+          "correctAnswer": "good"
+        },
+        {
+          "id": "vocab-v3-workplace-1ad3662f-kaffee",
+          "type": "vocabulary",
+          "question": "What does \"Kaffee\" mean?",
+          "options": [
+            "bezahlen",
+            "weil",
+            "kaffee",
+            "spielst"
+          ],
+          "correctAnswer": "kaffee"
+        },
+        {
+          "id": "vocab-v3-workplace-1ad3662f-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "benötigen",
+            "is",
+            "where(compound)",
+            "art"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "fill-v3-workplace-1ad3662f-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich brauche ___ einen Kaffee danach.",
+          "options": [
+            "dringend",
+            "Unterlagen",
+            "Gebrochene"
+          ],
+          "correctAnswer": "dringend"
+        },
+        {
+          "id": "fill-v3-workplace-1ad3662f-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Essen ist ___ ziemlich gut.",
+          "options": [
+            "pünktlich",
+            "Gläser",
+            "heute"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "trans-v3-workplace-1ad3662f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I desperately need a coffee afterwards.\"",
+          "correctAnswer": "Ich brauche dringend einen Kaffee danach."
+        }
+      ]
+    }
+  ]
+}

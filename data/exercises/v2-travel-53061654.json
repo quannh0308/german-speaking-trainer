@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-v2-travel-53061654-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist so groß.",
+          "options": [
+            "Deutschen",
+            "sehr",
+            "Welt"
+          ],
+          "correctAnswer": "Welt"
+        },
+        {
           "id": "fill-v2-travel-53061654-s1-w0",
           "type": "fill-blank",
           "question": "___ Reise beginnt mit einem Schritt.",
           "options": [
+            "Bitte",
             "Jede",
-            "das",
-            "frische"
+            "möchte"
           ],
           "correctAnswer": "Jede"
-        },
-        {
-          "id": "fill-v2-travel-53061654-s2-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ neue Kulturen.",
-          "options": [
-            "Die",
-            "entdecke",
-            "Brot"
-          ],
-          "correctAnswer": "entdecke"
         },
         {
           "id": "trans-v2-travel-53061654-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Ich entdecke ___ Kulturen.",
           "options": [
-            "neue",
-            "und",
-            "Euro"
+            "Hals",
+            "komplett",
+            "neue"
           ],
           "correctAnswer": "neue"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Jede ___ beginnt mit einem Schritt.",
           "options": [
-            "Reise",
-            "Bundestag",
-            "Brötchen"
+            "kennenzulernen",
+            "Sehr",
+            "Reise"
           ],
           "correctAnswer": "Reise"
         },

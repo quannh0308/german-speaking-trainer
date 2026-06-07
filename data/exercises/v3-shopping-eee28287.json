@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-eee28287",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-eee28287-einer",
+          "type": "vocabulary",
+          "question": "What does \"einer\" mean?",
+          "options": [
+            "freitag",
+            "another",
+            "werden",
+            "weil"
+          ],
+          "correctAnswer": "another"
+        },
+        {
+          "id": "vocab-v3-shopping-eee28287-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "meldebescheinigung",
+            "would like",
+            "he(compound)",
+            "fallen"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-v3-shopping-eee28287-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "this",
+            "trägt",
+            "jedem",
+            "piano"
+          ],
+          "correctAnswer": "this"
+        },
+        {
+          "id": "vocab-v3-shopping-eee28287-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "kleinen",
+            "leid",
+            "this",
+            "tomaten"
+          ],
+          "correctAnswer": "this"
+        },
+        {
+          "id": "fill-v3-shopping-eee28287-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie das in einer anderen Größe?",
+          "options": [
+            "Haben",
+            "tägliches",
+            "bisher"
+          ],
+          "correctAnswer": "Haben"
+        },
+        {
+          "id": "fill-v3-shopping-eee28287-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ das zurückgeben.",
+          "options": [
+            "Wochen",
+            "möchte",
+            "Fenster"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "trans-v3-shopping-eee28287-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Do you have this in another size?\"",
+          "correctAnswer": "Haben Sie das in einer anderen Größe?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-eee28287-einer",
+          "type": "vocabulary",
+          "question": "What does \"einer\" mean?",
+          "options": [
+            "singen",
+            "frau",
+            "elternzeit",
+            "another"
+          ],
+          "correctAnswer": "another"
+        },
+        {
+          "id": "vocab-v3-shopping-eee28287-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "stehenbleibt",
+            "prescription",
+            "I",
+            "ergebnisse"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-shopping-eee28287-haben",
+          "type": "vocabulary",
+          "question": "What does \"Haben\" mean?",
+          "options": [
+            "Have",
+            "rooms",
+            "to come(compound)",
+            "store"
+          ],
+          "correctAnswer": "Have"
+        },
+        {
+          "id": "vocab-v3-shopping-eee28287-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "letzte",
+            "you",
+            "is",
+            "from"
+          ],
+          "correctAnswer": "you"
+        },
+        {
+          "id": "fill-v3-shopping-eee28287-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo finde ich die ___",
+          "options": [
+            "gelernt",
+            "Milch",
+            "Herzlichen"
+          ],
+          "correctAnswer": "Milch"
+        },
+        {
+          "id": "fill-v3-shopping-eee28287-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte das ___",
+          "options": [
+            "Immatrikulation",
+            "zurückgeben",
+            "gehe"
+          ],
+          "correctAnswer": "zurückgeben"
+        },
+        {
+          "id": "trans-v3-shopping-eee28287-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where can I find the milk?\"",
+          "correctAnswer": "Wo finde ich die Milch?"
+        }
+      ]
+    }
+  ]
+}

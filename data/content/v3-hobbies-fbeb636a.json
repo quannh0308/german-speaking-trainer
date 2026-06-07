@@ -1,0 +1,199 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-hobbies-fbeb636a",
+    "sk": "META",
+    "id": "v3-hobbies-fbeb636a",
+    "title": "Am Klavier",
+    "englishTitle": "At the Piano",
+    "topic": "hobbies",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 240,
+    "voiceId": "Vicki",
+    "tone": "poetic",
+    "createdAt": "2026-06-07T18:09:02.302Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-hobbies-fbeb636a",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Tasten warten still auf meine Finger.",
+      "englishTranslation": "The keys wait quietly for my fingers.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Tasten",
+          "english": "tasten",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "warten",
+          "english": "warten",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "still",
+          "english": "still",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "meine",
+          "english": "meine",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Finger.",
+          "english": "he(compound)",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-fbeb636a",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jeder Ton erzählt was Worte nicht können.",
+      "englishTranslation": "Every note tells what words cannot.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Ton",
+          "english": "ton",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "erzählt",
+          "english": "erzählt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "was",
+          "english": "what",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Worte",
+          "english": "worte",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "können.",
+          "english": "can",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-fbeb636a",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "In der Musik verliere ich mich und finde mich zugleich.",
+      "englishTranslation": "In music I lose myself and find myself at the same time.",
+      "words": [
+        {
+          "german": "In",
+          "english": "in",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Musik",
+          "english": "music",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "verliere",
+          "english": "verliere",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "finde",
+          "english": "finde",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "zugleich.",
+          "english": "I(compound)",
+          "startTime": 4500,
+          "endTime": 5000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

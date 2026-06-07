@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-0c397059",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-0c397059-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "the",
+            "verstehens",
+            "I(compound)",
+            "monotones"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-relationships-0c397059-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "eigenen",
+            "jede",
+            "a",
+            "I(compound)"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-relationships-0c397059-familie",
+          "type": "vocabulary",
+          "question": "What does \"Familie\" mean?",
+          "options": [
+            "bot",
+            "family",
+            "gerne",
+            "leid"
+          ],
+          "correctAnswer": "family"
+        },
+        {
+          "id": "vocab-v3-relationships-0c397059-durchschnittliche",
+          "type": "vocabulary",
+          "question": "What does \"durchschnittliche\" mean?",
+          "options": [
+            "etf-sparpläne",
+            "jahren",
+            "durchschnittliche",
+            "to"
+          ],
+          "correctAnswer": "durchschnittliche"
+        },
+        {
+          "id": "fill-v3-relationships-0c397059-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ deutsche Familie hat ein bis zwei Kinder.",
+          "options": [
+            "sieben",
+            "hätte",
+            "durchschnittliche"
+          ],
+          "correctAnswer": "durchschnittliche"
+        },
+        {
+          "id": "fill-v3-relationships-0c397059-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Elternteile teilen sich zunehmend die Kinderbetreuung.",
+          "options": [
+            "Bitte",
+            "Beide",
+            "Gefahr"
+          ],
+          "correctAnswer": "Beide"
+        },
+        {
+          "id": "trans-v3-relationships-0c397059-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The average German family has one to two children.\"",
+          "correctAnswer": "Die durchschnittliche deutsche Familie hat ein bis zwei Kinder."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-0c397059-elternteile",
+          "type": "vocabulary",
+          "question": "What does \"Elternteile\" mean?",
+          "options": [
+            "aussieht",
+            "entdeckte",
+            "so",
+            "elternteile"
+          ],
+          "correctAnswer": "elternteile"
+        },
+        {
+          "id": "vocab-v3-relationships-0c397059-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "schienen",
+            "diese",
+            "a",
+            "formular"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-relationships-0c397059-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "ende",
+            "stärke",
+            "Good",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-relationships-0c397059-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "autobahn",
+            "the",
+            "füllen",
+            "haustiere"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-relationships-0c397059-s0-w1",
+          "type": "fill-blank",
+          "question": "Die durchschnittliche ___ Familie hat ein bis zwei Kinder.",
+          "options": [
+            "füllen",
+            "deutsche",
+            "Ruhe"
+          ],
+          "correctAnswer": "deutsche"
+        },
+        {
+          "id": "fill-v3-relationships-0c397059-s1-w1",
+          "type": "fill-blank",
+          "question": "Elternzeit ___ bis zu drei Jahre dauern.",
+          "options": [
+            "Termin",
+            "kann",
+            "Vielleicht"
+          ],
+          "correctAnswer": "kann"
+        },
+        {
+          "id": "trans-v3-relationships-0c397059-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Both parents increasingly share childcare.\"",
+          "correctAnswer": "Beide Elternteile teilen sich zunehmend die Kinderbetreuung."
+        }
+      ]
+    }
+  ]
+}

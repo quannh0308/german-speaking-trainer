@@ -1,0 +1,139 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relationships-9e28879a",
+    "sk": "META",
+    "id": "v3-relationships-9e28879a",
+    "title": "Neue Freunde finden",
+    "englishTitle": "Making New Friends",
+    "topic": "relationships",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Daniel",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.297Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relationships-9e28879a",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Sei offen für neue Menschen.",
+      "englishTranslation": "Be open to new people.",
+      "words": [
+        {
+          "german": "Sei",
+          "english": "sei",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "offen",
+          "english": "offen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neue",
+          "english": "neue",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Menschen.",
+          "english": "menschen",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-9e28879a",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ein Lächeln öffnet jede Tür.",
+      "englishTranslation": "A smile opens every door.",
+      "words": [
+        {
+          "german": "Ein",
+          "english": "a",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Lächeln",
+          "english": "lächeln",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "öffnet",
+          "english": "öffnet",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "jede",
+          "english": "jede",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tür.",
+          "english": "door",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-9e28879a",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Gute Freundschaften brauchen Zeit.",
+      "englishTranslation": "Good friendships take time.",
+      "words": [
+        {
+          "german": "Gute",
+          "english": "gute",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Freundschaften",
+          "english": "freundschaften",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "brauchen",
+          "english": "brauchen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Zeit.",
+          "english": "zeit",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

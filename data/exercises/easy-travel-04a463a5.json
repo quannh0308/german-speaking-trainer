@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-travel-04a463a5-s0-w0",
+          "id": "fill-easy-travel-04a463a5-s3-w0",
           "type": "fill-blank",
-          "question": "Ich ___ eine Fahrkarte am Schalter.",
+          "question": "Wir ___ den Dom heute Nachmittag.",
           "options": [
-            "wir",
-            "über",
-            "kaufe"
+            "besichtigen",
+            "Tresor",
+            "Draußen"
           ],
-          "correctAnswer": "kaufe"
+          "correctAnswer": "besichtigen"
         },
         {
-          "id": "fill-easy-travel-04a463a5-s1-w0",
+          "id": "fill-easy-travel-04a463a5-s2-w0",
           "type": "fill-blank",
-          "question": "Der Zug ___ um neun Uhr ab.",
+          "question": "Wo ist das ___ bitte sehr?",
           "options": [
-            "Die",
-            "fährt",
-            "von"
+            "neunundvierzig",
+            "Private",
+            "Hotel"
           ],
-          "correctAnswer": "fährt"
+          "correctAnswer": "Hotel"
         },
         {
           "id": "trans-easy-travel-04a463a5-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-travel-04a463a5-s1-w1",
-          "type": "fill-blank",
-          "question": "Der Zug fährt um ___ Uhr ab.",
-          "options": [
-            "mit",
-            "wir",
-            "neun"
-          ],
-          "correctAnswer": "neun"
-        },
-        {
           "id": "fill-easy-travel-04a463a5-s3-w1",
           "type": "fill-blank",
           "question": "Wir besichtigen den Dom ___ Nachmittag.",
           "options": [
-            "zusammenarbeiten",
-            "bezahlen",
-            "heute"
+            "heute",
+            "anderen",
+            "habe"
           ],
           "correctAnswer": "heute"
+        },
+        {
+          "id": "fill-easy-travel-04a463a5-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Zug fährt um ___ Uhr ab.",
+          "options": [
+            "Schritt",
+            "letzte",
+            "neun"
+          ],
+          "correctAnswer": "neun"
         },
         {
           "id": "trans-easy-travel-04a463a5-s2",

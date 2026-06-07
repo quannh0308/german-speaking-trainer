@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-5817d5d9",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-5817d5d9-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "gesetzliches",
+            "rolls",
+            "is",
+            "I(compound)"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-education-5817d5d9-neues",
+          "type": "vocabulary",
+          "question": "What does \"Neues\" mean?",
+          "options": [
+            "seit",
+            "überstanden",
+            "vorsorgeuntersuchungen",
+            "neues"
+          ],
+          "correctAnswer": "neues"
+        },
+        {
+          "id": "vocab-v3-education-5817d5d9-oma",
+          "type": "vocabulary",
+          "question": "What does \"Oma\" mean?",
+          "options": [
+            "oma",
+            "police",
+            "o clock",
+            "geehrte"
+          ],
+          "correctAnswer": "oma"
+        },
+        {
+          "id": "vocab-v3-education-5817d5d9-lernen",
+          "type": "vocabulary",
+          "question": "What does \"lernen.\" mean?",
+          "options": [
+            "wirst",
+            "erst",
+            "to learn",
+            "testdaf"
+          ],
+          "correctAnswer": "to learn"
+        },
+        {
+          "id": "fill-v3-education-5817d5d9-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Oma studiert mit siebzig noch.",
+          "options": [
+            "schwer",
+            "Meine",
+            "war"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-v3-education-5817d5d9-s0-w0",
+          "type": "fill-blank",
+          "question": "Es ist nie zu ___ etwas Neues zu lernen.",
+          "options": [
+            "einfach",
+            "spät",
+            "vier"
+          ],
+          "correctAnswer": "spät"
+        },
+        {
+          "id": "trans-v3-education-5817d5d9-s0",
+          "type": "listening",
+          "question": "Translate to German: \"It's never too late to learn something new.\"",
+          "correctAnswer": "Es ist nie zu spät etwas Neues zu lernen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-5817d5d9-lernen",
+          "type": "vocabulary",
+          "question": "What does \"lernen.\" mean?",
+          "options": [
+            "here",
+            "ihm",
+            "to learn",
+            "möchte"
+          ],
+          "correctAnswer": "to learn"
+        },
+        {
+          "id": "vocab-v3-education-5817d5d9-neues",
+          "type": "vocabulary",
+          "question": "What does \"Neues\" mean?",
+          "options": [
+            "fängt",
+            "bildschirm",
+            "are",
+            "neues"
+          ],
+          "correctAnswer": "neues"
+        },
+        {
+          "id": "vocab-v3-education-5817d5d9-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit\" mean?",
+          "options": [
+            "ihre",
+            "with",
+            "fuß",
+            "he(compound)"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-education-5817d5d9-etwas",
+          "type": "vocabulary",
+          "question": "What does \"etwas\" mean?",
+          "options": [
+            "here",
+            "ziel",
+            "etwas",
+            "ausgaben"
+          ],
+          "correctAnswer": "etwas"
+        },
+        {
+          "id": "fill-v3-education-5817d5d9-s0-w1",
+          "type": "fill-blank",
+          "question": "Es ist nie zu spät ___ Neues zu lernen.",
+          "options": [
+            "etwas",
+            "Ersatzschlüssel",
+            "Guten"
+          ],
+          "correctAnswer": "etwas"
+        },
+        {
+          "id": "fill-v3-education-5817d5d9-s1-w1",
+          "type": "fill-blank",
+          "question": "Meine Oma ___ mit siebzig noch.",
+          "options": [
+            "studiert",
+            "größten",
+            "Neues"
+          ],
+          "correctAnswer": "studiert"
+        },
+        {
+          "id": "trans-v3-education-5817d5d9-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Every day brings new opportunities.\"",
+          "correctAnswer": "Jeder Tag bringt neue Möglichkeiten."
+        }
+      ]
+    }
+  ]
+}

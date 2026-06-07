@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-263b52e7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-263b52e7-pro",
+          "type": "vocabulary",
+          "question": "What does \"pro\" mean?",
+          "options": [
+            "still",
+            "pro",
+            "ebenfalls",
+            "hamburg"
+          ],
+          "correctAnswer": "pro"
+        },
+        {
+          "id": "vocab-v3-transportation-263b52e7-das",
+          "type": "vocabulary",
+          "question": "What does \"Das\" mean?",
+          "options": [
+            "atemzug",
+            "with",
+            "gemäß",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-transportation-263b52e7-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "arbeitet",
+            "beim",
+            "heizungsreparatur",
+            "and"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "vocab-v3-transportation-263b52e7-bundesweit",
+          "type": "vocabulary",
+          "question": "What does \"bundesweit\" mean?",
+          "options": [
+            "seite",
+            "tanzt",
+            "klopft",
+            "bundesweit"
+          ],
+          "correctAnswer": "bundesweit"
+        },
+        {
+          "id": "fill-v3-transportation-263b52e7-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ kostet neunundvierzig Euro pro Monat.",
+          "options": [
+            "stimmt",
+            "Deutschlandticket",
+            "Haustür"
+          ],
+          "correctAnswer": "Deutschlandticket"
+        },
+        {
+          "id": "fill-v3-transportation-263b52e7-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ bundesweit in allen Nahverkehrsmitteln.",
+          "options": [
+            "gilt",
+            "passte",
+            "offen"
+          ],
+          "correctAnswer": "gilt"
+        },
+        {
+          "id": "trans-v3-transportation-263b52e7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The Germany ticket costs forty-nine euros per month.\"",
+          "correctAnswer": "Das Deutschlandticket kostet neunundvierzig Euro pro Monat."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-263b52e7-gilt",
+          "type": "vocabulary",
+          "question": "What does \"gilt\" mean?",
+          "options": [
+            "gilt",
+            "sich",
+            "meine",
+            "doch"
+          ],
+          "correctAnswer": "gilt"
+        },
+        {
+          "id": "vocab-v3-transportation-263b52e7-das",
+          "type": "vocabulary",
+          "question": "What does \"Das\" mean?",
+          "options": [
+            "please",
+            "the",
+            "dich",
+            "a"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-transportation-263b52e7-bundesweit",
+          "type": "vocabulary",
+          "question": "What does \"bundesweit\" mean?",
+          "options": [
+            "ausgaben",
+            "bundesweit",
+            "Can",
+            "adresse"
+          ],
+          "correctAnswer": "bundesweit"
+        },
+        {
+          "id": "vocab-v3-transportation-263b52e7-inbegriffen",
+          "type": "vocabulary",
+          "question": "What does \"inbegriffen.\" mean?",
+          "options": [
+            "inbegriffen",
+            "nehmen",
+            "jedem",
+            "greift"
+          ],
+          "correctAnswer": "inbegriffen"
+        },
+        {
+          "id": "fill-v3-transportation-263b52e7-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Deutschlandticket ___ neunundvierzig Euro pro Monat.",
+          "options": [
+            "Gehen",
+            "kostet",
+            "sechzehn"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "fill-v3-transportation-263b52e7-s1-w1",
+          "type": "fill-blank",
+          "question": "Es gilt ___ in allen Nahverkehrsmitteln.",
+          "options": [
+            "bald",
+            "Fahrgastrechten",
+            "bundesweit"
+          ],
+          "correctAnswer": "bundesweit"
+        },
+        {
+          "id": "trans-v3-transportation-263b52e7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Long-distance trains like ICE and IC are not included.\"",
+          "correctAnswer": "Fernverkehrszüge wie ICE und IC sind nicht inbegriffen."
+        }
+      ]
+    }
+  ]
+}

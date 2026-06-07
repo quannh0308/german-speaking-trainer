@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ liegt hier ein Hund?",
           "options": [
+            "Mit",
             "Warum",
-            "eine",
-            "bitte"
+            "dann"
           ],
           "correctAnswer": "Warum"
         },
@@ -20,8 +20,8 @@
           "type": "fill-blank",
           "question": "Das ist ___ mein Zimmer.",
           "options": [
-            "Alle",
-            "ich",
+            "Vorsorgeuntersuchungen",
+            "Mann",
             "nicht"
           ],
           "correctAnswer": "nicht"
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-travel-b7dd9aba-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Rezeption ___ nur.",
+          "options": [
+            "lacht",
+            "für",
+            "wäre"
+          ],
+          "correctAnswer": "lacht"
+        },
+        {
           "id": "fill-v2-travel-b7dd9aba-s1-w1",
           "type": "fill-blank",
           "question": "Warum ___ hier ein Hund?",
           "options": [
-            "ich",
-            "Milch",
-            "liegt"
+            "liegt",
+            "Praxis",
+            "soll"
           ],
           "correctAnswer": "liegt"
-        },
-        {
-          "id": "fill-v2-travel-b7dd9aba-s0-w1",
-          "type": "fill-blank",
-          "question": "Das ist nicht ___ Zimmer.",
-          "options": [
-            "wollen",
-            "Danke",
-            "mein"
-          ],
-          "correctAnswer": "mein"
         },
         {
           "id": "trans-v2-travel-b7dd9aba-s2",

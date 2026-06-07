@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-3244a4be",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-3244a4be-liegt",
+          "type": "vocabulary",
+          "question": "What does \"liegt\" mean?",
+          "options": [
+            "liegt",
+            "untersucht",
+            "dir",
+            "fast/quick"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "vocab-v3-shopping-3244a4be-andere",
+          "type": "vocabulary",
+          "question": "What does \"andere\" mean?",
+          "options": [
+            "retten",
+            "andere",
+            "your/her",
+            "elternteile"
+          ],
+          "correctAnswer": "andere"
+        },
+        {
+          "id": "vocab-v3-shopping-3244a4be-war",
+          "type": "vocabulary",
+          "question": "What does \"war\" mean?",
+          "options": [
+            "war",
+            "verdient",
+            "geschichte",
+            "trinke"
+          ],
+          "correctAnswer": "war"
+        },
+        {
+          "id": "vocab-v3-shopping-3244a4be-schneller",
+          "type": "vocabulary",
+          "question": "What does \"schneller?\" mean?",
+          "options": [
+            "schmidt",
+            "the",
+            "he(compound)",
+            "verändern"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-shopping-3244a4be-s1-w0",
+          "type": "fill-blank",
+          "question": "___ andere Frau greift danach!",
+          "options": [
+            "ihr",
+            "Tabletten",
+            "Eine"
+          ],
+          "correctAnswer": "Eine"
+        },
+        {
+          "id": "fill-v3-shopping-3244a4be-s3-w0",
+          "type": "fill-blank",
+          "question": "Wer war ___",
+          "options": [
+            "fühle",
+            "schneller",
+            "macht"
+          ],
+          "correctAnswer": "schneller"
+        },
+        {
+          "id": "trans-v3-shopping-3244a4be-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The last piece is on the shelf in front of me!\"",
+          "correctAnswer": "Das letzte Stück liegt vor mir im Regal!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-3244a4be-liegt",
+          "type": "vocabulary",
+          "question": "What does \"liegt\" mean?",
+          "options": [
+            "aus",
+            "at",
+            "erzählt",
+            "liegt"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "vocab-v3-shopping-3244a4be-unsere",
+          "type": "vocabulary",
+          "question": "What does \"Unsere\" mean?",
+          "options": [
+            "zehnmal",
+            "unsere",
+            "fliegst",
+            "schließen"
+          ],
+          "correctAnswer": "unsere"
+        },
+        {
+          "id": "vocab-v3-shopping-3244a4be-frau",
+          "type": "vocabulary",
+          "question": "What does \"Frau\" mean?",
+          "options": [
+            "I(compound)",
+            "frau",
+            "anderen",
+            "zählt"
+          ],
+          "correctAnswer": "frau"
+        },
+        {
+          "id": "vocab-v3-shopping-3244a4be-hände",
+          "type": "vocabulary",
+          "question": "What does \"Hände\" mean?",
+          "options": [
+            "hände",
+            "fluss",
+            "eigene",
+            "tausend"
+          ],
+          "correctAnswer": "hände"
+        },
+        {
+          "id": "fill-v3-shopping-3244a4be-s3-w1",
+          "type": "fill-blank",
+          "question": "Wer war ___",
+          "options": [
+            "null",
+            "schneller",
+            "Kaution"
+          ],
+          "correctAnswer": "schneller"
+        },
+        {
+          "id": "fill-v3-shopping-3244a4be-s1-w1",
+          "type": "fill-blank",
+          "question": "Eine ___ Frau greift danach!",
+          "options": [
+            "Wichtigste",
+            "andere",
+            "Berlin"
+          ],
+          "correctAnswer": "andere"
+        },
+        {
+          "id": "trans-v3-shopping-3244a4be-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Our hands touch at the same time.\"",
+          "correctAnswer": "Unsere Hände berühren sich gleichzeitig."
+        }
+      ]
+    }
+  ]
+}

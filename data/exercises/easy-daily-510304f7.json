@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-daily-510304f7-s3-w0",
+          "id": "fill-easy-daily-510304f7-s0-w0",
           "type": "fill-blank",
-          "question": "Das ___ ist heute sonnig.",
+          "question": "Ich ___ morgens Kaffee.",
           "options": [
-            "Wetter",
-            "neue",
-            "Brot"
+            "Mülltonnen",
+            "trinke",
+            "Schnäppchen"
           ],
-          "correctAnswer": "Wetter"
+          "correctAnswer": "trinke"
         },
         {
-          "id": "fill-easy-daily-510304f7-s2-w0",
+          "id": "fill-easy-daily-510304f7-s1-w0",
           "type": "fill-blank",
-          "question": "Wir ___ Obst im Markt.",
+          "question": "___ Schwester spielt gerne Tennis.",
           "options": [
-            "sprechen",
-            "kaufen",
-            "Parlament"
+            "Meine",
+            "Werkzeug",
+            "immer"
           ],
-          "correctAnswer": "kaufen"
+          "correctAnswer": "Meine"
         },
         {
           "id": "trans-easy-daily-510304f7-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-daily-510304f7-s3-w1",
+          "id": "fill-easy-daily-510304f7-s1-w1",
           "type": "fill-blank",
-          "question": "Das Wetter ist ___ sonnig.",
+          "question": "Meine ___ spielt gerne Tennis.",
           "options": [
-            "machen",
-            "heute",
-            "neue"
+            "neunundvierzig",
+            "inbegriffen",
+            "Schwester"
           ],
-          "correctAnswer": "heute"
+          "correctAnswer": "Schwester"
         },
         {
-          "id": "fill-easy-daily-510304f7-s2-w1",
+          "id": "fill-easy-daily-510304f7-s0-w1",
           "type": "fill-blank",
-          "question": "Wir kaufen ___ im Markt.",
+          "question": "Ich trinke ___ Kaffee.",
           "options": [
-            "Brot",
-            "Obst",
-            "Milch"
+            "Liste",
+            "morgens",
+            "fallen"
           ],
-          "correctAnswer": "Obst"
+          "correctAnswer": "morgens"
         },
         {
           "id": "trans-easy-daily-510304f7-s2",

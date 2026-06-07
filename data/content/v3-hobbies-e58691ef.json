@@ -1,0 +1,228 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-hobbies-e58691ef",
+    "sk": "META",
+    "id": "v3-hobbies-e58691ef",
+    "title": "Museumsführung",
+    "englishTitle": "Museum Tour",
+    "topic": "hobbies",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 270,
+    "voiceId": "Daniel",
+    "tone": "formal",
+    "createdAt": "2026-06-07T18:09:02.300Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-hobbies-e58691ef",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Willkommen im Deutschen Museum für Kunst und Geschichte.",
+      "englishTranslation": "Welcome to the German Museum of Art and History.",
+      "words": [
+        {
+          "german": "Willkommen",
+          "english": "to come(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Deutschen",
+          "english": "deutschen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Museum",
+          "english": "museum",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Kunst",
+          "english": "kunst",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Geschichte.",
+          "english": "geschichte",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-e58691ef",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die heutige Führung dauert etwa neunzig Minuten.",
+      "englishTranslation": "Today's tour lasts about ninety minutes.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "heutige",
+          "english": "heutige",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Führung",
+          "english": "führung",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "dauert",
+          "english": "dauert",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "etwa",
+          "english": "etwa",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "neunzig",
+          "english": "neunzig",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Minuten.",
+          "english": "minuten",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-e58691ef",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Bitte berühren Sie die Ausstellungsstücke nicht.",
+      "englishTranslation": "Please do not touch the exhibits.",
+      "words": [
+        {
+          "german": "Bitte",
+          "english": "please",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "berühren",
+          "english": "berühren",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Ausstellungsstücke",
+          "english": "ausstellungsstücke",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "nicht.",
+          "english": "not",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-e58691ef",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Haben Sie Fragen zu bestimmten Epochen?",
+      "englishTranslation": "Do you have questions about specific eras?",
+      "words": [
+        {
+          "german": "Haben",
+          "english": "haben",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Fragen",
+          "english": "fragen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "bestimmten",
+          "english": "bestimmten",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Epochen?",
+          "english": "epochen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

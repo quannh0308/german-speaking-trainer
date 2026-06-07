@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Im ___ gibt es Weihnachtsmärkte.",
           "options": [
-            "Deutschland",
-            "Euro",
-            "Dezember"
+            "Dezember",
+            "achthundert",
+            "ausgegeben"
           ],
           "correctAnswer": "Dezember"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ tanzen beim Karneval in Köln.",
           "options": [
-            "wichtig",
+            "wirst",
             "Menschen",
-            "ein"
+            "Jahren"
           ],
           "correctAnswer": "Menschen"
         },
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Im Dezember ___ es Weihnachtsmärkte.",
           "options": [
-            "gibt",
-            "gute",
-            "Tag"
+            "Internet",
+            "kann",
+            "gibt"
           ],
           "correctAnswer": "gibt"
         },
         {
-          "id": "fill-easy-culture-608a0289-s3-w1",
+          "id": "fill-easy-culture-608a0289-s1-w1",
           "type": "fill-blank",
-          "question": "Viele ___ feiern gerne deutsche Traditionen.",
+          "question": "Menschen ___ beim Karneval in Köln.",
           "options": [
-            "Milch",
-            "und",
-            "Leute"
+            "tanzen",
+            "öffne",
+            "springe"
           ],
-          "correctAnswer": "Leute"
+          "correctAnswer": "tanzen"
         },
         {
           "id": "trans-easy-culture-608a0289-s2",

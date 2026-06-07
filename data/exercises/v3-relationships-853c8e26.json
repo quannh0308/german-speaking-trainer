@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-853c8e26",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-853c8e26-beim",
+          "type": "vocabulary",
+          "question": "What does \"Beim\" mean?",
+          "options": [
+            "beim",
+            "engagement",
+            "gesundheitscheck",
+            "bestanden"
+          ],
+          "correctAnswer": "beim"
+        },
+        {
+          "id": "vocab-v3-relationships-853c8e26-date",
+          "type": "vocabulary",
+          "question": "What does \"Date\" mean?",
+          "options": [
+            "date",
+            "bald",
+            "neunzig",
+            "honig"
+          ],
+          "correctAnswer": "date"
+        },
+        {
+          "id": "vocab-v3-relationships-853c8e26-irgendwie",
+          "type": "vocabulary",
+          "question": "What does \"irgendwie\" mean?",
+          "options": [
+            "ticket",
+            "hundert",
+            "how(compound)",
+            "etwa"
+          ],
+          "correctAnswer": "how(compound)"
+        },
+        {
+          "id": "vocab-v3-relationships-853c8e26-hat",
+          "type": "vocabulary",
+          "question": "What does \"hat\" mean?",
+          "options": [
+            "veröffentlicht",
+            "tee",
+            "fühlte",
+            "has"
+          ],
+          "correctAnswer": "has"
+        },
+        {
+          "id": "fill-v3-relationships-853c8e26-s2-w0",
+          "type": "fill-blank",
+          "question": "___ auf Deutsch ist sehr effizient.",
+          "options": [
+            "Romantik",
+            "helfen",
+            "nächsten"
+          ],
+          "correctAnswer": "Romantik"
+        },
+        {
+          "id": "fill-v3-relationships-853c8e26-s3-w0",
+          "type": "fill-blank",
+          "question": "___ irgendwie charmant.",
+          "options": [
+            "Aber",
+            "wäre",
+            "erreichbar"
+          ],
+          "correctAnswer": "Aber"
+        },
+        {
+          "id": "trans-v3-relationships-853c8e26-s0",
+          "type": "listening",
+          "question": "Translate to German: \"He rang the bell at exactly eight o'clock sharp.\"",
+          "correctAnswer": "Er hat pünktlich um Punkt acht geklingelt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-853c8e26-deutsch",
+          "type": "vocabulary",
+          "question": "What does \"Deutsch\" mean?",
+          "options": [
+            "deutsch",
+            "weil",
+            "etwas",
+            "helfen"
+          ],
+          "correctAnswer": "deutsch"
+        },
+        {
+          "id": "vocab-v3-relationships-853c8e26-punkt",
+          "type": "vocabulary",
+          "question": "What does \"Punkt\" mean?",
+          "options": [
+            "punkt",
+            "theorie",
+            "wärmeverlust",
+            "please"
+          ],
+          "correctAnswer": "punkt"
+        },
+        {
+          "id": "vocab-v3-relationships-853c8e26-auf",
+          "type": "vocabulary",
+          "question": "What does \"auf\" mean?",
+          "options": [
+            "on",
+            "sieben",
+            "zehnmal",
+            "bist"
+          ],
+          "correctAnswer": "on"
+        },
+        {
+          "id": "vocab-v3-relationships-853c8e26-rechnung",
+          "type": "vocabulary",
+          "question": "What does \"Rechnung\" mean?",
+          "options": [
+            "gerät",
+            "hände",
+            "bill",
+            "eingezogen"
+          ],
+          "correctAnswer": "bill"
+        },
+        {
+          "id": "fill-v3-relationships-853c8e26-s0-w1",
+          "type": "fill-blank",
+          "question": "Er hat pünktlich um ___ acht geklingelt.",
+          "options": [
+            "Drucker",
+            "Punkt",
+            "hat"
+          ],
+          "correctAnswer": "Punkt"
+        },
+        {
+          "id": "fill-v3-relationships-853c8e26-s1-w1",
+          "type": "fill-blank",
+          "question": "Beim ___ Date hat er die Rechnung geteilt.",
+          "options": [
+            "voller",
+            "Beide",
+            "ersten"
+          ],
+          "correctAnswer": "ersten"
+        },
+        {
+          "id": "trans-v3-relationships-853c8e26-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Romance in German is very efficient.\"",
+          "correctAnswer": "Romantik auf Deutsch ist sehr effizient."
+        }
+      ]
+    }
+  ]
+}

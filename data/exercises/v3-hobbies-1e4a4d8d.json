@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-1e4a4d8d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-1e4a4d8d-kreativ",
+          "type": "vocabulary",
+          "question": "What does \"kreativ\" mean?",
+          "options": [
+            "kreativ",
+            "eis",
+            "doch",
+            "offen"
+          ],
+          "correctAnswer": "kreativ"
+        },
+        {
+          "id": "vocab-v3-hobbies-1e4a4d8d-prozess",
+          "type": "vocabulary",
+          "question": "What does \"Prozess\" mean?",
+          "options": [
+            "prozess",
+            "freut",
+            "kombiniert",
+            "politicians"
+          ],
+          "correctAnswer": "prozess"
+        },
+        {
+          "id": "vocab-v3-hobbies-1e4a4d8d-ergebnis",
+          "type": "vocabulary",
+          "question": "What does \"Ergebnis.\" mean?",
+          "options": [
+            "still",
+            "nachricht",
+            "ergebnis",
+            "dauert"
+          ],
+          "correctAnswer": "ergebnis"
+        },
+        {
+          "id": "vocab-v3-hobbies-1e4a4d8d-art",
+          "type": "vocabulary",
+          "question": "What does \"Art.\" mean?",
+          "options": [
+            "art",
+            "gesehen",
+            "funktioniert",
+            "May"
+          ],
+          "correctAnswer": "art"
+        },
+        {
+          "id": "fill-v3-hobbies-1e4a4d8d-s1-w0",
+          "type": "fill-blank",
+          "question": "___ einfach an, egal wie es aussieht.",
+          "options": [
+            "Fang",
+            "treffen",
+            "können"
+          ],
+          "correctAnswer": "Fang"
+        },
+        {
+          "id": "fill-v3-hobbies-1e4a4d8d-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Mensch ist kreativ auf seine Art.",
+          "options": [
+            "Vermieter",
+            "Kantine",
+            "Jeder"
+          ],
+          "correctAnswer": "Jeder"
+        },
+        {
+          "id": "trans-v3-hobbies-1e4a4d8d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Every person is creative in their own way.\"",
+          "correctAnswer": "Jeder Mensch ist kreativ auf seine Art."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-1e4a4d8d-jeder",
+          "type": "vocabulary",
+          "question": "What does \"Jeder\" mean?",
+          "options": [
+            "immediately",
+            "eins",
+            "he(compound)",
+            "offen"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-hobbies-1e4a4d8d-ergebnis",
+          "type": "vocabulary",
+          "question": "What does \"Ergebnis.\" mean?",
+          "options": [
+            "ergebnis",
+            "wächst",
+            "to learn",
+            "tomorrow"
+          ],
+          "correctAnswer": "ergebnis"
+        },
+        {
+          "id": "vocab-v3-hobbies-1e4a4d8d-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "the",
+            "freut",
+            "ohne",
+            "piano"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-hobbies-1e4a4d8d-mensch",
+          "type": "vocabulary",
+          "question": "What does \"Mensch\" mean?",
+          "options": [
+            "liegen",
+            "immatrikulation",
+            "mensch",
+            "tabletten"
+          ],
+          "correctAnswer": "mensch"
+        },
+        {
+          "id": "fill-v3-hobbies-1e4a4d8d-s0-w1",
+          "type": "fill-blank",
+          "question": "Jeder ___ ist kreativ auf seine Art.",
+          "options": [
+            "Dank",
+            "Mensch",
+            "alte"
+          ],
+          "correctAnswer": "Mensch"
+        },
+        {
+          "id": "fill-v3-hobbies-1e4a4d8d-s1-w1",
+          "type": "fill-blank",
+          "question": "Fang ___ an, egal wie es aussieht.",
+          "options": [
+            "achten",
+            "einfach",
+            "wollen"
+          ],
+          "correctAnswer": "einfach"
+        },
+        {
+          "id": "trans-v3-hobbies-1e4a4d8d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The process counts, not the result.\"",
+          "correctAnswer": "Der Prozess zählt, nicht das Ergebnis."
+        }
+      ]
+    }
+  ]
+}

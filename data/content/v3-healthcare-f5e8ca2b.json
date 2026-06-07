@@ -1,0 +1,157 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-healthcare-f5e8ca2b",
+    "sk": "META",
+    "id": "v3-healthcare-f5e8ca2b",
+    "title": "Erkältet",
+    "englishTitle": "Having a Cold",
+    "topic": "healthcare",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 170,
+    "voiceId": "Daniel",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.271Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-healthcare-f5e8ca2b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Mann, ich bin total erkältet.",
+      "englishTranslation": "Man, I have a total cold.",
+      "words": [
+        {
+          "german": "Mann,",
+          "english": "mann",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bin",
+          "english": "am",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "total",
+          "english": "total",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "erkältet.",
+          "english": "erkältet",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-f5e8ca2b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Meine Nase läuft die ganze Zeit.",
+      "englishTranslation": "My nose is running all the time.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "meine",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Nase",
+          "english": "nase",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "läuft",
+          "english": "läuft",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ganze",
+          "english": "ganze",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Zeit.",
+          "english": "zeit",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-f5e8ca2b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich trinke heißen Tee mit Honig.",
+      "englishTranslation": "I'm drinking hot tea with honey.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trinke",
+          "english": "trinke",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "heißen",
+          "english": "heißen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Tee",
+          "english": "tee",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Honig.",
+          "english": "honig",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

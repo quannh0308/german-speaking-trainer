@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-fc19dc45",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-fc19dc45-für",
+          "type": "vocabulary",
+          "question": "What does \"Für\" mean?",
+          "options": [
+            "setze",
+            "mache",
+            "for",
+            "how(compound)"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-shopping-fc19dc45-diese",
+          "type": "vocabulary",
+          "question": "What does \"diese\" mean?",
+          "options": [
+            "diese",
+            "gedanken",
+            "ergebnis",
+            "ersparnisse"
+          ],
+          "correctAnswer": "diese"
+        },
+        {
+          "id": "vocab-v3-shopping-fc19dc45-kostet",
+          "type": "vocabulary",
+          "question": "What does \"kostet\" mean?",
+          "options": [
+            "ersparnisse",
+            "kostet",
+            "a",
+            "ungefähr"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "vocab-v3-shopping-fc19dc45-schnäppchen",
+          "type": "vocabulary",
+          "question": "What does \"Schnäppchen.\" mean?",
+          "options": [
+            "hallo",
+            "schnäppchen",
+            "Can",
+            "herr"
+          ],
+          "correctAnswer": "schnäppchen"
+        },
+        {
+          "id": "fill-v3-shopping-fc19dc45-s0-w0",
+          "type": "fill-blank",
+          "question": "Was ___ diese alte Lampe?",
+          "options": [
+            "schnell",
+            "kostet",
+            "ohne"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "fill-v3-shopping-fc19dc45-s3-w0",
+          "type": "fill-blank",
+          "question": "Das war ein ___ Schnäppchen.",
+          "options": [
+            "echtes",
+            "finde",
+            "liegt"
+          ],
+          "correctAnswer": "echtes"
+        },
+        {
+          "id": "trans-v3-shopping-fc19dc45-s0",
+          "type": "listening",
+          "question": "Translate to German: \"How much is this old lamp?\"",
+          "correctAnswer": "Was kostet diese alte Lampe?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-fc19dc45-sie",
+          "type": "vocabulary",
+          "question": "What does \"sie!\" mean?",
+          "options": [
+            "alle",
+            "deutschen",
+            "she/they",
+            "dativ"
+          ],
+          "correctAnswer": "she/they"
+        },
+        {
+          "id": "vocab-v3-shopping-fc19dc45-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "can",
+            "ton",
+            "war",
+            "sonnenlicht"
+          ],
+          "correctAnswer": "can"
+        },
+        {
+          "id": "vocab-v3-shopping-fc19dc45-nehme",
+          "type": "vocabulary",
+          "question": "What does \"nehme\" mean?",
+          "options": [
+            "gar",
+            "passiert",
+            "nehme",
+            "always"
+          ],
+          "correctAnswer": "nehme"
+        },
+        {
+          "id": "vocab-v3-shopping-fc19dc45-diese",
+          "type": "vocabulary",
+          "question": "What does \"diese\" mean?",
+          "options": [
+            "romantik",
+            "diese",
+            "tägliches",
+            "spare"
+          ],
+          "correctAnswer": "diese"
+        },
+        {
+          "id": "fill-v3-shopping-fc19dc45-s3-w1",
+          "type": "fill-blank",
+          "question": "Das war ein echtes ___",
+          "options": [
+            "Schnäppchen",
+            "neunundfünfzig",
+            "neunzig"
+          ],
+          "correctAnswer": "Schnäppchen"
+        },
+        {
+          "id": "fill-v3-shopping-fc19dc45-s2-w1",
+          "type": "fill-blank",
+          "question": "Für fünf ___ nehme ich sie!",
+          "options": [
+            "Internationale",
+            "Euro",
+            "monotones"
+          ],
+          "correctAnswer": "Euro"
+        },
+        {
+          "id": "trans-v3-shopping-fc19dc45-s2",
+          "type": "listening",
+          "question": "Translate to German: \"For five euros I'll take it!\"",
+          "correctAnswer": "Für fünf Euro nehme ich sie!"
+        }
+      ]
+    }
+  ]
+}

@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-food-49b80189-s2-w0",
-          "type": "fill-blank",
-          "question": "___ wird beliebter.",
-          "options": [
-            "Guten",
-            "Parlament",
-            "Bio-Essen"
-          ],
-          "correctAnswer": "Bio-Essen"
-        },
-        {
           "id": "fill-v2-food-49b80189-s0-w0",
           "type": "fill-blank",
           "question": "Ein ___ Restaurant öffnet.",
           "options": [
-            "zwei",
+            "Budget",
             "veganes",
-            "zusammenarbeiten"
+            "Nadel"
           ],
           "correctAnswer": "veganes"
+        },
+        {
+          "id": "fill-v2-food-49b80189-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ steigen überall.",
+          "options": [
+            "Preise",
+            "bot",
+            "Anfrage"
+          ],
+          "correctAnswer": "Preise"
         },
         {
           "id": "trans-v2-food-49b80189-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-food-49b80189-s0-w1",
+          "id": "fill-v2-food-49b80189-s2-w1",
           "type": "fill-blank",
-          "question": "Ein veganes ___ öffnet.",
+          "question": "Bio-Essen ___ beliebter.",
           "options": [
-            "Lösung",
-            "Restaurant",
-            "alles"
+            "Frist",
+            "still",
+            "wird"
           ],
-          "correctAnswer": "Restaurant"
+          "correctAnswer": "wird"
         },
         {
           "id": "fill-v2-food-49b80189-s1-w1",
           "type": "fill-blank",
           "question": "Die Preise ___ überall.",
           "options": [
-            "Danke",
-            "machen",
-            "steigen"
+            "steigen",
+            "dich",
+            "freut"
           ],
           "correctAnswer": "steigen"
         },

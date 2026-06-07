@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-v2-culture-641b90fe-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ bleibt im Herzen.",
+          "options": [
+            "Melodie",
+            "Konzert",
+            "beglaubigte"
+          ],
+          "correctAnswer": "Melodie"
+        },
+        {
           "id": "fill-v2-culture-641b90fe-s1-w0",
           "type": "fill-blank",
           "question": "Wir ___ es zusammen gehört.",
           "options": [
             "haben",
-            "Klimagesetz",
-            "für"
+            "Gemäß",
+            "füllen"
           ],
           "correctAnswer": "haben"
-        },
-        {
-          "id": "fill-v2-culture-641b90fe-s0-w0",
-          "type": "fill-blank",
-          "question": "___ Lied erinnert mich an dich.",
-          "options": [
-            "ist",
-            "Dieses",
-            "bitte"
-          ],
-          "correctAnswer": "Dieses"
         },
         {
           "id": "trans-v2-culture-641b90fe-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Die Melodie ___ im Herzen.",
           "options": [
-            "und",
             "bleibt",
-            "Bundestag"
+            "dreimal",
+            "vorstellen"
           ],
           "correctAnswer": "bleibt"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Wir haben es ___ gehört.",
           "options": [
-            "zusammen",
-            "Brötchen",
-            "Haben"
+            "zwanzig",
+            "Grundschule",
+            "zusammen"
           ],
           "correctAnswer": "zusammen"
         },

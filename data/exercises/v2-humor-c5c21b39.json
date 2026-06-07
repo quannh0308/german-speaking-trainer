@@ -5,15 +5,15 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-humor-c5c21b39-s1-w0",
+          "id": "fill-v2-humor-c5c21b39-s0-w0",
           "type": "fill-blank",
-          "question": "___ beschweren sich sofort.",
+          "question": "Der Zug hat ___ Minuten Verspätung.",
           "options": [
-            "Der",
-            "Alle",
-            "Kann"
+            "zwei",
+            "Kaffee",
+            "Geduld"
           ],
-          "correctAnswer": "Alle"
+          "correctAnswer": "zwei"
         },
         {
           "id": "fill-v2-humor-c5c21b39-s3-w0",
@@ -21,8 +21,8 @@
           "question": "In ___ Ländern lacht man darüber.",
           "options": [
             "anderen",
-            "eine",
-            "über"
+            "Brötchen",
+            "null"
           ],
           "correctAnswer": "anderen"
         },
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Das ist eine ___",
           "options": [
-            "Parlament",
+            "sechs",
             "Katastrophe",
-            "Guten"
+            "Milch"
           ],
           "correctAnswer": "Katastrophe"
         },
         {
-          "id": "fill-v2-humor-c5c21b39-s3-w1",
+          "id": "fill-v2-humor-c5c21b39-s1-w1",
           "type": "fill-blank",
-          "question": "In anderen ___ lacht man darüber.",
+          "question": "Alle ___ sich sofort.",
           "options": [
-            "Ländern",
-            "ein",
-            "Parteien"
+            "prägt",
+            "beschweren",
+            "mein"
           ],
-          "correctAnswer": "Ländern"
+          "correctAnswer": "beschweren"
         },
         {
           "id": "trans-v2-humor-c5c21b39-s2",

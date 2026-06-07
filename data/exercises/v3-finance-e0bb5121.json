@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-e0bb5121",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-e0bb5121-ganze",
+          "type": "vocabulary",
+          "question": "What does \"ganze\" mean?",
+          "options": [
+            "spiegel",
+            "ganze",
+            "drin",
+            "accident"
+          ],
+          "correctAnswer": "ganze"
+        },
+        {
+          "id": "vocab-v3-finance-e0bb5121-hin",
+          "type": "vocabulary",
+          "question": "What does \"hin?\" mean?",
+          "options": [
+            "mehr",
+            "hin",
+            "how(compound)",
+            "play"
+          ],
+          "correctAnswer": "hin"
+        },
+        {
+          "id": "vocab-v3-finance-e0bb5121-bis",
+          "type": "vocabulary",
+          "question": "What does \"bis\" mean?",
+          "options": [
+            "bis",
+            "fanden",
+            "letzten",
+            "spiel"
+          ],
+          "correctAnswer": "bis"
+        },
+        {
+          "id": "vocab-v3-finance-e0bb5121-noch",
+          "type": "vocabulary",
+          "question": "What does \"noch\" mean?",
+          "options": [
+            "I(compound)",
+            "energetische",
+            "still",
+            "gebäude"
+          ],
+          "correctAnswer": "still"
+        },
+        {
+          "id": "fill-v3-finance-e0bb5121-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ist das ___ Geld hin?",
+          "options": [
+            "ganze",
+            "Gesetze",
+            "fünfzig"
+          ],
+          "correctAnswer": "ganze"
+        },
+        {
+          "id": "fill-v3-finance-e0bb5121-s1-w0",
+          "type": "fill-blank",
+          "question": "Im ___ ist nur noch Senf.",
+          "options": [
+            "Willkommen",
+            "stehenbleibt",
+            "Kühlschrank"
+          ],
+          "correctAnswer": "Kühlschrank"
+        },
+        {
+          "id": "trans-v3-finance-e0bb5121-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Five more days until payday.\"",
+          "correctAnswer": "Noch fünf Tage bis zum Gehalt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-e0bb5121-kühlschrank",
+          "type": "vocabulary",
+          "question": "What does \"Kühlschrank\" mean?",
+          "options": [
+            "vergessene",
+            "herz",
+            "kühlschrank",
+            "neues"
+          ],
+          "correctAnswer": "kühlschrank"
+        },
+        {
+          "id": "vocab-v3-finance-e0bb5121-noch",
+          "type": "vocabulary",
+          "question": "What does \"Noch\" mean?",
+          "options": [
+            "what",
+            "ausbildungssystem",
+            "nachricht",
+            "still"
+          ],
+          "correctAnswer": "still"
+        },
+        {
+          "id": "vocab-v3-finance-e0bb5121-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "is",
+            "dativ",
+            "very",
+            "besuchte"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-finance-e0bb5121-fünf",
+          "type": "vocabulary",
+          "question": "What does \"fünf\" mean?",
+          "options": [
+            "neighbor",
+            "budget",
+            "geschichte",
+            "fünf"
+          ],
+          "correctAnswer": "fünf"
+        },
+        {
+          "id": "fill-v3-finance-e0bb5121-s0-w1",
+          "type": "fill-blank",
+          "question": "Noch ___ Tage bis zum Gehalt.",
+          "options": [
+            "fünf",
+            "Bist",
+            "innerhalb"
+          ],
+          "correctAnswer": "fünf"
+        },
+        {
+          "id": "fill-v3-finance-e0bb5121-s1-w1",
+          "type": "fill-blank",
+          "question": "Im Kühlschrank ist nur ___ Senf.",
+          "options": [
+            "duale",
+            "wäre",
+            "noch"
+          ],
+          "correctAnswer": "noch"
+        },
+        {
+          "id": "trans-v3-finance-e0bb5121-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where did all the money go?\"",
+          "correctAnswer": "Wo ist das ganze Geld hin?"
+        }
+      ]
+    }
+  ]
+}

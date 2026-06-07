@@ -1,0 +1,198 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-workplace-e9996aad",
+    "sk": "META",
+    "id": "v3-workplace-e9996aad",
+    "title": "Die Deadline",
+    "englishTitle": "The Deadline",
+    "topic": "workplace",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 220,
+    "voiceId": "Vicki",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.282Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-workplace-e9996aad",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Projekt muss morgen fertig sein!",
+      "englishTranslation": "The project must be done tomorrow!",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Projekt",
+          "english": "project",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "muss",
+          "english": "must",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "morgen",
+          "english": "tomorrow",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "fertig",
+          "english": "fertig",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sein!",
+          "english": "his",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-e9996aad",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir arbeiten seit Stunden ohne Pause.",
+      "englishTranslation": "We've been working for hours without a break.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "We",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "arbeiten",
+          "english": "arbeiten",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "seit",
+          "english": "seit",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Stunden",
+          "english": "stunden",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ohne",
+          "english": "ohne",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Pause.",
+          "english": "pause",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-e9996aad",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Chef erwartet perfekte Ergebnisse.",
+      "englishTranslation": "The boss expects perfect results.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Chef",
+          "english": "boss",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "erwartet",
+          "english": "erwartet",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "perfekte",
+          "english": "perfekte",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Ergebnisse.",
+          "english": "ergebnisse",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-e9996aad",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Irgendwie schaffen wir es immer.",
+      "englishTranslation": "Somehow we always manage.",
+      "words": [
+        {
+          "german": "Irgendwie",
+          "english": "how(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schaffen",
+          "english": "schaffen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "es",
+          "english": "es",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "immer.",
+          "english": "always",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

@@ -9,8 +9,8 @@
           "type": "fill-blank",
           "question": "Der ___ leitet das Land.",
           "options": [
-            "Parlament",
-            "sprechen",
+            "Treppenstufe",
+            "fühlte",
             "Präsident"
           ],
           "correctAnswer": "Präsident"
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Die ___ gibt Geld für Arbeit.",
           "options": [
-            "auch",
+            "sich",
             "Bank",
-            "ich"
+            "verheiratet"
           ],
           "correctAnswer": "Bank"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-political-5ade43ca-s3-w1",
+          "id": "fill-easy-political-5ade43ca-s0-w1",
           "type": "fill-blank",
-          "question": "Der Präsident ___ das Land.",
+          "question": "Die Bürger ___ neue Politiker.",
           "options": [
-            "Die",
-            "leitet",
-            "die"
+            "wählen",
+            "Praxis",
+            "Gläser"
           ],
-          "correctAnswer": "leitet"
+          "correctAnswer": "wählen"
         },
         {
-          "id": "fill-easy-political-5ade43ca-s2-w1",
+          "id": "fill-easy-political-5ade43ca-s1-w1",
           "type": "fill-blank",
-          "question": "Die Bank ___ Geld für Arbeit.",
+          "question": "Europa hat ___ Länder zusammen.",
           "options": [
-            "und",
-            "gibt",
-            "Die"
+            "einhundertzwanzig",
+            "viele",
+            "Herr"
           ],
-          "correctAnswer": "gibt"
+          "correctAnswer": "viele"
         },
         {
           "id": "trans-easy-political-5ade43ca-s2",

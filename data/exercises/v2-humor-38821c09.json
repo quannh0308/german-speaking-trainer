@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Es ist ___ aber Fenster auf.",
           "options": [
-            "Karte",
+            "folgen",
             "kalt",
-            "Brötchen"
+            "achten"
           ],
           "correctAnswer": "kalt"
         },
         {
-          "id": "fill-v2-humor-38821c09-s3-w0",
+          "id": "fill-v2-humor-38821c09-s1-w0",
           "type": "fill-blank",
-          "question": "___ geht vor Wärme.",
+          "question": "___ Luft ist heilig hier.",
           "options": [
-            "Lüften",
-            "zusammenarbeiten",
-            "Brötchen"
+            "Bringen",
+            "sechshunderttausend",
+            "Frische"
           ],
-          "correctAnswer": "Lüften"
+          "correctAnswer": "Frische"
         },
         {
           "id": "trans-v2-humor-38821c09-s0",
@@ -43,8 +43,8 @@
           "question": "Lüften ___ vor Wärme.",
           "options": [
             "geht",
-            "Guten",
-            "Brötchen"
+            "Grundschule",
+            "wirst"
           ],
           "correctAnswer": "geht"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Ich trage ___ Pullover im Büro.",
           "options": [
+            "Pause",
             "drei",
-            "Kann",
-            "alles"
+            "Schmidt"
           ],
           "correctAnswer": "drei"
         },

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-8a5f01b5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-8a5f01b5-rente",
+          "type": "vocabulary",
+          "question": "What does \"Rente\" mean?",
+          "options": [
+            "klopft",
+            "beispiel",
+            "rente",
+            "to learn"
+          ],
+          "correctAnswer": "rente"
+        },
+        {
+          "id": "vocab-v3-finance-8a5f01b5-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "stolz",
+            "for",
+            "verdient",
+            "meinem"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-finance-8a5f01b5-aus",
+          "type": "vocabulary",
+          "question": "What does \"aus.\" mean?",
+          "options": [
+            "aus",
+            "gedanken",
+            "wenigstens",
+            "frühstück"
+          ],
+          "correctAnswer": "aus"
+        },
+        {
+          "id": "vocab-v3-finance-8a5f01b5-bieten",
+          "type": "vocabulary",
+          "question": "What does \"bieten\" mean?",
+          "options": [
+            "mindestens",
+            "bieten",
+            "tod",
+            "testdaf"
+          ],
+          "correctAnswer": "bieten"
+        },
+        {
+          "id": "fill-v3-finance-8a5f01b5-s2-w0",
+          "type": "fill-blank",
+          "question": "___ bieten eine kostengünstige Anlagemöglichkeit.",
+          "options": [
+            "neunundfünfzig",
+            "ETF-Sparpläne",
+            "jeden"
+          ],
+          "correctAnswer": "ETF-Sparpläne"
+        },
+        {
+          "id": "fill-v3-finance-8a5f01b5-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Vorsorge sollte möglichst früh beginnen.",
+          "options": [
+            "Tablette",
+            "tut",
+            "Private"
+          ],
+          "correctAnswer": "Private"
+        },
+        {
+          "id": "trans-v3-finance-8a5f01b5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The state pension is not sufficient for most people.\"",
+          "correctAnswer": "Die gesetzliche Rente reicht für die meisten Menschen nicht aus."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-8a5f01b5-nicht",
+          "type": "vocabulary",
+          "question": "What does \"nicht\" mean?",
+          "options": [
+            "not",
+            "jahren",
+            "kosten",
+            "spare"
+          ],
+          "correctAnswer": "not"
+        },
+        {
+          "id": "vocab-v3-finance-8a5f01b5-reicht",
+          "type": "vocabulary",
+          "question": "What does \"reicht\" mean?",
+          "options": [
+            "is",
+            "abwasch",
+            "reicht",
+            "läuft"
+          ],
+          "correctAnswer": "reicht"
+        },
+        {
+          "id": "vocab-v3-finance-8a5f01b5-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "möbelstück",
+            "for",
+            "beratung",
+            "gegenstände"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-finance-8a5f01b5-etfsparpläne",
+          "type": "vocabulary",
+          "question": "What does \"ETF-Sparpläne\" mean?",
+          "options": [
+            "wahl",
+            "quittung",
+            "etf-sparpläne",
+            "sich"
+          ],
+          "correctAnswer": "etf-sparpläne"
+        },
+        {
+          "id": "fill-v3-finance-8a5f01b5-s0-w1",
+          "type": "fill-blank",
+          "question": "Die gesetzliche ___ reicht für die meisten Menschen nicht aus.",
+          "options": [
+            "Bier",
+            "Rente",
+            "werde"
+          ],
+          "correctAnswer": "Rente"
+        },
+        {
+          "id": "fill-v3-finance-8a5f01b5-s1-w1",
+          "type": "fill-blank",
+          "question": "Private ___ sollte möglichst früh beginnen.",
+          "options": [
+            "diesen",
+            "Vorsorge",
+            "verheiratet"
+          ],
+          "correctAnswer": "Vorsorge"
+        },
+        {
+          "id": "trans-v3-finance-8a5f01b5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"ETF savings plans offer a cost-effective investment option.\"",
+          "correctAnswer": "ETF-Sparpläne bieten eine kostengünstige Anlagemöglichkeit."
+        }
+      ]
+    }
+  ]
+}

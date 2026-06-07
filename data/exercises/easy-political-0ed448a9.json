@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Die EU hat ___ Länder.",
           "options": [
-            "ein",
-            "Deutschland",
+            "hier",
+            "meiner",
             "siebenundzwanzig"
           ],
           "correctAnswer": "siebenundzwanzig"
         },
         {
-          "id": "fill-easy-political-0ed448a9-s1-w0",
+          "id": "fill-easy-political-0ed448a9-s3-w0",
           "type": "fill-blank",
-          "question": "Wir ___ neue Politiker alle vier Jahre.",
+          "question": "___ ist die Hauptstadt der EU.",
           "options": [
-            "Brot",
-            "wählen",
-            "bitte"
+            "Belgien",
+            "weitere",
+            "Medikament"
           ],
-          "correctAnswer": "wählen"
+          "correctAnswer": "Belgien"
         },
         {
           "id": "trans-easy-political-0ed448a9-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-political-0ed448a9-s3-w1",
+          "type": "fill-blank",
+          "question": "Belgien ist die ___ der EU.",
+          "options": [
+            "Hauptstadt",
+            "Kühlschrank",
+            "Krankenwagen"
+          ],
+          "correctAnswer": "Hauptstadt"
+        },
+        {
           "id": "fill-easy-political-0ed448a9-s0-w1",
           "type": "fill-blank",
           "question": "Die EU hat siebenundzwanzig ___",
           "options": [
-            "ist",
-            "Länder",
-            "Parlament"
+            "verbrauchen",
+            "tropft",
+            "Länder"
           ],
           "correctAnswer": "Länder"
-        },
-        {
-          "id": "fill-easy-political-0ed448a9-s1-w1",
-          "type": "fill-blank",
-          "question": "Wir wählen ___ Politiker alle vier Jahre.",
-          "options": [
-            "neue",
-            "Guten",
-            "Heute"
-          ],
-          "correctAnswer": "neue"
         },
         {
           "id": "trans-easy-political-0ed448a9-s2",

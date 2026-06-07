@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergency-ecaabe72",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-ecaabe72-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "theorie",
+            "we",
+            "please",
+            "krieg"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-emergency-ecaabe72-auf",
+          "type": "vocabulary",
+          "question": "What does \"auf\" mean?",
+          "options": [
+            "on",
+            "einunddreißigste",
+            "find",
+            "sechshunderttausend"
+          ],
+          "correctAnswer": "on"
+        },
+        {
+          "id": "vocab-v3-emergency-ecaabe72-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "seite",
+            "I",
+            "jede",
+            "you"
+          ],
+          "correctAnswer": "you"
+        },
+        {
+          "id": "vocab-v3-emergency-ecaabe72-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "project",
+            "zwanzig",
+            "weekend",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-emergency-ecaabe72-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie bitte einen Krankenwagen!",
+          "options": [
+            "Rufen",
+            "Jahren",
+            "geradeaus"
+          ],
+          "correctAnswer": "Rufen"
+        },
+        {
+          "id": "fill-v3-emergency-ecaabe72-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ einen Unfall auf der Autobahn.",
+          "options": [
+            "keinen",
+            "gibt",
+            "können"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "trans-v3-emergency-ecaabe72-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Please call an ambulance!\"",
+          "correctAnswer": "Rufen Sie bitte einen Krankenwagen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-ecaabe72-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "senf",
+            "please",
+            "now",
+            "erde"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-emergency-ecaabe72-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "endet",
+            "bringt",
+            "he(compound)",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergency-ecaabe72-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "the",
+            "ihre",
+            "weiß",
+            "sanierungen"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergency-ecaabe72-rufen",
+          "type": "vocabulary",
+          "question": "What does \"Rufen\" mean?",
+          "options": [
+            "fallen",
+            "gebrochene",
+            "Call",
+            "band"
+          ],
+          "correctAnswer": "Call"
+        },
+        {
+          "id": "fill-v3-emergency-ecaabe72-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo ist der nächste ___",
+          "options": [
+            "Zuhören",
+            "Notausgang",
+            "Wer"
+          ],
+          "correctAnswer": "Notausgang"
+        },
+        {
+          "id": "fill-v3-emergency-ecaabe72-s1-w1",
+          "type": "fill-blank",
+          "question": "Es gibt ___ Unfall auf der Autobahn.",
+          "options": [
+            "ausgegeben",
+            "einen",
+            "Welt"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "trans-v3-emergency-ecaabe72-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the nearest emergency exit?\"",
+          "correctAnswer": "Wo ist der nächste Notausgang?"
+        }
+      ]
+    }
+  ]
+}

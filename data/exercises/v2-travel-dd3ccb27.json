@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-v2-travel-dd3ccb27-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ nette Leute.",
+          "options": [
+            "Setze",
+            "treffe",
+            "Karte"
+          ],
+          "correctAnswer": "treffe"
+        },
+        {
           "id": "fill-v2-travel-dd3ccb27-s2-w0",
           "type": "fill-blank",
           "question": "Das ___ ist gratis.",
           "options": [
-            "Danke",
-            "das",
-            "Frühstück"
+            "Jeder",
+            "Frühstück",
+            "zehnmal"
           ],
           "correctAnswer": "Frühstück"
-        },
-        {
-          "id": "fill-v2-travel-dd3ccb27-s1-w0",
-          "type": "fill-blank",
-          "question": "___ Nachbar schnarcht laut.",
-          "options": [
-            "Milch",
-            "Guten",
-            "Mein"
-          ],
-          "correctAnswer": "Mein"
         },
         {
           "id": "trans-v2-travel-dd3ccb27-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-travel-dd3ccb27-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Bett ist ___ klein.",
+          "options": [
+            "Aber",
+            "Rücksendung",
+            "ziemlich"
+          ],
+          "correctAnswer": "ziemlich"
+        },
+        {
           "id": "fill-v2-travel-dd3ccb27-s3-w1",
           "type": "fill-blank",
           "question": "Ich treffe ___ Leute.",
           "options": [
-            "zwei",
             "nette",
-            "zusammenarbeiten"
+            "Wählen",
+            "Ergebnis"
           ],
           "correctAnswer": "nette"
-        },
-        {
-          "id": "fill-v2-travel-dd3ccb27-s2-w1",
-          "type": "fill-blank",
-          "question": "Das Frühstück ist ___",
-          "options": [
-            "Gesetze",
-            "zusammenarbeiten",
-            "gratis"
-          ],
-          "correctAnswer": "gratis"
         },
         {
           "id": "trans-v2-travel-dd3ccb27-s2",

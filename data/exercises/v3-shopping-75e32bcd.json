@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-75e32bcd",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-75e32bcd-spare",
+          "type": "vocabulary",
+          "question": "What does \"spare\" mean?",
+          "options": [
+            "bread",
+            "verfügung",
+            "he(compound)",
+            "spare"
+          ],
+          "correctAnswer": "spare"
+        },
+        {
+          "id": "vocab-v3-shopping-75e32bcd-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "is",
+            "ersatzschlüssel",
+            "am",
+            "old"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-shopping-75e32bcd-euro",
+          "type": "vocabulary",
+          "question": "What does \"Euro\" mean?",
+          "options": [
+            "euro",
+            "bewahrt",
+            "nachbarn",
+            "laws"
+          ],
+          "correctAnswer": "euro"
+        },
+        {
+          "id": "vocab-v3-shopping-75e32bcd-alles",
+          "type": "vocabulary",
+          "question": "What does \"alles.\" mean?",
+          "options": [
+            "nichts",
+            "letzte",
+            "entwendet",
+            "alles"
+          ],
+          "correctAnswer": "alles"
+        },
+        {
+          "id": "fill-v3-shopping-75e32bcd-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Schrank ist voll aber ich brauche alles.",
+          "options": [
+            "schnell",
+            "Schulpflicht",
+            "Mein"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-v3-shopping-75e32bcd-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ fünf Euro und fahre dafür zehn Kilometer.",
+          "options": [
+            "sechzig",
+            "fehlenden",
+            "spare"
+          ],
+          "correctAnswer": "spare"
+        },
+        {
+          "id": "trans-v3-shopping-75e32bcd-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I save five euros and drive ten kilometers for it.\"",
+          "correctAnswer": "Ich spare fünf Euro und fahre dafür zehn Kilometer."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-75e32bcd-kilometer",
+          "type": "vocabulary",
+          "question": "What does \"Kilometer.\" mean?",
+          "options": [
+            "no",
+            "bewegt",
+            "geteilt",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-shopping-75e32bcd-mein",
+          "type": "vocabulary",
+          "question": "What does \"Mein\" mean?",
+          "options": [
+            "appointment",
+            "my",
+            "gebe",
+            "mensch"
+          ],
+          "correctAnswer": "my"
+        },
+        {
+          "id": "vocab-v3-shopping-75e32bcd-brauche",
+          "type": "vocabulary",
+          "question": "What does \"brauche\" mean?",
+          "options": [
+            "reise",
+            "wählen",
+            "brauche",
+            "frist"
+          ],
+          "correctAnswer": "brauche"
+        },
+        {
+          "id": "vocab-v3-shopping-75e32bcd-war",
+          "type": "vocabulary",
+          "question": "What does \"war\" mean?",
+          "options": [
+            "früh",
+            "he(compound)",
+            "war",
+            "schaden"
+          ],
+          "correctAnswer": "war"
+        },
+        {
+          "id": "fill-v3-shopping-75e32bcd-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Angebot war so gut, ich ___ drei kaufen.",
+          "options": [
+            "Wie",
+            "plötzlich",
+            "musste"
+          ],
+          "correctAnswer": "musste"
+        },
+        {
+          "id": "fill-v3-shopping-75e32bcd-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich spare ___ Euro und fahre dafür zehn Kilometer.",
+          "options": [
+            "Quadratmeter",
+            "fünf",
+            "E-Mail"
+          ],
+          "correctAnswer": "fünf"
+        },
+        {
+          "id": "trans-v3-shopping-75e32bcd-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My closet is full but I need everything.\"",
+          "correctAnswer": "Mein Schrank ist voll aber ich brauche alles."
+        }
+      ]
+    }
+  ]
+}

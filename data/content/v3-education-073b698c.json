@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-073b698c",
+    "sk": "META",
+    "id": "v3-education-073b698c",
+    "title": "Prüfungsstress",
+    "englishTitle": "Exam Stress",
+    "topic": "education",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 190,
+    "voiceId": "Hannah",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.293Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-073b698c",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Morgen ist die Prüfung und ich weiß nichts.",
+      "englishTranslation": "Tomorrow is the exam and I know nothing.",
+      "words": [
+        {
+          "german": "Morgen",
+          "english": "tomorrow",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Prüfung",
+          "english": "exam",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "weiß",
+          "english": "weiß",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "nichts.",
+          "english": "nichts",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-education-073b698c",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich habe die ganze Nacht gelernt.",
+      "englishTranslation": "I studied all night.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "habe",
+          "english": "have",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ganze",
+          "english": "ganze",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Nacht",
+          "english": "nacht",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "gelernt.",
+          "english": "gelernt",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-education-073b698c",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Mein Kopf ist komplett leer.",
+      "englishTranslation": "My head is completely empty.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Kopf",
+          "english": "kopf",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "komplett",
+          "english": "komplett",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "leer.",
+          "english": "leer",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

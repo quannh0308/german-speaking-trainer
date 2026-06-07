@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-1b7d6cd4",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-1b7d6cd4-eingetragene",
+          "type": "vocabulary",
+          "question": "What does \"eingetragene\" mean?",
+          "options": [
+            "eingetragene",
+            "band",
+            "balcony",
+            "fang"
+          ],
+          "correctAnswer": "eingetragene"
+        },
+        {
+          "id": "vocab-v3-hobbies-1b7d6cd4-sechshunderttausend",
+          "type": "vocabulary",
+          "question": "What does \"sechshunderttausend\" mean?",
+          "options": [
+            "basilikum",
+            "mindestens",
+            "genehmigung",
+            "sechshunderttausend"
+          ],
+          "correctAnswer": "sechshunderttausend"
+        },
+        {
+          "id": "vocab-v3-hobbies-1b7d6cd4-beliebteste",
+          "type": "vocabulary",
+          "question": "What does \"beliebteste\" mean?",
+          "options": [
+            "on",
+            "you",
+            "beliebteste",
+            "treppenstufe"
+          ],
+          "correctAnswer": "beliebteste"
+        },
+        {
+          "id": "vocab-v3-hobbies-1b7d6cd4-ehrenamtliches",
+          "type": "vocabulary",
+          "question": "What does \"Ehrenamtliches\" mean?",
+          "options": [
+            "schaffen",
+            "krankenwagen",
+            "ehrenamtliches",
+            "bleiben"
+          ],
+          "correctAnswer": "ehrenamtliches"
+        },
+        {
+          "id": "fill-v3-hobbies-1b7d6cd4-s0-w0",
+          "type": "fill-blank",
+          "question": "In ___ gibt es über sechshunderttausend eingetragene Vereine.",
+          "options": [
+            "Deutschland",
+            "Grüßen",
+            "Verben"
+          ],
+          "correctAnswer": "Deutschland"
+        },
+        {
+          "id": "fill-v3-hobbies-1b7d6cd4-s1-w0",
+          "type": "fill-blank",
+          "question": "___ ist die beliebteste Vereinskategorie.",
+          "options": [
+            "beide",
+            "eingetragene",
+            "Sport"
+          ],
+          "correctAnswer": "Sport"
+        },
+        {
+          "id": "trans-v3-hobbies-1b7d6cd4-s0",
+          "type": "listening",
+          "question": "Translate to German: \"In Germany there are over six hundred thousand registered clubs.\"",
+          "correctAnswer": "In Deutschland gibt es über sechshunderttausend eingetragene Vereine."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-1b7d6cd4-vereinskategorie",
+          "type": "vocabulary",
+          "question": "What does \"Vereinskategorie.\" mean?",
+          "options": [
+            "klopft",
+            "halfen",
+            "vereinskategorie",
+            "mai"
+          ],
+          "correctAnswer": "vereinskategorie"
+        },
+        {
+          "id": "vocab-v3-hobbies-1b7d6cd4-vereine",
+          "type": "vocabulary",
+          "question": "What does \"Vereine.\" mean?",
+          "options": [
+            "neunundfünfzig",
+            "nehmen",
+            "a(compound)",
+            "helfen"
+          ],
+          "correctAnswer": "a(compound)"
+        },
+        {
+          "id": "vocab-v3-hobbies-1b7d6cd4-ehrenamtliches",
+          "type": "vocabulary",
+          "question": "What does \"Ehrenamtliches\" mean?",
+          "options": [
+            "sonne",
+            "neunzig",
+            "wegen",
+            "ehrenamtliches"
+          ],
+          "correctAnswer": "ehrenamtliches"
+        },
+        {
+          "id": "vocab-v3-hobbies-1b7d6cd4-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "gibt",
+            "nervös",
+            "heizungsreparatur",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-hobbies-1b7d6cd4-s2-w1",
+          "type": "fill-blank",
+          "question": "Ehrenamtliches ___ prägt das Vereinsleben.",
+          "options": [
+            "Engagement",
+            "doch",
+            "Heizungsreparatur"
+          ],
+          "correctAnswer": "Engagement"
+        },
+        {
+          "id": "fill-v3-hobbies-1b7d6cd4-s1-w1",
+          "type": "fill-blank",
+          "question": "Sport ist die ___ Vereinskategorie.",
+          "options": [
+            "Vielleicht",
+            "Gesetze",
+            "beliebteste"
+          ],
+          "correctAnswer": "beliebteste"
+        },
+        {
+          "id": "trans-v3-hobbies-1b7d6cd4-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Voluntary engagement shapes club life.\"",
+          "correctAnswer": "Ehrenamtliches Engagement prägt das Vereinsleben."
+        }
+      ]
+    }
+  ]
+}

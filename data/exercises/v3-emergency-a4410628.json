@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergency-a4410628",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-a4410628-krankenwagen",
+          "type": "vocabulary",
+          "question": "What does \"Krankenwagen\" mean?",
+          "options": [
+            "zehn",
+            "verheiratet",
+            "ambulance",
+            "to pay"
+          ],
+          "correctAnswer": "ambulance"
+        },
+        {
+          "id": "vocab-v3-emergency-a4410628-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "an",
+            "fuß",
+            "fresh",
+            "wächst"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "vocab-v3-emergency-a4410628-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "weil",
+            "spielte",
+            "verdient",
+            "please"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-emergency-a4410628-auf",
+          "type": "vocabulary",
+          "question": "What does \"auf\" mean?",
+          "options": [
+            "eight hundred",
+            "still",
+            "to go(compound)",
+            "on"
+          ],
+          "correctAnswer": "on"
+        },
+        {
+          "id": "fill-v3-emergency-a4410628-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie bitte einen Krankenwagen!",
+          "options": [
+            "zur",
+            "Rufen",
+            "Kunst"
+          ],
+          "correctAnswer": "Rufen"
+        },
+        {
+          "id": "fill-v3-emergency-a4410628-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ einen Unfall auf der Autobahn.",
+          "options": [
+            "gibt",
+            "Guten",
+            "Die"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "trans-v3-emergency-a4410628-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Please call an ambulance!\"",
+          "correctAnswer": "Rufen Sie bitte einen Krankenwagen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-a4410628-unfall",
+          "type": "vocabulary",
+          "question": "What does \"Unfall\" mean?",
+          "options": [
+            "geradeaus",
+            "liegt",
+            "accident",
+            "plastikblumen"
+          ],
+          "correctAnswer": "accident"
+        },
+        {
+          "id": "vocab-v3-emergency-a4410628-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "moment",
+            "ersatzschlüssel",
+            "eingegangen",
+            "you"
+          ],
+          "correctAnswer": "you"
+        },
+        {
+          "id": "vocab-v3-emergency-a4410628-notausgang",
+          "type": "vocabulary",
+          "question": "What does \"Notausgang\" mean?",
+          "options": [
+            "online",
+            "schritt",
+            "still",
+            "emergency exit"
+          ],
+          "correctAnswer": "emergency exit"
+        },
+        {
+          "id": "vocab-v3-emergency-a4410628-krankenwagen",
+          "type": "vocabulary",
+          "question": "What does \"Krankenwagen\" mean?",
+          "options": [
+            "I(compound)",
+            "ambulance",
+            "geklingelt",
+            "seinen"
+          ],
+          "correctAnswer": "ambulance"
+        },
+        {
+          "id": "fill-v3-emergency-a4410628-s0-w1",
+          "type": "fill-blank",
+          "question": "Rufen Sie ___ einen Krankenwagen!",
+          "options": [
+            "arbeiten",
+            "Hilfe",
+            "bitte"
+          ],
+          "correctAnswer": "bitte"
+        },
+        {
+          "id": "fill-v3-emergency-a4410628-s1-w1",
+          "type": "fill-blank",
+          "question": "Es gibt ___ Unfall auf der Autobahn.",
+          "options": [
+            "Ein",
+            "sehr",
+            "einen"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "trans-v3-emergency-a4410628-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the nearest emergency exit?\"",
+          "correctAnswer": "Wo ist der nächste Notausgang?"
+        }
+      ]
+    }
+  ]
+}

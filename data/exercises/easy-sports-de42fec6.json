@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-sports-de42fec6-s3-w0",
+          "id": "fill-easy-sports-de42fec6-s2-w0",
           "type": "fill-blank",
-          "question": "Die ___ trainiert zusammen.",
+          "question": "Wir ___ Fahrrad im Park.",
           "options": [
-            "Mannschaft",
-            "zwei",
-            "Heute"
+            "Handwerker",
+            "fahren",
+            "Noten"
           ],
-          "correctAnswer": "Mannschaft"
+          "correctAnswer": "fahren"
         },
         {
-          "id": "fill-easy-sports-de42fec6-s0-w0",
+          "id": "fill-easy-sports-de42fec6-s1-w0",
           "type": "fill-blank",
-          "question": "Der ___ ist sehr beliebt.",
+          "question": "Ich ___ gerne im Pool.",
           "options": [
-            "Bürger",
-            "Guten",
-            "Fußball"
+            "vielen",
+            "dokumentiert",
+            "schwimme"
           ],
-          "correctAnswer": "Fußball"
+          "correctAnswer": "schwimme"
         },
         {
           "id": "trans-easy-sports-de42fec6-s0",
@@ -43,21 +43,21 @@
           "question": "Der Fußball ist ___ beliebt.",
           "options": [
             "sehr",
-            "möchte",
-            "kostet"
+            "Sport",
+            "besser"
           ],
           "correctAnswer": "sehr"
         },
         {
-          "id": "fill-easy-sports-de42fec6-s1-w1",
+          "id": "fill-easy-sports-de42fec6-s2-w1",
           "type": "fill-blank",
-          "question": "Ich schwimme ___ im Pool.",
+          "question": "Wir fahren ___ im Park.",
           "options": [
-            "gerne",
-            "Der",
-            "Bürger"
+            "fliegst",
+            "Fahrrad",
+            "Anfang"
           ],
-          "correctAnswer": "gerne"
+          "correctAnswer": "Fahrrad"
         },
         {
           "id": "trans-easy-sports-de42fec6-s2",

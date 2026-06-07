@@ -10,21 +10,21 @@
           "question": "___ wird ein guter Tag.",
           "options": [
             "Heute",
-            "Guten",
-            "Gesetze"
+            "Medikament",
+            "gegenseitig"
           ],
           "correctAnswer": "Heute"
         },
         {
-          "id": "fill-v2-daily-c7929e6b-s2-w0",
+          "id": "fill-v2-daily-c7929e6b-s1-w0",
           "type": "fill-blank",
-          "question": "___ Schritt zählt.",
+          "question": "Ich ___ alles was ich will.",
           "options": [
-            "schön",
-            "Jeder",
-            "Milch"
+            "wächst",
+            "schaffe",
+            "Regen"
           ],
-          "correctAnswer": "Jeder"
+          "correctAnswer": "schaffe"
         },
         {
           "id": "trans-v2-daily-c7929e6b-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-daily-c7929e6b-s0-w1",
+          "id": "fill-v2-daily-c7929e6b-s2-w1",
           "type": "fill-blank",
-          "question": "Heute ___ ein guter Tag.",
+          "question": "Jeder ___ zählt.",
           "options": [
-            "wird",
-            "gute",
-            "Parteien"
+            "Schritt",
+            "Flug",
+            "ihre"
           ],
-          "correctAnswer": "wird"
+          "correctAnswer": "Schritt"
         },
         {
           "id": "fill-v2-daily-c7929e6b-s1-w1",
           "type": "fill-blank",
           "question": "Ich schaffe ___ was ich will.",
           "options": [
-            "alles",
-            "frische",
-            "möchte"
+            "kehrt",
+            "Email",
+            "alles"
           ],
           "correctAnswer": "alles"
         },

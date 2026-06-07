@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "___ uns den Abend genießen.",
           "options": [
+            "ich",
             "Lass",
-            "Tag",
-            "Guten"
+            "Erstattung"
           ],
           "correctAnswer": "Lass"
         },
         {
-          "id": "fill-v2-food-53fce2ad-s0-w0",
+          "id": "fill-v2-food-53fce2ad-s1-w0",
           "type": "fill-blank",
-          "question": "Ich ___ heute für dich.",
+          "question": "___ stehen auf dem Tisch.",
           "options": [
-            "sehr",
-            "machen",
-            "koche"
+            "Kerzen",
+            "eigenen",
+            "Sale"
           ],
-          "correctAnswer": "koche"
+          "correctAnswer": "Kerzen"
         },
         {
           "id": "trans-v2-food-53fce2ad-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Der Wein ist ___",
           "options": [
-            "perfekt",
-            "Tag",
-            "Brötchen"
+            "Eis",
+            "hier",
+            "perfekt"
           ],
           "correctAnswer": "perfekt"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Ich koche ___ für dich.",
           "options": [
-            "das",
-            "heute",
-            "Alle"
+            "Freundschaften",
+            "Schreibtisch",
+            "heute"
           ],
           "correctAnswer": "heute"
         },

@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Die EU ___ neue Regeln.",
           "options": [
-            "und",
-            "schön",
+            "Eingriff",
+            "gegen",
             "diskutiert"
           ],
           "correctAnswer": "diskutiert"
         },
         {
-          "id": "fill-v2-political-65fe83c2-s2-w0",
+          "id": "fill-v2-political-65fe83c2-s1-w0",
           "type": "fill-blank",
-          "question": "Das ___ oft sehr lange.",
+          "question": "___ Länder müssen zustimmen.",
           "options": [
-            "Der",
-            "kostet",
-            "dauert"
+            "dritten",
+            "braucht",
+            "Alle"
           ],
-          "correctAnswer": "dauert"
+          "correctAnswer": "Alle"
         },
         {
           "id": "trans-v2-political-65fe83c2-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-political-65fe83c2-s2-w1",
-          "type": "fill-blank",
-          "question": "Das dauert oft ___ lange.",
-          "options": [
-            "fünfzig",
-            "sehr",
-            "Bürger"
-          ],
-          "correctAnswer": "sehr"
-        },
-        {
           "id": "fill-v2-political-65fe83c2-s1-w1",
           "type": "fill-blank",
           "question": "Alle ___ müssen zustimmen.",
           "options": [
-            "Der",
-            "Länder",
-            "auch"
+            "still",
+            "fünfunddreißig",
+            "Länder"
           ],
           "correctAnswer": "Länder"
+        },
+        {
+          "id": "fill-v2-political-65fe83c2-s0-w1",
+          "type": "fill-blank",
+          "question": "Die EU diskutiert ___ Regeln.",
+          "options": [
+            "Date",
+            "Tageskarte",
+            "neue"
+          ],
+          "correctAnswer": "neue"
         },
         {
           "id": "trans-v2-political-65fe83c2-s2",

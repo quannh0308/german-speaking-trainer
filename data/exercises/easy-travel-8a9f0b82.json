@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Ich ___ eine Fahrkarte.",
           "options": [
-            "Guten",
+            "täglich",
             "kaufe",
-            "und"
+            "fertig"
           ],
           "correctAnswer": "kaufe"
         },
         {
-          "id": "fill-easy-travel-8a9f0b82-s3-w0",
+          "id": "fill-easy-travel-8a9f0b82-s1-w0",
           "type": "fill-blank",
-          "question": "Wir ___ den Dom und die Kirche.",
+          "question": "Das ___ hat ein Zimmer frei.",
           "options": [
-            "sehen",
-            "Die",
-            "Brötchen"
+            "machen",
+            "Krieg",
+            "Hotel"
           ],
-          "correctAnswer": "sehen"
+          "correctAnswer": "Hotel"
         },
         {
           "id": "trans-easy-travel-8a9f0b82-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-travel-8a9f0b82-s2-w1",
+          "id": "fill-easy-travel-8a9f0b82-s0-w1",
           "type": "fill-blank",
-          "question": "Wo ist der Bahnhof ___",
+          "question": "Ich kaufe ___ Fahrkarte.",
           "options": [
-            "Tag",
-            "hier",
-            "sprechen"
+            "eine",
+            "immer",
+            "nie"
           ],
-          "correctAnswer": "hier"
+          "correctAnswer": "eine"
         },
         {
-          "id": "fill-easy-travel-8a9f0b82-s3-w1",
+          "id": "fill-easy-travel-8a9f0b82-s1-w1",
           "type": "fill-blank",
-          "question": "Wir sehen den Dom und die ___",
+          "question": "Das Hotel hat ein ___ frei.",
           "options": [
-            "bezahlen",
-            "Kirche",
-            "Milch"
+            "Zimmer",
+            "Nacht",
+            "fünfzehn"
           ],
-          "correctAnswer": "Kirche"
+          "correctAnswer": "Zimmer"
         },
         {
           "id": "trans-easy-travel-8a9f0b82-s2",

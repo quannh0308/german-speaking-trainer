@@ -1,0 +1,204 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-fc19dc45",
+    "sk": "META",
+    "id": "v3-shopping-fc19dc45",
+    "title": "Auf dem Flohmarkt",
+    "englishTitle": "At the Flea Market",
+    "topic": "shopping",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 230,
+    "voiceId": "Vicki",
+    "tone": "conversational",
+    "createdAt": "2026-06-07T18:09:02.284Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-fc19dc45",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Was kostet diese alte Lampe?",
+      "englishTranslation": "How much is this old lamp?",
+      "words": [
+        {
+          "german": "Was",
+          "english": "what",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kostet",
+          "english": "kostet",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "diese",
+          "english": "diese",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "alte",
+          "english": "alte",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Lampe?",
+          "english": "lampe",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-fc19dc45",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Können Sie ein bisschen im Preis runtergehen?",
+      "englishTranslation": "Can you come down a bit in price?",
+      "words": [
+        {
+          "german": "Können",
+          "english": "can",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "bisschen",
+          "english": "bisschen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Preis",
+          "english": "price",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "runtergehen?",
+          "english": "to go(compound)",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-fc19dc45",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Für fünf Euro nehme ich sie!",
+      "englishTranslation": "For five euros I'll take it!",
+      "words": [
+        {
+          "german": "Für",
+          "english": "for",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fünf",
+          "english": "fünf",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Euro",
+          "english": "euro",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nehme",
+          "english": "nehme",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sie!",
+          "english": "she/they",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-fc19dc45",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Das war ein echtes Schnäppchen.",
+      "englishTranslation": "That was a real bargain.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "war",
+          "english": "war",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "echtes",
+          "english": "echtes",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Schnäppchen.",
+          "english": "schnäppchen",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

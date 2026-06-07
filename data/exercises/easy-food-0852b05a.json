@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Sie ___ eine Suppe heute.",
           "options": [
+            "kann",
             "macht",
-            "Guten",
-            "und"
+            "Deutschlehrer"
           ],
           "correctAnswer": "macht"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Wir ___ Milch im Supermarkt.",
           "options": [
-            "möchte",
-            "bezahlen",
-            "kaufen"
+            "kaufen",
+            "zurück",
+            "vier"
           ],
           "correctAnswer": "kaufen"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-food-0852b05a-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Brot ___ drei Euro.",
+          "options": [
+            "trainieren",
+            "kostet",
+            "Abend"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
           "id": "fill-easy-food-0852b05a-s3-w1",
           "type": "fill-blank",
           "question": "Sie macht ___ Suppe heute.",
           "options": [
             "eine",
-            "müssen",
-            "Bundestag"
+            "Diebstahls",
+            "Bahnhof"
           ],
           "correctAnswer": "eine"
-        },
-        {
-          "id": "fill-easy-food-0852b05a-s0-w1",
-          "type": "fill-blank",
-          "question": "Ich möchte ___ Kaffee bitte.",
-          "options": [
-            "einen",
-            "wir",
-            "gute"
-          ],
-          "correctAnswer": "einen"
         },
         {
           "id": "trans-easy-food-0852b05a-s2",

@@ -1,0 +1,151 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-4c24bb49",
+    "sk": "META",
+    "id": "v3-education-4c24bb49",
+    "title": "Nachhilfe",
+    "englishTitle": "Tutoring",
+    "topic": "education",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "formal",
+    "createdAt": "2026-06-07T18:09:14.612Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-4c24bb49",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich lerne jeden Tag eine Stunde Deutsch.",
+      "englishTranslation": "I study German for one hour every day.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "lerne",
+          "english": "study",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "jeden",
+          "english": "every",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Tag",
+          "english": "day",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eine",
+          "english": "one",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Stunde",
+          "english": "hour",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Deutsch",
+          "english": "German",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-education-4c24bb49",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Prüfung ist am Freitag.",
+      "englishTranslation": "The exam is on Friday.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Prüfung",
+          "english": "exam",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "am",
+          "english": "on",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Freitag",
+          "english": "Friday",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-education-4c24bb49",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Können Sie das bitte wiederholen?",
+      "englishTranslation": "Can you please repeat that?",
+      "words": [
+        {
+          "german": "Können",
+          "english": "Can",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "das",
+          "english": "that",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "bitte",
+          "english": "please",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wiederholen",
+          "english": "repeat",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    }
+  ]
+}

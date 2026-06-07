@@ -1,0 +1,222 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-healthcare-3e152610",
+    "sk": "META",
+    "id": "v3-healthcare-3e152610",
+    "title": "Krankenhausaufnahme",
+    "englishTitle": "Hospital Admission",
+    "topic": "healthcare",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 260,
+    "voiceId": "Hannah",
+    "tone": "formal",
+    "createdAt": "2026-06-07T18:09:02.270Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-healthcare-3e152610",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich muss mich für eine Operation anmelden.",
+      "englishTranslation": "I need to register for an operation.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "muss",
+          "english": "must",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Operation",
+          "english": "operation",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "anmelden.",
+          "english": "anmelden",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-3e152610",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Bitte füllen Sie dieses Formular vollständig aus.",
+      "englishTranslation": "Please fill out this form completely.",
+      "words": [
+        {
+          "german": "Bitte",
+          "english": "please",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "füllen",
+          "english": "füllen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "dieses",
+          "english": "dieses",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Formular",
+          "english": "formular",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "vollständig",
+          "english": "vollständig",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "aus.",
+          "english": "aus",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-3e152610",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ihre Versicherungskarte benötigen wir ebenfalls.",
+      "englishTranslation": "We also need your insurance card.",
+      "words": [
+        {
+          "german": "Ihre",
+          "english": "ihre",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Versicherungskarte",
+          "english": "versicherungskarte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "benötigen",
+          "english": "benötigen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ebenfalls.",
+          "english": "ebenfalls",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-3e152610",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Der Eingriff ist für morgen früh geplant.",
+      "englishTranslation": "The procedure is scheduled for tomorrow morning.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Eingriff",
+          "english": "eingriff",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "morgen",
+          "english": "tomorrow",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "früh",
+          "english": "früh",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "geplant.",
+          "english": "geplant",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

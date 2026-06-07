@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-v2-political-c28d7f60-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ verspricht viel.",
+          "options": [
+            "lässt",
+            "einmal",
+            "Politiker"
+          ],
+          "correctAnswer": "Politiker"
+        },
+        {
           "id": "fill-v2-political-c28d7f60-s2-w0",
           "type": "fill-blank",
           "question": "Mal ___ was wirklich passiert.",
           "options": [
             "sehen",
-            "und",
-            "auch"
+            "öffnet",
+            "Kaffee"
           ],
           "correctAnswer": "sehen"
-        },
-        {
-          "id": "fill-v2-political-c28d7f60-s1-w0",
-          "type": "fill-blank",
-          "question": "Wie ___ Jahr im September.",
-          "options": [
-            "jedes",
-            "Milch",
-            "Parlament"
-          ],
-          "correctAnswer": "jedes"
         },
         {
           "id": "trans-v2-political-c28d7f60-s0",
@@ -38,15 +38,15 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-political-c28d7f60-s2-w1",
+          "id": "fill-v2-political-c28d7f60-s0-w1",
           "type": "fill-blank",
-          "question": "Mal sehen was ___ passiert.",
+          "question": "Der Politiker ___ viel.",
           "options": [
-            "bitte",
-            "wirklich",
-            "ist"
+            "verspricht",
+            "Projekt",
+            "Tür"
           ],
-          "correctAnswer": "wirklich"
+          "correctAnswer": "verspricht"
         },
         {
           "id": "fill-v2-political-c28d7f60-s1-w1",
@@ -54,8 +54,8 @@
           "question": "Wie jedes ___ im September.",
           "options": [
             "Jahr",
-            "Guten",
-            "Heute"
+            "anrufen",
+            "Schienen"
           ],
           "correctAnswer": "Jahr"
         },

@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Die ___ macht Fortschritte.",
           "options": [
-            "Tag",
-            "Wissenschaft",
-            "von"
+            "Drucker",
+            "beglaubigte",
+            "Wissenschaft"
           ],
           "correctAnswer": "Wissenschaft"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Sie ___ tief im Ozean.",
           "options": [
-            "für",
-            "lebt",
-            "und"
+            "lieber",
+            "Ergebnisse",
+            "lebt"
           ],
           "correctAnswer": "lebt"
         },
@@ -38,15 +38,15 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-science-4851931e-s2-w1",
+          "id": "fill-v2-science-4851931e-s0-w1",
           "type": "fill-blank",
-          "question": "Die Wissenschaft ___ Fortschritte.",
+          "question": "Forscher ___ eine neue Tierart.",
           "options": [
-            "alles",
-            "macht",
-            "die"
+            "ihrem",
+            "finden",
+            "letzten"
           ],
-          "correctAnswer": "macht"
+          "correctAnswer": "finden"
         },
         {
           "id": "fill-v2-science-4851931e-s1-w1",
@@ -54,8 +54,8 @@
           "question": "Sie lebt ___ im Ozean.",
           "options": [
             "tief",
-            "ein",
-            "das"
+            "Stunde",
+            "fange"
           ],
           "correctAnswer": "tief"
         },

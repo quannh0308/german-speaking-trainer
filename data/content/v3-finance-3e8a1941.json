@@ -1,0 +1,181 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-3e8a1941",
+    "sk": "META",
+    "id": "v3-finance-3e8a1941",
+    "title": "Konto eröffnen",
+    "englishTitle": "Opening an Account",
+    "topic": "finance",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 210,
+    "voiceId": "Hannah",
+    "tone": "instructional",
+    "createdAt": "2026-06-07T18:09:02.302Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-3e8a1941",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Bringen Sie Ihren Personalausweis und eine Meldebescheinigung mit.",
+      "englishTranslation": "Bring your ID card and a registration certificate.",
+      "words": [
+        {
+          "german": "Bringen",
+          "english": "bringen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Ihren",
+          "english": "ihren",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Personalausweis",
+          "english": "personalausweis",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Meldebescheinigung",
+          "english": "meldebescheinigung",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "mit.",
+          "english": "with",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-finance-3e8a1941",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wählen Sie zwischen Girokonto und Sparkonto.",
+      "englishTranslation": "Choose between a checking account and a savings account.",
+      "words": [
+        {
+          "german": "Wählen",
+          "english": "wählen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zwischen",
+          "english": "zwischen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Girokonto",
+          "english": "girokonto",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Sparkonto.",
+          "english": "sparkonto",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-finance-3e8a1941",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die monatlichen Gebühren variieren je nach Bank.",
+      "englishTranslation": "Monthly fees vary depending on the bank.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "monatlichen",
+          "english": "monatlichen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Gebühren",
+          "english": "gebühren",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "variieren",
+          "english": "variieren",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "je",
+          "english": "je",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "nach",
+          "english": "to/after",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Bank.",
+          "english": "bank",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

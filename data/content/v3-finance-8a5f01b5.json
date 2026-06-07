@@ -1,0 +1,181 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-8a5f01b5",
+    "sk": "META",
+    "id": "v3-finance-8a5f01b5",
+    "title": "Altersvorsorge",
+    "englishTitle": "Retirement Planning",
+    "topic": "finance",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 210,
+    "voiceId": "Daniel",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.304Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-8a5f01b5",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die gesetzliche Rente reicht für die meisten Menschen nicht aus.",
+      "englishTranslation": "The state pension is not sufficient for most people.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gesetzliche",
+          "english": "gesetzliche",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Rente",
+          "english": "rente",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "reicht",
+          "english": "reicht",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "meisten",
+          "english": "meisten",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Menschen",
+          "english": "menschen",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "aus.",
+          "english": "aus",
+          "startTime": 4500,
+          "endTime": 5000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-finance-8a5f01b5",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Private Vorsorge sollte möglichst früh beginnen.",
+      "englishTranslation": "Private provision should begin as early as possible.",
+      "words": [
+        {
+          "german": "Private",
+          "english": "private",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Vorsorge",
+          "english": "vorsorge",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sollte",
+          "english": "sollte",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "möglichst",
+          "english": "möglichst",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "früh",
+          "english": "früh",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "beginnen.",
+          "english": "beginnen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-finance-8a5f01b5",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "ETF-Sparpläne bieten eine kostengünstige Anlagemöglichkeit.",
+      "englishTranslation": "ETF savings plans offer a cost-effective investment option.",
+      "words": [
+        {
+          "german": "ETF-Sparpläne",
+          "english": "etf-sparpläne",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bieten",
+          "english": "bieten",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kostengünstige",
+          "english": "kostengünstige",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Anlagemöglichkeit.",
+          "english": "anlagemöglichkeit",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

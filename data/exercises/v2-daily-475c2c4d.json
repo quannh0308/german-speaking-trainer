@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "___ Dinge machen glücklich.",
           "options": [
-            "eine",
+            "voll",
             "Kleine",
-            "Guten"
+            "Kopf"
           ],
           "correctAnswer": "Kleine"
         },
         {
-          "id": "fill-v2-daily-475c2c4d-s0-w0",
+          "id": "fill-v2-daily-475c2c4d-s1-w0",
           "type": "fill-blank",
-          "question": "___ vergeht schnell.",
+          "question": "Was ___ ich mit meinem Tag?",
           "options": [
-            "zwei",
-            "Zeit",
-            "Alle"
+            "Geburtstag",
+            "bei",
+            "mache"
           ],
-          "correctAnswer": "Zeit"
+          "correctAnswer": "mache"
         },
         {
           "id": "trans-v2-daily-475c2c4d-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Was mache ich mit ___ Tag?",
           "options": [
-            "für",
-            "alles",
-            "meinem"
+            "Prüfung",
+            "meinem",
+            "kommst"
           ],
           "correctAnswer": "meinem"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Zeit ___ schnell.",
           "options": [
-            "Tag",
+            "über",
             "vergeht",
-            "Alle"
+            "benötigen"
           ],
           "correctAnswer": "vergeht"
         },

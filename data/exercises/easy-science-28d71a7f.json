@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Der ___ fliegt über den Baum.",
           "options": [
+            "endet",
             "Vogel",
-            "Sie",
-            "möchte"
+            "München"
           ],
           "correctAnswer": "Vogel"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Ich ___ Wasser für meine Gesundheit.",
           "options": [
-            "zwei",
-            "Parteien",
-            "trinke"
+            "ruhig",
+            "trinke",
+            "Beine"
           ],
           "correctAnswer": "trinke"
         },
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Der Vogel ___ über den Baum.",
           "options": [
+            "zwei",
             "fliegt",
-            "Parteien",
-            "ich"
+            "Wann"
           ],
           "correctAnswer": "fliegt"
         },
         {
-          "id": "fill-easy-science-28d71a7f-s1-w1",
+          "id": "fill-easy-science-28d71a7f-s3-w1",
           "type": "fill-blank",
-          "question": "Die Sonne ___ das Wasser warm.",
+          "question": "Ich trinke ___ für meine Gesundheit.",
           "options": [
-            "und",
-            "macht",
-            "Karte"
+            "einfach",
+            "Wasser",
+            "macht"
           ],
-          "correctAnswer": "macht"
+          "correctAnswer": "Wasser"
         },
         {
           "id": "trans-easy-science-28d71a7f-s2",

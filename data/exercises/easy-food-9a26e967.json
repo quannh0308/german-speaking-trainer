@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Wir ___ Kuchen hier.",
           "options": [
-            "essen",
-            "machen",
-            "Milch"
+            "prägt",
+            "Toast",
+            "essen"
           ],
           "correctAnswer": "essen"
         },
         {
-          "id": "fill-easy-food-9a26e967-s0-w0",
+          "id": "fill-easy-food-9a26e967-s2-w0",
           "type": "fill-blank",
-          "question": "Der ___ schmeckt sehr warm.",
+          "question": "Das ___ kostet drei Euro.",
           "options": [
-            "Bürger",
-            "Kaffee",
-            "das"
+            "Brot",
+            "Wählen",
+            "aus"
           ],
-          "correctAnswer": "Kaffee"
+          "correctAnswer": "Brot"
         },
         {
           "id": "trans-easy-food-9a26e967-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-food-9a26e967-s0-w1",
-          "type": "fill-blank",
-          "question": "Der Kaffee ___ sehr warm.",
-          "options": [
-            "müssen",
-            "Die",
-            "schmeckt"
-          ],
-          "correctAnswer": "schmeckt"
-        },
-        {
           "id": "fill-easy-food-9a26e967-s1-w1",
           "type": "fill-blank",
           "question": "Ich möchte ___ Brötchen bitte.",
           "options": [
-            "ein",
-            "von",
+            "aber",
+            "öffnet",
             "zwei"
           ],
           "correctAnswer": "zwei"
+        },
+        {
+          "id": "fill-easy-food-9a26e967-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Kaffee ___ sehr warm.",
+          "options": [
+            "schmeckt",
+            "zum",
+            "passiert"
+          ],
+          "correctAnswer": "schmeckt"
         },
         {
           "id": "trans-easy-food-9a26e967-s2",

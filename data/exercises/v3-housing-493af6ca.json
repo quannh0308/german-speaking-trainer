@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-493af6ca",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-493af6ca-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "anlage",
+            "the",
+            "gilt",
+            "tablet"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-housing-493af6ca-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "the",
+            "tag",
+            "meistens",
+            "please"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-housing-493af6ca-ruhe",
+          "type": "vocabulary",
+          "question": "What does \"Ruhe\" mean?",
+          "options": [
+            "veröffentlicht",
+            "ruhe",
+            "satz",
+            "door"
+          ],
+          "correctAnswer": "ruhe"
+        },
+        {
+          "id": "vocab-v3-housing-493af6ca-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "piano",
+            "nacht",
+            "the",
+            "sei"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-housing-493af6ca-s2-w0",
+          "type": "fill-blank",
+          "question": "Im ___ der Lampe finde ich mich selbst.",
+          "options": [
+            "Nehmen",
+            "Licht",
+            "liegt"
+          ],
+          "correctAnswer": "Licht"
+        },
+        {
+          "id": "fill-v3-housing-493af6ca-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Wände die mich vor der Welt beschützen.",
+          "options": [
+            "stehenbleibt",
+            "Vier",
+            "Stille"
+          ],
+          "correctAnswer": "Vier"
+        },
+        {
+          "id": "trans-v3-housing-493af6ca-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Home is where the heart finds peace.\"",
+          "correctAnswer": "Zuhause ist wo das Herz zur Ruhe kommt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-493af6ca-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "fallen",
+            "the",
+            "kleine",
+            "überstanden"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-housing-493af6ca-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "fallen",
+            "mich",
+            "zwei",
+            "folgendes"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "vocab-v3-housing-493af6ca-wände",
+          "type": "vocabulary",
+          "question": "What does \"Wände\" mean?",
+          "options": [
+            "pro",
+            "geklingelt",
+            "wände",
+            "price"
+          ],
+          "correctAnswer": "wände"
+        },
+        {
+          "id": "vocab-v3-housing-493af6ca-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "erkennst",
+            "abwasch",
+            "stadt",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-housing-493af6ca-s1-w1",
+          "type": "fill-blank",
+          "question": "Vier ___ die mich vor der Welt beschützen.",
+          "options": [
+            "meinen",
+            "neben",
+            "Wände"
+          ],
+          "correctAnswer": "Wände"
+        },
+        {
+          "id": "fill-v3-housing-493af6ca-s0-w1",
+          "type": "fill-blank",
+          "question": "Zuhause ist wo das ___ zur Ruhe kommt.",
+          "options": [
+            "monatlichen",
+            "Bewerbungsfrist",
+            "Herz"
+          ],
+          "correctAnswer": "Herz"
+        },
+        {
+          "id": "trans-v3-housing-493af6ca-s2",
+          "type": "listening",
+          "question": "Translate to German: \"In the light of the lamp I find myself.\"",
+          "correctAnswer": "Im Licht der Lampe finde ich mich selbst."
+        }
+      ]
+    }
+  ]
+}

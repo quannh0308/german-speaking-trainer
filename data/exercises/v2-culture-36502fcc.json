@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-culture-36502fcc-s2-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ kleine Geschenke.",
-          "options": [
-            "Parlament",
-            "kaufe",
-            "für"
-          ],
-          "correctAnswer": "kaufe"
-        },
-        {
           "id": "fill-v2-culture-36502fcc-s3-w0",
           "type": "fill-blank",
           "question": "___ Hände sind kalt.",
           "options": [
-            "Parteien",
-            "mit",
-            "Meine"
+            "Meine",
+            "Frist",
+            "öffnen"
           ],
           "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-v2-culture-36502fcc-s0-w0",
+          "type": "fill-blank",
+          "question": "Es ___ nach Glühwein.",
+          "options": [
+            "riecht",
+            "Vergessen",
+            "Sale"
+          ],
+          "correctAnswer": "riecht"
         },
         {
           "id": "trans-v2-culture-36502fcc-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Meine ___ sind kalt.",
           "options": [
-            "ich",
             "Hände",
-            "möchte"
+            "alt",
+            "war"
           ],
           "correctAnswer": "Hände"
         },
         {
-          "id": "fill-v2-culture-36502fcc-s1-w1",
+          "id": "fill-v2-culture-36502fcc-s0-w1",
           "type": "fill-blank",
-          "question": "Die Lichter ___ so schön.",
+          "question": "Es riecht ___ Glühwein.",
           "options": [
-            "kostet",
-            "sind",
-            "die"
+            "nach",
+            "Noch",
+            "ausgegeben"
           ],
-          "correctAnswer": "sind"
+          "correctAnswer": "nach"
         },
         {
           "id": "trans-v2-culture-36502fcc-s2",

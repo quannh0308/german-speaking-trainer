@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transport-83ebcdb1",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transport-83ebcdb1-nach",
+          "type": "vocabulary",
+          "question": "What does \"nach\" mean?",
+          "options": [
+            "to",
+            "unsere",
+            "komplett",
+            "The"
+          ],
+          "correctAnswer": "to"
+        },
+        {
+          "id": "vocab-v3-transport-83ebcdb1-wann",
+          "type": "vocabulary",
+          "question": "What does \"Wann\" mean?",
+          "options": [
+            "When",
+            "kreativ",
+            "sechzig",
+            "geradeaus"
+          ],
+          "correctAnswer": "When"
+        },
+        {
+          "id": "vocab-v3-transport-83ebcdb1-gerne",
+          "type": "vocabulary",
+          "question": "What does \"gerne\" mean?",
+          "options": [
+            "vorsorge",
+            "like",
+            "greift",
+            "werbungskosten"
+          ],
+          "correctAnswer": "like"
+        },
+        {
+          "id": "vocab-v3-transport-83ebcdb1-hat",
+          "type": "vocabulary",
+          "question": "What does \"hat\" mean?",
+          "options": [
+            "has",
+            "dokumentiert",
+            "eigenen",
+            "seine"
+          ],
+          "correctAnswer": "has"
+        },
+        {
+          "id": "fill-v3-transport-83ebcdb1-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ hat zwei Stunden Verspätung.",
+          "options": [
+            "gleichzeitig",
+            "Flug",
+            "Eis"
+          ],
+          "correctAnswer": "Flug"
+        },
+        {
+          "id": "fill-v3-transport-83ebcdb1-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne eine Fahrkarte nach München.",
+          "options": [
+            "Überweisung",
+            "hätte",
+            "liegt"
+          ],
+          "correctAnswer": "hätte"
+        },
+        {
+          "id": "trans-v3-transport-83ebcdb1-s0",
+          "type": "listening",
+          "question": "Translate to German: \"When does the next train to Berlin leave?\"",
+          "correctAnswer": "Wann fährt der nächste Zug nach Berlin?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transport-83ebcdb1-wann",
+          "type": "vocabulary",
+          "question": "What does \"Wann\" mean?",
+          "options": [
+            "When",
+            "neunundfünfzig",
+            "kosten",
+            "ausbildungssystem"
+          ],
+          "correctAnswer": "When"
+        },
+        {
+          "id": "vocab-v3-transport-83ebcdb1-fahrkarte",
+          "type": "vocabulary",
+          "question": "What does \"Fahrkarte\" mean?",
+          "options": [
+            "beide",
+            "rettest",
+            "rolls",
+            "ticket"
+          ],
+          "correctAnswer": "ticket"
+        },
+        {
+          "id": "vocab-v3-transport-83ebcdb1-zug",
+          "type": "vocabulary",
+          "question": "What does \"Zug\" mean?",
+          "options": [
+            "Good",
+            "fünf",
+            "train",
+            "sekunden"
+          ],
+          "correctAnswer": "train"
+        },
+        {
+          "id": "vocab-v3-transport-83ebcdb1-stunden",
+          "type": "vocabulary",
+          "question": "What does \"Stunden\" mean?",
+          "options": [
+            "diese",
+            "hours",
+            "geplant",
+            "ausstellungsstücke"
+          ],
+          "correctAnswer": "hours"
+        },
+        {
+          "id": "fill-v3-transport-83ebcdb1-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Flug hat ___ Stunden Verspätung.",
+          "options": [
+            "Gemeinsam",
+            "gehen",
+            "zwei"
+          ],
+          "correctAnswer": "zwei"
+        },
+        {
+          "id": "fill-v3-transport-83ebcdb1-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich hätte ___ eine Fahrkarte nach München.",
+          "options": [
+            "durch",
+            "gerne",
+            "gesetzliche"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "trans-v3-transport-83ebcdb1-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The flight is two hours delayed.\"",
+          "correctAnswer": "Der Flug hat zwei Stunden Verspätung."
+        }
+      ]
+    }
+  ]
+}

@@ -5,23 +5,23 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-sports-e4aba6f6-s3-w0",
+          "id": "fill-easy-sports-e4aba6f6-s2-w0",
           "type": "fill-blank",
-          "question": "Das ___ ist sehr schnell.",
+          "question": "Wir ___ in den Bergen.",
           "options": [
-            "Fahrrad",
-            "bezahlen",
-            "schön"
+            "Zusammenarbeit",
+            "brauchen",
+            "wandern"
           ],
-          "correctAnswer": "Fahrrad"
+          "correctAnswer": "wandern"
         },
         {
           "id": "fill-easy-sports-e4aba6f6-s0-w0",
           "type": "fill-blank",
           "question": "Ich ___ gerne Fußball.",
           "options": [
-            "mit",
-            "Politiker",
+            "bin",
+            "Bringen",
             "spiele"
           ],
           "correctAnswer": "spiele"
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-sports-e4aba6f6-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ schwimmt jeden Tag.",
+          "options": [
+            "einmal",
+            "schneller",
+            "Freund"
+          ],
+          "correctAnswer": "Freund"
+        },
+        {
           "id": "fill-easy-sports-e4aba6f6-s3-w1",
           "type": "fill-blank",
           "question": "Das Fahrrad ist ___ schnell.",
           "options": [
-            "Brötchen",
             "sehr",
-            "und"
+            "Kauf",
+            "Vierhundert"
           ],
           "correctAnswer": "sehr"
-        },
-        {
-          "id": "fill-easy-sports-e4aba6f6-s0-w1",
-          "type": "fill-blank",
-          "question": "Ich spiele ___ Fußball.",
-          "options": [
-            "Milch",
-            "machen",
-            "gerne"
-          ],
-          "correctAnswer": "gerne"
         },
         {
           "id": "trans-easy-sports-e4aba6f6-s2",

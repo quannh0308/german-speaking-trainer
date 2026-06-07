@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-72547855",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-72547855-gehen",
+          "type": "vocabulary",
+          "question": "What does \"gehen\" mean?",
+          "options": [
+            "gerät",
+            "als",
+            "how(compound)",
+            "go"
+          ],
+          "correctAnswer": "go"
+        },
+        {
+          "id": "vocab-v3-hobbies-72547855-fünf",
+          "type": "vocabulary",
+          "question": "What does \"fünf\" mean?",
+          "options": [
+            "train",
+            "treffen",
+            "five",
+            "nadel"
+          ],
+          "correctAnswer": "five"
+        },
+        {
+          "id": "vocab-v3-hobbies-72547855-spiele",
+          "type": "vocabulary",
+          "question": "What does \"spiele\" mean?",
+          "options": [
+            "We",
+            "meetings",
+            "absetzen",
+            "play"
+          ],
+          "correctAnswer": "play"
+        },
+        {
+          "id": "vocab-v3-hobbies-72547855-mir",
+          "type": "vocabulary",
+          "question": "What does \"mir\" mean?",
+          "options": [
+            "office",
+            "me",
+            "he(compound)",
+            "eingezogen"
+          ],
+          "correctAnswer": "me"
+        },
+        {
+          "id": "fill-v3-hobbies-72547855-s0-w0",
+          "type": "fill-blank",
+          "question": "Am ___ gehe ich gern wandern.",
+          "options": [
+            "Stille",
+            "fehlt",
+            "Wochenende"
+          ],
+          "correctAnswer": "Wochenende"
+        },
+        {
+          "id": "fill-v3-hobbies-72547855-s2-w0",
+          "type": "fill-blank",
+          "question": "___ du Lust, mit mir schwimmen zu gehen?",
+          "options": [
+            "Erde",
+            "Hast",
+            "freundlich"
+          ],
+          "correctAnswer": "Hast"
+        },
+        {
+          "id": "trans-v3-hobbies-72547855-s0",
+          "type": "listening",
+          "question": "Translate to German: \"On weekends I like to go hiking.\"",
+          "correctAnswer": "Am Wochenende gehe ich gern wandern."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-72547855-fünf",
+          "type": "vocabulary",
+          "question": "What does \"fünf\" mean?",
+          "options": [
+            "nine",
+            "Good",
+            "five",
+            "politicians"
+          ],
+          "correctAnswer": "five"
+        },
+        {
+          "id": "vocab-v3-hobbies-72547855-gern",
+          "type": "vocabulary",
+          "question": "What does \"gern\" mean?",
+          "options": [
+            "gladly",
+            "faden",
+            "oma",
+            "einmal"
+          ],
+          "correctAnswer": "gladly"
+        },
+        {
+          "id": "vocab-v3-hobbies-72547855-hast",
+          "type": "vocabulary",
+          "question": "What does \"Hast\" mean?",
+          "options": [
+            "to/after",
+            "möglichkeiten",
+            "Have",
+            "drucke"
+          ],
+          "correctAnswer": "Have"
+        },
+        {
+          "id": "vocab-v3-hobbies-72547855-lust",
+          "type": "vocabulary",
+          "question": "What does \"Lust\" mean?",
+          "options": [
+            "egal",
+            "family",
+            "desire",
+            "dokumentiert"
+          ],
+          "correctAnswer": "desire"
+        },
+        {
+          "id": "fill-v3-hobbies-72547855-s2-w1",
+          "type": "fill-blank",
+          "question": "Hast du ___ mit mir schwimmen zu gehen?",
+          "options": [
+            "dich",
+            "Lust",
+            "geworden"
+          ],
+          "correctAnswer": "Lust"
+        },
+        {
+          "id": "fill-v3-hobbies-72547855-s0-w1",
+          "type": "fill-blank",
+          "question": "Am Wochenende ___ ich gern wandern.",
+          "options": [
+            "möchte",
+            "gehe",
+            "fließt"
+          ],
+          "correctAnswer": "gehe"
+        },
+        {
+          "id": "trans-v3-hobbies-72547855-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Do you want to go swimming with me?\"",
+          "correctAnswer": "Hast du Lust, mit mir schwimmen zu gehen?"
+        }
+      ]
+    }
+  ]
+}

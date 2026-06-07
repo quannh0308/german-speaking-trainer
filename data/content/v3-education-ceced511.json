@@ -1,0 +1,187 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-ceced511",
+    "sk": "META",
+    "id": "v3-education-ceced511",
+    "title": "Bildungssystem",
+    "englishTitle": "Education System",
+    "topic": "education",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 220,
+    "voiceId": "Daniel",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.294Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-ceced511",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "In Deutschland besteht Schulpflicht für neun Jahre.",
+      "englishTranslation": "In Germany there is compulsory education for nine years.",
+      "words": [
+        {
+          "german": "In",
+          "english": "in",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Deutschland",
+          "english": "deutschland",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "besteht",
+          "english": "besteht",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Schulpflicht",
+          "english": "schulpflicht",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "neun",
+          "english": "neun",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Jahre.",
+          "english": "jahre",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-education-ceced511",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Nach der Grundschule gibt es drei weiterführende Schulformen.",
+      "englishTranslation": "After elementary school there are three types of secondary school.",
+      "words": [
+        {
+          "german": "Nach",
+          "english": "to/after",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Grundschule",
+          "english": "grundschule",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gibt",
+          "english": "gibt",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "es",
+          "english": "es",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "drei",
+          "english": "drei",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "weiterführende",
+          "english": "weiterführende",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Schulformen.",
+          "english": "schulformen",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-education-ceced511",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Das duale Ausbildungssystem kombiniert Theorie und Praxis.",
+      "englishTranslation": "The dual training system combines theory and practice.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "duale",
+          "english": "duale",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Ausbildungssystem",
+          "english": "ausbildungssystem",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kombiniert",
+          "english": "kombiniert",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Theorie",
+          "english": "theorie",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Praxis.",
+          "english": "praxis",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

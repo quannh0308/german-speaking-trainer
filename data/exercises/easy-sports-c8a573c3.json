@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-sports-c8a573c3-s1-w0",
-          "type": "fill-blank",
-          "question": "___ Freund fährt Fahrrad sehr schnell.",
-          "options": [
-            "Brötchen",
-            "Mein",
-            "frische"
-          ],
-          "correctAnswer": "Mein"
-        },
-        {
           "id": "fill-easy-sports-c8a573c3-s3-w0",
           "type": "fill-blank",
           "question": "Wir ___ in den Bergen.",
           "options": [
+            "sagte",
             "wandern",
-            "auch",
-            "eine"
+            "sollte"
           ],
           "correctAnswer": "wandern"
+        },
+        {
+          "id": "fill-easy-sports-c8a573c3-s2-w0",
+          "type": "fill-blank",
+          "question": "Du ___ Fußball mit Energie.",
+          "options": [
+            "fängt",
+            "spielst",
+            "Beträge"
+          ],
+          "correctAnswer": "spielst"
         },
         {
           "id": "trans-easy-sports-c8a573c3-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Ich schwimme ___ im Pool.",
           "options": [
-            "Klimagesetz",
             "gerne",
-            "auch"
+            "klingt",
+            "letzten"
           ],
           "correctAnswer": "gerne"
         },
         {
-          "id": "fill-easy-sports-c8a573c3-s3-w1",
+          "id": "fill-easy-sports-c8a573c3-s1-w1",
           "type": "fill-blank",
-          "question": "Wir wandern in den ___",
+          "question": "Mein ___ fährt Fahrrad sehr schnell.",
           "options": [
-            "Bergen",
-            "das",
-            "zusammenarbeiten"
+            "Freund",
+            "kann",
+            "Beispiel"
           ],
-          "correctAnswer": "Bergen"
+          "correctAnswer": "Freund"
         },
         {
           "id": "trans-easy-sports-c8a573c3-s2",

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-b7b5699d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-b7b5699d-anderen",
+          "type": "vocabulary",
+          "question": "What does \"anderen\" mean?",
+          "options": [
+            "beispiel",
+            "other",
+            "nine",
+            "erstattung"
+          ],
+          "correctAnswer": "other"
+        },
+        {
+          "id": "vocab-v3-shopping-b7b5699d-haben",
+          "type": "vocabulary",
+          "question": "What does \"Haben\" mean?",
+          "options": [
+            "apartment",
+            "mülltonnen",
+            "Have",
+            "reichen"
+          ],
+          "correctAnswer": "Have"
+        },
+        {
+          "id": "vocab-v3-shopping-b7b5699d-größe",
+          "type": "vocabulary",
+          "question": "What does \"Größe\" mean?",
+          "options": [
+            "besuchte",
+            "price",
+            "size",
+            "ton"
+          ],
+          "correctAnswer": "size"
+        },
+        {
+          "id": "vocab-v3-shopping-b7b5699d-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "this",
+            "menschen",
+            "komplett",
+            "produktiv"
+          ],
+          "correctAnswer": "this"
+        },
+        {
+          "id": "fill-v3-shopping-b7b5699d-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ___ ich die Milch?",
+          "options": [
+            "Seite",
+            "fallen",
+            "finde"
+          ],
+          "correctAnswer": "finde"
+        },
+        {
+          "id": "fill-v3-shopping-b7b5699d-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ das zurückgeben.",
+          "options": [
+            "fühlte",
+            "möchte",
+            "Frühling"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "trans-v3-shopping-b7b5699d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Do you have this in another size?\"",
+          "correctAnswer": "Haben Sie das in einer anderen Größe?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-b7b5699d-einer",
+          "type": "vocabulary",
+          "question": "What does \"einer\" mean?",
+          "options": [
+            "ausgeglichen",
+            "empfiehlt",
+            "book",
+            "another"
+          ],
+          "correctAnswer": "another"
+        },
+        {
+          "id": "vocab-v3-shopping-b7b5699d-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "drucke",
+            "zehnmal",
+            "the",
+            "reicht"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-shopping-b7b5699d-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "I",
+            "bisschen",
+            "vom",
+            "frist"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-shopping-b7b5699d-finde",
+          "type": "vocabulary",
+          "question": "What does \"finde\" mean?",
+          "options": [
+            "find",
+            "ausgedacht",
+            "hart",
+            "leuchten"
+          ],
+          "correctAnswer": "find"
+        },
+        {
+          "id": "fill-v3-shopping-b7b5699d-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo finde ich die ___",
+          "options": [
+            "zusammenarbeiten",
+            "Urlaubstage",
+            "Milch"
+          ],
+          "correctAnswer": "Milch"
+        },
+        {
+          "id": "fill-v3-shopping-b7b5699d-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte das ___",
+          "options": [
+            "Deutschlandticket",
+            "zurückgeben",
+            "fühlte"
+          ],
+          "correctAnswer": "zurückgeben"
+        },
+        {
+          "id": "trans-v3-shopping-b7b5699d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where can I find the milk?\"",
+          "correctAnswer": "Wo finde ich die Milch?"
+        }
+      ]
+    }
+  ]
+}

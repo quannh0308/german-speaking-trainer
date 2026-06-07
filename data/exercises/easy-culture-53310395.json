@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Der ___ verkauft Kerzen und Spielzeug.",
           "options": [
-            "schön",
-            "Weihnachtsmarkt",
-            "möchte"
+            "unsere",
+            "Fuß",
+            "Weihnachtsmarkt"
           ],
           "correctAnswer": "Weihnachtsmarkt"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ trinken Bier und essen Leberkäse.",
           "options": [
-            "Die",
+            "eine",
             "Menschen",
-            "wollen"
+            "eingegangen"
           ],
           "correctAnswer": "Menschen"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-culture-53310395-s2-w1",
-          "type": "fill-blank",
-          "question": "Der Weihnachtsmarkt ___ Kerzen und Spielzeug.",
-          "options": [
-            "Gesetze",
-            "Guten",
-            "verkauft"
-          ],
-          "correctAnswer": "verkauft"
-        },
-        {
           "id": "fill-easy-culture-53310395-s3-w1",
           "type": "fill-blank",
           "question": "Karneval ___ Musik, Tanz und Konfetti.",
           "options": [
-            "Die",
-            "kostet",
-            "bringt"
+            "bringt",
+            "Schlüsseldienst",
+            "Geld"
           ],
           "correctAnswer": "bringt"
+        },
+        {
+          "id": "fill-easy-culture-53310395-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Oktoberfest ___ in München statt.",
+          "options": [
+            "hier",
+            "findet",
+            "frische"
+          ],
+          "correctAnswer": "findet"
         },
         {
           "id": "trans-easy-culture-53310395-s2",

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-b3814e50",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-b3814e50-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "is",
+            "fahrgastrechten",
+            "möglichkeiten",
+            "drei"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-education-b3814e50-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "urlaubstage",
+            "where(compound)",
+            "girokonto",
+            "Can"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-education-b3814e50-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "anrufen",
+            "he(compound)",
+            "The",
+            "vierhundert"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-education-b3814e50-freitag",
+          "type": "vocabulary",
+          "question": "What does \"Freitag\" mean?",
+          "options": [
+            "Friday",
+            "account",
+            "dank",
+            "alle"
+          ],
+          "correctAnswer": "Friday"
+        },
+        {
+          "id": "fill-v3-education-b3814e50-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist am Freitag.",
+          "options": [
+            "Abwasch",
+            "Prüfung",
+            "fünf"
+          ],
+          "correctAnswer": "Prüfung"
+        },
+        {
+          "id": "fill-v3-education-b3814e50-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ jeden Tag eine Stunde Deutsch.",
+          "options": [
+            "Städte",
+            "lerne",
+            "Gerät"
+          ],
+          "correctAnswer": "lerne"
+        },
+        {
+          "id": "trans-v3-education-b3814e50-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I study German for one hour every day.\"",
+          "correctAnswer": "Ich lerne jeden Tag eine Stunde Deutsch."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-b3814e50-stunde",
+          "type": "vocabulary",
+          "question": "What does \"Stunde\" mean?",
+          "options": [
+            "sparziel",
+            "my",
+            "beide",
+            "hour"
+          ],
+          "correctAnswer": "hour"
+        },
+        {
+          "id": "vocab-v3-education-b3814e50-freitag",
+          "type": "vocabulary",
+          "question": "What does \"Freitag\" mean?",
+          "options": [
+            "landschaft",
+            "and",
+            "Friday",
+            "your"
+          ],
+          "correctAnswer": "Friday"
+        },
+        {
+          "id": "vocab-v3-education-b3814e50-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "energie",
+            "schmidt",
+            "neunzig",
+            "The"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-education-b3814e50-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "nadel",
+            "romantik",
+            "spiel",
+            "is"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "fill-v3-education-b3814e50-s2-w1",
+          "type": "fill-blank",
+          "question": "Können Sie das ___ wiederholen?",
+          "options": [
+            "Ehrenamtliches",
+            "aus",
+            "bitte"
+          ],
+          "correctAnswer": "bitte"
+        },
+        {
+          "id": "fill-v3-education-b3814e50-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Prüfung ist am ___",
+          "options": [
+            "Freitag",
+            "frische",
+            "die"
+          ],
+          "correctAnswer": "Freitag"
+        },
+        {
+          "id": "trans-v3-education-b3814e50-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can you please repeat that?\"",
+          "correctAnswer": "Können Sie das bitte wiederholen?"
+        }
+      ]
+    }
+  ]
+}

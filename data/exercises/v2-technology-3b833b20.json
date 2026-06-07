@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-technology-3b833b20-s0-w0",
+          "id": "fill-v2-technology-3b833b20-s2-w0",
           "type": "fill-blank",
-          "question": "Ich ___ dein Gesicht am Bildschirm.",
+          "question": "___ hält uns zusammen.",
           "options": [
-            "und",
-            "sehe",
-            "das"
+            "Technik",
+            "Mein",
+            "Dieses"
           ],
-          "correctAnswer": "sehe"
+          "correctAnswer": "Technik"
         },
         {
           "id": "fill-v2-technology-3b833b20-s1-w0",
           "type": "fill-blank",
           "question": "Du ___ weit weg aber nah.",
           "options": [
-            "Umwelt",
-            "Brötchen",
-            "bist"
+            "tut",
+            "bist",
+            "Wochen"
           ],
           "correctAnswer": "bist"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-technology-3b833b20-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich sehe ___ Gesicht am Bildschirm.",
+          "options": [
+            "Prozess",
+            "dein",
+            "drei"
+          ],
+          "correctAnswer": "dein"
+        },
+        {
           "id": "fill-v2-technology-3b833b20-s1-w1",
           "type": "fill-blank",
           "question": "Du bist ___ weg aber nah.",
           "options": [
             "weit",
-            "Haben",
-            "möchte"
+            "Obst",
+            "Noten"
           ],
           "correctAnswer": "weit"
-        },
-        {
-          "id": "fill-v2-technology-3b833b20-s2-w1",
-          "type": "fill-blank",
-          "question": "Technik ___ uns zusammen.",
-          "options": [
-            "hält",
-            "eine",
-            "müssen"
-          ],
-          "correctAnswer": "hält"
         },
         {
           "id": "trans-v2-technology-3b833b20-s2",

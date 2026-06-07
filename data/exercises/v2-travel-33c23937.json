@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-v2-travel-33c23937-s0-w0",
+          "type": "fill-blank",
+          "question": "Der Weg ist das ___",
+          "options": [
+            "Einzelfahrkarte",
+            "wegen",
+            "Ziel"
+          ],
+          "correctAnswer": "Ziel"
+        },
+        {
           "id": "fill-v2-travel-33c23937-s2-w0",
           "type": "fill-blank",
           "question": "Wer ___ lernt sich selbst kennen.",
           "options": [
-            "frische",
-            "Milch",
-            "reist"
+            "reist",
+            "Seit",
+            "Leitstelle"
           ],
           "correctAnswer": "reist"
-        },
-        {
-          "id": "fill-v2-travel-33c23937-s1-w0",
-          "type": "fill-blank",
-          "question": "___ öffnet den Geist.",
-          "options": [
-            "Deutschland",
-            "Gesetze",
-            "Reisen"
-          ],
-          "correctAnswer": "Reisen"
         },
         {
           "id": "trans-v2-travel-33c23937-s0",
@@ -38,15 +38,15 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-travel-33c23937-s0-w1",
+          "id": "fill-v2-travel-33c23937-s2-w1",
           "type": "fill-blank",
-          "question": "Der Weg ist das ___",
+          "question": "Wer reist, ___ sich selbst kennen.",
           "options": [
-            "Deutschland",
-            "Ziel",
-            "auch"
+            "lernt",
+            "fühlte",
+            "Gemüse"
           ],
-          "correctAnswer": "Ziel"
+          "correctAnswer": "lernt"
         },
         {
           "id": "fill-v2-travel-33c23937-s1-w1",
@@ -54,8 +54,8 @@
           "question": "Reisen ___ den Geist.",
           "options": [
             "öffnet",
-            "wollen",
-            "Gesetze"
+            "neues",
+            "Schnell"
           ],
           "correctAnswer": "öffnet"
         },

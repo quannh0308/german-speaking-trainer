@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-de4d4f3b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-de4d4f3b-zwei",
+          "type": "vocabulary",
+          "question": "What does \"zwei.\" mean?",
+          "options": [
+            "zwei",
+            "a(compound)",
+            "help",
+            "Berlin"
+          ],
+          "correctAnswer": "zwei"
+        },
+        {
+          "id": "vocab-v3-education-de4d4f3b-lernen",
+          "type": "vocabulary",
+          "question": "What does \"lernen?\" mean?",
+          "options": [
+            "möchte",
+            "to learn",
+            "good",
+            "zwanzig"
+          ],
+          "correctAnswer": "to learn"
+        },
+        {
+          "id": "vocab-v3-education-de4d4f3b-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "rooms",
+            "feuerwehr",
+            "I",
+            "macht"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-education-de4d4f3b-kommst",
+          "type": "vocabulary",
+          "question": "What does \"kommst\" mean?",
+          "options": [
+            "bewegung",
+            "kunst",
+            "freut",
+            "kommst"
+          ],
+          "correctAnswer": "kommst"
+        },
+        {
+          "id": "fill-v3-education-de4d4f3b-s0-w0",
+          "type": "fill-blank",
+          "question": "___ kommst du?",
+          "options": [
+            "Woher",
+            "Händler",
+            "Schlüsseldienst"
+          ],
+          "correctAnswer": "Woher"
+        },
+        {
+          "id": "fill-v3-education-de4d4f3b-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ seit drei Monaten Deutsch.",
+          "options": [
+            "Vorsorgeuntersuchungen",
+            "lerne",
+            "Stunden"
+          ],
+          "correctAnswer": "lerne"
+        },
+        {
+          "id": "trans-v3-education-de4d4f3b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Where are you from?\"",
+          "correctAnswer": "Woher kommst du?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-de4d4f3b-monaten",
+          "type": "vocabulary",
+          "question": "What does \"Monaten\" mean?",
+          "options": [
+            "monaten",
+            "halle",
+            "verliere",
+            "he(compound)"
+          ],
+          "correctAnswer": "monaten"
+        },
+        {
+          "id": "vocab-v3-education-de4d4f3b-wir",
+          "type": "vocabulary",
+          "question": "What does \"wir\" mean?",
+          "options": [
+            "sparkonto",
+            "we",
+            "kaution",
+            "vierzehn"
+          ],
+          "correctAnswer": "we"
+        },
+        {
+          "id": "vocab-v3-education-de4d4f3b-lernen",
+          "type": "vocabulary",
+          "question": "What does \"lernen?\" mean?",
+          "options": [
+            "studenten",
+            "here",
+            "to learn",
+            "danach"
+          ],
+          "correctAnswer": "to learn"
+        },
+        {
+          "id": "vocab-v3-education-de4d4f3b-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "I",
+            "halle",
+            "he(compound)",
+            "rief"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-education-de4d4f3b-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich lerne ___ drei Monaten Deutsch.",
+          "options": [
+            "gern",
+            "seit",
+            "immer"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "fill-v3-education-de4d4f3b-s0-w1",
+          "type": "fill-blank",
+          "question": "Woher ___ du?",
+          "options": [
+            "sechzig",
+            "hin",
+            "kommst"
+          ],
+          "correctAnswer": "kommst"
+        },
+        {
+          "id": "trans-v3-education-de4d4f3b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Do you want to study together?\"",
+          "correctAnswer": "Wollen wir zusammen lernen?"
+        }
+      ]
+    }
+  ]
+}

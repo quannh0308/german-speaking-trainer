@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-a781706e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-a781706e-wissen",
+          "type": "vocabulary",
+          "question": "What does \"Wissen\" mean?",
+          "options": [
+            "wissen",
+            "konkretes",
+            "autobahn",
+            "her"
+          ],
+          "correctAnswer": "wissen"
+        },
+        {
+          "id": "vocab-v3-education-a781706e-jedes",
+          "type": "vocabulary",
+          "question": "What does \"Jedes\" mean?",
+          "options": [
+            "spare",
+            "repeat",
+            "desire",
+            "jedes"
+          ],
+          "correctAnswer": "jedes"
+        },
+        {
+          "id": "vocab-v3-education-a781706e-niemals",
+          "type": "vocabulary",
+          "question": "What does \"niemals\" mean?",
+          "options": [
+            "niemals",
+            "the",
+            "steht",
+            "prescription"
+          ],
+          "correctAnswer": "niemals"
+        },
+        {
+          "id": "vocab-v3-education-a781706e-welt",
+          "type": "vocabulary",
+          "question": "What does \"Welt.\" mean?",
+          "options": [
+            "parliament",
+            "ebenfalls",
+            "welt",
+            "gegenstände"
+          ],
+          "correctAnswer": "welt"
+        },
+        {
+          "id": "fill-v3-education-a781706e-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ist ein Fluss der niemals stehenbleibt.",
+          "options": [
+            "Für",
+            "achthundert",
+            "Wissen"
+          ],
+          "correctAnswer": "Wissen"
+        },
+        {
+          "id": "fill-v3-education-a781706e-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Buch öffnet ein Fenster zur Welt.",
+          "options": [
+            "Kann",
+            "eins",
+            "Jedes"
+          ],
+          "correctAnswer": "Jedes"
+        },
+        {
+          "id": "trans-v3-education-a781706e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Knowledge is a river that never stops.\"",
+          "correctAnswer": "Wissen ist ein Fluss der niemals stehenbleibt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-a781706e-jedes",
+          "type": "vocabulary",
+          "question": "What does \"Jedes\" mean?",
+          "options": [
+            "dieses",
+            "jedes",
+            "trinke",
+            "politicians"
+          ],
+          "correctAnswer": "jedes"
+        },
+        {
+          "id": "vocab-v3-education-a781706e-wissen",
+          "type": "vocabulary",
+          "question": "What does \"Wissen\" mean?",
+          "options": [
+            "nehmen",
+            "deutsch",
+            "anlagemöglichkeit",
+            "wissen"
+          ],
+          "correctAnswer": "wissen"
+        },
+        {
+          "id": "vocab-v3-education-a781706e-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "is",
+            "helfen",
+            "ausgeglichen",
+            "haben"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-education-a781706e-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "fünfzehn",
+            "übernimmt",
+            "the",
+            "gesundheitscheck"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-education-a781706e-s2-w1",
+          "type": "fill-blank",
+          "question": "Im Lernen ___ wir uns selbst.",
+          "options": [
+            "Langsam",
+            "finden",
+            "Lernen"
+          ],
+          "correctAnswer": "finden"
+        },
+        {
+          "id": "fill-v3-education-a781706e-s1-w1",
+          "type": "fill-blank",
+          "question": "Jedes ___ öffnet ein Fenster zur Welt.",
+          "options": [
+            "Lernen",
+            "Buch",
+            "endlich"
+          ],
+          "correctAnswer": "Buch"
+        },
+        {
+          "id": "trans-v3-education-a781706e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"In learning we find ourselves.\"",
+          "correctAnswer": "Im Lernen finden wir uns selbst."
+        }
+      ]
+    }
+  ]
+}

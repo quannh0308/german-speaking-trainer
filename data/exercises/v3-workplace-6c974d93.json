@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-6c974d93",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-6c974d93-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "jahren",
+            "band",
+            "spät",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-6c974d93-drucker",
+          "type": "vocabulary",
+          "question": "What does \"Drucker\" mean?",
+          "options": [
+            "he(compound)",
+            "hauptstraße",
+            "gerät",
+            "haustür"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-workplace-6c974d93-spinnt",
+          "type": "vocabulary",
+          "question": "What does \"spinnt\" mean?",
+          "options": [
+            "gedanken",
+            "spinnt",
+            "fühlte",
+            "nervös"
+          ],
+          "correctAnswer": "spinnt"
+        },
+        {
+          "id": "vocab-v3-workplace-6c974d93-niemand",
+          "type": "vocabulary",
+          "question": "What does \"niemand\" mean?",
+          "options": [
+            "I(compound)",
+            "nervös",
+            "fluss",
+            "niemand"
+          ],
+          "correctAnswer": "niemand"
+        },
+        {
+          "id": "fill-v3-workplace-6c974d93-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ einfach im anderen Stockwerk.",
+          "options": [
+            "drucke",
+            "schlägt",
+            "tut"
+          ],
+          "correctAnswer": "drucke"
+        },
+        {
+          "id": "fill-v3-workplace-6c974d93-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ rot aber niemand weiß warum.",
+          "options": [
+            "Dein",
+            "hinein",
+            "blinkt"
+          ],
+          "correctAnswer": "blinkt"
+        },
+        {
+          "id": "trans-v3-workplace-6c974d93-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The printer is acting up again.\"",
+          "correctAnswer": "Der Drucker spinnt mal wieder."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-6c974d93-spinnt",
+          "type": "vocabulary",
+          "question": "What does \"spinnt\" mean?",
+          "options": [
+            "klopft",
+            "durch",
+            "spinnt",
+            "beratung"
+          ],
+          "correctAnswer": "spinnt"
+        },
+        {
+          "id": "vocab-v3-workplace-6c974d93-einfach",
+          "type": "vocabulary",
+          "question": "What does \"einfach\" mean?",
+          "options": [
+            "ausgeglichen",
+            "wintermantel",
+            "einfach",
+            "heruntergeladen"
+          ],
+          "correctAnswer": "einfach"
+        },
+        {
+          "id": "vocab-v3-workplace-6c974d93-drucker",
+          "type": "vocabulary",
+          "question": "What does \"Drucker\" mean?",
+          "options": [
+            "he(compound)",
+            "bis",
+            "hatte",
+            "hin"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-workplace-6c974d93-warum",
+          "type": "vocabulary",
+          "question": "What does \"warum.\" mean?",
+          "options": [
+            "leben",
+            "climate law",
+            "dem",
+            "why"
+          ],
+          "correctAnswer": "why"
+        },
+        {
+          "id": "fill-v3-workplace-6c974d93-s1-w1",
+          "type": "fill-blank",
+          "question": "Es blinkt rot ___ niemand weiß warum.",
+          "options": [
+            "riesig",
+            "aber",
+            "Gehalt"
+          ],
+          "correctAnswer": "aber"
+        },
+        {
+          "id": "fill-v3-workplace-6c974d93-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich drucke ___ im anderen Stockwerk.",
+          "options": [
+            "einfach",
+            "Sonnenlicht",
+            "weitere"
+          ],
+          "correctAnswer": "einfach"
+        },
+        {
+          "id": "trans-v3-workplace-6c974d93-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I'll just print on another floor.\"",
+          "correctAnswer": "Ich drucke einfach im anderen Stockwerk."
+        }
+      ]
+    }
+  ]
+}

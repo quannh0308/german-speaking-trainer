@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-daily-8c5f375e-s0-w0",
+          "id": "fill-easy-daily-8c5f375e-s2-w0",
           "type": "fill-blank",
-          "question": "Ich ___ um sieben Uhr auf.",
+          "question": "Das ___ ist heute sehr schön.",
           "options": [
-            "Brot",
-            "stehe",
-            "wichtig"
+            "wiederholen",
+            "Wetter",
+            "Gute"
           ],
-          "correctAnswer": "stehe"
+          "correctAnswer": "Wetter"
         },
         {
-          "id": "fill-easy-daily-8c5f375e-s3-w0",
+          "id": "fill-easy-daily-8c5f375e-s1-w0",
           "type": "fill-blank",
-          "question": "Am ___ spiele ich gerne Gitarre.",
+          "question": "___ Mutter kauft Obst im Markt.",
           "options": [
-            "Haben",
-            "ich",
-            "Abend"
+            "Zug",
+            "Aber",
+            "Meine"
           ],
-          "correctAnswer": "Abend"
+          "correctAnswer": "Meine"
         },
         {
           "id": "trans-easy-daily-8c5f375e-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-daily-8c5f375e-s3-w1",
+          "id": "fill-easy-daily-8c5f375e-s0-w1",
           "type": "fill-blank",
-          "question": "Am Abend ___ ich gerne Gitarre.",
+          "question": "Ich stehe um ___ Uhr auf.",
           "options": [
-            "Bundestag",
-            "spiele",
-            "Karte"
+            "Bestanden",
+            "Morgen",
+            "sieben"
           ],
-          "correctAnswer": "spiele"
+          "correctAnswer": "sieben"
         },
         {
-          "id": "fill-easy-daily-8c5f375e-s2-w1",
+          "id": "fill-easy-daily-8c5f375e-s1-w1",
           "type": "fill-blank",
-          "question": "Das Wetter ist ___ sehr schön.",
+          "question": "Meine ___ kauft Obst im Markt.",
           "options": [
-            "Die",
-            "heute",
-            "Heute"
+            "Mutter",
+            "nach",
+            "zur"
           ],
-          "correctAnswer": "heute"
+          "correctAnswer": "Mutter"
         },
         {
           "id": "trans-easy-daily-8c5f375e-s2",

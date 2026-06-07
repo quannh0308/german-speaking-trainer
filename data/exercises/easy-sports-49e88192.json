@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-sports-49e88192-s0-w0",
+          "id": "fill-easy-sports-49e88192-s2-w0",
           "type": "fill-blank",
-          "question": "Ich ___ gerne Fußball.",
+          "question": "Wir ___ Fahrrad im Park.",
           "options": [
-            "spiele",
-            "Umwelt",
-            "Alle"
+            "Fenster",
+            "riesig",
+            "fahren"
           ],
-          "correctAnswer": "spiele"
+          "correctAnswer": "fahren"
         },
         {
-          "id": "fill-easy-sports-49e88192-s3-w0",
+          "id": "fill-easy-sports-49e88192-s1-w0",
           "type": "fill-blank",
-          "question": "___ wandert gerne in den Bergen.",
+          "question": "Du ___ im Wasser.",
           "options": [
-            "Politiker",
-            "Anna",
-            "Umwelt"
+            "durch",
+            "Das",
+            "schwimmst"
           ],
-          "correctAnswer": "Anna"
+          "correctAnswer": "schwimmst"
         },
         {
           "id": "trans-easy-sports-49e88192-s0",
@@ -43,21 +43,21 @@
           "question": "Wir fahren ___ im Park.",
           "options": [
             "Fahrrad",
-            "Alle",
-            "von"
+            "ziehen",
+            "Freitag"
           ],
           "correctAnswer": "Fahrrad"
         },
         {
-          "id": "fill-easy-sports-49e88192-s3-w1",
+          "id": "fill-easy-sports-49e88192-s1-w1",
           "type": "fill-blank",
-          "question": "Anna ___ gerne in den Bergen.",
+          "question": "Du schwimmst im ___",
           "options": [
-            "wandert",
-            "bitte",
-            "wichtig"
+            "brauchst",
+            "Wasser",
+            "kleine"
           ],
-          "correctAnswer": "wandert"
+          "correctAnswer": "Wasser"
         },
         {
           "id": "trans-easy-sports-49e88192-s2",

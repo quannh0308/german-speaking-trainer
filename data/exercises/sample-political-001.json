@@ -5,63 +5,52 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "vocab-sample-political-001-ist",
+          "id": "vocab-sample-political-001-für",
           "type": "vocabulary",
-          "question": "What does \"ist\" mean?",
+          "question": "What does \"für\" mean?",
           "options": [
-            "milk",
-            "euro",
-            "rolls",
-            "is"
+            "erde",
+            "letzte",
+            "wegen",
+            "for"
           ],
-          "correctAnswer": "is"
+          "correctAnswer": "for"
         },
         {
-          "id": "vocab-sample-political-001-das",
+          "id": "vocab-sample-political-001-der",
           "type": "vocabulary",
-          "question": "What does \"das\" mean?",
+          "question": "What does \"Der\" mean?",
           "options": [
-            "Today",
-            "work together",
+            "The",
+            "nächsten",
+            "to go(compound)",
+            "teufel"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-sample-political-001-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "ton",
             "the",
-            "and"
+            "steht",
+            "münchen"
           ],
           "correctAnswer": "the"
         },
         {
-          "id": "vocab-sample-political-001-müssen",
+          "id": "vocab-sample-political-001-über",
           "type": "vocabulary",
-          "question": "What does \"müssen\" mean?",
+          "question": "What does \"über\" mean?",
           "options": [
-            "Have",
-            "parties",
-            "a",
-            "must"
+            "vorsorgeuntersuchungen",
+            "gesundheitscheck",
+            "neunzig",
+            "about"
           ],
-          "correctAnswer": "must"
-        },
-        {
-          "id": "vocab-sample-political-001-zusammenarbeiten",
-          "type": "vocabulary",
-          "question": "What does \"zusammenarbeiten\" mean?",
-          "options": [
-            "Good",
-            "also",
-            "work together",
-            "important"
-          ],
-          "correctAnswer": "work together"
-        },
-        {
-          "id": "fill-sample-political-001-s1-w0",
-          "type": "fill-blank",
-          "question": "___ sprechen wir über das Klimagesetz. Es ist sehr wichtig für die Umwelt.",
-          "options": [
-            "Heute",
-            "alles",
-            "Parlament"
-          ],
-          "correctAnswer": "Heute"
+          "correctAnswer": "about"
         },
         {
           "id": "fill-sample-political-001-s0-w0",
@@ -69,10 +58,21 @@
           "question": "Der ___ ist das Parlament von Deutschland. Hier machen die Politiker neue Gesetze.",
           "options": [
             "Bundestag",
-            "wir",
-            "sprechen"
+            "Kampf",
+            "zittern"
           ],
           "correctAnswer": "Bundestag"
+        },
+        {
+          "id": "fill-sample-political-001-s1-w0",
+          "type": "fill-blank",
+          "question": "___ sprechen wir über das Klimagesetz. Es ist sehr wichtig für die Umwelt.",
+          "options": [
+            "reklamieren",
+            "sein",
+            "Heute"
+          ],
+          "correctAnswer": "Heute"
         },
         {
           "id": "trans-sample-political-001-s0",
@@ -86,61 +86,61 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "vocab-sample-political-001-wollen",
+          "id": "vocab-sample-political-001-wir",
           "type": "vocabulary",
-          "question": "What does \"wollen\" mean?",
+          "question": "What does \"wir\" mean?",
           "options": [
-            "make",
-            "Bundestag",
-            "want",
-            "Have"
-          ],
-          "correctAnswer": "want"
-        },
-        {
-          "id": "vocab-sample-political-001-sehr",
-          "type": "vocabulary",
-          "question": "What does \"sehr\" mean?",
-          "options": [
-            "you",
-            "and",
-            "day",
-            "very"
-          ],
-          "correctAnswer": "very"
-        },
-        {
-          "id": "vocab-sample-political-001-bürger",
-          "type": "vocabulary",
-          "question": "What does \"Bürger\" mean?",
-          "options": [
-            "citizens",
-            "about",
+            "fast/quick",
+            "reduziert",
             "we",
-            "of"
+            "läuft"
           ],
-          "correctAnswer": "citizens"
+          "correctAnswer": "we"
         },
         {
-          "id": "vocab-sample-political-001-das",
+          "id": "vocab-sample-political-001-von",
           "type": "vocabulary",
-          "question": "What does \"das\" mean?",
+          "question": "What does \"von\" mean?",
           "options": [
-            "want",
-            "parties",
-            "the",
-            "and"
+            "kehrt",
+            "basilikum",
+            "of",
+            "fünfzig"
           ],
-          "correctAnswer": "the"
+          "correctAnswer": "of"
+        },
+        {
+          "id": "vocab-sample-political-001-deutschland",
+          "type": "vocabulary",
+          "question": "What does \"Deutschland\" mean?",
+          "options": [
+            "to pay",
+            "Germany",
+            "öffnen",
+            "the"
+          ],
+          "correctAnswer": "Germany"
+        },
+        {
+          "id": "vocab-sample-political-001-bundestag",
+          "type": "vocabulary",
+          "question": "What does \"Bundestag\" mean?",
+          "options": [
+            "bis",
+            "wärme",
+            "Bundestag",
+            "milk"
+          ],
+          "correctAnswer": "Bundestag"
         },
         {
           "id": "fill-sample-political-001-s0-w1",
           "type": "fill-blank",
           "question": "Der Bundestag ist das ___ von Deutschland. Hier machen die Politiker neue Gesetze.",
           "options": [
-            "Tag",
-            "Guten",
-            "Parlament"
+            "Hast",
+            "Parlament",
+            "Feuerwehr"
           ],
           "correctAnswer": "Parlament"
         },
@@ -149,9 +149,9 @@
           "type": "fill-blank",
           "question": "Heute ___ wir über das Klimagesetz. Es ist sehr wichtig für die Umwelt.",
           "options": [
+            "eigenen",
             "sprechen",
-            "Karte",
-            "Tag"
+            "möglichst"
           ],
           "correctAnswer": "sprechen"
         },

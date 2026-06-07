@@ -1,0 +1,151 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-healthcare-d87e472b",
+    "sk": "META",
+    "id": "v3-healthcare-d87e472b",
+    "title": "Therapie",
+    "englishTitle": "Therapy",
+    "topic": "healthcare",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:14.608Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-healthcare-d87e472b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich habe Kopfschmerzen seit gestern.",
+      "englishTranslation": "I have had a headache since yesterday.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "habe",
+          "english": "have",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Kopfschmerzen",
+          "english": "headache",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "seit",
+          "english": "since",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gestern",
+          "english": "yesterday",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-d87e472b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Arzt verschreibt mir Tabletten.",
+      "englishTranslation": "The doctor prescribes me tablets.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Arzt",
+          "english": "doctor",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "verschreibt",
+          "english": "prescribes",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mir",
+          "english": "me",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tabletten",
+          "english": "tablets",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-d87e472b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich muss dreimal täglich eine Tablette nehmen.",
+      "englishTranslation": "I have to take a tablet three times daily.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "muss",
+          "english": "must",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "dreimal",
+          "english": "three times",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "täglich",
+          "english": "daily",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Tablette",
+          "english": "tablet",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "nehmen",
+          "english": "take",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    }
+  ]
+}

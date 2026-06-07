@@ -1,0 +1,216 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-01f4faf4",
+    "sk": "META",
+    "id": "v3-shopping-01f4faf4",
+    "title": "Reklamation",
+    "englishTitle": "Complaint",
+    "topic": "shopping",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 250,
+    "voiceId": "Hannah",
+    "tone": "formal",
+    "createdAt": "2026-06-07T18:09:02.285Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-01f4faf4",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich möchte diesen Artikel reklamieren.",
+      "englishTranslation": "I would like to make a complaint about this item.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "möchte",
+          "english": "möchte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "diesen",
+          "english": "diesen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Artikel",
+          "english": "artikel",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "reklamieren.",
+          "english": "reklamieren",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-01f4faf4",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das Gerät funktioniert seit dem Kauf nicht richtig.",
+      "englishTranslation": "The device has not been working properly since purchase.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Gerät",
+          "english": "gerät",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "funktioniert",
+          "english": "funktioniert",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "seit",
+          "english": "seit",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "dem",
+          "english": "dem",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Kauf",
+          "english": "kauf",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "richtig.",
+          "english": "richtig",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-01f4faf4",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Hier ist meine Quittung vom dritten Mai.",
+      "englishTranslation": "Here is my receipt from the third of May.",
+      "words": [
+        {
+          "german": "Hier",
+          "english": "here",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "meine",
+          "english": "meine",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Quittung",
+          "english": "quittung",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "vom",
+          "english": "vom",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "dritten",
+          "english": "dritten",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Mai.",
+          "english": "mai",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-01f4faf4",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich hätte gerne eine Erstattung.",
+      "englishTranslation": "I would like a refund.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hätte",
+          "english": "hätte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gerne",
+          "english": "gerne",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Erstattung.",
+          "english": "erstattung",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

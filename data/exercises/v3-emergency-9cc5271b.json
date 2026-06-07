@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergency-9cc5271b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-9cc5271b-gibt",
+          "type": "vocabulary",
+          "question": "What does \"gibt\" mean?",
+          "options": [
+            "is",
+            "sekunden",
+            "is(compound)",
+            "langsam"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-emergency-9cc5271b-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "tisch",
+            "allen",
+            "an",
+            "with"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "vocab-v3-emergency-9cc5271b-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "niemals",
+            "is",
+            "als",
+            "trainieren"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-emergency-9cc5271b-auf",
+          "type": "vocabulary",
+          "question": "What does \"auf\" mean?",
+          "options": [
+            "on",
+            "sanierungen",
+            "help",
+            "how"
+          ],
+          "correctAnswer": "on"
+        },
+        {
+          "id": "fill-v3-emergency-9cc5271b-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ist der ___ Notausgang?",
+          "options": [
+            "nächste",
+            "schicken",
+            "gehen"
+          ],
+          "correctAnswer": "nächste"
+        },
+        {
+          "id": "fill-v3-emergency-9cc5271b-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ einen Unfall auf der Autobahn.",
+          "options": [
+            "Glück",
+            "europaweite",
+            "gibt"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "trans-v3-emergency-9cc5271b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Please call an ambulance!\"",
+          "correctAnswer": "Rufen Sie bitte einen Krankenwagen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-9cc5271b-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "keinen",
+            "please",
+            "energetische",
+            "vielen"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-emergency-9cc5271b-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "an",
+            "to/after",
+            "passiert",
+            "kunst"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "vocab-v3-emergency-9cc5271b-unfall",
+          "type": "vocabulary",
+          "question": "What does \"Unfall\" mean?",
+          "options": [
+            "accident",
+            "warte",
+            "piano",
+            "gilt"
+          ],
+          "correctAnswer": "accident"
+        },
+        {
+          "id": "vocab-v3-emergency-9cc5271b-nächste",
+          "type": "vocabulary",
+          "question": "What does \"nächste\" mean?",
+          "options": [
+            "mindestens",
+            "nearest",
+            "endet",
+            "vorsorgeuntersuchungen"
+          ],
+          "correctAnswer": "nearest"
+        },
+        {
+          "id": "fill-v3-emergency-9cc5271b-s0-w1",
+          "type": "fill-blank",
+          "question": "Rufen Sie ___ einen Krankenwagen!",
+          "options": [
+            "Wann",
+            "Welt",
+            "bitte"
+          ],
+          "correctAnswer": "bitte"
+        },
+        {
+          "id": "fill-v3-emergency-9cc5271b-s1-w1",
+          "type": "fill-blank",
+          "question": "Es gibt ___ Unfall auf der Autobahn.",
+          "options": [
+            "helfen",
+            "einen",
+            "Landstraße"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "trans-v3-emergency-9cc5271b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the nearest emergency exit?\"",
+          "correctAnswer": "Wo ist der nächste Notausgang?"
+        }
+      ]
+    }
+  ]
+}

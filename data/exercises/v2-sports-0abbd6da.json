@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ ist der Schlüssel.",
           "options": [
-            "müssen",
-            "Klimagesetz",
-            "Disziplin"
+            "Disziplin",
+            "ruhig",
+            "Großmutter"
           ],
           "correctAnswer": "Disziplin"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Ich ___ jeden Morgen.",
           "options": [
-            "bitte",
-            "zwei",
-            "trainiere"
+            "ärztliche",
+            "trainiere",
+            "Frühling"
           ],
           "correctAnswer": "trainiere"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-sports-0abbd6da-s1-w1",
-          "type": "fill-blank",
-          "question": "Ich trainiere ___ Morgen.",
-          "options": [
-            "jeden",
-            "Kann",
-            "bezahlen"
-          ],
-          "correctAnswer": "jeden"
-        },
-        {
           "id": "fill-v2-sports-0abbd6da-s3-w1",
           "type": "fill-blank",
           "question": "Erfolg ___ Geduld.",
           "options": [
-            "Sie",
-            "Parteien",
-            "braucht"
+            "jetzt",
+            "braucht",
+            "Genitiv"
           ],
           "correctAnswer": "braucht"
+        },
+        {
+          "id": "fill-v2-sports-0abbd6da-s2-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ sind klar.",
+          "options": [
+            "Möglichkeiten",
+            "Glückwunsch",
+            "Ziele"
+          ],
+          "correctAnswer": "Ziele"
         },
         {
           "id": "trans-v2-sports-0abbd6da-s2",

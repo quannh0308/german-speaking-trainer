@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-56a77886",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-56a77886-war",
+          "type": "vocabulary",
+          "question": "What does \"war\" mean?",
+          "options": [
+            "monatlichen",
+            "private",
+            "war",
+            "ereignete"
+          ],
+          "correctAnswer": "war"
+        },
+        {
+          "id": "vocab-v3-finance-56a77886-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "for",
+            "total",
+            "old",
+            "bestimmten"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-finance-56a77886-gerade",
+          "type": "vocabulary",
+          "question": "What does \"gerade\" mean?",
+          "options": [
+            "her",
+            "gerade",
+            "work",
+            "parties"
+          ],
+          "correctAnswer": "gerade"
+        },
+        {
+          "id": "vocab-v3-finance-56a77886-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "alles",
+            "a",
+            "he(compound)",
+            "tee"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "fill-v3-finance-56a77886-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ sofort einen Plan machen.",
+          "options": [
+            "läuft",
+            "Mein",
+            "muss"
+          ],
+          "correctAnswer": "muss"
+        },
+        {
+          "id": "fill-v3-finance-56a77886-s1-w0",
+          "type": "fill-blank",
+          "question": "Das war ___ in meinem Budget.",
+          "options": [
+            "ausgedacht",
+            "Ihnen",
+            "nicht"
+          ],
+          "correctAnswer": "nicht"
+        },
+        {
+          "id": "trans-v3-finance-56a77886-s0",
+          "type": "listening",
+          "question": "Translate to German: \"A thousand euros for the heating repair!\"",
+          "correctAnswer": "Tausend Euro für die Heizungsreparatur!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-56a77886-heizungsreparatur",
+          "type": "vocabulary",
+          "question": "What does \"Heizungsreparatur!\" mean?",
+          "options": [
+            "heizungsreparatur",
+            "tage",
+            "stockwerk",
+            "I"
+          ],
+          "correctAnswer": "heizungsreparatur"
+        },
+        {
+          "id": "vocab-v3-finance-56a77886-plan",
+          "type": "vocabulary",
+          "question": "What does \"Plan\" mean?",
+          "options": [
+            "he(compound)",
+            "he(compound)",
+            "plan",
+            "bist"
+          ],
+          "correctAnswer": "plan"
+        },
+        {
+          "id": "vocab-v3-finance-56a77886-reichen",
+          "type": "vocabulary",
+          "question": "What does \"reichen\" mean?",
+          "options": [
+            "über",
+            "deutschland",
+            "folgen",
+            "reichen"
+          ],
+          "correctAnswer": "reichen"
+        },
+        {
+          "id": "vocab-v3-finance-56a77886-budget",
+          "type": "vocabulary",
+          "question": "What does \"Budget.\" mean?",
+          "options": [
+            "bekam",
+            "budget",
+            "schaffen",
+            "überstanden"
+          ],
+          "correctAnswer": "budget"
+        },
+        {
+          "id": "fill-v3-finance-56a77886-s3-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ reichen gerade so.",
+          "options": [
+            "Ziel",
+            "sechshunderttausend",
+            "Ersparnisse"
+          ],
+          "correctAnswer": "Ersparnisse"
+        },
+        {
+          "id": "fill-v3-finance-56a77886-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich muss ___ einen Plan machen.",
+          "options": [
+            "auch",
+            "gewartet",
+            "sofort"
+          ],
+          "correctAnswer": "sofort"
+        },
+        {
+          "id": "trans-v3-finance-56a77886-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I must make a plan immediately.\"",
+          "correctAnswer": "Ich muss sofort einen Plan machen."
+        }
+      ]
+    }
+  ]
+}

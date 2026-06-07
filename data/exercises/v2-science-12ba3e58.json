@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-science-12ba3e58-s0-w0",
-          "type": "fill-blank",
-          "question": "Der ___ wird dunkel.",
-          "options": [
-            "Danke",
-            "möchte",
-            "Himmel"
-          ],
-          "correctAnswer": "Himmel"
-        },
-        {
           "id": "fill-v2-science-12ba3e58-s1-w0",
           "type": "fill-blank",
           "question": "Ein ___ erhellt die Nacht!",
           "options": [
-            "Haben",
-            "Blitz",
-            "möchte"
+            "Krankenkasse",
+            "halfen",
+            "Blitz"
           ],
           "correctAnswer": "Blitz"
+        },
+        {
+          "id": "fill-v2-science-12ba3e58-s3-w0",
+          "type": "fill-blank",
+          "question": "Der ___ prasselt auf das Dach.",
+          "options": [
+            "Stille",
+            "Regen",
+            "spinnt"
+          ],
+          "correctAnswer": "Regen"
         },
         {
           "id": "trans-v2-science-12ba3e58-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-science-12ba3e58-s1-w1",
+          "id": "fill-v2-science-12ba3e58-s3-w1",
           "type": "fill-blank",
-          "question": "Ein Blitz ___ die Nacht!",
+          "question": "Der Regen ___ auf das Dach.",
           "options": [
-            "für",
-            "alles",
-            "erhellt"
+            "wächst",
+            "Party",
+            "prasselt"
           ],
-          "correctAnswer": "erhellt"
+          "correctAnswer": "prasselt"
         },
         {
           "id": "fill-v2-science-12ba3e58-s0-w1",
           "type": "fill-blank",
           "question": "Der Himmel ___ dunkel.",
           "options": [
-            "Bürger",
-            "Kann",
-            "wird"
+            "wird",
+            "beruflich",
+            "Lächeln"
           ],
           "correctAnswer": "wird"
         },

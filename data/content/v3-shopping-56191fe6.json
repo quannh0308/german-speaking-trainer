@@ -1,0 +1,163 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-56191fe6",
+    "sk": "META",
+    "id": "v3-shopping-56191fe6",
+    "title": "Online bestellen",
+    "englishTitle": "Ordering Online",
+    "topic": "shopping",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 180,
+    "voiceId": "Daniel",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.285Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-56191fe6",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich bestelle fast alles im Internet.",
+      "englishTranslation": "I order almost everything online.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bestelle",
+          "english": "bestelle",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fast",
+          "english": "fast",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "alles",
+          "english": "alles",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Internet.",
+          "english": "internet",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-56191fe6",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Lieferung kommt meistens am nächsten Tag.",
+      "englishTranslation": "Delivery usually comes the next day.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Lieferung",
+          "english": "lieferung",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kommt",
+          "english": "kommt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "meistens",
+          "english": "meistens",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "am",
+          "english": "am",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "nächsten",
+          "english": "nächsten",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Tag.",
+          "english": "tag",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-56191fe6",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Rücksendung ist zum Glück kostenlos.",
+      "englishTranslation": "Returns are luckily free.",
+      "words": [
+        {
+          "german": "Rücksendung",
+          "english": "rücksendung",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zum",
+          "english": "zum",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Glück",
+          "english": "glück",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "kostenlos.",
+          "english": "kostenlos",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

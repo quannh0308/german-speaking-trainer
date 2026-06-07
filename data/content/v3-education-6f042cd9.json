@@ -1,0 +1,228 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-6f042cd9",
+    "sk": "META",
+    "id": "v3-education-6f042cd9",
+    "title": "Deutsche Grammatik",
+    "englishTitle": "German Grammar",
+    "topic": "education",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 270,
+    "voiceId": "Daniel",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:02.293Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-6f042cd9",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Dativ ist dem Genitiv sein Tod.",
+      "englishTranslation": "The dative is the death of the genitive.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Dativ",
+          "english": "dativ",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "dem",
+          "english": "dem",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Genitiv",
+          "english": "genitiv",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sein",
+          "english": "his",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Tod.",
+          "english": "tod",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-education-6f042cd9",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wer hat sich den Konjunktiv Zwei ausgedacht?",
+      "englishTranslation": "Who came up with the subjunctive two?",
+      "words": [
+        {
+          "german": "Wer",
+          "english": "who",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hat",
+          "english": "has",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sich",
+          "english": "sich",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Konjunktiv",
+          "english": "konjunktiv",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Zwei",
+          "english": "zwei",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "ausgedacht?",
+          "english": "ausgedacht",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-education-6f042cd9",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Trennbare Verben sind wie ein Puzzle.",
+      "englishTranslation": "Separable verbs are like a puzzle.",
+      "words": [
+        {
+          "german": "Trennbare",
+          "english": "trennbare",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Verben",
+          "english": "verben",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wie",
+          "english": "how",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Puzzle.",
+          "english": "puzzle",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-education-6f042cd9",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich verstehe es erst beim dritten Mal.",
+      "englishTranslation": "I only understand it the third time.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "verstehe",
+          "english": "verstehe",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "es",
+          "english": "es",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "erst",
+          "english": "erst",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "beim",
+          "english": "beim",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "dritten",
+          "english": "dritten",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Mal.",
+          "english": "mal",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

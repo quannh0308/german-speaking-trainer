@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-315af3fc",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-315af3fc-anlage",
+          "type": "vocabulary",
+          "question": "What does \"Anlage\" mean?",
+          "options": [
+            "he(compound)",
+            "wenigstens",
+            "fahrgastrechten",
+            "anlage"
+          ],
+          "correctAnswer": "anlage"
+        },
+        {
+          "id": "vocab-v3-finance-315af3fc-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "I",
+            "gesehen",
+            "letzte",
+            "links"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-315af3fc-verdient",
+          "type": "vocabulary",
+          "question": "What does \"verdient\" mean?",
+          "options": [
+            "verdient",
+            "einkaufswagen",
+            "gibt",
+            "bewegung"
+          ],
+          "correctAnswer": "verdient"
+        },
+        {
+          "id": "vocab-v3-finance-315af3fc-verstehe",
+          "type": "vocabulary",
+          "question": "What does \"verstehe\" mean?",
+          "options": [
+            "he(compound)",
+            "etf-sparpläne",
+            "verstehe",
+            "bringt"
+          ],
+          "correctAnswer": "verstehe"
+        },
+        {
+          "id": "fill-v3-finance-315af3fc-s1-w0",
+          "type": "fill-blank",
+          "question": "Was zum ___ ist eine Anlage N?",
+          "options": [
+            "Zeit",
+            "Teufel",
+            "stolz"
+          ],
+          "correctAnswer": "Teufel"
+        },
+        {
+          "id": "fill-v3-finance-315af3fc-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Steuerberater verdient mehr als ich spare.",
+          "options": [
+            "dieses",
+            "Mein",
+            "Gleis"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v3-finance-315af3fc-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I simply don't understand this form.\"",
+          "correctAnswer": "Ich verstehe dieses Formular einfach nicht."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-315af3fc-was",
+          "type": "vocabulary",
+          "question": "What does \"Was\" mean?",
+          "options": [
+            "to pay",
+            "what",
+            "he(compound)",
+            "still"
+          ],
+          "correctAnswer": "what"
+        },
+        {
+          "id": "vocab-v3-finance-315af3fc-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "a",
+            "atemzug",
+            "I(compound)",
+            "rente"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-finance-315af3fc-einfach",
+          "type": "vocabulary",
+          "question": "What does \"einfach\" mean?",
+          "options": [
+            "bezahlen",
+            "gedanken",
+            "einfach",
+            "vierzehn"
+          ],
+          "correctAnswer": "einfach"
+        },
+        {
+          "id": "vocab-v3-finance-315af3fc-verdient",
+          "type": "vocabulary",
+          "question": "What does \"verdient\" mean?",
+          "options": [
+            "okay",
+            "he(compound)",
+            "erde",
+            "verdient"
+          ],
+          "correctAnswer": "verdient"
+        },
+        {
+          "id": "fill-v3-finance-315af3fc-s1-w1",
+          "type": "fill-blank",
+          "question": "Was zum Teufel ist ___ Anlage N?",
+          "options": [
+            "eine",
+            "lernen",
+            "zehnmal"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "fill-v3-finance-315af3fc-s2-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ verdient mehr als ich spare.",
+          "options": [
+            "Reihe",
+            "Steuerberater",
+            "einfach"
+          ],
+          "correctAnswer": "Steuerberater"
+        },
+        {
+          "id": "trans-v3-finance-315af3fc-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My tax advisor earns more than I save.\"",
+          "correctAnswer": "Mein Steuerberater verdient mehr als ich spare."
+        }
+      ]
+    }
+  ]
+}

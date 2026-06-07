@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-transportation-eb0ffa24",
+    "sk": "META",
+    "id": "v3-transportation-eb0ffa24",
+    "title": "Nach dem Weg fragen",
+    "englishTitle": "Asking for Directions",
+    "topic": "transportation",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 190,
+    "voiceId": "Hannah",
+    "tone": "conversational",
+    "createdAt": "2026-06-07T18:09:02.289Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-transportation-eb0ffa24",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Entschuldigung, wie komme ich zum Bahnhof?",
+      "englishTranslation": "Excuse me, how do I get to the train station?",
+      "words": [
+        {
+          "german": "Entschuldigung,",
+          "english": "entschuldigung",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wie",
+          "english": "how",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "komme",
+          "english": "komme",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zum",
+          "english": "zum",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Bahnhof?",
+          "english": "bahnhof",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-eb0ffa24",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Gehen Sie geradeaus und dann links.",
+      "englishTranslation": "Go straight ahead and then left.",
+      "words": [
+        {
+          "german": "Gehen",
+          "english": "to go",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "geradeaus",
+          "english": "geradeaus",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "dann",
+          "english": "dann",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "links.",
+          "english": "links",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-eb0ffa24",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Es sind ungefähr zehn Minuten zu Fuß.",
+      "englishTranslation": "It's about ten minutes on foot.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "es",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ungefähr",
+          "english": "ungefähr",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zehn",
+          "english": "zehn",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Minuten",
+          "english": "minuten",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Fuß.",
+          "english": "fuß",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

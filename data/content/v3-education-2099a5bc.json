@@ -1,0 +1,234 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-2099a5bc",
+    "sk": "META",
+    "id": "v3-education-2099a5bc",
+    "title": "Mein Lieblingslehrer",
+    "englishTitle": "My Favorite Teacher",
+    "topic": "education",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 280,
+    "voiceId": "Vicki",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:02.295Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-2099a5bc",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Herr Schmidt war mein Deutschlehrer in der achten Klasse.",
+      "englishTranslation": "Mr. Schmidt was my German teacher in eighth grade.",
+      "words": [
+        {
+          "german": "Herr",
+          "english": "herr",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schmidt",
+          "english": "schmidt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "war",
+          "english": "war",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mein",
+          "english": "my",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Deutschlehrer",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "achten",
+          "english": "achten",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Klasse.",
+          "english": "klasse",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-education-2099a5bc",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Er machte jede Stunde zu einem Abenteuer.",
+      "englishTranslation": "He made every class an adventure.",
+      "words": [
+        {
+          "german": "Er",
+          "english": "He",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "machte",
+          "english": "machte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "jede",
+          "english": "jede",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Stunde",
+          "english": "stunde",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "einem",
+          "english": "a",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Abenteuer.",
+          "english": "he(compound)",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-education-2099a5bc",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Durch ihn entdeckte ich meine Liebe zum Lesen.",
+      "englishTranslation": "Through him I discovered my love of reading.",
+      "words": [
+        {
+          "german": "Durch",
+          "english": "durch",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ihn",
+          "english": "ihn",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "entdeckte",
+          "english": "entdeckte",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "meine",
+          "english": "meine",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Liebe",
+          "english": "love",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "zum",
+          "english": "zum",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Lesen.",
+          "english": "to read",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-education-2099a5bc",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Gute Lehrer verändern Leben.",
+      "englishTranslation": "Good teachers change lives.",
+      "words": [
+        {
+          "german": "Gute",
+          "english": "gute",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Lehrer",
+          "english": "teacher",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "verändern",
+          "english": "verändern",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Leben.",
+          "english": "leben",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

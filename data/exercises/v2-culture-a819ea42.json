@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-culture-a819ea42-s2-w0",
+          "id": "fill-v2-culture-a819ea42-s0-w0",
           "type": "fill-blank",
-          "question": "Das ___ hält den Atem an.",
+          "question": "Die ___ betritt die Bühne.",
           "options": [
-            "Publikum",
-            "Bundestag",
-            "ein"
+            "neunundfünfzig",
+            "Sängerin",
+            "bestehen"
           ],
-          "correctAnswer": "Publikum"
+          "correctAnswer": "Sängerin"
         },
         {
           "id": "fill-v2-culture-a819ea42-s1-w0",
           "type": "fill-blank",
           "question": "___ Stimme füllt den Raum.",
           "options": [
-            "zusammenarbeiten",
             "Ihre",
-            "bitte"
+            "Geburtstag",
+            "Freut"
           ],
           "correctAnswer": "Ihre"
         },
@@ -38,23 +38,23 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-culture-a819ea42-s2-w1",
+          "id": "fill-v2-culture-a819ea42-s1-w1",
           "type": "fill-blank",
-          "question": "Das Publikum ___ den Atem an.",
+          "question": "Ihre ___ füllt den Raum.",
           "options": [
-            "müssen",
-            "Die",
-            "hält"
+            "Stimme",
+            "Hölle",
+            "Seite"
           ],
-          "correctAnswer": "hält"
+          "correctAnswer": "Stimme"
         },
         {
           "id": "fill-v2-culture-a819ea42-s0-w1",
           "type": "fill-blank",
           "question": "Die Sängerin ___ die Bühne.",
           "options": [
-            "Brötchen",
-            "Bundestag",
+            "Bringen",
+            "Konjunktiv",
             "betritt"
           ],
           "correctAnswer": "betritt"

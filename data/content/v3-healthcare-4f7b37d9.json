@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-healthcare-4f7b37d9",
+    "sk": "META",
+    "id": "v3-healthcare-4f7b37d9",
+    "title": "Nach der Operation",
+    "englishTitle": "After the Operation",
+    "topic": "healthcare",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 190,
+    "voiceId": "Daniel",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.273Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-healthcare-4f7b37d9",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Heilung braucht Zeit und Geduld.",
+      "englishTranslation": "Healing takes time and patience.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Heilung",
+          "english": "heilung",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "braucht",
+          "english": "braucht",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Zeit",
+          "english": "zeit",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Geduld.",
+          "english": "geduld",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-4f7b37d9",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jeden Tag werde ich ein bisschen stärker.",
+      "englishTranslation": "Every day I get a little stronger.",
+      "words": [
+        {
+          "german": "Jeden",
+          "english": "jeden",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Tag",
+          "english": "tag",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "werde",
+          "english": "werde",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "bisschen",
+          "english": "bisschen",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "stärker.",
+          "english": "he(compound)",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-4f7b37d9",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Mein Körper arbeitet hart für mich.",
+      "englishTranslation": "My body is working hard for me.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Körper",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "arbeitet",
+          "english": "arbeitet",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "hart",
+          "english": "hart",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "mich.",
+          "english": "mich",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

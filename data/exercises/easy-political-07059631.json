@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-political-07059631-s3-w0",
-          "type": "fill-blank",
-          "question": "___ arbeitet zusammen für den Frieden.",
-          "options": [
-            "Europa",
-            "Heute",
-            "Karte"
-          ],
-          "correctAnswer": "Europa"
-        },
-        {
           "id": "fill-easy-political-07059631-s2-w0",
           "type": "fill-blank",
           "question": "Die ___ braucht neue Arbeitsplätze.",
           "options": [
             "Wirtschaft",
-            "machen",
-            "Parteien"
+            "meine",
+            "hatte"
           ],
           "correctAnswer": "Wirtschaft"
+        },
+        {
+          "id": "fill-easy-political-07059631-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ macht wichtige Entscheidungen.",
+          "options": [
+            "Artikel",
+            "kombiniert",
+            "Regierung"
+          ],
+          "correctAnswer": "Regierung"
         },
         {
           "id": "trans-easy-political-07059631-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-political-07059631-s0-w1",
+          "id": "fill-easy-political-07059631-s3-w1",
           "type": "fill-blank",
-          "question": "Die Bürger ___ neue Politiker.",
+          "question": "Europa ___ zusammen für den Frieden.",
           "options": [
-            "Brötchen",
-            "fünfzig",
-            "wählen"
+            "bekam",
+            "arbeitet",
+            "bisschen"
           ],
-          "correctAnswer": "wählen"
+          "correctAnswer": "arbeitet"
         },
         {
-          "id": "fill-easy-political-07059631-s1-w1",
+          "id": "fill-easy-political-07059631-s2-w1",
           "type": "fill-blank",
-          "question": "Die Regierung ___ wichtige Entscheidungen.",
+          "question": "Die Wirtschaft ___ neue Arbeitsplätze.",
           "options": [
-            "Danke",
-            "macht",
-            "Heute"
+            "braucht",
+            "dieses",
+            "eigenen"
           ],
-          "correctAnswer": "macht"
+          "correctAnswer": "braucht"
         },
         {
           "id": "trans-easy-political-07059631-s2",

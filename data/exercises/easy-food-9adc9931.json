@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-food-9adc9931-s0-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ einen Kaffee, bitte.",
-          "options": [
-            "Der",
-            "Karte",
-            "möchte"
-          ],
-          "correctAnswer": "möchte"
-        },
-        {
           "id": "fill-easy-food-9adc9931-s3-w0",
           "type": "fill-blank",
           "question": "Der ___ macht eine gute Suppe.",
           "options": [
             "Koch",
-            "Parlament",
-            "machen"
+            "weiterführende",
+            "mein"
           ],
           "correctAnswer": "Koch"
+        },
+        {
+          "id": "fill-easy-food-9adc9931-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Äpfel und Käse.",
+          "options": [
+            "kaufen",
+            "Nachbarn",
+            "Kosten"
+          ],
+          "correctAnswer": "kaufen"
         },
         {
           "id": "trans-easy-food-9adc9931-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-food-9adc9931-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ und Käse.",
+          "options": [
+            "Äpfel",
+            "wirst",
+            "gesehen"
+          ],
+          "correctAnswer": "Äpfel"
+        },
+        {
           "id": "fill-easy-food-9adc9931-s1-w1",
           "type": "fill-blank",
           "question": "Das Brot ___ drei Euro.",
           "options": [
             "kostet",
-            "zwei",
-            "wichtig"
+            "können",
+            "sagt"
           ],
           "correctAnswer": "kostet"
-        },
-        {
-          "id": "fill-easy-food-9adc9931-s3-w1",
-          "type": "fill-blank",
-          "question": "Der Koch ___ eine gute Suppe.",
-          "options": [
-            "Heute",
-            "macht",
-            "eine"
-          ],
-          "correctAnswer": "macht"
         },
         {
           "id": "trans-easy-food-9adc9931-s2",

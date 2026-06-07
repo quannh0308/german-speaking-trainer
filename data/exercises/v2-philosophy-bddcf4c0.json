@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-philosophy-bddcf4c0-s0-w0",
+          "id": "fill-v2-philosophy-bddcf4c0-s2-w0",
           "type": "fill-blank",
-          "question": "In der ___ hören wir am meisten.",
+          "question": "___ und sei einfach da.",
           "options": [
-            "Stille",
-            "möchte",
-            "gute"
+            "liefen",
+            "Atme",
+            "Wickeln"
           ],
-          "correctAnswer": "Stille"
+          "correctAnswer": "Atme"
         },
         {
           "id": "fill-v2-philosophy-bddcf4c0-s1-w0",
           "type": "fill-blank",
           "question": "___ sind manchmal zu viel.",
           "options": [
-            "Bürger",
             "Worte",
-            "Die"
+            "gilt",
+            "war"
           ],
           "correctAnswer": "Worte"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-philosophy-bddcf4c0-s0-w1",
-          "type": "fill-blank",
-          "question": "In der Stille ___ wir am meisten.",
-          "options": [
-            "eine",
-            "hören",
-            "Gesetze"
-          ],
-          "correctAnswer": "hören"
-        },
-        {
           "id": "fill-v2-philosophy-bddcf4c0-s1-w1",
           "type": "fill-blank",
           "question": "Worte ___ manchmal zu viel.",
           "options": [
-            "Bundestag",
-            "mit",
-            "sind"
+            "sind",
+            "verändert",
+            "übernehmen"
           ],
           "correctAnswer": "sind"
+        },
+        {
+          "id": "fill-v2-philosophy-bddcf4c0-s0-w1",
+          "type": "fill-blank",
+          "question": "In der Stille ___ wir am meisten.",
+          "options": [
+            "hören",
+            "Grüßen",
+            "zwei"
+          ],
+          "correctAnswer": "hören"
         },
         {
           "id": "trans-v2-philosophy-bddcf4c0-s2",

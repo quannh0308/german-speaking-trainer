@@ -9,8 +9,8 @@
           "type": "fill-blank",
           "question": "___ ist der erste Schritt.",
           "options": [
-            "Lösung",
-            "ein",
+            "rufen",
+            "allen",
             "Zuhören"
           ],
           "correctAnswer": "Zuhören"
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ Wahrheit ist nicht deine.",
           "options": [
+            "über",
             "Meine",
-            "ich",
-            "alles"
+            "Girokonto"
           ],
           "correctAnswer": "Meine"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-philosophy-8c891676-s0-w1",
-          "type": "fill-blank",
-          "question": "Jeder ___ die Welt anders.",
-          "options": [
-            "wir",
-            "bitte",
-            "sieht"
-          ],
-          "correctAnswer": "sieht"
-        },
-        {
           "id": "fill-v2-philosophy-8c891676-s1-w1",
           "type": "fill-blank",
           "question": "Meine ___ ist nicht deine.",
           "options": [
-            "Wahrheit",
-            "Brötchen",
-            "Umwelt"
+            "Diebstahls",
+            "Wichtigste",
+            "Wahrheit"
           ],
           "correctAnswer": "Wahrheit"
+        },
+        {
+          "id": "fill-v2-philosophy-8c891676-s2-w1",
+          "type": "fill-blank",
+          "question": "Zuhören ist der ___ Schritt.",
+          "options": [
+            "Artikel",
+            "geworden",
+            "erste"
+          ],
+          "correctAnswer": "erste"
         },
         {
           "id": "trans-v2-philosophy-8c891676-s2",

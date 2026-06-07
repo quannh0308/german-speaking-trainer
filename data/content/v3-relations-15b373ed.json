@@ -1,0 +1,133 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relations-15b373ed",
+    "sk": "META",
+    "id": "v3-relations-15b373ed",
+    "title": "Freundschaft",
+    "englishTitle": "Friendship",
+    "topic": "relations",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Daniel",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:14.613Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relations-15b373ed",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Darf ich mich vorstellen?",
+      "englishTranslation": "May I introduce myself?",
+      "words": [
+        {
+          "german": "Darf",
+          "english": "May",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mich",
+          "english": "myself",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "vorstellen",
+          "english": "introduce",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-relations-15b373ed",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir kennen uns seit der Schulzeit.",
+      "englishTranslation": "We have known each other since school.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "We",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kennen",
+          "english": "know",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "uns",
+          "english": "each other",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "seit",
+          "english": "since",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Schulzeit",
+          "english": "school time",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-relations-15b373ed",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Herzlichen Glückwunsch zum Geburtstag!",
+      "englishTranslation": "Happy birthday!",
+      "words": [
+        {
+          "german": "Herzlichen",
+          "english": "Hearty",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Glückwunsch",
+          "english": "congratulations",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zum",
+          "english": "for the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Geburtstag",
+          "english": "birthday",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ]
+    }
+  ]
+}

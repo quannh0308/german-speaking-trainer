@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Ich ___ einen Kaffee bitte.",
           "options": [
-            "Danke",
             "möchte",
-            "frische"
+            "aus",
+            "dir"
           ],
           "correctAnswer": "möchte"
         },
         {
-          "id": "fill-easy-food-6a0b8b64-s3-w0",
+          "id": "fill-easy-food-6a0b8b64-s1-w0",
           "type": "fill-blank",
-          "question": "Der ___ schmeckt sehr gut.",
+          "question": "Das ___ kostet drei Euro.",
           "options": [
-            "Fisch",
-            "Parlament",
-            "Die"
+            "Brot",
+            "feiern",
+            "echtes"
           ],
-          "correctAnswer": "Fisch"
+          "correctAnswer": "Brot"
         },
         {
           "id": "trans-easy-food-6a0b8b64-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-food-6a0b8b64-s1-w1",
-          "type": "fill-blank",
-          "question": "Das Brot ___ drei Euro.",
-          "options": [
-            "Parteien",
-            "kostet",
-            "zwei"
-          ],
-          "correctAnswer": "kostet"
-        },
-        {
           "id": "fill-easy-food-6a0b8b64-s3-w1",
           "type": "fill-blank",
           "question": "Der Fisch ___ sehr gut.",
           "options": [
-            "eine",
             "schmeckt",
-            "Alle"
+            "Tisch",
+            "acht"
           ],
           "correctAnswer": "schmeckt"
+        },
+        {
+          "id": "fill-easy-food-6a0b8b64-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ___ Kaffee bitte.",
+          "options": [
+            "besuchte",
+            "ideal",
+            "einen"
+          ],
+          "correctAnswer": "einen"
         },
         {
           "id": "trans-easy-food-6a0b8b64-s2",

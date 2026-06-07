@@ -1,0 +1,193 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-e8b4900c",
+    "sk": "META",
+    "id": "v3-housing-e8b4900c",
+    "title": "Mietvertrag",
+    "englishTitle": "Rental Agreement",
+    "topic": "housing",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 230,
+    "voiceId": "Daniel",
+    "tone": "formal",
+    "createdAt": "2026-06-07T18:09:02.276Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-e8b4900c",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Mietvertrag läuft über zwei Jahre mit Kündigungsfrist von drei Monaten.",
+      "englishTranslation": "The lease runs for two years with a three-month notice period.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Mietvertrag",
+          "english": "mietvertrag",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "läuft",
+          "english": "läuft",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "über",
+          "english": "über",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zwei",
+          "english": "zwei",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Jahre",
+          "english": "jahre",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Kündigungsfrist",
+          "english": "is(compound)",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "von",
+          "english": "from",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "drei",
+          "english": "drei",
+          "startTime": 4500,
+          "endTime": 5000
+        },
+        {
+          "german": "Monaten.",
+          "english": "monaten",
+          "startTime": 5000,
+          "endTime": 5500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-e8b4900c",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Kaution beträgt drei Monatsmieten.",
+      "englishTranslation": "The deposit is three months' rent.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Kaution",
+          "english": "kaution",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beträgt",
+          "english": "beträgt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "drei",
+          "english": "drei",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Monatsmieten.",
+          "english": "monatsmieten",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-e8b4900c",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Haustiere sind nur mit schriftlicher Genehmigung erlaubt.",
+      "englishTranslation": "Pets are only allowed with written permission.",
+      "words": [
+        {
+          "german": "Haustiere",
+          "english": "haustiere",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nur",
+          "english": "nur",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "schriftlicher",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Genehmigung",
+          "english": "genehmigung",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "erlaubt.",
+          "english": "erlaubt",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

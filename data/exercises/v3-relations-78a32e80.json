@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relations-78a32e80",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-78a32e80-herzlichen",
+          "type": "vocabulary",
+          "question": "What does \"Herzlichen\" mean?",
+          "options": [
+            "to/after",
+            "woche",
+            "eingezogen",
+            "Hearty"
+          ],
+          "correctAnswer": "Hearty"
+        },
+        {
+          "id": "vocab-v3-relations-78a32e80-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "he(compound)",
+            "trägt",
+            "since",
+            "beträge"
+          ],
+          "correctAnswer": "since"
+        },
+        {
+          "id": "vocab-v3-relations-78a32e80-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "the",
+            "platz",
+            "ruhig",
+            "hälfte"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-relations-78a32e80-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "each other",
+            "abgabe",
+            "drin",
+            "wählen"
+          ],
+          "correctAnswer": "each other"
+        },
+        {
+          "id": "fill-v3-relations-78a32e80-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Glückwunsch zum Geburtstag!",
+          "options": [
+            "sondern",
+            "Herzlichen",
+            "doch"
+          ],
+          "correctAnswer": "Herzlichen"
+        },
+        {
+          "id": "fill-v3-relations-78a32e80-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ uns seit der Schulzeit.",
+          "options": [
+            "zunehmend",
+            "eins",
+            "kennen"
+          ],
+          "correctAnswer": "kennen"
+        },
+        {
+          "id": "trans-v3-relations-78a32e80-s0",
+          "type": "listening",
+          "question": "Translate to German: \"May I introduce myself?\"",
+          "correctAnswer": "Darf ich mich vorstellen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-78a32e80-darf",
+          "type": "vocabulary",
+          "question": "What does \"Darf\" mean?",
+          "options": [
+            "artikel",
+            "rolls",
+            "May",
+            "are"
+          ],
+          "correctAnswer": "May"
+        },
+        {
+          "id": "vocab-v3-relations-78a32e80-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "krankenwagen",
+            "each other",
+            "genehmigung",
+            "climate law"
+          ],
+          "correctAnswer": "each other"
+        },
+        {
+          "id": "vocab-v3-relations-78a32e80-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "passiert",
+            "kleine",
+            "vielen",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-relations-78a32e80-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "to come(compound)",
+            "vorbeizieht",
+            "myself",
+            "regen"
+          ],
+          "correctAnswer": "myself"
+        },
+        {
+          "id": "fill-v3-relations-78a32e80-s2-w1",
+          "type": "fill-blank",
+          "question": "Herzlichen ___ zum Geburtstag!",
+          "options": [
+            "Glückwunsch",
+            "Umwelt",
+            "sie"
+          ],
+          "correctAnswer": "Glückwunsch"
+        },
+        {
+          "id": "fill-v3-relations-78a32e80-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir kennen uns ___ der Schulzeit.",
+          "options": [
+            "seit",
+            "inbegriffen",
+            "professionell"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "trans-v3-relations-78a32e80-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Happy birthday!\"",
+          "correctAnswer": "Herzlichen Glückwunsch zum Geburtstag!"
+        }
+      ]
+    }
+  ]
+}

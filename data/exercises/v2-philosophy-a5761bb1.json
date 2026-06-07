@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "___ ist alles was zählt.",
           "options": [
-            "für",
-            "Guten",
-            "Jetzt"
+            "Jetzt",
+            "Anlage",
+            "Frühstück"
           ],
           "correctAnswer": "Jetzt"
         },
         {
-          "id": "fill-v2-philosophy-a5761bb1-s2-w0",
+          "id": "fill-v2-philosophy-a5761bb1-s1-w0",
           "type": "fill-blank",
-          "question": "___ was du hast.",
+          "question": "Das ___ es kostbar.",
           "options": [
-            "Genieße",
-            "bezahlen",
-            "über"
+            "macht",
+            "Kantine",
+            "Stadt"
           ],
-          "correctAnswer": "Genieße"
+          "correctAnswer": "macht"
         },
         {
           "id": "trans-v2-philosophy-a5761bb1-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-philosophy-a5761bb1-s3-w1",
-          "type": "fill-blank",
-          "question": "Jetzt ist ___ was zählt.",
-          "options": [
-            "Sie",
-            "Parteien",
-            "alles"
-          ],
-          "correctAnswer": "alles"
-        },
-        {
           "id": "fill-v2-philosophy-a5761bb1-s2-w1",
           "type": "fill-blank",
           "question": "Genieße was du ___",
           "options": [
-            "müssen",
-            "hast",
-            "Sie"
+            "Nacht",
+            "zwei",
+            "hast"
           ],
           "correctAnswer": "hast"
+        },
+        {
+          "id": "fill-v2-philosophy-a5761bb1-s1-w1",
+          "type": "fill-blank",
+          "question": "Das macht es ___",
+          "options": [
+            "sagte",
+            "Fluss",
+            "kostbar"
+          ],
+          "correctAnswer": "kostbar"
         },
         {
           "id": "trans-v2-philosophy-a5761bb1-s2",

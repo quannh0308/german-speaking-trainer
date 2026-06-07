@@ -1,0 +1,240 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-transportation-31d9ae6b",
+    "sk": "META",
+    "id": "v3-transportation-31d9ae6b",
+    "title": "Stau auf der Autobahn",
+    "englishTitle": "Traffic Jam on the Highway",
+    "topic": "transportation",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 290,
+    "voiceId": "Hannah",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:02.290Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-transportation-31d9ae6b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Seit einer Stunde stehe ich auf der Autobahn.",
+      "englishTranslation": "I've been stuck on the highway for an hour.",
+      "words": [
+        {
+          "german": "Seit",
+          "english": "seit",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "einer",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Stunde",
+          "english": "stunde",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "stehe",
+          "english": "stehe",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Autobahn.",
+          "english": "autobahn",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-31d9ae6b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das Navi sagt noch fünfzig Minuten.",
+      "englishTranslation": "The GPS says fifty more minutes.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Navi",
+          "english": "navi",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sagt",
+          "english": "sagt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "noch",
+          "english": "still",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "fünfzig",
+          "english": "fünfzig",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Minuten.",
+          "english": "minuten",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-31d9ae6b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Mann neben mir isst sein Mittagessen im Auto.",
+      "englishTranslation": "The man next to me is eating his lunch in the car.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Mann",
+          "english": "mann",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "neben",
+          "english": "neben",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mir",
+          "english": "mir",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "isst",
+          "english": "isst",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sein",
+          "english": "his",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Mittagessen",
+          "english": "mittagessen",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Auto.",
+          "english": "car",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-31d9ae6b",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Vielleicht sollte ich auch was essen.",
+      "englishTranslation": "Maybe I should eat something too.",
+      "words": [
+        {
+          "german": "Vielleicht",
+          "english": "vielleicht",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sollte",
+          "english": "sollte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auch",
+          "english": "also",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "was",
+          "english": "what",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "essen.",
+          "english": "essen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

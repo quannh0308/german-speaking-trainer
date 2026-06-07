@@ -1,0 +1,157 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-workplace-d1128768",
+    "sk": "META",
+    "id": "v3-workplace-d1128768",
+    "title": "Mittagspause",
+    "englishTitle": "Lunch Break",
+    "topic": "workplace",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:14.610Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-workplace-d1128768",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Meeting beginnt um neun Uhr.",
+      "englishTranslation": "The meeting starts at nine o clock.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Meeting",
+          "english": "meeting",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beginnt",
+          "english": "starts",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "um",
+          "english": "at",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "neun",
+          "english": "nine",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Uhr",
+          "english": "o clock",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-workplace-d1128768",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich schicke Ihnen die Unterlagen per E-Mail.",
+      "englishTranslation": "I will send you the documents by email.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schicke",
+          "english": "send",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Ihnen",
+          "english": "you",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Unterlagen",
+          "english": "documents",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "per",
+          "english": "by",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "E-Mail",
+          "english": "email",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-workplace-d1128768",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Können wir den Termin verschieben?",
+      "englishTranslation": "Can we reschedule the appointment?",
+      "words": [
+        {
+          "german": "Können",
+          "english": "Can",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Termin",
+          "english": "appointment",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "verschieben",
+          "english": "reschedule",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    }
+  ]
+}

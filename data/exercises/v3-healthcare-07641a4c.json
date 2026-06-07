@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-07641a4c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-07641a4c-schicken",
+          "type": "vocabulary",
+          "question": "What does \"schicken\" mean?",
+          "options": [
+            "haben",
+            "deutsch",
+            "schicken",
+            "hälfte"
+          ],
+          "correctAnswer": "schicken"
+        },
+        {
+          "id": "vocab-v3-healthcare-07641a4c-bei",
+          "type": "vocabulary",
+          "question": "What does \"bei\" mean?",
+          "options": [
+            "springe",
+            "bei",
+            "eingriff",
+            "to make"
+          ],
+          "correctAnswer": "bei"
+        },
+        {
+          "id": "vocab-v3-healthcare-07641a4c-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "must",
+            "how(compound)",
+            "stieg",
+            "and"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "vocab-v3-healthcare-07641a4c-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "the",
+            "zeit",
+            "null",
+            "is"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "fill-v3-healthcare-07641a4c-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist Hauptstraße vierzehn.",
+          "options": [
+            "gegen",
+            "ziemlich",
+            "Adresse"
+          ],
+          "correctAnswer": "Adresse"
+        },
+        {
+          "id": "fill-v3-healthcare-07641a4c-s1-w0",
+          "type": "fill-blank",
+          "question": "___ schicken Sie sofort einen Krankenwagen!",
+          "options": [
+            "Bitte",
+            "schnell",
+            "Nase"
+          ],
+          "correctAnswer": "Bitte"
+        },
+        {
+          "id": "trans-v3-healthcare-07641a4c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My father fell and is not moving!\"",
+          "correctAnswer": "Mein Vater ist gestürzt und bewegt sich nicht!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-07641a4c-adresse",
+          "type": "vocabulary",
+          "question": "What does \"Adresse\" mean?",
+          "options": [
+            "the",
+            "stehenbleibt",
+            "adresse",
+            "umwelt"
+          ],
+          "correctAnswer": "adresse"
+        },
+        {
+          "id": "vocab-v3-healthcare-07641a4c-sich",
+          "type": "vocabulary",
+          "question": "What does \"sich\" mean?",
+          "options": [
+            "zeit",
+            "elternzeit",
+            "sich",
+            "bis"
+          ],
+          "correctAnswer": "sich"
+        },
+        {
+          "id": "vocab-v3-healthcare-07641a4c-nicht",
+          "type": "vocabulary",
+          "question": "What does \"nicht!\" mean?",
+          "options": [
+            "fünf",
+            "not",
+            "formular",
+            "es"
+          ],
+          "correctAnswer": "not"
+        },
+        {
+          "id": "vocab-v3-healthcare-07641a4c-gestürzt",
+          "type": "vocabulary",
+          "question": "What does \"gestürzt\" mean?",
+          "options": [
+            "stehe",
+            "europaweite",
+            "null",
+            "gestürzt"
+          ],
+          "correctAnswer": "gestürzt"
+        },
+        {
+          "id": "fill-v3-healthcare-07641a4c-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Adresse ist ___ vierzehn.",
+          "options": [
+            "Hauptstraße",
+            "Stärken",
+            "endlich"
+          ],
+          "correctAnswer": "Hauptstraße"
+        },
+        {
+          "id": "fill-v3-healthcare-07641a4c-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich bleibe bei ihm bis Sie ___",
+          "options": [
+            "diesen",
+            "kommen",
+            "geplant"
+          ],
+          "correctAnswer": "kommen"
+        },
+        {
+          "id": "trans-v3-healthcare-07641a4c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The address is Main Street fourteen.\"",
+          "correctAnswer": "Die Adresse ist Hauptstraße vierzehn."
+        }
+      ]
+    }
+  ]
+}

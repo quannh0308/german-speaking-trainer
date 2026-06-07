@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-science-56807a1a-s2-w0",
+          "id": "fill-v2-science-56807a1a-s0-w0",
           "type": "fill-blank",
-          "question": "Die ___ ignoriert uns beide.",
+          "question": "___ Hund ist schlauer als ich.",
           "options": [
-            "über",
-            "fünfzig",
-            "Katze"
+            "Zuhause",
+            "Mein",
+            "beglaubigte"
           ],
-          "correctAnswer": "Katze"
+          "correctAnswer": "Mein"
         },
         {
           "id": "fill-v2-science-56807a1a-s1-w0",
           "type": "fill-blank",
           "question": "Er ___ den Kühlschrank allein.",
           "options": [
-            "Karte",
-            "Parteien",
-            "öffnet"
+            "Zahlen",
+            "öffnet",
+            "Regal"
           ],
           "correctAnswer": "öffnet"
         },
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Die Katze ___ uns beide.",
           "options": [
-            "ignoriert",
-            "zusammenarbeiten",
-            "Tag"
+            "dass",
+            "Unsere",
+            "ignoriert"
           ],
           "correctAnswer": "ignoriert"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Er öffnet den ___ allein.",
           "options": [
-            "für",
-            "Haben",
-            "Kühlschrank"
+            "Zuhause",
+            "Kühlschrank",
+            "letzten"
           ],
           "correctAnswer": "Kühlschrank"
         },

@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-travel-cc8d5580-s0-w0",
+          "id": "fill-v2-travel-cc8d5580-s2-w0",
           "type": "fill-blank",
-          "question": "Es ___ neue Regeln am Flughafen.",
+          "question": "Die ___ sind wieder offen.",
           "options": [
-            "Bürger",
-            "gibt",
-            "sprechen"
+            "Grenzen",
+            "Glückwunsch",
+            "Freund"
           ],
-          "correctAnswer": "gibt"
+          "correctAnswer": "Grenzen"
         },
         {
           "id": "fill-v2-travel-cc8d5580-s1-w0",
           "type": "fill-blank",
           "question": "___ Reisenden brauchen einen Test.",
           "options": [
-            "Alle",
-            "zwei",
-            "frische"
+            "Oma",
+            "Leben",
+            "Alle"
           ],
           "correctAnswer": "Alle"
         },
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-travel-cc8d5580-s0-w1",
+          "id": "fill-v2-travel-cc8d5580-s2-w1",
           "type": "fill-blank",
-          "question": "Es gibt ___ Regeln am Flughafen.",
+          "question": "Die Grenzen ___ wieder offen.",
           "options": [
-            "frische",
-            "Sie",
-            "neue"
+            "Willkommen",
+            "Termin",
+            "sind"
           ],
-          "correctAnswer": "neue"
+          "correctAnswer": "sind"
         },
         {
           "id": "fill-v2-travel-cc8d5580-s1-w1",
           "type": "fill-blank",
           "question": "Alle ___ brauchen einen Test.",
           "options": [
-            "bezahlen",
-            "Die",
-            "Reisenden"
+            "Jede",
+            "Reisenden",
+            "professionell"
           ],
           "correctAnswer": "Reisenden"
         },

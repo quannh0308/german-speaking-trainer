@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-6f042cd9",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-6f042cd9-beim",
+          "type": "vocabulary",
+          "question": "What does \"beim\" mean?",
+          "options": [
+            "beim",
+            "vielleicht",
+            "endet",
+            "nehmen"
+          ],
+          "correctAnswer": "beim"
+        },
+        {
+          "id": "vocab-v3-education-6f042cd9-mal",
+          "type": "vocabulary",
+          "question": "What does \"Mal.\" mean?",
+          "options": [
+            "mal",
+            "wählen",
+            "ersparnisse",
+            "seine"
+          ],
+          "correctAnswer": "mal"
+        },
+        {
+          "id": "vocab-v3-education-6f042cd9-trennbare",
+          "type": "vocabulary",
+          "question": "What does \"Trennbare\" mean?",
+          "options": [
+            "at",
+            "sachen",
+            "trennbare",
+            "beratung"
+          ],
+          "correctAnswer": "trennbare"
+        },
+        {
+          "id": "vocab-v3-education-6f042cd9-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "richtig",
+            "okay",
+            "a",
+            "I(compound)"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "fill-v3-education-6f042cd9-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ ist dem Genitiv sein Tod.",
+          "options": [
+            "neunundfünfzig",
+            "Dativ",
+            "Monat"
+          ],
+          "correctAnswer": "Dativ"
+        },
+        {
+          "id": "fill-v3-education-6f042cd9-s1-w0",
+          "type": "fill-blank",
+          "question": "Wer hat ___ den Konjunktiv Zwei ausgedacht?",
+          "options": [
+            "Erde",
+            "sich",
+            "ziemlich"
+          ],
+          "correctAnswer": "sich"
+        },
+        {
+          "id": "trans-v3-education-6f042cd9-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The dative is the death of the genitive.\"",
+          "correctAnswer": "Der Dativ ist dem Genitiv sein Tod."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-6f042cd9-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "appointment",
+            "frist",
+            "a",
+            "neben"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-education-6f042cd9-dritten",
+          "type": "vocabulary",
+          "question": "What does \"dritten\" mean?",
+          "options": [
+            "tomorrow",
+            "dritten",
+            "eingegangen",
+            "frau"
+          ],
+          "correctAnswer": "dritten"
+        },
+        {
+          "id": "vocab-v3-education-6f042cd9-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "einhundertzwanzig",
+            "meine",
+            "the",
+            "halfen"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-education-6f042cd9-erst",
+          "type": "vocabulary",
+          "question": "What does \"erst\" mean?",
+          "options": [
+            "prescribes",
+            "erst",
+            "for",
+            "gebäude"
+          ],
+          "correctAnswer": "erst"
+        },
+        {
+          "id": "fill-v3-education-6f042cd9-s1-w1",
+          "type": "fill-blank",
+          "question": "Wer hat sich den ___ Zwei ausgedacht?",
+          "options": [
+            "Konjunktiv",
+            "machen",
+            "macht"
+          ],
+          "correctAnswer": "Konjunktiv"
+        },
+        {
+          "id": "fill-v3-education-6f042cd9-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Dativ ist dem ___ sein Tod.",
+          "options": [
+            "Genitiv",
+            "E-Mail",
+            "leuchten"
+          ],
+          "correctAnswer": "Genitiv"
+        },
+        {
+          "id": "trans-v3-education-6f042cd9-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Separable verbs are like a puzzle.\"",
+          "correctAnswer": "Trennbare Verben sind wie ein Puzzle."
+        }
+      ]
+    }
+  ]
+}

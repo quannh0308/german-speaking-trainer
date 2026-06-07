@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-science-697d3f34-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ fällt heute.",
+          "options": [
+            "gibt",
+            "Regen",
+            "Schulzeit"
+          ],
+          "correctAnswer": "Regen"
+        },
+        {
           "id": "fill-easy-science-697d3f34-s0-w0",
           "type": "fill-blank",
           "question": "Ein ___ lebt im Wald.",
           "options": [
+            "nicht",
             "Fuchs",
-            "Guten",
-            "Alle"
+            "Erinnerungen"
           ],
           "correctAnswer": "Fuchs"
-        },
-        {
-          "id": "fill-easy-science-697d3f34-s2-w0",
-          "type": "fill-blank",
-          "question": "___ brauchen Wasser und Sonne.",
-          "options": [
-            "Bäume",
-            "schön",
-            "Karte"
-          ],
-          "correctAnswer": "Bäume"
         },
         {
           "id": "trans-easy-science-697d3f34-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-science-697d3f34-s0-w1",
+          "id": "fill-easy-science-697d3f34-s2-w1",
           "type": "fill-blank",
-          "question": "Ein Fuchs ___ im Wald.",
+          "question": "Bäume ___ Wasser und Sonne.",
           "options": [
-            "lebt",
-            "Kann",
-            "bitte"
+            "fühlte",
+            "Setze",
+            "brauchen"
           ],
-          "correctAnswer": "lebt"
+          "correctAnswer": "brauchen"
         },
         {
-          "id": "fill-easy-science-697d3f34-s1-w1",
+          "id": "fill-easy-science-697d3f34-s3-w1",
           "type": "fill-blank",
-          "question": "Der Regen ___ heute.",
+          "question": "Ich trinke ___ für die Gesundheit.",
           "options": [
-            "zusammenarbeiten",
-            "Parlament",
-            "fällt"
+            "Jede",
+            "Wasser",
+            "Monat"
           ],
-          "correctAnswer": "fällt"
+          "correctAnswer": "Wasser"
         },
         {
           "id": "trans-easy-science-697d3f34-s2",

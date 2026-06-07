@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relations-ebe29030",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-ebe29030-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "myself",
+            "getragenes",
+            "good",
+            "appointment"
+          ],
+          "correctAnswer": "myself"
+        },
+        {
+          "id": "vocab-v3-relations-ebe29030-vorstellen",
+          "type": "vocabulary",
+          "question": "What does \"vorstellen\" mean?",
+          "options": [
+            "möchte",
+            "introduce",
+            "theorie",
+            "meine"
+          ],
+          "correctAnswer": "introduce"
+        },
+        {
+          "id": "vocab-v3-relations-ebe29030-wir",
+          "type": "vocabulary",
+          "question": "What does \"Wir\" mean?",
+          "options": [
+            "deutsch",
+            "We",
+            "wählen",
+            "erstes"
+          ],
+          "correctAnswer": "We"
+        },
+        {
+          "id": "vocab-v3-relations-ebe29030-darf",
+          "type": "vocabulary",
+          "question": "What does \"Darf\" mean?",
+          "options": [
+            "May",
+            "mich",
+            "bereitschaftsdienst",
+            "email"
+          ],
+          "correctAnswer": "May"
+        },
+        {
+          "id": "fill-v3-relations-ebe29030-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ich mich vorstellen?",
+          "options": [
+            "Darf",
+            "kann",
+            "Ton"
+          ],
+          "correctAnswer": "Darf"
+        },
+        {
+          "id": "fill-v3-relations-ebe29030-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ uns seit der Schulzeit.",
+          "options": [
+            "kennen",
+            "Spiel",
+            "Jetzt"
+          ],
+          "correctAnswer": "kennen"
+        },
+        {
+          "id": "trans-v3-relations-ebe29030-s0",
+          "type": "listening",
+          "question": "Translate to German: \"May I introduce myself?\"",
+          "correctAnswer": "Darf ich mich vorstellen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-ebe29030-darf",
+          "type": "vocabulary",
+          "question": "What does \"Darf\" mean?",
+          "options": [
+            "erkältet",
+            "tabletten",
+            "freut",
+            "May"
+          ],
+          "correctAnswer": "May"
+        },
+        {
+          "id": "vocab-v3-relations-ebe29030-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "nase",
+            "to come",
+            "I",
+            "reden"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-relations-ebe29030-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "a",
+            "he(compound)",
+            "parliament",
+            "each other"
+          ],
+          "correctAnswer": "each other"
+        },
+        {
+          "id": "vocab-v3-relations-ebe29030-kennen",
+          "type": "vocabulary",
+          "question": "What does \"kennen\" mean?",
+          "options": [
+            "bank",
+            "know",
+            "he(compound)",
+            "erzählen"
+          ],
+          "correctAnswer": "know"
+        },
+        {
+          "id": "fill-v3-relations-ebe29030-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir kennen uns ___ der Schulzeit.",
+          "options": [
+            "ich",
+            "seit",
+            "Leben"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "fill-v3-relations-ebe29030-s2-w1",
+          "type": "fill-blank",
+          "question": "Herzlichen ___ zum Geburtstag!",
+          "options": [
+            "Glückwunsch",
+            "Brötchen",
+            "Welche"
+          ],
+          "correctAnswer": "Glückwunsch"
+        },
+        {
+          "id": "trans-v3-relations-ebe29030-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Happy birthday!\"",
+          "correctAnswer": "Herzlichen Glückwunsch zum Geburtstag!"
+        }
+      ]
+    }
+  ]
+}

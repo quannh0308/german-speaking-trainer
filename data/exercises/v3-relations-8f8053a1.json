@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relations-8f8053a1",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-8f8053a1-darf",
+          "type": "vocabulary",
+          "question": "What does \"Darf\" mean?",
+          "options": [
+            "May",
+            "führung",
+            "and",
+            "formular"
+          ],
+          "correctAnswer": "May"
+        },
+        {
+          "id": "vocab-v3-relations-8f8053a1-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "heizungsreparatur",
+            "for the",
+            "schlüsseldienst",
+            "zehn"
+          ],
+          "correctAnswer": "for the"
+        },
+        {
+          "id": "vocab-v3-relations-8f8053a1-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "licht",
+            "myself",
+            "satz",
+            "the"
+          ],
+          "correctAnswer": "myself"
+        },
+        {
+          "id": "vocab-v3-relations-8f8053a1-glückwunsch",
+          "type": "vocabulary",
+          "question": "What does \"Glückwunsch\" mean?",
+          "options": [
+            "he(compound)",
+            "ihm",
+            "congratulations",
+            "friend"
+          ],
+          "correctAnswer": "congratulations"
+        },
+        {
+          "id": "fill-v3-relations-8f8053a1-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ uns seit der Schulzeit.",
+          "options": [
+            "halfen",
+            "kennen",
+            "Menschen"
+          ],
+          "correctAnswer": "kennen"
+        },
+        {
+          "id": "fill-v3-relations-8f8053a1-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ich mich vorstellen?",
+          "options": [
+            "diesen",
+            "Darf",
+            "jährlicher"
+          ],
+          "correctAnswer": "Darf"
+        },
+        {
+          "id": "trans-v3-relations-8f8053a1-s0",
+          "type": "listening",
+          "question": "Translate to German: \"May I introduce myself?\"",
+          "correctAnswer": "Darf ich mich vorstellen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-8f8053a1-kennen",
+          "type": "vocabulary",
+          "question": "What does \"kennen\" mean?",
+          "options": [
+            "zählt",
+            "wächst",
+            "know",
+            "helfen"
+          ],
+          "correctAnswer": "know"
+        },
+        {
+          "id": "vocab-v3-relations-8f8053a1-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "reden",
+            "for the",
+            "läuft",
+            "dieses"
+          ],
+          "correctAnswer": "for the"
+        },
+        {
+          "id": "vocab-v3-relations-8f8053a1-glückwunsch",
+          "type": "vocabulary",
+          "question": "What does \"Glückwunsch\" mean?",
+          "options": [
+            "Berlin",
+            "verdient",
+            "komplett",
+            "congratulations"
+          ],
+          "correctAnswer": "congratulations"
+        },
+        {
+          "id": "vocab-v3-relations-8f8053a1-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "als",
+            "each other",
+            "gebäude",
+            "jahr"
+          ],
+          "correctAnswer": "each other"
+        },
+        {
+          "id": "fill-v3-relations-8f8053a1-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir kennen uns ___ der Schulzeit.",
+          "options": [
+            "seit",
+            "Immatrikulation",
+            "Eingriff"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "fill-v3-relations-8f8053a1-s0-w1",
+          "type": "fill-blank",
+          "question": "Darf ich ___ vorstellen?",
+          "options": [
+            "hole",
+            "Wasser",
+            "mich"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "trans-v3-relations-8f8053a1-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Happy birthday!\"",
+          "correctAnswer": "Herzlichen Glückwunsch zum Geburtstag!"
+        }
+      ]
+    }
+  ]
+}

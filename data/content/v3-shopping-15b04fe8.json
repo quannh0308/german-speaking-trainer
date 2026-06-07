@@ -1,0 +1,199 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-15b04fe8",
+    "sk": "META",
+    "id": "v3-shopping-15b04fe8",
+    "title": "Verbraucherrechte",
+    "englishTitle": "Consumer Rights",
+    "topic": "shopping",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 240,
+    "voiceId": "Vicki",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.287Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-15b04fe8",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "In Deutschland gilt ein gesetzliches Widerrufsrecht von vierzehn Tagen.",
+      "englishTranslation": "In Germany there is a legal right of withdrawal of fourteen days.",
+      "words": [
+        {
+          "german": "In",
+          "english": "in",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Deutschland",
+          "english": "deutschland",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gilt",
+          "english": "gilt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gesetzliches",
+          "english": "gesetzliches",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Widerrufsrecht",
+          "english": "widerrufsrecht",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "von",
+          "english": "from",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "vierzehn",
+          "english": "vierzehn",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Tagen.",
+          "english": "tagen",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-15b04fe8",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Gewährleistung beträgt zwei Jahre ab Kaufdatum.",
+      "englishTranslation": "The warranty is two years from the date of purchase.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Gewährleistung",
+          "english": "gewährleistung",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beträgt",
+          "english": "beträgt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zwei",
+          "english": "zwei",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Jahre",
+          "english": "jahre",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ab",
+          "english": "ab",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Kaufdatum.",
+          "english": "kaufdatum",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-15b04fe8",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Bei Onlinekäufen muss der Händler die Rücksendekosten übernehmen.",
+      "englishTranslation": "For online purchases the retailer must cover return shipping costs.",
+      "words": [
+        {
+          "german": "Bei",
+          "english": "bei",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Onlinekäufen",
+          "english": "onlinekäufen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "muss",
+          "english": "must",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Händler",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Rücksendekosten",
+          "english": "rücksendekosten",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "übernehmen.",
+          "english": "übernehmen",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

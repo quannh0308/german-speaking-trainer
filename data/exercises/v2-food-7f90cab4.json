@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "___ starte ich neu.",
           "options": [
-            "das",
+            "Bezüglich",
             "Morgen",
-            "Guten"
+            "isst"
           ],
           "correctAnswer": "Morgen"
         },
         {
-          "id": "fill-v2-food-7f90cab4-s0-w0",
+          "id": "fill-v2-food-7f90cab4-s1-w0",
           "type": "fill-blank",
-          "question": "___ esse ich nur Salat.",
+          "question": "___ schmeckt wie Hoffnung.",
           "options": [
-            "Heute",
-            "Sie",
-            "gute"
+            "Salat",
+            "was",
+            "Energieausweis"
           ],
-          "correctAnswer": "Heute"
+          "correctAnswer": "Salat"
         },
         {
           "id": "trans-v2-food-7f90cab4-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-food-7f90cab4-s1-w1",
+          "id": "fill-v2-food-7f90cab4-s3-w1",
           "type": "fill-blank",
-          "question": "Salat ___ wie Hoffnung.",
+          "question": "Morgen ___ ich neu.",
           "options": [
-            "schmeckt",
-            "einen",
-            "wir"
+            "starte",
+            "erstatten",
+            "heilt"
           ],
-          "correctAnswer": "schmeckt"
+          "correctAnswer": "starte"
         },
         {
           "id": "fill-v2-food-7f90cab4-s2-w1",
           "type": "fill-blank",
           "question": "Neben mir ___ jemand Burger.",
           "options": [
-            "isst",
-            "möchte",
-            "Brötchen"
+            "Frau",
+            "Steuererklärung",
+            "isst"
           ],
           "correctAnswer": "isst"
         },

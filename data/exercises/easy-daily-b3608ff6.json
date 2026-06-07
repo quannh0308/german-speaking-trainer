@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-daily-b3608ff6-s3-w0",
-          "type": "fill-blank",
-          "question": "Wir ___ Obst auf dem Markt.",
-          "options": [
-            "Bundestag",
-            "kaufen",
-            "ich"
-          ],
-          "correctAnswer": "kaufen"
-        },
-        {
           "id": "fill-easy-daily-b3608ff6-s2-w0",
           "type": "fill-blank",
           "question": "Der ___ ist heute grau.",
           "options": [
-            "Himmel",
-            "fünfzig",
-            "möchte"
+            "packten",
+            "Fernverkehrszüge",
+            "Himmel"
           ],
           "correctAnswer": "Himmel"
+        },
+        {
+          "id": "fill-easy-daily-b3608ff6-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Obst auf dem Markt.",
+          "options": [
+            "kaufen",
+            "Feuer",
+            "Kasse"
+          ],
+          "correctAnswer": "kaufen"
         },
         {
           "id": "trans-easy-daily-b3608ff6-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Wir kaufen ___ auf dem Markt.",
           "options": [
-            "Obst",
-            "gute",
-            "und"
+            "Deutschlandticket",
+            "Beide",
+            "Obst"
           ],
           "correctAnswer": "Obst"
         },
         {
-          "id": "fill-easy-daily-b3608ff6-s0-w1",
+          "id": "fill-easy-daily-b3608ff6-s2-w1",
           "type": "fill-blank",
-          "question": "Ich trinke ___ am Morgen.",
+          "question": "Der Himmel ist ___ grau.",
           "options": [
-            "Milch",
-            "Klimagesetz",
-            "Kaffee"
+            "Vorsorge",
+            "heute",
+            "übernimmt"
           ],
-          "correctAnswer": "Kaffee"
+          "correctAnswer": "heute"
         },
         {
           "id": "trans-easy-daily-b3608ff6-s2",

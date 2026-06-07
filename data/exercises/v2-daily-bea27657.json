@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Die ___ ist leer.",
           "options": [
-            "zwei",
-            "wichtig",
-            "Zahnpasta"
+            "Senf",
+            "Zahnpasta",
+            "fertig"
           ],
           "correctAnswer": "Zahnpasta"
         },
         {
-          "id": "fill-v2-daily-bea27657-s2-w0",
+          "id": "fill-v2-daily-bea27657-s1-w0",
           "type": "fill-blank",
-          "question": "Der ___ beschlägt immer.",
+          "question": "___ Handtuch liegt im Garten.",
           "options": [
-            "wir",
-            "Lösung",
-            "Spiegel"
+            "ausgeglichen",
+            "Marktstand",
+            "Mein"
           ],
-          "correctAnswer": "Spiegel"
+          "correctAnswer": "Mein"
         },
         {
           "id": "trans-v2-daily-bea27657-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-daily-bea27657-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ liegt im Garten.",
+          "options": [
+            "Auto",
+            "Handtuch",
+            "kleinen"
+          ],
+          "correctAnswer": "Handtuch"
+        },
+        {
           "id": "fill-v2-daily-bea27657-s0-w1",
           "type": "fill-blank",
           "question": "Die Zahnpasta ist ___",
           "options": [
+            "Date",
             "leer",
-            "wichtig",
-            "sehr"
+            "Zahnarzt"
           ],
           "correctAnswer": "leer"
-        },
-        {
-          "id": "fill-v2-daily-bea27657-s2-w1",
-          "type": "fill-blank",
-          "question": "Der Spiegel ___ immer.",
-          "options": [
-            "beschlägt",
-            "Deutschland",
-            "Parlament"
-          ],
-          "correctAnswer": "beschlägt"
         },
         {
           "id": "trans-v2-daily-bea27657-s2",

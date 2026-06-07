@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Die ___ wächst in Deutschland.",
           "options": [
-            "Karte",
+            "Formular",
             "Wirtschaft",
-            "Guten"
+            "Team"
           ],
           "correctAnswer": "Wirtschaft"
         },
         {
-          "id": "fill-easy-political-43ac26a7-s3-w0",
+          "id": "fill-easy-political-43ac26a7-s1-w0",
           "type": "fill-blank",
-          "question": "___ brauchen Geld und Arbeit.",
+          "question": "___ hat viele Länder zusammen.",
           "options": [
-            "Tag",
-            "Brötchen",
-            "Firmen"
+            "bezahlen",
+            "das",
+            "Europa"
           ],
-          "correctAnswer": "Firmen"
+          "correctAnswer": "Europa"
         },
         {
           "id": "trans-easy-political-43ac26a7-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-political-43ac26a7-s0-w1",
+          "id": "fill-easy-political-43ac26a7-s2-w1",
           "type": "fill-blank",
-          "question": "Die Bürger ___ einen neuen Präsidenten.",
+          "question": "Die Wirtschaft ___ in Deutschland.",
           "options": [
-            "wählen",
-            "Guten",
-            "Haben"
+            "Gemeinsam",
+            "wächst",
+            "Durch"
           ],
-          "correctAnswer": "wählen"
+          "correctAnswer": "wächst"
         },
         {
-          "id": "fill-easy-political-43ac26a7-s1-w1",
+          "id": "fill-easy-political-43ac26a7-s3-w1",
           "type": "fill-blank",
-          "question": "Europa hat ___ Länder zusammen.",
+          "question": "Firmen ___ Geld und Arbeit.",
           "options": [
-            "Gesetze",
-            "viele",
-            "Lösung"
+            "anderen",
+            "brauchen",
+            "endlich"
           ],
-          "correctAnswer": "viele"
+          "correctAnswer": "brauchen"
         },
         {
           "id": "trans-easy-political-43ac26a7-s2",

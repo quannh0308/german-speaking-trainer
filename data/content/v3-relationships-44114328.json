@@ -1,0 +1,216 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relationships-44114328",
+    "sk": "META",
+    "id": "v3-relationships-44114328",
+    "title": "Wie wir uns trafen",
+    "englishTitle": "How We Met",
+    "topic": "relationships",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 250,
+    "voiceId": "Hannah",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:02.298Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relationships-44114328",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Es regnete und ich hatte keinen Schirm.",
+      "englishTranslation": "It was raining and I had no umbrella.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "es",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "regnete",
+          "english": "regnete",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "hatte",
+          "english": "hatte",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "keinen",
+          "english": "keinen",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Schirm.",
+          "english": "schirm",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-44114328",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ein Fremder bot mir seinen an.",
+      "englishTranslation": "A stranger offered me his.",
+      "words": [
+        {
+          "german": "Ein",
+          "english": "a",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Fremder",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bot",
+          "english": "bot",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mir",
+          "english": "mir",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "seinen",
+          "english": "seinen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "an.",
+          "english": "at",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-44114328",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wir liefen zusammen durch den Regen.",
+      "englishTranslation": "We walked together through the rain.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "We",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "liefen",
+          "english": "liefen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zusammen",
+          "english": "zusammen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "durch",
+          "english": "durch",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Regen.",
+          "english": "regen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-44114328",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Zehn Jahre später sind wir verheiratet.",
+      "englishTranslation": "Ten years later we are married.",
+      "words": [
+        {
+          "german": "Zehn",
+          "english": "zehn",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Jahre",
+          "english": "jahre",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "später",
+          "english": "he(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "verheiratet.",
+          "english": "verheiratet",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

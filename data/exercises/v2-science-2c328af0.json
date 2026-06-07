@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Ich ___ beide Jacken mit.",
           "options": [
+            "Brötchen",
             "nehme",
-            "Bundestag",
-            "auch"
+            "verändert"
           ],
           "correctAnswer": "nehme"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ sagten sie das Gegenteil.",
           "options": [
-            "eine",
             "Gestern",
-            "alles"
+            "reden",
+            "TestDaF"
           ],
           "correctAnswer": "Gestern"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-science-2c328af0-s0-w1",
+          "type": "fill-blank",
+          "question": "Experten ___ es wird kalt.",
+          "options": [
+            "sagen",
+            "etwas",
+            "abzugeben"
+          ],
+          "correctAnswer": "sagen"
+        },
+        {
           "id": "fill-v2-science-2c328af0-s1-w1",
           "type": "fill-blank",
           "question": "Gestern ___ sie das Gegenteil.",
           "options": [
-            "ich",
-            "ist",
-            "sagten"
+            "sagten",
+            "Welt",
+            "anrufen"
           ],
           "correctAnswer": "sagten"
-        },
-        {
-          "id": "fill-v2-science-2c328af0-s2-w1",
-          "type": "fill-blank",
-          "question": "Ich nehme ___ Jacken mit.",
-          "options": [
-            "Kann",
-            "Guten",
-            "beide"
-          ],
-          "correctAnswer": "beide"
         },
         {
           "id": "trans-v2-science-2c328af0-s2",

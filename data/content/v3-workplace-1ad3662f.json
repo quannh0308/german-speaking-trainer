@@ -1,0 +1,163 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-workplace-1ad3662f",
+    "sk": "META",
+    "id": "v3-workplace-1ad3662f",
+    "title": "Mittagspause",
+    "englishTitle": "Lunch Break",
+    "topic": "workplace",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 180,
+    "voiceId": "Daniel",
+    "tone": "conversational",
+    "createdAt": "2026-06-07T18:09:02.281Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-workplace-1ad3662f",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Kommst du mit in die Kantine?",
+      "englishTranslation": "Are you coming to the cafeteria?",
+      "words": [
+        {
+          "german": "Kommst",
+          "english": "kommst",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Kantine?",
+          "english": "kantine",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-1ad3662f",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das Essen ist heute ziemlich gut.",
+      "englishTranslation": "The food is pretty good today.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Essen",
+          "english": "essen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "heute",
+          "english": "today",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ziemlich",
+          "english": "I(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "gut.",
+          "english": "good",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-1ad3662f",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich brauche dringend einen Kaffee danach.",
+      "englishTranslation": "I desperately need a coffee afterwards.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "brauche",
+          "english": "brauche",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "dringend",
+          "english": "dringend",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Kaffee",
+          "english": "kaffee",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "danach.",
+          "english": "danach",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

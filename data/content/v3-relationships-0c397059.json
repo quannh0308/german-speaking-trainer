@@ -1,0 +1,193 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relationships-0c397059",
+    "sk": "META",
+    "id": "v3-relationships-0c397059",
+    "title": "Familienleben",
+    "englishTitle": "Family Life",
+    "topic": "relationships",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 230,
+    "voiceId": "Vicki",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.298Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relationships-0c397059",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die durchschnittliche deutsche Familie hat ein bis zwei Kinder.",
+      "englishTranslation": "The average German family has one to two children.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "durchschnittliche",
+          "english": "durchschnittliche",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "deutsche",
+          "english": "deutsche",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Familie",
+          "english": "family",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "hat",
+          "english": "has",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "bis",
+          "english": "bis",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "zwei",
+          "english": "zwei",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Kinder.",
+          "english": "he(compound)",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-0c397059",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Elternzeit kann bis zu drei Jahre dauern.",
+      "englishTranslation": "Parental leave can last up to three years.",
+      "words": [
+        {
+          "german": "Elternzeit",
+          "english": "elternzeit",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kann",
+          "english": "can",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bis",
+          "english": "bis",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "drei",
+          "english": "drei",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Jahre",
+          "english": "jahre",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "dauern.",
+          "english": "dauern",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-0c397059",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Beide Elternteile teilen sich zunehmend die Kinderbetreuung.",
+      "englishTranslation": "Both parents increasingly share childcare.",
+      "words": [
+        {
+          "german": "Beide",
+          "english": "beide",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Elternteile",
+          "english": "elternteile",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "teilen",
+          "english": "teilen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sich",
+          "english": "sich",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zunehmend",
+          "english": "zunehmend",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Kinderbetreuung.",
+          "english": "kinderbetreuung",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

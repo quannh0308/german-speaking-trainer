@@ -1,0 +1,157 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-6bae5b6e",
+    "sk": "META",
+    "id": "v3-emergencies-6bae5b6e",
+    "title": "Erste Hilfe",
+    "englishTitle": "First Aid",
+    "topic": "emergencies",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 170,
+    "voiceId": "Daniel",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.306Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-6bae5b6e",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Jeder kann im Notfall helfen.",
+      "englishTranslation": "Everyone can help in an emergency.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kann",
+          "english": "can",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Notfall",
+          "english": "emergency",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "helfen.",
+          "english": "helfen",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-6bae5b6e",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ein Erste-Hilfe-Kurs dauert nur einen Tag.",
+      "englishTranslation": "A first aid course takes only one day.",
+      "words": [
+        {
+          "german": "Ein",
+          "english": "a",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Erste-Hilfe-Kurs",
+          "english": "course(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "dauert",
+          "english": "dauert",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nur",
+          "english": "nur",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Tag.",
+          "english": "tag",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-6bae5b6e",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Dein Wissen kann ein Leben retten.",
+      "englishTranslation": "Your knowledge can save a life.",
+      "words": [
+        {
+          "german": "Dein",
+          "english": "your",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wissen",
+          "english": "wissen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kann",
+          "english": "can",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Leben",
+          "english": "leben",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "retten.",
+          "english": "retten",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

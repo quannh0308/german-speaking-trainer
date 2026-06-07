@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-1d52ad70",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-1d52ad70-achtzehn",
+          "type": "vocabulary",
+          "question": "What does \"achtzehn\" mean?",
+          "options": [
+            "achtzehn",
+            "beginnen",
+            "my",
+            "siehst"
+          ],
+          "correctAnswer": "achtzehn"
+        },
+        {
+          "id": "vocab-v3-finance-1d52ad70-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "to pay",
+            "two",
+            "why",
+            "zum"
+          ],
+          "correctAnswer": "zum"
+        },
+        {
+          "id": "vocab-v3-finance-1d52ad70-gehalt",
+          "type": "vocabulary",
+          "question": "What does \"Gehalt\" mean?",
+          "options": [
+            "selbst",
+            "neunundvierzig",
+            "salary",
+            "absetzen"
+          ],
+          "correctAnswer": "salary"
+        },
+        {
+          "id": "vocab-v3-finance-1d52ad70-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "I",
+            "already",
+            "seit",
+            "führung"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-finance-1d52ad70-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ habe ich sofort ausgegeben.",
+          "options": [
+            "dauert",
+            "Hälfte",
+            "Brötchen"
+          ],
+          "correctAnswer": "Hälfte"
+        },
+        {
+          "id": "fill-v3-finance-1d52ad70-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Euro für vier Wochen Arbeit.",
+          "options": [
+            "Nachbar",
+            "Vierhundert",
+            "zehnmal"
+          ],
+          "correctAnswer": "Vierhundert"
+        },
+        {
+          "id": "trans-v3-finance-1d52ad70-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I was eighteen when I received my first salary.\"",
+          "correctAnswer": "Ich war achtzehn als ich mein erstes Gehalt bekam."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-1d52ad70-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "heutige",
+            "I",
+            "regen",
+            "fehlt"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-1d52ad70-unabhängig",
+          "type": "vocabulary",
+          "question": "What does \"unabhängig.\" mean?",
+          "options": [
+            "unabhängig",
+            "funktioniert",
+            "please",
+            "leben"
+          ],
+          "correctAnswer": "unabhängig"
+        },
+        {
+          "id": "vocab-v3-finance-1d52ad70-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "kommt",
+            "the",
+            "bewahrt",
+            "I(compound)"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-finance-1d52ad70-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "lass",
+            "I",
+            "lange",
+            "date"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-finance-1d52ad70-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich war achtzehn als ich ___ erstes Gehalt bekam.",
+          "options": [
+            "mein",
+            "Anfang",
+            "gehe"
+          ],
+          "correctAnswer": "mein"
+        },
+        {
+          "id": "fill-v3-finance-1d52ad70-s1-w1",
+          "type": "fill-blank",
+          "question": "Vierhundert ___ für vier Wochen Arbeit.",
+          "options": [
+            "monotones",
+            "Euro",
+            "Handtasche"
+          ],
+          "correctAnswer": "Euro"
+        },
+        {
+          "id": "trans-v3-finance-1d52ad70-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I felt independent for the first time.\"",
+          "correctAnswer": "Ich fühlte mich zum ersten Mal unabhängig."
+        }
+      ]
+    }
+  ]
+}

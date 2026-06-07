@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-b32c3389",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-b32c3389-habe",
+          "type": "vocabulary",
+          "question": "What does \"habe\" mean?",
+          "options": [
+            "unabhängig",
+            "mich",
+            "have",
+            "nächsten"
+          ],
+          "correctAnswer": "have"
+        },
+        {
+          "id": "vocab-v3-hobbies-b32c3389-lass",
+          "type": "vocabulary",
+          "question": "What does \"Lass\" mean?",
+          "options": [
+            "lass",
+            "to say",
+            "als",
+            "sachen"
+          ],
+          "correctAnswer": "lass"
+        },
+        {
+          "id": "vocab-v3-hobbies-b32c3389-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "gerade",
+            "erkältet",
+            "to call",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-hobbies-b32c3389-spielen",
+          "type": "vocabulary",
+          "question": "What does \"spielen!\" mean?",
+          "options": [
+            "neunundvierzig",
+            "meldebescheinigung",
+            "to play",
+            "erlaubt"
+          ],
+          "correctAnswer": "to play"
+        },
+        {
+          "id": "fill-v3-hobbies-b32c3389-s2-w0",
+          "type": "fill-blank",
+          "question": "___ uns zusammen spielen!",
+          "options": [
+            "isst",
+            "Email",
+            "Lass"
+          ],
+          "correctAnswer": "Lass"
+        },
+        {
+          "id": "fill-v3-hobbies-b32c3389-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein neues Spiel heruntergeladen.",
+          "options": [
+            "habe",
+            "Werbungskosten",
+            "anmelden"
+          ],
+          "correctAnswer": "habe"
+        },
+        {
+          "id": "trans-v3-hobbies-b32c3389-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Are you online tonight?\"",
+          "correctAnswer": "Bist du heute Abend online?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-b32c3389-neues",
+          "type": "vocabulary",
+          "question": "What does \"neues\" mean?",
+          "options": [
+            "neues",
+            "als",
+            "fehlenden",
+            "ungefähr"
+          ],
+          "correctAnswer": "neues"
+        },
+        {
+          "id": "vocab-v3-hobbies-b32c3389-zusammen",
+          "type": "vocabulary",
+          "question": "What does \"zusammen\" mean?",
+          "options": [
+            "essen",
+            "zusammen",
+            "urlaubstage",
+            "landschaft"
+          ],
+          "correctAnswer": "zusammen"
+        },
+        {
+          "id": "vocab-v3-hobbies-b32c3389-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "deine",
+            "gegenseitig",
+            "why",
+            "uns"
+          ],
+          "correctAnswer": "uns"
+        },
+        {
+          "id": "vocab-v3-hobbies-b32c3389-bist",
+          "type": "vocabulary",
+          "question": "What does \"Bist\" mean?",
+          "options": [
+            "karte",
+            "misst",
+            "now",
+            "bist"
+          ],
+          "correctAnswer": "bist"
+        },
+        {
+          "id": "fill-v3-hobbies-b32c3389-s0-w1",
+          "type": "fill-blank",
+          "question": "Bist du ___ Abend online?",
+          "options": [
+            "heute",
+            "neunundfünfzig",
+            "Oma"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "fill-v3-hobbies-b32c3389-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich habe ein ___ Spiel heruntergeladen.",
+          "options": [
+            "neues",
+            "Menschen",
+            "bald"
+          ],
+          "correctAnswer": "neues"
+        },
+        {
+          "id": "trans-v3-hobbies-b32c3389-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Let's play together!\"",
+          "correctAnswer": "Lass uns zusammen spielen!"
+        }
+      ]
+    }
+  ]
+}

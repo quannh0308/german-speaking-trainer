@@ -1,0 +1,216 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-39bdedd4",
+    "sk": "META",
+    "id": "v3-emergencies-39bdedd4",
+    "title": "Die Überschwemmung",
+    "englishTitle": "The Flood",
+    "topic": "emergencies",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 250,
+    "voiceId": "Hannah",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:02.307Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-39bdedd4",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Wasser stieg innerhalb einer Stunde bis zur Haustür.",
+      "englishTranslation": "The water rose to the front door within an hour.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wasser",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "stieg",
+          "english": "stieg",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "innerhalb",
+          "english": "innerhalb",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einer",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Stunde",
+          "english": "stunde",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "bis",
+          "english": "bis",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "zur",
+          "english": "zur",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Haustür.",
+          "english": "haustür",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-39bdedd4",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir packten nur das Wichtigste zusammen.",
+      "englishTranslation": "We packed only the most important things.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "We",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "packten",
+          "english": "packten",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nur",
+          "english": "nur",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Wichtigste",
+          "english": "wichtigste",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zusammen.",
+          "english": "zusammen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-39bdedd4",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Nachbarn halfen sich gegenseitig.",
+      "englishTranslation": "The neighbors helped each other.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Nachbarn",
+          "english": "nachbarn",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "halfen",
+          "english": "halfen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sich",
+          "english": "sich",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gegenseitig.",
+          "english": "gegenseitig",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-39bdedd4",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Zusammen überstanden wir diese Nacht.",
+      "englishTranslation": "Together we survived that night.",
+      "words": [
+        {
+          "german": "Zusammen",
+          "english": "zusammen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "überstanden",
+          "english": "überstanden",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "diese",
+          "english": "diese",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Nacht.",
+          "english": "nacht",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

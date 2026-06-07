@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-6c3ad385",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-6c3ad385-meeting",
+          "type": "vocabulary",
+          "question": "What does \"Meeting\" mean?",
+          "options": [
+            "hiking",
+            "meeting",
+            "gebe",
+            "fühle"
+          ],
+          "correctAnswer": "meeting"
+        },
+        {
+          "id": "vocab-v3-workplace-6c3ad385-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "date",
+            "I",
+            "widerrufsrecht",
+            "today"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-workplace-6c3ad385-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "heißen",
+            "nachbarn",
+            "the",
+            "he(compound)"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-6c3ad385-email",
+          "type": "vocabulary",
+          "question": "What does \"E-Mail\" mean?",
+          "options": [
+            "packten",
+            "verdient",
+            "meine",
+            "email"
+          ],
+          "correctAnswer": "email"
+        },
+        {
+          "id": "fill-v3-workplace-6c3ad385-s2-w0",
+          "type": "fill-blank",
+          "question": "___ wir den Termin verschieben?",
+          "options": [
+            "nächsten",
+            "reklamieren",
+            "Können"
+          ],
+          "correctAnswer": "Können"
+        },
+        {
+          "id": "fill-v3-workplace-6c3ad385-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Ihnen die Unterlagen per E-Mail.",
+          "options": [
+            "Musik",
+            "schicke",
+            "blinkt"
+          ],
+          "correctAnswer": "schicke"
+        },
+        {
+          "id": "trans-v3-workplace-6c3ad385-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The meeting starts at nine o clock.\"",
+          "correctAnswer": "Das Meeting beginnt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-6c3ad385-meeting",
+          "type": "vocabulary",
+          "question": "What does \"Meeting\" mean?",
+          "options": [
+            "at",
+            "treppenstufe",
+            "meeting",
+            "übernimmt"
+          ],
+          "correctAnswer": "meeting"
+        },
+        {
+          "id": "vocab-v3-workplace-6c3ad385-neun",
+          "type": "vocabulary",
+          "question": "What does \"neun\" mean?",
+          "options": [
+            "etwas",
+            "zusammen",
+            "öffne",
+            "nine"
+          ],
+          "correctAnswer": "nine"
+        },
+        {
+          "id": "vocab-v3-workplace-6c3ad385-den",
+          "type": "vocabulary",
+          "question": "What does \"den\" mean?",
+          "options": [
+            "vielen",
+            "I(compound)",
+            "nachbarn",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-6c3ad385-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "I",
+            "immatrikulation",
+            "a",
+            "kühlschrank"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-workplace-6c3ad385-s2-w1",
+          "type": "fill-blank",
+          "question": "Können wir den ___ verschieben?",
+          "options": [
+            "Halle",
+            "teilen",
+            "Termin"
+          ],
+          "correctAnswer": "Termin"
+        },
+        {
+          "id": "fill-v3-workplace-6c3ad385-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich schicke ___ die Unterlagen per E-Mail.",
+          "options": [
+            "lieber",
+            "regnete",
+            "Ihnen"
+          ],
+          "correctAnswer": "Ihnen"
+        },
+        {
+          "id": "trans-v3-workplace-6c3ad385-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can we reschedule the appointment?\"",
+          "correctAnswer": "Können wir den Termin verschieben?"
+        }
+      ]
+    }
+  ]
+}

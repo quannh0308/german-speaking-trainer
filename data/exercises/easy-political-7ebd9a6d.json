@@ -10,8 +10,8 @@
           "question": "Die ___ wächst langsam.",
           "options": [
             "Wirtschaft",
-            "Der",
-            "bezahlen"
+            "von",
+            "Sale"
           ],
           "correctAnswer": "Wirtschaft"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Die ___ wählen neue Führung.",
           "options": [
-            "Hier",
-            "auch",
-            "Bürger"
+            "Nahverkehrsmitteln",
+            "Bürger",
+            "Guten"
           ],
           "correctAnswer": "Bürger"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-political-7ebd9a6d-s3-w1",
+          "id": "fill-easy-political-7ebd9a6d-s1-w1",
           "type": "fill-blank",
-          "question": "Menschen ___ mehr Geld jetzt.",
+          "question": "Brüssel ___ Regeln für alle.",
           "options": [
-            "verdienen",
-            "ich",
-            "Haben"
+            "sprechen",
+            "macht",
+            "anderen"
           ],
-          "correctAnswer": "verdienen"
+          "correctAnswer": "macht"
         },
         {
-          "id": "fill-easy-political-7ebd9a6d-s2-w1",
+          "id": "fill-easy-political-7ebd9a6d-s0-w1",
           "type": "fill-blank",
-          "question": "Die Wirtschaft ___ langsam.",
+          "question": "Die Bürger ___ neue Führung.",
           "options": [
-            "auch",
-            "wächst",
-            "Umwelt"
+            "müssen",
+            "wählen",
+            "reduziert"
           ],
-          "correctAnswer": "wächst"
+          "correctAnswer": "wählen"
         },
         {
           "id": "trans-easy-political-7ebd9a6d-s2",

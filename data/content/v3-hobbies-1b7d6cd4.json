@@ -1,0 +1,163 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-hobbies-1b7d6cd4",
+    "sk": "META",
+    "id": "v3-hobbies-1b7d6cd4",
+    "title": "Vereinskultur",
+    "englishTitle": "Club Culture",
+    "topic": "hobbies",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 180,
+    "voiceId": "Hannah",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.301Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-hobbies-1b7d6cd4",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "In Deutschland gibt es über sechshunderttausend eingetragene Vereine.",
+      "englishTranslation": "In Germany there are over six hundred thousand registered clubs.",
+      "words": [
+        {
+          "german": "In",
+          "english": "in",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Deutschland",
+          "english": "deutschland",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gibt",
+          "english": "gibt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "es",
+          "english": "es",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "über",
+          "english": "über",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sechshunderttausend",
+          "english": "sechshunderttausend",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "eingetragene",
+          "english": "eingetragene",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Vereine.",
+          "english": "a(compound)",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-1b7d6cd4",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Sport ist die beliebteste Vereinskategorie.",
+      "englishTranslation": "Sports is the most popular club category.",
+      "words": [
+        {
+          "german": "Sport",
+          "english": "sport",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "beliebteste",
+          "english": "beliebteste",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Vereinskategorie.",
+          "english": "vereinskategorie",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-1b7d6cd4",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ehrenamtliches Engagement prägt das Vereinsleben.",
+      "englishTranslation": "Voluntary engagement shapes club life.",
+      "words": [
+        {
+          "german": "Ehrenamtliches",
+          "english": "ehrenamtliches",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Engagement",
+          "english": "engagement",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "prägt",
+          "english": "prägt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Vereinsleben.",
+          "english": "vereinsleben",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

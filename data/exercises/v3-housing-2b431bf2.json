@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-2b431bf2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-2b431bf2-unterstützen",
+          "type": "vocabulary",
+          "question": "What does \"unterstützen\" mean?",
+          "options": [
+            "unterstützen",
+            "please",
+            "bald",
+            "liegen"
+          ],
+          "correctAnswer": "unterstützen"
+        },
+        {
+          "id": "vocab-v3-housing-2b431bf2-klasse",
+          "type": "vocabulary",
+          "question": "What does \"Klasse\" mean?",
+          "options": [
+            "menschen",
+            "entwendet",
+            "are",
+            "klasse"
+          ],
+          "correctAnswer": "klasse"
+        },
+        {
+          "id": "vocab-v3-housing-2b431bf2-energieausweis",
+          "type": "vocabulary",
+          "question": "What does \"Energieausweis\" mean?",
+          "options": [
+            "energieausweis",
+            "schulformen",
+            "mindestens",
+            "jedem"
+          ],
+          "correctAnswer": "energieausweis"
+        },
+        {
+          "id": "vocab-v3-housing-2b431bf2-wärmeverlust",
+          "type": "vocabulary",
+          "question": "What does \"Wärmeverlust\" mean?",
+          "options": [
+            "love",
+            "verstehe",
+            "nächsten",
+            "wärmeverlust"
+          ],
+          "correctAnswer": "wärmeverlust"
+        },
+        {
+          "id": "fill-v3-housing-2b431bf2-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Förderungen unterstützen energetische Sanierungen.",
+          "options": [
+            "spinnt",
+            "gleich",
+            "Staatliche"
+          ],
+          "correctAnswer": "Staatliche"
+        },
+        {
+          "id": "fill-v3-housing-2b431bf2-s1-w0",
+          "type": "fill-blank",
+          "question": "___ reduziert den Wärmeverlust um sechzig Prozent.",
+          "options": [
+            "beglaubigte",
+            "mitteilen",
+            "Dreifachverglasung"
+          ],
+          "correctAnswer": "Dreifachverglasung"
+        },
+        {
+          "id": "trans-v3-housing-2b431bf2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Buildings with energy certificate class A consume under fifty kilowatt hours per square meter.\"",
+          "correctAnswer": "Gebäude mit Energieausweis Klasse A verbrauchen unter fünfzig Kilowattstunden pro Quadratmeter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-2b431bf2-klasse",
+          "type": "vocabulary",
+          "question": "What does \"Klasse\" mean?",
+          "options": [
+            "he(compound)",
+            "politicians",
+            "lang",
+            "klasse"
+          ],
+          "correctAnswer": "klasse"
+        },
+        {
+          "id": "vocab-v3-housing-2b431bf2-kilowattstunden",
+          "type": "vocabulary",
+          "question": "What does \"Kilowattstunden\" mean?",
+          "options": [
+            "kilowattstunden",
+            "bringen",
+            "wiederholen",
+            "öffnen"
+          ],
+          "correctAnswer": "kilowattstunden"
+        },
+        {
+          "id": "vocab-v3-housing-2b431bf2-unterstützen",
+          "type": "vocabulary",
+          "question": "What does \"unterstützen\" mean?",
+          "options": [
+            "schreibtisch",
+            "unterstützen",
+            "senf",
+            "tage"
+          ],
+          "correctAnswer": "unterstützen"
+        },
+        {
+          "id": "vocab-v3-housing-2b431bf2-staatliche",
+          "type": "vocabulary",
+          "question": "What does \"Staatliche\" mean?",
+          "options": [
+            "erreichbar",
+            "staatliche",
+            "hiking",
+            "werkzeug"
+          ],
+          "correctAnswer": "staatliche"
+        },
+        {
+          "id": "fill-v3-housing-2b431bf2-s2-w1",
+          "type": "fill-blank",
+          "question": "Staatliche ___ unterstützen energetische Sanierungen.",
+          "options": [
+            "ihrem",
+            "kostete",
+            "Förderungen"
+          ],
+          "correctAnswer": "Förderungen"
+        },
+        {
+          "id": "fill-v3-housing-2b431bf2-s1-w1",
+          "type": "fill-blank",
+          "question": "Dreifachverglasung ___ den Wärmeverlust um sechzig Prozent.",
+          "options": [
+            "fühlte",
+            "reduziert",
+            "ideal"
+          ],
+          "correctAnswer": "reduziert"
+        },
+        {
+          "id": "trans-v3-housing-2b431bf2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Government subsidies support energy renovations.\"",
+          "correctAnswer": "Staatliche Förderungen unterstützen energetische Sanierungen."
+        }
+      ]
+    }
+  ]
+}

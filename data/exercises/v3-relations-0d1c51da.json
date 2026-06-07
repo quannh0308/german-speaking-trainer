@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relations-0d1c51da",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-0d1c51da-glückwunsch",
+          "type": "vocabulary",
+          "question": "What does \"Glückwunsch\" mean?",
+          "options": [
+            "congratulations",
+            "epochen",
+            "erinnerungen",
+            "siebzig"
+          ],
+          "correctAnswer": "congratulations"
+        },
+        {
+          "id": "vocab-v3-relations-0d1c51da-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "liegen",
+            "Berlin",
+            "I",
+            "neue"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-relations-0d1c51da-kennen",
+          "type": "vocabulary",
+          "question": "What does \"kennen\" mean?",
+          "options": [
+            "school time",
+            "know",
+            "meeting",
+            "schlinge"
+          ],
+          "correctAnswer": "know"
+        },
+        {
+          "id": "vocab-v3-relations-0d1c51da-geburtstag",
+          "type": "vocabulary",
+          "question": "What does \"Geburtstag\" mean?",
+          "options": [
+            "moment",
+            "birthday",
+            "deutschland",
+            "dauert"
+          ],
+          "correctAnswer": "birthday"
+        },
+        {
+          "id": "fill-v3-relations-0d1c51da-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ich mich vorstellen?",
+          "options": [
+            "machen",
+            "einunddreißigste",
+            "Darf"
+          ],
+          "correctAnswer": "Darf"
+        },
+        {
+          "id": "fill-v3-relations-0d1c51da-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ uns seit der Schulzeit.",
+          "options": [
+            "bewegt",
+            "gestalte",
+            "kennen"
+          ],
+          "correctAnswer": "kennen"
+        },
+        {
+          "id": "trans-v3-relations-0d1c51da-s0",
+          "type": "listening",
+          "question": "Translate to German: \"May I introduce myself?\"",
+          "correctAnswer": "Darf ich mich vorstellen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-0d1c51da-vorstellen",
+          "type": "vocabulary",
+          "question": "What does \"vorstellen\" mean?",
+          "options": [
+            "introduce",
+            "letzte",
+            "minuten",
+            "ticket"
+          ],
+          "correctAnswer": "introduce"
+        },
+        {
+          "id": "vocab-v3-relations-0d1c51da-geburtstag",
+          "type": "vocabulary",
+          "question": "What does \"Geburtstag\" mean?",
+          "options": [
+            "sonnenlicht",
+            "birthday",
+            "love",
+            "anspruch"
+          ],
+          "correctAnswer": "birthday"
+        },
+        {
+          "id": "vocab-v3-relations-0d1c51da-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "diese",
+            "gedanken",
+            "satz",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-relations-0d1c51da-glückwunsch",
+          "type": "vocabulary",
+          "question": "What does \"Glückwunsch\" mean?",
+          "options": [
+            "fliegst",
+            "congratulations",
+            "beim",
+            "sparkonto"
+          ],
+          "correctAnswer": "congratulations"
+        },
+        {
+          "id": "fill-v3-relations-0d1c51da-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir kennen uns ___ der Schulzeit.",
+          "options": [
+            "seit",
+            "spielte",
+            "leihen"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "fill-v3-relations-0d1c51da-s2-w1",
+          "type": "fill-blank",
+          "question": "Herzlichen ___ zum Geburtstag!",
+          "options": [
+            "Glückwunsch",
+            "Zuhören",
+            "spinnt"
+          ],
+          "correctAnswer": "Glückwunsch"
+        },
+        {
+          "id": "trans-v3-relations-0d1c51da-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Happy birthday!\"",
+          "correctAnswer": "Herzlichen Glückwunsch zum Geburtstag!"
+        }
+      ]
+    }
+  ]
+}

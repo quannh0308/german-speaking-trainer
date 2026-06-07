@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ öffnet das Herz.",
           "options": [
-            "für",
-            "Dankbarkeit",
-            "Guten"
+            "Schirm",
+            "riesig",
+            "Dankbarkeit"
           ],
           "correctAnswer": "Dankbarkeit"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ Freuden zählen am meisten.",
           "options": [
-            "Kleine",
-            "zusammenarbeiten",
-            "auch"
+            "gewartet",
+            "fünfunddreißig",
+            "Kleine"
           ],
           "correctAnswer": "Kleine"
         },
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-philosophy-84111d25-s0-w1",
+          "id": "fill-v2-philosophy-84111d25-s2-w1",
           "type": "fill-blank",
-          "question": "Glück ist ___ Ziel sondern ein Weg.",
+          "question": "Dankbarkeit ___ das Herz.",
           "options": [
-            "und",
-            "möchte",
-            "kein"
+            "öffnet",
+            "vierzehn",
+            "Landstraße"
           ],
-          "correctAnswer": "kein"
+          "correctAnswer": "öffnet"
         },
         {
           "id": "fill-v2-philosophy-84111d25-s1-w1",
           "type": "fill-blank",
           "question": "Kleine ___ zählen am meisten.",
           "options": [
-            "auch",
+            "Freundschaften",
             "Freuden",
-            "ein"
+            "haben"
           ],
           "correctAnswer": "Freuden"
         },

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-e9996aad",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-e9996aad-schaffen",
+          "type": "vocabulary",
+          "question": "What does \"schaffen\" mean?",
+          "options": [
+            "vorfall",
+            "schaffen",
+            "eingegangen",
+            "how(compound)"
+          ],
+          "correctAnswer": "schaffen"
+        },
+        {
+          "id": "vocab-v3-workplace-e9996aad-projekt",
+          "type": "vocabulary",
+          "question": "What does \"Projekt\" mean?",
+          "options": [
+            "ebenfalls",
+            "project",
+            "als",
+            "neben"
+          ],
+          "correctAnswer": "project"
+        },
+        {
+          "id": "vocab-v3-workplace-e9996aad-das",
+          "type": "vocabulary",
+          "question": "What does \"Das\" mean?",
+          "options": [
+            "faden",
+            "the",
+            "duale",
+            "bread"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-e9996aad-muss",
+          "type": "vocabulary",
+          "question": "What does \"muss\" mean?",
+          "options": [
+            "must",
+            "beim",
+            "vermisst",
+            "date"
+          ],
+          "correctAnswer": "must"
+        },
+        {
+          "id": "fill-v3-workplace-e9996aad-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ erwartet perfekte Ergebnisse.",
+          "options": [
+            "leer",
+            "stieg",
+            "Chef"
+          ],
+          "correctAnswer": "Chef"
+        },
+        {
+          "id": "fill-v3-workplace-e9996aad-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ seit Stunden ohne Pause.",
+          "options": [
+            "Zahnarzt",
+            "arbeiten",
+            "anrufen"
+          ],
+          "correctAnswer": "arbeiten"
+        },
+        {
+          "id": "trans-v3-workplace-e9996aad-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The project must be done tomorrow!\"",
+          "correctAnswer": "Das Projekt muss morgen fertig sein!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-e9996aad-arbeiten",
+          "type": "vocabulary",
+          "question": "What does \"arbeiten\" mean?",
+          "options": [
+            "he(compound)",
+            "he(compound)",
+            "arbeiten",
+            "he(compound)"
+          ],
+          "correctAnswer": "arbeiten"
+        },
+        {
+          "id": "vocab-v3-workplace-e9996aad-muss",
+          "type": "vocabulary",
+          "question": "What does \"muss\" mean?",
+          "options": [
+            "Bundestag",
+            "must",
+            "vierzehn",
+            "rücksendung"
+          ],
+          "correctAnswer": "must"
+        },
+        {
+          "id": "vocab-v3-workplace-e9996aad-stunden",
+          "type": "vocabulary",
+          "question": "What does \"Stunden\" mean?",
+          "options": [
+            "acht",
+            "warten",
+            "verdient",
+            "stunden"
+          ],
+          "correctAnswer": "stunden"
+        },
+        {
+          "id": "vocab-v3-workplace-e9996aad-immer",
+          "type": "vocabulary",
+          "question": "What does \"immer.\" mean?",
+          "options": [
+            "always",
+            "sekunden",
+            "salary",
+            "kleines"
+          ],
+          "correctAnswer": "always"
+        },
+        {
+          "id": "fill-v3-workplace-e9996aad-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir arbeiten ___ Stunden ohne Pause.",
+          "options": [
+            "Kündigungsfrist",
+            "uns",
+            "seit"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "fill-v3-workplace-e9996aad-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Projekt ___ morgen fertig sein!",
+          "options": [
+            "etwas",
+            "muss",
+            "Reisenden"
+          ],
+          "correctAnswer": "muss"
+        },
+        {
+          "id": "trans-v3-workplace-e9996aad-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The boss expects perfect results.\"",
+          "correctAnswer": "Der Chef erwartet perfekte Ergebnisse."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-24b0a718",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-24b0a718-unsere",
+          "type": "vocabulary",
+          "question": "What does \"Unsere\" mean?",
+          "options": [
+            "äste",
+            "hälfte",
+            "feiern",
+            "unsere"
+          ],
+          "correctAnswer": "unsere"
+        },
+        {
+          "id": "vocab-v3-relationships-24b0a718-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "sich",
+            "rettest",
+            "liegen",
+            "mich"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "vocab-v3-relationships-24b0a718-arbeit",
+          "type": "vocabulary",
+          "question": "What does \"Arbeit.\" mean?",
+          "options": [
+            "here",
+            "nächste",
+            "work",
+            "regnete"
+          ],
+          "correctAnswer": "work"
+        },
+        {
+          "id": "vocab-v3-relationships-24b0a718-auf",
+          "type": "vocabulary",
+          "question": "What does \"auf\" mean?",
+          "options": [
+            "kommt",
+            "marktstand",
+            "is(compound)",
+            "on"
+          ],
+          "correctAnswer": "on"
+        },
+        {
+          "id": "fill-v3-relationships-24b0a718-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ mich auf die weitere gemeinsame Arbeit.",
+          "options": [
+            "Jetzt",
+            "freue",
+            "unter"
+          ],
+          "correctAnswer": "freue"
+        },
+        {
+          "id": "fill-v3-relationships-24b0a718-s0-w0",
+          "type": "fill-blank",
+          "question": "Es ___ mich sehr Sie persönlich kennenzulernen.",
+          "options": [
+            "freut",
+            "neunundfünfzig",
+            "zugleich"
+          ],
+          "correctAnswer": "freut"
+        },
+        {
+          "id": "trans-v3-relationships-24b0a718-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I am very pleased to meet you in person.\"",
+          "correctAnswer": "Es freut mich sehr Sie persönlich kennenzulernen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-24b0a718-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "leitstelle",
+            "adresse",
+            "mich",
+            "tablet"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "vocab-v3-relationships-24b0a718-auf",
+          "type": "vocabulary",
+          "question": "What does \"auf\" mean?",
+          "options": [
+            "öffnet",
+            "diebstahls",
+            "on",
+            "schreibtisch"
+          ],
+          "correctAnswer": "on"
+        },
+        {
+          "id": "vocab-v3-relationships-24b0a718-persönlich",
+          "type": "vocabulary",
+          "question": "What does \"persönlich\" mean?",
+          "options": [
+            "teacher",
+            "he(compound)",
+            "kommst",
+            "I(compound)"
+          ],
+          "correctAnswer": "I(compound)"
+        },
+        {
+          "id": "vocab-v3-relationships-24b0a718-gemeinsame",
+          "type": "vocabulary",
+          "question": "What does \"gemeinsame\" mean?",
+          "options": [
+            "noten",
+            "gemeinsame",
+            "date",
+            "möchte"
+          ],
+          "correctAnswer": "gemeinsame"
+        },
+        {
+          "id": "fill-v3-relationships-24b0a718-s0-w1",
+          "type": "fill-blank",
+          "question": "Es freut ___ sehr Sie persönlich kennenzulernen.",
+          "options": [
+            "mich",
+            "Lächeln",
+            "Zuhause"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "fill-v3-relationships-24b0a718-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich freue ___ auf die weitere gemeinsame Arbeit.",
+          "options": [
+            "Schulformen",
+            "sagte",
+            "mich"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "trans-v3-relationships-24b0a718-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I look forward to further joint work.\"",
+          "correctAnswer": "Ich freue mich auf die weitere gemeinsame Arbeit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-d8ff3b38",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-d8ff3b38-zug",
+          "type": "vocabulary",
+          "question": "What does \"Zug\" mean?",
+          "options": [
+            "find",
+            "girokonto",
+            "train",
+            "drei"
+          ],
+          "correctAnswer": "train"
+        },
+        {
+          "id": "vocab-v3-transportation-d8ff3b38-renne",
+          "type": "vocabulary",
+          "question": "What does \"renne\" mean?",
+          "options": [
+            "übernimmt",
+            "wirst",
+            "renne",
+            "dieses"
+          ],
+          "correctAnswer": "renne"
+        },
+        {
+          "id": "vocab-v3-transportation-d8ff3b38-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "are",
+            "zum",
+            "liste",
+            "I(compound)"
+          ],
+          "correctAnswer": "zum"
+        },
+        {
+          "id": "vocab-v3-transportation-d8ff3b38-drei",
+          "type": "vocabulary",
+          "question": "What does \"drei\" mean?",
+          "options": [
+            "bist",
+            "drei",
+            "Good",
+            "rechte"
+          ],
+          "correctAnswer": "drei"
+        },
+        {
+          "id": "fill-v3-transportation-d8ff3b38-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ schließen sich langsam.",
+          "options": [
+            "Türen",
+            "Vereinsleben",
+            "Grundschule"
+          ],
+          "correctAnswer": "Türen"
+        },
+        {
+          "id": "fill-v3-transportation-d8ff3b38-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ die Treppen hinunter zum Gleis.",
+          "options": [
+            "Tasten",
+            "sechshunderttausend",
+            "renne"
+          ],
+          "correctAnswer": "renne"
+        },
+        {
+          "id": "trans-v3-transportation-d8ff3b38-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The last train leaves in three minutes!\"",
+          "correctAnswer": "Der letzte Zug fährt in drei Minuten!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-d8ff3b38-schließen",
+          "type": "vocabulary",
+          "question": "What does \"schließen\" mean?",
+          "options": [
+            "woche",
+            "bestimmten",
+            "he(compound)",
+            "schließen"
+          ],
+          "correctAnswer": "schließen"
+        },
+        {
+          "id": "vocab-v3-transportation-d8ff3b38-renne",
+          "type": "vocabulary",
+          "question": "What does \"renne\" mean?",
+          "options": [
+            "eingezogen",
+            "nehmen",
+            "renne",
+            "fange"
+          ],
+          "correctAnswer": "renne"
+        },
+        {
+          "id": "vocab-v3-transportation-d8ff3b38-treppen",
+          "type": "vocabulary",
+          "question": "What does \"Treppen\" mean?",
+          "options": [
+            "ebenfalls",
+            "fresh",
+            "isst",
+            "treppen"
+          ],
+          "correctAnswer": "treppen"
+        },
+        {
+          "id": "vocab-v3-transportation-d8ff3b38-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "the",
+            "fühle",
+            "fluss",
+            "for"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-transportation-d8ff3b38-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Türen ___ sich langsam.",
+          "options": [
+            "zuerst",
+            "schließen",
+            "neunundfünfzig"
+          ],
+          "correctAnswer": "schließen"
+        },
+        {
+          "id": "fill-v3-transportation-d8ff3b38-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich springe im ___ Moment hinein!",
+          "options": [
+            "letzten",
+            "Deutschlandticket",
+            "verdient"
+          ],
+          "correctAnswer": "letzten"
+        },
+        {
+          "id": "trans-v3-transportation-d8ff3b38-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The doors are slowly closing.\"",
+          "correctAnswer": "Die Türen schließen sich langsam."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-24184569",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-24184569-steht",
+          "type": "vocabulary",
+          "question": "What does \"steht\" mean?",
+          "options": [
+            "steht",
+            "jede",
+            "zusammen",
+            "inbegriffen"
+          ],
+          "correctAnswer": "steht"
+        },
+        {
+          "id": "vocab-v3-transportation-24184569-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "he(compound)",
+            "She/They",
+            "I",
+            "deutsch"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-transportation-24184569-gemäß",
+          "type": "vocabulary",
+          "question": "What does \"Gemäß\" mean?",
+          "options": [
+            "tablet",
+            "gemäß",
+            "bezahlen",
+            "moment"
+          ],
+          "correctAnswer": "gemäß"
+        },
+        {
+          "id": "vocab-v3-transportation-24184569-minuten",
+          "type": "vocabulary",
+          "question": "What does \"Minuten\" mean?",
+          "options": [
+            "parliament",
+            "liegen",
+            "rücksendekosten",
+            "minuten"
+          ],
+          "correctAnswer": "minuten"
+        },
+        {
+          "id": "fill-v3-transportation-24184569-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Entschädigung für die Verspätung beantragen.",
+          "options": [
+            "einmal",
+            "möchte",
+            "Fußballverein"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-v3-transportation-24184569-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Zug hatte einhundertzwanzig Minuten Verspätung.",
+          "options": [
+            "Mein",
+            "Jetzt",
+            "Großmutter"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v3-transportation-24184569-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to apply for compensation for the delay.\"",
+          "correctAnswer": "Ich möchte eine Entschädigung für die Verspätung beantragen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-24184569-beantragen",
+          "type": "vocabulary",
+          "question": "What does \"beantragen.\" mean?",
+          "options": [
+            "and",
+            "eingegangen",
+            "your/her",
+            "beantragen"
+          ],
+          "correctAnswer": "beantragen"
+        },
+        {
+          "id": "vocab-v3-transportation-24184569-den",
+          "type": "vocabulary",
+          "question": "What does \"den\" mean?",
+          "options": [
+            "den",
+            "vierzehn",
+            "quantität",
+            "einmal"
+          ],
+          "correctAnswer": "den"
+        },
+        {
+          "id": "vocab-v3-transportation-24184569-entschädigung",
+          "type": "vocabulary",
+          "question": "What does \"Entschädigung\" mean?",
+          "options": [
+            "entschädigung",
+            "nehme",
+            "my",
+            "heilung"
+          ],
+          "correctAnswer": "entschädigung"
+        },
+        {
+          "id": "vocab-v3-transportation-24184569-mir",
+          "type": "vocabulary",
+          "question": "What does \"mir\" mean?",
+          "options": [
+            "mir",
+            "schulformen",
+            "wenigstens",
+            "bestimmten"
+          ],
+          "correctAnswer": "mir"
+        },
+        {
+          "id": "fill-v3-transportation-24184569-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein Zug ___ einhundertzwanzig Minuten Verspätung.",
+          "options": [
+            "Putzplan",
+            "knarrt",
+            "hatte"
+          ],
+          "correctAnswer": "hatte"
+        },
+        {
+          "id": "fill-v3-transportation-24184569-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ___ Entschädigung für die Verspätung beantragen.",
+          "options": [
+            "dieses",
+            "Verspätung",
+            "eine"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "trans-v3-transportation-24184569-s2",
+          "type": "listening",
+          "question": "Translate to German: \"According to passenger rights I am entitled to a refund.\"",
+          "correctAnswer": "Gemäß den Fahrgastrechten steht mir eine Erstattung zu."
+        }
+      ]
+    }
+  ]
+}

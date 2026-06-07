@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-c2fa9193",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-c2fa9193-zimmer",
+          "type": "vocabulary",
+          "question": "What does \"Zimmer\" mean?",
+          "options": [
+            "neben",
+            "tomorrow",
+            "zusammen",
+            "rooms"
+          ],
+          "correctAnswer": "rooms"
+        },
+        {
+          "id": "vocab-v3-housing-c2fa9193-monat",
+          "type": "vocabulary",
+          "question": "What does \"Monat\" mean?",
+          "options": [
+            "geteilt",
+            "steht",
+            "month",
+            "I(compound)"
+          ],
+          "correctAnswer": "month"
+        },
+        {
+          "id": "vocab-v3-housing-c2fa9193-ruhige",
+          "type": "vocabulary",
+          "question": "What does \"ruhige\" mean?",
+          "options": [
+            "schienen",
+            "halfen",
+            "but",
+            "quiet"
+          ],
+          "correctAnswer": "quiet"
+        },
+        {
+          "id": "vocab-v3-housing-c2fa9193-miete",
+          "type": "vocabulary",
+          "question": "What does \"Miete\" mean?",
+          "options": [
+            "gewartet",
+            "immediately",
+            "to/after",
+            "rent"
+          ],
+          "correctAnswer": "rent"
+        },
+        {
+          "id": "fill-v3-housing-c2fa9193-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine ruhige Wohnung in der Nähe.",
+          "options": [
+            "etwas",
+            "Hier",
+            "suche"
+          ],
+          "correctAnswer": "suche"
+        },
+        {
+          "id": "fill-v3-housing-c2fa9193-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ hat drei Zimmer und einen Balkon.",
+          "options": [
+            "Wohnung",
+            "dass",
+            "variieren"
+          ],
+          "correctAnswer": "Wohnung"
+        },
+        {
+          "id": "trans-v3-housing-c2fa9193-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The apartment has three rooms and a balcony.\"",
+          "correctAnswer": "Die Wohnung hat drei Zimmer und einen Balkon."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-c2fa9193-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "She/They",
+            "ton",
+            "hälfte",
+            "The"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-housing-c2fa9193-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "hälfte",
+            "The",
+            "project",
+            "also"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-housing-c2fa9193-beträgt",
+          "type": "vocabulary",
+          "question": "What does \"beträgt\" mean?",
+          "options": [
+            "einunddreißigste",
+            "epochen",
+            "is",
+            "fast/quick"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-housing-c2fa9193-wohnung",
+          "type": "vocabulary",
+          "question": "What does \"Wohnung\" mean?",
+          "options": [
+            "spielte",
+            "Call",
+            "apartment",
+            "dativ"
+          ],
+          "correctAnswer": "apartment"
+        },
+        {
+          "id": "fill-v3-housing-c2fa9193-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Wohnung hat ___ Zimmer und einen Balkon.",
+          "options": [
+            "Kaution",
+            "drei",
+            "Ihnen"
+          ],
+          "correctAnswer": "drei"
+        },
+        {
+          "id": "fill-v3-housing-c2fa9193-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Miete ___ achthundert Euro im Monat.",
+          "options": [
+            "beträgt",
+            "pro",
+            "kann"
+          ],
+          "correctAnswer": "beträgt"
+        },
+        {
+          "id": "trans-v3-housing-c2fa9193-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I am looking for a quiet apartment nearby.\"",
+          "correctAnswer": "Ich suche eine ruhige Wohnung in der Nähe."
+        }
+      ]
+    }
+  ]
+}

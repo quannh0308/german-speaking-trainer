@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-travel-93c5c341-s0-w0",
+          "id": "fill-easy-travel-93c5c341-s3-w0",
           "type": "fill-blank",
-          "question": "Ich ___ eine Fahrkarte am Schalter.",
+          "question": "Wir ___ das Museum heute Nachmittag.",
           "options": [
-            "neue",
-            "mit",
-            "kaufe"
+            "besuchen",
+            "bleibe",
+            "voller"
           ],
-          "correctAnswer": "kaufe"
+          "correctAnswer": "besuchen"
         },
         {
           "id": "fill-easy-travel-93c5c341-s2-w0",
           "type": "fill-blank",
           "question": "Wo ___ ich den Bahnhof bitte?",
           "options": [
-            "Kann",
+            "ziehen",
             "finde",
-            "sehr"
+            "Frist"
           ],
           "correctAnswer": "finde"
         },
@@ -42,8 +42,8 @@
           "type": "fill-blank",
           "question": "Wo finde ich den ___ bitte?",
           "options": [
-            "schön",
-            "kostet",
+            "Buch",
+            "Hände",
             "Bahnhof"
           ],
           "correctAnswer": "Bahnhof"
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Das Hotel ___ in der Innenstadt.",
           "options": [
-            "Guten",
-            "möchte",
-            "liegt"
+            "Platz",
+            "liegt",
+            "eigene"
           ],
           "correctAnswer": "liegt"
         },

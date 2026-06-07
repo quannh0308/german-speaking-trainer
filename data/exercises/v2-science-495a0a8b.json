@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-v2-science-495a0a8b-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ hat so viele Geheimnisse.",
+          "options": [
+            "Ausstellungsstücke",
+            "wichtig",
+            "Natur"
+          ],
+          "correctAnswer": "Natur"
+        },
+        {
           "id": "fill-v2-science-495a0a8b-s0-w0",
           "type": "fill-blank",
           "question": "___ stellen macht schlau.",
           "options": [
+            "vorstellen",
             "Fragen",
-            "eine",
-            "zwei"
+            "Vereinsleben"
           ],
           "correctAnswer": "Fragen"
-        },
-        {
-          "id": "fill-v2-science-495a0a8b-s2-w0",
-          "type": "fill-blank",
-          "question": "___ die Welt um dich.",
-          "options": [
-            "müssen",
-            "Entdecke",
-            "zwei"
-          ],
-          "correctAnswer": "Entdecke"
         },
         {
           "id": "trans-v2-science-495a0a8b-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-science-495a0a8b-s0-w1",
-          "type": "fill-blank",
-          "question": "Fragen ___ macht schlau.",
-          "options": [
-            "Klimagesetz",
-            "Lösung",
-            "stellen"
-          ],
-          "correctAnswer": "stellen"
-        },
-        {
           "id": "fill-v2-science-495a0a8b-s1-w1",
           "type": "fill-blank",
           "question": "Die Natur hat so ___ Geheimnisse.",
           "options": [
-            "Haben",
             "viele",
-            "Guten"
+            "Heizungsreparatur",
+            "Marktplatz"
           ],
           "correctAnswer": "viele"
+        },
+        {
+          "id": "fill-v2-science-495a0a8b-s2-w1",
+          "type": "fill-blank",
+          "question": "Entdecke die ___ um dich.",
+          "options": [
+            "Steuererklärung",
+            "Epochen",
+            "Welt"
+          ],
+          "correctAnswer": "Welt"
         },
         {
           "id": "trans-v2-science-495a0a8b-s2",

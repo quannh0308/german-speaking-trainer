@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Das ___ bringt Menschen zusammen.",
           "options": [
-            "neue",
             "Oktoberfest",
-            "Der"
+            "Gläser",
+            "bot"
           ],
           "correctAnswer": "Oktoberfest"
         },
         {
-          "id": "fill-easy-culture-305d9209-s1-w0",
+          "id": "fill-easy-culture-305d9209-s3-w0",
           "type": "fill-blank",
-          "question": "Wir ___ beim Karneval in Köln.",
+          "question": "Die ___ spielt überall im Dorf.",
           "options": [
-            "tanzen",
-            "möchte",
-            "Lösung"
+            "Musik",
+            "entwendet",
+            "kleinen"
           ],
-          "correctAnswer": "tanzen"
+          "correctAnswer": "Musik"
         },
         {
           "id": "trans-easy-culture-305d9209-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-culture-305d9209-s1-w1",
+          "id": "fill-easy-culture-305d9209-s0-w1",
           "type": "fill-blank",
-          "question": "Wir tanzen ___ Karneval in Köln.",
+          "question": "Das Oktoberfest ___ Menschen zusammen.",
           "options": [
-            "beim",
-            "möchte",
-            "ich"
+            "bringt",
+            "freundlich",
+            "etwa"
           ],
-          "correctAnswer": "beim"
+          "correctAnswer": "bringt"
         },
         {
-          "id": "fill-easy-culture-305d9209-s2-w1",
+          "id": "fill-easy-culture-305d9209-s3-w1",
           "type": "fill-blank",
-          "question": "Weihnachtsmärkte ___ Glühwein und Lebkuchen.",
+          "question": "Die Musik ___ überall im Dorf.",
           "options": [
-            "möchte",
-            "Tag",
-            "verkaufen"
+            "kalt",
+            "öffne",
+            "spielt"
           ],
-          "correctAnswer": "verkaufen"
+          "correctAnswer": "spielt"
         },
         {
           "id": "trans-easy-culture-305d9209-s2",

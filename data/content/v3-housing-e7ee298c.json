@@ -1,0 +1,186 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-e7ee298c",
+    "sk": "META",
+    "id": "v3-housing-e7ee298c",
+    "title": "Der neue Nachbar",
+    "englishTitle": "The New Neighbor",
+    "topic": "housing",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "voiceId": "Hannah",
+    "tone": "conversational",
+    "createdAt": "2026-06-07T18:09:02.276Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-e7ee298c",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Hallo, ich bin gerade eingezogen.",
+      "englishTranslation": "Hello, I just moved in.",
+      "words": [
+        {
+          "german": "Hallo,",
+          "english": "hallo",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bin",
+          "english": "am",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gerade",
+          "english": "gerade",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eingezogen.",
+          "english": "eingezogen",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-e7ee298c",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Freut mich, Sie kennenzulernen.",
+      "englishTranslation": "Nice to meet you.",
+      "words": [
+        {
+          "german": "Freut",
+          "english": "freut",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "mich,",
+          "english": "mich",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kennenzulernen.",
+          "english": "to learn(compound)",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-e7ee298c",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wissen Sie wo die Mülltonnen stehen?",
+      "englishTranslation": "Do you know where the trash bins are?",
+      "words": [
+        {
+          "german": "Wissen",
+          "english": "wissen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wo",
+          "english": "where",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Mülltonnen",
+          "english": "mülltonnen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "stehen?",
+          "english": "stehen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-housing-e7ee298c",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Vielen Dank für Ihre Hilfe!",
+      "englishTranslation": "Thank you so much for your help!",
+      "words": [
+        {
+          "german": "Vielen",
+          "english": "vielen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Dank",
+          "english": "dank",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Ihre",
+          "english": "ihre",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Hilfe!",
+          "english": "help",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

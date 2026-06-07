@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-6bae5b6e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-6bae5b6e-nur",
+          "type": "vocabulary",
+          "question": "What does \"nur\" mean?",
+          "options": [
+            "to/after",
+            "weh",
+            "nur",
+            "sechs"
+          ],
+          "correctAnswer": "nur"
+        },
+        {
+          "id": "vocab-v3-emergencies-6bae5b6e-helfen",
+          "type": "vocabulary",
+          "question": "What does \"helfen.\" mean?",
+          "options": [
+            "I",
+            "gelernt",
+            "helfen",
+            "he(compound)"
+          ],
+          "correctAnswer": "helfen"
+        },
+        {
+          "id": "vocab-v3-emergencies-6bae5b6e-dein",
+          "type": "vocabulary",
+          "question": "What does \"Dein\" mean?",
+          "options": [
+            "your",
+            "my",
+            "zwölf",
+            "mai"
+          ],
+          "correctAnswer": "your"
+        },
+        {
+          "id": "vocab-v3-emergencies-6bae5b6e-jeder",
+          "type": "vocabulary",
+          "question": "What does \"Jeder\" mean?",
+          "options": [
+            "to buy",
+            "he(compound)",
+            "komplett",
+            "bot"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-emergencies-6bae5b6e-s0-w0",
+          "type": "fill-blank",
+          "question": "___ kann im Notfall helfen.",
+          "options": [
+            "Jeder",
+            "Meine",
+            "nur"
+          ],
+          "correctAnswer": "Jeder"
+        },
+        {
+          "id": "fill-v3-emergencies-6bae5b6e-s1-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ dauert nur einen Tag.",
+          "options": [
+            "Reise",
+            "Erste-Hilfe-Kurs",
+            "Lernen"
+          ],
+          "correctAnswer": "Erste-Hilfe-Kurs"
+        },
+        {
+          "id": "trans-v3-emergencies-6bae5b6e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Everyone can help in an emergency.\"",
+          "correctAnswer": "Jeder kann im Notfall helfen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-6bae5b6e-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "ausgeglichen",
+            "fängt",
+            "a",
+            "stunde"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-emergencies-6bae5b6e-retten",
+          "type": "vocabulary",
+          "question": "What does \"retten.\" mean?",
+          "options": [
+            "kleine",
+            "retten",
+            "wird",
+            "Bundestag"
+          ],
+          "correctAnswer": "retten"
+        },
+        {
+          "id": "vocab-v3-emergencies-6bae5b6e-helfen",
+          "type": "vocabulary",
+          "question": "What does \"helfen.\" mean?",
+          "options": [
+            "emergency exit",
+            "schicken",
+            "Hearty",
+            "helfen"
+          ],
+          "correctAnswer": "helfen"
+        },
+        {
+          "id": "vocab-v3-emergencies-6bae5b6e-dauert",
+          "type": "vocabulary",
+          "question": "What does \"dauert\" mean?",
+          "options": [
+            "spiegel",
+            "dauert",
+            "and",
+            "dem"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "fill-v3-emergencies-6bae5b6e-s1-w1",
+          "type": "fill-blank",
+          "question": "Ein Erste-Hilfe-Kurs ___ nur einen Tag.",
+          "options": [
+            "Fragen",
+            "Rauchmelder",
+            "dauert"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "fill-v3-emergencies-6bae5b6e-s0-w1",
+          "type": "fill-blank",
+          "question": "Jeder ___ im Notfall helfen.",
+          "options": [
+            "Beratung",
+            "kann",
+            "beglaubigte"
+          ],
+          "correctAnswer": "kann"
+        },
+        {
+          "id": "trans-v3-emergencies-6bae5b6e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Your knowledge can save a life.\"",
+          "correctAnswer": "Dein Wissen kann ein Leben retten."
+        }
+      ]
+    }
+  ]
+}

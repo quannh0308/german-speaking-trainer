@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-political-42194c00-s2-w0",
+          "id": "fill-easy-political-42194c00-s1-w0",
           "type": "fill-blank",
-          "question": "Die ___ wächst oder fällt manchmal.",
+          "question": "___ hat viele verschiedene Länder und Staaten.",
           "options": [
-            "Wirtschaft",
-            "Danke",
-            "Karte"
+            "Europa",
+            "Mal",
+            "Sparziel"
           ],
-          "correctAnswer": "Wirtschaft"
+          "correctAnswer": "Europa"
         },
         {
-          "id": "fill-easy-political-42194c00-s0-w0",
+          "id": "fill-easy-political-42194c00-s3-w0",
           "type": "fill-blank",
-          "question": "Die ___ wählen einen neuen Präsidenten.",
+          "question": "___ machen Gesetze für alle Menschen.",
           "options": [
-            "Bürger",
-            "möchte",
-            "Sie"
+            "vermisst",
+            "Regierungen",
+            "Verspätung"
           ],
-          "correctAnswer": "Bürger"
+          "correctAnswer": "Regierungen"
         },
         {
           "id": "trans-easy-political-42194c00-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-political-42194c00-s0-w1",
-          "type": "fill-blank",
-          "question": "Die Bürger ___ einen neuen Präsidenten.",
-          "options": [
-            "wählen",
-            "frische",
-            "wir"
-          ],
-          "correctAnswer": "wählen"
-        },
-        {
           "id": "fill-easy-political-42194c00-s1-w1",
           "type": "fill-blank",
           "question": "Europa hat ___ verschiedene Länder und Staaten.",
           "options": [
-            "Haben",
             "viele",
-            "Heute"
+            "schicken",
+            "Namen"
           ],
           "correctAnswer": "viele"
+        },
+        {
+          "id": "fill-easy-political-42194c00-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Bürger ___ einen neuen Präsidenten.",
+          "options": [
+            "inbegriffen",
+            "deutsche",
+            "wählen"
+          ],
+          "correctAnswer": "wählen"
         },
         {
           "id": "trans-easy-political-42194c00-s2",

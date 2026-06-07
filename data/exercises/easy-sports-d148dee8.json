@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-sports-d148dee8-s0-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ gerne Fußball.",
-          "options": [
-            "Gesetze",
-            "spiele",
-            "sprechen"
-          ],
-          "correctAnswer": "spiele"
-        },
-        {
           "id": "fill-easy-sports-d148dee8-s1-w0",
           "type": "fill-blank",
           "question": "___ Freund schwimmt jeden Tag.",
           "options": [
-            "wollen",
+            "funktioniert",
             "Mein",
-            "zwei"
+            "doch"
           ],
           "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-easy-sports-d148dee8-s3-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist sehr schnell.",
+          "options": [
+            "plötzlich",
+            "uns",
+            "Fahrrad"
+          ],
+          "correctAnswer": "Fahrrad"
         },
         {
           "id": "trans-easy-sports-d148dee8-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Ich spiele ___ Fußball.",
           "options": [
-            "Bundestag",
-            "Milch",
-            "gerne"
+            "Spritkosten",
+            "gerne",
+            "Dank"
           ],
           "correctAnswer": "gerne"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Mein ___ schwimmt jeden Tag.",
           "options": [
-            "ein",
-            "Freund",
-            "machen"
+            "Von",
+            "Morgenlicht",
+            "Freund"
           ],
           "correctAnswer": "Freund"
         },

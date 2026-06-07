@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-humor-a5420eb4-s0-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ zwanzig Flaschen zurück.",
-          "options": [
-            "bringe",
-            "wollen",
-            "über"
-          ],
-          "correctAnswer": "bringe"
-        },
-        {
           "id": "fill-v2-humor-a5420eb4-s3-w0",
           "type": "fill-blank",
           "question": "___ Euro Pfand sind fünf Euro.",
           "options": [
-            "Karte",
+            "hier",
             "Fünf",
-            "Guten"
+            "nein"
           ],
           "correctAnswer": "Fünf"
+        },
+        {
+          "id": "fill-v2-humor-a5420eb4-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ es nochmal.",
+          "options": [
+            "kommt",
+            "versuche",
+            "werde"
+          ],
+          "correctAnswer": "versuche"
         },
         {
           "id": "trans-v2-humor-a5420eb4-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-humor-a5420eb4-s0-w1",
-          "type": "fill-blank",
-          "question": "Ich bringe ___ Flaschen zurück.",
-          "options": [
-            "kostet",
-            "wichtig",
-            "zwanzig"
-          ],
-          "correctAnswer": "zwanzig"
-        },
-        {
           "id": "fill-v2-humor-a5420eb4-s2-w1",
           "type": "fill-blank",
           "question": "Ich versuche es ___",
           "options": [
-            "für",
             "nochmal",
-            "machen"
+            "Drei",
+            "Anlagemöglichkeit"
           ],
           "correctAnswer": "nochmal"
+        },
+        {
+          "id": "fill-v2-humor-a5420eb4-s3-w1",
+          "type": "fill-blank",
+          "question": "Fünf ___ Pfand sind fünf Euro.",
+          "options": [
+            "über",
+            "Euro",
+            "Flug"
+          ],
+          "correctAnswer": "Euro"
         },
         {
           "id": "trans-v2-humor-a5420eb4-s2",

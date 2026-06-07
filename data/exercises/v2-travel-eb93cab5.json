@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ Flug geht um zehn.",
           "options": [
-            "für",
+            "füllen",
             "Mein",
-            "wichtig"
+            "fünfzehnten"
           ],
           "correctAnswer": "Mein"
         },
@@ -20,8 +20,8 @@
           "type": "fill-blank",
           "question": "Wo ist ___ B zwölf?",
           "options": [
-            "Haben",
-            "Lösung",
+            "Kaufdatum",
+            "Politiker",
             "Gate"
           ],
           "correctAnswer": "Gate"
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-travel-eb93cab5-s2-w1",
+          "id": "fill-v2-travel-eb93cab5-s0-w1",
           "type": "fill-blank",
-          "question": "Ich habe ___ Pass dabei.",
+          "question": "Mein ___ geht um zehn.",
           "options": [
-            "meinen",
-            "frische",
-            "machen"
+            "Flug",
+            "Setze",
+            "Wahl"
           ],
-          "correctAnswer": "meinen"
+          "correctAnswer": "Flug"
         },
         {
           "id": "fill-v2-travel-eb93cab5-s1-w1",
           "type": "fill-blank",
           "question": "Wo ist Gate B ___",
           "options": [
-            "Parteien",
+            "wartet",
             "zwölf",
-            "müssen"
+            "vielleicht"
           ],
           "correctAnswer": "zwölf"
         },

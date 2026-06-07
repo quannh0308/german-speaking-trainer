@@ -1,0 +1,151 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-a37ba09f",
+    "sk": "META",
+    "id": "v3-emergencies-a37ba09f",
+    "title": "Autopanne",
+    "englishTitle": "Car Breakdown",
+    "topic": "emergencies",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Daniel",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.306Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-a37ba09f",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Mein Auto macht komische Geräusche.",
+      "englishTranslation": "My car is making weird noises.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Auto",
+          "english": "car",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "macht",
+          "english": "macht",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "komische",
+          "english": "komische",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Geräusche.",
+          "english": "geräusche",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-a37ba09f",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jetzt geht gar nichts mehr.",
+      "englishTranslation": "Now nothing works at all.",
+      "words": [
+        {
+          "german": "Jetzt",
+          "english": "now",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "geht",
+          "english": "geht",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gar",
+          "english": "gar",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nichts",
+          "english": "nichts",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "mehr.",
+          "english": "mehr",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-a37ba09f",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich stehe irgendwo auf der Landstraße.",
+      "englishTranslation": "I'm stuck somewhere on the country road.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "stehe",
+          "english": "stehe",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "irgendwo",
+          "english": "where(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Landstraße.",
+          "english": "landstraße",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

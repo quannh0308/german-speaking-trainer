@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ du die Nachrichten gesehen?",
           "options": [
-            "möchte",
+            "Stadt",
             "Hast",
-            "gute"
+            "Liste"
           ],
           "correctAnswer": "Hast"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ reden über die Steuern.",
           "options": [
-            "wollen",
             "Alle",
-            "mit"
+            "Kühlschrank",
+            "fehlenden"
           ],
           "correctAnswer": "Alle"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-political-c136a431-s3-w1",
-          "type": "fill-blank",
-          "question": "Aber es ___ uns alle.",
-          "options": [
-            "Tag",
-            "betrifft",
-            "Guten"
-          ],
-          "correctAnswer": "betrifft"
-        },
-        {
           "id": "fill-v2-political-c136a431-s1-w1",
           "type": "fill-blank",
           "question": "Alle ___ über die Steuern.",
           "options": [
+            "acht",
             "reden",
-            "bitte",
-            "Sie"
+            "tiefste"
           ],
           "correctAnswer": "reden"
+        },
+        {
+          "id": "fill-v2-political-c136a431-s3-w1",
+          "type": "fill-blank",
+          "question": "Aber es ___ uns alle.",
+          "options": [
+            "meinem",
+            "plötzlich",
+            "betrifft"
+          ],
+          "correctAnswer": "betrifft"
         },
         {
           "id": "trans-v2-political-c136a431-s2",

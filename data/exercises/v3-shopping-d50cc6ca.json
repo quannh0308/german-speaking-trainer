@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-d50cc6ca",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-d50cc6ca-milch",
+          "type": "vocabulary",
+          "question": "What does \"Milch\" mean?",
+          "options": [
+            "milk",
+            "unterschied",
+            "vielen",
+            "effizient"
+          ],
+          "correctAnswer": "milk"
+        },
+        {
+          "id": "vocab-v3-shopping-d50cc6ca-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "the",
+            "tag",
+            "he(compound)",
+            "europaweite"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-shopping-d50cc6ca-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "this",
+            "wochen",
+            "birthday",
+            "here"
+          ],
+          "correctAnswer": "this"
+        },
+        {
+          "id": "vocab-v3-shopping-d50cc6ca-größe",
+          "type": "vocabulary",
+          "question": "What does \"Größe\" mean?",
+          "options": [
+            "size",
+            "to learn",
+            "minuten",
+            "beispiel"
+          ],
+          "correctAnswer": "size"
+        },
+        {
+          "id": "fill-v3-shopping-d50cc6ca-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie das in einer anderen Größe?",
+          "options": [
+            "Haben",
+            "Teufel",
+            "für"
+          ],
+          "correctAnswer": "Haben"
+        },
+        {
+          "id": "fill-v3-shopping-d50cc6ca-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ das zurückgeben.",
+          "options": [
+            "möchte",
+            "Werktage",
+            "Schlüsseldienst"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "trans-v3-shopping-d50cc6ca-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Do you have this in another size?\"",
+          "correctAnswer": "Haben Sie das in einer anderen Größe?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-d50cc6ca-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "gesehen",
+            "dir",
+            "herr",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-shopping-d50cc6ca-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "lebensgeschichte",
+            "zusammen",
+            "ihre",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-shopping-d50cc6ca-zurückgeben",
+          "type": "vocabulary",
+          "question": "What does \"zurückgeben\" mean?",
+          "options": [
+            "mittagessen",
+            "zwei",
+            "krankenwagen",
+            "return"
+          ],
+          "correctAnswer": "return"
+        },
+        {
+          "id": "vocab-v3-shopping-d50cc6ca-haben",
+          "type": "vocabulary",
+          "question": "What does \"Haben\" mean?",
+          "options": [
+            "gebrochene",
+            "and",
+            "Have",
+            "aussieht"
+          ],
+          "correctAnswer": "Have"
+        },
+        {
+          "id": "fill-v3-shopping-d50cc6ca-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte das ___",
+          "options": [
+            "E-Mail",
+            "Kaufe",
+            "zurückgeben"
+          ],
+          "correctAnswer": "zurückgeben"
+        },
+        {
+          "id": "fill-v3-shopping-d50cc6ca-s0-w1",
+          "type": "fill-blank",
+          "question": "Haben Sie das in ___ anderen Größe?",
+          "options": [
+            "einer",
+            "effizient",
+            "ersten"
+          ],
+          "correctAnswer": "einer"
+        },
+        {
+          "id": "trans-v3-shopping-d50cc6ca-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where can I find the milk?\"",
+          "correctAnswer": "Wo finde ich die Milch?"
+        }
+      ]
+    }
+  ]
+}

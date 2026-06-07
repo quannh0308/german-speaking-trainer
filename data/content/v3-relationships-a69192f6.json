@@ -1,0 +1,222 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relationships-a69192f6",
+    "sk": "META",
+    "id": "v3-relationships-a69192f6",
+    "title": "Der Abschied",
+    "englishTitle": "The Farewell",
+    "topic": "relationships",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 260,
+    "voiceId": "Hannah",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.297Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relationships-a69192f6",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Morgen fliegst du weg und ich bleibe hier.",
+      "englishTranslation": "Tomorrow you fly away and I stay here.",
+      "words": [
+        {
+          "german": "Morgen",
+          "english": "tomorrow",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fliegst",
+          "english": "fliegst",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "weg",
+          "english": "weg",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "bleibe",
+          "english": "bleibe",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "hier.",
+          "english": "here",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-a69192f6",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Tausend Kilometer werden zwischen uns liegen.",
+      "englishTranslation": "A thousand kilometers will lie between us.",
+      "words": [
+        {
+          "german": "Tausend",
+          "english": "tausend",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Kilometer",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "werden",
+          "english": "werden",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zwischen",
+          "english": "zwischen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "uns",
+          "english": "uns",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "liegen.",
+          "english": "liegen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-a69192f6",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Versprich mir dass du anrufst.",
+      "englishTranslation": "Promise me that you will call.",
+      "words": [
+        {
+          "german": "Versprich",
+          "english": "I(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "mir",
+          "english": "mir",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "dass",
+          "english": "dass",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "anrufst.",
+          "english": "anrufst",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-a69192f6",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wir sehen uns wieder, das weiß ich.",
+      "englishTranslation": "We will see each other again, I know it.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "We",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sehen",
+          "english": "sehen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "uns",
+          "english": "uns",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wieder,",
+          "english": "he(compound)",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "weiß",
+          "english": "weiß",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "ich.",
+          "english": "I",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

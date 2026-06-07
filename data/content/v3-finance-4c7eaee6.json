@@ -1,0 +1,210 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-4c7eaee6",
+    "sk": "META",
+    "id": "v3-finance-4c7eaee6",
+    "title": "Geld leihen",
+    "englishTitle": "Borrowing Money",
+    "topic": "finance",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 240,
+    "voiceId": "Daniel",
+    "tone": "conversational",
+    "createdAt": "2026-06-07T18:09:02.302Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-4c7eaee6",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Kannst du mir zwanzig Euro leihen?",
+      "englishTranslation": "Can you lend me twenty euros?",
+      "words": [
+        {
+          "german": "Kannst",
+          "english": "kannst",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mir",
+          "english": "mir",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zwanzig",
+          "english": "zwanzig",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Euro",
+          "english": "euro",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "leihen?",
+          "english": "leihen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-finance-4c7eaee6",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich gebe es dir am Freitag zurück.",
+      "englishTranslation": "I'll give it back to you on Friday.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gebe",
+          "english": "gebe",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "es",
+          "english": "es",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "dir",
+          "english": "dir",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "am",
+          "english": "am",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Freitag",
+          "english": "freitag",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "zurück.",
+          "english": "zurück",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-finance-4c7eaee6",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Mein Konto ist gerade leer.",
+      "englishTranslation": "My account is empty right now.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Konto",
+          "english": "account",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gerade",
+          "english": "gerade",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "leer.",
+          "english": "leer",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-finance-4c7eaee6",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Danke, du rettest mir den Tag!",
+      "englishTranslation": "Thanks, you're saving my day!",
+      "words": [
+        {
+          "german": "Danke,",
+          "english": "thanks",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "rettest",
+          "english": "rettest",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mir",
+          "english": "mir",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Tag!",
+          "english": "tag",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

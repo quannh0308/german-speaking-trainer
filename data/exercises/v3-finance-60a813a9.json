@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-60a813a9",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-60a813a9-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "meetings",
+            "is",
+            "wissen",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-60a813a9-kann",
+          "type": "vocabulary",
+          "question": "What does \"Kann\" mean?",
+          "options": [
+            "Can",
+            "jahr",
+            "geworden",
+            "niemals"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-finance-60a813a9-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "zählt",
+            "nah",
+            "frischen",
+            "would like"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-v3-finance-60a813a9-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "glück",
+            "masche",
+            "The",
+            "he(compound)"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "fill-v3-finance-60a813a9-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Konto eröffnen.",
+          "options": [
+            "voller",
+            "möchte",
+            "ausgegeben"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-v3-finance-60a813a9-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ dauert zwei Werktage.",
+          "options": [
+            "schließen",
+            "Überweisung",
+            "hatte"
+          ],
+          "correctAnswer": "Überweisung"
+        },
+        {
+          "id": "trans-v3-finance-60a813a9-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to open an account.\"",
+          "correctAnswer": "Ich möchte ein Konto eröffnen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-60a813a9-überweisung",
+          "type": "vocabulary",
+          "question": "What does \"Überweisung\" mean?",
+          "options": [
+            "two",
+            "kosten",
+            "transfer",
+            "reicht"
+          ],
+          "correctAnswer": "transfer"
+        },
+        {
+          "id": "vocab-v3-finance-60a813a9-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "liste",
+            "bar",
+            "I",
+            "his"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-60a813a9-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "berühren",
+            "would like",
+            "leben",
+            "kostet"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-v3-finance-60a813a9-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "wichtigste",
+            "the",
+            "The",
+            "verstehe"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "fill-v3-finance-60a813a9-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ein ___ eröffnen.",
+          "options": [
+            "Konto",
+            "Notfall",
+            "spielte"
+          ],
+          "correctAnswer": "Konto"
+        },
+        {
+          "id": "fill-v3-finance-60a813a9-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Überweisung ___ zwei Werktage.",
+          "options": [
+            "ausgegeben",
+            "Fernverkehrszüge",
+            "dauert"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "trans-v3-finance-60a813a9-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can I pay by card?\"",
+          "correctAnswer": "Kann ich mit Karte bezahlen?"
+        }
+      ]
+    }
+  ]
+}

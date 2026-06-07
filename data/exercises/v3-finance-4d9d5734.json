@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-4d9d5734",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-4d9d5734-geld",
+          "type": "vocabulary",
+          "question": "What does \"Geld\" mean?",
+          "options": [
+            "your/her",
+            "money",
+            "now",
+            "music"
+          ],
+          "correctAnswer": "money"
+        },
+        {
+          "id": "vocab-v3-finance-4d9d5734-wie",
+          "type": "vocabulary",
+          "question": "What does \"wie\" mean?",
+          "options": [
+            "how",
+            "am",
+            "spät",
+            "beantragen"
+          ],
+          "correctAnswer": "how"
+        },
+        {
+          "id": "vocab-v3-finance-4d9d5734-unsere",
+          "type": "vocabulary",
+          "question": "What does \"unsere\" mean?",
+          "options": [
+            "fuß",
+            "should",
+            "unsere",
+            "tomorrow"
+          ],
+          "correctAnswer": "unsere"
+        },
+        {
+          "id": "vocab-v3-finance-4d9d5734-wir",
+          "type": "vocabulary",
+          "question": "What does \"wir\" mean?",
+          "options": [
+            "heißen",
+            "a",
+            "we",
+            "neighbor"
+          ],
+          "correctAnswer": "we"
+        },
+        {
+          "id": "fill-v3-finance-4d9d5734-s0-w0",
+          "type": "fill-blank",
+          "question": "___ fließt durch unsere Hände wie Wasser.",
+          "options": [
+            "Geld",
+            "Kaution",
+            "Kräutern"
+          ],
+          "correctAnswer": "Geld"
+        },
+        {
+          "id": "fill-v3-finance-4d9d5734-s1-w0",
+          "type": "fill-blank",
+          "question": "Was ___ ist nicht was wir kaufen sondern was wir teilen.",
+          "options": [
+            "Regen",
+            "Nach",
+            "bleibt"
+          ],
+          "correctAnswer": "bleibt"
+        },
+        {
+          "id": "trans-v3-finance-4d9d5734-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Money flows through our hands like water.\"",
+          "correctAnswer": "Geld fließt durch unsere Hände wie Wasser."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-4d9d5734-reichtum",
+          "type": "vocabulary",
+          "question": "What does \"Reichtum\" mean?",
+          "options": [
+            "reschedule",
+            "reichtum",
+            "stärke",
+            "zeugnisse"
+          ],
+          "correctAnswer": "reichtum"
+        },
+        {
+          "id": "vocab-v3-finance-4d9d5734-wie",
+          "type": "vocabulary",
+          "question": "What does \"wie\" mean?",
+          "options": [
+            "how",
+            "thanks",
+            "testdaf",
+            "We"
+          ],
+          "correctAnswer": "how"
+        },
+        {
+          "id": "vocab-v3-finance-4d9d5734-wasser",
+          "type": "vocabulary",
+          "question": "What does \"Wasser.\" mean?",
+          "options": [
+            "teacher",
+            "schaffen",
+            "he(compound)",
+            "klingt"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-finance-4d9d5734-was",
+          "type": "vocabulary",
+          "question": "What does \"was\" mean?",
+          "options": [
+            "schmidt",
+            "what",
+            "he(compound)",
+            "fließt"
+          ],
+          "correctAnswer": "what"
+        },
+        {
+          "id": "fill-v3-finance-4d9d5734-s0-w1",
+          "type": "fill-blank",
+          "question": "Geld ___ durch unsere Hände wie Wasser.",
+          "options": [
+            "untersucht",
+            "fließt",
+            "Dreifachverglasung"
+          ],
+          "correctAnswer": "fließt"
+        },
+        {
+          "id": "fill-v3-finance-4d9d5734-s1-w1",
+          "type": "fill-blank",
+          "question": "Was bleibt ist ___ was wir kaufen sondern was wir teilen.",
+          "options": [
+            "erstellen",
+            "Treppen",
+            "nicht"
+          ],
+          "correctAnswer": "nicht"
+        },
+        {
+          "id": "trans-v3-finance-4d9d5734-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Wealth is not measured in numbers in the account.\"",
+          "correctAnswer": "Reichtum misst sich nicht in Zahlen auf dem Konto."
+        }
+      ]
+    }
+  ]
+}

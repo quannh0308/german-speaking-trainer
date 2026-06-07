@@ -1,0 +1,175 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-a781706e",
+    "sk": "META",
+    "id": "v3-education-a781706e",
+    "title": "Wissen",
+    "englishTitle": "Knowledge",
+    "topic": "education",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 200,
+    "voiceId": "Hannah",
+    "tone": "poetic",
+    "createdAt": "2026-06-07T18:09:02.295Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-a781706e",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Wissen ist ein Fluss der niemals stehenbleibt.",
+      "englishTranslation": "Knowledge is a river that never stops.",
+      "words": [
+        {
+          "german": "Wissen",
+          "english": "wissen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Fluss",
+          "english": "fluss",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "niemals",
+          "english": "niemals",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "stehenbleibt.",
+          "english": "stehenbleibt",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-education-a781706e",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jedes Buch öffnet ein Fenster zur Welt.",
+      "englishTranslation": "Every book opens a window to the world.",
+      "words": [
+        {
+          "german": "Jedes",
+          "english": "jedes",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Buch",
+          "english": "book",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "öffnet",
+          "english": "öffnet",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Fenster",
+          "english": "window",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zur",
+          "english": "zur",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Welt.",
+          "english": "welt",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-education-a781706e",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Im Lernen finden wir uns selbst.",
+      "englishTranslation": "In learning we find ourselves.",
+      "words": [
+        {
+          "german": "Im",
+          "english": "im",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Lernen",
+          "english": "to learn",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "finden",
+          "english": "finden",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "uns",
+          "english": "uns",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "selbst.",
+          "english": "selbst",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

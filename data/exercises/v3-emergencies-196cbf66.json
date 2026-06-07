@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-196cbf66",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-196cbf66-gewütet",
+          "type": "vocabulary",
+          "question": "What does \"gewütet\" mean?",
+          "options": [
+            "geehrte",
+            "frau",
+            "gewütet",
+            "to pay"
+          ],
+          "correctAnswer": "gewütet"
+        },
+        {
+          "id": "vocab-v3-emergencies-196cbf66-gedanken",
+          "type": "vocabulary",
+          "question": "What does \"Gedanken.\" mean?",
+          "options": [
+            "gedanken",
+            "licht",
+            "gesetzliches",
+            "doch"
+          ],
+          "correctAnswer": "gedanken"
+        },
+        {
+          "id": "vocab-v3-emergencies-196cbf66-herrscht",
+          "type": "vocabulary",
+          "question": "What does \"herrscht\" mean?",
+          "options": [
+            "he(compound)",
+            "herrscht",
+            "kunst",
+            "your/her"
+          ],
+          "correctAnswer": "herrscht"
+        },
+        {
+          "id": "vocab-v3-emergencies-196cbf66-wie",
+          "type": "vocabulary",
+          "question": "What does \"wie\" mean?",
+          "options": [
+            "can",
+            "gerade",
+            "schrank",
+            "how"
+          ],
+          "correctAnswer": "how"
+        },
+        {
+          "id": "fill-v3-emergencies-196cbf66-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ hat gewütet und nun herrscht Stille.",
+          "options": [
+            "voller",
+            "gilt",
+            "Sturm"
+          ],
+          "correctAnswer": "Sturm"
+        },
+        {
+          "id": "fill-v3-emergencies-196cbf66-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Äste liegen wie vergessene Gedanken.",
+          "options": [
+            "Regal",
+            "Gebrochene",
+            "Quantität"
+          ],
+          "correctAnswer": "Gebrochene"
+        },
+        {
+          "id": "trans-v3-emergencies-196cbf66-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The storm has raged and now silence reigns.\"",
+          "correctAnswer": "Der Sturm hat gewütet und nun herrscht Stille."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-196cbf66-hat",
+          "type": "vocabulary",
+          "question": "What does \"hat\" mean?",
+          "options": [
+            "has",
+            "so",
+            "großeltern",
+            "he(compound)"
+          ],
+          "correctAnswer": "has"
+        },
+        {
+          "id": "vocab-v3-emergencies-196cbf66-herrscht",
+          "type": "vocabulary",
+          "question": "What does \"herrscht\" mean?",
+          "options": [
+            "herrscht",
+            "dachboden",
+            "bei",
+            "läuft"
+          ],
+          "correctAnswer": "herrscht"
+        },
+        {
+          "id": "vocab-v3-emergencies-196cbf66-sturm",
+          "type": "vocabulary",
+          "question": "What does \"Sturm\" mean?",
+          "options": [
+            "vierhundert",
+            "private",
+            "sturm",
+            "he(compound)"
+          ],
+          "correctAnswer": "sturm"
+        },
+        {
+          "id": "vocab-v3-emergencies-196cbf66-stille",
+          "type": "vocabulary",
+          "question": "What does \"Stille.\" mean?",
+          "options": [
+            "stille",
+            "erstes",
+            "öffnen",
+            "echtes"
+          ],
+          "correctAnswer": "stille"
+        },
+        {
+          "id": "fill-v3-emergencies-196cbf66-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Sturm hat ___ und nun herrscht Stille.",
+          "options": [
+            "Date",
+            "gewütet",
+            "vergessene"
+          ],
+          "correctAnswer": "gewütet"
+        },
+        {
+          "id": "fill-v3-emergencies-196cbf66-s1-w1",
+          "type": "fill-blank",
+          "question": "Gebrochene ___ liegen wie vergessene Gedanken.",
+          "options": [
+            "Vereine",
+            "Äste",
+            "feiern"
+          ],
+          "correctAnswer": "Äste"
+        },
+        {
+          "id": "trans-v3-emergencies-196cbf66-s2",
+          "type": "listening",
+          "question": "Translate to German: \"But from every damage grows new strength.\"",
+          "correctAnswer": "Doch aus jedem Schaden wächst neue Stärke."
+        }
+      ]
+    }
+  ]
+}

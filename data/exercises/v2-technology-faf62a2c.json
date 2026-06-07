@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-technology-faf62a2c-s3-w0",
-          "type": "fill-blank",
-          "question": "___ habe ich nicht gespeichert?",
-          "options": [
-            "Brötchen",
-            "Guten",
-            "Warum"
-          ],
-          "correctAnswer": "Warum"
-        },
-        {
           "id": "fill-v2-technology-faf62a2c-s2-w0",
           "type": "fill-blank",
           "question": "___ Stunden Arbeit weg!",
           "options": [
-            "Drei",
-            "wichtig",
-            "alles"
+            "zwei",
+            "Eine",
+            "Drei"
           ],
           "correctAnswer": "Drei"
+        },
+        {
+          "id": "fill-v2-technology-faf62a2c-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Arbeit ist nicht gespeichert!",
+          "options": [
+            "Meine",
+            "packten",
+            "plötzlich"
+          ],
+          "correctAnswer": "Meine"
         },
         {
           "id": "trans-v2-technology-faf62a2c-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Drei ___ Arbeit weg!",
           "options": [
-            "machen",
+            "Jetzt",
             "Stunden",
-            "die"
+            "Beratung"
           ],
           "correctAnswer": "Stunden"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Der Bildschirm ___ schwarz!",
           "options": [
-            "wird",
-            "fünfzig",
-            "kostet"
+            "Genehmigung",
+            "Nachricht",
+            "wird"
           ],
           "correctAnswer": "wird"
         },

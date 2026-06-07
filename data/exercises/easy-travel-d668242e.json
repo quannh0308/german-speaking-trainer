@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-travel-d668242e-s0-w0",
+          "id": "fill-easy-travel-d668242e-s3-w0",
           "type": "fill-blank",
-          "question": "Der Zug ___ um neun Uhr.",
+          "question": "Das ___ öffnet um zehn Uhr.",
           "options": [
-            "Parteien",
-            "ist",
-            "fährt"
+            "musste",
+            "Museum",
+            "schlägt"
           ],
-          "correctAnswer": "fährt"
+          "correctAnswer": "Museum"
         },
         {
-          "id": "fill-easy-travel-d668242e-s1-w0",
+          "id": "fill-easy-travel-d668242e-s2-w0",
           "type": "fill-blank",
-          "question": "Wo ist das ___ bitte?",
+          "question": "Ich ___ zwei Flugtickets online.",
           "options": [
-            "Hotel",
-            "und",
-            "Brötchen"
+            "fließt",
+            "buche",
+            "schicken"
           ],
-          "correctAnswer": "Hotel"
+          "correctAnswer": "buche"
         },
         {
           "id": "trans-easy-travel-d668242e-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-travel-d668242e-s3-w1",
-          "type": "fill-blank",
-          "question": "Das Museum ___ um zehn Uhr.",
-          "options": [
-            "Heute",
-            "öffnet",
-            "müssen"
-          ],
-          "correctAnswer": "öffnet"
-        },
-        {
           "id": "fill-easy-travel-d668242e-s0-w1",
           "type": "fill-blank",
           "question": "Der Zug fährt um ___ Uhr.",
           "options": [
-            "zusammenarbeiten",
-            "wichtig",
+            "Museum",
+            "mehr",
             "neun"
           ],
           "correctAnswer": "neun"
+        },
+        {
+          "id": "fill-easy-travel-d668242e-s1-w1",
+          "type": "fill-blank",
+          "question": "Wo ist das Hotel ___",
+          "options": [
+            "bitte",
+            "erstes",
+            "Fernverkehrszüge"
+          ],
+          "correctAnswer": "bitte"
         },
         {
           "id": "trans-easy-travel-d668242e-s2",

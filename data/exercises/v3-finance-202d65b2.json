@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-202d65b2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-202d65b2-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "appointment",
+            "eis",
+            "an",
+            "wahl"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "vocab-v3-finance-202d65b2-eröffnen",
+          "type": "vocabulary",
+          "question": "What does \"eröffnen\" mean?",
+          "options": [
+            "feuerwehr",
+            "donnerstag",
+            "leitstelle",
+            "open"
+          ],
+          "correctAnswer": "open"
+        },
+        {
+          "id": "vocab-v3-finance-202d65b2-überweisung",
+          "type": "vocabulary",
+          "question": "What does \"Überweisung\" mean?",
+          "options": [
+            "einmal",
+            "beginnen",
+            "anfang",
+            "transfer"
+          ],
+          "correctAnswer": "transfer"
+        },
+        {
+          "id": "vocab-v3-finance-202d65b2-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "da",
+            "epochen",
+            "anspruch",
+            "would like"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "fill-v3-finance-202d65b2-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ dauert zwei Werktage.",
+          "options": [
+            "bringt",
+            "fehlenden",
+            "Überweisung"
+          ],
+          "correctAnswer": "Überweisung"
+        },
+        {
+          "id": "fill-v3-finance-202d65b2-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Konto eröffnen.",
+          "options": [
+            "davon",
+            "Gemäß",
+            "möchte"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "trans-v3-finance-202d65b2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to open an account.\"",
+          "correctAnswer": "Ich möchte ein Konto eröffnen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-202d65b2-dauert",
+          "type": "vocabulary",
+          "question": "What does \"dauert\" mean?",
+          "options": [
+            "gefahr",
+            "krankenkasse",
+            "takes",
+            "he(compound)"
+          ],
+          "correctAnswer": "takes"
+        },
+        {
+          "id": "vocab-v3-finance-202d65b2-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "stille",
+            "I",
+            "jede",
+            "beschützen"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-202d65b2-überweisung",
+          "type": "vocabulary",
+          "question": "What does \"Überweisung\" mean?",
+          "options": [
+            "beratung",
+            "transfer",
+            "he(compound)",
+            "stehenbleibt"
+          ],
+          "correctAnswer": "transfer"
+        },
+        {
+          "id": "vocab-v3-finance-202d65b2-konto",
+          "type": "vocabulary",
+          "question": "What does \"Konto\" mean?",
+          "options": [
+            "reise",
+            "email",
+            "account",
+            "sonne"
+          ],
+          "correctAnswer": "account"
+        },
+        {
+          "id": "fill-v3-finance-202d65b2-s2-w1",
+          "type": "fill-blank",
+          "question": "Kann ich mit ___ bezahlen?",
+          "options": [
+            "Fremder",
+            "Kantine",
+            "Karte"
+          ],
+          "correctAnswer": "Karte"
+        },
+        {
+          "id": "fill-v3-finance-202d65b2-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ein ___ eröffnen.",
+          "options": [
+            "Konto",
+            "effizient",
+            "verstehe"
+          ],
+          "correctAnswer": "Konto"
+        },
+        {
+          "id": "trans-v3-finance-202d65b2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can I pay by card?\"",
+          "correctAnswer": "Kann ich mit Karte bezahlen?"
+        }
+      ]
+    }
+  ]
+}

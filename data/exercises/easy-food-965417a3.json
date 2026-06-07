@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-food-965417a3-s3-w0",
+          "id": "fill-easy-food-965417a3-s1-w0",
           "type": "fill-blank",
-          "question": "Die ___ bringt die Suppe.",
+          "question": "Das ___ kostet drei Euro.",
           "options": [
-            "Kellnerin",
-            "auch",
-            "Milch"
+            "nach",
+            "vierzehn",
+            "Brot"
           ],
-          "correctAnswer": "Kellnerin"
+          "correctAnswer": "Brot"
         },
         {
           "id": "fill-easy-food-965417a3-s2-w0",
           "type": "fill-blank",
           "question": "Wir ___ Äpfel und Käse.",
           "options": [
-            "möchte",
-            "frische",
-            "kaufen"
+            "Elternzeit",
+            "kaufen",
+            "Jede"
           ],
           "correctAnswer": "kaufen"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-food-965417a3-s1-w1",
+          "id": "fill-easy-food-965417a3-s3-w1",
           "type": "fill-blank",
-          "question": "Das Brot ___ drei Euro.",
+          "question": "Die Kellnerin ___ die Suppe.",
           "options": [
-            "Brot",
-            "Der",
-            "kostet"
+            "Bahnhof",
+            "bringt",
+            "irgendwie"
           ],
-          "correctAnswer": "kostet"
+          "correctAnswer": "bringt"
         },
         {
-          "id": "fill-easy-food-965417a3-s0-w1",
+          "id": "fill-easy-food-965417a3-s2-w1",
           "type": "fill-blank",
-          "question": "Ich möchte ___ Kaffee, bitte.",
+          "question": "Wir kaufen ___ und Käse.",
           "options": [
-            "alles",
-            "ein",
-            "einen"
+            "aber",
+            "Äpfel",
+            "Kopf"
           ],
-          "correctAnswer": "einen"
+          "correctAnswer": "Äpfel"
         },
         {
           "id": "trans-easy-food-965417a3-s2",

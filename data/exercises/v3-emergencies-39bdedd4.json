@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-39bdedd4",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-39bdedd4-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "how(compound)",
+            "the",
+            "hiking",
+            "car"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergencies-39bdedd4-innerhalb",
+          "type": "vocabulary",
+          "question": "What does \"innerhalb\" mean?",
+          "options": [
+            "geheimnis",
+            "innerhalb",
+            "werkzeug",
+            "he(compound)"
+          ],
+          "correctAnswer": "innerhalb"
+        },
+        {
+          "id": "vocab-v3-emergencies-39bdedd4-einer",
+          "type": "vocabulary",
+          "question": "What does \"einer\" mean?",
+          "options": [
+            "selbst",
+            "seine",
+            "he(compound)",
+            "fünfzig"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-emergencies-39bdedd4-stunde",
+          "type": "vocabulary",
+          "question": "What does \"Stunde\" mean?",
+          "options": [
+            "etwas",
+            "stunde",
+            "he(compound)",
+            "gesetzliches"
+          ],
+          "correctAnswer": "stunde"
+        },
+        {
+          "id": "fill-v3-emergencies-39bdedd4-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ stieg innerhalb einer Stunde bis zur Haustür.",
+          "options": [
+            "Wasser",
+            "klingt",
+            "beliebteste"
+          ],
+          "correctAnswer": "Wasser"
+        },
+        {
+          "id": "fill-v3-emergencies-39bdedd4-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ nur das Wichtigste zusammen.",
+          "options": [
+            "packten",
+            "konkretes",
+            "Zwei"
+          ],
+          "correctAnswer": "packten"
+        },
+        {
+          "id": "trans-v3-emergencies-39bdedd4-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The water rose to the front door within an hour.\"",
+          "correctAnswer": "Das Wasser stieg innerhalb einer Stunde bis zur Haustür."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-39bdedd4-wasser",
+          "type": "vocabulary",
+          "question": "What does \"Wasser\" mean?",
+          "options": [
+            "aus",
+            "haben",
+            "we",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-emergencies-39bdedd4-nachbarn",
+          "type": "vocabulary",
+          "question": "What does \"Nachbarn\" mean?",
+          "options": [
+            "öffnen",
+            "äste",
+            "nachbarn",
+            "freut"
+          ],
+          "correctAnswer": "nachbarn"
+        },
+        {
+          "id": "vocab-v3-emergencies-39bdedd4-zusammen",
+          "type": "vocabulary",
+          "question": "What does \"zusammen.\" mean?",
+          "options": [
+            "gegenstände",
+            "heutige",
+            "gerne",
+            "zusammen"
+          ],
+          "correctAnswer": "zusammen"
+        },
+        {
+          "id": "vocab-v3-emergencies-39bdedd4-halfen",
+          "type": "vocabulary",
+          "question": "What does \"halfen\" mean?",
+          "options": [
+            "halfen",
+            "oft",
+            "geteilt",
+            "book"
+          ],
+          "correctAnswer": "halfen"
+        },
+        {
+          "id": "fill-v3-emergencies-39bdedd4-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Wasser ___ innerhalb einer Stunde bis zur Haustür.",
+          "options": [
+            "etwa",
+            "stieg",
+            "Gebäude"
+          ],
+          "correctAnswer": "stieg"
+        },
+        {
+          "id": "fill-v3-emergencies-39bdedd4-s3-w1",
+          "type": "fill-blank",
+          "question": "Zusammen ___ wir diese Nacht.",
+          "options": [
+            "überstanden",
+            "Wie",
+            "einer"
+          ],
+          "correctAnswer": "überstanden"
+        },
+        {
+          "id": "trans-v3-emergencies-39bdedd4-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The neighbors helped each other.\"",
+          "correctAnswer": "Die Nachbarn halfen sich gegenseitig."
+        }
+      ]
+    }
+  ]
+}

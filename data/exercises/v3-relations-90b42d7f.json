@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relations-90b42d7f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-90b42d7f-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "sparziel",
+            "getragenes",
+            "to give(compound)",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-relations-90b42d7f-glückwunsch",
+          "type": "vocabulary",
+          "question": "What does \"Glückwunsch\" mean?",
+          "options": [
+            "aussieht",
+            "congratulations",
+            "erkältet",
+            "is"
+          ],
+          "correctAnswer": "congratulations"
+        },
+        {
+          "id": "vocab-v3-relations-90b42d7f-vorstellen",
+          "type": "vocabulary",
+          "question": "What does \"vorstellen\" mean?",
+          "options": [
+            "introduce",
+            "money",
+            "knarrt",
+            "entwendet"
+          ],
+          "correctAnswer": "introduce"
+        },
+        {
+          "id": "vocab-v3-relations-90b42d7f-wir",
+          "type": "vocabulary",
+          "question": "What does \"Wir\" mean?",
+          "options": [
+            "We",
+            "haustiere",
+            "einfach",
+            "welche"
+          ],
+          "correctAnswer": "We"
+        },
+        {
+          "id": "fill-v3-relations-90b42d7f-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ uns seit der Schulzeit.",
+          "options": [
+            "kennen",
+            "kehrt",
+            "mehr"
+          ],
+          "correctAnswer": "kennen"
+        },
+        {
+          "id": "fill-v3-relations-90b42d7f-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ich mich vorstellen?",
+          "options": [
+            "eins",
+            "größten",
+            "Darf"
+          ],
+          "correctAnswer": "Darf"
+        },
+        {
+          "id": "trans-v3-relations-90b42d7f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"May I introduce myself?\"",
+          "correctAnswer": "Darf ich mich vorstellen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-90b42d7f-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "ausgedacht",
+            "each other",
+            "manchmal",
+            "ihm"
+          ],
+          "correctAnswer": "each other"
+        },
+        {
+          "id": "vocab-v3-relations-90b42d7f-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "since",
+            "your/her",
+            "interessen",
+            "überstanden"
+          ],
+          "correctAnswer": "since"
+        },
+        {
+          "id": "vocab-v3-relations-90b42d7f-geburtstag",
+          "type": "vocabulary",
+          "question": "What does \"Geburtstag\" mean?",
+          "options": [
+            "dokumentiert",
+            "sport",
+            "untersucht",
+            "birthday"
+          ],
+          "correctAnswer": "birthday"
+        },
+        {
+          "id": "vocab-v3-relations-90b42d7f-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "deutschland",
+            "noten",
+            "the",
+            "überstanden"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-relations-90b42d7f-s0-w1",
+          "type": "fill-blank",
+          "question": "Darf ich ___ vorstellen?",
+          "options": [
+            "mich",
+            "sollte",
+            "ärztliche"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "fill-v3-relations-90b42d7f-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir kennen uns ___ der Schulzeit.",
+          "options": [
+            "seit",
+            "heilt",
+            "erlaubt"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "trans-v3-relations-90b42d7f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Happy birthday!\"",
+          "correctAnswer": "Herzlichen Glückwunsch zum Geburtstag!"
+        }
+      ]
+    }
+  ]
+}

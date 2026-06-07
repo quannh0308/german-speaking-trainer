@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "___ wählen neue Politiker.",
           "options": [
-            "Karte",
-            "Die",
+            "gehen",
+            "klingt",
             "Bürger"
           ],
           "correctAnswer": "Bürger"
         },
         {
-          "id": "fill-easy-political-a99a191d-s3-w0",
+          "id": "fill-easy-political-a99a191d-s1-w0",
           "type": "fill-blank",
-          "question": "___ braucht gute Regierung.",
+          "question": "Die EU hat ___ Länder.",
           "options": [
-            "Klimagesetz",
-            "Deutschland",
-            "Karte"
+            "viele",
+            "benötigen",
+            "dann"
           ],
-          "correctAnswer": "Deutschland"
+          "correctAnswer": "viele"
         },
         {
           "id": "trans-easy-political-a99a191d-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-political-a99a191d-s2-w1",
-          "type": "fill-blank",
-          "question": "Preise ___ für Essen.",
-          "options": [
-            "steigen",
-            "bezahlen",
-            "ist"
-          ],
-          "correctAnswer": "steigen"
-        },
-        {
           "id": "fill-easy-political-a99a191d-s0-w1",
           "type": "fill-blank",
           "question": "Bürger ___ neue Politiker.",
           "options": [
             "wählen",
-            "Kann",
-            "Sie"
+            "Milch",
+            "Äste"
           ],
           "correctAnswer": "wählen"
+        },
+        {
+          "id": "fill-easy-political-a99a191d-s1-w1",
+          "type": "fill-blank",
+          "question": "Die EU hat viele ___",
+          "options": [
+            "energetische",
+            "Email",
+            "Länder"
+          ],
+          "correctAnswer": "Länder"
         },
         {
           "id": "trans-easy-political-a99a191d-s2",

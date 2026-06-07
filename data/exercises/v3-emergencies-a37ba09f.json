@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-a37ba09f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-a37ba09f-irgendwo",
+          "type": "vocabulary",
+          "question": "What does \"irgendwo\" mean?",
+          "options": [
+            "still",
+            "noten",
+            "finden",
+            "where(compound)"
+          ],
+          "correctAnswer": "where(compound)"
+        },
+        {
+          "id": "vocab-v3-emergencies-a37ba09f-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "beratung",
+            "a(compound)",
+            "trinke",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergencies-a37ba09f-stehe",
+          "type": "vocabulary",
+          "question": "What does \"stehe\" mean?",
+          "options": [
+            "diese",
+            "to call",
+            "stehe",
+            "meine"
+          ],
+          "correctAnswer": "stehe"
+        },
+        {
+          "id": "vocab-v3-emergencies-a37ba09f-auto",
+          "type": "vocabulary",
+          "question": "What does \"Auto\" mean?",
+          "options": [
+            "gladly",
+            "he(compound)",
+            "renne",
+            "car"
+          ],
+          "correctAnswer": "car"
+        },
+        {
+          "id": "fill-v3-emergencies-a37ba09f-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ irgendwo auf der Landstraße.",
+          "options": [
+            "vermisst",
+            "stehe",
+            "Rufen"
+          ],
+          "correctAnswer": "stehe"
+        },
+        {
+          "id": "fill-v3-emergencies-a37ba09f-s1-w0",
+          "type": "fill-blank",
+          "question": "___ geht gar nichts mehr.",
+          "options": [
+            "Jetzt",
+            "drei",
+            "Deutschland"
+          ],
+          "correctAnswer": "Jetzt"
+        },
+        {
+          "id": "trans-v3-emergencies-a37ba09f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My car is making weird noises.\"",
+          "correctAnswer": "Mein Auto macht komische Geräusche."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-a37ba09f-landstraße",
+          "type": "vocabulary",
+          "question": "What does \"Landstraße.\" mean?",
+          "options": [
+            "he(compound)",
+            "landstraße",
+            "freitag",
+            "packten"
+          ],
+          "correctAnswer": "landstraße"
+        },
+        {
+          "id": "vocab-v3-emergencies-a37ba09f-jetzt",
+          "type": "vocabulary",
+          "question": "What does \"Jetzt\" mean?",
+          "options": [
+            "tut",
+            "entdeckte",
+            "tomorrow",
+            "now"
+          ],
+          "correctAnswer": "now"
+        },
+        {
+          "id": "vocab-v3-emergencies-a37ba09f-mehr",
+          "type": "vocabulary",
+          "question": "What does \"mehr.\" mean?",
+          "options": [
+            "mehr",
+            "climate law",
+            "feuerwehr",
+            "senf"
+          ],
+          "correctAnswer": "mehr"
+        },
+        {
+          "id": "vocab-v3-emergencies-a37ba09f-geräusche",
+          "type": "vocabulary",
+          "question": "What does \"Geräusche.\" mean?",
+          "options": [
+            "überall",
+            "geräusche",
+            "tomorrow",
+            "bus"
+          ],
+          "correctAnswer": "geräusche"
+        },
+        {
+          "id": "fill-v3-emergencies-a37ba09f-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich stehe ___ auf der Landstraße.",
+          "options": [
+            "kommst",
+            "Gehalt",
+            "irgendwo"
+          ],
+          "correctAnswer": "irgendwo"
+        },
+        {
+          "id": "fill-v3-emergencies-a37ba09f-s1-w1",
+          "type": "fill-blank",
+          "question": "Jetzt ___ gar nichts mehr.",
+          "options": [
+            "geht",
+            "sich",
+            "über"
+          ],
+          "correctAnswer": "geht"
+        },
+        {
+          "id": "trans-v3-emergencies-a37ba09f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I'm stuck somewhere on the country road.\"",
+          "correctAnswer": "Ich stehe irgendwo auf der Landstraße."
+        }
+      ]
+    }
+  ]
+}

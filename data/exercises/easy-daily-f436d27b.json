@@ -5,23 +5,23 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-daily-f436d27b-s3-w0",
+          "id": "fill-easy-daily-f436d27b-s2-w0",
           "type": "fill-blank",
-          "question": "Ich ___ gerne Fußball nachmittags.",
+          "question": "___ Vater kauft Obst auf dem Markt.",
           "options": [
-            "über",
-            "spiele",
-            "Umwelt"
+            "machen",
+            "Mein",
+            "möchte"
           ],
-          "correctAnswer": "spiele"
+          "correctAnswer": "Mein"
         },
         {
           "id": "fill-easy-daily-f436d27b-s1-w0",
           "type": "fill-blank",
           "question": "Das ___ ist heute sehr schön.",
           "options": [
-            "Danke",
-            "und",
+            "suche",
+            "retten",
             "Wetter"
           ],
           "correctAnswer": "Wetter"
@@ -43,8 +43,8 @@
           "question": "Ich grüße ___ Mutter morgens.",
           "options": [
             "meine",
-            "Politiker",
-            "neue"
+            "vom",
+            "kaufen"
           ],
           "correctAnswer": "meine"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Das Wetter ist ___ sehr schön.",
           "options": [
+            "früh",
             "heute",
-            "und",
-            "Lösung"
+            "Freundschaften"
           ],
           "correctAnswer": "heute"
         },

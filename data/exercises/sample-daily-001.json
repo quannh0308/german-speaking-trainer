@@ -5,72 +5,72 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "vocab-sample-daily-001-bitte",
-          "type": "vocabulary",
-          "question": "What does \"bitte\" mean?",
-          "options": [
-            "good",
-            "The",
-            "fifty",
-            "please"
-          ],
-          "correctAnswer": "please"
-        },
-        {
           "id": "vocab-sample-daily-001-möchte",
           "type": "vocabulary",
           "question": "What does \"möchte\" mean?",
           "options": [
             "would like",
-            "Bundestag",
-            "speak",
-            "environment"
+            "zweizimmerwohnung",
+            "gar",
+            "politicians"
           ],
           "correctAnswer": "would like"
         },
         {
-          "id": "vocab-sample-daily-001-tag",
+          "id": "vocab-sample-daily-001-ich",
           "type": "vocabulary",
-          "question": "What does \"Tag\" mean?",
+          "question": "What does \"ich\" mean?",
           "options": [
+            "work together",
+            "anlage",
+            "I",
+            "gerät"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-sample-daily-001-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "regnete",
+            "wählen",
             "one",
-            "want",
-            "day",
-            "All"
+            "to pay"
           ],
-          "correctAnswer": "day"
+          "correctAnswer": "one"
         },
         {
-          "id": "vocab-sample-daily-001-brot",
+          "id": "vocab-sample-daily-001-schön",
           "type": "vocabulary",
-          "question": "What does \"Brot\" mean?",
+          "question": "What does \"schön\" mean?",
           "options": [
-            "is",
-            "bread",
-            "very",
-            "Have"
+            "sechshunderttausend",
+            "eigenen",
+            "you",
+            "nase"
           ],
-          "correctAnswer": "bread"
+          "correctAnswer": "you"
         },
         {
-          "id": "fill-sample-daily-001-s2-w0",
+          "id": "fill-sample-daily-001-s0-w0",
           "type": "fill-blank",
-          "question": "___ schön, das ist alles. Kann ich mit Karte bezahlen?",
+          "question": "___ Tag, ich möchte bitte zwei Brötchen und ein Brot.",
           "options": [
-            "müssen",
-            "Danke",
-            "wichtig"
+            "Guten",
+            "Brötchen",
+            "Herz"
           ],
-          "correctAnswer": "Danke"
+          "correctAnswer": "Guten"
         },
         {
           "id": "fill-sample-daily-001-s1-w0",
           "type": "fill-blank",
           "question": "___ Sie auch frische Milch? Die kostet einen Euro fünfzig.",
           "options": [
+            "Sekunden",
             "Haben",
-            "bitte",
-            "schön"
+            "Deutschland"
           ],
           "correctAnswer": "Haben"
         },
@@ -86,71 +86,71 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "vocab-sample-daily-001-und",
+          "id": "vocab-sample-daily-001-möchte",
           "type": "vocabulary",
-          "question": "What does \"und\" mean?",
+          "question": "What does \"möchte\" mean?",
           "options": [
-            "the",
-            "and",
-            "Can",
-            "is"
+            "geklingelt",
+            "zwanzig",
+            "vereinskategorie",
+            "would like"
           ],
-          "correctAnswer": "and"
+          "correctAnswer": "would like"
         },
         {
-          "id": "vocab-sample-daily-001-frische",
+          "id": "vocab-sample-daily-001-kostet",
           "type": "vocabulary",
-          "question": "What does \"frische\" mean?",
+          "question": "What does \"kostet\" mean?",
           "options": [
-            "also",
-            "Good",
-            "fresh",
-            "speak"
+            "menschen",
+            "nächste",
+            "costs",
+            "bewegung"
           ],
-          "correctAnswer": "fresh"
+          "correctAnswer": "costs"
         },
         {
-          "id": "vocab-sample-daily-001-fünfzig",
+          "id": "vocab-sample-daily-001-alles",
           "type": "vocabulary",
-          "question": "What does \"fünfzig\" mean?",
+          "question": "What does \"alles\" mean?",
           "options": [
-            "laws",
-            "pay",
-            "fifty",
-            "costs"
+            "sagt",
+            "here",
+            "all",
+            "funktioniert"
           ],
-          "correctAnswer": "fifty"
+          "correctAnswer": "all"
         },
         {
-          "id": "vocab-sample-daily-001-milch",
+          "id": "vocab-sample-daily-001-danke",
           "type": "vocabulary",
-          "question": "What does \"Milch\" mean?",
+          "question": "What does \"Danke\" mean?",
           "options": [
-            "milk",
-            "day",
-            "Good",
-            "bread"
+            "return",
+            "Thank",
+            "gerät",
+            "hole"
           ],
-          "correctAnswer": "milk"
+          "correctAnswer": "Thank"
         },
         {
-          "id": "fill-sample-daily-001-s2-w1",
+          "id": "fill-sample-daily-001-s0-w1",
           "type": "fill-blank",
-          "question": "Danke ___ das ist alles. Kann ich mit Karte bezahlen?",
+          "question": "Guten Tag, ich ___ bitte zwei Brötchen und ein Brot.",
           "options": [
-            "schön",
-            "ein",
-            "Bürger"
+            "möchte",
+            "Nächstes",
+            "niemals"
           ],
-          "correctAnswer": "schön"
+          "correctAnswer": "möchte"
         },
         {
           "id": "fill-sample-daily-001-s1-w1",
           "type": "fill-blank",
           "question": "Haben Sie ___ frische Milch? Die kostet einen Euro fünfzig.",
           "options": [
-            "Die",
-            "für",
+            "möglichst",
+            "Friseur",
             "auch"
           ],
           "correctAnswer": "auch"

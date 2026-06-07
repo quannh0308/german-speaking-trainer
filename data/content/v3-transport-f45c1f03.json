@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-transport-f45c1f03",
+    "sk": "META",
+    "id": "v3-transport-f45c1f03",
+    "title": "Taxifahrt",
+    "englishTitle": "Taxi Ride",
+    "topic": "transport",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Vicki",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:14.611Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-transport-f45c1f03",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Wann fährt der nächste Zug nach Berlin?",
+      "englishTranslation": "When does the next train to Berlin leave?",
+      "words": [
+        {
+          "german": "Wann",
+          "english": "When",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fährt",
+          "english": "leaves",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nächste",
+          "english": "next",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Zug",
+          "english": "train",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "nach",
+          "english": "to",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Berlin",
+          "english": "Berlin",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-transport-f45c1f03",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich hätte gerne eine Fahrkarte nach München.",
+      "englishTranslation": "I would like a ticket to Munich.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hätte",
+          "english": "would",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gerne",
+          "english": "like",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Fahrkarte",
+          "english": "ticket",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "nach",
+          "english": "to",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "München",
+          "english": "Munich",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v3-transport-f45c1f03",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Flug hat zwei Stunden Verspätung.",
+      "englishTranslation": "The flight is two hours delayed.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Flug",
+          "english": "flight",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "hat",
+          "english": "has",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zwei",
+          "english": "two",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Stunden",
+          "english": "hours",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Verspätung",
+          "english": "delay",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-c2b9fc63",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-c2b9fc63-bar",
+          "type": "vocabulary",
+          "question": "What does \"bar\" mean?",
+          "options": [
+            "oft",
+            "knarrt",
+            "ungefähr",
+            "bar"
+          ],
+          "correctAnswer": "bar"
+        },
+        {
+          "id": "vocab-v3-shopping-c2b9fc63-einkaufswagen",
+          "type": "vocabulary",
+          "question": "What does \"Einkaufswagen\" mean?",
+          "options": [
+            "a(compound)",
+            "über",
+            "einkaufswagen",
+            "fuß"
+          ],
+          "correctAnswer": "einkaufswagen"
+        },
+        {
+          "id": "vocab-v3-shopping-c2b9fc63-nehmen",
+          "type": "vocabulary",
+          "question": "What does \"Nehmen\" mean?",
+          "options": [
+            "neues",
+            "offer",
+            "nehmen",
+            "acht"
+          ],
+          "correctAnswer": "nehmen"
+        },
+        {
+          "id": "vocab-v3-shopping-c2b9fc63-finden",
+          "type": "vocabulary",
+          "question": "What does \"finden\" mean?",
+          "options": [
+            "family",
+            "where(compound)",
+            "prägt",
+            "finden"
+          ],
+          "correctAnswer": "finden"
+        },
+        {
+          "id": "fill-v3-shopping-c2b9fc63-s1-w0",
+          "type": "fill-blank",
+          "question": "___ und Gemüse finden Sie links.",
+          "options": [
+            "Mein",
+            "Obst",
+            "Landstraße"
+          ],
+          "correctAnswer": "Obst"
+        },
+        {
+          "id": "fill-v3-shopping-c2b9fc63-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie einen Einkaufswagen am Eingang.",
+          "options": [
+            "Wochen",
+            "Nehmen",
+            "liebe"
+          ],
+          "correctAnswer": "Nehmen"
+        },
+        {
+          "id": "trans-v3-shopping-c2b9fc63-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Take a shopping cart at the entrance.\"",
+          "correctAnswer": "Nehmen Sie einen Einkaufswagen am Eingang."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-c2b9fc63-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "and",
+            "with",
+            "elternteile",
+            "he(compound)"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "vocab-v3-shopping-c2b9fc63-bar",
+          "type": "vocabulary",
+          "question": "What does \"bar\" mean?",
+          "options": [
+            "zehn",
+            "to learn",
+            "bar",
+            "geschafft"
+          ],
+          "correctAnswer": "bar"
+        },
+        {
+          "id": "vocab-v3-shopping-c2b9fc63-einkaufswagen",
+          "type": "vocabulary",
+          "question": "What does \"Einkaufswagen\" mean?",
+          "options": [
+            "haustiere",
+            "or",
+            "einkaufswagen",
+            "my"
+          ],
+          "correctAnswer": "einkaufswagen"
+        },
+        {
+          "id": "vocab-v3-shopping-c2b9fc63-links",
+          "type": "vocabulary",
+          "question": "What does \"links.\" mean?",
+          "options": [
+            "beispiel",
+            "links",
+            "return",
+            "money"
+          ],
+          "correctAnswer": "links"
+        },
+        {
+          "id": "fill-v3-shopping-c2b9fc63-s2-w1",
+          "type": "fill-blank",
+          "question": "An der Kasse ___ Sie bar oder mit Karte zahlen.",
+          "options": [
+            "Nummer",
+            "können",
+            "weitere"
+          ],
+          "correctAnswer": "können"
+        },
+        {
+          "id": "fill-v3-shopping-c2b9fc63-s1-w1",
+          "type": "fill-blank",
+          "question": "Obst und ___ finden Sie links.",
+          "options": [
+            "Gemüse",
+            "Kilowattstunden",
+            "bisschen"
+          ],
+          "correctAnswer": "Gemüse"
+        },
+        {
+          "id": "trans-v3-shopping-c2b9fc63-s2",
+          "type": "listening",
+          "question": "Translate to German: \"At the checkout you can pay cash or by card.\"",
+          "correctAnswer": "An der Kasse können Sie bar oder mit Karte zahlen."
+        }
+      ]
+    }
+  ]
+}

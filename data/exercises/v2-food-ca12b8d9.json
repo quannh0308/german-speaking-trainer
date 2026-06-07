@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-food-ca12b8d9-s3-w0",
+          "id": "fill-v2-food-ca12b8d9-s1-w0",
           "type": "fill-blank",
-          "question": "Das ___ alles so gut.",
+          "question": "Die ___ sind so frisch.",
           "options": [
-            "Brot",
-            "riecht",
-            "Kann"
+            "Tomaten",
+            "Schnäppchen",
+            "professionell"
           ],
-          "correctAnswer": "riecht"
+          "correctAnswer": "Tomaten"
         },
         {
           "id": "fill-v2-food-ca12b8d9-s0-w0",
           "type": "fill-blank",
           "question": "Am ___ gehe ich zum Markt.",
           "options": [
-            "Brot",
-            "Lösung",
-            "Samstag"
+            "Samstag",
+            "Gehen",
+            "Tür"
           ],
           "correctAnswer": "Samstag"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-food-ca12b8d9-s1-w1",
-          "type": "fill-blank",
-          "question": "Die Tomaten ___ so frisch.",
-          "options": [
-            "wichtig",
-            "Klimagesetz",
-            "sind"
-          ],
-          "correctAnswer": "sind"
-        },
-        {
           "id": "fill-v2-food-ca12b8d9-s0-w1",
           "type": "fill-blank",
           "question": "Am Samstag ___ ich zum Markt.",
           "options": [
-            "zwei",
             "gehe",
-            "bitte"
+            "Mann",
+            "Bleiben"
           ],
           "correctAnswer": "gehe"
+        },
+        {
+          "id": "fill-v2-food-ca12b8d9-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich kaufe ___ Käse und Brot.",
+          "options": [
+            "auch",
+            "frische",
+            "vielen"
+          ],
+          "correctAnswer": "auch"
         },
         {
           "id": "trans-v2-food-ca12b8d9-s2",

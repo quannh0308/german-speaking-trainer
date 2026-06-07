@@ -5,15 +5,15 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-science-599f25da-s3-w0",
+          "id": "fill-easy-science-599f25da-s0-w0",
           "type": "fill-blank",
-          "question": "Wir ___ Wasser jeden Tag.",
+          "question": "Der ___ hat grüne Blätter.",
           "options": [
-            "Alle",
-            "trinken",
-            "Guten"
+            "Baum",
+            "Jedes",
+            "bis"
           ],
-          "correctAnswer": "trinken"
+          "correctAnswer": "Baum"
         },
         {
           "id": "fill-easy-science-599f25da-s1-w0",
@@ -21,8 +21,8 @@
           "question": "Die ___ wärmt die Erde.",
           "options": [
             "Sonne",
-            "müssen",
-            "mit"
+            "versuche",
+            "Alle"
           ],
           "correctAnswer": "Sonne"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-science-599f25da-s3-w1",
-          "type": "fill-blank",
-          "question": "Wir trinken ___ jeden Tag.",
-          "options": [
-            "Danke",
-            "Wasser",
-            "frische"
-          ],
-          "correctAnswer": "Wasser"
-        },
-        {
           "id": "fill-easy-science-599f25da-s0-w1",
           "type": "fill-blank",
           "question": "Der Baum hat ___ Blätter.",
           "options": [
-            "bitte",
-            "kostet",
-            "grüne"
+            "grüne",
+            "Eine",
+            "Projekt"
           ],
           "correctAnswer": "grüne"
+        },
+        {
+          "id": "fill-easy-science-599f25da-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Sonne ___ die Erde.",
+          "options": [
+            "folgen",
+            "wärmt",
+            "dieses"
+          ],
+          "correctAnswer": "wärmt"
         },
         {
           "id": "trans-easy-science-599f25da-s2",

@@ -1,0 +1,216 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-aa37661c",
+    "sk": "META",
+    "id": "v3-emergencies-aa37661c",
+    "title": "Falscher Alarm",
+    "englishTitle": "False Alarm",
+    "topic": "emergencies",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 250,
+    "voiceId": "Vicki",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:02.306Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-aa37661c",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Rauchmelder piept weil ich Toast mache.",
+      "englishTranslation": "The smoke detector beeps because I'm making toast.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Rauchmelder",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "piept",
+          "english": "piept",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "weil",
+          "english": "weil",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Toast",
+          "english": "toast",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "mache.",
+          "english": "mache",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-aa37661c",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Mein Nachbar klopft schon an die Tür.",
+      "englishTranslation": "My neighbor is already knocking on the door.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Nachbar",
+          "english": "neighbor",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "klopft",
+          "english": "klopft",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "schon",
+          "english": "already",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "an",
+          "english": "at",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Tür.",
+          "english": "door",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-aa37661c",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Feuerwehr braucht nicht zu kommen.",
+      "englishTranslation": "The fire department doesn't need to come.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Feuerwehr",
+          "english": "feuerwehr",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "braucht",
+          "english": "braucht",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "kommen.",
+          "english": "to come",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-aa37661c",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Es ist nur mein Frühstück.",
+      "englishTranslation": "It's just my breakfast.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "es",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nur",
+          "english": "nur",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mein",
+          "english": "my",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Frühstück.",
+          "english": "frühstück",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

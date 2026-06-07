@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Das ist ___ deutsch.",
           "options": [
-            "einen",
+            "Kühlschrank",
             "wohl",
-            "Guten"
+            "Ihren"
           ],
           "correctAnswer": "wohl"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ antwortet vor dem Kaffee.",
           "options": [
+            "Hausaufgaben",
             "Niemand",
-            "Deutschland",
-            "Gesetze"
+            "jeden"
           ],
           "correctAnswer": "Niemand"
         },
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Ich sage ___ Morgen zu allen.",
           "options": [
-            "Milch",
-            "Bundestag",
-            "Guten"
+            "täglich",
+            "Guten",
+            "wie"
           ],
           "correctAnswer": "Guten"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Niemand ___ vor dem Kaffee.",
           "options": [
+            "Wunder",
             "antwortet",
-            "Danke",
-            "fünfzig"
+            "eigenen"
           ],
           "correctAnswer": "antwortet"
         },

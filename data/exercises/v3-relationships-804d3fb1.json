@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-804d3fb1",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-804d3fb1-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "trägt",
+            "beim",
+            "uns",
+            "wohl"
+          ],
+          "correctAnswer": "uns"
+        },
+        {
+          "id": "vocab-v3-relationships-804d3fb1-wieder",
+          "type": "vocabulary",
+          "question": "What does \"wieder\" mean?",
+          "options": [
+            "bleibt",
+            "fertig",
+            "business days",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-relationships-804d3fb1-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "steuererklärung",
+            "rücksendekosten",
+            "uns",
+            "kopf"
+          ],
+          "correctAnswer": "uns"
+        },
+        {
+          "id": "vocab-v3-relationships-804d3fb1-wir",
+          "type": "vocabulary",
+          "question": "What does \"wir\" mean?",
+          "options": [
+            "we",
+            "ersten",
+            "schicken",
+            "musste"
+          ],
+          "correctAnswer": "we"
+        },
+        {
+          "id": "fill-v3-relationships-804d3fb1-s0-w0",
+          "type": "fill-blank",
+          "question": "Wie ___ haben wir uns nicht gesehen?",
+          "options": [
+            "erkennst",
+            "lange",
+            "wirst"
+          ],
+          "correctAnswer": "lange"
+        },
+        {
+          "id": "fill-v3-relationships-804d3fb1-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ dich wirklich vermisst.",
+          "options": [
+            "habe",
+            "durchschnittliche",
+            "endlich"
+          ],
+          "correctAnswer": "habe"
+        },
+        {
+          "id": "trans-v3-relationships-804d3fb1-s0",
+          "type": "listening",
+          "question": "Translate to German: \"How long has it been since we saw each other?\"",
+          "correctAnswer": "Wie lange haben wir uns nicht gesehen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-804d3fb1-aus",
+          "type": "vocabulary",
+          "question": "What does \"aus!\" mean?",
+          "options": [
+            "tanzt",
+            "want",
+            "komische",
+            "aus"
+          ],
+          "correctAnswer": "aus"
+        },
+        {
+          "id": "vocab-v3-relationships-804d3fb1-treffen",
+          "type": "vocabulary",
+          "question": "What does \"treffen.\" mean?",
+          "options": [
+            "treffen",
+            "ziehen",
+            "wärmeverlust",
+            "size"
+          ],
+          "correctAnswer": "treffen"
+        },
+        {
+          "id": "vocab-v3-relationships-804d3fb1-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "studiert",
+            "house",
+            "sprechen",
+            "uns"
+          ],
+          "correctAnswer": "uns"
+        },
+        {
+          "id": "vocab-v3-relationships-804d3fb1-wieder",
+          "type": "vocabulary",
+          "question": "What does \"wieder\" mean?",
+          "options": [
+            "gleichzeitig",
+            "deutschen",
+            "he(compound)",
+            "beliebteste"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-relationships-804d3fb1-s0-w1",
+          "type": "fill-blank",
+          "question": "Wie lange ___ wir uns nicht gesehen?",
+          "options": [
+            "man",
+            "einem",
+            "haben"
+          ],
+          "correctAnswer": "haben"
+        },
+        {
+          "id": "fill-v3-relationships-804d3fb1-s1-w1",
+          "type": "fill-blank",
+          "question": "Du siehst ___ gleich aus!",
+          "options": [
+            "spinnt",
+            "genau",
+            "liebe"
+          ],
+          "correctAnswer": "genau"
+        },
+        {
+          "id": "trans-v3-relationships-804d3fb1-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Let's meet again soon.\"",
+          "correctAnswer": "Lass uns bald wieder treffen."
+        }
+      ]
+    }
+  ]
+}

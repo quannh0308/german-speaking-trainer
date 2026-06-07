@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-science-1fd20251-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ gibt Luft.",
+          "options": [
+            "Baum",
+            "Okay",
+            "Kilowattstunden"
+          ],
+          "correctAnswer": "Baum"
+        },
+        {
           "id": "fill-easy-science-1fd20251-s1-w0",
           "type": "fill-blank",
           "question": "Die ___ macht warm.",
           "options": [
-            "Klimagesetz",
             "Sonne",
-            "Guten"
+            "suche",
+            "vergaß"
           ],
           "correctAnswer": "Sonne"
-        },
-        {
-          "id": "fill-easy-science-1fd20251-s3-w0",
-          "type": "fill-blank",
-          "question": "Wir ___ frisches Wasser.",
-          "options": [
-            "Parteien",
-            "trinken",
-            "Umwelt"
-          ],
-          "correctAnswer": "trinken"
         },
         {
           "id": "trans-easy-science-1fd20251-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-science-1fd20251-s1-w1",
-          "type": "fill-blank",
-          "question": "Die Sonne ___ warm.",
-          "options": [
-            "schön",
-            "macht",
-            "Milch"
-          ],
-          "correctAnswer": "macht"
-        },
-        {
           "id": "fill-easy-science-1fd20251-s0-w1",
           "type": "fill-blank",
           "question": "Der Baum ___ Luft.",
           "options": [
-            "kostet",
-            "zwei",
-            "gibt"
+            "wählen",
+            "gibt",
+            "Ehrenamtliches"
           ],
           "correctAnswer": "gibt"
+        },
+        {
+          "id": "fill-easy-science-1fd20251-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Sonne ___ warm.",
+          "options": [
+            "macht",
+            "eingetragene",
+            "nie"
+          ],
+          "correctAnswer": "macht"
         },
         {
           "id": "trans-easy-science-1fd20251-s2",

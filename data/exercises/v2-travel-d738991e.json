@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-travel-d738991e-s1-w0",
+          "id": "fill-v2-travel-d738991e-s3-w0",
           "type": "fill-blank",
-          "question": "Der ___ muss gültig sein.",
+          "question": "___ ist organisiert.",
           "options": [
-            "Reisepass",
-            "Parteien",
-            "Tag"
+            "bitte",
+            "Spritkosten",
+            "Alles"
           ],
-          "correctAnswer": "Reisepass"
+          "correctAnswer": "Alles"
         },
         {
           "id": "fill-v2-travel-d738991e-s2-w0",
           "type": "fill-blank",
           "question": "Ich ___ eine Versicherung.",
           "options": [
-            "buche",
-            "sprechen",
-            "Politiker"
+            "ICE",
+            "stieg",
+            "buche"
           ],
           "correctAnswer": "buche"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-travel-d738991e-s3-w1",
+          "id": "fill-v2-travel-d738991e-s0-w1",
           "type": "fill-blank",
-          "question": "Alles ist ___",
+          "question": "Ich packe ___ Koffer.",
           "options": [
-            "möchte",
-            "organisiert",
-            "Parlament"
+            "herum",
+            "meinen",
+            "Möglichkeiten"
           ],
-          "correctAnswer": "organisiert"
+          "correctAnswer": "meinen"
         },
         {
-          "id": "fill-v2-travel-d738991e-s2-w1",
+          "id": "fill-v2-travel-d738991e-s1-w1",
           "type": "fill-blank",
-          "question": "Ich buche ___ Versicherung.",
+          "question": "Der Reisepass ___ gültig sein.",
           "options": [
-            "auch",
-            "neue",
-            "eine"
+            "ETF-Sparpläne",
+            "Meeting",
+            "muss"
           ],
-          "correctAnswer": "eine"
+          "correctAnswer": "muss"
         },
         {
           "id": "trans-v2-travel-d738991e-s2",

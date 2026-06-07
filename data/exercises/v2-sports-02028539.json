@@ -10,21 +10,21 @@
           "question": "Ich ___ dreimal pro Woche.",
           "options": [
             "gehe",
-            "Bürger",
-            "Gesetze"
+            "man",
+            "mir"
           ],
           "correctAnswer": "gehe"
         },
         {
-          "id": "fill-v2-sports-02028539-s2-w0",
+          "id": "fill-v2-sports-02028539-s1-w0",
           "type": "fill-blank",
-          "question": "___ trinke ich einen Shake.",
+          "question": "___ mache ich Yoga.",
           "options": [
-            "Politiker",
-            "Guten",
-            "Danach"
+            "Prüfung",
+            "Heute",
+            "Umwelt"
           ],
-          "correctAnswer": "Danach"
+          "correctAnswer": "Heute"
         },
         {
           "id": "trans-v2-sports-02028539-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-sports-02028539-s0-w1",
-          "type": "fill-blank",
-          "question": "Ich gehe ___ pro Woche.",
-          "options": [
-            "Sie",
-            "Parlament",
-            "dreimal"
-          ],
-          "correctAnswer": "dreimal"
-        },
-        {
           "id": "fill-v2-sports-02028539-s2-w1",
           "type": "fill-blank",
           "question": "Danach ___ ich einen Shake.",
           "options": [
-            "ist",
             "trinke",
-            "Brötchen"
+            "Familie",
+            "vergaß"
           ],
           "correctAnswer": "trinke"
+        },
+        {
+          "id": "fill-v2-sports-02028539-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich gehe ___ pro Woche.",
+          "options": [
+            "läuft",
+            "achtzehn",
+            "dreimal"
+          ],
+          "correctAnswer": "dreimal"
         },
         {
           "id": "trans-v2-sports-02028539-s2",

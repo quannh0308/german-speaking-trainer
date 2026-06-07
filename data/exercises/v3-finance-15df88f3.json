@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-15df88f3",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-15df88f3-zwei",
+          "type": "vocabulary",
+          "question": "What does \"zwei\" mean?",
+          "options": [
+            "two",
+            "he(compound)",
+            "school time",
+            "effizient"
+          ],
+          "correctAnswer": "two"
+        },
+        {
+          "id": "vocab-v3-finance-15df88f3-bezahlen",
+          "type": "vocabulary",
+          "question": "What does \"bezahlen\" mean?",
+          "options": [
+            "richtig",
+            "pay",
+            "duale",
+            "sprechen"
+          ],
+          "correctAnswer": "pay"
+        },
+        {
+          "id": "vocab-v3-finance-15df88f3-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "dokumentiert",
+            "eight hundred",
+            "would like",
+            "kombiniert"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-v3-finance-15df88f3-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "he(compound)",
+            "rief",
+            "an",
+            "haben"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "fill-v3-finance-15df88f3-s2-w0",
+          "type": "fill-blank",
+          "question": "___ ich mit Karte bezahlen?",
+          "options": [
+            "Platz",
+            "weh",
+            "Kann"
+          ],
+          "correctAnswer": "Kann"
+        },
+        {
+          "id": "fill-v3-finance-15df88f3-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ dauert zwei Werktage.",
+          "options": [
+            "Wer",
+            "eingetragene",
+            "Überweisung"
+          ],
+          "correctAnswer": "Überweisung"
+        },
+        {
+          "id": "trans-v3-finance-15df88f3-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to open an account.\"",
+          "correctAnswer": "Ich möchte ein Konto eröffnen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-15df88f3-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "ziehen",
+            "stille",
+            "geradeaus",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-finance-15df88f3-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "dich",
+            "achten",
+            "The",
+            "eingriff"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-finance-15df88f3-überweisung",
+          "type": "vocabulary",
+          "question": "What does \"Überweisung\" mean?",
+          "options": [
+            "vielen",
+            "nase",
+            "transfer",
+            "absetzen"
+          ],
+          "correctAnswer": "transfer"
+        },
+        {
+          "id": "vocab-v3-finance-15df88f3-zwei",
+          "type": "vocabulary",
+          "question": "What does \"zwei\" mean?",
+          "options": [
+            "lass",
+            "durch",
+            "two",
+            "salary"
+          ],
+          "correctAnswer": "two"
+        },
+        {
+          "id": "fill-v3-finance-15df88f3-s2-w1",
+          "type": "fill-blank",
+          "question": "Kann ich mit ___ bezahlen?",
+          "options": [
+            "Tomaten",
+            "zwischen",
+            "Karte"
+          ],
+          "correctAnswer": "Karte"
+        },
+        {
+          "id": "fill-v3-finance-15df88f3-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Überweisung ___ zwei Werktage.",
+          "options": [
+            "ruhige",
+            "dauert",
+            "Verstehens"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "trans-v3-finance-15df88f3-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can I pay by card?\"",
+          "correctAnswer": "Kann ich mit Karte bezahlen?"
+        }
+      ]
+    }
+  ]
+}

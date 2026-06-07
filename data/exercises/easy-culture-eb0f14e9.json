@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-culture-eb0f14e9-s2-w0",
-          "type": "fill-blank",
-          "question": "Die ___ spielt Akkordeon und traditionelle Lieder.",
-          "options": [
-            "Karte",
-            "Musik",
-            "Parlament"
-          ],
-          "correctAnswer": "Musik"
-        },
-        {
           "id": "fill-easy-culture-eb0f14e9-s3-w0",
           "type": "fill-blank",
           "question": "___ Leute besuchen die Märkte jedes Jahr.",
           "options": [
-            "von",
+            "Regen",
             "Viele",
-            "Sie"
+            "tiefste"
           ],
           "correctAnswer": "Viele"
+        },
+        {
+          "id": "fill-easy-culture-eb0f14e9-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ spielt Akkordeon und traditionelle Lieder.",
+          "options": [
+            "anrufst",
+            "warten",
+            "Musik"
+          ],
+          "correctAnswer": "Musik"
         },
         {
           "id": "trans-easy-culture-eb0f14e9-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-culture-eb0f14e9-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Musik ___ Akkordeon und traditionelle Lieder.",
+          "options": [
+            "spielt",
+            "Mittagessen",
+            "achthundert"
+          ],
+          "correctAnswer": "spielt"
+        },
+        {
           "id": "fill-easy-culture-eb0f14e9-s0-w1",
           "type": "fill-blank",
           "question": "Der Weihnachtsmarkt ___ Glühwein und Lebkuchen.",
           "options": [
-            "Alle",
+            "energetische",
             "verkauft",
-            "frische"
+            "Unfall"
           ],
           "correctAnswer": "verkauft"
-        },
-        {
-          "id": "fill-easy-culture-eb0f14e9-s1-w1",
-          "type": "fill-blank",
-          "question": "Im Karneval ___ Menschen in bunten Kostümen.",
-          "options": [
-            "tanzen",
-            "Guten",
-            "Kann"
-          ],
-          "correctAnswer": "tanzen"
         },
         {
           "id": "trans-easy-culture-eb0f14e9-s2",

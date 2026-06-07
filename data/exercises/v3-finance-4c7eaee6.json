@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-4c7eaee6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-4c7eaee6-mir",
+          "type": "vocabulary",
+          "question": "What does \"mir\" mean?",
+          "options": [
+            "mir",
+            "prescription",
+            "geht",
+            "zahnarzt"
+          ],
+          "correctAnswer": "mir"
+        },
+        {
+          "id": "vocab-v3-finance-4c7eaee6-konto",
+          "type": "vocabulary",
+          "question": "What does \"Konto\" mean?",
+          "options": [
+            "großeltern",
+            "account",
+            "bildschirm",
+            "überlebt"
+          ],
+          "correctAnswer": "account"
+        },
+        {
+          "id": "vocab-v3-finance-4c7eaee6-mein",
+          "type": "vocabulary",
+          "question": "What does \"Mein\" mean?",
+          "options": [
+            "my",
+            "legen",
+            "bringt",
+            "I"
+          ],
+          "correctAnswer": "my"
+        },
+        {
+          "id": "vocab-v3-finance-4c7eaee6-zurück",
+          "type": "vocabulary",
+          "question": "What does \"zurück.\" mean?",
+          "options": [
+            "energie",
+            "May",
+            "keinen",
+            "zurück"
+          ],
+          "correctAnswer": "zurück"
+        },
+        {
+          "id": "fill-v3-finance-4c7eaee6-s3-w0",
+          "type": "fill-blank",
+          "question": "___ du rettest mir den Tag!",
+          "options": [
+            "Toast",
+            "Danke",
+            "Kasse"
+          ],
+          "correctAnswer": "Danke"
+        },
+        {
+          "id": "fill-v3-finance-4c7eaee6-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Konto ist gerade leer.",
+          "options": [
+            "Gebrochene",
+            "Mein",
+            "vorbei"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v3-finance-4c7eaee6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Can you lend me twenty euros?\"",
+          "correctAnswer": "Kannst du mir zwanzig Euro leihen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-4c7eaee6-tag",
+          "type": "vocabulary",
+          "question": "What does \"Tag!\" mean?",
+          "options": [
+            "etwas",
+            "he(compound)",
+            "tag",
+            "want"
+          ],
+          "correctAnswer": "tag"
+        },
+        {
+          "id": "vocab-v3-finance-4c7eaee6-kannst",
+          "type": "vocabulary",
+          "question": "What does \"Kannst\" mean?",
+          "options": [
+            "she/they",
+            "kannst",
+            "möglichkeiten",
+            "langsam"
+          ],
+          "correctAnswer": "kannst"
+        },
+        {
+          "id": "vocab-v3-finance-4c7eaee6-konto",
+          "type": "vocabulary",
+          "question": "What does \"Konto\" mean?",
+          "options": [
+            "letzten",
+            "zusammenarbeit",
+            "nadel",
+            "account"
+          ],
+          "correctAnswer": "account"
+        },
+        {
+          "id": "vocab-v3-finance-4c7eaee6-dir",
+          "type": "vocabulary",
+          "question": "What does \"dir\" mean?",
+          "options": [
+            "want",
+            "price",
+            "still",
+            "dir"
+          ],
+          "correctAnswer": "dir"
+        },
+        {
+          "id": "fill-v3-finance-4c7eaee6-s2-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ ist gerade leer.",
+          "options": [
+            "Konto",
+            "Mietvertrag",
+            "empfiehlt"
+          ],
+          "correctAnswer": "Konto"
+        },
+        {
+          "id": "fill-v3-finance-4c7eaee6-s3-w1",
+          "type": "fill-blank",
+          "question": "Danke, du ___ mir den Tag!",
+          "options": [
+            "Zehn",
+            "rettest",
+            "Parteien"
+          ],
+          "correctAnswer": "rettest"
+        },
+        {
+          "id": "trans-v3-finance-4c7eaee6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My account is empty right now.\"",
+          "correctAnswer": "Mein Konto ist gerade leer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-e58691ef",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-e58691ef-heutige",
+          "type": "vocabulary",
+          "question": "What does \"heutige\" mean?",
+          "options": [
+            "the",
+            "langsam",
+            "vielen",
+            "heutige"
+          ],
+          "correctAnswer": "heutige"
+        },
+        {
+          "id": "vocab-v3-hobbies-e58691ef-minuten",
+          "type": "vocabulary",
+          "question": "What does \"Minuten.\" mean?",
+          "options": [
+            "liste",
+            "minuten",
+            "zusammen",
+            "immatrikulation"
+          ],
+          "correctAnswer": "minuten"
+        },
+        {
+          "id": "vocab-v3-hobbies-e58691ef-willkommen",
+          "type": "vocabulary",
+          "question": "What does \"Willkommen\" mean?",
+          "options": [
+            "to come(compound)",
+            "leben",
+            "your",
+            "can"
+          ],
+          "correctAnswer": "to come(compound)"
+        },
+        {
+          "id": "vocab-v3-hobbies-e58691ef-dauert",
+          "type": "vocabulary",
+          "question": "What does \"dauert\" mean?",
+          "options": [
+            "dauert",
+            "he(compound)",
+            "zahnarzt",
+            "budget"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "fill-v3-hobbies-e58691ef-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Sie Fragen zu bestimmten Epochen?",
+          "options": [
+            "drei",
+            "Haben",
+            "verschreibt"
+          ],
+          "correctAnswer": "Haben"
+        },
+        {
+          "id": "fill-v3-hobbies-e58691ef-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ Führung dauert etwa neunzig Minuten.",
+          "options": [
+            "dass",
+            "Halle",
+            "heutige"
+          ],
+          "correctAnswer": "heutige"
+        },
+        {
+          "id": "trans-v3-hobbies-e58691ef-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Welcome to the German Museum of Art and History.\"",
+          "correctAnswer": "Willkommen im Deutschen Museum für Kunst und Geschichte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-e58691ef-dauert",
+          "type": "vocabulary",
+          "question": "What does \"dauert\" mean?",
+          "options": [
+            "frist",
+            "dauert",
+            "neben",
+            "here"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "vocab-v3-hobbies-e58691ef-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "leuchten",
+            "She/They",
+            "party",
+            "zusammenarbeit"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "vocab-v3-hobbies-e58691ef-willkommen",
+          "type": "vocabulary",
+          "question": "What does \"Willkommen\" mean?",
+          "options": [
+            "weil",
+            "retten",
+            "masche",
+            "to come(compound)"
+          ],
+          "correctAnswer": "to come(compound)"
+        },
+        {
+          "id": "vocab-v3-hobbies-e58691ef-ausstellungsstücke",
+          "type": "vocabulary",
+          "question": "What does \"Ausstellungsstücke\" mean?",
+          "options": [
+            "dieses",
+            "now",
+            "pause",
+            "ausstellungsstücke"
+          ],
+          "correctAnswer": "ausstellungsstücke"
+        },
+        {
+          "id": "fill-v3-hobbies-e58691ef-s3-w1",
+          "type": "fill-blank",
+          "question": "Haben Sie ___ zu bestimmten Epochen?",
+          "options": [
+            "Fragen",
+            "Spielst",
+            "Erde"
+          ],
+          "correctAnswer": "Fragen"
+        },
+        {
+          "id": "fill-v3-hobbies-e58691ef-s1-w1",
+          "type": "fill-blank",
+          "question": "Die heutige ___ dauert etwa neunzig Minuten.",
+          "options": [
+            "Führung",
+            "Heilung",
+            "Senf"
+          ],
+          "correctAnswer": "Führung"
+        },
+        {
+          "id": "trans-v3-hobbies-e58691ef-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Please do not touch the exhibits.\"",
+          "correctAnswer": "Bitte berühren Sie die Ausstellungsstücke nicht."
+        }
+      ]
+    }
+  ]
+}

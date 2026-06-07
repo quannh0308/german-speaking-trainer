@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-0553386b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-0553386b-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "geehrte",
+            "account",
+            "Can",
+            "spät"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-education-0553386b-freitag",
+          "type": "vocabulary",
+          "question": "What does \"Freitag\" mean?",
+          "options": [
+            "Friday",
+            "werden",
+            "beglaubigte",
+            "über"
+          ],
+          "correctAnswer": "Friday"
+        },
+        {
+          "id": "vocab-v3-education-0553386b-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "milk",
+            "wächst",
+            "zwei",
+            "please"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-education-0553386b-lerne",
+          "type": "vocabulary",
+          "question": "What does \"lerne\" mean?",
+          "options": [
+            "werbungskosten",
+            "haben",
+            "bestanden",
+            "study"
+          ],
+          "correctAnswer": "study"
+        },
+        {
+          "id": "fill-v3-education-0553386b-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Sie das bitte wiederholen?",
+          "options": [
+            "getragenes",
+            "Nähe",
+            "Können"
+          ],
+          "correctAnswer": "Können"
+        },
+        {
+          "id": "fill-v3-education-0553386b-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist am Freitag.",
+          "options": [
+            "Prüfung",
+            "nehme",
+            "Bringen"
+          ],
+          "correctAnswer": "Prüfung"
+        },
+        {
+          "id": "trans-v3-education-0553386b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I study German for one hour every day.\"",
+          "correctAnswer": "Ich lerne jeden Tag eine Stunde Deutsch."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-0553386b-stunde",
+          "type": "vocabulary",
+          "question": "What does \"Stunde\" mean?",
+          "options": [
+            "zum",
+            "please",
+            "fast/quick",
+            "hour"
+          ],
+          "correctAnswer": "hour"
+        },
+        {
+          "id": "vocab-v3-education-0553386b-tag",
+          "type": "vocabulary",
+          "question": "What does \"Tag\" mean?",
+          "options": [
+            "to pay",
+            "day",
+            "project",
+            "meinem"
+          ],
+          "correctAnswer": "day"
+        },
+        {
+          "id": "vocab-v3-education-0553386b-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "Can",
+            "liegt",
+            "briefe",
+            "kaffee"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-education-0553386b-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "großeltern",
+            "I",
+            "okay",
+            "I(compound)"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-education-0553386b-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich lerne ___ Tag eine Stunde Deutsch.",
+          "options": [
+            "Urlaubstage",
+            "jeden",
+            "weitere"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "fill-v3-education-0553386b-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Prüfung ist am ___",
+          "options": [
+            "etwa",
+            "Freitag",
+            "Meine"
+          ],
+          "correctAnswer": "Freitag"
+        },
+        {
+          "id": "trans-v3-education-0553386b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can you please repeat that?\"",
+          "correctAnswer": "Können Sie das bitte wiederholen?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-af570e25",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-af570e25-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "gute",
+            "genehmigung",
+            "open",
+            "is"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-workplace-af570e25-geworden",
+          "type": "vocabulary",
+          "question": "What does \"geworden.\" mean?",
+          "options": [
+            "meine",
+            "egal",
+            "geworden",
+            "hände"
+          ],
+          "correctAnswer": "geworden"
+        },
+        {
+          "id": "vocab-v3-workplace-af570e25-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "erstattung",
+            "effizient",
+            "a",
+            "kaution"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-workplace-af570e25-drei",
+          "type": "vocabulary",
+          "question": "What does \"drei\" mean?",
+          "options": [
+            "gerade",
+            "and",
+            "drei",
+            "train"
+          ],
+          "correctAnswer": "drei"
+        },
+        {
+          "id": "fill-v3-workplace-af570e25-s0-w0",
+          "type": "fill-blank",
+          "question": "___ habe ich sechs Meetings hintereinander.",
+          "options": [
+            "einmal",
+            "Heute",
+            "Energie"
+          ],
+          "correctAnswer": "Heute"
+        },
+        {
+          "id": "fill-v3-workplace-af570e25-s3-w0",
+          "type": "fill-blank",
+          "question": "Das ___ Meeting hätte eine Email sein können.",
+          "options": [
+            "nächste",
+            "Grüßen",
+            "Gute"
+          ],
+          "correctAnswer": "nächste"
+        },
+        {
+          "id": "trans-v3-workplace-af570e25-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Today I have six meetings in a row.\"",
+          "correctAnswer": "Heute habe ich sechs Meetings hintereinander."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-af570e25-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "please",
+            "nähe",
+            "I",
+            "weil"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-workplace-af570e25-mein",
+          "type": "vocabulary",
+          "question": "What does \"Mein\" mean?",
+          "options": [
+            "spät",
+            "perfekte",
+            "my",
+            "engagement"
+          ],
+          "correctAnswer": "my"
+        },
+        {
+          "id": "vocab-v3-workplace-af570e25-kaffee",
+          "type": "vocabulary",
+          "question": "What does \"Kaffee\" mean?",
+          "options": [
+            "mensch",
+            "kaffee",
+            "stolz",
+            "hiking"
+          ],
+          "correctAnswer": "kaffee"
+        },
+        {
+          "id": "vocab-v3-workplace-af570e25-zuhören",
+          "type": "vocabulary",
+          "question": "What does \"Zuhören.\" mean?",
+          "options": [
+            "lassen",
+            "zuhören",
+            "selbst",
+            "teilen"
+          ],
+          "correctAnswer": "zuhören"
+        },
+        {
+          "id": "fill-v3-workplace-af570e25-s3-w1",
+          "type": "fill-blank",
+          "question": "Das nächste ___ hätte eine Email sein können.",
+          "options": [
+            "vollständig",
+            "achthundert",
+            "Meeting"
+          ],
+          "correctAnswer": "Meeting"
+        },
+        {
+          "id": "fill-v3-workplace-af570e25-s2-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ ist längst kalt geworden.",
+          "options": [
+            "nervös",
+            "Wissen",
+            "Kaffee"
+          ],
+          "correctAnswer": "Kaffee"
+        },
+        {
+          "id": "trans-v3-workplace-af570e25-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My coffee has long gone cold.\"",
+          "correctAnswer": "Mein Kaffee ist längst kalt geworden."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-healthcare-07641a4c",
+    "sk": "META",
+    "id": "v3-healthcare-07641a4c",
+    "title": "Der Notruf",
+    "englishTitle": "The Emergency Call",
+    "topic": "healthcare",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 260,
+    "voiceId": "Hannah",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.273Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-healthcare-07641a4c",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Mein Vater ist gestürzt und bewegt sich nicht!",
+      "englishTranslation": "My father fell and is not moving!",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Vater",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gestürzt",
+          "english": "gestürzt",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "bewegt",
+          "english": "bewegt",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "sich",
+          "english": "sich",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "nicht!",
+          "english": "not",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-07641a4c",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Bitte schicken Sie sofort einen Krankenwagen!",
+      "englishTranslation": "Please send an ambulance immediately!",
+      "words": [
+        {
+          "german": "Bitte",
+          "english": "please",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schicken",
+          "english": "schicken",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sofort",
+          "english": "immediately",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Krankenwagen!",
+          "english": "krankenwagen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-07641a4c",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Adresse ist Hauptstraße vierzehn.",
+      "englishTranslation": "The address is Main Street fourteen.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Adresse",
+          "english": "adresse",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Hauptstraße",
+          "english": "hauptstraße",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "vierzehn.",
+          "english": "vierzehn",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-07641a4c",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich bleibe bei ihm bis Sie kommen.",
+      "englishTranslation": "I'll stay with him until you arrive.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bleibe",
+          "english": "bleibe",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bei",
+          "english": "bei",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ihm",
+          "english": "ihm",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "bis",
+          "english": "bis",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "kommen.",
+          "english": "to come",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

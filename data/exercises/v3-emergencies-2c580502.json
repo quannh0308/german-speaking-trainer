@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-2c580502",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-2c580502-zwei",
+          "type": "vocabulary",
+          "question": "What does \"zwei.\" mean?",
+          "options": [
+            "verbrauchen",
+            "zwei",
+            "lieferung",
+            "durchschnittliche"
+          ],
+          "correctAnswer": "zwei"
+        },
+        {
+          "id": "vocab-v3-emergencies-2c580502-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "möglichst",
+            "machte",
+            "starts",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergencies-2c580502-ärztliche",
+          "type": "vocabulary",
+          "question": "What does \"ärztliche\" mean?",
+          "options": [
+            "heißen",
+            "dokumentiert",
+            "handtasche",
+            "ärztliche"
+          ],
+          "correctAnswer": "ärztliche"
+        },
+        {
+          "id": "vocab-v3-emergencies-2c580502-null",
+          "type": "vocabulary",
+          "question": "What does \"null.\" mean?",
+          "options": [
+            "null",
+            "honig",
+            "budget",
+            "kampf"
+          ],
+          "correctAnswer": "null"
+        },
+        {
+          "id": "fill-v3-emergencies-2c580502-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ Notrufnummer ist die eins eins zwei.",
+          "options": [
+            "Entschuldigung",
+            "europaweite",
+            "niemals"
+          ],
+          "correctAnswer": "europaweite"
+        },
+        {
+          "id": "fill-v3-emergencies-2c580502-s1-w0",
+          "type": "fill-blank",
+          "question": "Für die ___ gilt in Deutschland die eins eins null.",
+          "options": [
+            "Kopf",
+            "Ausbildungssystem",
+            "Polizei"
+          ],
+          "correctAnswer": "Polizei"
+        },
+        {
+          "id": "trans-v3-emergencies-2c580502-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The Europe-wide emergency number is one one two.\"",
+          "correctAnswer": "Die europaweite Notrufnummer ist die eins eins zwei."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-2c580502-unter",
+          "type": "vocabulary",
+          "question": "What does \"unter\" mean?",
+          "options": [
+            "ersten",
+            "jede",
+            "studenten",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-emergencies-2c580502-zwei",
+          "type": "vocabulary",
+          "question": "What does \"zwei.\" mean?",
+          "options": [
+            "zwei",
+            "gute",
+            "nächstes",
+            "sprechen"
+          ],
+          "correctAnswer": "zwei"
+        },
+        {
+          "id": "vocab-v3-emergencies-2c580502-eins",
+          "type": "vocabulary",
+          "question": "What does \"eins\" mean?",
+          "options": [
+            "zeit",
+            "eins",
+            "am",
+            "monatsmieten"
+          ],
+          "correctAnswer": "eins"
+        },
+        {
+          "id": "vocab-v3-emergencies-2c580502-eins",
+          "type": "vocabulary",
+          "question": "What does \"eins\" mean?",
+          "options": [
+            "eins",
+            "zeit",
+            "good",
+            "manchmal"
+          ],
+          "correctAnswer": "eins"
+        },
+        {
+          "id": "fill-v3-emergencies-2c580502-s2-w1",
+          "type": "fill-blank",
+          "question": "Der ärztliche ___ ist unter eins eins sechs eins eins sieben erreichbar.",
+          "options": [
+            "Großeltern",
+            "die",
+            "Bereitschaftsdienst"
+          ],
+          "correctAnswer": "Bereitschaftsdienst"
+        },
+        {
+          "id": "fill-v3-emergencies-2c580502-s1-w1",
+          "type": "fill-blank",
+          "question": "Für die Polizei ___ in Deutschland die eins eins null.",
+          "options": [
+            "gilt",
+            "unterstützen",
+            "Lösung"
+          ],
+          "correctAnswer": "gilt"
+        },
+        {
+          "id": "trans-v3-emergencies-2c580502-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The medical on-call service is reachable at one one six one one seven.\"",
+          "correctAnswer": "Der ärztliche Bereitschaftsdienst ist unter eins eins sechs eins eins sieben erreichbar."
+        }
+      ]
+    }
+  ]
+}

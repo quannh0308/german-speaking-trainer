@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-15b04fe8",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-15b04fe8-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "erwartet",
+            "stille",
+            "sieben",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-shopping-15b04fe8-vierzehn",
+          "type": "vocabulary",
+          "question": "What does \"vierzehn\" mean?",
+          "options": [
+            "go",
+            "vierzehn",
+            "bus",
+            "zeit"
+          ],
+          "correctAnswer": "vierzehn"
+        },
+        {
+          "id": "vocab-v3-shopping-15b04fe8-kaufdatum",
+          "type": "vocabulary",
+          "question": "What does \"Kaufdatum.\" mean?",
+          "options": [
+            "kaufdatum",
+            "gesucht",
+            "to/after",
+            "jahre"
+          ],
+          "correctAnswer": "kaufdatum"
+        },
+        {
+          "id": "vocab-v3-shopping-15b04fe8-deutschland",
+          "type": "vocabulary",
+          "question": "What does \"Deutschland\" mean?",
+          "options": [
+            "he(compound)",
+            "krankenwagen",
+            "documents",
+            "deutschland"
+          ],
+          "correctAnswer": "deutschland"
+        },
+        {
+          "id": "fill-v3-shopping-15b04fe8-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ beträgt zwei Jahre ab Kaufdatum.",
+          "options": [
+            "riesig",
+            "Gewährleistung",
+            "Stille"
+          ],
+          "correctAnswer": "Gewährleistung"
+        },
+        {
+          "id": "fill-v3-shopping-15b04fe8-s2-w0",
+          "type": "fill-blank",
+          "question": "Bei ___ muss der Händler die Rücksendekosten übernehmen.",
+          "options": [
+            "Onlinekäufen",
+            "Handtasche",
+            "Reisenden"
+          ],
+          "correctAnswer": "Onlinekäufen"
+        },
+        {
+          "id": "trans-v3-shopping-15b04fe8-s0",
+          "type": "listening",
+          "question": "Translate to German: \"In Germany there is a legal right of withdrawal of fourteen days.\"",
+          "correctAnswer": "In Deutschland gilt ein gesetzliches Widerrufsrecht von vierzehn Tagen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-15b04fe8-deutschland",
+          "type": "vocabulary",
+          "question": "What does \"Deutschland\" mean?",
+          "options": [
+            "deutschland",
+            "fern",
+            "doch",
+            "beispiel"
+          ],
+          "correctAnswer": "deutschland"
+        },
+        {
+          "id": "vocab-v3-shopping-15b04fe8-tagen",
+          "type": "vocabulary",
+          "question": "What does \"Tagen.\" mean?",
+          "options": [
+            "tagen",
+            "schlüsseldienst",
+            "party",
+            "already"
+          ],
+          "correctAnswer": "tagen"
+        },
+        {
+          "id": "vocab-v3-shopping-15b04fe8-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "the",
+            "finden",
+            "abgabe",
+            "zwischen"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-shopping-15b04fe8-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "plan",
+            "vereinsleben",
+            "a",
+            "yesterday"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "fill-v3-shopping-15b04fe8-s2-w1",
+          "type": "fill-blank",
+          "question": "Bei Onlinekäufen ___ der Händler die Rücksendekosten übernehmen.",
+          "options": [
+            "Projekt",
+            "muss",
+            "musste"
+          ],
+          "correctAnswer": "muss"
+        },
+        {
+          "id": "fill-v3-shopping-15b04fe8-s0-w1",
+          "type": "fill-blank",
+          "question": "In Deutschland ___ ein gesetzliches Widerrufsrecht von vierzehn Tagen.",
+          "options": [
+            "Hallo",
+            "eingetragene",
+            "gilt"
+          ],
+          "correctAnswer": "gilt"
+        },
+        {
+          "id": "trans-v3-shopping-15b04fe8-s2",
+          "type": "listening",
+          "question": "Translate to German: \"For online purchases the retailer must cover return shipping costs.\"",
+          "correctAnswer": "Bei Onlinekäufen muss der Händler die Rücksendekosten übernehmen."
+        }
+      ]
+    }
+  ]
+}

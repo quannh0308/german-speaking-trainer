@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-d91c5e08",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-d91c5e08-schlüssel",
+          "type": "vocabulary",
+          "question": "What does \"Schlüssel\" mean?",
+          "options": [
+            "schlüssel",
+            "rechte",
+            "fang",
+            "deutsche"
+          ],
+          "correctAnswer": "schlüssel"
+        },
+        {
+          "id": "vocab-v3-emergencies-d91c5e08-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "verheiratet",
+            "I",
+            "he(compound)",
+            "please"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-emergencies-d91c5e08-schlüsseldienst",
+          "type": "vocabulary",
+          "question": "What does \"Schlüsseldienst\" mean?",
+          "options": [
+            "geschafft",
+            "schlüsseldienst",
+            "theorie",
+            "parties"
+          ],
+          "correctAnswer": "schlüsseldienst"
+        },
+        {
+          "id": "vocab-v3-emergencies-d91c5e08-hast",
+          "type": "vocabulary",
+          "question": "What does \"Hast\" mean?",
+          "options": [
+            "hast",
+            "spiegel",
+            "werbungskosten",
+            "achtzehn"
+          ],
+          "correctAnswer": "hast"
+        },
+        {
+          "id": "fill-v3-emergencies-d91c5e08-s0-w0",
+          "type": "fill-blank",
+          "question": "Oh ___ meine Schlüssel sind drin!",
+          "options": [
+            "Stille",
+            "neben",
+            "nein"
+          ],
+          "correctAnswer": "nein"
+        },
+        {
+          "id": "fill-v3-emergencies-d91c5e08-s1-w0",
+          "type": "fill-blank",
+          "question": "___ du vielleicht einen Ersatzschlüssel?",
+          "options": [
+            "Hast",
+            "packten",
+            "müssen"
+          ],
+          "correctAnswer": "Hast"
+        },
+        {
+          "id": "trans-v3-emergencies-d91c5e08-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Oh no, my keys are inside!\"",
+          "correctAnswer": "Oh nein, meine Schlüssel sind drin!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-d91c5e08-hast",
+          "type": "vocabulary",
+          "question": "What does \"Hast\" mean?",
+          "options": [
+            "puzzle",
+            "hast",
+            "ergebnisse",
+            "briefe"
+          ],
+          "correctAnswer": "hast"
+        },
+        {
+          "id": "vocab-v3-emergencies-d91c5e08-drin",
+          "type": "vocabulary",
+          "question": "What does \"drin!\" mean?",
+          "options": [
+            "date",
+            "drin",
+            "what",
+            "hamburg"
+          ],
+          "correctAnswer": "drin"
+        },
+        {
+          "id": "vocab-v3-emergencies-d91c5e08-sind",
+          "type": "vocabulary",
+          "question": "What does \"sind\" mean?",
+          "options": [
+            "where(compound)",
+            "deine",
+            "you",
+            "are"
+          ],
+          "correctAnswer": "are"
+        },
+        {
+          "id": "vocab-v3-emergencies-d91c5e08-schlüssel",
+          "type": "vocabulary",
+          "question": "What does \"Schlüssel\" mean?",
+          "options": [
+            "freitag",
+            "packten",
+            "schlüssel",
+            "mal"
+          ],
+          "correctAnswer": "schlüssel"
+        },
+        {
+          "id": "fill-v3-emergencies-d91c5e08-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich muss ___ den Schlüsseldienst rufen.",
+          "options": [
+            "besuchte",
+            "wohl",
+            "Ende"
+          ],
+          "correctAnswer": "wohl"
+        },
+        {
+          "id": "fill-v3-emergencies-d91c5e08-s1-w1",
+          "type": "fill-blank",
+          "question": "Hast du ___ einen Ersatzschlüssel?",
+          "options": [
+            "Fahrrad",
+            "vielleicht",
+            "gibt"
+          ],
+          "correctAnswer": "vielleicht"
+        },
+        {
+          "id": "trans-v3-emergencies-d91c5e08-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I'll probably have to call the locksmith.\"",
+          "correctAnswer": "Ich muss wohl den Schlüsseldienst rufen."
+        }
+      ]
+    }
+  ]
+}

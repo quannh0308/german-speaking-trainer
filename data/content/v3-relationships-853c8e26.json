@@ -1,0 +1,210 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relationships-853c8e26",
+    "sk": "META",
+    "id": "v3-relationships-853c8e26",
+    "title": "Dating in Deutschland",
+    "englishTitle": "Dating in Germany",
+    "topic": "relationships",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 240,
+    "voiceId": "Vicki",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:02.296Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relationships-853c8e26",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Er hat pünktlich um Punkt acht geklingelt.",
+      "englishTranslation": "He rang the bell at exactly eight o'clock sharp.",
+      "words": [
+        {
+          "german": "Er",
+          "english": "He",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hat",
+          "english": "has",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "pünktlich",
+          "english": "I(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "um",
+          "english": "um",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Punkt",
+          "english": "punkt",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "acht",
+          "english": "acht",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "geklingelt.",
+          "english": "geklingelt",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-853c8e26",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Beim ersten Date hat er die Rechnung geteilt.",
+      "englishTranslation": "On the first date he split the bill.",
+      "words": [
+        {
+          "german": "Beim",
+          "english": "beim",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ersten",
+          "english": "ersten",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Date",
+          "english": "date",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "hat",
+          "english": "has",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "er",
+          "english": "he",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Rechnung",
+          "english": "bill",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "geteilt.",
+          "english": "geteilt",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-853c8e26",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Romantik auf Deutsch ist sehr effizient.",
+      "englishTranslation": "Romance in German is very efficient.",
+      "words": [
+        {
+          "german": "Romantik",
+          "english": "romantik",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Deutsch",
+          "english": "deutsch",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "sehr",
+          "english": "very",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "effizient.",
+          "english": "effizient",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-853c8e26",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Aber irgendwie charmant.",
+      "englishTranslation": "But somehow charming.",
+      "words": [
+        {
+          "german": "Aber",
+          "english": "but",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "irgendwie",
+          "english": "how(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "charmant.",
+          "english": "charmant",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

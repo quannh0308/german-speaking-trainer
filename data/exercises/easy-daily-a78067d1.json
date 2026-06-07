@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Wir ___ Milch und Käse.",
           "options": [
-            "fünfzig",
-            "Milch",
-            "kaufen"
+            "gestalte",
+            "kaufen",
+            "Onlinekäufen"
           ],
           "correctAnswer": "kaufen"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Das ___ ist heute sehr schön.",
           "options": [
-            "Kann",
-            "Wetter",
-            "Parteien"
+            "Hilfe",
+            "beim",
+            "Wetter"
           ],
           "correctAnswer": "Wetter"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-daily-a78067d1-s2-w1",
+          "type": "fill-blank",
+          "question": "Das Wetter ist ___ sehr schön.",
+          "options": [
+            "klingt",
+            "heute",
+            "Sport"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
           "id": "fill-easy-daily-a78067d1-s0-w1",
           "type": "fill-blank",
           "question": "Ich esse ___ um sieben.",
           "options": [
-            "Lösung",
-            "alles",
-            "Frühstück"
+            "sind",
+            "Frühstück",
+            "und"
           ],
           "correctAnswer": "Frühstück"
-        },
-        {
-          "id": "fill-easy-daily-a78067d1-s1-w1",
-          "type": "fill-blank",
-          "question": "Meine ___ spielt gern Gitarre.",
-          "options": [
-            "Schwester",
-            "müssen",
-            "Umwelt"
-          ],
-          "correctAnswer": "Schwester"
         },
         {
           "id": "trans-easy-daily-a78067d1-s2",

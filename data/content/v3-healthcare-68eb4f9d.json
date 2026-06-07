@@ -1,0 +1,216 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-healthcare-68eb4f9d",
+    "sk": "META",
+    "id": "v3-healthcare-68eb4f9d",
+    "title": "Meine Großmutter",
+    "englishTitle": "My Grandmother",
+    "topic": "healthcare",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 250,
+    "voiceId": "Hannah",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:02.275Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-healthcare-68eb4f9d",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Meine Großmutter wurde neunzig Jahre alt.",
+      "englishTranslation": "My grandmother lived to be ninety years old.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "meine",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Großmutter",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wurde",
+          "english": "wurde",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neunzig",
+          "english": "neunzig",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Jahre",
+          "english": "jahre",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "alt.",
+          "english": "old",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-68eb4f9d",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ihr Geheimnis war tägliches Spazierengehen.",
+      "englishTranslation": "Her secret was daily walking.",
+      "words": [
+        {
+          "german": "Ihr",
+          "english": "your/her",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Geheimnis",
+          "english": "geheimnis",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "war",
+          "english": "war",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "tägliches",
+          "english": "tägliches",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Spazierengehen.",
+          "english": "to go(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-68eb4f9d",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Sie sagte immer: Bewegung ist die beste Medizin.",
+      "englishTranslation": "She always said: exercise is the best medicine.",
+      "words": [
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sagte",
+          "english": "sagte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "immer:",
+          "english": "always",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Bewegung",
+          "english": "bewegung",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "beste",
+          "english": "beste",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Medizin.",
+          "english": "in(compound)",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-68eb4f9d",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich versuche ihrem Beispiel zu folgen.",
+      "englishTranslation": "I try to follow her example.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "versuche",
+          "english": "versuche",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ihrem",
+          "english": "ihrem",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Beispiel",
+          "english": "beispiel",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zu",
+          "english": "to",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "folgen.",
+          "english": "folgen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

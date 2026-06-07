@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-007ae60e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-007ae60e-mit",
+          "type": "vocabulary",
+          "question": "What does \"Mit\" mean?",
+          "options": [
+            "bleibt",
+            "jahre",
+            "here",
+            "with"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-workplace-007ae60e-vielen",
+          "type": "vocabulary",
+          "question": "What does \"vielen\" mean?",
+          "options": [
+            "but",
+            "Call",
+            "vielen",
+            "sekunden"
+          ],
+          "correctAnswer": "vielen"
+        },
+        {
+          "id": "vocab-v3-workplace-007ae60e-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "karte",
+            "möchte",
+            "gibt",
+            "I(compound)"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "vocab-v3-workplace-007ae60e-mitteilen",
+          "type": "vocabulary",
+          "question": "What does \"mitteilen.\" mean?",
+          "options": [
+            "kommt",
+            "mitteilen",
+            "must",
+            "he(compound)"
+          ],
+          "correctAnswer": "mitteilen"
+        },
+        {
+          "id": "fill-v3-workplace-007ae60e-s0-w0",
+          "type": "fill-blank",
+          "question": "___ geehrte Frau Müller, vielen Dank für Ihre Nachricht.",
+          "options": [
+            "lässt",
+            "stolz",
+            "Sehr"
+          ],
+          "correctAnswer": "Sehr"
+        },
+        {
+          "id": "fill-v3-workplace-007ae60e-s3-w0",
+          "type": "fill-blank",
+          "question": "Mit ___ Grüßen.",
+          "options": [
+            "sollte",
+            "rufen",
+            "freundlichen"
+          ],
+          "correctAnswer": "freundlichen"
+        },
+        {
+          "id": "trans-v3-workplace-007ae60e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Dear Mrs. Müller, thank you very much for your message.\"",
+          "correctAnswer": "Sehr geehrte Frau Müller, vielen Dank für Ihre Nachricht."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-007ae60e-frau",
+          "type": "vocabulary",
+          "question": "What does \"Frau\" mean?",
+          "options": [
+            "gedanken",
+            "jeden",
+            "frau",
+            "donnerstag"
+          ],
+          "correctAnswer": "frau"
+        },
+        {
+          "id": "vocab-v3-workplace-007ae60e-dank",
+          "type": "vocabulary",
+          "question": "What does \"Dank\" mean?",
+          "options": [
+            "zwischen",
+            "still",
+            "dank",
+            "swimming"
+          ],
+          "correctAnswer": "dank"
+        },
+        {
+          "id": "vocab-v3-workplace-007ae60e-mitteilen",
+          "type": "vocabulary",
+          "question": "What does \"mitteilen.\" mean?",
+          "options": [
+            "rücksendung",
+            "mitteilen",
+            "apartment",
+            "verliere"
+          ],
+          "correctAnswer": "mitteilen"
+        },
+        {
+          "id": "vocab-v3-workplace-007ae60e-anfrage",
+          "type": "vocabulary",
+          "question": "What does \"Anfrage\" mean?",
+          "options": [
+            "eingriff",
+            "anfrage",
+            "ausgeglichen",
+            "vielleicht"
+          ],
+          "correctAnswer": "anfrage"
+        },
+        {
+          "id": "fill-v3-workplace-007ae60e-s2-w1",
+          "type": "fill-blank",
+          "question": "Für weitere ___ stehe ich Ihnen gerne zur Verfügung.",
+          "options": [
+            "bunten",
+            "Fragen",
+            "Fernverkehrszüge"
+          ],
+          "correctAnswer": "Fragen"
+        },
+        {
+          "id": "fill-v3-workplace-007ae60e-s3-w1",
+          "type": "fill-blank",
+          "question": "Mit freundlichen ___",
+          "options": [
+            "Grüßen",
+            "durchschnittliche",
+            "zwei"
+          ],
+          "correctAnswer": "Grüßen"
+        },
+        {
+          "id": "trans-v3-workplace-007ae60e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I am happy to be available for further questions.\"",
+          "correctAnswer": "Für weitere Fragen stehe ich Ihnen gerne zur Verfügung."
+        }
+      ]
+    }
+  ]
+}

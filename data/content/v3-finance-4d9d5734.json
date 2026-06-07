@@ -1,0 +1,217 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-4d9d5734",
+    "sk": "META",
+    "id": "v3-finance-4d9d5734",
+    "title": "Der Wert der Dinge",
+    "englishTitle": "The Value of Things",
+    "topic": "finance",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 270,
+    "voiceId": "Hannah",
+    "tone": "poetic",
+    "createdAt": "2026-06-07T18:09:02.305Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-4d9d5734",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Geld fließt durch unsere Hände wie Wasser.",
+      "englishTranslation": "Money flows through our hands like water.",
+      "words": [
+        {
+          "german": "Geld",
+          "english": "money",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fließt",
+          "english": "fließt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "durch",
+          "english": "durch",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "unsere",
+          "english": "unsere",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Hände",
+          "english": "hände",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "wie",
+          "english": "how",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Wasser.",
+          "english": "he(compound)",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-finance-4d9d5734",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Was bleibt ist nicht was wir kaufen sondern was wir teilen.",
+      "englishTranslation": "What remains is not what we buy but what we share.",
+      "words": [
+        {
+          "german": "Was",
+          "english": "what",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bleibt",
+          "english": "bleibt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "was",
+          "english": "what",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "kaufen",
+          "english": "to buy",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "sondern",
+          "english": "sondern",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "was",
+          "english": "what",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 4500,
+          "endTime": 5000
+        },
+        {
+          "german": "teilen.",
+          "english": "teilen",
+          "startTime": 5000,
+          "endTime": 5500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-finance-4d9d5734",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Reichtum misst sich nicht in Zahlen auf dem Konto.",
+      "englishTranslation": "Wealth is not measured in numbers in the account.",
+      "words": [
+        {
+          "german": "Reichtum",
+          "english": "reichtum",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "misst",
+          "english": "misst",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sich",
+          "english": "sich",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Zahlen",
+          "english": "to pay",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "dem",
+          "english": "dem",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Konto.",
+          "english": "account",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

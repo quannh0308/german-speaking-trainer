@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-technology-fa619455-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Computer ist sehr schnell und nützlich.",
+          "options": [
+            "nicht",
+            "dringend",
+            "Mein"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
           "id": "fill-easy-technology-fa619455-s0-w0",
           "type": "fill-blank",
           "question": "Ich ___ mein Smartphone jeden Tag.",
           "options": [
-            "nutze",
-            "bitte",
-            "und"
+            "bewahrt",
+            "Treppen",
+            "nutze"
           ],
           "correctAnswer": "nutze"
-        },
-        {
-          "id": "fill-easy-technology-fa619455-s1-w0",
-          "type": "fill-blank",
-          "question": "Die App ___ mir aktuelle Nachrichten.",
-          "options": [
-            "zeigt",
-            "ein",
-            "kostet"
-          ],
-          "correctAnswer": "zeigt"
         },
         {
           "id": "trans-easy-technology-fa619455-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Ich nutze ___ Smartphone jeden Tag.",
           "options": [
-            "Kann",
-            "mein",
-            "Die"
+            "später",
+            "Geräusche",
+            "mein"
           ],
           "correctAnswer": "mein"
         },
@@ -53,8 +53,8 @@
           "type": "fill-blank",
           "question": "Die App zeigt mir ___ Nachrichten.",
           "options": [
-            "machen",
-            "Heute",
+            "weiß",
+            "Heizungsreparatur",
             "aktuelle"
           ],
           "correctAnswer": "aktuelle"

@@ -1,0 +1,193 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-f89e4e9e",
+    "sk": "META",
+    "id": "v3-shopping-f89e4e9e",
+    "title": "Der Marktstand",
+    "englishTitle": "The Market Stall",
+    "topic": "shopping",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 230,
+    "voiceId": "Daniel",
+    "tone": "poetic",
+    "createdAt": "2026-06-07T18:09:02.288Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-f89e4e9e",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Farben leuchten im Morgenlicht am Marktstand.",
+      "englishTranslation": "Colors glow in the morning light at the market stall.",
+      "words": [
+        {
+          "german": "Farben",
+          "english": "farben",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "leuchten",
+          "english": "leuchten",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Morgenlicht",
+          "english": "morgenlicht",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "am",
+          "english": "am",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Marktstand.",
+          "english": "marktstand",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-f89e4e9e",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Duft von frischen Kräutern tanzt in der Luft.",
+      "englishTranslation": "The scent of fresh herbs dances in the air.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Duft",
+          "english": "duft",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "von",
+          "english": "from",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "frischen",
+          "english": "frischen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Kräutern",
+          "english": "kräutern",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "tanzt",
+          "english": "tanzt",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "Luft.",
+          "english": "luft",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-f89e4e9e",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Jedes Stück Obst trägt die Wärme der Sonne.",
+      "englishTranslation": "Every piece of fruit carries the warmth of the sun.",
+      "words": [
+        {
+          "german": "Jedes",
+          "english": "jedes",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Stück",
+          "english": "stück",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Obst",
+          "english": "obst",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "trägt",
+          "english": "trägt",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Wärme",
+          "english": "wärme",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Sonne.",
+          "english": "sonne",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

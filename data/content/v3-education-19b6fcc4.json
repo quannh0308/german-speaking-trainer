@@ -1,0 +1,186 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-education-19b6fcc4",
+    "sk": "META",
+    "id": "v3-education-19b6fcc4",
+    "title": "Die Prüfungsergebnisse",
+    "englishTitle": "The Exam Results",
+    "topic": "education",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "voiceId": "Vicki",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.294Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-education-19b6fcc4",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Heute werden die Noten veröffentlicht.",
+      "englishTranslation": "Today the grades are being published.",
+      "words": [
+        {
+          "german": "Heute",
+          "english": "today",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "werden",
+          "english": "werden",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Noten",
+          "english": "noten",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "veröffentlicht.",
+          "english": "veröffentlicht",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-education-19b6fcc4",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Mein Herz schlägt so schnell.",
+      "englishTranslation": "My heart is beating so fast.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Herz",
+          "english": "herz",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schlägt",
+          "english": "schlägt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "so",
+          "english": "so",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "schnell.",
+          "english": "fast/quick",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-education-19b6fcc4",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich öffne langsam die Seite.",
+      "englishTranslation": "I slowly open the page.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "öffne",
+          "english": "öffne",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "langsam",
+          "english": "langsam",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Seite.",
+          "english": "seite",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-education-19b6fcc4",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Bestanden! Ich habe es geschafft!",
+      "englishTranslation": "Passed! I did it!",
+      "words": [
+        {
+          "german": "Bestanden!",
+          "english": "bestanden",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "habe",
+          "english": "have",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "es",
+          "english": "es",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "geschafft!",
+          "english": "geschafft",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-c3793392",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-c3793392-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "dafür",
+            "must",
+            "a",
+            "neues"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-housing-c3793392-zweizimmerwohnung",
+          "type": "vocabulary",
+          "question": "What does \"Zweizimmerwohnung\" mean?",
+          "options": [
+            "jahr",
+            "zwei",
+            "zweizimmerwohnung",
+            "he(compound)"
+          ],
+          "correctAnswer": "zweizimmerwohnung"
+        },
+        {
+          "id": "vocab-v3-housing-c3793392-ideal",
+          "type": "vocabulary",
+          "question": "What does \"ideal.\" mean?",
+          "options": [
+            "ideal",
+            "gegenseitig",
+            "kommst",
+            "duale"
+          ],
+          "correctAnswer": "ideal"
+        },
+        {
+          "id": "vocab-v3-housing-c3793392-wäre",
+          "type": "vocabulary",
+          "question": "What does \"wäre\" mean?",
+          "options": [
+            "kommst",
+            "perfekte",
+            "wäre",
+            "politicians"
+          ],
+          "correctAnswer": "wäre"
+        },
+        {
+          "id": "fill-v3-housing-c3793392-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ sollte unter achthundert Euro liegen.",
+          "options": [
+            "Einzelfahrkarte",
+            "Juli",
+            "Miete"
+          ],
+          "correctAnswer": "Miete"
+        },
+        {
+          "id": "fill-v3-housing-c3793392-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Einbauküche wäre ideal.",
+          "options": [
+            "Eine",
+            "Erde",
+            "Nehmen"
+          ],
+          "correctAnswer": "Eine"
+        },
+        {
+          "id": "trans-v3-housing-c3793392-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I'm looking for a two-room apartment in the city.\"",
+          "correctAnswer": "Ich suche eine Zweizimmerwohnung in der Stadt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-c3793392-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "legen",
+            "bicycle",
+            "a",
+            "werden"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-housing-c3793392-eine",
+          "type": "vocabulary",
+          "question": "What does \"Eine\" mean?",
+          "options": [
+            "anspruch",
+            "a",
+            "you",
+            "stolz"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-housing-c3793392-zweizimmerwohnung",
+          "type": "vocabulary",
+          "question": "What does \"Zweizimmerwohnung\" mean?",
+          "options": [
+            "hundert",
+            "hölle",
+            "bei",
+            "zweizimmerwohnung"
+          ],
+          "correctAnswer": "zweizimmerwohnung"
+        },
+        {
+          "id": "vocab-v3-housing-c3793392-euro",
+          "type": "vocabulary",
+          "question": "What does \"Euro\" mean?",
+          "options": [
+            "europaweite",
+            "euro",
+            "dachboden",
+            "the"
+          ],
+          "correctAnswer": "euro"
+        },
+        {
+          "id": "fill-v3-housing-c3793392-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich suche ___ Zweizimmerwohnung in der Stadt.",
+          "options": [
+            "eine",
+            "feiern",
+            "beträgt"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "fill-v3-housing-c3793392-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Miete ___ unter achthundert Euro liegen.",
+          "options": [
+            "sollte",
+            "ausgeglichen",
+            "Gebühren"
+          ],
+          "correctAnswer": "sollte"
+        },
+        {
+          "id": "trans-v3-housing-c3793392-s2",
+          "type": "listening",
+          "question": "Translate to German: \"A fitted kitchen would be ideal.\"",
+          "correctAnswer": "Eine Einbauküche wäre ideal."
+        }
+      ]
+    }
+  ]
+}

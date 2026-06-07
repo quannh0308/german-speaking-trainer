@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-science-d831627e-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ fliegt über den Wald.",
+          "options": [
+            "auch",
+            "komische",
+            "Vogel"
+          ],
+          "correctAnswer": "Vogel"
+        },
+        {
           "id": "fill-easy-science-d831627e-s1-w0",
           "type": "fill-blank",
           "question": "Die ___ braucht Wasser und Sonne.",
           "options": [
-            "einen",
-            "ist",
+            "knarrt",
+            "Tag",
             "Blume"
           ],
           "correctAnswer": "Blume"
-        },
-        {
-          "id": "fill-easy-science-d831627e-s2-w0",
-          "type": "fill-blank",
-          "question": "Der ___ schwimmt im klaren Bach.",
-          "options": [
-            "ein",
-            "Fisch",
-            "Tag"
-          ],
-          "correctAnswer": "Fisch"
         },
         {
           "id": "trans-easy-science-d831627e-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-science-d831627e-s3-w1",
+          "id": "fill-easy-science-d831627e-s2-w1",
           "type": "fill-blank",
-          "question": "Regentage ___ gut für Pflanzen.",
+          "question": "Der Fisch ___ im klaren Bach.",
           "options": [
-            "möchte",
-            "zwei",
-            "sind"
+            "beim",
+            "schwimmt",
+            "Gegenstände"
           ],
-          "correctAnswer": "sind"
+          "correctAnswer": "schwimmt"
         },
         {
-          "id": "fill-easy-science-d831627e-s0-w1",
+          "id": "fill-easy-science-d831627e-s1-w1",
           "type": "fill-blank",
-          "question": "Der Vogel ___ über den Wald.",
+          "question": "Die Blume ___ Wasser und Sonne.",
           "options": [
-            "fliegt",
-            "und",
-            "die"
+            "zittern",
+            "braucht",
+            "retten"
           ],
-          "correctAnswer": "fliegt"
+          "correctAnswer": "braucht"
         },
         {
           "id": "trans-easy-science-d831627e-s2",

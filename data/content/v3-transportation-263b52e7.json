@@ -1,0 +1,181 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-transportation-263b52e7",
+    "sk": "META",
+    "id": "v3-transportation-263b52e7",
+    "title": "Öffentlicher Nahverkehr",
+    "englishTitle": "Public Transport",
+    "topic": "transportation",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 210,
+    "voiceId": "Hannah",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.291Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-transportation-263b52e7",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das Deutschlandticket kostet neunundvierzig Euro pro Monat.",
+      "englishTranslation": "The Germany ticket costs forty-nine euros per month.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Deutschlandticket",
+          "english": "deutschlandticket",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kostet",
+          "english": "kostet",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neunundvierzig",
+          "english": "neunundvierzig",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Euro",
+          "english": "euro",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "pro",
+          "english": "pro",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Monat.",
+          "english": "monat",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-263b52e7",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Es gilt bundesweit in allen Nahverkehrsmitteln.",
+      "englishTranslation": "It is valid nationwide in all local transport.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "es",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gilt",
+          "english": "gilt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bundesweit",
+          "english": "bundesweit",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "allen",
+          "english": "allen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Nahverkehrsmitteln.",
+          "english": "nahverkehrsmitteln",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-263b52e7",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Fernverkehrszüge wie ICE und IC sind nicht inbegriffen.",
+      "englishTranslation": "Long-distance trains like ICE and IC are not included.",
+      "words": [
+        {
+          "german": "Fernverkehrszüge",
+          "english": "fernverkehrszüge",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wie",
+          "english": "how",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ICE",
+          "english": "ice",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "IC",
+          "english": "ic",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sind",
+          "english": "are",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "inbegriffen.",
+          "english": "inbegriffen",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

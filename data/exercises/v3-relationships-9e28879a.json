@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-9e28879a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-9e28879a-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "for",
+            "he(compound)",
+            "marktplatz",
+            "reduziert"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-relationships-9e28879a-öffnet",
+          "type": "vocabulary",
+          "question": "What does \"öffnet\" mean?",
+          "options": [
+            "swimming",
+            "passte",
+            "menschen",
+            "öffnet"
+          ],
+          "correctAnswer": "öffnet"
+        },
+        {
+          "id": "vocab-v3-relationships-9e28879a-tür",
+          "type": "vocabulary",
+          "question": "What does \"Tür.\" mean?",
+          "options": [
+            "Good",
+            "bestimmten",
+            "door",
+            "versuche"
+          ],
+          "correctAnswer": "door"
+        },
+        {
+          "id": "vocab-v3-relationships-9e28879a-gute",
+          "type": "vocabulary",
+          "question": "What does \"Gute\" mean?",
+          "options": [
+            "know",
+            "gute",
+            "Have",
+            "my"
+          ],
+          "correctAnswer": "gute"
+        },
+        {
+          "id": "fill-v3-relationships-9e28879a-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Freundschaften brauchen Zeit.",
+          "options": [
+            "Gute",
+            "müssen",
+            "Marktplatz"
+          ],
+          "correctAnswer": "Gute"
+        },
+        {
+          "id": "fill-v3-relationships-9e28879a-s0-w0",
+          "type": "fill-blank",
+          "question": "Sei ___ für neue Menschen.",
+          "options": [
+            "hinunter",
+            "offen",
+            "Bringen"
+          ],
+          "correctAnswer": "offen"
+        },
+        {
+          "id": "trans-v3-relationships-9e28879a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Be open to new people.\"",
+          "correctAnswer": "Sei offen für neue Menschen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-9e28879a-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "he(compound)",
+            "unsere",
+            "brauche",
+            "for"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-relationships-9e28879a-neue",
+          "type": "vocabulary",
+          "question": "What does \"neue\" mean?",
+          "options": [
+            "neue",
+            "liefen",
+            "romantik",
+            "pro"
+          ],
+          "correctAnswer": "neue"
+        },
+        {
+          "id": "vocab-v3-relationships-9e28879a-öffnet",
+          "type": "vocabulary",
+          "question": "What does \"öffnet\" mean?",
+          "options": [
+            "euro",
+            "öffnet",
+            "mal",
+            "folgendes"
+          ],
+          "correctAnswer": "öffnet"
+        },
+        {
+          "id": "vocab-v3-relationships-9e28879a-jede",
+          "type": "vocabulary",
+          "question": "What does \"jede\" mean?",
+          "options": [
+            "dringend",
+            "door",
+            "ebenfalls",
+            "jede"
+          ],
+          "correctAnswer": "jede"
+        },
+        {
+          "id": "fill-v3-relationships-9e28879a-s2-w1",
+          "type": "fill-blank",
+          "question": "Gute ___ brauchen Zeit.",
+          "options": [
+            "lang",
+            "Elternteile",
+            "Freundschaften"
+          ],
+          "correctAnswer": "Freundschaften"
+        },
+        {
+          "id": "fill-v3-relationships-9e28879a-s1-w1",
+          "type": "fill-blank",
+          "question": "Ein Lächeln ___ jede Tür.",
+          "options": [
+            "jedem",
+            "Kunst",
+            "öffnet"
+          ],
+          "correctAnswer": "öffnet"
+        },
+        {
+          "id": "trans-v3-relationships-9e28879a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Good friendships take time.\"",
+          "correctAnswer": "Gute Freundschaften brauchen Zeit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-315af3fc",
+    "sk": "META",
+    "id": "v3-finance-315af3fc",
+    "title": "Steuererklärung",
+    "englishTitle": "Tax Return",
+    "topic": "finance",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 260,
+    "voiceId": "Daniel",
+    "tone": "humorous",
+    "createdAt": "2026-06-07T18:09:02.303Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-315af3fc",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich verstehe dieses Formular einfach nicht.",
+      "englishTranslation": "I simply don't understand this form.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "verstehe",
+          "english": "verstehe",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "dieses",
+          "english": "dieses",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Formular",
+          "english": "formular",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einfach",
+          "english": "einfach",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "nicht.",
+          "english": "not",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-finance-315af3fc",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Was zum Teufel ist eine Anlage N?",
+      "englishTranslation": "What the heck is an Appendix N?",
+      "words": [
+        {
+          "german": "Was",
+          "english": "what",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "zum",
+          "english": "zum",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Teufel",
+          "english": "teufel",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Anlage",
+          "english": "anlage",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "N?",
+          "english": "n",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-finance-315af3fc",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Mein Steuerberater verdient mehr als ich spare.",
+      "englishTranslation": "My tax advisor earns more than I save.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Steuerberater",
+          "english": "he(compound)",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "verdient",
+          "english": "verdient",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mehr",
+          "english": "mehr",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "als",
+          "english": "als",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "spare.",
+          "english": "spare",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-finance-315af3fc",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Nächstes Jahr fange ich früher an.",
+      "englishTranslation": "Next year I'll start earlier.",
+      "words": [
+        {
+          "german": "Nächstes",
+          "english": "nächstes",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Jahr",
+          "english": "jahr",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fange",
+          "english": "fange",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "früher",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "an.",
+          "english": "at",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

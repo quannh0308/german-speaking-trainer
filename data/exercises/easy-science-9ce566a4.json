@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-science-9ce566a4-s0-w0",
+          "id": "fill-easy-science-9ce566a4-s2-w0",
           "type": "fill-blank",
-          "question": "Der ___ hat grüne Blätter.",
+          "question": "Der ___ singt am Morgen.",
           "options": [
-            "Baum",
-            "Euro",
-            "Milch"
+            "Vogel",
+            "bot",
+            "alles"
           ],
-          "correctAnswer": "Baum"
+          "correctAnswer": "Vogel"
         },
         {
           "id": "fill-easy-science-9ce566a4-s3-w0",
           "type": "fill-blank",
           "question": "Ich ___ frische Luft.",
           "options": [
-            "Euro",
             "atme",
-            "Guten"
+            "eingegangen",
+            "Welt"
           ],
           "correctAnswer": "atme"
         },
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-science-9ce566a4-s2-w1",
+          "id": "fill-easy-science-9ce566a4-s0-w1",
           "type": "fill-blank",
-          "question": "Der Vogel ___ am Morgen.",
+          "question": "Der Baum hat ___ Blätter.",
           "options": [
-            "Deutschland",
-            "singt",
-            "zusammenarbeiten"
+            "letzten",
+            "grüne",
+            "Meldebescheinigung"
           ],
-          "correctAnswer": "singt"
+          "correctAnswer": "grüne"
         },
         {
           "id": "fill-easy-science-9ce566a4-s3-w1",
           "type": "fill-blank",
           "question": "Ich atme ___ Luft.",
           "options": [
-            "Brot",
             "frische",
-            "ich"
+            "persönlich",
+            "Vierhundert"
           ],
           "correctAnswer": "frische"
         },

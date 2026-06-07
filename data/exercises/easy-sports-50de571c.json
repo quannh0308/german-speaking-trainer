@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Sie ___ drei Mal pro Woche.",
           "options": [
-            "für",
-            "ist",
-            "trainiert"
+            "egal",
+            "trainiert",
+            "Ersatzschlüssel"
           ],
           "correctAnswer": "trainiert"
         },
         {
-          "id": "fill-easy-sports-50de571c-s0-w0",
+          "id": "fill-easy-sports-50de571c-s2-w0",
           "type": "fill-blank",
-          "question": "___ Freund spielt gerne Fußball.",
+          "question": "Wir ___ jeden Tag im See.",
           "options": [
-            "zwei",
-            "Parlament",
-            "Mein"
+            "schwimmen",
+            "Ihr",
+            "Sehr"
           ],
-          "correctAnswer": "Mein"
+          "correctAnswer": "schwimmen"
         },
         {
           "id": "trans-easy-sports-50de571c-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-sports-50de571c-s3-w1",
+          "id": "fill-easy-sports-50de571c-s1-w1",
           "type": "fill-blank",
-          "question": "Sie trainiert ___ Mal pro Woche.",
+          "question": "Ich fahre ___ in den Bergen.",
           "options": [
-            "drei",
-            "die",
-            "Guten"
+            "Fahrrad",
+            "Feuerwehr",
+            "später"
           ],
-          "correctAnswer": "drei"
+          "correctAnswer": "Fahrrad"
         },
         {
-          "id": "fill-easy-sports-50de571c-s2-w1",
+          "id": "fill-easy-sports-50de571c-s0-w1",
           "type": "fill-blank",
-          "question": "Wir schwimmen ___ Tag im See.",
+          "question": "Mein ___ spielt gerne Fußball.",
           "options": [
-            "jeden",
-            "Tag",
-            "Sie"
+            "Diese",
+            "Freund",
+            "öffnet"
           ],
-          "correctAnswer": "jeden"
+          "correctAnswer": "Freund"
         },
         {
           "id": "trans-easy-sports-50de571c-s2",

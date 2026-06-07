@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-3e8a1941",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-3e8a1941-zwischen",
+          "type": "vocabulary",
+          "question": "What does \"zwischen\" mean?",
+          "options": [
+            "zwischen",
+            "he(compound)",
+            "rente",
+            "wäre"
+          ],
+          "correctAnswer": "zwischen"
+        },
+        {
+          "id": "vocab-v3-finance-3e8a1941-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "zehn",
+            "the",
+            "salary",
+            "etf-sparpläne"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-finance-3e8a1941-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit.\" mean?",
+          "options": [
+            "nase",
+            "nächstes",
+            "trinke",
+            "with"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-finance-3e8a1941-girokonto",
+          "type": "vocabulary",
+          "question": "What does \"Girokonto\" mean?",
+          "options": [
+            "unabhängig",
+            "ersparnisse",
+            "girokonto",
+            "zuerst"
+          ],
+          "correctAnswer": "girokonto"
+        },
+        {
+          "id": "fill-v3-finance-3e8a1941-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie Ihren Personalausweis und eine Meldebescheinigung mit.",
+          "options": [
+            "Fußballverein",
+            "Bringen",
+            "wächst"
+          ],
+          "correctAnswer": "Bringen"
+        },
+        {
+          "id": "fill-v3-finance-3e8a1941-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Sie zwischen Girokonto und Sparkonto.",
+          "options": [
+            "Wählen",
+            "kennenzulernen",
+            "Wärme"
+          ],
+          "correctAnswer": "Wählen"
+        },
+        {
+          "id": "trans-v3-finance-3e8a1941-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Bring your ID card and a registration certificate.\"",
+          "correctAnswer": "Bringen Sie Ihren Personalausweis und eine Meldebescheinigung mit."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-3e8a1941-ihren",
+          "type": "vocabulary",
+          "question": "What does \"Ihren\" mean?",
+          "options": [
+            "größten",
+            "ihren",
+            "nine",
+            "ausgaben"
+          ],
+          "correctAnswer": "ihren"
+        },
+        {
+          "id": "vocab-v3-finance-3e8a1941-sparkonto",
+          "type": "vocabulary",
+          "question": "What does \"Sparkonto.\" mean?",
+          "options": [
+            "sparkonto",
+            "letzten",
+            "herz",
+            "book"
+          ],
+          "correctAnswer": "sparkonto"
+        },
+        {
+          "id": "vocab-v3-finance-3e8a1941-nach",
+          "type": "vocabulary",
+          "question": "What does \"nach\" mean?",
+          "options": [
+            "meeting",
+            "still",
+            "parties",
+            "to/after"
+          ],
+          "correctAnswer": "to/after"
+        },
+        {
+          "id": "vocab-v3-finance-3e8a1941-girokonto",
+          "type": "vocabulary",
+          "question": "What does \"Girokonto\" mean?",
+          "options": [
+            "he(compound)",
+            "girokonto",
+            "dir",
+            "store"
+          ],
+          "correctAnswer": "girokonto"
+        },
+        {
+          "id": "fill-v3-finance-3e8a1941-s0-w1",
+          "type": "fill-blank",
+          "question": "Bringen Sie ___ Personalausweis und eine Meldebescheinigung mit.",
+          "options": [
+            "Ergebnis",
+            "Ihren",
+            "kommt"
+          ],
+          "correctAnswer": "Ihren"
+        },
+        {
+          "id": "fill-v3-finance-3e8a1941-s1-w1",
+          "type": "fill-blank",
+          "question": "Wählen Sie ___ Girokonto und Sparkonto.",
+          "options": [
+            "Termin",
+            "zwischen",
+            "monatlichen"
+          ],
+          "correctAnswer": "zwischen"
+        },
+        {
+          "id": "trans-v3-finance-3e8a1941-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Monthly fees vary depending on the bank.\"",
+          "correctAnswer": "Die monatlichen Gebühren variieren je nach Bank."
+        }
+      ]
+    }
+  ]
+}

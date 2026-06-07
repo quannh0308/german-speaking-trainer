@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-3c7bae4a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-3c7bae4a-das",
+          "type": "vocabulary",
+          "question": "What does \"Das\" mean?",
+          "options": [
+            "ruhe",
+            "erstes",
+            "steuererklärung",
+            "The"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-workplace-3c7bae4a-meeting",
+          "type": "vocabulary",
+          "question": "What does \"Meeting\" mean?",
+          "options": [
+            "erstattung",
+            "meeting",
+            "durch",
+            "he(compound)"
+          ],
+          "correctAnswer": "meeting"
+        },
+        {
+          "id": "vocab-v3-workplace-3c7bae4a-schicke",
+          "type": "vocabulary",
+          "question": "What does \"schicke\" mean?",
+          "options": [
+            "übernimmt",
+            "neunundvierzig",
+            "send",
+            "fehlenden"
+          ],
+          "correctAnswer": "send"
+        },
+        {
+          "id": "vocab-v3-workplace-3c7bae4a-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "beantragen",
+            "the",
+            "kraft",
+            "testdaf"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-workplace-3c7bae4a-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ beginnt um neun Uhr.",
+          "options": [
+            "Meeting",
+            "Schulzeit",
+            "Danke"
+          ],
+          "correctAnswer": "Meeting"
+        },
+        {
+          "id": "fill-v3-workplace-3c7bae4a-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Ihnen die Unterlagen per E-Mail.",
+          "options": [
+            "schicke",
+            "Kilowattstunden",
+            "Energie"
+          ],
+          "correctAnswer": "schicke"
+        },
+        {
+          "id": "trans-v3-workplace-3c7bae4a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The meeting starts at nine o clock.\"",
+          "correctAnswer": "Das Meeting beginnt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-3c7bae4a-unterlagen",
+          "type": "vocabulary",
+          "question": "What does \"Unterlagen\" mean?",
+          "options": [
+            "documents",
+            "seit",
+            "epochen",
+            "rolls"
+          ],
+          "correctAnswer": "documents"
+        },
+        {
+          "id": "vocab-v3-workplace-3c7bae4a-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "the",
+            "ihre",
+            "he(compound)",
+            "produktiv"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-3c7bae4a-ihnen",
+          "type": "vocabulary",
+          "question": "What does \"Ihnen\" mean?",
+          "options": [
+            "a(compound)",
+            "now",
+            "veröffentlicht",
+            "you"
+          ],
+          "correctAnswer": "you"
+        },
+        {
+          "id": "vocab-v3-workplace-3c7bae4a-das",
+          "type": "vocabulary",
+          "question": "What does \"Das\" mean?",
+          "options": [
+            "neunzig",
+            "Call",
+            "The",
+            "gemeinsam"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "fill-v3-workplace-3c7bae4a-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Meeting ___ um neun Uhr.",
+          "options": [
+            "beginnt",
+            "achthundert",
+            "Deutschlehrer"
+          ],
+          "correctAnswer": "beginnt"
+        },
+        {
+          "id": "fill-v3-workplace-3c7bae4a-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich schicke ___ die Unterlagen per E-Mail.",
+          "options": [
+            "Ihnen",
+            "Tablette",
+            "Honig"
+          ],
+          "correctAnswer": "Ihnen"
+        },
+        {
+          "id": "trans-v3-workplace-3c7bae4a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can we reschedule the appointment?\"",
+          "correctAnswer": "Können wir den Termin verschieben?"
+        }
+      ]
+    }
+  ]
+}

@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-culture-c9c868a7-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ findet in München statt.",
+          "options": [
+            "Bürger",
+            "Oktoberfest",
+            "kalt"
+          ],
+          "correctAnswer": "Oktoberfest"
+        },
+        {
           "id": "fill-easy-culture-c9c868a7-s3-w0",
           "type": "fill-blank",
           "question": "___ und Bier gehören zu Deutschland.",
           "options": [
-            "für",
             "Musik",
-            "wichtig"
+            "blinkt",
+            "selbst"
           ],
           "correctAnswer": "Musik"
-        },
-        {
-          "id": "fill-easy-culture-c9c868a7-s2-w0",
-          "type": "fill-blank",
-          "question": "Die ___ öffnen im Dezember.",
-          "options": [
-            "Danke",
-            "Milch",
-            "Weihnachtsmärkte"
-          ],
-          "correctAnswer": "Weihnachtsmärkte"
         },
         {
           "id": "trans-easy-culture-c9c868a7-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Die Weihnachtsmärkte ___ im Dezember.",
           "options": [
-            "machen",
-            "öffnen",
-            "Haben"
+            "Rauchmelder",
+            "Morgenlicht",
+            "öffnen"
           ],
           "correctAnswer": "öffnen"
         },
         {
-          "id": "fill-easy-culture-c9c868a7-s3-w1",
+          "id": "fill-easy-culture-c9c868a7-s1-w1",
           "type": "fill-blank",
-          "question": "Musik und ___ gehören zu Deutschland.",
+          "question": "Wir tanzen ___ Karneval in Köln.",
           "options": [
-            "wir",
-            "Bier",
-            "ist"
+            "beim",
+            "Wollen",
+            "packten"
           ],
-          "correctAnswer": "Bier"
+          "correctAnswer": "beim"
         },
         {
           "id": "trans-easy-culture-c9c868a7-s2",

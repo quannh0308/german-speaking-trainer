@@ -1,0 +1,192 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-3244a4be",
+    "sk": "META",
+    "id": "v3-shopping-3244a4be",
+    "title": "Ausverkauft!",
+    "englishTitle": "Sold Out!",
+    "topic": "shopping",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 210,
+    "voiceId": "Hannah",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T18:09:02.286Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-3244a4be",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das letzte Stück liegt vor mir im Regal!",
+      "englishTranslation": "The last piece is on the shelf in front of me!",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "letzte",
+          "english": "letzte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Stück",
+          "english": "stück",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "liegt",
+          "english": "liegt",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "vor",
+          "english": "vor",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "mir",
+          "english": "mir",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Regal!",
+          "english": "regal",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-3244a4be",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Eine andere Frau greift danach!",
+      "englishTranslation": "Another woman reaches for it!",
+      "words": [
+        {
+          "german": "Eine",
+          "english": "a",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "andere",
+          "english": "andere",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Frau",
+          "english": "frau",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "greift",
+          "english": "greift",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "danach!",
+          "english": "danach",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-3244a4be",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Unsere Hände berühren sich gleichzeitig.",
+      "englishTranslation": "Our hands touch at the same time.",
+      "words": [
+        {
+          "german": "Unsere",
+          "english": "unsere",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Hände",
+          "english": "hände",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "berühren",
+          "english": "berühren",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sich",
+          "english": "sich",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gleichzeitig.",
+          "english": "gleichzeitig",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-3244a4be",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wer war schneller?",
+      "englishTranslation": "Who was faster?",
+      "words": [
+        {
+          "german": "Wer",
+          "english": "who",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "war",
+          "english": "war",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schneller?",
+          "english": "he(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-housing-0ceca908",
+    "sk": "META",
+    "id": "v3-housing-0ceca908",
+    "title": "WG-Leben",
+    "englishTitle": "Shared Apartment Life",
+    "topic": "housing",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 170,
+    "voiceId": "Vicki",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.276Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-housing-0ceca908",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Wer hat das letzte Bier getrunken?",
+      "englishTranslation": "Who drank the last beer?",
+      "words": [
+        {
+          "german": "Wer",
+          "english": "who",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hat",
+          "english": "has",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "letzte",
+          "english": "letzte",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Bier",
+          "english": "bier",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "getrunken?",
+          "english": "getrunken",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-housing-0ceca908",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Abwasch steht seit Tagen da.",
+      "englishTranslation": "The dishes have been sitting there for days.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Abwasch",
+          "english": "abwasch",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "steht",
+          "english": "steht",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "seit",
+          "english": "seit",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tagen",
+          "english": "tagen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "da.",
+          "english": "da",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-housing-0ceca908",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Können wir einen Putzplan machen?",
+      "englishTranslation": "Can we make a cleaning schedule?",
+      "words": [
+        {
+          "german": "Können",
+          "english": "can",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Putzplan",
+          "english": "at(compound)",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "machen?",
+          "english": "to make",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

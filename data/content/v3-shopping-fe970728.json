@@ -1,0 +1,276 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-fe970728",
+    "sk": "META",
+    "id": "v3-shopping-fe970728",
+    "title": "Der perfekte Mantel",
+    "englishTitle": "The Perfect Coat",
+    "topic": "shopping",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 350,
+    "voiceId": "Hannah",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T18:09:02.287Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-fe970728",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Monatelang habe ich nach dem perfekten Wintermantel gesucht.",
+      "englishTranslation": "For months I searched for the perfect winter coat.",
+      "words": [
+        {
+          "german": "Monatelang",
+          "english": "monatelang",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "habe",
+          "english": "have",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nach",
+          "english": "to/after",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "dem",
+          "english": "dem",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "perfekten",
+          "english": "perfekten",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Wintermantel",
+          "english": "wintermantel",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "gesucht.",
+          "english": "gesucht",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-fe970728",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "In einem kleinen Laden am Marktplatz fand ich ihn endlich.",
+      "englishTranslation": "In a small shop at the market square I finally found it.",
+      "words": [
+        {
+          "german": "In",
+          "english": "in",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "einem",
+          "english": "a",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kleinen",
+          "english": "kleinen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Laden",
+          "english": "store",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "am",
+          "english": "am",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Marktplatz",
+          "english": "marktplatz",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "fand",
+          "english": "fand",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "ich",
+          "english": "I",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "ihn",
+          "english": "ihn",
+          "startTime": 4000,
+          "endTime": 4500
+        },
+        {
+          "german": "endlich.",
+          "english": "I(compound)",
+          "startTime": 4500,
+          "endTime": 5000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-fe970728",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Er passte wie angegossen und kostete fast nichts.",
+      "englishTranslation": "It fit like a glove and cost almost nothing.",
+      "words": [
+        {
+          "german": "Er",
+          "english": "He",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "passte",
+          "english": "passte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wie",
+          "english": "how",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "angegossen",
+          "english": "angegossen",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "kostete",
+          "english": "kostete",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "fast",
+          "english": "fast",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "nichts.",
+          "english": "nichts",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-fe970728",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Manchmal findet man Schätze wo man sie nicht erwartet.",
+      "englishTranslation": "Sometimes you find treasures where you don't expect them.",
+      "words": [
+        {
+          "german": "Manchmal",
+          "english": "manchmal",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "findet",
+          "english": "findet",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "man",
+          "english": "man",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Schätze",
+          "english": "schätze",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wo",
+          "english": "where",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "man",
+          "english": "man",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "sie",
+          "english": "she/they",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "erwartet.",
+          "english": "erwartet",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

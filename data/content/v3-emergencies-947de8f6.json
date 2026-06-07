@@ -1,0 +1,234 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-emergencies-947de8f6",
+    "sk": "META",
+    "id": "v3-emergencies-947de8f6",
+    "title": "Polizeibericht",
+    "englishTitle": "Police Report",
+    "topic": "emergencies",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 280,
+    "voiceId": "Hannah",
+    "tone": "formal",
+    "createdAt": "2026-06-07T18:09:02.305Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-emergencies-947de8f6",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich möchte eine Anzeige wegen Diebstahls erstatten.",
+      "englishTranslation": "I would like to file a report for theft.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "möchte",
+          "english": "möchte",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Anzeige",
+          "english": "anzeige",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wegen",
+          "english": "wegen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Diebstahls",
+          "english": "diebstahls",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "erstatten.",
+          "english": "erstatten",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-947de8f6",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Vorfall ereignete sich gestern gegen achtzehn Uhr.",
+      "englishTranslation": "The incident occurred yesterday around six PM.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Vorfall",
+          "english": "vorfall",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ereignete",
+          "english": "ereignete",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sich",
+          "english": "sich",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gestern",
+          "english": "yesterday",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "gegen",
+          "english": "gegen",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "achtzehn",
+          "english": "achtzehn",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Uhr.",
+          "english": "uhr",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-947de8f6",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Meine Handtasche wurde im Bus entwendet.",
+      "englishTranslation": "My handbag was stolen on the bus.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "meine",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Handtasche",
+          "english": "handtasche",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wurde",
+          "english": "wurde",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "im",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Bus",
+          "english": "bus",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "entwendet.",
+          "english": "entwendet",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v3-emergencies-947de8f6",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Hier ist eine Liste der fehlenden Gegenstände.",
+      "englishTranslation": "Here is a list of the missing items.",
+      "words": [
+        {
+          "german": "Hier",
+          "english": "here",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Liste",
+          "english": "liste",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "der",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "fehlenden",
+          "english": "fehlenden",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Gegenstände.",
+          "english": "gegenstände",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

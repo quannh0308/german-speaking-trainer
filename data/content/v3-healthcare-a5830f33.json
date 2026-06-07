@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-healthcare-a5830f33",
+    "sk": "META",
+    "id": "v3-healthcare-a5830f33",
+    "title": "Beim Arzt",
+    "englishTitle": "At the Doctor",
+    "topic": "healthcare",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 190,
+    "voiceId": "Daniel",
+    "tone": "instructional",
+    "createdAt": "2026-06-07T18:09:02.264Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-healthcare-a5830f33",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich habe einen Termin um zehn Uhr.",
+      "englishTranslation": "I have an appointment at ten o'clock.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "I",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "habe",
+          "english": "have",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "einen",
+          "english": "a",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Termin",
+          "english": "appointment",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "um",
+          "english": "um",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zehn",
+          "english": "zehn",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Uhr.",
+          "english": "uhr",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-a5830f33",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Mein Hals tut weh seit drei Tagen.",
+      "englishTranslation": "My throat has been hurting for three days.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "my",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Hals",
+          "english": "hals",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "tut",
+          "english": "tut",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "weh",
+          "english": "weh",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "seit",
+          "english": "seit",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "drei",
+          "english": "drei",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Tagen.",
+          "english": "tagen",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-healthcare-a5830f33",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Arzt untersucht mich gründlich.",
+      "englishTranslation": "The doctor examines me thoroughly.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Arzt",
+          "english": "doctor",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "untersucht",
+          "english": "untersucht",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mich",
+          "english": "mich",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gründlich.",
+          "english": "I(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

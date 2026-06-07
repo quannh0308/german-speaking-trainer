@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-b3946f59",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-b3946f59-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "prescribes",
+            "the",
+            "tag",
+            "to go(compound)"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-finance-b3946f59-welche",
+          "type": "vocabulary",
+          "question": "What does \"Welche\" mean?",
+          "options": [
+            "welche",
+            "verdient",
+            "milk",
+            "gibt"
+          ],
+          "correctAnswer": "welche"
+        },
+        {
+          "id": "vocab-v3-finance-b3946f59-werbungskosten",
+          "type": "vocabulary",
+          "question": "What does \"Werbungskosten\" mean?",
+          "options": [
+            "werbungskosten",
+            "please",
+            "interessen",
+            "durch"
+          ],
+          "correctAnswer": "werbungskosten"
+        },
+        {
+          "id": "vocab-v3-finance-b3946f59-erstellen",
+          "type": "vocabulary",
+          "question": "What does \"erstellen\" mean?",
+          "options": [
+            "vereinskategorie",
+            "krankenkasse",
+            "erstellen",
+            "wärme"
+          ],
+          "correctAnswer": "erstellen"
+        },
+        {
+          "id": "fill-v3-finance-b3946f59-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ für die Abgabe ist der einunddreißigste Juli.",
+          "options": [
+            "Frist",
+            "rechte",
+            "Diese"
+          ],
+          "correctAnswer": "Frist"
+        },
+        {
+          "id": "fill-v3-finance-b3946f59-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Ausgaben kann ich als Werbungskosten absetzen?",
+          "options": [
+            "durchschnittliche",
+            "Wochenende",
+            "Welche"
+          ],
+          "correctAnswer": "Welche"
+        },
+        {
+          "id": "trans-v3-finance-b3946f59-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to have my tax return prepared professionally.\"",
+          "correctAnswer": "Ich möchte meine Steuererklärung professionell erstellen lassen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-b3946f59-abgabe",
+          "type": "vocabulary",
+          "question": "What does \"Abgabe\" mean?",
+          "options": [
+            "abgabe",
+            "fünfunddreißig",
+            "freue",
+            "account"
+          ],
+          "correctAnswer": "abgabe"
+        },
+        {
+          "id": "vocab-v3-finance-b3946f59-meine",
+          "type": "vocabulary",
+          "question": "What does \"meine\" mean?",
+          "options": [
+            "with",
+            "laws",
+            "innerhalb",
+            "meine"
+          ],
+          "correctAnswer": "meine"
+        },
+        {
+          "id": "vocab-v3-finance-b3946f59-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "no",
+            "prozent",
+            "möchte",
+            "must"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "vocab-v3-finance-b3946f59-absetzen",
+          "type": "vocabulary",
+          "question": "What does \"absetzen?\" mean?",
+          "options": [
+            "absetzen",
+            "klasse",
+            "menschen",
+            "essen"
+          ],
+          "correctAnswer": "absetzen"
+        },
+        {
+          "id": "fill-v3-finance-b3946f59-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Frist für die ___ ist der einunddreißigste Juli.",
+          "options": [
+            "frische",
+            "sprechen",
+            "Abgabe"
+          ],
+          "correctAnswer": "Abgabe"
+        },
+        {
+          "id": "fill-v3-finance-b3946f59-s1-w1",
+          "type": "fill-blank",
+          "question": "Welche ___ kann ich als Werbungskosten absetzen?",
+          "options": [
+            "sehen",
+            "Ausgaben",
+            "isst"
+          ],
+          "correctAnswer": "Ausgaben"
+        },
+        {
+          "id": "trans-v3-finance-b3946f59-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The deadline for submission is the thirty-first of July.\"",
+          "correctAnswer": "Die Frist für die Abgabe ist der einunddreißigste Juli."
+        }
+      ]
+    }
+  ]
+}

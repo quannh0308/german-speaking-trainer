@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Er ___ Fußball mit Freunden.",
           "options": [
-            "Die",
             "spielt",
-            "Brötchen"
+            "Noten",
+            "zugleich"
           ],
           "correctAnswer": "spielt"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Wir ___ in den Bergen.",
           "options": [
-            "ich",
             "wandern",
-            "wichtig"
+            "nie",
+            "Abend"
           ],
           "correctAnswer": "wandern"
         },
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-sports-2999ac64-s3-w1",
+          "id": "fill-easy-sports-2999ac64-s1-w1",
           "type": "fill-blank",
-          "question": "Er spielt ___ mit Freunden.",
+          "question": "Du fährst ___ durch die Stadt.",
           "options": [
-            "bitte",
-            "Parteien",
-            "Fußball"
+            "Angebot",
+            "Notfall",
+            "Fahrrad"
           ],
-          "correctAnswer": "Fußball"
+          "correctAnswer": "Fahrrad"
         },
         {
           "id": "fill-easy-sports-2999ac64-s0-w1",
           "type": "fill-blank",
           "question": "Ich schwimme ___ im Pool.",
           "options": [
-            "gerne",
-            "Kann",
-            "möchte"
+            "Eis",
+            "die",
+            "gerne"
           ],
           "correctAnswer": "gerne"
         },

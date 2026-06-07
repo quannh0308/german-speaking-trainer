@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-b530030e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-b530030e-kaufe",
+          "type": "vocabulary",
+          "question": "What does \"Kaufe\" mean?",
+          "options": [
+            "kaufe",
+            "umwelt",
+            "am looking for",
+            "also"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "vocab-v3-shopping-b530030e-nur",
+          "type": "vocabulary",
+          "question": "What does \"nur\" mean?",
+          "options": [
+            "nur",
+            "eigenen",
+            "ersten",
+            "okay"
+          ],
+          "correctAnswer": "nur"
+        },
+        {
+          "id": "vocab-v3-shopping-b530030e-was",
+          "type": "vocabulary",
+          "question": "What does \"was\" mean?",
+          "options": [
+            "police",
+            "Can",
+            "what",
+            "anmelden"
+          ],
+          "correctAnswer": "what"
+        },
+        {
+          "id": "vocab-v3-shopping-b530030e-als",
+          "type": "vocabulary",
+          "question": "What does \"als\" mean?",
+          "options": [
+            "I(compound)",
+            "nähe",
+            "nervös",
+            "als"
+          ],
+          "correctAnswer": "als"
+        },
+        {
+          "id": "fill-v3-shopping-b530030e-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Geld ist deine Energie.",
+          "options": [
+            "Dein",
+            "Grüßen",
+            "einmal"
+          ],
+          "correctAnswer": "Dein"
+        },
+        {
+          "id": "fill-v3-shopping-b530030e-s1-w0",
+          "type": "fill-blank",
+          "question": "___ ist besser als Quantität.",
+          "options": [
+            "öffne",
+            "Qualität",
+            "Nehmen"
+          ],
+          "correctAnswer": "Qualität"
+        },
+        {
+          "id": "trans-v3-shopping-b530030e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Only buy what you really need.\"",
+          "correctAnswer": "Kaufe nur was du wirklich brauchst."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-b530030e-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "überstanden",
+            "stärke",
+            "online",
+            "is"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-shopping-b530030e-was",
+          "type": "vocabulary",
+          "question": "What does \"was\" mean?",
+          "options": [
+            "can",
+            "my",
+            "salary",
+            "what"
+          ],
+          "correctAnswer": "what"
+        },
+        {
+          "id": "vocab-v3-shopping-b530030e-qualität",
+          "type": "vocabulary",
+          "question": "What does \"Qualität\" mean?",
+          "options": [
+            "mann",
+            "licht",
+            "hart",
+            "qualität"
+          ],
+          "correctAnswer": "qualität"
+        },
+        {
+          "id": "vocab-v3-shopping-b530030e-geld",
+          "type": "vocabulary",
+          "question": "What does \"Geld\" mean?",
+          "options": [
+            "läuft",
+            "no",
+            "money",
+            "abwasch"
+          ],
+          "correctAnswer": "money"
+        },
+        {
+          "id": "fill-v3-shopping-b530030e-s2-w1",
+          "type": "fill-blank",
+          "question": "Dein ___ ist deine Energie.",
+          "options": [
+            "Ausgaben",
+            "Geld",
+            "verändern"
+          ],
+          "correctAnswer": "Geld"
+        },
+        {
+          "id": "fill-v3-shopping-b530030e-s1-w1",
+          "type": "fill-blank",
+          "question": "Qualität ist ___ als Quantität.",
+          "options": [
+            "Okay",
+            "Bestanden",
+            "besser"
+          ],
+          "correctAnswer": "besser"
+        },
+        {
+          "id": "trans-v3-shopping-b530030e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Your money is your energy.\"",
+          "correctAnswer": "Dein Geld ist deine Energie."
+        }
+      ]
+    }
+  ]
+}

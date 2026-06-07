@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Die ___ wartet ungeduldig.",
           "options": [
+            "total",
             "Verkäuferin",
-            "Klimagesetz",
-            "wir"
+            "Mal"
           ],
           "correctAnswer": "Verkäuferin"
         },
@@ -20,8 +20,8 @@
           "type": "fill-blank",
           "question": "Ich ___ nur fünf davon.",
           "options": [
-            "Der",
-            "Alle",
+            "fünfzehnten",
+            "freundlichen",
             "kenne"
           ],
           "correctAnswer": "kenne"
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Die Verkäuferin ___ ungeduldig.",
           "options": [
-            "Umwelt",
             "wartet",
-            "Hier"
+            "Was",
+            "seit"
           ],
           "correctAnswer": "wartet"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Ich kenne nur ___ davon.",
           "options": [
-            "Guten",
             "fünf",
-            "müssen"
+            "bar",
+            "kommen"
           ],
           "correctAnswer": "fünf"
         },

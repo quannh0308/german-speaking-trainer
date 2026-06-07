@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-c141d7d8",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-c141d7d8-ausgeglichen",
+          "type": "vocabulary",
+          "question": "What does \"ausgeglichen\" mean?",
+          "options": [
+            "geheimnis",
+            "ausgeglichen",
+            "klasse",
+            "you"
+          ],
+          "correctAnswer": "ausgeglichen"
+        },
+        {
+          "id": "vocab-v3-workplace-c141d7d8-anspruch",
+          "type": "vocabulary",
+          "question": "What does \"Anspruch\" mean?",
+          "options": [
+            "beträgt",
+            "to go",
+            "meinen",
+            "anspruch"
+          ],
+          "correctAnswer": "anspruch"
+        },
+        {
+          "id": "vocab-v3-workplace-c141d7d8-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "the",
+            "Good",
+            "Have",
+            "es"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-c141d7d8-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "and",
+            "basilikum",
+            "aussieht",
+            "onlinekäufen"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "fill-v3-workplace-c141d7d8-s2-w0",
+          "type": "fill-blank",
+          "question": "___ müssen dokumentiert und ausgeglichen werden.",
+          "options": [
+            "Überstunden",
+            "Traum",
+            "wirklich"
+          ],
+          "correctAnswer": "Überstunden"
+        },
+        {
+          "id": "fill-v3-workplace-c141d7d8-s1-w0",
+          "type": "fill-blank",
+          "question": "___ haben Anspruch auf mindestens zwanzig Urlaubstage.",
+          "options": [
+            "Gesetze",
+            "Arbeitnehmer",
+            "Freundschaften"
+          ],
+          "correctAnswer": "Arbeitnehmer"
+        },
+        {
+          "id": "trans-v3-workplace-c141d7d8-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The legal notice period is four weeks.\"",
+          "correctAnswer": "Die gesetzliche Kündigungsfrist beträgt vier Wochen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-c141d7d8-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "zur",
+            "the",
+            "dringend",
+            "nun"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-c141d7d8-mindestens",
+          "type": "vocabulary",
+          "question": "What does \"mindestens\" mean?",
+          "options": [
+            "meisten",
+            "misst",
+            "mindestens",
+            "how(compound)"
+          ],
+          "correctAnswer": "mindestens"
+        },
+        {
+          "id": "vocab-v3-workplace-c141d7d8-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "and",
+            "gegenstände",
+            "very",
+            "luft"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "vocab-v3-workplace-c141d7d8-urlaubstage",
+          "type": "vocabulary",
+          "question": "What does \"Urlaubstage.\" mean?",
+          "options": [
+            "piano",
+            "heilt",
+            "milk",
+            "urlaubstage"
+          ],
+          "correctAnswer": "urlaubstage"
+        },
+        {
+          "id": "fill-v3-workplace-c141d7d8-s1-w1",
+          "type": "fill-blank",
+          "question": "Arbeitnehmer ___ Anspruch auf mindestens zwanzig Urlaubstage.",
+          "options": [
+            "Deutschland",
+            "gebe",
+            "haben"
+          ],
+          "correctAnswer": "haben"
+        },
+        {
+          "id": "fill-v3-workplace-c141d7d8-s0-w1",
+          "type": "fill-blank",
+          "question": "Die gesetzliche ___ beträgt vier Wochen.",
+          "options": [
+            "als",
+            "Kündigungsfrist",
+            "ihre"
+          ],
+          "correctAnswer": "Kündigungsfrist"
+        },
+        {
+          "id": "trans-v3-workplace-c141d7d8-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Overtime must be documented and compensated.\"",
+          "correctAnswer": "Überstunden müssen dokumentiert und ausgeglichen werden."
+        }
+      ]
+    }
+  ]
+}

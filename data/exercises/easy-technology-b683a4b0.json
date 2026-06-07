@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-technology-b683a4b0-s3-w0",
+          "id": "fill-easy-technology-b683a4b0-s0-w0",
           "type": "fill-blank",
-          "question": "Du ___ eine gute Internetverbindung.",
+          "question": "___ Handy hat viele Apps.",
           "options": [
-            "Sie",
-            "neue",
-            "brauchst"
+            "Arbeit",
+            "Mein",
+            "gesehen"
           ],
-          "correctAnswer": "brauchst"
+          "correctAnswer": "Mein"
         },
         {
-          "id": "fill-easy-technology-b683a4b0-s2-w0",
+          "id": "fill-easy-technology-b683a4b0-s1-w0",
           "type": "fill-blank",
-          "question": "Der ___ ist sehr schnell.",
+          "question": "Ich ___ Kleidung im Internet.",
           "options": [
-            "Computer",
-            "Brötchen",
-            "müssen"
+            "kaufe",
+            "Jahren",
+            "Wissen"
           ],
-          "correctAnswer": "Computer"
+          "correctAnswer": "kaufe"
         },
         {
           "id": "trans-easy-technology-b683a4b0-s0",
@@ -38,23 +38,23 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-technology-b683a4b0-s2-w1",
+          "id": "fill-easy-technology-b683a4b0-s1-w1",
           "type": "fill-blank",
-          "question": "Der Computer ist ___ schnell.",
+          "question": "Ich kaufe ___ im Internet.",
           "options": [
-            "alles",
-            "sehr",
-            "Brötchen"
+            "zählt",
+            "Kleidung",
+            "Einkaufswagen"
           ],
-          "correctAnswer": "sehr"
+          "correctAnswer": "Kleidung"
         },
         {
           "id": "fill-easy-technology-b683a4b0-s0-w1",
           "type": "fill-blank",
           "question": "Mein ___ hat viele Apps.",
           "options": [
-            "Sie",
-            "gute",
+            "sieben",
+            "Dieses",
             "Handy"
           ],
           "correctAnswer": "Handy"

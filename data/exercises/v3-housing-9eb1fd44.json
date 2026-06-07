@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-9eb1fd44",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-9eb1fd44-endlich",
+          "type": "vocabulary",
+          "question": "What does \"Endlich\" mean?",
+          "options": [
+            "halfen",
+            "tod",
+            "fährt",
+            "I(compound)"
+          ],
+          "correctAnswer": "I(compound)"
+        },
+        {
+          "id": "vocab-v3-housing-9eb1fd44-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "with",
+            "I",
+            "your",
+            "piano"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-housing-9eb1fd44-möbelstück",
+          "type": "vocabulary",
+          "question": "What does \"Möbelstück\" mean?",
+          "options": [
+            "etf-sparpläne",
+            "and",
+            "reise",
+            "möbelstück"
+          ],
+          "correctAnswer": "möbelstück"
+        },
+        {
+          "id": "vocab-v3-housing-9eb1fd44-mein",
+          "type": "vocabulary",
+          "question": "What does \"mein\" mean?",
+          "options": [
+            "prozess",
+            "my",
+            "delay",
+            "he(compound)"
+          ],
+          "correctAnswer": "my"
+        },
+        {
+          "id": "fill-v3-housing-9eb1fd44-s0-w0",
+          "type": "fill-blank",
+          "question": "___ habe ich meinen eigenen Platz.",
+          "options": [
+            "wirklich",
+            "kreativ",
+            "Endlich"
+          ],
+          "correctAnswer": "Endlich"
+        },
+        {
+          "id": "fill-v3-housing-9eb1fd44-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Möbelstück erzählt meine Geschichte.",
+          "options": [
+            "Musik",
+            "Jedes",
+            "fehlenden"
+          ],
+          "correctAnswer": "Jedes"
+        },
+        {
+          "id": "trans-v3-housing-9eb1fd44-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Finally I have my own place.\"",
+          "correctAnswer": "Endlich habe ich meinen eigenen Platz."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-9eb1fd44-selbst",
+          "type": "vocabulary",
+          "question": "What does \"selbst.\" mean?",
+          "options": [
+            "selbst",
+            "he(compound)",
+            "doch",
+            "two"
+          ],
+          "correctAnswer": "selbst"
+        },
+        {
+          "id": "vocab-v3-housing-9eb1fd44-endlich",
+          "type": "vocabulary",
+          "question": "What does \"Endlich\" mean?",
+          "options": [
+            "we",
+            "bis",
+            "three times",
+            "I(compound)"
+          ],
+          "correctAnswer": "I(compound)"
+        },
+        {
+          "id": "vocab-v3-housing-9eb1fd44-habe",
+          "type": "vocabulary",
+          "question": "What does \"habe\" mean?",
+          "options": [
+            "ende",
+            "is",
+            "zehnmal",
+            "have"
+          ],
+          "correctAnswer": "have"
+        },
+        {
+          "id": "vocab-v3-housing-9eb1fd44-meinen",
+          "type": "vocabulary",
+          "question": "What does \"meinen\" mean?",
+          "options": [
+            "gewährleistung",
+            "meinen",
+            "juli",
+            "zehn"
+          ],
+          "correctAnswer": "meinen"
+        },
+        {
+          "id": "fill-v3-housing-9eb1fd44-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich gestalte ___ Leben selbst.",
+          "options": [
+            "mein",
+            "kleine",
+            "Sehr"
+          ],
+          "correctAnswer": "mein"
+        },
+        {
+          "id": "fill-v3-housing-9eb1fd44-s0-w1",
+          "type": "fill-blank",
+          "question": "Endlich ___ ich meinen eigenen Platz.",
+          "options": [
+            "habe",
+            "Treppenstufe",
+            "inbegriffen"
+          ],
+          "correctAnswer": "habe"
+        },
+        {
+          "id": "trans-v3-housing-9eb1fd44-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I shape my own life.\"",
+          "correctAnswer": "Ich gestalte mein Leben selbst."
+        }
+      ]
+    }
+  ]
+}

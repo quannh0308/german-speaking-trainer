@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-science-437e758b-s2-w0",
-          "type": "fill-blank",
-          "question": "___ macht die Wiese nass.",
-          "options": [
-            "Hier",
-            "Regen",
-            "sehr"
-          ],
-          "correctAnswer": "Regen"
-        },
-        {
           "id": "fill-easy-science-437e758b-s1-w0",
           "type": "fill-blank",
           "question": "Die ___ trinkt frisches Wasser.",
           "options": [
-            "sehr",
-            "Katze",
-            "wichtig"
+            "das",
+            "Kaufdatum",
+            "Katze"
           ],
           "correctAnswer": "Katze"
+        },
+        {
+          "id": "fill-easy-science-437e758b-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ hat grüne Blätter.",
+          "options": [
+            "finden",
+            "Baum",
+            "sind"
+          ],
+          "correctAnswer": "Baum"
         },
         {
           "id": "trans-easy-science-437e758b-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-science-437e758b-s1-w1",
+          "id": "fill-easy-science-437e758b-s3-w1",
           "type": "fill-blank",
-          "question": "Die Katze ___ frisches Wasser.",
+          "question": "Der Vogel ___ am Morgen.",
           "options": [
-            "Gesetze",
-            "trinkt",
-            "möchte"
+            "Stärken",
+            "singt",
+            "Juli"
           ],
-          "correctAnswer": "trinkt"
+          "correctAnswer": "singt"
         },
         {
           "id": "fill-easy-science-437e758b-s0-w1",
           "type": "fill-blank",
           "question": "Der Baum hat ___ Blätter.",
           "options": [
-            "Politiker",
-            "grüne",
-            "schön"
+            "Einzelfahrkarte",
+            "Früherkennung",
+            "grüne"
           ],
           "correctAnswer": "grüne"
         },

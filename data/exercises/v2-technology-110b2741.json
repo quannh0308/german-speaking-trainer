@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-technology-110b2741-s1-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ den Router zum dritten Mal.",
-          "options": [
-            "ich",
-            "starte",
-            "und"
-          ],
-          "correctAnswer": "starte"
-        },
-        {
           "id": "fill-v2-technology-110b2741-s0-w0",
           "type": "fill-blank",
           "question": "Das ___ funktioniert mal wieder nicht.",
           "options": [
-            "Umwelt",
+            "Hände",
             "WLAN",
-            "frische"
+            "füllen"
           ],
           "correctAnswer": "WLAN"
+        },
+        {
+          "id": "fill-v2-technology-110b2741-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ den Router zum dritten Mal.",
+          "options": [
+            "liegt",
+            "erstellen",
+            "starte"
+          ],
+          "correctAnswer": "starte"
         },
         {
           "id": "trans-v2-technology-110b2741-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-technology-110b2741-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich starte den ___ zum dritten Mal.",
+          "options": [
+            "komische",
+            "Ihrer",
+            "Router"
+          ],
+          "correctAnswer": "Router"
+        },
+        {
           "id": "fill-v2-technology-110b2741-s0-w1",
           "type": "fill-blank",
           "question": "Das WLAN ___ mal wieder nicht.",
           "options": [
             "funktioniert",
-            "zwei",
-            "möchte"
+            "möglichst",
+            "beginnt"
           ],
           "correctAnswer": "funktioniert"
-        },
-        {
-          "id": "fill-v2-technology-110b2741-s2-w1",
-          "type": "fill-blank",
-          "question": "Dreißig ___ im Monat dafür.",
-          "options": [
-            "zusammenarbeiten",
-            "alles",
-            "Euro"
-          ],
-          "correctAnswer": "Euro"
         },
         {
           "id": "trans-v2-technology-110b2741-s2",

@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-daily-0eb5d9f5-s0-w0",
-          "type": "fill-blank",
-          "question": "Ich ___ um sieben Uhr auf.",
-          "options": [
-            "und",
-            "Guten",
-            "stehe"
-          ],
-          "correctAnswer": "stehe"
-        },
-        {
           "id": "fill-v2-daily-0eb5d9f5-s2-w0",
           "type": "fill-blank",
           "question": "___ Katze schläft noch.",
           "options": [
-            "wollen",
-            "Meine",
-            "bitte"
+            "Hilfe",
+            "professionell",
+            "Meine"
           ],
           "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-v2-daily-0eb5d9f5-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ mit dem Bus.",
+          "options": [
+            "fahre",
+            "Schirm",
+            "Gläser"
+          ],
+          "correctAnswer": "fahre"
         },
         {
           "id": "trans-v2-daily-0eb5d9f5-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-daily-0eb5d9f5-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Kaffee ___ heute gut.",
+          "options": [
+            "tiefste",
+            "schmeckt",
+            "Drei"
+          ],
+          "correctAnswer": "schmeckt"
+        },
+        {
           "id": "fill-v2-daily-0eb5d9f5-s3-w1",
           "type": "fill-blank",
           "question": "Ich ___ mit dem Bus.",
           "options": [
-            "Euro",
             "fahre",
-            "für"
+            "schicken",
+            "Gebäude"
           ],
           "correctAnswer": "fahre"
-        },
-        {
-          "id": "fill-v2-daily-0eb5d9f5-s2-w1",
-          "type": "fill-blank",
-          "question": "Meine ___ schläft noch.",
-          "options": [
-            "schön",
-            "bitte",
-            "Katze"
-          ],
-          "correctAnswer": "Katze"
         },
         {
           "id": "trans-v2-daily-0eb5d9f5-s2",

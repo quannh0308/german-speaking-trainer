@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-science-402a9116-s2-w0",
-          "type": "fill-blank",
-          "question": "Die ___ ist wunderbar.",
-          "options": [
-            "Kann",
-            "Deutschland",
-            "Natur"
-          ],
-          "correctAnswer": "Natur"
-        },
-        {
           "id": "fill-v2-science-402a9116-s1-w0",
           "type": "fill-blank",
           "question": "___ fliegen von Blüte zu Blüte.",
           "options": [
+            "Milch",
             "Bienen",
-            "Brot",
-            "kostet"
+            "Kräutern"
           ],
           "correctAnswer": "Bienen"
+        },
+        {
+          "id": "fill-v2-science-402a9116-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wachsen so schnell.",
+          "options": [
+            "halfen",
+            "Blumen",
+            "fängt"
+          ],
+          "correctAnswer": "Blumen"
         },
         {
           "id": "trans-v2-science-402a9116-s0",
@@ -42,8 +42,8 @@
           "type": "fill-blank",
           "question": "Die Natur ist ___",
           "options": [
-            "Der",
-            "Brötchen",
+            "meistens",
+            "Kaffee",
             "wunderbar"
           ],
           "correctAnswer": "wunderbar"
@@ -54,8 +54,8 @@
           "question": "Bienen ___ von Blüte zu Blüte.",
           "options": [
             "fliegen",
-            "Alle",
-            "Parlament"
+            "Kräutern",
+            "Medizin"
           ],
           "correctAnswer": "fliegen"
         },

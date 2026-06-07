@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-humor-542228c7-s2-w0",
+          "id": "fill-v2-humor-542228c7-s0-w0",
           "type": "fill-blank",
-          "question": "Sie ___ noch ein Formular.",
+          "question": "___ nehmen Sie eine Nummer.",
           "options": [
-            "brauchen",
-            "auch",
-            "Danke"
+            "größten",
+            "treffen",
+            "Bitte"
           ],
-          "correctAnswer": "brauchen"
+          "correctAnswer": "Bitte"
         },
         {
           "id": "fill-v2-humor-542228c7-s1-w0",
           "type": "fill-blank",
           "question": "___ nur drei Stunden.",
           "options": [
-            "Wartezeit",
-            "Parlament",
-            "Politiker"
+            "Nach",
+            "Briefe",
+            "Wartezeit"
           ],
           "correctAnswer": "Wartezeit"
         },
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-humor-542228c7-s2-w1",
+          "id": "fill-v2-humor-542228c7-s0-w1",
           "type": "fill-blank",
-          "question": "Sie brauchen ___ ein Formular.",
+          "question": "Bitte ___ Sie eine Nummer.",
           "options": [
-            "bezahlen",
-            "gute",
-            "noch"
+            "liegt",
+            "fühle",
+            "nehmen"
           ],
-          "correctAnswer": "noch"
+          "correctAnswer": "nehmen"
         },
         {
           "id": "fill-v2-humor-542228c7-s1-w1",
           "type": "fill-blank",
           "question": "Wartezeit nur ___ Stunden.",
           "options": [
-            "ist",
             "drei",
-            "und"
+            "Ein",
+            "Mein"
           ],
           "correctAnswer": "drei"
         },

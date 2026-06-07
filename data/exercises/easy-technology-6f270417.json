@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Der ___ ist sehr schnell.",
           "options": [
-            "ich",
-            "alles",
-            "Computer"
+            "gehe",
+            "Computer",
+            "verheiratet"
           ],
           "correctAnswer": "Computer"
         },
         {
-          "id": "fill-easy-technology-6f270417-s3-w0",
+          "id": "fill-easy-technology-6f270417-s1-w0",
           "type": "fill-blank",
-          "question": "Du ___ ein Spiel online.",
+          "question": "Ich ___ Bücher im Internet.",
           "options": [
-            "spielst",
-            "Karte",
-            "Brot"
+            "tut",
+            "kaufe",
+            "Schreibtisch"
           ],
-          "correctAnswer": "spielst"
+          "correctAnswer": "kaufe"
         },
         {
           "id": "trans-easy-technology-6f270417-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Das Handy ___ viele Apps.",
           "options": [
-            "mit",
-            "Heute",
-            "zeigt"
+            "zeigt",
+            "vergessene",
+            "Wohnung"
           ],
           "correctAnswer": "zeigt"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Ich kaufe ___ im Internet.",
           "options": [
-            "gute",
-            "Guten",
-            "Bücher"
+            "Wann",
+            "Bücher",
+            "immer"
           ],
           "correctAnswer": "Bücher"
         },

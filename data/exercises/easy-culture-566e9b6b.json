@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Das ___ ist sehr beliebt.",
           "options": [
-            "Tag",
             "Oktoberfest",
-            "ich"
+            "Stück",
+            "Gesetze"
           ],
           "correctAnswer": "Oktoberfest"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "Wir ___ beim Karneval gerne.",
           "options": [
-            "Bürger",
-            "Brot",
-            "tanzen"
+            "renne",
+            "tanzen",
+            "konkretes"
           ],
           "correctAnswer": "tanzen"
         },
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-culture-566e9b6b-s2-w1",
+          "id": "fill-easy-culture-566e9b6b-s1-w1",
           "type": "fill-blank",
-          "question": "Die Weihnachtsmärkte ___ schöne Lichter.",
+          "question": "Wir tanzen ___ Karneval gerne.",
           "options": [
-            "müssen",
-            "haben",
-            "Milch"
+            "gelernt",
+            "geworden",
+            "beim"
           ],
-          "correctAnswer": "haben"
+          "correctAnswer": "beim"
         },
         {
           "id": "fill-easy-culture-566e9b6b-s3-w1",
           "type": "fill-blank",
           "question": "Musik und ___ gehören dazu.",
           "options": [
-            "Bier",
-            "Tag",
-            "und"
+            "stimmt",
+            "Praxis",
+            "Bier"
           ],
           "correctAnswer": "Bier"
         },

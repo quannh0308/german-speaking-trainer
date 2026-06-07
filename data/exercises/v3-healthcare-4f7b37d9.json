@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-4f7b37d9",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-4f7b37d9-bisschen",
+          "type": "vocabulary",
+          "question": "What does \"bisschen\" mean?",
+          "options": [
+            "dokumentiert",
+            "tiefste",
+            "bisschen",
+            "zweizimmerwohnung"
+          ],
+          "correctAnswer": "bisschen"
+        },
+        {
+          "id": "vocab-v3-healthcare-4f7b37d9-tag",
+          "type": "vocabulary",
+          "question": "What does \"Tag\" mean?",
+          "options": [
+            "diebstahls",
+            "endet",
+            "total",
+            "tag"
+          ],
+          "correctAnswer": "tag"
+        },
+        {
+          "id": "vocab-v3-healthcare-4f7b37d9-hart",
+          "type": "vocabulary",
+          "question": "What does \"hart\" mean?",
+          "options": [
+            "hart",
+            "fertig",
+            "okay",
+            "unterstützen"
+          ],
+          "correctAnswer": "hart"
+        },
+        {
+          "id": "vocab-v3-healthcare-4f7b37d9-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich.\" mean?",
+          "options": [
+            "to call",
+            "liegt",
+            "mich",
+            "testdaf"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "fill-v3-healthcare-4f7b37d9-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Körper arbeitet hart für mich.",
+          "options": [
+            "Vater",
+            "Mein",
+            "Spritkosten"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-v3-healthcare-4f7b37d9-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ braucht Zeit und Geduld.",
+          "options": [
+            "Heilung",
+            "Friseur",
+            "Gesetze"
+          ],
+          "correctAnswer": "Heilung"
+        },
+        {
+          "id": "trans-v3-healthcare-4f7b37d9-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Healing takes time and patience.\"",
+          "correctAnswer": "Die Heilung braucht Zeit und Geduld."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-4f7b37d9-zeit",
+          "type": "vocabulary",
+          "question": "What does \"Zeit\" mean?",
+          "options": [
+            "unsere",
+            "zeit",
+            "früh",
+            "parliament"
+          ],
+          "correctAnswer": "zeit"
+        },
+        {
+          "id": "vocab-v3-healthcare-4f7b37d9-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "a",
+            "gerne",
+            "already",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-4f7b37d9-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich.\" mean?",
+          "options": [
+            "hole",
+            "a",
+            "ohne",
+            "mich"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "vocab-v3-healthcare-4f7b37d9-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "monatlichen",
+            "and",
+            "jahre",
+            "geduld"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "fill-v3-healthcare-4f7b37d9-s1-w1",
+          "type": "fill-blank",
+          "question": "Jeden Tag ___ ich ein bisschen stärker.",
+          "options": [
+            "Ihnen",
+            "werde",
+            "Einzelfahrkarte"
+          ],
+          "correctAnswer": "werde"
+        },
+        {
+          "id": "fill-v3-healthcare-4f7b37d9-s2-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ arbeitet hart für mich.",
+          "options": [
+            "Körper",
+            "Gesetze",
+            "Leben"
+          ],
+          "correctAnswer": "Körper"
+        },
+        {
+          "id": "trans-v3-healthcare-4f7b37d9-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My body is working hard for me.\"",
+          "correctAnswer": "Mein Körper arbeitet hart für mich."
+        }
+      ]
+    }
+  ]
+}

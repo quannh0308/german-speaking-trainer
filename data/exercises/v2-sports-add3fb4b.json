@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-sports-add3fb4b-s2-w0",
+          "id": "fill-v2-sports-add3fb4b-s0-w0",
           "type": "fill-blank",
-          "question": "___ Körper ist stark.",
+          "question": "Du ___ das schaffen!",
           "options": [
-            "Dein",
-            "für",
-            "ein"
+            "tut",
+            "Warum",
+            "kannst"
           ],
-          "correctAnswer": "Dein"
+          "correctAnswer": "kannst"
         },
         {
           "id": "fill-v2-sports-add3fb4b-s1-w0",
           "type": "fill-blank",
           "question": "Nur ___ hundert Meter.",
           "options": [
-            "müssen",
-            "Milch",
-            "noch"
+            "noch",
+            "Der",
+            "Parteien"
           ],
           "correctAnswer": "noch"
         },
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Nur noch ___ Meter.",
           "options": [
-            "hundert",
-            "Der",
-            "Politiker"
+            "finde",
+            "Beispiel",
+            "hundert"
           ],
           "correctAnswer": "hundert"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Du kannst das ___",
           "options": [
+            "einmal",
             "schaffen",
-            "mit",
-            "Die"
+            "finden"
           ],
           "correctAnswer": "schaffen"
         },

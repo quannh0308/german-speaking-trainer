@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-45995f9d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-45995f9d-jeden",
+          "type": "vocabulary",
+          "question": "What does \"jeden\" mean?",
+          "options": [
+            "halfen",
+            "woche",
+            "already",
+            "every"
+          ],
+          "correctAnswer": "every"
+        },
+        {
+          "id": "vocab-v3-education-45995f9d-stunde",
+          "type": "vocabulary",
+          "question": "What does \"Stunde\" mean?",
+          "options": [
+            "stockwerk",
+            "jeden",
+            "hour",
+            "nur"
+          ],
+          "correctAnswer": "hour"
+        },
+        {
+          "id": "vocab-v3-education-45995f9d-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "fünfunddreißig",
+            "beim",
+            "The",
+            "or"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-education-45995f9d-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "that",
+            "menschen",
+            "retten",
+            "anfrage"
+          ],
+          "correctAnswer": "that"
+        },
+        {
+          "id": "fill-v3-education-45995f9d-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ jeden Tag eine Stunde Deutsch.",
+          "options": [
+            "rechte",
+            "essen",
+            "lerne"
+          ],
+          "correctAnswer": "lerne"
+        },
+        {
+          "id": "fill-v3-education-45995f9d-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist am Freitag.",
+          "options": [
+            "machte",
+            "Möglichkeiten",
+            "Prüfung"
+          ],
+          "correctAnswer": "Prüfung"
+        },
+        {
+          "id": "trans-v3-education-45995f9d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I study German for one hour every day.\"",
+          "correctAnswer": "Ich lerne jeden Tag eine Stunde Deutsch."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-45995f9d-tag",
+          "type": "vocabulary",
+          "question": "What does \"Tag\" mean?",
+          "options": [
+            "zurück",
+            "stadt",
+            "day",
+            "gelernt"
+          ],
+          "correctAnswer": "day"
+        },
+        {
+          "id": "vocab-v3-education-45995f9d-wiederholen",
+          "type": "vocabulary",
+          "question": "What does \"wiederholen\" mean?",
+          "options": [
+            "links",
+            "repeat",
+            "money",
+            "you"
+          ],
+          "correctAnswer": "repeat"
+        },
+        {
+          "id": "vocab-v3-education-45995f9d-jeden",
+          "type": "vocabulary",
+          "question": "What does \"jeden\" mean?",
+          "options": [
+            "every",
+            "verfügung",
+            "beste",
+            "ärztliche"
+          ],
+          "correctAnswer": "every"
+        },
+        {
+          "id": "vocab-v3-education-45995f9d-stunde",
+          "type": "vocabulary",
+          "question": "What does \"Stunde\" mean?",
+          "options": [
+            "reichtum",
+            "hour",
+            "tiefste",
+            "hilfsbereit"
+          ],
+          "correctAnswer": "hour"
+        },
+        {
+          "id": "fill-v3-education-45995f9d-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Prüfung ist am ___",
+          "options": [
+            "unsere",
+            "Freitag",
+            "Familie"
+          ],
+          "correctAnswer": "Freitag"
+        },
+        {
+          "id": "fill-v3-education-45995f9d-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich lerne ___ Tag eine Stunde Deutsch.",
+          "options": [
+            "jeden",
+            "professionell",
+            "monotones"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "trans-v3-education-45995f9d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can you please repeat that?\"",
+          "correctAnswer": "Können Sie das bitte wiederholen?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-34abdaaf",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-34abdaaf-habe",
+          "type": "vocabulary",
+          "question": "What does \"habe\" mean?",
+          "options": [
+            "bereitschaftsdienst",
+            "genitiv",
+            "have",
+            "weitere"
+          ],
+          "correctAnswer": "have"
+        },
+        {
+          "id": "vocab-v3-healthcare-34abdaaf-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "schulpflicht",
+            "I",
+            "the",
+            "morgenlicht"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-34abdaaf-gestern",
+          "type": "vocabulary",
+          "question": "What does \"gestern\" mean?",
+          "options": [
+            "yesterday",
+            "weiß",
+            "still",
+            "warte"
+          ],
+          "correctAnswer": "yesterday"
+        },
+        {
+          "id": "vocab-v3-healthcare-34abdaaf-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "I",
+            "I(compound)",
+            "herr",
+            "ihrem"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-healthcare-34abdaaf-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ dreimal täglich eine Tablette nehmen.",
+          "options": [
+            "muss",
+            "Klavier",
+            "fünfzehnten"
+          ],
+          "correctAnswer": "muss"
+        },
+        {
+          "id": "fill-v3-healthcare-34abdaaf-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ verschreibt mir Tabletten.",
+          "options": [
+            "beträgt",
+            "Noten",
+            "Arzt"
+          ],
+          "correctAnswer": "Arzt"
+        },
+        {
+          "id": "trans-v3-healthcare-34abdaaf-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I have had a headache since yesterday.\"",
+          "correctAnswer": "Ich habe Kopfschmerzen seit gestern."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-34abdaaf-gestern",
+          "type": "vocabulary",
+          "question": "What does \"gestern\" mean?",
+          "options": [
+            "worte",
+            "internet",
+            "besuchte",
+            "yesterday"
+          ],
+          "correctAnswer": "yesterday"
+        },
+        {
+          "id": "vocab-v3-healthcare-34abdaaf-arzt",
+          "type": "vocabulary",
+          "question": "What does \"Arzt\" mean?",
+          "options": [
+            "beratung",
+            "doctor",
+            "wählen",
+            "starts"
+          ],
+          "correctAnswer": "doctor"
+        },
+        {
+          "id": "vocab-v3-healthcare-34abdaaf-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "gebäude",
+            "nur",
+            "piept",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-34abdaaf-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "anspruch",
+            "since",
+            "öffne",
+            "bei"
+          ],
+          "correctAnswer": "since"
+        },
+        {
+          "id": "fill-v3-healthcare-34abdaaf-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich habe ___ seit gestern.",
+          "options": [
+            "Steuerberater",
+            "dich",
+            "Kopfschmerzen"
+          ],
+          "correctAnswer": "Kopfschmerzen"
+        },
+        {
+          "id": "fill-v3-healthcare-34abdaaf-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Arzt ___ mir Tabletten.",
+          "options": [
+            "sagt",
+            "Dieses",
+            "verschreibt"
+          ],
+          "correctAnswer": "verschreibt"
+        },
+        {
+          "id": "trans-v3-healthcare-34abdaaf-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I have to take a tablet three times daily.\"",
+          "correctAnswer": "Ich muss dreimal täglich eine Tablette nehmen."
+        }
+      ]
+    }
+  ]
+}

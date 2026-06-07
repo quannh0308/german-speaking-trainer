@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-42f54338",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-42f54338-ruht",
+          "type": "vocabulary",
+          "question": "What does \"ruht\" mean?",
+          "options": [
+            "fließt",
+            "he(compound)",
+            "band",
+            "ruht"
+          ],
+          "correctAnswer": "ruht"
+        },
+        {
+          "id": "vocab-v3-workplace-42f54338-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "lieferung",
+            "abend",
+            "ausstellungsstücke",
+            "and"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "vocab-v3-workplace-42f54338-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "he(compound)",
+            "eingezogen",
+            "manchmal",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-42f54338-davon",
+          "type": "vocabulary",
+          "question": "What does \"davon.\" mean?",
+          "options": [
+            "dich",
+            "vielleicht",
+            "davon",
+            "regal"
+          ],
+          "correctAnswer": "davon"
+        },
+        {
+          "id": "fill-v3-workplace-42f54338-s0-w0",
+          "type": "fill-blank",
+          "question": "Die Uhr ___ sechs und die Gedanken fliegen davon.",
+          "options": [
+            "schlägt",
+            "Obst",
+            "Größe"
+          ],
+          "correctAnswer": "schlägt"
+        },
+        {
+          "id": "fill-v3-workplace-42f54338-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ ruht bis morgen still.",
+          "options": [
+            "Kunst",
+            "Schreibtisch",
+            "spare"
+          ],
+          "correctAnswer": "Schreibtisch"
+        },
+        {
+          "id": "trans-v3-workplace-42f54338-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The clock strikes six and thoughts fly away.\"",
+          "correctAnswer": "Die Uhr schlägt sechs und die Gedanken fliegen davon."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-42f54338-schreibtisch",
+          "type": "vocabulary",
+          "question": "What does \"Schreibtisch\" mean?",
+          "options": [
+            "abgabe",
+            "weil",
+            "schreibtisch",
+            "to call"
+          ],
+          "correctAnswer": "schreibtisch"
+        },
+        {
+          "id": "vocab-v3-workplace-42f54338-gedanken",
+          "type": "vocabulary",
+          "question": "What does \"Gedanken\" mean?",
+          "options": [
+            "gedanken",
+            "the",
+            "repeat",
+            "schaden"
+          ],
+          "correctAnswer": "gedanken"
+        },
+        {
+          "id": "vocab-v3-workplace-42f54338-morgen",
+          "type": "vocabulary",
+          "question": "What does \"morgen\" mean?",
+          "options": [
+            "zwei",
+            "neighbor",
+            "tomorrow",
+            "perfekten"
+          ],
+          "correctAnswer": "tomorrow"
+        },
+        {
+          "id": "vocab-v3-workplace-42f54338-uhr",
+          "type": "vocabulary",
+          "question": "What does \"Uhr\" mean?",
+          "options": [
+            "to call",
+            "uhr",
+            "gesehen",
+            "heilt"
+          ],
+          "correctAnswer": "uhr"
+        },
+        {
+          "id": "fill-v3-workplace-42f54338-s2-w1",
+          "type": "fill-blank",
+          "question": "Draußen ___ das Leben in bunten Farben.",
+          "options": [
+            "Zeugnisse",
+            "Mal",
+            "wartet"
+          ],
+          "correctAnswer": "wartet"
+        },
+        {
+          "id": "fill-v3-workplace-42f54338-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Schreibtisch ___ bis morgen still.",
+          "options": [
+            "ruht",
+            "mein",
+            "folgen"
+          ],
+          "correctAnswer": "ruht"
+        },
+        {
+          "id": "trans-v3-workplace-42f54338-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Outside life waits in colorful hues.\"",
+          "correctAnswer": "Draußen wartet das Leben in bunten Farben."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-c68dc93d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-c68dc93d-mir",
+          "type": "vocabulary",
+          "question": "What does \"mir\" mean?",
+          "options": [
+            "a",
+            "the",
+            "vielen",
+            "me"
+          ],
+          "correctAnswer": "me"
+        },
+        {
+          "id": "vocab-v3-hobbies-c68dc93d-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "ebenfalls",
+            "for",
+            "letzten",
+            "jahr"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-hobbies-c68dc93d-lust",
+          "type": "vocabulary",
+          "question": "What does \"Lust\" mean?",
+          "options": [
+            "fange",
+            "desire",
+            "the",
+            "gewartet"
+          ],
+          "correctAnswer": "desire"
+        },
+        {
+          "id": "vocab-v3-hobbies-c68dc93d-gehen",
+          "type": "vocabulary",
+          "question": "What does \"gehen\" mean?",
+          "options": [
+            "gedanken",
+            "a(compound)",
+            "deutschland",
+            "go"
+          ],
+          "correctAnswer": "go"
+        },
+        {
+          "id": "fill-v3-hobbies-c68dc93d-s2-w0",
+          "type": "fill-blank",
+          "question": "___ du Lust, mit mir schwimmen zu gehen?",
+          "options": [
+            "Nadeln",
+            "Hast",
+            "mindestens"
+          ],
+          "correctAnswer": "Hast"
+        },
+        {
+          "id": "fill-v3-hobbies-c68dc93d-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ seit fünf Jahren Klavier.",
+          "options": [
+            "täglich",
+            "erlaubt",
+            "spiele"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "trans-v3-hobbies-c68dc93d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"On weekends I like to go hiking.\"",
+          "correctAnswer": "Am Wochenende gehe ich gern wandern."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-c68dc93d-schwimmen",
+          "type": "vocabulary",
+          "question": "What does \"schwimmen\" mean?",
+          "options": [
+            "balcony",
+            "jedem",
+            "swimming",
+            "nachbarn"
+          ],
+          "correctAnswer": "swimming"
+        },
+        {
+          "id": "vocab-v3-hobbies-c68dc93d-klavier",
+          "type": "vocabulary",
+          "question": "What does \"Klavier\" mean?",
+          "options": [
+            "he(compound)",
+            "piano",
+            "lassen",
+            "bleibe"
+          ],
+          "correctAnswer": "piano"
+        },
+        {
+          "id": "vocab-v3-hobbies-c68dc93d-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit\" mean?",
+          "options": [
+            "gesetzliche",
+            "reichen",
+            "with",
+            "nehmen"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-hobbies-c68dc93d-jahren",
+          "type": "vocabulary",
+          "question": "What does \"Jahren\" mean?",
+          "options": [
+            "kopf",
+            "years",
+            "grüßen",
+            "sparkonto"
+          ],
+          "correctAnswer": "years"
+        },
+        {
+          "id": "fill-v3-hobbies-c68dc93d-s0-w1",
+          "type": "fill-blank",
+          "question": "Am Wochenende ___ ich gern wandern.",
+          "options": [
+            "spielte",
+            "bieten",
+            "gehe"
+          ],
+          "correctAnswer": "gehe"
+        },
+        {
+          "id": "fill-v3-hobbies-c68dc93d-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich spiele ___ fünf Jahren Klavier.",
+          "options": [
+            "innerhalb",
+            "erwartet",
+            "seit"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "trans-v3-hobbies-c68dc93d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Do you want to go swimming with me?\"",
+          "correctAnswer": "Hast du Lust, mit mir schwimmen zu gehen?"
+        }
+      ]
+    }
+  ]
+}

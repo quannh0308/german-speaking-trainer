@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-e8b4900c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-e8b4900c-sind",
+          "type": "vocabulary",
+          "question": "What does \"sind\" mean?",
+          "options": [
+            "are",
+            "kostengünstige",
+            "fünfunddreißig",
+            "spiel"
+          ],
+          "correctAnswer": "are"
+        },
+        {
+          "id": "vocab-v3-housing-e8b4900c-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit\" mean?",
+          "options": [
+            "schmidt",
+            "with",
+            "fließt",
+            "welt"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-housing-e8b4900c-monatsmieten",
+          "type": "vocabulary",
+          "question": "What does \"Monatsmieten.\" mean?",
+          "options": [
+            "here",
+            "tage",
+            "wegen",
+            "monatsmieten"
+          ],
+          "correctAnswer": "monatsmieten"
+        },
+        {
+          "id": "vocab-v3-housing-e8b4900c-mietvertrag",
+          "type": "vocabulary",
+          "question": "What does \"Mietvertrag\" mean?",
+          "options": [
+            "schulformen",
+            "mietvertrag",
+            "doctor",
+            "congratulations"
+          ],
+          "correctAnswer": "mietvertrag"
+        },
+        {
+          "id": "fill-v3-housing-e8b4900c-s2-w0",
+          "type": "fill-blank",
+          "question": "___ sind nur mit schriftlicher Genehmigung erlaubt.",
+          "options": [
+            "letzten",
+            "verbrauchen",
+            "Haustiere"
+          ],
+          "correctAnswer": "Haustiere"
+        },
+        {
+          "id": "fill-v3-housing-e8b4900c-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ beträgt drei Monatsmieten.",
+          "options": [
+            "verheiratet",
+            "Kaution",
+            "Deutschlandticket"
+          ],
+          "correctAnswer": "Kaution"
+        },
+        {
+          "id": "trans-v3-housing-e8b4900c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The lease runs for two years with a three-month notice period.\"",
+          "correctAnswer": "Der Mietvertrag läuft über zwei Jahre mit Kündigungsfrist von drei Monaten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-e8b4900c-jahre",
+          "type": "vocabulary",
+          "question": "What does \"Jahre\" mean?",
+          "options": [
+            "jahre",
+            "über",
+            "durch",
+            "spät"
+          ],
+          "correctAnswer": "jahre"
+        },
+        {
+          "id": "vocab-v3-housing-e8b4900c-genehmigung",
+          "type": "vocabulary",
+          "question": "What does \"Genehmigung\" mean?",
+          "options": [
+            "tomorrow",
+            "genehmigung",
+            "prozess",
+            "deutschen"
+          ],
+          "correctAnswer": "genehmigung"
+        },
+        {
+          "id": "vocab-v3-housing-e8b4900c-drei",
+          "type": "vocabulary",
+          "question": "What does \"drei\" mean?",
+          "options": [
+            "jedem",
+            "drei",
+            "dokumentiert",
+            "niemals"
+          ],
+          "correctAnswer": "drei"
+        },
+        {
+          "id": "vocab-v3-housing-e8b4900c-von",
+          "type": "vocabulary",
+          "question": "What does \"von\" mean?",
+          "options": [
+            "from",
+            "okay",
+            "sanierungen",
+            "kaufe"
+          ],
+          "correctAnswer": "from"
+        },
+        {
+          "id": "fill-v3-housing-e8b4900c-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Mietvertrag ___ über zwei Jahre mit Kündigungsfrist von drei Monaten.",
+          "options": [
+            "läuft",
+            "Gehen",
+            "Ausbildungssystem"
+          ],
+          "correctAnswer": "läuft"
+        },
+        {
+          "id": "fill-v3-housing-e8b4900c-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Kaution ___ drei Monatsmieten.",
+          "options": [
+            "beträgt",
+            "europaweite",
+            "Sparkonto"
+          ],
+          "correctAnswer": "beträgt"
+        },
+        {
+          "id": "trans-v3-housing-e8b4900c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Pets are only allowed with written permission.\"",
+          "correctAnswer": "Haustiere sind nur mit schriftlicher Genehmigung erlaubt."
+        }
+      ]
+    }
+  ]
+}

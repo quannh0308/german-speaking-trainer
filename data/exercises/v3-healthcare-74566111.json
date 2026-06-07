@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-74566111",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-74566111-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "meldebescheinigung",
+            "fallen",
+            "since",
+            "genehmigung"
+          ],
+          "correctAnswer": "since"
+        },
+        {
+          "id": "vocab-v3-healthcare-74566111-tabletten",
+          "type": "vocabulary",
+          "question": "What does \"Tabletten\" mean?",
+          "options": [
+            "türen",
+            "vorsorgeuntersuchungen",
+            "tablets",
+            "where(compound)"
+          ],
+          "correctAnswer": "tablets"
+        },
+        {
+          "id": "vocab-v3-healthcare-74566111-muss",
+          "type": "vocabulary",
+          "question": "What does \"muss\" mean?",
+          "options": [
+            "neues",
+            "ausgaben",
+            "halfen",
+            "must"
+          ],
+          "correctAnswer": "must"
+        },
+        {
+          "id": "vocab-v3-healthcare-74566111-täglich",
+          "type": "vocabulary",
+          "question": "What does \"täglich\" mean?",
+          "options": [
+            "fliegst",
+            "liebe",
+            "he(compound)",
+            "daily"
+          ],
+          "correctAnswer": "daily"
+        },
+        {
+          "id": "fill-v3-healthcare-74566111-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ dreimal täglich eine Tablette nehmen.",
+          "options": [
+            "Fahrrad",
+            "Unfall",
+            "muss"
+          ],
+          "correctAnswer": "muss"
+        },
+        {
+          "id": "fill-v3-healthcare-74566111-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Kopfschmerzen seit gestern.",
+          "options": [
+            "leer",
+            "Verstehens",
+            "habe"
+          ],
+          "correctAnswer": "habe"
+        },
+        {
+          "id": "trans-v3-healthcare-74566111-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I have had a headache since yesterday.\"",
+          "correctAnswer": "Ich habe Kopfschmerzen seit gestern."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-74566111-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "The",
+            "prescription",
+            "account",
+            "still"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-healthcare-74566111-mir",
+          "type": "vocabulary",
+          "question": "What does \"mir\" mean?",
+          "options": [
+            "me",
+            "da",
+            "offer",
+            "vermisst"
+          ],
+          "correctAnswer": "me"
+        },
+        {
+          "id": "vocab-v3-healthcare-74566111-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "langsam",
+            "since",
+            "prozess",
+            "sagt"
+          ],
+          "correctAnswer": "since"
+        },
+        {
+          "id": "vocab-v3-healthcare-74566111-tabletten",
+          "type": "vocabulary",
+          "question": "What does \"Tabletten\" mean?",
+          "options": [
+            "tablets",
+            "fünfzehn",
+            "tag",
+            "vierzehn"
+          ],
+          "correctAnswer": "tablets"
+        },
+        {
+          "id": "fill-v3-healthcare-74566111-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Arzt ___ mir Tabletten.",
+          "options": [
+            "verschreibt",
+            "vier",
+            "Nehmen"
+          ],
+          "correctAnswer": "verschreibt"
+        },
+        {
+          "id": "fill-v3-healthcare-74566111-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich habe ___ seit gestern.",
+          "options": [
+            "Steuerberater",
+            "wird",
+            "Kopfschmerzen"
+          ],
+          "correctAnswer": "Kopfschmerzen"
+        },
+        {
+          "id": "trans-v3-healthcare-74566111-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I have to take a tablet three times daily.\"",
+          "correctAnswer": "Ich muss dreimal täglich eine Tablette nehmen."
+        }
+      ]
+    }
+  ]
+}

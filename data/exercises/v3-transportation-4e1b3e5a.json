@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-4e1b3e5a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-4e1b3e5a-liebe",
+          "type": "vocabulary",
+          "question": "What does \"liebe\" mean?",
+          "options": [
+            "personalausweis",
+            "he(compound)",
+            "exam",
+            "liebe"
+          ],
+          "correctAnswer": "liebe"
+        },
+        {
+          "id": "vocab-v3-transportation-4e1b3e5a-umwelt",
+          "type": "vocabulary",
+          "question": "What does \"Umwelt.\" mean?",
+          "options": [
+            "umwelt",
+            "halfen",
+            "pause",
+            "lerne"
+          ],
+          "correctAnswer": "umwelt"
+        },
+        {
+          "id": "vocab-v3-transportation-4e1b3e5a-war",
+          "type": "vocabulary",
+          "question": "What does \"war\" mean?",
+          "options": [
+            "budget",
+            "war",
+            "tag",
+            "liebe"
+          ],
+          "correctAnswer": "war"
+        },
+        {
+          "id": "vocab-v3-transportation-4e1b3e5a-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "wirst",
+            "boden",
+            "I",
+            "bunten"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-transportation-4e1b3e5a-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ist gut für ___ und die Umwelt.",
+          "options": [
+            "ist",
+            "beide",
+            "mich"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "fill-v3-transportation-4e1b3e5a-s2-w0",
+          "type": "fill-blank",
+          "question": "Am ___ war es schwer, jetzt liebe ich es.",
+          "options": [
+            "Anfang",
+            "letzte",
+            "Epochen"
+          ],
+          "correctAnswer": "Anfang"
+        },
+        {
+          "id": "trans-v3-transportation-4e1b3e5a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Every day I ride my bicycle.\"",
+          "correctAnswer": "Jeden Tag fahre ich mit dem Fahrrad."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-4e1b3e5a-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "fand",
+            "I",
+            "herr",
+            "deutsch"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-transportation-4e1b3e5a-umwelt",
+          "type": "vocabulary",
+          "question": "What does \"Umwelt.\" mean?",
+          "options": [
+            "appointment",
+            "schlüsseldienst",
+            "umwelt",
+            "Good"
+          ],
+          "correctAnswer": "umwelt"
+        },
+        {
+          "id": "vocab-v3-transportation-4e1b3e5a-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "the",
+            "nähe",
+            "to read",
+            "achtzehn"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-transportation-4e1b3e5a-schwer",
+          "type": "vocabulary",
+          "question": "What does \"schwer,\" mean?",
+          "options": [
+            "weitere",
+            "he(compound)",
+            "gestalte",
+            "egal"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-transportation-4e1b3e5a-s2-w1",
+          "type": "fill-blank",
+          "question": "Am Anfang war es ___ jetzt liebe ich es.",
+          "options": [
+            "schwer",
+            "sechshunderttausend",
+            "zuerst"
+          ],
+          "correctAnswer": "schwer"
+        },
+        {
+          "id": "fill-v3-transportation-4e1b3e5a-s1-w1",
+          "type": "fill-blank",
+          "question": "Es ist gut für mich und die ___",
+          "options": [
+            "Jahren",
+            "Umwelt",
+            "Monatelang"
+          ],
+          "correctAnswer": "Umwelt"
+        },
+        {
+          "id": "trans-v3-transportation-4e1b3e5a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"At first it was hard, now I love it.\"",
+          "correctAnswer": "Am Anfang war es schwer, jetzt liebe ich es."
+        }
+      ]
+    }
+  ]
+}

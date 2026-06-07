@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-travel-c3d8babb-s3-w0",
+          "id": "fill-easy-travel-c3d8babb-s0-w0",
           "type": "fill-blank",
-          "question": "Ich ___ viele Museen und Parks.",
+          "question": "Ich ___ eine Fahrkarte.",
           "options": [
-            "Parlament",
-            "sehe",
-            "neue"
+            "vielen",
+            "vor",
+            "kaufe"
           ],
-          "correctAnswer": "sehe"
+          "correctAnswer": "kaufe"
         },
         {
           "id": "fill-easy-travel-c3d8babb-s1-w0",
           "type": "fill-blank",
           "question": "Das ___ liegt in der Stadt.",
           "options": [
-            "Danke",
+            "fehlenden",
             "Hotel",
-            "Lösung"
+            "stieg"
           ],
           "correctAnswer": "Hotel"
         },
@@ -43,21 +43,21 @@
           "question": "Ich sehe ___ Museen und Parks.",
           "options": [
             "viele",
-            "machen",
-            "Bürger"
+            "und",
+            "Händler"
           ],
           "correctAnswer": "viele"
         },
         {
-          "id": "fill-easy-travel-c3d8babb-s1-w1",
+          "id": "fill-easy-travel-c3d8babb-s0-w1",
           "type": "fill-blank",
-          "question": "Das Hotel ___ in der Stadt.",
+          "question": "Ich kaufe ___ Fahrkarte.",
           "options": [
-            "Klimagesetz",
-            "frische",
-            "liegt"
+            "eine",
+            "gleichzeitig",
+            "einunddreißigste"
           ],
-          "correctAnswer": "liegt"
+          "correctAnswer": "eine"
         },
         {
           "id": "trans-easy-travel-c3d8babb-s2",

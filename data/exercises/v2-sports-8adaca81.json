@@ -10,21 +10,21 @@
           "question": "Er ___ TOR!",
           "options": [
             "schießt",
-            "die",
-            "Guten"
+            "Pause",
+            "ich"
           ],
           "correctAnswer": "schießt"
         },
         {
-          "id": "fill-v2-sports-8adaca81-s1-w0",
+          "id": "fill-v2-sports-8adaca81-s0-w0",
           "type": "fill-blank",
-          "question": "___ zwei Minuten zu spielen.",
+          "question": "Es ___ eins zu eins.",
           "options": [
-            "Noch",
-            "kostet",
-            "Hier"
+            "Reisenden",
+            "steht",
+            "Förderungen"
           ],
-          "correctAnswer": "Noch"
+          "correctAnswer": "steht"
         },
         {
           "id": "trans-v2-sports-8adaca81-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-sports-8adaca81-s3-w1",
+          "id": "fill-v2-sports-8adaca81-s2-w1",
           "type": "fill-blank",
-          "question": "Die Fans ___ vor Freude.",
+          "question": "Er ___ TOR!",
           "options": [
-            "Milch",
-            "schreien",
-            "Heute"
+            "reduziert",
+            "schießt",
+            "komische"
           ],
-          "correctAnswer": "schreien"
+          "correctAnswer": "schießt"
         },
         {
           "id": "fill-v2-sports-8adaca81-s1-w1",
           "type": "fill-blank",
           "question": "Noch ___ Minuten zu spielen.",
           "options": [
-            "Deutschland",
-            "zwei",
-            "Alle"
+            "soll",
+            "singen",
+            "zwei"
           ],
           "correctAnswer": "zwei"
         },

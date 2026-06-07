@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-culture-ca6cd99d-s3-w0",
+          "id": "fill-v2-culture-ca6cd99d-s0-w0",
           "type": "fill-blank",
-          "question": "___ Kind malt besser.",
+          "question": "Das ist ein ___ Quadrat.",
           "options": [
-            "fünfzig",
-            "Mein",
-            "alles"
+            "Auto",
+            "schnell",
+            "weißes"
           ],
-          "correctAnswer": "Mein"
+          "correctAnswer": "weißes"
         },
         {
           "id": "fill-v2-culture-ca6cd99d-s1-w0",
           "type": "fill-blank",
           "question": "Es ___ zwei Millionen Euro.",
           "options": [
-            "Parlament",
-            "gute",
-            "kostet"
+            "mal",
+            "kostet",
+            "drucke"
           ],
           "correctAnswer": "kostet"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-culture-ca6cd99d-s0-w1",
-          "type": "fill-blank",
-          "question": "Das ist ein weißes ___",
-          "options": [
-            "Quadrat",
-            "zwei",
-            "und"
-          ],
-          "correctAnswer": "Quadrat"
-        },
-        {
           "id": "fill-v2-culture-ca6cd99d-s1-w1",
           "type": "fill-blank",
           "question": "Es kostet ___ Millionen Euro.",
           "options": [
-            "bezahlen",
-            "möchte",
+            "Wiederholen",
+            "Sonne",
             "zwei"
           ],
           "correctAnswer": "zwei"
+        },
+        {
+          "id": "fill-v2-culture-ca6cd99d-s3-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ malt besser.",
+          "options": [
+            "Tomaten",
+            "sein",
+            "Kind"
+          ],
+          "correctAnswer": "Kind"
         },
         {
           "id": "trans-v2-culture-ca6cd99d-s2",

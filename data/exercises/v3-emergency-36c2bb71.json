@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergency-36c2bb71",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-36c2bb71-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "charmant",
+            "the",
+            "folgendes",
+            "tasten"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergency-36c2bb71-autobahn",
+          "type": "vocabulary",
+          "question": "What does \"Autobahn\" mean?",
+          "options": [
+            "highway",
+            "kostet",
+            "to go(compound)",
+            "möbel"
+          ],
+          "correctAnswer": "highway"
+        },
+        {
+          "id": "vocab-v3-emergency-36c2bb71-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "please",
+            "hart",
+            "spiele",
+            "bestelle"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-emergency-36c2bb71-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "reicht",
+            "verändert",
+            "ihn",
+            "an"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "fill-v3-emergency-36c2bb71-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Sie bitte einen Krankenwagen!",
+          "options": [
+            "Rufen",
+            "Legen",
+            "leite"
+          ],
+          "correctAnswer": "Rufen"
+        },
+        {
+          "id": "fill-v3-emergency-36c2bb71-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ einen Unfall auf der Autobahn.",
+          "options": [
+            "Preis",
+            "gibt",
+            "Brötchen"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "trans-v3-emergency-36c2bb71-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Please call an ambulance!\"",
+          "correctAnswer": "Rufen Sie bitte einen Krankenwagen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergency-36c2bb71-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "please",
+            "feuerwehr",
+            "internationale",
+            "prägt"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-emergency-36c2bb71-nächste",
+          "type": "vocabulary",
+          "question": "What does \"nächste\" mean?",
+          "options": [
+            "kräutern",
+            "he(compound)",
+            "he(compound)",
+            "nearest"
+          ],
+          "correctAnswer": "nearest"
+        },
+        {
+          "id": "vocab-v3-emergency-36c2bb71-notausgang",
+          "type": "vocabulary",
+          "question": "What does \"Notausgang\" mean?",
+          "options": [
+            "emergency exit",
+            "leer",
+            "kilowattstunden",
+            "gesundheitscheck"
+          ],
+          "correctAnswer": "emergency exit"
+        },
+        {
+          "id": "vocab-v3-emergency-36c2bb71-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "an",
+            "grundschule",
+            "kosten",
+            "you"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "fill-v3-emergency-36c2bb71-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo ist der nächste ___",
+          "options": [
+            "Engagement",
+            "Notausgang",
+            "richtig"
+          ],
+          "correctAnswer": "Notausgang"
+        },
+        {
+          "id": "fill-v3-emergency-36c2bb71-s1-w1",
+          "type": "fill-blank",
+          "question": "Es gibt ___ Unfall auf der Autobahn.",
+          "options": [
+            "einen",
+            "bekam",
+            "Förderungen"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "trans-v3-emergency-36c2bb71-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the nearest emergency exit?\"",
+          "correctAnswer": "Wo ist der nächste Notausgang?"
+        }
+      ]
+    }
+  ]
+}

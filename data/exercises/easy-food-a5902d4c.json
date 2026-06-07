@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Der ___ kostet fünf Euro hier.",
           "options": [
-            "zwei",
+            "Trennbare",
             "Kuchen",
-            "machen"
+            "nächste"
           ],
           "correctAnswer": "Kuchen"
         },
@@ -20,8 +20,8 @@
           "type": "fill-blank",
           "question": "Ich ___ zwei Kaffee bitte.",
           "options": [
-            "Klimagesetz",
-            "Danke",
+            "Folgendes",
+            "zusammen",
             "möchte"
           ],
           "correctAnswer": "möchte"
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-food-a5902d4c-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ___ Kaffee bitte.",
+          "options": [
+            "Geld",
+            "zwei",
+            "besteht"
+          ],
+          "correctAnswer": "zwei"
+        },
+        {
           "id": "fill-easy-food-a5902d4c-s3-w1",
           "type": "fill-blank",
           "question": "Wir kaufen ___ und Milch schnell.",
           "options": [
-            "Butter",
-            "das",
-            "und"
+            "alles",
+            "Reichtum",
+            "Butter"
           ],
           "correctAnswer": "Butter"
-        },
-        {
-          "id": "fill-easy-food-a5902d4c-s2-w1",
-          "type": "fill-blank",
-          "question": "Der Kuchen ___ fünf Euro hier.",
-          "options": [
-            "fünfzig",
-            "Gesetze",
-            "kostet"
-          ],
-          "correctAnswer": "kostet"
         },
         {
           "id": "trans-easy-food-a5902d4c-s2",

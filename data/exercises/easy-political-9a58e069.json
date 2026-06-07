@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-political-9a58e069-s0-w0",
+          "id": "fill-easy-political-9a58e069-s3-w0",
           "type": "fill-blank",
-          "question": "Die ___ wählen neue Politiker.",
+          "question": "___ Land hat eine eigene Regierung.",
           "options": [
-            "Bürger",
-            "Brötchen",
-            "auch"
+            "Tabletten",
+            "Jedes",
+            "größten"
           ],
-          "correctAnswer": "Bürger"
+          "correctAnswer": "Jedes"
         },
         {
-          "id": "fill-easy-political-9a58e069-s1-w0",
+          "id": "fill-easy-political-9a58e069-s2-w0",
           "type": "fill-blank",
-          "question": "Die ___ Union hat viele Länder.",
+          "question": "Das ___ ist für alle Menschen wichtig.",
           "options": [
-            "Europäische",
-            "schön",
-            "alles"
+            "Kantine",
+            "Geld",
+            "Staatliche"
           ],
-          "correctAnswer": "Europäische"
+          "correctAnswer": "Geld"
         },
         {
           "id": "trans-easy-political-9a58e069-s0",
@@ -43,8 +43,8 @@
           "question": "Die Europäische ___ hat viele Länder.",
           "options": [
             "Union",
-            "eine",
-            "frische"
+            "Zuhause",
+            "siebzig"
           ],
           "correctAnswer": "Union"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Jedes ___ hat eine eigene Regierung.",
           "options": [
-            "Parlament",
-            "Der",
-            "Land"
+            "Genitiv",
+            "Land",
+            "doch"
           ],
           "correctAnswer": "Land"
         },

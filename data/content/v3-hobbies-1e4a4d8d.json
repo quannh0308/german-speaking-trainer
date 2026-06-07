@@ -1,0 +1,175 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-hobbies-1e4a4d8d",
+    "sk": "META",
+    "id": "v3-hobbies-1e4a4d8d",
+    "title": "Kreativ sein",
+    "englishTitle": "Being Creative",
+    "topic": "hobbies",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 200,
+    "voiceId": "Vicki",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.301Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-hobbies-1e4a4d8d",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Jeder Mensch ist kreativ auf seine Art.",
+      "englishTranslation": "Every person is creative in their own way.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Mensch",
+          "english": "mensch",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kreativ",
+          "english": "kreativ",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "seine",
+          "english": "seine",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Art.",
+          "english": "art",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-1e4a4d8d",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Fang einfach an, egal wie es aussieht.",
+      "englishTranslation": "Just start, no matter how it looks.",
+      "words": [
+        {
+          "german": "Fang",
+          "english": "fang",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "einfach",
+          "english": "einfach",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "an,",
+          "english": "at",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "egal",
+          "english": "egal",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wie",
+          "english": "how",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "es",
+          "english": "es",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "aussieht.",
+          "english": "aussieht",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-hobbies-1e4a4d8d",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Prozess zählt, nicht das Ergebnis.",
+      "englishTranslation": "The process counts, not the result.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Prozess",
+          "english": "prozess",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zählt,",
+          "english": "zählt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nicht",
+          "english": "not",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Ergebnis.",
+          "english": "ergebnis",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

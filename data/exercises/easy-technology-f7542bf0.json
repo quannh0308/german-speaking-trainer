@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-technology-f7542bf0-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ steht auf dem Tisch.",
+          "options": [
+            "Computer",
+            "Möbel",
+            "dass"
+          ],
+          "correctAnswer": "Computer"
+        },
+        {
           "id": "fill-easy-technology-f7542bf0-s1-w0",
           "type": "fill-blank",
           "question": "Ich ___ Dinge im Internet.",
           "options": [
             "kaufe",
-            "Haben",
-            "ich"
+            "Wickeln",
+            "Das"
           ],
           "correctAnswer": "kaufe"
-        },
-        {
-          "id": "fill-easy-technology-f7542bf0-s2-w0",
-          "type": "fill-blank",
-          "question": "Der ___ steht auf dem Tisch.",
-          "options": [
-            "Parteien",
-            "sprechen",
-            "Computer"
-          ],
-          "correctAnswer": "Computer"
         },
         {
           "id": "trans-easy-technology-f7542bf0-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-technology-f7542bf0-s3-w1",
-          "type": "fill-blank",
-          "question": "Die Musik ___ schnell herunter.",
-          "options": [
-            "Guten",
-            "einen",
-            "lädt"
-          ],
-          "correctAnswer": "lädt"
-        },
-        {
           "id": "fill-easy-technology-f7542bf0-s2-w1",
           "type": "fill-blank",
           "question": "Der Computer ___ auf dem Tisch.",
           "options": [
-            "Tag",
             "steht",
-            "wollen"
+            "jedem",
+            "Werbungskosten"
           ],
           "correctAnswer": "steht"
+        },
+        {
+          "id": "fill-easy-technology-f7542bf0-s0-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ hat viele Apps.",
+          "options": [
+            "Tür",
+            "tut",
+            "Handy"
+          ],
+          "correctAnswer": "Handy"
         },
         {
           "id": "trans-easy-technology-f7542bf0-s2",

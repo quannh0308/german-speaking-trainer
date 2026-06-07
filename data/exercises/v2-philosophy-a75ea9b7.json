@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "___ fragt nicht nach Gründen.",
           "options": [
-            "möchte",
-            "Liebe",
-            "Brötchen"
+            "Dreifachverglasung",
+            "ihm",
+            "Liebe"
           ],
           "correctAnswer": "Liebe"
         },
         {
-          "id": "fill-v2-philosophy-a75ea9b7-s2-w0",
+          "id": "fill-v2-philosophy-a75ea9b7-s1-w0",
           "type": "fill-blank",
-          "question": "___ bleibt sie für immer.",
+          "question": "Sie ___ wann sie will.",
           "options": [
-            "Bundestag",
-            "bitte",
-            "Manchmal"
+            "Beide",
+            "Konzert",
+            "kommt"
           ],
-          "correctAnswer": "Manchmal"
+          "correctAnswer": "kommt"
         },
         {
           "id": "trans-v2-philosophy-a75ea9b7-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Manchmal ___ sie für immer.",
           "options": [
+            "Obst",
             "bleibt",
-            "sprechen",
-            "Brötchen"
+            "gestalte"
           ],
           "correctAnswer": "bleibt"
         },
@@ -53,8 +53,8 @@
           "type": "fill-blank",
           "question": "Sie kommt ___ sie will.",
           "options": [
-            "von",
-            "über",
+            "stieg",
+            "Unterlagen",
             "wann"
           ],
           "correctAnswer": "wann"

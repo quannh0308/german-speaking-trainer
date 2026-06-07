@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-31d9ae6b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-31d9ae6b-stehe",
+          "type": "vocabulary",
+          "question": "What does \"stehe\" mean?",
+          "options": [
+            "geräusche",
+            "stehe",
+            "überstunden",
+            "welche"
+          ],
+          "correctAnswer": "stehe"
+        },
+        {
+          "id": "vocab-v3-transportation-31d9ae6b-mann",
+          "type": "vocabulary",
+          "question": "What does \"Mann\" mean?",
+          "options": [
+            "erinnerungen",
+            "beträge",
+            "zusammen",
+            "mann"
+          ],
+          "correctAnswer": "mann"
+        },
+        {
+          "id": "vocab-v3-transportation-31d9ae6b-mir",
+          "type": "vocabulary",
+          "question": "What does \"mir\" mean?",
+          "options": [
+            "bewegt",
+            "mir",
+            "pause",
+            "geduld"
+          ],
+          "correctAnswer": "mir"
+        },
+        {
+          "id": "vocab-v3-transportation-31d9ae6b-seit",
+          "type": "vocabulary",
+          "question": "What does \"Seit\" mean?",
+          "options": [
+            "hart",
+            "seit",
+            "energieausweis",
+            "verstehe"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "fill-v3-transportation-31d9ae6b-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ sagt noch fünfzig Minuten.",
+          "options": [
+            "äußerst",
+            "Navi",
+            "öffne"
+          ],
+          "correctAnswer": "Navi"
+        },
+        {
+          "id": "fill-v3-transportation-31d9ae6b-s3-w0",
+          "type": "fill-blank",
+          "question": "___ sollte ich auch was essen.",
+          "options": [
+            "Immatrikulation",
+            "öffnen",
+            "Vielleicht"
+          ],
+          "correctAnswer": "Vielleicht"
+        },
+        {
+          "id": "trans-v3-transportation-31d9ae6b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I've been stuck on the highway for an hour.\"",
+          "correctAnswer": "Seit einer Stunde stehe ich auf der Autobahn."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-31d9ae6b-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "play",
+            "I",
+            "spiegel",
+            "why"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-transportation-31d9ae6b-stunde",
+          "type": "vocabulary",
+          "question": "What does \"Stunde\" mean?",
+          "options": [
+            "stunde",
+            "find",
+            "teacher",
+            "wärmeverlust"
+          ],
+          "correctAnswer": "stunde"
+        },
+        {
+          "id": "vocab-v3-transportation-31d9ae6b-vielleicht",
+          "type": "vocabulary",
+          "question": "What does \"Vielleicht\" mean?",
+          "options": [
+            "a",
+            "vielleicht",
+            "must",
+            "to go(compound)"
+          ],
+          "correctAnswer": "vielleicht"
+        },
+        {
+          "id": "vocab-v3-transportation-31d9ae6b-auto",
+          "type": "vocabulary",
+          "question": "What does \"Auto.\" mean?",
+          "options": [
+            "car",
+            "neues",
+            "to play",
+            "he(compound)"
+          ],
+          "correctAnswer": "car"
+        },
+        {
+          "id": "fill-v3-transportation-31d9ae6b-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Mann ___ mir isst sein Mittagessen im Auto.",
+          "options": [
+            "Verspätung",
+            "leite",
+            "neben"
+          ],
+          "correctAnswer": "neben"
+        },
+        {
+          "id": "fill-v3-transportation-31d9ae6b-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Navi ___ noch fünfzig Minuten.",
+          "options": [
+            "Budget",
+            "Qualität",
+            "sagt"
+          ],
+          "correctAnswer": "sagt"
+        },
+        {
+          "id": "trans-v3-transportation-31d9ae6b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The man next to me is eating his lunch in the car.\"",
+          "correctAnswer": "Der Mann neben mir isst sein Mittagessen im Auto."
+        }
+      ]
+    }
+  ]
+}

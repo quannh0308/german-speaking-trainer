@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-fbeb636a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-fbeb636a-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "noten",
+            "the",
+            "frühstück",
+            "marktplatz"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-hobbies-fbeb636a-worte",
+          "type": "vocabulary",
+          "question": "What does \"Worte\" mean?",
+          "options": [
+            "worte",
+            "nächstes",
+            "alles",
+            "trinke"
+          ],
+          "correctAnswer": "worte"
+        },
+        {
+          "id": "vocab-v3-hobbies-fbeb636a-verliere",
+          "type": "vocabulary",
+          "question": "What does \"verliere\" mean?",
+          "options": [
+            "verliere",
+            "misst",
+            "to give(compound)",
+            "karte"
+          ],
+          "correctAnswer": "verliere"
+        },
+        {
+          "id": "vocab-v3-hobbies-fbeb636a-der",
+          "type": "vocabulary",
+          "question": "What does \"der\" mean?",
+          "options": [
+            "the",
+            "schaffen",
+            "getrunken",
+            "aus"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-hobbies-fbeb636a-s2-w0",
+          "type": "fill-blank",
+          "question": "In der ___ verliere ich mich und finde mich zugleich.",
+          "options": [
+            "Musik",
+            "rettest",
+            "gerne"
+          ],
+          "correctAnswer": "Musik"
+        },
+        {
+          "id": "fill-v3-hobbies-fbeb636a-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Ton erzählt was Worte nicht können.",
+          "options": [
+            "Kilometer",
+            "Jeder",
+            "Tasten"
+          ],
+          "correctAnswer": "Jeder"
+        },
+        {
+          "id": "trans-v3-hobbies-fbeb636a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The keys wait quietly for my fingers.\"",
+          "correctAnswer": "Die Tasten warten still auf meine Finger."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-fbeb636a-verliere",
+          "type": "vocabulary",
+          "question": "What does \"verliere\" mean?",
+          "options": [
+            "verliere",
+            "apartment",
+            "gedanken",
+            "kostet"
+          ],
+          "correctAnswer": "verliere"
+        },
+        {
+          "id": "vocab-v3-hobbies-fbeb636a-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "eingriff",
+            "mich",
+            "vierhundert",
+            "treffen"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "vocab-v3-hobbies-fbeb636a-zugleich",
+          "type": "vocabulary",
+          "question": "What does \"zugleich.\" mean?",
+          "options": [
+            "läuft",
+            "he(compound)",
+            "gegenstände",
+            "I(compound)"
+          ],
+          "correctAnswer": "I(compound)"
+        },
+        {
+          "id": "vocab-v3-hobbies-fbeb636a-ton",
+          "type": "vocabulary",
+          "question": "What does \"Ton\" mean?",
+          "options": [
+            "echtes",
+            "ärztliche",
+            "mir",
+            "ton"
+          ],
+          "correctAnswer": "ton"
+        },
+        {
+          "id": "fill-v3-hobbies-fbeb636a-s1-w1",
+          "type": "fill-blank",
+          "question": "Jeder Ton ___ was Worte nicht können.",
+          "options": [
+            "erzählt",
+            "zuerst",
+            "Schnecken"
+          ],
+          "correctAnswer": "erzählt"
+        },
+        {
+          "id": "fill-v3-hobbies-fbeb636a-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Tasten ___ still auf meine Finger.",
+          "options": [
+            "beim",
+            "warten",
+            "liebe"
+          ],
+          "correctAnswer": "warten"
+        },
+        {
+          "id": "trans-v3-hobbies-fbeb636a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"In music I lose myself and find myself at the same time.\"",
+          "correctAnswer": "In der Musik verliere ich mich und finde mich zugleich."
+        }
+      ]
+    }
+  ]
+}

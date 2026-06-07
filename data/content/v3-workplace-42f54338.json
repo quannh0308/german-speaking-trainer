@@ -1,0 +1,187 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-workplace-42f54338",
+    "sk": "META",
+    "id": "v3-workplace-42f54338",
+    "title": "Feierabend",
+    "englishTitle": "End of Work",
+    "topic": "workplace",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 220,
+    "voiceId": "Hannah",
+    "tone": "poetic",
+    "createdAt": "2026-06-07T18:09:02.284Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-workplace-42f54338",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Uhr schlägt sechs und die Gedanken fliegen davon.",
+      "englishTranslation": "The clock strikes six and thoughts fly away.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Uhr",
+          "english": "uhr",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schlägt",
+          "english": "schlägt",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sechs",
+          "english": "sechs",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Gedanken",
+          "english": "gedanken",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "fliegen",
+          "english": "fliegen",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "davon.",
+          "english": "davon",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-42f54338",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Schreibtisch ruht bis morgen still.",
+      "englishTranslation": "The desk rests quietly until tomorrow.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schreibtisch",
+          "english": "schreibtisch",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ruht",
+          "english": "ruht",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "bis",
+          "english": "bis",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "morgen",
+          "english": "tomorrow",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "still.",
+          "english": "still",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-42f54338",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Draußen wartet das Leben in bunten Farben.",
+      "englishTranslation": "Outside life waits in colorful hues.",
+      "words": [
+        {
+          "german": "Draußen",
+          "english": "draußen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wartet",
+          "english": "wartet",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Leben",
+          "english": "leben",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "bunten",
+          "english": "bunten",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Farben.",
+          "english": "farben",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

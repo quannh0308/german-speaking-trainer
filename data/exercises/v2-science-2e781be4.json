@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ regnet es den ganzen Tag.",
           "options": [
+            "Elternzeit",
             "Heute",
-            "Lösung",
-            "frische"
+            "tropft"
           ],
           "correctAnswer": "Heute"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ kommt die Sonne zurück.",
           "options": [
-            "Morgen",
-            "Milch",
-            "Tag"
+            "Band",
+            "ETF-Sparpläne",
+            "Morgen"
           ],
           "correctAnswer": "Morgen"
         },
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Der Wind ___ stärker am Abend.",
           "options": [
-            "Kann",
             "wird",
-            "müssen"
+            "fehlenden",
+            "gehe"
           ],
           "correctAnswer": "wird"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Morgen ___ die Sonne zurück.",
           "options": [
-            "zwei",
-            "Bundestag",
-            "kommt"
+            "schnell",
+            "kommt",
+            "hinein"
           ],
           "correctAnswer": "kommt"
         },

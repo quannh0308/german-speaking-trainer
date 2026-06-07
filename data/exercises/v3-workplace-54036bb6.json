@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-54036bb6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-54036bb6-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "tage",
+            "a",
+            "beträge",
+            "uns"
+          ],
+          "correctAnswer": "uns"
+        },
+        {
+          "id": "vocab-v3-workplace-54036bb6-erzählen",
+          "type": "vocabulary",
+          "question": "What does \"Erzählen\" mean?",
+          "options": [
+            "erzählen",
+            "he(compound)",
+            "gemüse",
+            "benötigen"
+          ],
+          "correctAnswer": "erzählen"
+        },
+        {
+          "id": "vocab-v3-workplace-54036bb6-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "uns",
+            "luft",
+            "brauche",
+            "neighbor"
+          ],
+          "correctAnswer": "uns"
+        },
+        {
+          "id": "vocab-v3-workplace-54036bb6-fragen",
+          "type": "vocabulary",
+          "question": "What does \"Fragen\" mean?",
+          "options": [
+            "spiele",
+            "kreativ",
+            "why",
+            "fragen"
+          ],
+          "correctAnswer": "fragen"
+        },
+        {
+          "id": "fill-v3-workplace-54036bb6-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Sie noch Fragen an uns?",
+          "options": [
+            "Landschaft",
+            "Haben",
+            "Möglichkeiten"
+          ],
+          "correctAnswer": "Haben"
+        },
+        {
+          "id": "fill-v3-workplace-54036bb6-s2-w0",
+          "type": "fill-blank",
+          "question": "Was ___ Ihre größten Stärken?",
+          "options": [
+            "perfekte",
+            "sind",
+            "anderen"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "trans-v3-workplace-54036bb6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Tell us something about yourself.\"",
+          "correctAnswer": "Erzählen Sie uns etwas über sich selbst."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-54036bb6-selbst",
+          "type": "vocabulary",
+          "question": "What does \"selbst.\" mean?",
+          "options": [
+            "selbst",
+            "abend",
+            "danach",
+            "doch"
+          ],
+          "correctAnswer": "selbst"
+        },
+        {
+          "id": "vocab-v3-workplace-54036bb6-erzählen",
+          "type": "vocabulary",
+          "question": "What does \"Erzählen\" mean?",
+          "options": [
+            "dativ",
+            "leer",
+            "girokonto",
+            "erzählen"
+          ],
+          "correctAnswer": "erzählen"
+        },
+        {
+          "id": "vocab-v3-workplace-54036bb6-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns?\" mean?",
+          "options": [
+            "schaffen",
+            "brauchen",
+            "uns",
+            "nadel"
+          ],
+          "correctAnswer": "uns"
+        },
+        {
+          "id": "vocab-v3-workplace-54036bb6-noch",
+          "type": "vocabulary",
+          "question": "What does \"noch\" mean?",
+          "options": [
+            "gesehen",
+            "still",
+            "he(compound)",
+            "tomorrow"
+          ],
+          "correctAnswer": "still"
+        },
+        {
+          "id": "fill-v3-workplace-54036bb6-s3-w1",
+          "type": "fill-blank",
+          "question": "Haben Sie ___ Fragen an uns?",
+          "options": [
+            "noch",
+            "mehr",
+            "Sanierungen"
+          ],
+          "correctAnswer": "noch"
+        },
+        {
+          "id": "fill-v3-workplace-54036bb6-s0-w1",
+          "type": "fill-blank",
+          "question": "Erzählen Sie uns ___ über sich selbst.",
+          "options": [
+            "Händler",
+            "fehlenden",
+            "etwas"
+          ],
+          "correctAnswer": "etwas"
+        },
+        {
+          "id": "trans-v3-workplace-54036bb6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"What are your greatest strengths?\"",
+          "correctAnswer": "Was sind Ihre größten Stärken?"
+        }
+      ]
+    }
+  ]
+}

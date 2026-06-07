@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-c88efc04",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-c88efc04-nicht",
+          "type": "vocabulary",
+          "question": "What does \"nicht.\" mean?",
+          "options": [
+            "beglaubigte",
+            "stille",
+            "not",
+            "bier"
+          ],
+          "correctAnswer": "not"
+        },
+        {
+          "id": "vocab-v3-relationships-c88efc04-darüber",
+          "type": "vocabulary",
+          "question": "What does \"darüber.\" mean?",
+          "options": [
+            "nun",
+            "nervös",
+            "he(compound)",
+            "okay"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-relationships-c88efc04-sachen",
+          "type": "vocabulary",
+          "question": "What does \"Sachen\" mean?",
+          "options": [
+            "meetings",
+            "meisten",
+            "tut",
+            "sachen"
+          ],
+          "correctAnswer": "sachen"
+        },
+        {
+          "id": "vocab-v3-relationships-c88efc04-ruhe",
+          "type": "vocabulary",
+          "question": "What does \"Ruhe\" mean?",
+          "options": [
+            "ruhe",
+            "ersparnisse",
+            "konjunktiv",
+            "verstehe"
+          ],
+          "correctAnswer": "ruhe"
+        },
+        {
+          "id": "fill-v3-relationships-c88efc04-s2-w0",
+          "type": "fill-blank",
+          "question": "___ reden wir in Ruhe darüber.",
+          "options": [
+            "Okay",
+            "gestürzt",
+            "Ich"
+          ],
+          "correctAnswer": "Okay"
+        },
+        {
+          "id": "fill-v3-relationships-c88efc04-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ doch gar nicht.",
+          "options": [
+            "schlägt",
+            "meinen",
+            "stimmt"
+          ],
+          "correctAnswer": "stimmt"
+        },
+        {
+          "id": "trans-v3-relationships-c88efc04-s0",
+          "type": "listening",
+          "question": "Translate to German: \"You always leave your stuff lying around everywhere!\"",
+          "correctAnswer": "Du lässt immer deine Sachen überall liegen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-c88efc04-lässt",
+          "type": "vocabulary",
+          "question": "What does \"lässt\" mean?",
+          "options": [
+            "lässt",
+            "beim",
+            "zehn",
+            "still"
+          ],
+          "correctAnswer": "lässt"
+        },
+        {
+          "id": "vocab-v3-relationships-c88efc04-stimmt",
+          "type": "vocabulary",
+          "question": "What does \"stimmt\" mean?",
+          "options": [
+            "regal",
+            "ärztliche",
+            "he(compound)",
+            "stimmt"
+          ],
+          "correctAnswer": "stimmt"
+        },
+        {
+          "id": "vocab-v3-relationships-c88efc04-doch",
+          "type": "vocabulary",
+          "question": "What does \"doch\" mean?",
+          "options": [
+            "beim",
+            "the",
+            "bill",
+            "doch"
+          ],
+          "correctAnswer": "doch"
+        },
+        {
+          "id": "vocab-v3-relationships-c88efc04-überall",
+          "type": "vocabulary",
+          "question": "What does \"überall\" mean?",
+          "options": [
+            "überall",
+            "daily",
+            "zuhören",
+            "monatlichen"
+          ],
+          "correctAnswer": "überall"
+        },
+        {
+          "id": "fill-v3-relationships-c88efc04-s0-w1",
+          "type": "fill-blank",
+          "question": "Du lässt ___ deine Sachen überall liegen!",
+          "options": [
+            "spinnt",
+            "rufen",
+            "immer"
+          ],
+          "correctAnswer": "immer"
+        },
+        {
+          "id": "fill-v3-relationships-c88efc04-s1-w1",
+          "type": "fill-blank",
+          "question": "Das stimmt ___ gar nicht.",
+          "options": [
+            "fährt",
+            "doch",
+            "beliebteste"
+          ],
+          "correctAnswer": "doch"
+        },
+        {
+          "id": "trans-v3-relationships-c88efc04-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Okay, let's talk about it calmly.\"",
+          "correctAnswer": "Okay, reden wir in Ruhe darüber."
+        }
+      ]
+    }
+  ]
+}

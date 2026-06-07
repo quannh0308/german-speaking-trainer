@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-68eb4f9d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-68eb4f9d-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "sale",
+            "überall",
+            "still",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-68eb4f9d-immer",
+          "type": "vocabulary",
+          "question": "What does \"immer:\" mean?",
+          "options": [
+            "always",
+            "eis",
+            "herrscht",
+            "gleichzeitig"
+          ],
+          "correctAnswer": "always"
+        },
+        {
+          "id": "vocab-v3-healthcare-68eb4f9d-meine",
+          "type": "vocabulary",
+          "question": "What does \"Meine\" mean?",
+          "options": [
+            "meine",
+            "drei",
+            "he(compound)",
+            "überstunden"
+          ],
+          "correctAnswer": "meine"
+        },
+        {
+          "id": "vocab-v3-healthcare-68eb4f9d-geheimnis",
+          "type": "vocabulary",
+          "question": "What does \"Geheimnis\" mean?",
+          "options": [
+            "geheimnis",
+            "hauptstraße",
+            "zuerst",
+            "a"
+          ],
+          "correctAnswer": "geheimnis"
+        },
+        {
+          "id": "fill-v3-healthcare-68eb4f9d-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Großmutter wurde neunzig Jahre alt.",
+          "options": [
+            "ungefähr",
+            "Konzert",
+            "Meine"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-v3-healthcare-68eb4f9d-s2-w0",
+          "type": "fill-blank",
+          "question": "Sie ___ immer: Bewegung ist die beste Medizin.",
+          "options": [
+            "früher",
+            "Kilowattstunden",
+            "sagte"
+          ],
+          "correctAnswer": "sagte"
+        },
+        {
+          "id": "trans-v3-healthcare-68eb4f9d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My grandmother lived to be ninety years old.\"",
+          "correctAnswer": "Meine Großmutter wurde neunzig Jahre alt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-68eb4f9d-meine",
+          "type": "vocabulary",
+          "question": "What does \"Meine\" mean?",
+          "options": [
+            "bringen",
+            "meine",
+            "licht",
+            "monatelang"
+          ],
+          "correctAnswer": "meine"
+        },
+        {
+          "id": "vocab-v3-healthcare-68eb4f9d-großmutter",
+          "type": "vocabulary",
+          "question": "What does \"Großmutter\" mean?",
+          "options": [
+            "he(compound)",
+            "frau",
+            "dieses",
+            "entdeckte"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-healthcare-68eb4f9d-immer",
+          "type": "vocabulary",
+          "question": "What does \"immer:\" mean?",
+          "options": [
+            "hin",
+            "farben",
+            "hauptstraße",
+            "always"
+          ],
+          "correctAnswer": "always"
+        },
+        {
+          "id": "vocab-v3-healthcare-68eb4f9d-war",
+          "type": "vocabulary",
+          "question": "What does \"war\" mean?",
+          "options": [
+            "war",
+            "fang",
+            "yesterday",
+            "the"
+          ],
+          "correctAnswer": "war"
+        },
+        {
+          "id": "fill-v3-healthcare-68eb4f9d-s2-w1",
+          "type": "fill-blank",
+          "question": "Sie sagte ___ Bewegung ist die beste Medizin.",
+          "options": [
+            "immer:",
+            "Guten",
+            "reklamieren"
+          ],
+          "correctAnswer": "immer:"
+        },
+        {
+          "id": "fill-v3-healthcare-68eb4f9d-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich versuche ___ Beispiel zu folgen.",
+          "options": [
+            "Bank",
+            "ihrem",
+            "kleines"
+          ],
+          "correctAnswer": "ihrem"
+        },
+        {
+          "id": "trans-v3-healthcare-68eb4f9d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"She always said: exercise is the best medicine.\"",
+          "correctAnswer": "Sie sagte immer: Bewegung ist die beste Medizin."
+        }
+      ]
+    }
+  ]
+}

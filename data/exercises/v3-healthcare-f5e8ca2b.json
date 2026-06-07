@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-f5e8ca2b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-f5e8ca2b-läuft",
+          "type": "vocabulary",
+          "question": "What does \"läuft\" mean?",
+          "options": [
+            "he(compound)",
+            "herum",
+            "läuft",
+            "alles"
+          ],
+          "correctAnswer": "läuft"
+        },
+        {
+          "id": "vocab-v3-healthcare-f5e8ca2b-tee",
+          "type": "vocabulary",
+          "question": "What does \"Tee\" mean?",
+          "options": [
+            "erwartet",
+            "eis",
+            "tee",
+            "She/They"
+          ],
+          "correctAnswer": "tee"
+        },
+        {
+          "id": "vocab-v3-healthcare-f5e8ca2b-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "wird",
+            "I",
+            "aus",
+            "etwas"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-f5e8ca2b-honig",
+          "type": "vocabulary",
+          "question": "What does \"Honig.\" mean?",
+          "options": [
+            "krieg",
+            "werbungskosten",
+            "honig",
+            "monatlichen"
+          ],
+          "correctAnswer": "honig"
+        },
+        {
+          "id": "fill-v3-healthcare-f5e8ca2b-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Nase läuft die ganze Zeit.",
+          "options": [
+            "Meine",
+            "vor",
+            "dir"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-v3-healthcare-f5e8ca2b-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ich bin total erkältet.",
+          "options": [
+            "reklamieren",
+            "Mann",
+            "durchschnittliche"
+          ],
+          "correctAnswer": "Mann"
+        },
+        {
+          "id": "trans-v3-healthcare-f5e8ca2b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Man, I have a total cold.\"",
+          "correctAnswer": "Mann, ich bin total erkältet."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-f5e8ca2b-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit\" mean?",
+          "options": [
+            "with",
+            "abgabe",
+            "reisenden",
+            "sollte"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-healthcare-f5e8ca2b-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "stunde",
+            "nun",
+            "to give(compound)",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-f5e8ca2b-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "mal",
+            "bei",
+            "I",
+            "schaden"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-f5e8ca2b-trinke",
+          "type": "vocabulary",
+          "question": "What does \"trinke\" mean?",
+          "options": [
+            "möglichkeiten",
+            "niemals",
+            "trinke",
+            "liebe"
+          ],
+          "correctAnswer": "trinke"
+        },
+        {
+          "id": "fill-v3-healthcare-f5e8ca2b-s1-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ läuft die ganze Zeit.",
+          "options": [
+            "Nase",
+            "wächst",
+            "diesen"
+          ],
+          "correctAnswer": "Nase"
+        },
+        {
+          "id": "fill-v3-healthcare-f5e8ca2b-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich trinke ___ Tee mit Honig.",
+          "options": [
+            "anrufen",
+            "heißen",
+            "Sale"
+          ],
+          "correctAnswer": "heißen"
+        },
+        {
+          "id": "trans-v3-healthcare-f5e8ca2b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I'm drinking hot tea with honey.\"",
+          "correctAnswer": "Ich trinke heißen Tee mit Honig."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-finance-e0bb5121",
+    "sk": "META",
+    "id": "v3-finance-e0bb5121",
+    "title": "Pleite am Monatsende",
+    "englishTitle": "Broke at Month End",
+    "topic": "finance",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 180,
+    "voiceId": "Hannah",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.303Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-finance-e0bb5121",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Noch fünf Tage bis zum Gehalt.",
+      "englishTranslation": "Five more days until payday.",
+      "words": [
+        {
+          "german": "Noch",
+          "english": "still",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fünf",
+          "english": "fünf",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Tage",
+          "english": "tage",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "bis",
+          "english": "bis",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zum",
+          "english": "zum",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Gehalt.",
+          "english": "salary",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-finance-e0bb5121",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Im Kühlschrank ist nur noch Senf.",
+      "englishTranslation": "There's only mustard left in the fridge.",
+      "words": [
+        {
+          "german": "Im",
+          "english": "im",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Kühlschrank",
+          "english": "kühlschrank",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nur",
+          "english": "nur",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "noch",
+          "english": "still",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Senf.",
+          "english": "senf",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-finance-e0bb5121",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wo ist das ganze Geld hin?",
+      "englishTranslation": "Where did all the money go?",
+      "words": [
+        {
+          "german": "Wo",
+          "english": "where",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ganze",
+          "english": "ganze",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Geld",
+          "english": "money",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "hin?",
+          "english": "hin",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

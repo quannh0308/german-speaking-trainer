@@ -1,0 +1,163 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relationships-c88efc04",
+    "sk": "META",
+    "id": "v3-relationships-c88efc04",
+    "title": "Streit mit dem Mitbewohner",
+    "englishTitle": "Fight with Roommate",
+    "topic": "relationships",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 180,
+    "voiceId": "Daniel",
+    "tone": "informal",
+    "createdAt": "2026-06-07T18:09:02.296Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relationships-c88efc04",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Du lässt immer deine Sachen überall liegen!",
+      "englishTranslation": "You always leave your stuff lying around everywhere!",
+      "words": [
+        {
+          "german": "Du",
+          "english": "You",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "lässt",
+          "english": "lässt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "immer",
+          "english": "always",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "deine",
+          "english": "deine",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sachen",
+          "english": "sachen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "überall",
+          "english": "überall",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "liegen!",
+          "english": "liegen",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-c88efc04",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das stimmt doch gar nicht.",
+      "englishTranslation": "That's not true at all.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "stimmt",
+          "english": "stimmt",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "doch",
+          "english": "doch",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gar",
+          "english": "gar",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "nicht.",
+          "english": "not",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-c88efc04",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Okay, reden wir in Ruhe darüber.",
+      "englishTranslation": "Okay, let's talk about it calmly.",
+      "words": [
+        {
+          "german": "Okay,",
+          "english": "okay",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "reden",
+          "english": "reden",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Ruhe",
+          "english": "ruhe",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "darüber.",
+          "english": "he(compound)",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

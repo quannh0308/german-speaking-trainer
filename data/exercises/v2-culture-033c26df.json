@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-culture-033c26df-s1-w0",
-          "type": "fill-blank",
-          "question": "Ein ___ aus Deutschland gewinnt.",
-          "options": [
-            "Guten",
-            "kostet",
-            "Film"
-          ],
-          "correctAnswer": "Film"
-        },
-        {
           "id": "fill-v2-culture-033c26df-s0-w0",
           "type": "fill-blank",
           "question": "Das ___ Museum eröffnet morgen.",
           "options": [
-            "Guten",
-            "gute",
+            "Deutsch",
+            "vergessene",
             "neue"
           ],
           "correctAnswer": "neue"
+        },
+        {
+          "id": "fill-v2-culture-033c26df-s1-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ aus Deutschland gewinnt.",
+          "options": [
+            "Erstattung",
+            "Film",
+            "Spiegel"
+          ],
+          "correctAnswer": "Film"
         },
         {
           "id": "trans-v2-culture-033c26df-s0",
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Ein Film aus ___ gewinnt.",
           "options": [
-            "Deutschland",
-            "gute",
-            "Brötchen"
+            "innerhalb",
+            "freundlich",
+            "Deutschland"
           ],
           "correctAnswer": "Deutschland"
         },
         {
-          "id": "fill-v2-culture-033c26df-s2-w1",
+          "id": "fill-v2-culture-033c26df-s0-w1",
           "type": "fill-blank",
-          "question": "Das Theaterfestival ___ im Juni.",
+          "question": "Das neue ___ eröffnet morgen.",
           "options": [
-            "Guten",
-            "beginnt",
-            "Milch"
+            "Händler",
+            "Museum",
+            "geplant"
           ],
-          "correctAnswer": "beginnt"
+          "correctAnswer": "Museum"
         },
         {
           "id": "trans-v2-culture-033c26df-s2",

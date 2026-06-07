@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-56191fe6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-56191fe6-fast",
+          "type": "vocabulary",
+          "question": "What does \"fast\" mean?",
+          "options": [
+            "fast",
+            "he(compound)",
+            "welt",
+            "dieses"
+          ],
+          "correctAnswer": "fast"
+        },
+        {
+          "id": "vocab-v3-shopping-56191fe6-internet",
+          "type": "vocabulary",
+          "question": "What does \"Internet.\" mean?",
+          "options": [
+            "früh",
+            "internet",
+            "langsam",
+            "sonnenlicht"
+          ],
+          "correctAnswer": "internet"
+        },
+        {
+          "id": "vocab-v3-shopping-56191fe6-nächsten",
+          "type": "vocabulary",
+          "question": "What does \"nächsten\" mean?",
+          "options": [
+            "nächsten",
+            "formular",
+            "bringt",
+            "kreativ"
+          ],
+          "correctAnswer": "nächsten"
+        },
+        {
+          "id": "vocab-v3-shopping-56191fe6-tag",
+          "type": "vocabulary",
+          "question": "What does \"Tag.\" mean?",
+          "options": [
+            "passiert",
+            "ton",
+            "tag",
+            "accident"
+          ],
+          "correctAnswer": "tag"
+        },
+        {
+          "id": "fill-v3-shopping-56191fe6-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ fast alles im Internet.",
+          "options": [
+            "Pause",
+            "bestelle",
+            "Vereinsleben"
+          ],
+          "correctAnswer": "bestelle"
+        },
+        {
+          "id": "fill-v3-shopping-56191fe6-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ kommt meistens am nächsten Tag.",
+          "options": [
+            "Engagement",
+            "kostet",
+            "Lieferung"
+          ],
+          "correctAnswer": "Lieferung"
+        },
+        {
+          "id": "trans-v3-shopping-56191fe6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I order almost everything online.\"",
+          "correctAnswer": "Ich bestelle fast alles im Internet."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-56191fe6-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "vorfall",
+            "meine",
+            "now",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-shopping-56191fe6-internet",
+          "type": "vocabulary",
+          "question": "What does \"Internet.\" mean?",
+          "options": [
+            "internet",
+            "fragen",
+            "aus",
+            "erreichbar"
+          ],
+          "correctAnswer": "internet"
+        },
+        {
+          "id": "vocab-v3-shopping-56191fe6-alles",
+          "type": "vocabulary",
+          "question": "What does \"alles\" mean?",
+          "options": [
+            "brauche",
+            "alles",
+            "sei",
+            "aus"
+          ],
+          "correctAnswer": "alles"
+        },
+        {
+          "id": "vocab-v3-shopping-56191fe6-kostenlos",
+          "type": "vocabulary",
+          "question": "What does \"kostenlos.\" mean?",
+          "options": [
+            "bot",
+            "freundlichen",
+            "kostenlos",
+            "zeit"
+          ],
+          "correctAnswer": "kostenlos"
+        },
+        {
+          "id": "fill-v3-shopping-56191fe6-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Lieferung ___ meistens am nächsten Tag.",
+          "options": [
+            "Fragen",
+            "greift",
+            "kommt"
+          ],
+          "correctAnswer": "kommt"
+        },
+        {
+          "id": "fill-v3-shopping-56191fe6-s2-w1",
+          "type": "fill-blank",
+          "question": "Rücksendung ist zum ___ kostenlos.",
+          "options": [
+            "beginnt",
+            "Noten",
+            "Glück"
+          ],
+          "correctAnswer": "Glück"
+        },
+        {
+          "id": "trans-v3-shopping-56191fe6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Returns are luckily free.\"",
+          "correctAnswer": "Rücksendung ist zum Glück kostenlos."
+        }
+      ]
+    }
+  ]
+}

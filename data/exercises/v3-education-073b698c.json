@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-073b698c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-073b698c-mein",
+          "type": "vocabulary",
+          "question": "What does \"Mein\" mean?",
+          "options": [
+            "heruntergeladen",
+            "balcony",
+            "geworden",
+            "my"
+          ],
+          "correctAnswer": "my"
+        },
+        {
+          "id": "vocab-v3-education-073b698c-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "kleine",
+            "egal",
+            "is",
+            "feuerwehr"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-education-073b698c-weiß",
+          "type": "vocabulary",
+          "question": "What does \"weiß\" mean?",
+          "options": [
+            "he(compound)",
+            "weiß",
+            "wirst",
+            "hole"
+          ],
+          "correctAnswer": "weiß"
+        },
+        {
+          "id": "vocab-v3-education-073b698c-ganze",
+          "type": "vocabulary",
+          "question": "What does \"ganze\" mean?",
+          "options": [
+            "ganze",
+            "appointment",
+            "with",
+            "fast/quick"
+          ],
+          "correctAnswer": "ganze"
+        },
+        {
+          "id": "fill-v3-education-073b698c-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Kopf ist komplett leer.",
+          "options": [
+            "essen",
+            "Mein",
+            "Bank"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-v3-education-073b698c-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ die ganze Nacht gelernt.",
+          "options": [
+            "sie",
+            "habe",
+            "weiß"
+          ],
+          "correctAnswer": "habe"
+        },
+        {
+          "id": "trans-v3-education-073b698c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Tomorrow is the exam and I know nothing.\"",
+          "correctAnswer": "Morgen ist die Prüfung und ich weiß nichts."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-073b698c-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "still",
+            "lieferung",
+            "sondern",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-education-073b698c-mein",
+          "type": "vocabulary",
+          "question": "What does \"Mein\" mean?",
+          "options": [
+            "liefen",
+            "my",
+            "allen",
+            "brauchen"
+          ],
+          "correctAnswer": "my"
+        },
+        {
+          "id": "vocab-v3-education-073b698c-ganze",
+          "type": "vocabulary",
+          "question": "What does \"ganze\" mean?",
+          "options": [
+            "geräusche",
+            "ganze",
+            "dieses",
+            "herrscht"
+          ],
+          "correctAnswer": "ganze"
+        },
+        {
+          "id": "vocab-v3-education-073b698c-weiß",
+          "type": "vocabulary",
+          "question": "What does \"weiß\" mean?",
+          "options": [
+            "kostet",
+            "in(compound)",
+            "schienen",
+            "weiß"
+          ],
+          "correctAnswer": "weiß"
+        },
+        {
+          "id": "fill-v3-education-073b698c-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich habe die ___ Nacht gelernt.",
+          "options": [
+            "auch",
+            "Atemzug",
+            "ganze"
+          ],
+          "correctAnswer": "ganze"
+        },
+        {
+          "id": "fill-v3-education-073b698c-s2-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ ist komplett leer.",
+          "options": [
+            "Woher",
+            "über",
+            "Kopf"
+          ],
+          "correctAnswer": "Kopf"
+        },
+        {
+          "id": "trans-v3-education-073b698c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My head is completely empty.\"",
+          "correctAnswer": "Mein Kopf ist komplett leer."
+        }
+      ]
+    }
+  ]
+}

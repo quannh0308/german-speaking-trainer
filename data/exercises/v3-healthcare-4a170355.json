@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-4a170355",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-4a170355-früherkennung",
+          "type": "vocabulary",
+          "question": "What does \"Früherkennung\" mean?",
+          "options": [
+            "einbauküche",
+            "kehrt",
+            "pause",
+            "früherkennung"
+          ],
+          "correctAnswer": "früherkennung"
+        },
+        {
+          "id": "vocab-v3-healthcare-4a170355-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "gebühren",
+            "sachen",
+            "no",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-healthcare-4a170355-fünfunddreißig",
+          "type": "vocabulary",
+          "question": "What does \"fünfunddreißig\" mean?",
+          "options": [
+            "plastikblumen",
+            "möglichst",
+            "lass",
+            "fünfunddreißig"
+          ],
+          "correctAnswer": "fünfunddreißig"
+        },
+        {
+          "id": "vocab-v3-healthcare-4a170355-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "fünf",
+            "satz",
+            "elternteile",
+            "a"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "fill-v3-healthcare-4a170355-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ übernimmt die Kosten für Vorsorgeuntersuchungen.",
+          "options": [
+            "Krankenkasse",
+            "Band",
+            "Für"
+          ],
+          "correctAnswer": "Krankenkasse"
+        },
+        {
+          "id": "fill-v3-healthcare-4a170355-s0-w0",
+          "type": "fill-blank",
+          "question": "Ab ___ Jahren empfiehlt sich ein jährlicher Gesundheitscheck.",
+          "options": [
+            "angegossen",
+            "einfach",
+            "fünfunddreißig"
+          ],
+          "correctAnswer": "fünfunddreißig"
+        },
+        {
+          "id": "trans-v3-healthcare-4a170355-s0",
+          "type": "listening",
+          "question": "Translate to German: \"From thirty-five years, an annual health check is recommended.\"",
+          "correctAnswer": "Ab fünfunddreißig Jahren empfiehlt sich ein jährlicher Gesundheitscheck."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-4a170355-kann",
+          "type": "vocabulary",
+          "question": "What does \"kann\" mean?",
+          "options": [
+            "dokumentiert",
+            "can",
+            "etwa",
+            "erzählen"
+          ],
+          "correctAnswer": "can"
+        },
+        {
+          "id": "vocab-v3-healthcare-4a170355-kosten",
+          "type": "vocabulary",
+          "question": "What does \"Kosten\" mean?",
+          "options": [
+            "monatsmieten",
+            "kosten",
+            "bei",
+            "schmidt"
+          ],
+          "correctAnswer": "kosten"
+        },
+        {
+          "id": "vocab-v3-healthcare-4a170355-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "oma",
+            "flight",
+            "the",
+            "erstes"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-healthcare-4a170355-früherkennung",
+          "type": "vocabulary",
+          "question": "What does \"Früherkennung\" mean?",
+          "options": [
+            "liebe",
+            "now",
+            "politicians",
+            "früherkennung"
+          ],
+          "correctAnswer": "früherkennung"
+        },
+        {
+          "id": "fill-v3-healthcare-4a170355-s2-w1",
+          "type": "fill-blank",
+          "question": "Früherkennung ___ Leben retten.",
+          "options": [
+            "lerne",
+            "unsere",
+            "kann"
+          ],
+          "correctAnswer": "kann"
+        },
+        {
+          "id": "fill-v3-healthcare-4a170355-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Krankenkasse ___ die Kosten für Vorsorgeuntersuchungen.",
+          "options": [
+            "Umwelt",
+            "doch",
+            "übernimmt"
+          ],
+          "correctAnswer": "übernimmt"
+        },
+        {
+          "id": "trans-v3-healthcare-4a170355-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Early detection can save lives.\"",
+          "correctAnswer": "Früherkennung kann Leben retten."
+        }
+      ]
+    }
+  ]
+}

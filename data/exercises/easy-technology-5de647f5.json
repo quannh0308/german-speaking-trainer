@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-technology-5de647f5-s0-w0",
+          "id": "fill-easy-technology-5de647f5-s3-w0",
           "type": "fill-blank",
-          "question": "___ Handy hat viele Apps.",
+          "question": "Das ___ funktioniert heute.",
           "options": [
-            "mit",
-            "Kann",
-            "Mein"
+            "wieder",
+            "schon",
+            "Internet"
           ],
-          "correctAnswer": "Mein"
+          "correctAnswer": "Internet"
         },
         {
-          "id": "fill-easy-technology-5de647f5-s1-w0",
+          "id": "fill-easy-technology-5de647f5-s2-w0",
           "type": "fill-blank",
-          "question": "Ich ___ Bücher online.",
+          "question": "Der ___ zeigt Bilder.",
           "options": [
-            "Der",
-            "Bürger",
-            "kaufe"
+            "Spielst",
+            "Computer",
+            "wächst"
           ],
-          "correctAnswer": "kaufe"
+          "correctAnswer": "Computer"
         },
         {
           "id": "trans-easy-technology-5de647f5-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-technology-5de647f5-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Internet ___ heute.",
+          "options": [
+            "Beide",
+            "Zeugnisse",
+            "funktioniert"
+          ],
+          "correctAnswer": "funktioniert"
+        },
+        {
           "id": "fill-easy-technology-5de647f5-s2-w1",
           "type": "fill-blank",
           "question": "Der Computer ___ Bilder.",
           "options": [
             "zeigt",
-            "Karte",
-            "Die"
+            "weitere",
+            "Möglichkeiten"
           ],
           "correctAnswer": "zeigt"
-        },
-        {
-          "id": "fill-easy-technology-5de647f5-s3-w1",
-          "type": "fill-blank",
-          "question": "Das Internet ___ heute.",
-          "options": [
-            "funktioniert",
-            "Brötchen",
-            "Parteien"
-          ],
-          "correctAnswer": "funktioniert"
         },
         {
           "id": "trans-easy-technology-5de647f5-s2",

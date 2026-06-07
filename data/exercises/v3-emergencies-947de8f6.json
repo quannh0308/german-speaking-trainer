@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-947de8f6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-947de8f6-meine",
+          "type": "vocabulary",
+          "question": "What does \"Meine\" mean?",
+          "options": [
+            "meine",
+            "zwei",
+            "heutige",
+            "gar"
+          ],
+          "correctAnswer": "meine"
+        },
+        {
+          "id": "vocab-v3-emergencies-947de8f6-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "geworden",
+            "sieben",
+            "autobahn",
+            "a"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-emergencies-947de8f6-sich",
+          "type": "vocabulary",
+          "question": "What does \"sich\" mean?",
+          "options": [
+            "sich",
+            "politicians",
+            "bei",
+            "onlinekäufen"
+          ],
+          "correctAnswer": "sich"
+        },
+        {
+          "id": "vocab-v3-emergencies-947de8f6-achtzehn",
+          "type": "vocabulary",
+          "question": "What does \"achtzehn\" mean?",
+          "options": [
+            "klasse",
+            "achtzehn",
+            "gedanken",
+            "gebe"
+          ],
+          "correctAnswer": "achtzehn"
+        },
+        {
+          "id": "fill-v3-emergencies-947de8f6-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Anzeige wegen Diebstahls erstatten.",
+          "options": [
+            "meine",
+            "möchte",
+            "Herr"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-v3-emergencies-947de8f6-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Handtasche wurde im Bus entwendet.",
+          "options": [
+            "Meine",
+            "wiederholen",
+            "Welt"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-v3-emergencies-947de8f6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to file a report for theft.\"",
+          "correctAnswer": "Ich möchte eine Anzeige wegen Diebstahls erstatten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-947de8f6-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "langsam",
+            "the",
+            "a",
+            "he(compound)"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergencies-947de8f6-wegen",
+          "type": "vocabulary",
+          "question": "What does \"wegen\" mean?",
+          "options": [
+            "wegen",
+            "überlebt",
+            "sagte",
+            "versicherungskarte"
+          ],
+          "correctAnswer": "wegen"
+        },
+        {
+          "id": "vocab-v3-emergencies-947de8f6-gegenstände",
+          "type": "vocabulary",
+          "question": "What does \"Gegenstände.\" mean?",
+          "options": [
+            "gegenstände",
+            "perfekten",
+            "gemäß",
+            "geradeaus"
+          ],
+          "correctAnswer": "gegenstände"
+        },
+        {
+          "id": "vocab-v3-emergencies-947de8f6-gegen",
+          "type": "vocabulary",
+          "question": "What does \"gegen\" mean?",
+          "options": [
+            "reicht",
+            "gegen",
+            "alles",
+            "nadeln"
+          ],
+          "correctAnswer": "gegen"
+        },
+        {
+          "id": "fill-v3-emergencies-947de8f6-s3-w1",
+          "type": "fill-blank",
+          "question": "Hier ist ___ Liste der fehlenden Gegenstände.",
+          "options": [
+            "studiert",
+            "eine",
+            "offen"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "fill-v3-emergencies-947de8f6-s2-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ wurde im Bus entwendet.",
+          "options": [
+            "Handtasche",
+            "verheiratet",
+            "der"
+          ],
+          "correctAnswer": "Handtasche"
+        },
+        {
+          "id": "trans-v3-emergencies-947de8f6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My handbag was stolen on the bus.\"",
+          "correctAnswer": "Meine Handtasche wurde im Bus entwendet."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-ff8b4cbb",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-ff8b4cbb-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "her",
+            "already",
+            "also",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-ff8b4cbb-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "neben",
+            "for",
+            "ruhig",
+            "weiterführende"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "vocab-v3-healthcare-ff8b4cbb-oft",
+          "type": "vocabulary",
+          "question": "What does \"oft\" mean?",
+          "options": [
+            "oft",
+            "egal",
+            "konjunktiv",
+            "She/They"
+          ],
+          "correctAnswer": "oft"
+        },
+        {
+          "id": "vocab-v3-healthcare-ff8b4cbb-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "schlüssel",
+            "ihrem",
+            "She/They",
+            "konzert"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "fill-v3-healthcare-ff8b4cbb-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Sie dieses Medikament ohne Rezept?",
+          "options": [
+            "Preis",
+            "reicht",
+            "Haben"
+          ],
+          "correctAnswer": "Haben"
+        },
+        {
+          "id": "fill-v3-healthcare-ff8b4cbb-s2-w0",
+          "type": "fill-blank",
+          "question": "Wie oft ___ ich die Tabletten nehmen?",
+          "options": [
+            "Eis",
+            "wir",
+            "soll"
+          ],
+          "correctAnswer": "soll"
+        },
+        {
+          "id": "trans-v3-healthcare-ff8b4cbb-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I need something for headaches.\"",
+          "correctAnswer": "Ich brauche etwas gegen Kopfschmerzen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-ff8b4cbb-medikament",
+          "type": "vocabulary",
+          "question": "What does \"Medikament\" mean?",
+          "options": [
+            "bier",
+            "legen",
+            "medication",
+            "is(compound)"
+          ],
+          "correctAnswer": "medication"
+        },
+        {
+          "id": "vocab-v3-healthcare-ff8b4cbb-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "the",
+            "to give(compound)",
+            "vierzehn",
+            "sei"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-healthcare-ff8b4cbb-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "Have",
+            "ausbildungssystem",
+            "friend",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-healthcare-ff8b4cbb-danke",
+          "type": "vocabulary",
+          "question": "What does \"Danke\" mean?",
+          "options": [
+            "thanks",
+            "ebenfalls",
+            "piept",
+            "she/they"
+          ],
+          "correctAnswer": "thanks"
+        },
+        {
+          "id": "fill-v3-healthcare-ff8b4cbb-s3-w1",
+          "type": "fill-blank",
+          "question": "Danke für die ___",
+          "options": [
+            "Kaution",
+            "lässt",
+            "Beratung"
+          ],
+          "correctAnswer": "Beratung"
+        },
+        {
+          "id": "fill-v3-healthcare-ff8b4cbb-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich brauche ___ gegen Kopfschmerzen.",
+          "options": [
+            "Formular",
+            "Diebstahls",
+            "etwas"
+          ],
+          "correctAnswer": "etwas"
+        },
+        {
+          "id": "trans-v3-healthcare-ff8b4cbb-s2",
+          "type": "listening",
+          "question": "Translate to German: \"How often should I take the tablets?\"",
+          "correctAnswer": "Wie oft soll ich die Tabletten nehmen?"
+        }
+      ]
+    }
+  ]
+}

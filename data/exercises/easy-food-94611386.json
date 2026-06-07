@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-food-94611386-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ schmeckt sehr gut.",
+          "options": [
+            "rufen",
+            "Torte",
+            "kennenzulernen"
+          ],
+          "correctAnswer": "Torte"
+        },
+        {
           "id": "fill-easy-food-94611386-s1-w0",
           "type": "fill-blank",
           "question": "Ich ___ einen Kaffee trinken.",
           "options": [
-            "Guten",
-            "Deutschland",
-            "möchte"
+            "möchte",
+            "Werkzeug",
+            "zwanzig"
           ],
           "correctAnswer": "möchte"
-        },
-        {
-          "id": "fill-easy-food-94611386-s0-w0",
-          "type": "fill-blank",
-          "question": "Das ___ kostet drei Euro.",
-          "options": [
-            "ich",
-            "Brot",
-            "auch"
-          ],
-          "correctAnswer": "Brot"
         },
         {
           "id": "trans-easy-food-94611386-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-food-94611386-s3-w1",
+          "id": "fill-easy-food-94611386-s1-w1",
           "type": "fill-blank",
-          "question": "Wir kaufen ___ und Käse.",
+          "question": "Ich möchte ___ Kaffee trinken.",
           "options": [
-            "bezahlen",
-            "Milch",
-            "Politiker"
+            "einen",
+            "kaufen",
+            "und"
           ],
-          "correctAnswer": "Milch"
+          "correctAnswer": "einen"
         },
         {
-          "id": "fill-easy-food-94611386-s2-w1",
+          "id": "fill-easy-food-94611386-s0-w1",
           "type": "fill-blank",
-          "question": "Die Torte ___ sehr gut.",
+          "question": "Das Brot ___ drei Euro.",
           "options": [
-            "das",
-            "schmeckt",
-            "bezahlen"
+            "Ton",
+            "kostet",
+            "Termin"
           ],
-          "correctAnswer": "schmeckt"
+          "correctAnswer": "kostet"
         },
         {
           "id": "trans-easy-food-94611386-s2",

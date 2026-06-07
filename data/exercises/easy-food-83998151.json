@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-easy-food-83998151-s1-w0",
-          "type": "fill-blank",
-          "question": "Die ___ verkauft frisches Brot.",
-          "options": [
-            "für",
-            "Bäckerin",
-            "Milch"
-          ],
-          "correctAnswer": "Bäckerin"
-        },
-        {
           "id": "fill-easy-food-83998151-s2-w0",
           "type": "fill-blank",
           "question": "Wir ___ Äpfel auf dem Markt.",
           "options": [
+            "kostete",
             "kaufen",
-            "gute",
-            "Karte"
+            "geplant"
           ],
           "correctAnswer": "kaufen"
+        },
+        {
+          "id": "fill-easy-food-83998151-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ verkauft frisches Brot.",
+          "options": [
+            "Bäckerin",
+            "Türen",
+            "Krankenwagen"
+          ],
+          "correctAnswer": "Bäckerin"
         },
         {
           "id": "trans-easy-food-83998151-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-food-83998151-s0-w1",
+          "id": "fill-easy-food-83998151-s3-w1",
           "type": "fill-blank",
-          "question": "Ich möchte ___ mit Kartoffeln.",
+          "question": "Das Kaffee ___ sehr gut heute.",
           "options": [
-            "Fisch",
-            "kostet",
-            "möchte"
+            "Schmidt",
+            "schmeckt",
+            "oder"
           ],
-          "correctAnswer": "Fisch"
+          "correctAnswer": "schmeckt"
         },
         {
-          "id": "fill-easy-food-83998151-s1-w1",
+          "id": "fill-easy-food-83998151-s2-w1",
           "type": "fill-blank",
-          "question": "Die Bäckerin ___ frisches Brot.",
+          "question": "Wir kaufen ___ auf dem Markt.",
           "options": [
-            "Brötchen",
-            "verkauft",
-            "zusammenarbeiten"
+            "Äpfel",
+            "Vielleicht",
+            "schließen"
           ],
-          "correctAnswer": "verkauft"
+          "correctAnswer": "Äpfel"
         },
         {
           "id": "trans-easy-food-83998151-s2",

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-44c662c5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-44c662c5-mich",
+          "type": "vocabulary",
+          "question": "What does \"mich\" mean?",
+          "options": [
+            "seite",
+            "ehrenamtliches",
+            "mich",
+            "energetische"
+          ],
+          "correctAnswer": "mich"
+        },
+        {
+          "id": "vocab-v3-workplace-44c662c5-drei",
+          "type": "vocabulary",
+          "question": "What does \"Drei\" mean?",
+          "options": [
+            "gegenseitig",
+            "leben",
+            "bewegung",
+            "drei"
+          ],
+          "correctAnswer": "drei"
+        },
+        {
+          "id": "vocab-v3-workplace-44c662c5-stolz",
+          "type": "vocabulary",
+          "question": "What does \"stolz\" mean?",
+          "options": [
+            "fährst",
+            "herz",
+            "stolz",
+            "to/after"
+          ],
+          "correctAnswer": "stolz"
+        },
+        {
+          "id": "vocab-v3-workplace-44c662c5-ganze",
+          "type": "vocabulary",
+          "question": "What does \"ganze\" mean?",
+          "options": [
+            "good",
+            "oma",
+            "ganze",
+            "zählt"
+          ],
+          "correctAnswer": "ganze"
+        },
+        {
+          "id": "fill-v3-workplace-44c662c5-s2-w0",
+          "type": "fill-blank",
+          "question": "Ab ___ Monat leite ich das ganze Team.",
+          "options": [
+            "Kräutern",
+            "inbegriffen",
+            "nächsten"
+          ],
+          "correctAnswer": "nächsten"
+        },
+        {
+          "id": "fill-v3-workplace-44c662c5-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich bin ___ und nervös zugleich.",
+          "options": [
+            "Nacht",
+            "Tausend",
+            "stolz"
+          ],
+          "correctAnswer": "stolz"
+        },
+        {
+          "id": "trans-v3-workplace-44c662c5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"For three years I've waited for this moment.\"",
+          "correctAnswer": "Drei Jahre lang habe ich auf diesen Moment gewartet."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-44c662c5-nervös",
+          "type": "vocabulary",
+          "question": "What does \"nervös\" mean?",
+          "options": [
+            "geheimnis",
+            "durch",
+            "erreichbar",
+            "nervös"
+          ],
+          "correctAnswer": "nervös"
+        },
+        {
+          "id": "vocab-v3-workplace-44c662c5-lang",
+          "type": "vocabulary",
+          "question": "What does \"lang\" mean?",
+          "options": [
+            "lang",
+            "ersatzschlüssel",
+            "haustiere",
+            "sekunden"
+          ],
+          "correctAnswer": "lang"
+        },
+        {
+          "id": "vocab-v3-workplace-44c662c5-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "brennen",
+            "internationale",
+            "I",
+            "zwanzig"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-workplace-44c662c5-moment",
+          "type": "vocabulary",
+          "question": "What does \"Moment\" mean?",
+          "options": [
+            "kilowattstunden",
+            "from",
+            "führung",
+            "moment"
+          ],
+          "correctAnswer": "moment"
+        },
+        {
+          "id": "fill-v3-workplace-44c662c5-s0-w1",
+          "type": "fill-blank",
+          "question": "Drei ___ lang habe ich auf diesen Moment gewartet.",
+          "options": [
+            "Jahre",
+            "bis",
+            "möchten"
+          ],
+          "correctAnswer": "Jahre"
+        },
+        {
+          "id": "fill-v3-workplace-44c662c5-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ rief mich in sein Büro.",
+          "options": [
+            "durch",
+            "Monat",
+            "Chef"
+          ],
+          "correctAnswer": "Chef"
+        },
+        {
+          "id": "trans-v3-workplace-44c662c5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Starting next month I lead the whole team.\"",
+          "correctAnswer": "Ab nächsten Monat leite ich das ganze Team."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-f89e4e9e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-f89e4e9e-frischen",
+          "type": "vocabulary",
+          "question": "What does \"frischen\" mean?",
+          "options": [
+            "puzzle",
+            "frischen",
+            "bereitschaftsdienst",
+            "schlinge"
+          ],
+          "correctAnswer": "frischen"
+        },
+        {
+          "id": "vocab-v3-shopping-f89e4e9e-kräutern",
+          "type": "vocabulary",
+          "question": "What does \"Kräutern\" mean?",
+          "options": [
+            "fernverkehrszüge",
+            "kräutern",
+            "vielen",
+            "einkaufswagen"
+          ],
+          "correctAnswer": "kräutern"
+        },
+        {
+          "id": "vocab-v3-shopping-f89e4e9e-farben",
+          "type": "vocabulary",
+          "question": "What does \"Farben\" mean?",
+          "options": [
+            "farben",
+            "ihrem",
+            "weh",
+            "Hearty"
+          ],
+          "correctAnswer": "farben"
+        },
+        {
+          "id": "vocab-v3-shopping-f89e4e9e-stück",
+          "type": "vocabulary",
+          "question": "What does \"Stück\" mean?",
+          "options": [
+            "nun",
+            "he(compound)",
+            "stück",
+            "innerhalb"
+          ],
+          "correctAnswer": "stück"
+        },
+        {
+          "id": "fill-v3-shopping-f89e4e9e-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Stück Obst trägt die Wärme der Sonne.",
+          "options": [
+            "schön",
+            "lassen",
+            "Jedes"
+          ],
+          "correctAnswer": "Jedes"
+        },
+        {
+          "id": "fill-v3-shopping-f89e4e9e-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ von frischen Kräutern tanzt in der Luft.",
+          "options": [
+            "Duft",
+            "Schlüsseldienst",
+            "fand"
+          ],
+          "correctAnswer": "Duft"
+        },
+        {
+          "id": "trans-v3-shopping-f89e4e9e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Colors glow in the morning light at the market stall.\"",
+          "correctAnswer": "Farben leuchten im Morgenlicht am Marktstand."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-f89e4e9e-stück",
+          "type": "vocabulary",
+          "question": "What does \"Stück\" mean?",
+          "options": [
+            "entwendet",
+            "must",
+            "stück",
+            "werkzeug"
+          ],
+          "correctAnswer": "stück"
+        },
+        {
+          "id": "vocab-v3-shopping-f89e4e9e-von",
+          "type": "vocabulary",
+          "question": "What does \"von\" mean?",
+          "options": [
+            "kühlschrank",
+            "nehmen",
+            "vollständig",
+            "from"
+          ],
+          "correctAnswer": "from"
+        },
+        {
+          "id": "vocab-v3-shopping-f89e4e9e-trägt",
+          "type": "vocabulary",
+          "question": "What does \"trägt\" mean?",
+          "options": [
+            "price",
+            "trägt",
+            "a",
+            "entwendet"
+          ],
+          "correctAnswer": "trägt"
+        },
+        {
+          "id": "vocab-v3-shopping-f89e4e9e-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "to pay",
+            "the",
+            "überall",
+            "kampf"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-shopping-f89e4e9e-s2-w1",
+          "type": "fill-blank",
+          "question": "Jedes ___ Obst trägt die Wärme der Sonne.",
+          "options": [
+            "Stück",
+            "überstanden",
+            "Drucker"
+          ],
+          "correctAnswer": "Stück"
+        },
+        {
+          "id": "fill-v3-shopping-f89e4e9e-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Duft von ___ Kräutern tanzt in der Luft.",
+          "options": [
+            "frischen",
+            "Einzelfahrkarte",
+            "Anzeige"
+          ],
+          "correctAnswer": "frischen"
+        },
+        {
+          "id": "trans-v3-shopping-f89e4e9e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Every piece of fruit carries the warmth of the sun.\"",
+          "correctAnswer": "Jedes Stück Obst trägt die Wärme der Sonne."
+        }
+      ]
+    }
+  ]
+}

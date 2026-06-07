@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-e7ee298c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-e7ee298c-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "rechte",
+            "neues",
+            "the",
+            "want"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-housing-e7ee298c-dank",
+          "type": "vocabulary",
+          "question": "What does \"Dank\" mean?",
+          "options": [
+            "dank",
+            "liegen",
+            "fünf",
+            "nine"
+          ],
+          "correctAnswer": "dank"
+        },
+        {
+          "id": "vocab-v3-housing-e7ee298c-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "doctor",
+            "She/They",
+            "zusammen",
+            "a"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "vocab-v3-housing-e7ee298c-vielen",
+          "type": "vocabulary",
+          "question": "What does \"Vielen\" mean?",
+          "options": [
+            "fanden",
+            "vielen",
+            "bringen",
+            "gleis"
+          ],
+          "correctAnswer": "vielen"
+        },
+        {
+          "id": "fill-v3-housing-e7ee298c-s1-w0",
+          "type": "fill-blank",
+          "question": "___ mich, Sie kennenzulernen.",
+          "options": [
+            "konkretes",
+            "wegen",
+            "Freut"
+          ],
+          "correctAnswer": "Freut"
+        },
+        {
+          "id": "fill-v3-housing-e7ee298c-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ich bin gerade eingezogen.",
+          "options": [
+            "Wohnung",
+            "Abend",
+            "Hallo"
+          ],
+          "correctAnswer": "Hallo"
+        },
+        {
+          "id": "trans-v3-housing-e7ee298c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Hello, I just moved in.\"",
+          "correctAnswer": "Hallo, ich bin gerade eingezogen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-e7ee298c-vielen",
+          "type": "vocabulary",
+          "question": "What does \"Vielen\" mean?",
+          "options": [
+            "brauchen",
+            "want",
+            "friseur",
+            "vielen"
+          ],
+          "correctAnswer": "vielen"
+        },
+        {
+          "id": "vocab-v3-housing-e7ee298c-hallo",
+          "type": "vocabulary",
+          "question": "What does \"Hallo,\" mean?",
+          "options": [
+            "einmal",
+            "hallo",
+            "he(compound)",
+            "kombiniert"
+          ],
+          "correctAnswer": "hallo"
+        },
+        {
+          "id": "vocab-v3-housing-e7ee298c-bin",
+          "type": "vocabulary",
+          "question": "What does \"bin\" mean?",
+          "options": [
+            "gebäude",
+            "leben",
+            "am",
+            "he(compound)"
+          ],
+          "correctAnswer": "am"
+        },
+        {
+          "id": "vocab-v3-housing-e7ee298c-für",
+          "type": "vocabulary",
+          "question": "What does \"für\" mean?",
+          "options": [
+            "schulpflicht",
+            "pro",
+            "studenten",
+            "for"
+          ],
+          "correctAnswer": "for"
+        },
+        {
+          "id": "fill-v3-housing-e7ee298c-s3-w1",
+          "type": "fill-blank",
+          "question": "Vielen ___ für Ihre Hilfe!",
+          "options": [
+            "teilen",
+            "jährlicher",
+            "Dank"
+          ],
+          "correctAnswer": "Dank"
+        },
+        {
+          "id": "fill-v3-housing-e7ee298c-s2-w1",
+          "type": "fill-blank",
+          "question": "Wissen Sie wo die ___ stehen?",
+          "options": [
+            "neue",
+            "Schrank",
+            "Mülltonnen"
+          ],
+          "correctAnswer": "Mülltonnen"
+        },
+        {
+          "id": "trans-v3-housing-e7ee298c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Do you know where the trash bins are?\"",
+          "correctAnswer": "Wissen Sie wo die Mülltonnen stehen?"
+        }
+      ]
+    }
+  ]
+}

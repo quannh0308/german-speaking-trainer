@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Ich ___ Bücher im Online-Shop.",
           "options": [
-            "kaufe",
-            "Bundestag",
-            "wichtig"
+            "sondern",
+            "Vorsorgeuntersuchungen",
+            "kaufe"
           ],
           "correctAnswer": "kaufe"
         },
@@ -21,8 +21,8 @@
           "question": "___ Tochter nutzt viele Anwendungen täglich.",
           "options": [
             "Meine",
-            "Haben",
-            "ich"
+            "Geburtstag",
+            "Obst"
           ],
           "correctAnswer": "Meine"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-easy-technology-2161260d-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Handy ___ mir neue Bilder.",
+          "options": [
+            "zeigt",
+            "Meeting",
+            "Gemüse"
+          ],
+          "correctAnswer": "zeigt"
+        },
+        {
           "id": "fill-easy-technology-2161260d-s1-w1",
           "type": "fill-blank",
           "question": "Ich kaufe ___ im Online-Shop.",
           "options": [
-            "ich",
             "Bücher",
-            "Tag"
+            "riesig",
+            "für"
           ],
           "correctAnswer": "Bücher"
-        },
-        {
-          "id": "fill-easy-technology-2161260d-s2-w1",
-          "type": "fill-blank",
-          "question": "Der Computer ___ schnelles Internet.",
-          "options": [
-            "braucht",
-            "wir",
-            "ein"
-          ],
-          "correctAnswer": "braucht"
         },
         {
           "id": "trans-easy-technology-2161260d-s2",

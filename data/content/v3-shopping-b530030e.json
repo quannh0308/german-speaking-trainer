@@ -1,0 +1,151 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-shopping-b530030e",
+    "sk": "META",
+    "id": "v3-shopping-b530030e",
+    "title": "Bewusst einkaufen",
+    "englishTitle": "Mindful Shopping",
+    "topic": "shopping",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Daniel",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T18:09:02.286Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-shopping-b530030e",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Kaufe nur was du wirklich brauchst.",
+      "englishTranslation": "Only buy what you really need.",
+      "words": [
+        {
+          "german": "Kaufe",
+          "english": "kaufe",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "nur",
+          "english": "nur",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "was",
+          "english": "what",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "du",
+          "english": "you",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "wirklich",
+          "english": "I(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "brauchst.",
+          "english": "brauchst",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-b530030e",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Qualität ist besser als Quantität.",
+      "englishTranslation": "Quality is better than quantity.",
+      "words": [
+        {
+          "german": "Qualität",
+          "english": "qualität",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "besser",
+          "english": "he(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "als",
+          "english": "als",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Quantität.",
+          "english": "quantität",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-shopping-b530030e",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Dein Geld ist deine Energie.",
+      "englishTranslation": "Your money is your energy.",
+      "words": [
+        {
+          "german": "Dein",
+          "english": "your",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Geld",
+          "english": "money",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "deine",
+          "english": "deine",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Energie.",
+          "english": "energie",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

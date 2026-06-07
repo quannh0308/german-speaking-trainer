@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-workplace-e398db4c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-e398db4c-wir",
+          "type": "vocabulary",
+          "question": "What does \"wir\" mean?",
+          "options": [
+            "beim",
+            "gemeinsam",
+            "erwartet",
+            "we"
+          ],
+          "correctAnswer": "we"
+        },
+        {
+          "id": "vocab-v3-workplace-e398db4c-den",
+          "type": "vocabulary",
+          "question": "What does \"den\" mean?",
+          "options": [
+            "ganzen",
+            "kalt",
+            "the",
+            "to/after"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-workplace-e398db4c-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "vielleicht",
+            "Can",
+            "private",
+            "I(compound)"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-workplace-e398db4c-email",
+          "type": "vocabulary",
+          "question": "What does \"E-Mail\" mean?",
+          "options": [
+            "erreichbar",
+            "email",
+            "erzählt",
+            "gegenstände"
+          ],
+          "correctAnswer": "email"
+        },
+        {
+          "id": "fill-v3-workplace-e398db4c-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ beginnt um neun Uhr.",
+          "options": [
+            "Meeting",
+            "Spiel",
+            "Kündigungsfrist"
+          ],
+          "correctAnswer": "Meeting"
+        },
+        {
+          "id": "fill-v3-workplace-e398db4c-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Ihnen die Unterlagen per E-Mail.",
+          "options": [
+            "reklamieren",
+            "schicke",
+            "stolz"
+          ],
+          "correctAnswer": "schicke"
+        },
+        {
+          "id": "trans-v3-workplace-e398db4c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The meeting starts at nine o clock.\"",
+          "correctAnswer": "Das Meeting beginnt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-workplace-e398db4c-das",
+          "type": "vocabulary",
+          "question": "What does \"Das\" mean?",
+          "options": [
+            "wände",
+            "schreibtisch",
+            "friseur",
+            "The"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-workplace-e398db4c-schicke",
+          "type": "vocabulary",
+          "question": "What does \"schicke\" mean?",
+          "options": [
+            "möchten",
+            "kaufe",
+            "weitere",
+            "send"
+          ],
+          "correctAnswer": "send"
+        },
+        {
+          "id": "vocab-v3-workplace-e398db4c-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "ehrenamtliches",
+            "führung",
+            "übernimmt",
+            "Can"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "vocab-v3-workplace-e398db4c-unterlagen",
+          "type": "vocabulary",
+          "question": "What does \"Unterlagen\" mean?",
+          "options": [
+            "wiederholen",
+            "documents",
+            "I",
+            "dokumentiert"
+          ],
+          "correctAnswer": "documents"
+        },
+        {
+          "id": "fill-v3-workplace-e398db4c-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Meeting ___ um neun Uhr.",
+          "options": [
+            "rufen",
+            "beginnt",
+            "die"
+          ],
+          "correctAnswer": "beginnt"
+        },
+        {
+          "id": "fill-v3-workplace-e398db4c-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich schicke ___ die Unterlagen per E-Mail.",
+          "options": [
+            "Tausend",
+            "Ihnen",
+            "Elternteile"
+          ],
+          "correctAnswer": "Ihnen"
+        },
+        {
+          "id": "trans-v3-workplace-e398db4c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can we reschedule the appointment?\"",
+          "correctAnswer": "Können wir den Termin verschieben?"
+        }
+      ]
+    }
+  ]
+}

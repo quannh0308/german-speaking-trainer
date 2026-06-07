@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
+          "id": "fill-easy-technology-e1983ffc-s3-w0",
+          "type": "fill-blank",
+          "question": "___ kaufe ich Kleidung und Bücher.",
+          "options": [
+            "Lebensgeschichte",
+            "Online",
+            "Frühstück"
+          ],
+          "correctAnswer": "Online"
+        },
+        {
           "id": "fill-easy-technology-e1983ffc-s0-w0",
           "type": "fill-blank",
           "question": "Ich ___ mein Smartphone täglich.",
           "options": [
-            "Karte",
             "nutze",
-            "Bundestag"
+            "verschreibt",
+            "still"
           ],
           "correctAnswer": "nutze"
-        },
-        {
-          "id": "fill-easy-technology-e1983ffc-s1-w0",
-          "type": "fill-blank",
-          "question": "Die App ___ mir neue Produkte.",
-          "options": [
-            "zeigt",
-            "schön",
-            "ein"
-          ],
-          "correctAnswer": "zeigt"
         },
         {
           "id": "trans-easy-technology-e1983ffc-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-technology-e1983ffc-s3-w1",
-          "type": "fill-blank",
-          "question": "Online ___ ich Kleidung und Bücher.",
-          "options": [
-            "sehr",
-            "Brot",
-            "kaufe"
-          ],
-          "correctAnswer": "kaufe"
-        },
-        {
           "id": "fill-easy-technology-e1983ffc-s2-w1",
           "type": "fill-blank",
           "question": "Mein ___ verbindet mich mit allem.",
           "options": [
+            "vielen",
             "Computer",
-            "frische",
-            "möchte"
+            "Konzert"
           ],
           "correctAnswer": "Computer"
+        },
+        {
+          "id": "fill-easy-technology-e1983ffc-s1-w1",
+          "type": "fill-blank",
+          "question": "Die App zeigt mir ___ Produkte.",
+          "options": [
+            "klingt",
+            "neue",
+            "Drei"
+          ],
+          "correctAnswer": "neue"
         },
         {
           "id": "trans-easy-technology-e1983ffc-s2",

@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "___ ist mir wichtig.",
           "options": [
+            "Was",
             "Ruhe",
-            "Euro",
-            "eine"
+            "komplett"
           ],
           "correctAnswer": "Ruhe"
         },
         {
-          "id": "fill-v2-daily-2aa5485f-s2-w0",
+          "id": "fill-v2-daily-2aa5485f-s1-w0",
           "type": "fill-blank",
-          "question": "Ich ___ morgen mit ihm.",
+          "question": "Er ___ Musik bis Mitternacht.",
           "options": [
-            "neue",
-            "schön",
-            "spreche"
+            "komme",
+            "hört",
+            "Schirm"
           ],
-          "correctAnswer": "spreche"
+          "correctAnswer": "hört"
         },
         {
           "id": "trans-v2-daily-2aa5485f-s0",
@@ -38,23 +38,23 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-daily-2aa5485f-s0-w1",
+          "id": "fill-v2-daily-2aa5485f-s2-w1",
           "type": "fill-blank",
-          "question": "Mein ___ ist sehr laut.",
+          "question": "Ich spreche ___ mit ihm.",
           "options": [
-            "Bundestag",
-            "Nachbar",
-            "zwei"
+            "Worte",
+            "verheiratet",
+            "morgen"
           ],
-          "correctAnswer": "Nachbar"
+          "correctAnswer": "morgen"
         },
         {
           "id": "fill-v2-daily-2aa5485f-s1-w1",
           "type": "fill-blank",
           "question": "Er hört ___ bis Mitternacht.",
           "options": [
-            "Die",
-            "Umwelt",
+            "Welt",
+            "andere",
             "Musik"
           ],
           "correctAnswer": "Musik"

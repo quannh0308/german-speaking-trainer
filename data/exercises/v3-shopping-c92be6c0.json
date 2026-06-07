@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-shopping-c92be6c0",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-c92be6c0-größe",
+          "type": "vocabulary",
+          "question": "What does \"Größe\" mean?",
+          "options": [
+            "führung",
+            "size",
+            "lässt",
+            "echtes"
+          ],
+          "correctAnswer": "size"
+        },
+        {
+          "id": "vocab-v3-shopping-c92be6c0-milch",
+          "type": "vocabulary",
+          "question": "What does \"Milch\" mean?",
+          "options": [
+            "genau",
+            "spinnt",
+            "münzen",
+            "milk"
+          ],
+          "correctAnswer": "milk"
+        },
+        {
+          "id": "vocab-v3-shopping-c92be6c0-anderen",
+          "type": "vocabulary",
+          "question": "What does \"anderen\" mean?",
+          "options": [
+            "okay",
+            "möchte",
+            "kraft",
+            "other"
+          ],
+          "correctAnswer": "other"
+        },
+        {
+          "id": "vocab-v3-shopping-c92be6c0-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "I",
+            "vergessen",
+            "weiterführende",
+            "einmal"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-shopping-c92be6c0-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ___ ich die Milch?",
+          "options": [
+            "brauche",
+            "finde",
+            "stieg"
+          ],
+          "correctAnswer": "finde"
+        },
+        {
+          "id": "fill-v3-shopping-c92be6c0-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ das zurückgeben.",
+          "options": [
+            "gründlich",
+            "meinem",
+            "möchte"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "trans-v3-shopping-c92be6c0-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Do you have this in another size?\"",
+          "correctAnswer": "Haben Sie das in einer anderen Größe?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-shopping-c92be6c0-milch",
+          "type": "vocabulary",
+          "question": "What does \"Milch\" mean?",
+          "options": [
+            "heilt",
+            "grundschule",
+            "milk",
+            "fire"
+          ],
+          "correctAnswer": "milk"
+        },
+        {
+          "id": "vocab-v3-shopping-c92be6c0-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "to",
+            "erstes",
+            "stieg",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-shopping-c92be6c0-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "karte",
+            "would like",
+            "vier",
+            "setze"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-v3-shopping-c92be6c0-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "am",
+            "artikel",
+            "tisch",
+            "you"
+          ],
+          "correctAnswer": "you"
+        },
+        {
+          "id": "fill-v3-shopping-c92be6c0-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo finde ich die ___",
+          "options": [
+            "Müller",
+            "Milch",
+            "Ersparnisse"
+          ],
+          "correctAnswer": "Milch"
+        },
+        {
+          "id": "fill-v3-shopping-c92be6c0-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte das ___",
+          "options": [
+            "rufen",
+            "zurückgeben",
+            "meinen"
+          ],
+          "correctAnswer": "zurückgeben"
+        },
+        {
+          "id": "trans-v3-shopping-c92be6c0-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where can I find the milk?\"",
+          "correctAnswer": "Wo finde ich die Milch?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-0ceca908",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-0ceca908-seit",
+          "type": "vocabulary",
+          "question": "What does \"seit\" mean?",
+          "options": [
+            "seit",
+            "I(compound)",
+            "möchte",
+            "verstehe"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "vocab-v3-housing-0ceca908-steht",
+          "type": "vocabulary",
+          "question": "What does \"steht\" mean?",
+          "options": [
+            "kühlschrank",
+            "mitteilen",
+            "private",
+            "steht"
+          ],
+          "correctAnswer": "steht"
+        },
+        {
+          "id": "vocab-v3-housing-0ceca908-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "can",
+            "passiert",
+            "gebrochene",
+            "haben"
+          ],
+          "correctAnswer": "can"
+        },
+        {
+          "id": "vocab-v3-housing-0ceca908-abwasch",
+          "type": "vocabulary",
+          "question": "What does \"Abwasch\" mean?",
+          "options": [
+            "ersten",
+            "he(compound)",
+            "abwasch",
+            "a(compound)"
+          ],
+          "correctAnswer": "abwasch"
+        },
+        {
+          "id": "fill-v3-housing-0ceca908-s2-w0",
+          "type": "fill-blank",
+          "question": "___ wir einen Putzplan machen?",
+          "options": [
+            "fliegst",
+            "Können",
+            "nur"
+          ],
+          "correctAnswer": "Können"
+        },
+        {
+          "id": "fill-v3-housing-0ceca908-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ steht seit Tagen da.",
+          "options": [
+            "vom",
+            "Abwasch",
+            "öffne"
+          ],
+          "correctAnswer": "Abwasch"
+        },
+        {
+          "id": "trans-v3-housing-0ceca908-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Who drank the last beer?\"",
+          "correctAnswer": "Wer hat das letzte Bier getrunken?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-0ceca908-wer",
+          "type": "vocabulary",
+          "question": "What does \"Wer\" mean?",
+          "options": [
+            "atemzug",
+            "fire",
+            "who",
+            "rolls"
+          ],
+          "correctAnswer": "who"
+        },
+        {
+          "id": "vocab-v3-housing-0ceca908-steht",
+          "type": "vocabulary",
+          "question": "What does \"steht\" mean?",
+          "options": [
+            "steht",
+            "a",
+            "must",
+            "he(compound)"
+          ],
+          "correctAnswer": "steht"
+        },
+        {
+          "id": "vocab-v3-housing-0ceca908-abwasch",
+          "type": "vocabulary",
+          "question": "What does \"Abwasch\" mean?",
+          "options": [
+            "meeting",
+            "beispiel",
+            "bereitschaftsdienst",
+            "abwasch"
+          ],
+          "correctAnswer": "abwasch"
+        },
+        {
+          "id": "vocab-v3-housing-0ceca908-einen",
+          "type": "vocabulary",
+          "question": "What does \"einen\" mean?",
+          "options": [
+            "bei",
+            "pause",
+            "a",
+            "anlage"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "fill-v3-housing-0ceca908-s0-w1",
+          "type": "fill-blank",
+          "question": "Wer hat das letzte ___ getrunken?",
+          "options": [
+            "Bier",
+            "Kaufe",
+            "bin"
+          ],
+          "correctAnswer": "Bier"
+        },
+        {
+          "id": "fill-v3-housing-0ceca908-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Abwasch ___ seit Tagen da.",
+          "options": [
+            "steht",
+            "Münzen",
+            "leite"
+          ],
+          "correctAnswer": "steht"
+        },
+        {
+          "id": "trans-v3-housing-0ceca908-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can we make a cleaning schedule?\"",
+          "correctAnswer": "Können wir einen Putzplan machen?"
+        }
+      ]
+    }
+  ]
+}

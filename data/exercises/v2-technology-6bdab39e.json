@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ Passwörter sind wichtig.",
           "options": [
-            "frische",
             "Sichere",
-            "Guten"
+            "Ausgaben",
+            "echtes"
           ],
           "correctAnswer": "Sichere"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ nicht auf fremde Links.",
           "options": [
-            "Klimagesetz",
-            "Klicke",
-            "Politiker"
+            "Mein",
+            "Email",
+            "Klicke"
           ],
           "correctAnswer": "Klicke"
         },
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Updates ___ den Computer.",
           "options": [
-            "Tag",
-            "Guten",
-            "schützen"
+            "vergaß",
+            "schützen",
+            "Wochen"
           ],
           "correctAnswer": "schützen"
         },
         {
-          "id": "fill-v2-technology-6bdab39e-s0-w1",
+          "id": "fill-v2-technology-6bdab39e-s1-w1",
           "type": "fill-blank",
-          "question": "Sichere ___ sind wichtig.",
+          "question": "Klicke ___ auf fremde Links.",
           "options": [
-            "wollen",
-            "Passwörter",
-            "bitte"
+            "reduziert",
+            "nicht",
+            "Nachbarn"
           ],
-          "correctAnswer": "Passwörter"
+          "correctAnswer": "nicht"
         },
         {
           "id": "trans-v2-technology-6bdab39e-s2",

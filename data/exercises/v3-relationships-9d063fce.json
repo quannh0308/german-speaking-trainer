@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-9d063fce",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-9d063fce-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "benötigen",
+            "is(compound)",
+            "klingt",
+            "is"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-relationships-9d063fce-tiefste",
+          "type": "vocabulary",
+          "question": "What does \"tiefste\" mean?",
+          "options": [
+            "today",
+            "sekunden",
+            "heißen",
+            "tiefste"
+          ],
+          "correctAnswer": "tiefste"
+        },
+        {
+          "id": "vocab-v3-relationships-9d063fce-leichter",
+          "type": "vocabulary",
+          "question": "What does \"leichter.\" mean?",
+          "options": [
+            "großeltern",
+            "he(compound)",
+            "zwanzig",
+            "lässt"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-relationships-9d063fce-leid",
+          "type": "vocabulary",
+          "question": "What does \"Leid\" mean?",
+          "options": [
+            "wichtigste",
+            "leid",
+            "heißen",
+            "langsam"
+          ],
+          "correctAnswer": "leid"
+        },
+        {
+          "id": "fill-v3-relationships-9d063fce-s0-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ ist ein Spiegel in dem du dich erkennst.",
+          "options": [
+            "Bist",
+            "Freund",
+            "Ersparnisse"
+          ],
+          "correctAnswer": "Freund"
+        },
+        {
+          "id": "fill-v3-relationships-9d063fce-s1-w0",
+          "type": "fill-blank",
+          "question": "___ getragenes Leid wird leichter.",
+          "options": [
+            "Gemeinsam",
+            "Sonnenlicht",
+            "bot"
+          ],
+          "correctAnswer": "Gemeinsam"
+        },
+        {
+          "id": "trans-v3-relationships-9d063fce-s0",
+          "type": "listening",
+          "question": "Translate to German: \"A friend is a mirror in which you recognize yourself.\"",
+          "correctAnswer": "Ein Freund ist ein Spiegel in dem du dich erkennst."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-9d063fce-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "bereitschaftsdienst",
+            "wurde",
+            "ihrem",
+            "a"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-relationships-9d063fce-dem",
+          "type": "vocabulary",
+          "question": "What does \"dem\" mean?",
+          "options": [
+            "dem",
+            "vom",
+            "formular",
+            "to pay"
+          ],
+          "correctAnswer": "dem"
+        },
+        {
+          "id": "vocab-v3-relationships-9d063fce-dich",
+          "type": "vocabulary",
+          "question": "What does \"dich\" mean?",
+          "options": [
+            "wichtigste",
+            "schlüssel",
+            "sagt",
+            "dich"
+          ],
+          "correctAnswer": "dich"
+        },
+        {
+          "id": "vocab-v3-relationships-9d063fce-die",
+          "type": "vocabulary",
+          "question": "What does \"die\" mean?",
+          "options": [
+            "desire",
+            "for",
+            "the",
+            "landstraße"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-relationships-9d063fce-s0-w1",
+          "type": "fill-blank",
+          "question": "Ein Freund ist ein ___ in dem du dich erkennst.",
+          "options": [
+            "fallen",
+            "Spiegel",
+            "Tabletten"
+          ],
+          "correctAnswer": "Spiegel"
+        },
+        {
+          "id": "fill-v3-relationships-9d063fce-s2-w1",
+          "type": "fill-blank",
+          "question": "In der Stille des ___ liegt die tiefste Nähe.",
+          "options": [
+            "Verstehens",
+            "aussieht",
+            "Kaufe"
+          ],
+          "correctAnswer": "Verstehens"
+        },
+        {
+          "id": "trans-v3-relationships-9d063fce-s2",
+          "type": "listening",
+          "question": "Translate to German: \"In the silence of understanding lies the deepest closeness.\"",
+          "correctAnswer": "In der Stille des Verstehens liegt die tiefste Nähe."
+        }
+      ]
+    }
+  ]
+}

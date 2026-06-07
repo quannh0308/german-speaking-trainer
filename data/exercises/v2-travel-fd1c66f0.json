@@ -5,15 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-travel-fd1c66f0-s1-w0",
+          "id": "fill-v2-travel-fd1c66f0-s3-w0",
           "type": "fill-blank",
-          "question": "Ich ___ allein am Gleis.",
+          "question": "Was ___ ich jetzt?",
           "options": [
-            "stehe",
-            "Tag",
-            "möchte"
+            "Kraft",
+            "Bei",
+            "mache"
           ],
-          "correctAnswer": "stehe"
+          "correctAnswer": "mache"
+        },
+        {
+          "id": "fill-v2-travel-fd1c66f0-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Koffer ist noch drin!",
+          "options": [
+            "Masche",
+            "Mein",
+            "Vergessen"
+          ],
+          "correctAnswer": "Mein"
         },
         {
           "id": "trans-v2-travel-fd1c66f0-s0",
@@ -27,15 +38,15 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-travel-fd1c66f0-s1-w1",
+          "id": "fill-v2-travel-fd1c66f0-s3-w1",
           "type": "fill-blank",
-          "question": "Ich stehe ___ am Gleis.",
+          "question": "Was mache ich ___",
           "options": [
-            "Danke",
-            "allein",
-            "Brötchen"
+            "fern",
+            "jetzt",
+            "Bringen"
           ],
-          "correctAnswer": "allein"
+          "correctAnswer": "jetzt"
         },
         {
           "id": "trans-v2-travel-fd1c66f0-s2",

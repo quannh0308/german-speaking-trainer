@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "___ er liegt im Kaffee trinken.",
           "options": [
-            "Oder",
-            "neue",
-            "Milch"
+            "teilen",
+            "Setze",
+            "Oder"
           ],
           "correctAnswer": "Oder"
         },
@@ -20,9 +20,9 @@
           "type": "fill-blank",
           "question": "___ gibt es keinen.",
           "options": [
+            "seine",
             "Vielleicht",
-            "Guten",
-            "Brötchen"
+            "Notfall"
           ],
           "correctAnswer": "Vielleicht"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-philosophy-ebd9b19e-s2-w1",
-          "type": "fill-blank",
-          "question": "Oder er ___ im Kaffee trinken.",
-          "options": [
-            "liegt",
-            "fünfzig",
-            "und"
-          ],
-          "correctAnswer": "liegt"
-        },
-        {
           "id": "fill-v2-philosophy-ebd9b19e-s0-w1",
           "type": "fill-blank",
           "question": "Alle ___ den Sinn des Lebens.",
           "options": [
             "suchen",
-            "Milch",
-            "kostet"
+            "erkältet",
+            "Grundschule"
           ],
           "correctAnswer": "suchen"
+        },
+        {
+          "id": "fill-v2-philosophy-ebd9b19e-s2-w1",
+          "type": "fill-blank",
+          "question": "Oder er ___ im Kaffee trinken.",
+          "options": [
+            "Seite",
+            "bisschen",
+            "liegt"
+          ],
+          "correctAnswer": "liegt"
         },
         {
           "id": "trans-v2-philosophy-ebd9b19e-s2",

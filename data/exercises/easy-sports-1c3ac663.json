@@ -10,21 +10,21 @@
           "question": "Wir ___ zusammen in den Bergen.",
           "options": [
             "wandern",
-            "für",
-            "fünfzig"
+            "Einbauküche",
+            "frischen"
           ],
           "correctAnswer": "wandern"
         },
         {
-          "id": "fill-easy-sports-1c3ac663-s3-w0",
+          "id": "fill-easy-sports-1c3ac663-s1-w0",
           "type": "fill-blank",
-          "question": "Du ___ Fußball mit der Mannschaft.",
+          "question": "___ Freund fährt Fahrrad sehr schnell.",
           "options": [
-            "spielst",
-            "Der",
-            "frische"
+            "Elternzeit",
+            "größten",
+            "Mein"
           ],
-          "correctAnswer": "spielst"
+          "correctAnswer": "Mein"
         },
         {
           "id": "trans-easy-sports-1c3ac663-s0",
@@ -38,24 +38,24 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-easy-sports-1c3ac663-s2-w1",
+          "id": "fill-easy-sports-1c3ac663-s0-w1",
           "type": "fill-blank",
-          "question": "Wir wandern ___ in den Bergen.",
+          "question": "Ich schwimme ___ im Wasser.",
           "options": [
-            "zusammen",
-            "ist",
-            "Parlament"
+            "Heute",
+            "gerne",
+            "fast"
           ],
-          "correctAnswer": "zusammen"
+          "correctAnswer": "gerne"
         },
         {
           "id": "fill-easy-sports-1c3ac663-s1-w1",
           "type": "fill-blank",
           "question": "Mein ___ fährt Fahrrad sehr schnell.",
           "options": [
-            "Tag",
-            "müssen",
-            "Freund"
+            "Vereinskategorie",
+            "Freund",
+            "vielleicht"
           ],
           "correctAnswer": "Freund"
         },

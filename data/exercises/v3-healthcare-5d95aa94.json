@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-healthcare-5d95aa94",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-5d95aa94-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "fünfzehn",
+            "a",
+            "welt",
+            "gute"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-healthcare-5d95aa94-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "account",
+            "weil",
+            "dokumentiert",
+            "the"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-healthcare-5d95aa94-einmal",
+          "type": "vocabulary",
+          "question": "What does \"einmal\" mean?",
+          "options": [
+            "einmal",
+            "welt",
+            "my",
+            "navi"
+          ],
+          "correctAnswer": "einmal"
+        },
+        {
+          "id": "vocab-v3-healthcare-5d95aa94-gibt",
+          "type": "vocabulary",
+          "question": "What does \"gibt\" mean?",
+          "options": [
+            "plan",
+            "gibt",
+            "erde",
+            "geschichte"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "fill-v3-healthcare-5d95aa94-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ klingt wie eine kleine Hölle.",
+          "options": [
+            "Hauptstraße",
+            "Bohrer",
+            "Team"
+          ],
+          "correctAnswer": "Bohrer"
+        },
+        {
+          "id": "fill-v3-healthcare-5d95aa94-s3-w0",
+          "type": "fill-blank",
+          "question": "___ gibt es danach ein Eis.",
+          "options": [
+            "Wenigstens",
+            "schnell",
+            "übernimmt"
+          ],
+          "correctAnswer": "Wenigstens"
+        },
+        {
+          "id": "trans-v3-healthcare-5d95aa94-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I'd rather go to the hairdresser ten times than to the dentist once.\"",
+          "correctAnswer": "Ich gehe lieber zehnmal zum Friseur als einmal zum Zahnarzt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-healthcare-5d95aa94-wahl",
+          "type": "vocabulary",
+          "question": "What does \"Wahl.\" mean?",
+          "options": [
+            "how",
+            "wahl",
+            "to pay",
+            "Berlin"
+          ],
+          "correctAnswer": "wahl"
+        },
+        {
+          "id": "vocab-v3-healthcare-5d95aa94-friseur",
+          "type": "vocabulary",
+          "question": "What does \"Friseur\" mean?",
+          "options": [
+            "car",
+            "tomaten",
+            "to say",
+            "friseur"
+          ],
+          "correctAnswer": "friseur"
+        },
+        {
+          "id": "vocab-v3-healthcare-5d95aa94-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "praxis",
+            "ruhig",
+            "wichtigste",
+            "zum"
+          ],
+          "correctAnswer": "zum"
+        },
+        {
+          "id": "vocab-v3-healthcare-5d95aa94-wenigstens",
+          "type": "vocabulary",
+          "question": "What does \"Wenigstens\" mean?",
+          "options": [
+            "wenigstens",
+            "laws",
+            "reduziert",
+            "bestanden"
+          ],
+          "correctAnswer": "wenigstens"
+        },
+        {
+          "id": "fill-v3-healthcare-5d95aa94-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich gehe ___ zehnmal zum Friseur als einmal zum Zahnarzt.",
+          "options": [
+            "lieber",
+            "finden",
+            "Erzählen"
+          ],
+          "correctAnswer": "lieber"
+        },
+        {
+          "id": "fill-v3-healthcare-5d95aa94-s3-w1",
+          "type": "fill-blank",
+          "question": "Wenigstens ___ es danach ein Eis.",
+          "options": [
+            "Ihren",
+            "gibt",
+            "ETF-Sparpläne"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "trans-v3-healthcare-5d95aa94-s2",
+          "type": "listening",
+          "question": "Translate to German: \"But my tooth gives me no choice.\"",
+          "correctAnswer": "Aber mein Zahn gibt mir keine Wahl."
+        }
+      ]
+    }
+  ]
+}

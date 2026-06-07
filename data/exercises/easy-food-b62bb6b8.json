@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Ich ___ einen Kaffee, bitte.",
           "options": [
-            "Kann",
-            "Sie",
-            "möchte"
+            "läuft",
+            "möchte",
+            "Kinderbetreuung"
           ],
           "correctAnswer": "möchte"
         },
         {
-          "id": "fill-easy-food-b62bb6b8-s1-w0",
+          "id": "fill-easy-food-b62bb6b8-s2-w0",
           "type": "fill-blank",
-          "question": "Das ___ kostet zwei Euro.",
+          "question": "Wir ___ Äpfel auf dem Markt.",
           "options": [
-            "Bundestag",
-            "Milch",
-            "Brötchen"
+            "kaufen",
+            "Widerrufsrecht",
+            "Schlinge"
           ],
-          "correctAnswer": "Brötchen"
+          "correctAnswer": "kaufen"
         },
         {
           "id": "trans-easy-food-b62bb6b8-s0",
@@ -42,9 +42,9 @@
           "type": "fill-blank",
           "question": "Ich möchte ___ Kaffee, bitte.",
           "options": [
+            "ereignete",
             "einen",
-            "machen",
-            "bitte"
+            "und"
           ],
           "correctAnswer": "einen"
         },
@@ -53,9 +53,9 @@
           "type": "fill-blank",
           "question": "Das Brötchen ___ zwei Euro.",
           "options": [
-            "Klimagesetz",
-            "Danke",
-            "kostet"
+            "kostet",
+            "äußerst",
+            "drei"
           ],
           "correctAnswer": "kostet"
         },

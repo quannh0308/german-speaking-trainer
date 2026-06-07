@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-a3170519",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-a3170519-den",
+          "type": "vocabulary",
+          "question": "What does \"den\" mean?",
+          "options": [
+            "den",
+            "fünfzehnten",
+            "eis",
+            "tomaten"
+          ],
+          "correctAnswer": "den"
+        },
+        {
+          "id": "vocab-v3-education-a3170519-mir",
+          "type": "vocabulary",
+          "question": "What does \"mir.\" mean?",
+          "options": [
+            "project",
+            "mir",
+            "fresh",
+            "theorie"
+          ],
+          "correctAnswer": "mir"
+        },
+        {
+          "id": "vocab-v3-education-a3170519-hausaufgaben",
+          "type": "vocabulary",
+          "question": "What does \"Hausaufgaben\" mean?",
+          "options": [
+            "alle",
+            "hausaufgaben",
+            "solution",
+            "he(compound)"
+          ],
+          "correctAnswer": "hausaufgaben"
+        },
+        {
+          "id": "vocab-v3-education-a3170519-zwölf",
+          "type": "vocabulary",
+          "question": "What does \"zwölf.\" mean?",
+          "options": [
+            "zwölf",
+            "reihe",
+            "he(compound)",
+            "meldebescheinigung"
+          ],
+          "correctAnswer": "zwölf"
+        },
+        {
+          "id": "fill-v3-education-a3170519-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ sind bis Freitag abzugeben.",
+          "options": [
+            "Hausaufgaben",
+            "deutsche",
+            "Glückwunsch"
+          ],
+          "correctAnswer": "Hausaufgaben"
+        },
+        {
+          "id": "fill-v3-education-a3170519-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Sie den Satz nach mir.",
+          "options": [
+            "Glückwunsch",
+            "neun",
+            "Wiederholen"
+          ],
+          "correctAnswer": "Wiederholen"
+        },
+        {
+          "id": "trans-v3-education-a3170519-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Please open your book to page twelve.\"",
+          "correctAnswer": "Bitte öffnen Sie Ihr Buch auf Seite zwölf."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-a3170519-seite",
+          "type": "vocabulary",
+          "question": "What does \"Seite\" mean?",
+          "options": [
+            "always",
+            "ersparnisse",
+            "on",
+            "seite"
+          ],
+          "correctAnswer": "seite"
+        },
+        {
+          "id": "vocab-v3-education-a3170519-öffnen",
+          "type": "vocabulary",
+          "question": "What does \"öffnen\" mean?",
+          "options": [
+            "reisenden",
+            "förderungen",
+            "genehmigung",
+            "öffnen"
+          ],
+          "correctAnswer": "öffnen"
+        },
+        {
+          "id": "vocab-v3-education-a3170519-bitte",
+          "type": "vocabulary",
+          "question": "What does \"Bitte\" mean?",
+          "options": [
+            "schlüssel",
+            "please",
+            "total",
+            "wählen"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-v3-education-a3170519-den",
+          "type": "vocabulary",
+          "question": "What does \"den\" mean?",
+          "options": [
+            "fließt",
+            "private",
+            "ausgeglichen",
+            "den"
+          ],
+          "correctAnswer": "den"
+        },
+        {
+          "id": "fill-v3-education-a3170519-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Hausaufgaben ___ bis Freitag abzugeben.",
+          "options": [
+            "sind",
+            "Prozent",
+            "Dein"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "fill-v3-education-a3170519-s1-w1",
+          "type": "fill-blank",
+          "question": "Wiederholen Sie den ___ nach mir.",
+          "options": [
+            "Satz",
+            "Eingriff",
+            "Fuß"
+          ],
+          "correctAnswer": "Satz"
+        },
+        {
+          "id": "trans-v3-education-a3170519-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The homework is due by Friday.\"",
+          "correctAnswer": "Die Hausaufgaben sind bis Freitag abzugeben."
+        }
+      ]
+    }
+  ]
+}

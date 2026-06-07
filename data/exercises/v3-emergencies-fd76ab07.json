@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-fd76ab07",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-fd76ab07-zwanzig",
+          "type": "vocabulary",
+          "question": "What does \"zwanzig\" mean?",
+          "options": [
+            "zwanzig",
+            "niemals",
+            "bringen",
+            "schienen"
+          ],
+          "correctAnswer": "zwanzig"
+        },
+        {
+          "id": "vocab-v3-emergencies-fd76ab07-unter",
+          "type": "vocabulary",
+          "question": "What does \"unter\" mean?",
+          "options": [
+            "zehnmal",
+            "fire",
+            "friseur",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-emergencies-fd76ab07-fallen",
+          "type": "vocabulary",
+          "question": "What does \"fallen\" mean?",
+          "options": [
+            "fallen",
+            "spielst",
+            "bier",
+            "erstattung"
+          ],
+          "correctAnswer": "fallen"
+        },
+        {
+          "id": "vocab-v3-emergencies-fd76ab07-schnell",
+          "type": "vocabulary",
+          "question": "What does \"Schnell\" mean?",
+          "options": [
+            "nun",
+            "fast/quick",
+            "nehme",
+            "heilt"
+          ],
+          "correctAnswer": "fast/quick"
+        },
+        {
+          "id": "fill-v3-emergencies-fd76ab07-s3-w0",
+          "type": "fill-blank",
+          "question": "___ zwanzig Sekunden ist alles still.",
+          "options": [
+            "Nach",
+            "einem",
+            "tropft"
+          ],
+          "correctAnswer": "Nach"
+        },
+        {
+          "id": "fill-v3-emergencies-fd76ab07-s2-w0",
+          "type": "fill-blank",
+          "question": "___ unter den Tisch!",
+          "options": [
+            "Schnell",
+            "ruht",
+            "Vielleicht"
+          ],
+          "correctAnswer": "Schnell"
+        },
+        {
+          "id": "trans-v3-emergencies-fd76ab07-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The ground suddenly starts to shake!\"",
+          "correctAnswer": "Der Boden fängt plötzlich an zu zittern!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-fd76ab07-vom",
+          "type": "vocabulary",
+          "question": "What does \"vom\" mean?",
+          "options": [
+            "zusammen",
+            "vermisst",
+            "vom",
+            "ohne"
+          ],
+          "correctAnswer": "vom"
+        },
+        {
+          "id": "vocab-v3-emergencies-fd76ab07-zwanzig",
+          "type": "vocabulary",
+          "question": "What does \"zwanzig\" mean?",
+          "options": [
+            "zwanzig",
+            "climate law",
+            "klopft",
+            "effizient"
+          ],
+          "correctAnswer": "zwanzig"
+        },
+        {
+          "id": "vocab-v3-emergencies-fd76ab07-nach",
+          "type": "vocabulary",
+          "question": "What does \"Nach\" mean?",
+          "options": [
+            "your",
+            "neues",
+            "uns",
+            "to/after"
+          ],
+          "correctAnswer": "to/after"
+        },
+        {
+          "id": "vocab-v3-emergencies-fd76ab07-den",
+          "type": "vocabulary",
+          "question": "What does \"den\" mean?",
+          "options": [
+            "den",
+            "da",
+            "rolls",
+            "stieg"
+          ],
+          "correctAnswer": "den"
+        },
+        {
+          "id": "fill-v3-emergencies-fd76ab07-s2-w1",
+          "type": "fill-blank",
+          "question": "Schnell ___ den Tisch!",
+          "options": [
+            "Morgen",
+            "soll",
+            "unter"
+          ],
+          "correctAnswer": "unter"
+        },
+        {
+          "id": "fill-v3-emergencies-fd76ab07-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Boden ___ plötzlich an zu zittern!",
+          "options": [
+            "Setze",
+            "rufen",
+            "fängt"
+          ],
+          "correctAnswer": "fängt"
+        },
+        {
+          "id": "trans-v3-emergencies-fd76ab07-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Quick, under the table!\"",
+          "correctAnswer": "Schnell unter den Tisch!"
+        }
+      ]
+    }
+  ]
+}

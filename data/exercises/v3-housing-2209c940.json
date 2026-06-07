@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-housing-2209c940",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-2209c940-kommt",
+          "type": "vocabulary",
+          "question": "What does \"kommt\" mean?",
+          "options": [
+            "have",
+            "to give(compound)",
+            "zwölf",
+            "kommt"
+          ],
+          "correctAnswer": "kommt"
+        },
+        {
+          "id": "vocab-v3-housing-2209c940-uhr",
+          "type": "vocabulary",
+          "question": "What does \"Uhr.\" mean?",
+          "options": [
+            "jeden",
+            "verfügung",
+            "to pay",
+            "uhr"
+          ],
+          "correctAnswer": "uhr"
+        },
+        {
+          "id": "vocab-v3-housing-2209c940-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "trainieren",
+            "aussieht",
+            "frischen",
+            "a"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-housing-2209c940-zwischen",
+          "type": "vocabulary",
+          "question": "What does \"zwischen\" mean?",
+          "options": [
+            "zwischen",
+            "längst",
+            "leben",
+            "kopf"
+          ],
+          "correctAnswer": "zwischen"
+        },
+        {
+          "id": "fill-v3-housing-2209c940-s3-w0",
+          "type": "fill-blank",
+          "question": "___ fehlt ihm ein Werkzeug.",
+          "options": [
+            "Sport",
+            "Können",
+            "Natürlich"
+          ],
+          "correctAnswer": "Natürlich"
+        },
+        {
+          "id": "fill-v3-housing-2209c940-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ den ganzen Tag.",
+          "options": [
+            "warte",
+            "blinkt",
+            "die"
+          ],
+          "correctAnswer": "warte"
+        },
+        {
+          "id": "trans-v3-housing-2209c940-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The repairman comes between eight and three o'clock.\"",
+          "correctAnswer": "Der Handwerker kommt zwischen acht und fünfzehn Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-housing-2209c940-klopft",
+          "type": "vocabulary",
+          "question": "What does \"klopft\" mean?",
+          "options": [
+            "I(compound)",
+            "erkältet",
+            "hart",
+            "klopft"
+          ],
+          "correctAnswer": "klopft"
+        },
+        {
+          "id": "vocab-v3-housing-2209c940-zwischen",
+          "type": "vocabulary",
+          "question": "What does \"zwischen\" mean?",
+          "options": [
+            "zwischen",
+            "fünfunddreißig",
+            "heilt",
+            "spät"
+          ],
+          "correctAnswer": "zwischen"
+        },
+        {
+          "id": "vocab-v3-housing-2209c940-natürlich",
+          "type": "vocabulary",
+          "question": "What does \"Natürlich\" mean?",
+          "options": [
+            "geteilt",
+            "jahr",
+            "neunzig",
+            "I(compound)"
+          ],
+          "correctAnswer": "I(compound)"
+        },
+        {
+          "id": "vocab-v3-housing-2209c940-tag",
+          "type": "vocabulary",
+          "question": "What does \"Tag.\" mean?",
+          "options": [
+            "autobahn",
+            "tag",
+            "gewartet",
+            "dir"
+          ],
+          "correctAnswer": "tag"
+        },
+        {
+          "id": "fill-v3-housing-2209c940-s3-w1",
+          "type": "fill-blank",
+          "question": "Natürlich ___ ihm ein Werkzeug.",
+          "options": [
+            "Kaufe",
+            "Feuer",
+            "fehlt"
+          ],
+          "correctAnswer": "fehlt"
+        },
+        {
+          "id": "fill-v3-housing-2209c940-s2-w1",
+          "type": "fill-blank",
+          "question": "Er klopft um ___ Uhr neunundfünfzig.",
+          "options": [
+            "vierzehn",
+            "Sehr",
+            "Stunde"
+          ],
+          "correctAnswer": "vierzehn"
+        },
+        {
+          "id": "trans-v3-housing-2209c940-s2",
+          "type": "listening",
+          "question": "Translate to German: \"He knocks at two fifty-nine.\"",
+          "correctAnswer": "Er klopft um vierzehn Uhr neunundfünfzig."
+        }
+      ]
+    }
+  ]
+}

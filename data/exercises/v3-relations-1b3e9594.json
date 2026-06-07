@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relations-1b3e9594",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-1b3e9594-herzlichen",
+          "type": "vocabulary",
+          "question": "What does \"Herzlichen\" mean?",
+          "options": [
+            "sondern",
+            "andere",
+            "freitag",
+            "Hearty"
+          ],
+          "correctAnswer": "Hearty"
+        },
+        {
+          "id": "vocab-v3-relations-1b3e9594-wir",
+          "type": "vocabulary",
+          "question": "What does \"Wir\" mean?",
+          "options": [
+            "tabletten",
+            "the",
+            "des",
+            "We"
+          ],
+          "correctAnswer": "We"
+        },
+        {
+          "id": "vocab-v3-relations-1b3e9594-glückwunsch",
+          "type": "vocabulary",
+          "question": "What does \"Glückwunsch\" mean?",
+          "options": [
+            "congratulations",
+            "bestanden",
+            "weh",
+            "gedanken"
+          ],
+          "correctAnswer": "congratulations"
+        },
+        {
+          "id": "vocab-v3-relations-1b3e9594-kennen",
+          "type": "vocabulary",
+          "question": "What does \"kennen\" mean?",
+          "options": [
+            "licht",
+            "know",
+            "vier",
+            "weil"
+          ],
+          "correctAnswer": "know"
+        },
+        {
+          "id": "fill-v3-relations-1b3e9594-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ich mich vorstellen?",
+          "options": [
+            "Darf",
+            "Dativ",
+            "Hast"
+          ],
+          "correctAnswer": "Darf"
+        },
+        {
+          "id": "fill-v3-relations-1b3e9594-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ uns seit der Schulzeit.",
+          "options": [
+            "bestimmten",
+            "rettest",
+            "kennen"
+          ],
+          "correctAnswer": "kennen"
+        },
+        {
+          "id": "trans-v3-relations-1b3e9594-s0",
+          "type": "listening",
+          "question": "Translate to German: \"May I introduce myself?\"",
+          "correctAnswer": "Darf ich mich vorstellen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relations-1b3e9594-zum",
+          "type": "vocabulary",
+          "question": "What does \"zum\" mean?",
+          "options": [
+            "for the",
+            "stockwerk",
+            "he(compound)",
+            "ersatzschlüssel"
+          ],
+          "correctAnswer": "for the"
+        },
+        {
+          "id": "vocab-v3-relations-1b3e9594-wir",
+          "type": "vocabulary",
+          "question": "What does \"Wir\" mean?",
+          "options": [
+            "schlüssel",
+            "gedanken",
+            "We",
+            "he(compound)"
+          ],
+          "correctAnswer": "We"
+        },
+        {
+          "id": "vocab-v3-relations-1b3e9594-kennen",
+          "type": "vocabulary",
+          "question": "What does \"kennen\" mean?",
+          "options": [
+            "know",
+            "ausbildungssystem",
+            "morgenlicht",
+            "jahr"
+          ],
+          "correctAnswer": "know"
+        },
+        {
+          "id": "vocab-v3-relations-1b3e9594-vorstellen",
+          "type": "vocabulary",
+          "question": "What does \"vorstellen\" mean?",
+          "options": [
+            "etwa",
+            "introduce",
+            "today",
+            "party"
+          ],
+          "correctAnswer": "introduce"
+        },
+        {
+          "id": "fill-v3-relations-1b3e9594-s2-w1",
+          "type": "fill-blank",
+          "question": "Herzlichen ___ zum Geburtstag!",
+          "options": [
+            "Hausaufgaben",
+            "diese",
+            "Glückwunsch"
+          ],
+          "correctAnswer": "Glückwunsch"
+        },
+        {
+          "id": "fill-v3-relations-1b3e9594-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir kennen uns ___ der Schulzeit.",
+          "options": [
+            "Autobahn",
+            "seit",
+            "Halle"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "trans-v3-relations-1b3e9594-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Happy birthday!\"",
+          "correctAnswer": "Herzlichen Glückwunsch zum Geburtstag!"
+        }
+      ]
+    }
+  ]
+}

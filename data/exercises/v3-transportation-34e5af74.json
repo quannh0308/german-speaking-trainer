@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-34e5af74",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-34e5af74-acht",
+          "type": "vocabulary",
+          "question": "What does \"acht\" mean?",
+          "options": [
+            "acht",
+            "leer",
+            "sturm",
+            "train"
+          ],
+          "correctAnswer": "acht"
+        },
+        {
+          "id": "vocab-v3-transportation-34e5af74-zur",
+          "type": "vocabulary",
+          "question": "What does \"zur\" mean?",
+          "options": [
+            "fire",
+            "zur",
+            "diese",
+            "absetzen"
+          ],
+          "correctAnswer": "zur"
+        },
+        {
+          "id": "vocab-v3-transportation-34e5af74-fährst",
+          "type": "vocabulary",
+          "question": "What does \"Fährst\" mean?",
+          "options": [
+            "fährst",
+            "lass",
+            "ausgedacht",
+            "theorie"
+          ],
+          "correctAnswer": "fährst"
+        },
+        {
+          "id": "vocab-v3-transportation-34e5af74-teilen",
+          "type": "vocabulary",
+          "question": "What does \"teilen.\" mean?",
+          "options": [
+            "the",
+            "erde",
+            "teilen",
+            "important"
+          ],
+          "correctAnswer": "teilen"
+        },
+        {
+          "id": "fill-v3-transportation-34e5af74-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ dich um halb acht ab.",
+          "options": [
+            "hole",
+            "total",
+            "Nacht"
+          ],
+          "correctAnswer": "hole"
+        },
+        {
+          "id": "fill-v3-transportation-34e5af74-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ uns die Spritkosten teilen.",
+          "options": [
+            "Vier",
+            "können",
+            "Karte"
+          ],
+          "correctAnswer": "können"
+        },
+        {
+          "id": "trans-v3-transportation-34e5af74-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Are you also driving to work tomorrow?\"",
+          "correctAnswer": "Fährst du morgen auch zur Arbeit?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-34e5af74-teilen",
+          "type": "vocabulary",
+          "question": "What does \"teilen.\" mean?",
+          "options": [
+            "the",
+            "teilen",
+            "door",
+            "he(compound)"
+          ],
+          "correctAnswer": "teilen"
+        },
+        {
+          "id": "vocab-v3-transportation-34e5af74-arbeit",
+          "type": "vocabulary",
+          "question": "What does \"Arbeit?\" mean?",
+          "options": [
+            "fließt",
+            "work",
+            "hätte",
+            "frist"
+          ],
+          "correctAnswer": "work"
+        },
+        {
+          "id": "vocab-v3-transportation-34e5af74-morgen",
+          "type": "vocabulary",
+          "question": "What does \"morgen\" mean?",
+          "options": [
+            "tomorrow",
+            "bringt",
+            "am looking for",
+            "frühling"
+          ],
+          "correctAnswer": "tomorrow"
+        },
+        {
+          "id": "vocab-v3-transportation-34e5af74-fährst",
+          "type": "vocabulary",
+          "question": "What does \"Fährst\" mean?",
+          "options": [
+            "fährst",
+            "helfen",
+            "bezahlen",
+            "öffnen"
+          ],
+          "correctAnswer": "fährst"
+        },
+        {
+          "id": "fill-v3-transportation-34e5af74-s0-w1",
+          "type": "fill-blank",
+          "question": "Fährst du ___ auch zur Arbeit?",
+          "options": [
+            "Fluss",
+            "morgen",
+            "drin"
+          ],
+          "correctAnswer": "morgen"
+        },
+        {
+          "id": "fill-v3-transportation-34e5af74-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir können uns die ___ teilen.",
+          "options": [
+            "Spritkosten",
+            "Halle",
+            "Nahverkehrsmitteln"
+          ],
+          "correctAnswer": "Spritkosten"
+        },
+        {
+          "id": "trans-v3-transportation-34e5af74-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I'll pick you up at half past seven.\"",
+          "correctAnswer": "Ich hole dich um halb acht ab."
+        }
+      ]
+    }
+  ]
+}

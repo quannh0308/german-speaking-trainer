@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-emergencies-aa37661c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-aa37661c-nur",
+          "type": "vocabulary",
+          "question": "What does \"nur\" mean?",
+          "options": [
+            "nur",
+            "beantragen",
+            "friend",
+            "Bundestag"
+          ],
+          "correctAnswer": "nur"
+        },
+        {
+          "id": "vocab-v3-emergencies-aa37661c-piept",
+          "type": "vocabulary",
+          "question": "What does \"piept\" mean?",
+          "options": [
+            "to call",
+            "piept",
+            "jedem",
+            "kehrt"
+          ],
+          "correctAnswer": "piept"
+        },
+        {
+          "id": "vocab-v3-emergencies-aa37661c-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "I",
+            "siebzig",
+            "überstunden",
+            "legen"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-emergencies-aa37661c-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "the",
+            "entschädigung",
+            "monatsmieten",
+            "förderungen"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-v3-emergencies-aa37661c-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ piept weil ich Toast mache.",
+          "options": [
+            "Als",
+            "nervös",
+            "Rauchmelder"
+          ],
+          "correctAnswer": "Rauchmelder"
+        },
+        {
+          "id": "fill-v3-emergencies-aa37661c-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Nachbar klopft schon an die Tür.",
+          "options": [
+            "folgen",
+            "Mein",
+            "Bewerbungsfrist"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v3-emergencies-aa37661c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The smoke detector beeps because I'm making toast.\"",
+          "correctAnswer": "Der Rauchmelder piept weil ich Toast mache."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-emergencies-aa37661c-der",
+          "type": "vocabulary",
+          "question": "What does \"Der\" mean?",
+          "options": [
+            "gewartet",
+            "the",
+            "business days",
+            "beglaubigte"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-emergencies-aa37661c-tür",
+          "type": "vocabulary",
+          "question": "What does \"Tür.\" mean?",
+          "options": [
+            "ehrenamtliches",
+            "weg",
+            "door",
+            "what"
+          ],
+          "correctAnswer": "door"
+        },
+        {
+          "id": "vocab-v3-emergencies-aa37661c-frühstück",
+          "type": "vocabulary",
+          "question": "What does \"Frühstück.\" mean?",
+          "options": [
+            "frühstück",
+            "gemeinsame",
+            "puzzle",
+            "veröffentlicht"
+          ],
+          "correctAnswer": "frühstück"
+        },
+        {
+          "id": "vocab-v3-emergencies-aa37661c-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "beim",
+            "is",
+            "kombiniert",
+            "kleinen"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "fill-v3-emergencies-aa37661c-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Feuerwehr ___ nicht zu kommen.",
+          "options": [
+            "Trennbare",
+            "braucht",
+            "bitte"
+          ],
+          "correctAnswer": "braucht"
+        },
+        {
+          "id": "fill-v3-emergencies-aa37661c-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ klopft schon an die Tür.",
+          "options": [
+            "Mai",
+            "Nachbar",
+            "Frist"
+          ],
+          "correctAnswer": "Nachbar"
+        },
+        {
+          "id": "trans-v3-emergencies-aa37661c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The fire department doesn't need to come.\"",
+          "correctAnswer": "Die Feuerwehr braucht nicht zu kommen."
+        }
+      ]
+    }
+  ]
+}

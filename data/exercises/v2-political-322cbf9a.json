@@ -5,24 +5,24 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-political-322cbf9a-s2-w0",
+          "id": "fill-v2-political-322cbf9a-s0-w0",
           "type": "fill-blank",
-          "question": "Die ___ braucht uns alle.",
+          "question": "Am ___ ist Wahltag.",
           "options": [
-            "Milch",
-            "Demokratie",
-            "wir"
+            "kostenlos",
+            "konkretes",
+            "Sonntag"
           ],
-          "correctAnswer": "Demokratie"
+          "correctAnswer": "Sonntag"
         },
         {
           "id": "fill-v2-political-322cbf9a-s1-w0",
           "type": "fill-blank",
           "question": "___ Stimme zählt.",
           "options": [
-            "Der",
-            "Jede",
-            "Milch"
+            "Heute",
+            "Stadt",
+            "Jede"
           ],
           "correctAnswer": "Jede"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-political-322cbf9a-s1-w1",
-          "type": "fill-blank",
-          "question": "Jede ___ zählt.",
-          "options": [
-            "Stimme",
-            "Parlament",
-            "über"
-          ],
-          "correctAnswer": "Stimme"
-        },
-        {
           "id": "fill-v2-political-322cbf9a-s2-w1",
           "type": "fill-blank",
           "question": "Die Demokratie ___ uns alle.",
           "options": [
+            "Sonnenlicht",
             "braucht",
-            "Parlament",
-            "Milch"
+            "Widerrufsrecht"
           ],
           "correctAnswer": "braucht"
+        },
+        {
+          "id": "fill-v2-political-322cbf9a-s0-w1",
+          "type": "fill-blank",
+          "question": "Am Sonntag ist ___",
+          "options": [
+            "Endlich",
+            "Namen",
+            "Wahltag"
+          ],
+          "correctAnswer": "Wahltag"
         },
         {
           "id": "trans-v2-political-322cbf9a-s2",

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-44114328",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-44114328-fremder",
+          "type": "vocabulary",
+          "question": "What does \"Fremder\" mean?",
+          "options": [
+            "not",
+            "neighbor",
+            "fliegst",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "vocab-v3-relationships-44114328-schirm",
+          "type": "vocabulary",
+          "question": "What does \"Schirm.\" mean?",
+          "options": [
+            "fertig",
+            "schirm",
+            "tresor",
+            "führung"
+          ],
+          "correctAnswer": "schirm"
+        },
+        {
+          "id": "vocab-v3-relationships-44114328-ein",
+          "type": "vocabulary",
+          "question": "What does \"Ein\" mean?",
+          "options": [
+            "always",
+            "frist",
+            "a",
+            "to learn"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-relationships-44114328-später",
+          "type": "vocabulary",
+          "question": "What does \"später\" mean?",
+          "options": [
+            "diebstahls",
+            "liegen",
+            "hätte",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-relationships-44114328-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ zusammen durch den Regen.",
+          "options": [
+            "die",
+            "liefen",
+            "anrufen"
+          ],
+          "correctAnswer": "liefen"
+        },
+        {
+          "id": "fill-v3-relationships-44114328-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Jahre später sind wir verheiratet.",
+          "options": [
+            "effizient",
+            "machen",
+            "Zehn"
+          ],
+          "correctAnswer": "Zehn"
+        },
+        {
+          "id": "trans-v3-relationships-44114328-s0",
+          "type": "listening",
+          "question": "Translate to German: \"It was raining and I had no umbrella.\"",
+          "correctAnswer": "Es regnete und ich hatte keinen Schirm."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-44114328-wir",
+          "type": "vocabulary",
+          "question": "What does \"Wir\" mean?",
+          "options": [
+            "We",
+            "work together",
+            "museum",
+            "entdeckte"
+          ],
+          "correctAnswer": "We"
+        },
+        {
+          "id": "vocab-v3-relationships-44114328-zusammen",
+          "type": "vocabulary",
+          "question": "What does \"zusammen\" mean?",
+          "options": [
+            "bewegung",
+            "voll",
+            "zusammen",
+            "mehr"
+          ],
+          "correctAnswer": "zusammen"
+        },
+        {
+          "id": "vocab-v3-relationships-44114328-bot",
+          "type": "vocabulary",
+          "question": "What does \"bot\" mean?",
+          "options": [
+            "bot",
+            "dauert",
+            "berühren",
+            "tomorrow"
+          ],
+          "correctAnswer": "bot"
+        },
+        {
+          "id": "vocab-v3-relationships-44114328-regnete",
+          "type": "vocabulary",
+          "question": "What does \"regnete\" mean?",
+          "options": [
+            "jedem",
+            "okay",
+            "regnete",
+            "mir"
+          ],
+          "correctAnswer": "regnete"
+        },
+        {
+          "id": "fill-v3-relationships-44114328-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir liefen ___ durch den Regen.",
+          "options": [
+            "herum",
+            "zusammen",
+            "Konjunktiv"
+          ],
+          "correctAnswer": "zusammen"
+        },
+        {
+          "id": "fill-v3-relationships-44114328-s1-w1",
+          "type": "fill-blank",
+          "question": "Ein Fremder bot mir ___ an.",
+          "options": [
+            "neun",
+            "Fahrrad",
+            "seinen"
+          ],
+          "correctAnswer": "seinen"
+        },
+        {
+          "id": "trans-v3-relationships-44114328-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We walked together through the rain.\"",
+          "correctAnswer": "Wir liefen zusammen durch den Regen."
+        }
+      ]
+    }
+  ]
+}

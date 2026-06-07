@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-1d32d9db",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-1d32d9db-freitag",
+          "type": "vocabulary",
+          "question": "What does \"Freitag\" mean?",
+          "options": [
+            "fange",
+            "gar",
+            "Friday",
+            "from"
+          ],
+          "correctAnswer": "Friday"
+        },
+        {
+          "id": "vocab-v3-education-1d32d9db-stunde",
+          "type": "vocabulary",
+          "question": "What does \"Stunde\" mean?",
+          "options": [
+            "dritten",
+            "freue",
+            "hour",
+            "nur"
+          ],
+          "correctAnswer": "hour"
+        },
+        {
+          "id": "vocab-v3-education-1d32d9db-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "The",
+            "hin",
+            "repeat",
+            "documents"
+          ],
+          "correctAnswer": "The"
+        },
+        {
+          "id": "vocab-v3-education-1d32d9db-jeden",
+          "type": "vocabulary",
+          "question": "What does \"jeden\" mean?",
+          "options": [
+            "every",
+            "egal",
+            "meinem",
+            "he(compound)"
+          ],
+          "correctAnswer": "every"
+        },
+        {
+          "id": "fill-v3-education-1d32d9db-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist am Freitag.",
+          "options": [
+            "Prüfung",
+            "Bank",
+            "konkretes"
+          ],
+          "correctAnswer": "Prüfung"
+        },
+        {
+          "id": "fill-v3-education-1d32d9db-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Sie das bitte wiederholen?",
+          "options": [
+            "Können",
+            "Bahnhof",
+            "gestern"
+          ],
+          "correctAnswer": "Können"
+        },
+        {
+          "id": "trans-v3-education-1d32d9db-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I study German for one hour every day.\"",
+          "correctAnswer": "Ich lerne jeden Tag eine Stunde Deutsch."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-1d32d9db-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "you",
+            "danach",
+            "wächst",
+            "meetings"
+          ],
+          "correctAnswer": "you"
+        },
+        {
+          "id": "vocab-v3-education-1d32d9db-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "to give(compound)",
+            "essen",
+            "is",
+            "hiking"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-v3-education-1d32d9db-eine",
+          "type": "vocabulary",
+          "question": "What does \"eine\" mean?",
+          "options": [
+            "anfang",
+            "he(compound)",
+            "leer",
+            "one"
+          ],
+          "correctAnswer": "one"
+        },
+        {
+          "id": "vocab-v3-education-1d32d9db-können",
+          "type": "vocabulary",
+          "question": "What does \"Können\" mean?",
+          "options": [
+            "Can",
+            "gemeinsam",
+            "very",
+            "dauern"
+          ],
+          "correctAnswer": "Can"
+        },
+        {
+          "id": "fill-v3-education-1d32d9db-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Prüfung ist am ___",
+          "options": [
+            "Freitag",
+            "Band",
+            "Wann"
+          ],
+          "correctAnswer": "Freitag"
+        },
+        {
+          "id": "fill-v3-education-1d32d9db-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich lerne ___ Tag eine Stunde Deutsch.",
+          "options": [
+            "reicher",
+            "übernimmt",
+            "jeden"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "trans-v3-education-1d32d9db-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can you please repeat that?\"",
+          "correctAnswer": "Können Sie das bitte wiederholen?"
+        }
+      ]
+    }
+  ]
+}

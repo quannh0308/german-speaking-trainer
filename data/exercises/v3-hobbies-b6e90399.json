@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-b6e90399",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-b6e90399-habe",
+          "type": "vocabulary",
+          "question": "What does \"habe\" mean?",
+          "options": [
+            "have",
+            "ersten",
+            "tanzt",
+            "vereinsleben"
+          ],
+          "correctAnswer": "have"
+        },
+        {
+          "id": "vocab-v3-hobbies-b6e90399-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "I",
+            "weekend",
+            "spritkosten",
+            "he(compound)"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "vocab-v3-hobbies-b6e90399-plastikblumen",
+          "type": "vocabulary",
+          "question": "What does \"Plastikblumen.\" mean?",
+          "options": [
+            "noten",
+            "plastikblumen",
+            "important",
+            "weiterführende"
+          ],
+          "correctAnswer": "plastikblumen"
+        },
+        {
+          "id": "vocab-v3-hobbies-b6e90399-ich",
+          "type": "vocabulary",
+          "question": "What does \"Ich\" mean?",
+          "options": [
+            "I",
+            "beantragen",
+            "fragen",
+            "zählt"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-hobbies-b6e90399-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Jahr kaufe ich Plastikblumen.",
+          "options": [
+            "Zwei",
+            "Nächstes",
+            "total"
+          ],
+          "correctAnswer": "Nächstes"
+        },
+        {
+          "id": "fill-v3-hobbies-b6e90399-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Basilikum ist schon wieder eingegangen.",
+          "options": [
+            "Neues",
+            "Fluss",
+            "Mein"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v3-hobbies-b6e90399-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I planted five tomatoes and one survived.\"",
+          "correctAnswer": "Ich habe fünf Tomaten gepflanzt und eine überlebt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-b6e90399-nacht",
+          "type": "vocabulary",
+          "question": "What does \"Nacht\" mean?",
+          "options": [
+            "ton",
+            "treffen",
+            "nacht",
+            "letzten"
+          ],
+          "correctAnswer": "nacht"
+        },
+        {
+          "id": "vocab-v3-hobbies-b6e90399-basilikum",
+          "type": "vocabulary",
+          "question": "What does \"Basilikum\" mean?",
+          "options": [
+            "regnete",
+            "basilikum",
+            "masche",
+            "diese"
+          ],
+          "correctAnswer": "basilikum"
+        },
+        {
+          "id": "vocab-v3-hobbies-b6e90399-überlebt",
+          "type": "vocabulary",
+          "question": "What does \"überlebt.\" mean?",
+          "options": [
+            "überlebt",
+            "bisschen",
+            "course(compound)",
+            "neunundfünfzig"
+          ],
+          "correctAnswer": "überlebt"
+        },
+        {
+          "id": "vocab-v3-hobbies-b6e90399-kaufe",
+          "type": "vocabulary",
+          "question": "What does \"kaufe\" mean?",
+          "options": [
+            "gilt",
+            "kaufe",
+            "wahl",
+            "o clock"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-v3-hobbies-b6e90399-s3-w1",
+          "type": "fill-blank",
+          "question": "Nächstes ___ kaufe ich Plastikblumen.",
+          "options": [
+            "lernen",
+            "spät",
+            "Jahr"
+          ],
+          "correctAnswer": "Jahr"
+        },
+        {
+          "id": "fill-v3-hobbies-b6e90399-s2-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ ist schon wieder eingegangen.",
+          "options": [
+            "Basilikum",
+            "Umwelt",
+            "Deutschlehrer"
+          ],
+          "correctAnswer": "Basilikum"
+        },
+        {
+          "id": "trans-v3-hobbies-b6e90399-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My basil has died again.\"",
+          "correctAnswer": "Mein Basilikum ist schon wieder eingegangen."
+        }
+      ]
+    }
+  ]
+}

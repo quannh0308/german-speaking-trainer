@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-education-8c6d7cab",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-8c6d7cab-bestehen",
+          "type": "vocabulary",
+          "question": "What does \"bestehen.\" mean?",
+          "options": [
+            "bestehen",
+            "mehr",
+            "kühlschrank",
+            "immediately"
+          ],
+          "correctAnswer": "bestehen"
+        },
+        {
+          "id": "vocab-v3-education-8c6d7cab-müssen",
+          "type": "vocabulary",
+          "question": "What does \"müssen\" mean?",
+          "options": [
+            "must",
+            "erstes",
+            "regen",
+            "herrscht"
+          ],
+          "correctAnswer": "must"
+        },
+        {
+          "id": "vocab-v3-education-8c6d7cab-bewerbungsfrist",
+          "type": "vocabulary",
+          "question": "What does \"Bewerbungsfrist\" mean?",
+          "options": [
+            "friend",
+            "wächst",
+            "he(compound)",
+            "is(compound)"
+          ],
+          "correctAnswer": "is(compound)"
+        },
+        {
+          "id": "vocab-v3-education-8c6d7cab-studenten",
+          "type": "vocabulary",
+          "question": "What does \"Studenten\" mean?",
+          "options": [
+            "studenten",
+            "spät",
+            "reden",
+            "diese"
+          ],
+          "correctAnswer": "studenten"
+        },
+        {
+          "id": "fill-v3-education-8c6d7cab-s0-w0",
+          "type": "fill-blank",
+          "question": "Für die ___ benötigen Sie beglaubigte Zeugnisse.",
+          "options": [
+            "durchschnittliche",
+            "Immatrikulation",
+            "drei"
+          ],
+          "correctAnswer": "Immatrikulation"
+        },
+        {
+          "id": "fill-v3-education-8c6d7cab-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ endet am fünfzehnten Juli.",
+          "options": [
+            "Verstehens",
+            "mal",
+            "Bewerbungsfrist"
+          ],
+          "correctAnswer": "Bewerbungsfrist"
+        },
+        {
+          "id": "trans-v3-education-8c6d7cab-s0",
+          "type": "listening",
+          "question": "Translate to German: \"For enrollment you need certified transcripts.\"",
+          "correctAnswer": "Für die Immatrikulation benötigen Sie beglaubigte Zeugnisse."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-education-8c6d7cab-die",
+          "type": "vocabulary",
+          "question": "What does \"Die\" mean?",
+          "options": [
+            "the",
+            "besteht",
+            "frischen",
+            "gladly"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-v3-education-8c6d7cab-zeugnisse",
+          "type": "vocabulary",
+          "question": "What does \"Zeugnisse.\" mean?",
+          "options": [
+            "tausend",
+            "zeugnisse",
+            "deutschen",
+            "politicians"
+          ],
+          "correctAnswer": "zeugnisse"
+        },
+        {
+          "id": "vocab-v3-education-8c6d7cab-beglaubigte",
+          "type": "vocabulary",
+          "question": "What does \"beglaubigte\" mean?",
+          "options": [
+            "beglaubigte",
+            "I(compound)",
+            "he(compound)",
+            "äste"
+          ],
+          "correctAnswer": "beglaubigte"
+        },
+        {
+          "id": "vocab-v3-education-8c6d7cab-fünfzehnten",
+          "type": "vocabulary",
+          "question": "What does \"fünfzehnten\" mean?",
+          "options": [
+            "stärke",
+            "fünfzehnten",
+            "diese",
+            "neben"
+          ],
+          "correctAnswer": "fünfzehnten"
+        },
+        {
+          "id": "fill-v3-education-8c6d7cab-s2-w1",
+          "type": "fill-blank",
+          "question": "Internationale ___ müssen den TestDaF bestehen.",
+          "options": [
+            "Stockwerk",
+            "Studenten",
+            "bleibt"
+          ],
+          "correctAnswer": "Studenten"
+        },
+        {
+          "id": "fill-v3-education-8c6d7cab-s0-w1",
+          "type": "fill-blank",
+          "question": "Für die Immatrikulation ___ Sie beglaubigte Zeugnisse.",
+          "options": [
+            "offen",
+            "benötigen",
+            "Ergebnis"
+          ],
+          "correctAnswer": "benötigen"
+        },
+        {
+          "id": "trans-v3-education-8c6d7cab-s2",
+          "type": "listening",
+          "question": "Translate to German: \"International students must pass the TestDaF.\"",
+          "correctAnswer": "Internationale Studenten müssen den TestDaF bestehen."
+        }
+      ]
+    }
+  ]
+}

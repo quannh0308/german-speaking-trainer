@@ -5,23 +5,23 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-humor-88d2bf0f-s2-w0",
+          "id": "fill-v2-humor-88d2bf0f-s0-w0",
           "type": "fill-blank",
-          "question": "___ vier Fälle, kein Problem.",
+          "question": "Der Die Das, ___ einfach.",
           "options": [
-            "Milch",
-            "Dazu",
-            "fünfzig"
+            "ganz",
+            "wächst",
+            "Äste"
           ],
-          "correctAnswer": "Dazu"
+          "correctAnswer": "ganz"
         },
         {
           "id": "fill-v2-humor-88d2bf0f-s3-w0",
           "type": "fill-blank",
           "question": "Wer hat ___ Sprache erfunden?",
           "options": [
-            "wichtig",
-            "Bürger",
+            "Tresor",
+            "doch",
             "diese"
           ],
           "correctAnswer": "diese"
@@ -42,22 +42,22 @@
           "type": "fill-blank",
           "question": "Der Die Das, ganz ___",
           "options": [
+            "kostengünstige",
             "einfach",
-            "Lösung",
-            "Bundestag"
+            "vorbeizieht"
           ],
           "correctAnswer": "einfach"
         },
         {
-          "id": "fill-v2-humor-88d2bf0f-s1-w1",
+          "id": "fill-v2-humor-88d2bf0f-s3-w1",
           "type": "fill-blank",
-          "question": "Drei ___ für ein Wort.",
+          "question": "Wer hat diese ___ erfunden?",
           "options": [
-            "wollen",
-            "Artikel",
-            "und"
+            "seit",
+            "Bestanden",
+            "Sprache"
           ],
-          "correctAnswer": "Artikel"
+          "correctAnswer": "Sprache"
         },
         {
           "id": "trans-v2-humor-88d2bf0f-s2",

@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-transportation-84b8b8d5",
+    "sk": "META",
+    "id": "v3-transportation-84b8b8d5",
+    "title": "Unterwegs",
+    "englishTitle": "On the Way",
+    "topic": "transportation",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 190,
+    "voiceId": "Vicki",
+    "tone": "poetic",
+    "createdAt": "2026-06-07T18:09:02.292Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-transportation-84b8b8d5",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Schienen singen ihr monotones Lied.",
+      "englishTranslation": "The rails sing their monotonous song.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schienen",
+          "english": "schienen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "singen",
+          "english": "singen",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ihr",
+          "english": "her",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "monotones",
+          "english": "monotones",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Lied.",
+          "english": "lied",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-84b8b8d5",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Städte ziehen vorbei wie Bilder in einem Traum.",
+      "englishTranslation": "Cities pass by like pictures in a dream.",
+      "words": [
+        {
+          "german": "Städte",
+          "english": "städte",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ziehen",
+          "english": "ziehen",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "vorbei",
+          "english": "vorbei",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wie",
+          "english": "how",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Bilder",
+          "english": "he(compound)",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "in",
+          "english": "in",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "einem",
+          "english": "a",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Traum.",
+          "english": "traum",
+          "startTime": 3500,
+          "endTime": 4000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-transportation-84b8b8d5",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Jede Reise verändert den Reisenden.",
+      "englishTranslation": "Every journey changes the traveler.",
+      "words": [
+        {
+          "german": "Jede",
+          "english": "jede",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Reise",
+          "english": "reise",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "verändert",
+          "english": "verändert",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "den",
+          "english": "den",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Reisenden.",
+          "english": "reisenden",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

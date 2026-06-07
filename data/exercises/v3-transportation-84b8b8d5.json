@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-84b8b8d5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-84b8b8d5-singen",
+          "type": "vocabulary",
+          "question": "What does \"singen\" mean?",
+          "options": [
+            "gepflanzt",
+            "beratung",
+            "spät",
+            "singen"
+          ],
+          "correctAnswer": "singen"
+        },
+        {
+          "id": "vocab-v3-transportation-84b8b8d5-reisenden",
+          "type": "vocabulary",
+          "question": "What does \"Reisenden.\" mean?",
+          "options": [
+            "überlebt",
+            "he(compound)",
+            "aussieht",
+            "reisenden"
+          ],
+          "correctAnswer": "reisenden"
+        },
+        {
+          "id": "vocab-v3-transportation-84b8b8d5-reise",
+          "type": "vocabulary",
+          "question": "What does \"Reise\" mean?",
+          "options": [
+            "reise",
+            "tod",
+            "good",
+            "sport"
+          ],
+          "correctAnswer": "reise"
+        },
+        {
+          "id": "vocab-v3-transportation-84b8b8d5-bilder",
+          "type": "vocabulary",
+          "question": "What does \"Bilder\" mean?",
+          "options": [
+            "man",
+            "he(compound)",
+            "engagement",
+            "worte"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-transportation-84b8b8d5-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ singen ihr monotones Lied.",
+          "options": [
+            "mehr",
+            "retten",
+            "Schienen"
+          ],
+          "correctAnswer": "Schienen"
+        },
+        {
+          "id": "fill-v3-transportation-84b8b8d5-s1-w0",
+          "type": "fill-blank",
+          "question": "___ ziehen vorbei wie Bilder in einem Traum.",
+          "options": [
+            "Girokonto",
+            "arbeiten",
+            "Städte"
+          ],
+          "correctAnswer": "Städte"
+        },
+        {
+          "id": "trans-v3-transportation-84b8b8d5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The rails sing their monotonous song.\"",
+          "correctAnswer": "Die Schienen singen ihr monotones Lied."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-84b8b8d5-einem",
+          "type": "vocabulary",
+          "question": "What does \"einem\" mean?",
+          "options": [
+            "fresh",
+            "a",
+            "gibt",
+            "zweizimmerwohnung"
+          ],
+          "correctAnswer": "a"
+        },
+        {
+          "id": "vocab-v3-transportation-84b8b8d5-singen",
+          "type": "vocabulary",
+          "question": "What does \"singen\" mean?",
+          "options": [
+            "singen",
+            "stärke",
+            "möbelstück",
+            "fire"
+          ],
+          "correctAnswer": "singen"
+        },
+        {
+          "id": "vocab-v3-transportation-84b8b8d5-ihr",
+          "type": "vocabulary",
+          "question": "What does \"ihr\" mean?",
+          "options": [
+            "fliegen",
+            "never",
+            "her",
+            "zwei"
+          ],
+          "correctAnswer": "her"
+        },
+        {
+          "id": "vocab-v3-transportation-84b8b8d5-lied",
+          "type": "vocabulary",
+          "question": "What does \"Lied.\" mean?",
+          "options": [
+            "überlebt",
+            "genehmigung",
+            "warte",
+            "lied"
+          ],
+          "correctAnswer": "lied"
+        },
+        {
+          "id": "fill-v3-transportation-84b8b8d5-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Schienen ___ ihr monotones Lied.",
+          "options": [
+            "stieg",
+            "genau",
+            "singen"
+          ],
+          "correctAnswer": "singen"
+        },
+        {
+          "id": "fill-v3-transportation-84b8b8d5-s1-w1",
+          "type": "fill-blank",
+          "question": "Städte ___ vorbei wie Bilder in einem Traum.",
+          "options": [
+            "ziehen",
+            "endlich",
+            "Worte"
+          ],
+          "correctAnswer": "ziehen"
+        },
+        {
+          "id": "trans-v3-transportation-84b8b8d5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Every journey changes the traveler.\"",
+          "correctAnswer": "Jede Reise verändert den Reisenden."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-workplace-c141d7d8",
+    "sk": "META",
+    "id": "v3-workplace-c141d7d8",
+    "title": "Arbeitsrecht",
+    "englishTitle": "Employment Law",
+    "topic": "workplace",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 190,
+    "voiceId": "Daniel",
+    "tone": "factual",
+    "createdAt": "2026-06-07T18:09:02.283Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-workplace-c141d7d8",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die gesetzliche Kündigungsfrist beträgt vier Wochen.",
+      "englishTranslation": "The legal notice period is four weeks.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "the",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gesetzliche",
+          "english": "gesetzliche",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Kündigungsfrist",
+          "english": "is(compound)",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "beträgt",
+          "english": "beträgt",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "vier",
+          "english": "vier",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Wochen.",
+          "english": "wochen",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-c141d7d8",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Arbeitnehmer haben Anspruch auf mindestens zwanzig Urlaubstage.",
+      "englishTranslation": "Employees are entitled to at least twenty vacation days.",
+      "words": [
+        {
+          "german": "Arbeitnehmer",
+          "english": "he(compound)",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "haben",
+          "english": "haben",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Anspruch",
+          "english": "anspruch",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "mindestens",
+          "english": "mindestens",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "zwanzig",
+          "english": "zwanzig",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Urlaubstage.",
+          "english": "urlaubstage",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-workplace-c141d7d8",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Überstunden müssen dokumentiert und ausgeglichen werden.",
+      "englishTranslation": "Overtime must be documented and compensated.",
+      "words": [
+        {
+          "german": "Überstunden",
+          "english": "überstunden",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "müssen",
+          "english": "must",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "dokumentiert",
+          "english": "dokumentiert",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ausgeglichen",
+          "english": "ausgeglichen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "werden.",
+          "english": "werden",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

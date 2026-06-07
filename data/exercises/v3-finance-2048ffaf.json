@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-finance-2048ffaf",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-2048ffaf-karte",
+          "type": "vocabulary",
+          "question": "What does \"Karte\" mean?",
+          "options": [
+            "rolls",
+            "kantine",
+            "card",
+            "vom"
+          ],
+          "correctAnswer": "card"
+        },
+        {
+          "id": "vocab-v3-finance-2048ffaf-ein",
+          "type": "vocabulary",
+          "question": "What does \"ein\" mean?",
+          "options": [
+            "repeat",
+            "an",
+            "greift",
+            "the"
+          ],
+          "correctAnswer": "an"
+        },
+        {
+          "id": "vocab-v3-finance-2048ffaf-werktage",
+          "type": "vocabulary",
+          "question": "What does \"Werktage\" mean?",
+          "options": [
+            "to learn(compound)",
+            "fliegen",
+            "I(compound)",
+            "business days"
+          ],
+          "correctAnswer": "business days"
+        },
+        {
+          "id": "vocab-v3-finance-2048ffaf-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "geht",
+            "weekend",
+            "would like",
+            "ihre"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "fill-v3-finance-2048ffaf-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Konto eröffnen.",
+          "options": [
+            "möchte",
+            "meinem",
+            "bot"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-v3-finance-2048ffaf-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ dauert zwei Werktage.",
+          "options": [
+            "ausgeglichen",
+            "Überweisung",
+            "erstellen"
+          ],
+          "correctAnswer": "Überweisung"
+        },
+        {
+          "id": "trans-v3-finance-2048ffaf-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like to open an account.\"",
+          "correctAnswer": "Ich möchte ein Konto eröffnen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-finance-2048ffaf-werktage",
+          "type": "vocabulary",
+          "question": "What does \"Werktage\" mean?",
+          "options": [
+            "business days",
+            "vorsorgeuntersuchungen",
+            "please",
+            "store"
+          ],
+          "correctAnswer": "business days"
+        },
+        {
+          "id": "vocab-v3-finance-2048ffaf-konto",
+          "type": "vocabulary",
+          "question": "What does \"Konto\" mean?",
+          "options": [
+            "senf",
+            "he(compound)",
+            "geht",
+            "account"
+          ],
+          "correctAnswer": "account"
+        },
+        {
+          "id": "vocab-v3-finance-2048ffaf-dauert",
+          "type": "vocabulary",
+          "question": "What does \"dauert\" mean?",
+          "options": [
+            "takes",
+            "mai",
+            "fünf",
+            "want"
+          ],
+          "correctAnswer": "takes"
+        },
+        {
+          "id": "vocab-v3-finance-2048ffaf-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit\" mean?",
+          "options": [
+            "with",
+            "work together",
+            "book",
+            "steht"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "fill-v3-finance-2048ffaf-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Überweisung ___ zwei Werktage.",
+          "options": [
+            "dauert",
+            "Schlüssel",
+            "Wollen"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "fill-v3-finance-2048ffaf-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ein ___ eröffnen.",
+          "options": [
+            "E-Mail",
+            "Konto",
+            "weil"
+          ],
+          "correctAnswer": "Konto"
+        },
+        {
+          "id": "trans-v3-finance-2048ffaf-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Can I pay by card?\"",
+          "correctAnswer": "Kann ich mit Karte bezahlen?"
+        }
+      ]
+    }
+  ]
+}

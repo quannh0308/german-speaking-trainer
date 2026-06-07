@@ -1,0 +1,193 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v3-relationships-0ca32635",
+    "sk": "META",
+    "id": "v3-relationships-0ca32635",
+    "title": "Sich vorstellen",
+    "englishTitle": "Introducing Yourself",
+    "topic": "relationships",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 230,
+    "voiceId": "Daniel",
+    "tone": "instructional",
+    "createdAt": "2026-06-07T18:09:02.295Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v3-relationships-0ca32635",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Sagen Sie zuerst Ihren Namen und woher Sie kommen.",
+      "englishTranslation": "First say your name and where you come from.",
+      "words": [
+        {
+          "german": "Sagen",
+          "english": "to say",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zuerst",
+          "english": "zuerst",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Ihren",
+          "english": "ihren",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Namen",
+          "english": "namen",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "und",
+          "english": "and",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "woher",
+          "english": "he(compound)",
+          "startTime": 3000,
+          "endTime": 3500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 3500,
+          "endTime": 4000
+        },
+        {
+          "german": "kommen.",
+          "english": "to come",
+          "startTime": 4000,
+          "endTime": 4500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-0ca32635",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Erzählen Sie kurz was Sie beruflich machen.",
+      "englishTranslation": "Briefly tell what you do professionally.",
+      "words": [
+        {
+          "german": "Erzählen",
+          "english": "erzählen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kurz",
+          "english": "kurz",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "was",
+          "english": "what",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "beruflich",
+          "english": "I(compound)",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "machen.",
+          "english": "to make",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v3-relationships-0ca32635",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Fragen Sie Ihr Gegenüber nach seinen Interessen.",
+      "englishTranslation": "Ask the other person about their interests.",
+      "words": [
+        {
+          "german": "Fragen",
+          "english": "fragen",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sie",
+          "english": "She/They",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Ihr",
+          "english": "your/her",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Gegenüber",
+          "english": "he(compound)",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "nach",
+          "english": "to/after",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "seinen",
+          "english": "seinen",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Interessen.",
+          "english": "interessen",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

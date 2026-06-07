@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-food-573440f5-s3-w0",
-          "type": "fill-blank",
-          "question": "___ ist nicht gesund.",
-          "options": [
-            "Lösung",
-            "Zucker",
-            "und"
-          ],
-          "correctAnswer": "Zucker"
-        },
-        {
           "id": "fill-v2-food-573440f5-s2-w0",
           "type": "fill-blank",
           "question": "___ trinken hilft dem Körper.",
           "options": [
-            "und",
-            "Kann",
-            "Wasser"
+            "Wasser",
+            "achthundert",
+            "Spiele"
           ],
           "correctAnswer": "Wasser"
+        },
+        {
+          "id": "fill-v2-food-573440f5-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ jeden Tag Obst.",
+          "options": [
+            "blinkt",
+            "esse",
+            "Gesetze"
+          ],
+          "correctAnswer": "esse"
         },
         {
           "id": "trans-v2-food-573440f5-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
+          "id": "fill-v2-food-573440f5-s0-w1",
+          "type": "fill-blank",
+          "question": "Gemüse ist ___ wichtig.",
+          "options": [
+            "Verstehens",
+            "sehr",
+            "erkältet"
+          ],
+          "correctAnswer": "sehr"
+        },
+        {
           "id": "fill-v2-food-573440f5-s2-w1",
           "type": "fill-blank",
           "question": "Wasser ___ hilft dem Körper.",
           "options": [
+            "Steuererklärung",
             "trinken",
-            "Kann",
-            "gute"
+            "oft"
           ],
           "correctAnswer": "trinken"
-        },
-        {
-          "id": "fill-v2-food-573440f5-s1-w1",
-          "type": "fill-blank",
-          "question": "Ich esse ___ Tag Obst.",
-          "options": [
-            "fünfzig",
-            "jeden",
-            "Tag"
-          ],
-          "correctAnswer": "jeden"
         },
         {
           "id": "trans-v2-food-573440f5-s2",

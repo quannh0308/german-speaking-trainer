@@ -9,9 +9,9 @@
           "type": "fill-blank",
           "question": "Ich ___ ein Foto vom Essen.",
           "options": [
-            "neue",
-            "Haben",
-            "poste"
+            "poste",
+            "links",
+            "Wärmeverlust"
           ],
           "correctAnswer": "poste"
         },
@@ -21,8 +21,8 @@
           "question": "___ zwanzig Likes in einer Minute.",
           "options": [
             "Schon",
-            "Bundestag",
-            "Brötchen"
+            "kommen",
+            "anrufst"
           ],
           "correctAnswer": "Schon"
         },
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-technology-6243a4a2-s0-w1",
+          "id": "fill-v2-technology-6243a4a2-s2-w1",
           "type": "fill-blank",
-          "question": "Ich poste ein ___ vom Essen.",
+          "question": "Meine Oma ___ immer.",
           "options": [
-            "kostet",
-            "bitte",
-            "Foto"
+            "produktiv",
+            "kommentiert",
+            "Medizin"
           ],
-          "correctAnswer": "Foto"
+          "correctAnswer": "kommentiert"
         },
         {
-          "id": "fill-v2-technology-6243a4a2-s1-w1",
+          "id": "fill-v2-technology-6243a4a2-s3-w1",
           "type": "fill-blank",
-          "question": "Schon ___ Likes in einer Minute.",
+          "question": "Das macht ___ glücklich.",
           "options": [
-            "zwanzig",
-            "alles",
-            "Klimagesetz"
+            "mich",
+            "Deutschlandticket",
+            "Gerät"
           ],
-          "correctAnswer": "zwanzig"
+          "correctAnswer": "mich"
         },
         {
           "id": "trans-v2-technology-6243a4a2-s2",

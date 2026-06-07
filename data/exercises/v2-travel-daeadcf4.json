@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-travel-daeadcf4-s2-w0",
-          "type": "fill-blank",
-          "question": "___ Sandwich kostet zwölf Euro.",
-          "options": [
-            "für",
-            "Mein",
-            "bitte"
-          ],
-          "correctAnswer": "Mein"
-        },
-        {
           "id": "fill-v2-travel-daeadcf4-s3-w0",
           "type": "fill-blank",
           "question": "___ fängt gut an.",
           "options": [
-            "möchte",
+            "Notfall",
             "Urlaub",
-            "Guten"
+            "immer:"
           ],
           "correctAnswer": "Urlaub"
+        },
+        {
+          "id": "fill-v2-travel-daeadcf4-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Stunden Verspätung, toll.",
+          "options": [
+            "misst",
+            "Legen",
+            "Drei"
+          ],
+          "correctAnswer": "Drei"
         },
         {
           "id": "trans-v2-travel-daeadcf4-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-travel-daeadcf4-s0-w1",
-          "type": "fill-blank",
-          "question": "Drei ___ Verspätung, toll.",
-          "options": [
-            "Stunden",
-            "Guten",
-            "Parlament"
-          ],
-          "correctAnswer": "Stunden"
-        },
-        {
           "id": "fill-v2-travel-daeadcf4-s1-w1",
           "type": "fill-blank",
           "question": "Der Flughafen hat ___ WLAN.",
           "options": [
-            "Sie",
-            "wir",
-            "kein"
+            "neben",
+            "kein",
+            "Bus"
           ],
           "correctAnswer": "kein"
+        },
+        {
+          "id": "fill-v2-travel-daeadcf4-s0-w1",
+          "type": "fill-blank",
+          "question": "Drei ___ Verspätung, toll.",
+          "options": [
+            "geehrte",
+            "Heilung",
+            "Stunden"
+          ],
+          "correctAnswer": "Stunden"
         },
         {
           "id": "trans-v2-travel-daeadcf4-s2",

@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-hobbies-d20b2da3",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-d20b2da3-lust",
+          "type": "vocabulary",
+          "question": "What does \"Lust\" mean?",
+          "options": [
+            "how(compound)",
+            "desire",
+            "wände",
+            "party"
+          ],
+          "correctAnswer": "desire"
+        },
+        {
+          "id": "vocab-v3-hobbies-d20b2da3-spiele",
+          "type": "vocabulary",
+          "question": "What does \"spiele\" mean?",
+          "options": [
+            "play",
+            "welt",
+            "charmant",
+            "gesetzliche"
+          ],
+          "correctAnswer": "play"
+        },
+        {
+          "id": "vocab-v3-hobbies-d20b2da3-wochenende",
+          "type": "vocabulary",
+          "question": "What does \"Wochenende\" mean?",
+          "options": [
+            "dauert",
+            "weekend",
+            "money",
+            "dafür"
+          ],
+          "correctAnswer": "weekend"
+        },
+        {
+          "id": "vocab-v3-hobbies-d20b2da3-gehe",
+          "type": "vocabulary",
+          "question": "What does \"gehe\" mean?",
+          "options": [
+            "size",
+            "go",
+            "zahnarzt",
+            "I(compound)"
+          ],
+          "correctAnswer": "go"
+        },
+        {
+          "id": "fill-v3-hobbies-d20b2da3-s2-w0",
+          "type": "fill-blank",
+          "question": "___ du Lust, mit mir schwimmen zu gehen?",
+          "options": [
+            "Brötchen",
+            "Hast",
+            "dritten"
+          ],
+          "correctAnswer": "Hast"
+        },
+        {
+          "id": "fill-v3-hobbies-d20b2da3-s0-w0",
+          "type": "fill-blank",
+          "question": "Am ___ gehe ich gern wandern.",
+          "options": [
+            "Wochenende",
+            "kommst",
+            "Karte"
+          ],
+          "correctAnswer": "Wochenende"
+        },
+        {
+          "id": "trans-v3-hobbies-d20b2da3-s0",
+          "type": "listening",
+          "question": "Translate to German: \"On weekends I like to go hiking.\"",
+          "correctAnswer": "Am Wochenende gehe ich gern wandern."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-hobbies-d20b2da3-spiele",
+          "type": "vocabulary",
+          "question": "What does \"spiele\" mean?",
+          "options": [
+            "book",
+            "play",
+            "reden",
+            "rent"
+          ],
+          "correctAnswer": "play"
+        },
+        {
+          "id": "vocab-v3-hobbies-d20b2da3-gehe",
+          "type": "vocabulary",
+          "question": "What does \"gehe\" mean?",
+          "options": [
+            "go",
+            "jahr",
+            "he(compound)",
+            "schlüsseldienst"
+          ],
+          "correctAnswer": "go"
+        },
+        {
+          "id": "vocab-v3-hobbies-d20b2da3-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit\" mean?",
+          "options": [
+            "masche",
+            "dokumentiert",
+            "förderungen",
+            "with"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-hobbies-d20b2da3-gehen",
+          "type": "vocabulary",
+          "question": "What does \"gehen\" mean?",
+          "options": [
+            "go",
+            "gewartet",
+            "he(compound)",
+            "vorsorgeuntersuchungen"
+          ],
+          "correctAnswer": "go"
+        },
+        {
+          "id": "fill-v3-hobbies-d20b2da3-s0-w1",
+          "type": "fill-blank",
+          "question": "Am Wochenende ___ ich gern wandern.",
+          "options": [
+            "Geschichte",
+            "gehe",
+            "Gebrochene"
+          ],
+          "correctAnswer": "gehe"
+        },
+        {
+          "id": "fill-v3-hobbies-d20b2da3-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich spiele ___ fünf Jahren Klavier.",
+          "options": [
+            "echtes",
+            "seit",
+            "braucht"
+          ],
+          "correctAnswer": "seit"
+        },
+        {
+          "id": "trans-v3-hobbies-d20b2da3-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Do you want to go swimming with me?\"",
+          "correctAnswer": "Hast du Lust, mit mir schwimmen zu gehen?"
+        }
+      ]
+    }
+  ]
+}

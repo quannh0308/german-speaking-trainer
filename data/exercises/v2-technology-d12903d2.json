@@ -9,22 +9,22 @@
           "type": "fill-blank",
           "question": "Ich ___ immer mein Passwort.",
           "options": [
-            "Bundestag",
-            "das",
-            "vergesse"
+            "Worte",
+            "vergesse",
+            "zugleich"
           ],
           "correctAnswer": "vergesse"
         },
         {
-          "id": "fill-v2-technology-d12903d2-s1-w0",
+          "id": "fill-v2-technology-d12903d2-s2-w0",
           "type": "fill-blank",
-          "question": "War es der ___ meiner Katze?",
+          "question": "___ mein Geburtstag rückwärts?",
           "options": [
-            "Milch",
-            "Name",
-            "fünfzig"
+            "Schlinge",
+            "Oder",
+            "dauern"
           ],
-          "correctAnswer": "Name"
+          "correctAnswer": "Oder"
         },
         {
           "id": "trans-v2-technology-d12903d2-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-technology-d12903d2-s3-w1",
-          "type": "fill-blank",
-          "question": "Ich klicke auf ___",
-          "options": [
-            "Karte",
-            "Parlament",
-            "\"Vergessen\""
-          ],
-          "correctAnswer": "\"Vergessen\""
-        },
-        {
           "id": "fill-v2-technology-d12903d2-s0-w1",
           "type": "fill-blank",
           "question": "Ich vergesse ___ mein Passwort.",
           "options": [
-            "und",
-            "neue",
+            "Notausgang",
+            "Euro",
             "immer"
           ],
           "correctAnswer": "immer"
+        },
+        {
+          "id": "fill-v2-technology-d12903d2-s1-w1",
+          "type": "fill-blank",
+          "question": "War es der Name ___ Katze?",
+          "options": [
+            "schön",
+            "meiner",
+            "dokumentiert"
+          ],
+          "correctAnswer": "meiner"
         },
         {
           "id": "trans-v2-technology-d12903d2-s2",

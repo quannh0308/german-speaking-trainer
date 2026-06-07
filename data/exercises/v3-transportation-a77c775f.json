@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-transportation-a77c775f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-a77c775f-auf",
+          "type": "vocabulary",
+          "question": "What does \"auf\" mean?",
+          "options": [
+            "fühle",
+            "on",
+            "eis",
+            "monaten"
+          ],
+          "correctAnswer": "on"
+        },
+        {
+          "id": "vocab-v3-transportation-a77c775f-können",
+          "type": "vocabulary",
+          "question": "What does \"können\" mean?",
+          "options": [
+            "size",
+            "rente",
+            "can",
+            "versuche"
+          ],
+          "correctAnswer": "can"
+        },
+        {
+          "id": "vocab-v3-transportation-a77c775f-bildschirm",
+          "type": "vocabulary",
+          "question": "What does \"Bildschirm.\" mean?",
+          "options": [
+            "bekam",
+            "bildschirm",
+            "he(compound)",
+            "checkout"
+          ],
+          "correctAnswer": "bildschirm"
+        },
+        {
+          "id": "vocab-v3-transportation-a77c775f-ziel",
+          "type": "vocabulary",
+          "question": "What does \"Ziel\" mean?",
+          "options": [
+            "lächeln",
+            "prescribes",
+            "ziel",
+            "gebe"
+          ],
+          "correctAnswer": "ziel"
+        },
+        {
+          "id": "fill-v3-transportation-a77c775f-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Sie nicht die Fahrkarte zu entwerten.",
+          "options": [
+            "Vergessen",
+            "Überstunden",
+            "Können"
+          ],
+          "correctAnswer": "Vergessen"
+        },
+        {
+          "id": "fill-v3-transportation-a77c775f-s2-w0",
+          "type": "fill-blank",
+          "question": "Sie ___ mit Münzen oder Karte bezahlen.",
+          "options": [
+            "kleines",
+            "können",
+            "ärztliche"
+          ],
+          "correctAnswer": "können"
+        },
+        {
+          "id": "trans-v3-transportation-a77c775f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Select your destination on the screen.\"",
+          "correctAnswer": "Wählen Sie Ihr Ziel auf dem Bildschirm."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-transportation-a77c775f-sie",
+          "type": "vocabulary",
+          "question": "What does \"Sie\" mean?",
+          "options": [
+            "sieben",
+            "never",
+            "She/They",
+            "lied"
+          ],
+          "correctAnswer": "She/They"
+        },
+        {
+          "id": "vocab-v3-transportation-a77c775f-mit",
+          "type": "vocabulary",
+          "question": "What does \"mit\" mean?",
+          "options": [
+            "with",
+            "is(compound)",
+            "luft",
+            "vierzehn"
+          ],
+          "correctAnswer": "with"
+        },
+        {
+          "id": "vocab-v3-transportation-a77c775f-ziel",
+          "type": "vocabulary",
+          "question": "What does \"Ziel\" mean?",
+          "options": [
+            "frühling",
+            "ziel",
+            "business days",
+            "benötigen"
+          ],
+          "correctAnswer": "ziel"
+        },
+        {
+          "id": "vocab-v3-transportation-a77c775f-karte",
+          "type": "vocabulary",
+          "question": "What does \"Karte\" mean?",
+          "options": [
+            "karte",
+            "nun",
+            "rent",
+            "mensch"
+          ],
+          "correctAnswer": "karte"
+        },
+        {
+          "id": "fill-v3-transportation-a77c775f-s3-w1",
+          "type": "fill-blank",
+          "question": "Vergessen Sie ___ die Fahrkarte zu entwerten.",
+          "options": [
+            "Spazierengehen",
+            "Krankenwagen",
+            "nicht"
+          ],
+          "correctAnswer": "nicht"
+        },
+        {
+          "id": "fill-v3-transportation-a77c775f-s2-w1",
+          "type": "fill-blank",
+          "question": "Sie können mit ___ oder Karte bezahlen.",
+          "options": [
+            "Münzen",
+            "Dachboden",
+            "gut"
+          ],
+          "correctAnswer": "Münzen"
+        },
+        {
+          "id": "trans-v3-transportation-a77c775f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"You can pay with coins or card.\"",
+          "correctAnswer": "Sie können mit Münzen oder Karte bezahlen."
+        }
+      ]
+    }
+  ]
+}

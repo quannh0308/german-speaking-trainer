@@ -5,26 +5,26 @@
       "setId": "set-1",
       "exercises": [
         {
-          "id": "fill-v2-humor-8e088481-s1-w0",
+          "id": "fill-v2-humor-8e088481-s0-w0",
           "type": "fill-blank",
-          "question": "___ hat eine eigene Tonne.",
+          "question": "Ist das ___ oder Biomüll?",
           "options": [
-            "eine",
-            "Plastik",
-            "und"
+            "Restmüll",
+            "Schulzeit",
+            "dir"
           ],
-          "correctAnswer": "Plastik"
+          "correctAnswer": "Restmüll"
         },
         {
-          "id": "fill-v2-humor-8e088481-s2-w0",
+          "id": "fill-v2-humor-8e088481-s3-w0",
           "type": "fill-blank",
-          "question": "___ auch, und Glas getrennt.",
+          "question": "Ich ___ fünf Tonnen zu Hause.",
           "options": [
-            "Papier",
-            "Der",
-            "schön"
+            "einen",
+            "brauche",
+            "Kraft"
           ],
-          "correctAnswer": "Papier"
+          "correctAnswer": "brauche"
         },
         {
           "id": "trans-v2-humor-8e088481-s0",
@@ -38,26 +38,26 @@
       "setId": "set-2",
       "exercises": [
         {
-          "id": "fill-v2-humor-8e088481-s3-w1",
-          "type": "fill-blank",
-          "question": "Ich brauche ___ Tonnen zu Hause.",
-          "options": [
-            "Guten",
-            "fünf",
-            "neue"
-          ],
-          "correctAnswer": "fünf"
-        },
-        {
           "id": "fill-v2-humor-8e088481-s0-w1",
           "type": "fill-blank",
           "question": "Ist das Restmüll ___ Biomüll?",
           "options": [
             "oder",
-            "bitte",
-            "und"
+            "dreimal",
+            "dokumentiert"
           ],
           "correctAnswer": "oder"
+        },
+        {
+          "id": "fill-v2-humor-8e088481-s2-w1",
+          "type": "fill-blank",
+          "question": "Papier ___ und Glas getrennt.",
+          "options": [
+            "sagt",
+            "ETF-Sparpläne",
+            "auch"
+          ],
+          "correctAnswer": "auch"
         },
         {
           "id": "trans-v2-humor-8e088481-s2",

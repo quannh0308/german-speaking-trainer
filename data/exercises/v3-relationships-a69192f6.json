@@ -1,0 +1,167 @@
+{
+  "contentId": "v3-relationships-a69192f6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-a69192f6-versprich",
+          "type": "vocabulary",
+          "question": "What does \"Versprich\" mean?",
+          "options": [
+            "treppen",
+            "I(compound)",
+            "sport",
+            "eingegangen"
+          ],
+          "correctAnswer": "I(compound)"
+        },
+        {
+          "id": "vocab-v3-relationships-a69192f6-morgen",
+          "type": "vocabulary",
+          "question": "What does \"Morgen\" mean?",
+          "options": [
+            "achtzehn",
+            "tomorrow",
+            "jahren",
+            "qualität"
+          ],
+          "correctAnswer": "tomorrow"
+        },
+        {
+          "id": "vocab-v3-relationships-a69192f6-fliegst",
+          "type": "vocabulary",
+          "question": "What does \"fliegst\" mean?",
+          "options": [
+            "schicken",
+            "deutschland",
+            "fliegst",
+            "mietvertrag"
+          ],
+          "correctAnswer": "fliegst"
+        },
+        {
+          "id": "vocab-v3-relationships-a69192f6-kilometer",
+          "type": "vocabulary",
+          "question": "What does \"Kilometer\" mean?",
+          "options": [
+            "einmal",
+            "aus",
+            "ereignete",
+            "he(compound)"
+          ],
+          "correctAnswer": "he(compound)"
+        },
+        {
+          "id": "fill-v3-relationships-a69192f6-s2-w0",
+          "type": "fill-blank",
+          "question": "___ mir dass du anrufst.",
+          "options": [
+            "gute",
+            "nein",
+            "Versprich"
+          ],
+          "correctAnswer": "Versprich"
+        },
+        {
+          "id": "fill-v3-relationships-a69192f6-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Kilometer werden zwischen uns liegen.",
+          "options": [
+            "Friseur",
+            "dritten",
+            "Tausend"
+          ],
+          "correctAnswer": "Tausend"
+        },
+        {
+          "id": "trans-v3-relationships-a69192f6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Tomorrow you fly away and I stay here.\"",
+          "correctAnswer": "Morgen fliegst du weg und ich bleibe hier."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-v3-relationships-a69192f6-wir",
+          "type": "vocabulary",
+          "question": "What does \"Wir\" mean?",
+          "options": [
+            "We",
+            "niemals",
+            "beim",
+            "he(compound)"
+          ],
+          "correctAnswer": "We"
+        },
+        {
+          "id": "vocab-v3-relationships-a69192f6-bleibe",
+          "type": "vocabulary",
+          "question": "What does \"bleibe\" mean?",
+          "options": [
+            "bleibe",
+            "stärke",
+            "never",
+            "he(compound)"
+          ],
+          "correctAnswer": "bleibe"
+        },
+        {
+          "id": "vocab-v3-relationships-a69192f6-uns",
+          "type": "vocabulary",
+          "question": "What does \"uns\" mean?",
+          "options": [
+            "riesig",
+            "rot",
+            "ton",
+            "uns"
+          ],
+          "correctAnswer": "uns"
+        },
+        {
+          "id": "vocab-v3-relationships-a69192f6-ich",
+          "type": "vocabulary",
+          "question": "What does \"ich\" mean?",
+          "options": [
+            "ausgaben",
+            "he(compound)",
+            "he(compound)",
+            "I"
+          ],
+          "correctAnswer": "I"
+        },
+        {
+          "id": "fill-v3-relationships-a69192f6-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir sehen uns ___ das weiß ich.",
+          "options": [
+            "Schnäppchen",
+            "Haus",
+            "wieder"
+          ],
+          "correctAnswer": "wieder"
+        },
+        {
+          "id": "fill-v3-relationships-a69192f6-s1-w1",
+          "type": "fill-blank",
+          "question": "Tausend ___ werden zwischen uns liegen.",
+          "options": [
+            "Kilometer",
+            "Nehmen",
+            "neun"
+          ],
+          "correctAnswer": "Kilometer"
+        },
+        {
+          "id": "trans-v3-relationships-a69192f6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Promise me that you will call.\"",
+          "correctAnswer": "Versprich mir dass du anrufst."
+        }
+      ]
+    }
+  ]
+}
