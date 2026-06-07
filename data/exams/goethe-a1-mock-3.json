@@ -1,0 +1,212 @@
+{
+  "id": "goethe-a1-mock-3",
+  "level": "A1",
+  "title": "Goethe A1 Mock Exam 3",
+  "timeLimit": 60,
+  "sections": [
+    {
+      "id": "hoeren",
+      "name": "Hoeren",
+      "nameEn": "Listening",
+      "questions": [
+        {
+          "id": "h1",
+          "type": "listening",
+          "germanText": "Wo ist die Apotheke?",
+          "question": "Wo ist die Apotheke?",
+          "options": [
+            "Neben der Post",
+            "Gegenueber dem Supermarkt",
+            "Am Marktplatz"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": "h2",
+          "type": "listening",
+          "germanText": "Wann hat der Arzt heute Sprechstunde?",
+          "question": "Wann hat der Arzt heute Sprechstunde?",
+          "options": [
+            "8-12 Uhr",
+            "14-18 Uhr",
+            "9-13 Uhr"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "h3",
+          "type": "listening",
+          "germanText": "Was kostet die Fahrkarte nach Muenchen?",
+          "question": "Was kostet die Fahrkarte nach Muenchen?",
+          "options": [
+            "35 Euro",
+            "45 Euro",
+            "55 Euro"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "h4",
+          "type": "listening",
+          "germanText": "Sie hoeren eine Ansage am Bahnhof. Wann faehrt der Zug?",
+          "question": "Sie hoeren eine Ansage am Bahnhof. Wann faehrt der Zug?",
+          "options": [
+            "Um 9:15",
+            "Um 9:45",
+            "Um 10:15"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "h5",
+          "type": "listening",
+          "germanText": "Was bestellt der Mann im Restaurant?",
+          "question": "Was bestellt der Mann im Restaurant?",
+          "options": [
+            "Pizza",
+            "Suppe",
+            "Salat"
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "name": "Lesen",
+      "nameEn": "Reading",
+      "questions": [
+        {
+          "id": "r1",
+          "type": "reading",
+          "text": "Lieber Tom, kommst du am Samstag zu meiner Party? Ab 19 Uhr. Bring gerne Freunde mit! Lisa",
+          "question": "Was soll Tom am Samstag machen?",
+          "options": [
+            "Arbeiten",
+            "Zu einer Party kommen",
+            "Lisa anrufen"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "r2",
+          "type": "reading",
+          "text": "Busfahrplan Linie 5: Abfahrt Hauptbahnhof alle 15 Minuten. Letzte Fahrt: 23:30 Uhr.",
+          "question": "Wie oft faehrt der Bus?",
+          "options": [
+            "Alle 10 Minuten",
+            "Alle 15 Minuten",
+            "Alle 30 Minuten"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "r3",
+          "type": "reading",
+          "text": "Sonderangebot: Alle Pullover 30% reduziert. Nur diese Woche!",
+          "question": "Was ist im Angebot?",
+          "options": [
+            "Hosen",
+            "Pullover",
+            "Schuhe"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "r4",
+          "type": "reading",
+          "text": "Oeffnungszeiten: Mo-Fr 8:00-18:00, Sa 9:00-14:00. Sonntag geschlossen.",
+          "question": "Wann kann man samstags einkaufen?",
+          "options": [
+            "8-18 Uhr",
+            "9-14 Uhr",
+            "Gar nicht"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "r5",
+          "type": "reading",
+          "text": "Zimmer frei: 2-Zimmer-Wohnung, 65qm, Balkon, 680 Euro warm. Haustiere erlaubt.",
+          "question": "Darf man einen Hund haben?",
+          "options": [
+            "Ja",
+            "Nein",
+            "Nur Katzen"
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "name": "Schreiben",
+      "nameEn": "Writing",
+      "questions": [
+        {
+          "id": "w1",
+          "type": "writing-form",
+          "instruction": "Fuellen Sie das Formular aus.",
+          "fields": [
+            "Name",
+            "Adresse",
+            "Telefon",
+            "E-Mail",
+            "Geburtsdatum"
+          ]
+        },
+        {
+          "id": "w2",
+          "type": "writing-message",
+          "instruction": "Schreiben Sie eine kurze Nachricht an Ihren Freund. Sie koennen morgen nicht kommen. Schreiben Sie warum und schlagen Sie einen anderen Tag vor.",
+          "keywords": [
+            "leider",
+            "nicht kommen",
+            "krank",
+            "naechste Woche",
+            "Dienstag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "name": "Sprechen",
+      "nameEn": "Speaking",
+      "questions": [
+        {
+          "id": "s1",
+          "type": "speaking",
+          "instruction": "Stellen Sie sich vor: Name, Alter, Wohnort, Beruf.",
+          "expected": [
+            "Name",
+            "Alter",
+            "Wohnort",
+            "Beruf"
+          ]
+        },
+        {
+          "id": "s2",
+          "type": "speaking",
+          "instruction": "Fragen Sie Ihren Partner nach seinem Hobby.",
+          "expected": [
+            "Was",
+            "Hobby",
+            "gern"
+          ]
+        },
+        {
+          "id": "s3",
+          "type": "speaking",
+          "instruction": "Bestellen Sie in einem Restaurant: ein Getaenk und ein Essen.",
+          "expected": [
+            "Ich moechte",
+            "bitte",
+            "trinken",
+            "essen"
+          ]
+        }
+      ]
+    }
+  ]
+}

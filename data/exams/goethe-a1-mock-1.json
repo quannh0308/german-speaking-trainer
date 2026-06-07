@@ -6,53 +6,68 @@
   "sections": [
     {
       "id": "hoeren",
-      "name": "Hören",
+      "name": "Hoeren",
       "nameEn": "Listening",
       "questions": [
         {
           "id": "h1",
           "type": "listening",
-          "audioText": "Der Zug nach München fährt um neun Uhr dreißig ab.",
-          "question": "Wann fährt der Zug ab?",
-          "options": ["Um 9:30 Uhr", "Um 9:00 Uhr", "Um 10:30 Uhr"],
-          "correctAnswer": 0,
-          "points": 2
+          "germanText": "Sie hoeren eine Ansage am Bahnhof. Wann faehrt der Zug?",
+          "question": "Sie hoeren eine Ansage am Bahnhof. Wann faehrt der Zug?",
+          "options": [
+            "Um 9:15",
+            "Um 9:45",
+            "Um 10:15"
+          ],
+          "correctAnswer": 1
         },
         {
           "id": "h2",
           "type": "listening",
-          "audioText": "Guten Tag, ich hätte gerne zwei Brötchen und einen Kaffee.",
-          "question": "Was möchte die Person?",
-          "options": ["Zwei Brötchen und einen Tee", "Zwei Brötchen und einen Kaffee", "Ein Brötchen und einen Kaffee"],
-          "correctAnswer": 1,
-          "points": 2
+          "germanText": "Was bestellt der Mann im Restaurant?",
+          "question": "Was bestellt der Mann im Restaurant?",
+          "options": [
+            "Pizza",
+            "Suppe",
+            "Salat"
+          ],
+          "correctAnswer": 0
         },
         {
           "id": "h3",
           "type": "listening",
-          "audioText": "Das Wetter ist heute schön. Es sind zwanzig Grad und die Sonne scheint.",
-          "question": "Wie ist das Wetter?",
-          "options": ["Es regnet", "Es ist sonnig und warm", "Es schneit"],
-          "correctAnswer": 1,
-          "points": 2
+          "germanText": "Wo ist die Apotheke?",
+          "question": "Wo ist die Apotheke?",
+          "options": [
+            "Neben der Post",
+            "Gegenueber dem Supermarkt",
+            "Am Marktplatz"
+          ],
+          "correctAnswer": 2
         },
         {
           "id": "h4",
           "type": "listening",
-          "audioText": "Entschuldigung, wo ist die nächste Apotheke? Gehen Sie geradeaus und dann links.",
-          "question": "Wohin soll die Person gehen?",
-          "options": ["Rechts und dann geradeaus", "Geradeaus und dann links", "Links und dann rechts"],
-          "correctAnswer": 1,
-          "points": 2
+          "germanText": "Wann hat der Arzt heute Sprechstunde?",
+          "question": "Wann hat der Arzt heute Sprechstunde?",
+          "options": [
+            "8-12 Uhr",
+            "14-18 Uhr",
+            "9-13 Uhr"
+          ],
+          "correctAnswer": 1
         },
         {
           "id": "h5",
           "type": "listening",
-          "audioText": "Ich arbeite von Montag bis Freitag. Am Wochenende habe ich frei.",
-          "question": "Wann arbeitet die Person nicht?",
-          "options": ["Am Montag", "Am Wochenende", "Am Freitag"],
-          "correctAnswer": 1,
-          "points": 2
+          "germanText": "Was kostet die Fahrkarte nach Muenchen?",
+          "question": "Was kostet die Fahrkarte nach Muenchen?",
+          "options": [
+            "35 Euro",
+            "45 Euro",
+            "55 Euro"
+          ],
+          "correctAnswer": 1
         }
       ]
     },
@@ -62,49 +77,64 @@
       "nameEn": "Reading",
       "questions": [
         {
-          "id": "l1",
+          "id": "r1",
           "type": "reading",
-          "text": "Öffnungszeiten: Montag bis Freitag 8:00–18:00 Uhr. Samstag 9:00–14:00 Uhr. Sonntag geschlossen.",
-          "question": "Wann kann man am Samstag kommen?",
-          "options": ["Von 8 bis 18 Uhr", "Von 9 bis 14 Uhr", "Gar nicht"],
-          "correctAnswer": 1,
-          "points": 2
+          "text": "Oeffnungszeiten: Mo-Fr 8:00-18:00, Sa 9:00-14:00. Sonntag geschlossen.",
+          "question": "Wann kann man samstags einkaufen?",
+          "options": [
+            "8-18 Uhr",
+            "9-14 Uhr",
+            "Gar nicht"
+          ],
+          "correctAnswer": 1
         },
         {
-          "id": "l2",
+          "id": "r2",
           "type": "reading",
-          "text": "Liebe Maria, ich komme am Dienstag um 15 Uhr zu dir. Wir können zusammen Kaffee trinken. Bis dann! Deine Anna",
-          "question": "Was möchte Anna am Dienstag machen?",
-          "options": ["Arbeiten gehen", "Maria besuchen und Kaffee trinken", "Ins Kino gehen"],
-          "correctAnswer": 1,
-          "points": 2
+          "text": "Zimmer frei: 2-Zimmer-Wohnung, 65qm, Balkon, 680 Euro warm. Haustiere erlaubt.",
+          "question": "Darf man einen Hund haben?",
+          "options": [
+            "Ja",
+            "Nein",
+            "Nur Katzen"
+          ],
+          "correctAnswer": 0
         },
         {
-          "id": "l3",
+          "id": "r3",
           "type": "reading",
-          "text": "Zimmer frei! Schönes Zimmer in 3er-WG. 20 m², Küche und Bad zusammen. 350 Euro warm. Nähe U-Bahn.",
-          "question": "Was kostet das Zimmer?",
-          "options": ["250 Euro", "350 Euro", "450 Euro"],
-          "correctAnswer": 1,
-          "points": 2
+          "text": "Lieber Tom, kommst du am Samstag zu meiner Party? Ab 19 Uhr. Bring gerne Freunde mit! Lisa",
+          "question": "Was soll Tom am Samstag machen?",
+          "options": [
+            "Arbeiten",
+            "Zu einer Party kommen",
+            "Lisa anrufen"
+          ],
+          "correctAnswer": 1
         },
         {
-          "id": "l4",
+          "id": "r4",
           "type": "reading",
-          "text": "Achtung! Der Deutschkurs am Mittwoch fällt aus. Der nächste Kurs ist am Freitag um 10 Uhr im Raum 205.",
-          "question": "Wann ist der nächste Deutschkurs?",
-          "options": ["Am Mittwoch", "Am Freitag um 10 Uhr", "Am Montag"],
-          "correctAnswer": 1,
-          "points": 2
+          "text": "Busfahrplan Linie 5: Abfahrt Hauptbahnhof alle 15 Minuten. Letzte Fahrt: 23:30 Uhr.",
+          "question": "Wie oft faehrt der Bus?",
+          "options": [
+            "Alle 10 Minuten",
+            "Alle 15 Minuten",
+            "Alle 30 Minuten"
+          ],
+          "correctAnswer": 1
         },
         {
-          "id": "l5",
+          "id": "r5",
           "type": "reading",
-          "text": "Mein Name ist Thomas. Ich bin 28 Jahre alt und komme aus Berlin. Ich bin Lehrer und spreche Deutsch und Englisch.",
-          "question": "Was ist Thomas von Beruf?",
-          "options": ["Student", "Arzt", "Lehrer"],
-          "correctAnswer": 2,
-          "points": 2
+          "text": "Sonderangebot: Alle Pullover 30% reduziert. Nur diese Woche!",
+          "question": "Was ist im Angebot?",
+          "options": [
+            "Hosen",
+            "Pullover",
+            "Schuhe"
+          ],
+          "correctAnswer": 1
         }
       ]
     },
@@ -114,25 +144,28 @@
       "nameEn": "Writing",
       "questions": [
         {
-          "id": "s1",
+          "id": "w1",
           "type": "writing-form",
-          "instruction": "Füllen Sie das Anmeldeformular aus.",
+          "instruction": "Fuellen Sie das Formular aus.",
           "fields": [
-            { "label": "Vorname", "key": "firstName", "placeholder": "Ihr Vorname" },
-            { "label": "Nachname", "key": "lastName", "placeholder": "Ihr Nachname" },
-            { "label": "Straße und Hausnummer", "key": "street", "placeholder": "z.B. Berliner Str. 5" },
-            { "label": "Postleitzahl und Stadt", "key": "city", "placeholder": "z.B. 10115 Berlin" },
-            { "label": "Telefonnummer", "key": "phone", "placeholder": "z.B. 030 12345678" }
-          ],
-          "points": 5
+            "Name",
+            "Adresse",
+            "Telefon",
+            "E-Mail",
+            "Geburtsdatum"
+          ]
         },
         {
-          "id": "s2",
+          "id": "w2",
           "type": "writing-message",
-          "instruction": "Schreiben Sie eine kurze Nachricht an Ihren Freund. Sie können nicht zum Abendessen kommen. Schreiben Sie: Warum können Sie nicht kommen? Wann haben Sie Zeit? Was möchten Sie stattdessen machen?",
-          "keywords": ["nicht kommen", "kann nicht", "leider", "Zeit", "Woche", "treffen", "Tag", "morgen", "arbeiten", "krank"],
-          "minSentences": 3,
-          "points": 10
+          "instruction": "Schreiben Sie eine kurze Nachricht an Ihren Freund. Sie koennen morgen nicht kommen. Schreiben Sie warum und schlagen Sie einen anderen Tag vor.",
+          "keywords": [
+            "leider",
+            "nicht kommen",
+            "krank",
+            "naechste Woche",
+            "Dienstag"
+          ]
         }
       ]
     },
@@ -142,28 +175,36 @@
       "nameEn": "Speaking",
       "questions": [
         {
-          "id": "sp1",
+          "id": "s1",
           "type": "speaking",
-          "instruction": "Stellen Sie sich vor. Sagen Sie: Ihren Namen, woher Sie kommen, wo Sie wohnen, und was Sie beruflich machen.",
-          "expectedTopics": ["Name", "Herkunft", "Wohnort", "Beruf"],
-          "exampleAnswer": "Ich heiße Maria. Ich komme aus Spanien. Ich wohne in Berlin. Ich bin Studentin.",
-          "points": 5
+          "instruction": "Stellen Sie sich vor: Name, Alter, Wohnort, Beruf.",
+          "expected": [
+            "Name",
+            "Alter",
+            "Wohnort",
+            "Beruf"
+          ]
         },
         {
-          "id": "sp2",
+          "id": "s2",
           "type": "speaking",
-          "instruction": "Stellen Sie Fragen zum Thema 'Einkaufen'. Fragen Sie nach: dem Preis, der Größe, und der Farbe.",
-          "expectedTopics": ["Preis", "Größe", "Farbe"],
-          "exampleAnswer": "Was kostet das? Haben Sie das in Größe M? Gibt es das auch in Blau?",
-          "points": 5
+          "instruction": "Fragen Sie Ihren Partner nach seinem Hobby.",
+          "expected": [
+            "Was",
+            "Hobby",
+            "gern"
+          ]
         },
         {
-          "id": "sp3",
+          "id": "s3",
           "type": "speaking",
-          "instruction": "Situation: Sie sind im Restaurant. Bestellen Sie ein Getränk und ein Essen. Fragen Sie nach der Rechnung.",
-          "expectedTopics": ["Getränk", "Essen", "Rechnung"],
-          "exampleAnswer": "Ich hätte gerne ein Wasser und eine Suppe, bitte. Kann ich bitte die Rechnung haben?",
-          "points": 5
+          "instruction": "Bestellen Sie in einem Restaurant: ein Getaenk und ein Essen.",
+          "expected": [
+            "Ich moechte",
+            "bitte",
+            "trinken",
+            "essen"
+          ]
         }
       ]
     }

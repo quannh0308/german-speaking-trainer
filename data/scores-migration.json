@@ -1,0 +1,597 @@
+{
+  "mockScores": {
+    "cumulative": {
+      "totalScore": 2233.05,
+      "totalMaxScore": 6075,
+      "contentItemsCompleted": 41
+    },
+    "weekly": {
+      "yearWeek": "2026-W23",
+      "weeklyScore": 608.7800000000001,
+      "sessionsCompleted": 18
+    },
+    "recentScores": [
+      {
+        "contentId": "v2-humor-88d2bf0f",
+        "sessionId": "2d526303-9ebc-45b8-82f5-3cf1a0ab04fe",
+        "totalScore": 22.6,
+        "maxScore": 97,
+        "completedAt": "2026-06-07T16:16:53.659Z"
+      },
+      {
+        "contentId": "v2-political-65fe83c2",
+        "sessionId": "444ceef0-d6bd-4b24-87e8-99bd317b162c",
+        "totalScore": 24.15,
+        "maxScore": 74,
+        "completedAt": "2026-06-07T15:52:44.393Z"
+      },
+      {
+        "contentId": "v2-humor-c5c21b39",
+        "sessionId": "ec8c4700-9142-4020-b00b-eab9a82c7912",
+        "totalScore": 2.66,
+        "maxScore": 56,
+        "completedAt": "2026-06-07T12:32:48.980Z"
+      },
+      {
+        "contentId": "dai-int-f1a299",
+        "sessionId": "14e1a1f6-36d5-4c16-99c1-3a3040064e95",
+        "totalScore": 2.37,
+        "maxScore": 54,
+        "completedAt": "2026-06-07T12:11:49.776Z"
+      },
+      {
+        "contentId": "dai-beg-402327",
+        "sessionId": "f193b5ee-38fe-46b2-923c-a596dc1a00d4",
+        "totalScore": 86.63,
+        "maxScore": 184,
+        "completedAt": "2026-06-07T12:05:06.102Z"
+      },
+      {
+        "contentId": "easy-daily-ae9a8d2d",
+        "sessionId": "16d2cb0e-409f-4f3e-b740-f6516fc919fa",
+        "totalScore": 39.88,
+        "maxScore": 97,
+        "completedAt": "2026-06-07T11:55:25.434Z"
+      },
+      {
+        "contentId": "easy-science-697d3f34",
+        "sessionId": "ae25824b-2729-42be-8d17-36ee0fcb330b",
+        "totalScore": 50.25,
+        "maxScore": 98,
+        "completedAt": "2026-06-07T11:50:11.987Z"
+      },
+      {
+        "contentId": "easy-science-ed336a8e",
+        "sessionId": "60815b09-6bed-4835-b987-cb8dd94714d9",
+        "totalScore": 45.27,
+        "maxScore": 79,
+        "completedAt": "2026-06-07T10:17:33.436Z"
+      },
+      {
+        "contentId": "easy-daily-f436d27b",
+        "sessionId": "6d0c2ade-12fd-4bba-9ad4-bb19145849b8",
+        "totalScore": 52.86,
+        "maxScore": 117,
+        "completedAt": "2026-06-05T21:07:46.385Z"
+      },
+      {
+        "contentId": "easy-political-0ed448a9",
+        "sessionId": "f5cb5ec6-7e1b-41bb-83e9-5f4332c4174e",
+        "totalScore": 57.37,
+        "maxScore": 130,
+        "completedAt": "2026-06-05T21:04:29.796Z"
+      },
+      {
+        "contentId": "dai-beg-696ba0",
+        "sessionId": "d5947045-302d-4824-bbb3-9ccc77ff69f8",
+        "totalScore": 18.51,
+        "maxScore": 22,
+        "completedAt": "2026-06-05T21:00:17.580Z"
+      },
+      {
+        "contentId": "pol-beg-d9a7c1",
+        "sessionId": "a73cd7ed-43b2-4b3b-aa91-f02a310557f7",
+        "totalScore": 41.01,
+        "maxScore": 155,
+        "completedAt": "2026-06-05T20:59:28.614Z"
+      },
+      {
+        "contentId": "pol-beg-849bc7",
+        "sessionId": "dfba506d-77e2-453f-a895-04f985363a9b",
+        "totalScore": 1.04,
+        "maxScore": 40,
+        "completedAt": "2026-06-05T10:29:28.391Z"
+      },
+      {
+        "contentId": "pol-beg-d9a7c1",
+        "sessionId": "88665eca-2fb9-459a-9aa5-9b378d1be565",
+        "totalScore": 0,
+        "maxScore": 33,
+        "completedAt": "2026-06-04T21:32:03.383Z"
+      },
+      {
+        "contentId": "pol-beg-d9a7c1",
+        "sessionId": "6c69863a-3afb-4147-bad0-598cdfb5bc97",
+        "totalScore": 0,
+        "maxScore": 72,
+        "completedAt": "2026-06-04T21:30:53.654Z"
+      },
+      {
+        "contentId": "easy-science-d831627e",
+        "sessionId": "64472745-7266-4bdb-9c97-c529a433a145",
+        "totalScore": 0.87,
+        "maxScore": 28,
+        "completedAt": "2026-06-04T20:37:46.160Z"
+      },
+      {
+        "contentId": "easy-culture-c9c868a7",
+        "sessionId": "50b72c8a-e395-47af-b797-7d222876623a",
+        "totalScore": 82.71,
+        "maxScore": 132,
+        "completedAt": "2026-06-02T21:14:39.467Z"
+      },
+      {
+        "contentId": "easy-science-d831627e",
+        "sessionId": "bfae733b-8afd-43ea-92e7-124d7689e84f",
+        "totalScore": 80.6,
+        "maxScore": 113,
+        "completedAt": "2026-06-02T20:50:26.380Z"
+      },
+      {
+        "contentId": "easy-daily-c7213f62",
+        "sessionId": "bb10a981-30ec-4fb8-8b79-3ee6db6c42b8",
+        "totalScore": 55.85,
+        "maxScore": 105,
+        "completedAt": "2026-05-31T21:57:03.587Z"
+      },
+      {
+        "contentId": "easy-political-07059631",
+        "sessionId": "bba8266f-013f-42db-9a78-7fb3fd73e698",
+        "totalScore": 41.89,
+        "maxScore": 143,
+        "completedAt": "2026-05-31T21:53:00.905Z"
+      }
+    ]
+  },
+  "storedSessions": [
+    {
+      "sessionId": "2d526303-9ebc-45b8-82f5-3cf1a0ab04fe",
+      "contentId": "v2-humor-88d2bf0f",
+      "totalScore": 22.6,
+      "maxScore": 97,
+      "completedAt": "2026-06-07T16:16:53.659Z"
+    },
+    {
+      "sessionId": "444ceef0-d6bd-4b24-87e8-99bd317b162c",
+      "contentId": "v2-political-65fe83c2",
+      "totalScore": 24.15,
+      "maxScore": 74,
+      "completedAt": "2026-06-07T15:52:44.393Z"
+    },
+    {
+      "sessionId": "ec8c4700-9142-4020-b00b-eab9a82c7912",
+      "contentId": "v2-humor-c5c21b39",
+      "totalScore": 2.66,
+      "maxScore": 56,
+      "completedAt": "2026-06-07T12:32:48.980Z"
+    },
+    {
+      "sessionId": "14e1a1f6-36d5-4c16-99c1-3a3040064e95",
+      "contentId": "dai-int-f1a299",
+      "totalScore": 2.37,
+      "maxScore": 54,
+      "completedAt": "2026-06-07T12:11:49.776Z"
+    },
+    {
+      "sessionId": "f193b5ee-38fe-46b2-923c-a596dc1a00d4",
+      "contentId": "dai-beg-402327",
+      "totalScore": 86.63,
+      "maxScore": 184,
+      "completedAt": "2026-06-07T12:05:06.102Z"
+    },
+    {
+      "sessionId": "16d2cb0e-409f-4f3e-b740-f6516fc919fa",
+      "contentId": "easy-daily-ae9a8d2d",
+      "totalScore": 39.88,
+      "maxScore": 97,
+      "completedAt": "2026-06-07T11:55:25.434Z"
+    },
+    {
+      "sessionId": "ae25824b-2729-42be-8d17-36ee0fcb330b",
+      "contentId": "easy-science-697d3f34",
+      "totalScore": 50.25,
+      "maxScore": 98,
+      "completedAt": "2026-06-07T11:50:11.987Z"
+    },
+    {
+      "sessionId": "60815b09-6bed-4835-b987-cb8dd94714d9",
+      "contentId": "easy-science-ed336a8e",
+      "totalScore": 45.27,
+      "maxScore": 79,
+      "completedAt": "2026-06-07T10:17:33.436Z"
+    },
+    {
+      "sessionId": "6d0c2ade-12fd-4bba-9ad4-bb19145849b8",
+      "contentId": "easy-daily-f436d27b",
+      "totalScore": 52.86,
+      "maxScore": 117,
+      "completedAt": "2026-06-05T21:07:46.385Z"
+    },
+    {
+      "sessionId": "f5cb5ec6-7e1b-41bb-83e9-5f4332c4174e",
+      "contentId": "easy-political-0ed448a9",
+      "totalScore": 57.37,
+      "maxScore": 130,
+      "completedAt": "2026-06-05T21:04:29.796Z"
+    },
+    {
+      "sessionId": "d5947045-302d-4824-bbb3-9ccc77ff69f8",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 18.51,
+      "maxScore": 22,
+      "completedAt": "2026-06-05T21:00:17.580Z"
+    },
+    {
+      "sessionId": "a73cd7ed-43b2-4b3b-aa91-f02a310557f7",
+      "contentId": "pol-beg-d9a7c1",
+      "totalScore": 41.01,
+      "maxScore": 155,
+      "completedAt": "2026-06-05T20:59:28.614Z"
+    },
+    {
+      "sessionId": "dfba506d-77e2-453f-a895-04f985363a9b",
+      "contentId": "pol-beg-849bc7",
+      "totalScore": 1.04,
+      "maxScore": 40,
+      "completedAt": "2026-06-05T10:29:28.391Z"
+    },
+    {
+      "sessionId": "88665eca-2fb9-459a-9aa5-9b378d1be565",
+      "contentId": "pol-beg-d9a7c1",
+      "totalScore": 0,
+      "maxScore": 33,
+      "completedAt": "2026-06-04T21:32:03.383Z"
+    },
+    {
+      "sessionId": "6c69863a-3afb-4147-bad0-598cdfb5bc97",
+      "contentId": "pol-beg-d9a7c1",
+      "totalScore": 0,
+      "maxScore": 72,
+      "completedAt": "2026-06-04T21:30:53.654Z"
+    },
+    {
+      "sessionId": "64472745-7266-4bdb-9c97-c529a433a145",
+      "contentId": "easy-science-d831627e",
+      "totalScore": 0.87,
+      "maxScore": 28,
+      "completedAt": "2026-06-04T20:37:46.160Z"
+    },
+    {
+      "sessionId": "50b72c8a-e395-47af-b797-7d222876623a",
+      "contentId": "easy-culture-c9c868a7",
+      "totalScore": 82.71,
+      "maxScore": 132,
+      "completedAt": "2026-06-02T21:14:39.467Z"
+    },
+    {
+      "sessionId": "bfae733b-8afd-43ea-92e7-124d7689e84f",
+      "contentId": "easy-science-d831627e",
+      "totalScore": 80.6,
+      "maxScore": 113,
+      "completedAt": "2026-06-02T20:50:26.380Z"
+    },
+    {
+      "sessionId": "bb10a981-30ec-4fb8-8b79-3ee6db6c42b8",
+      "contentId": "easy-daily-c7213f62",
+      "totalScore": 55.85,
+      "maxScore": 105,
+      "completedAt": "2026-05-31T21:57:03.587Z"
+    },
+    {
+      "sessionId": "bba8266f-013f-42db-9a78-7fb3fd73e698",
+      "contentId": "easy-political-07059631",
+      "totalScore": 41.89,
+      "maxScore": 143,
+      "completedAt": "2026-05-31T21:53:00.905Z"
+    },
+    {
+      "sessionId": "e08a8d07-7553-40d1-aa25-d034d5b11869",
+      "contentId": "pol-beg-1a2792",
+      "totalScore": 38.76,
+      "maxScore": 85,
+      "completedAt": "2026-05-31T21:38:03.890Z"
+    },
+    {
+      "sessionId": "edd7c9ce-28ce-49d1-adff-dcc8d1500eaf",
+      "contentId": "pol-beg-1a2792",
+      "totalScore": 37.77,
+      "maxScore": 100,
+      "completedAt": "2026-05-30T21:55:11.383Z"
+    },
+    {
+      "sessionId": "e30a18b7-e9ea-4614-bdda-11cfe623ff34",
+      "contentId": "easy-travel-98c19404",
+      "totalScore": 67.16,
+      "maxScore": 109,
+      "completedAt": "2026-05-30T21:36:34.966Z"
+    },
+    {
+      "sessionId": "997223f4-df80-4e58-bd57-b32eee2f4932",
+      "contentId": "pol-beg-f1de8b",
+      "totalScore": 0.38,
+      "maxScore": 28,
+      "completedAt": "2026-05-23T07:05:04.399Z"
+    },
+    {
+      "sessionId": "04ade892-4fe4-4838-b3c7-c6506f229fe5",
+      "contentId": "pol-int-3aa8d8",
+      "totalScore": 0,
+      "maxScore": 57,
+      "completedAt": "2026-05-23T07:00:47.294Z"
+    },
+    {
+      "sessionId": "1c6d1d9d-36a7-4868-a55a-c4383832c427",
+      "contentId": "easy-technology-d3a064dc",
+      "totalScore": 7.57,
+      "maxScore": 68,
+      "completedAt": "2026-05-23T06:57:32.544Z"
+    },
+    {
+      "sessionId": "19a84fe4-cc99-49b9-85a9-28148bc07ef7",
+      "contentId": "easy-technology-d3a064dc",
+      "totalScore": 40.44,
+      "maxScore": 49,
+      "completedAt": "2026-05-21T20:22:04.264Z"
+    },
+    {
+      "sessionId": "1a319ef9-c5d7-4618-b215-ac90b48f8d66",
+      "contentId": "easy-travel-ee5e35f3",
+      "totalScore": 18.82,
+      "maxScore": 109,
+      "completedAt": "2026-05-19T21:59:05.532Z"
+    },
+    {
+      "sessionId": "5a8de666-c893-4446-b4e6-ff0b405a104a",
+      "contentId": "easy-technology-2161260d",
+      "totalScore": 5.64,
+      "maxScore": 41,
+      "completedAt": "2026-05-19T21:51:32.875Z"
+    },
+    {
+      "sessionId": "44937f76-2c33-4d23-b4b6-40cfe75692d1",
+      "contentId": "easy-culture-608a0289",
+      "totalScore": 24.65,
+      "maxScore": 142,
+      "completedAt": "2026-05-19T21:44:44.748Z"
+    },
+    {
+      "sessionId": "ae8b6907-7df9-4451-944d-a690f0d5810f",
+      "contentId": "easy-sports-de42fec6",
+      "totalScore": 39.05,
+      "maxScore": 102,
+      "completedAt": "2026-05-19T20:56:53.316Z"
+    },
+    {
+      "sessionId": "444001c0-a453-4222-908c-d5d579bf5a37",
+      "contentId": "pol-beg-a2f50b",
+      "totalScore": 43.87,
+      "maxScore": 200,
+      "completedAt": "2026-05-19T20:54:02.955Z"
+    },
+    {
+      "sessionId": "55f32bf2-7378-42b7-9f27-9d05660e9c64",
+      "contentId": "easy-food-83998151",
+      "totalScore": 48.17,
+      "maxScore": 116,
+      "completedAt": "2026-05-19T20:44:42.226Z"
+    },
+    {
+      "sessionId": "8b886f81-a28b-4198-8185-9414a99b8112",
+      "contentId": "easy-daily-a0128dc0",
+      "totalScore": 63.57,
+      "maxScore": 117,
+      "completedAt": "2026-05-19T20:41:20.281Z"
+    },
+    {
+      "sessionId": "2290edbf-15ff-443b-beed-17b02fe0336d",
+      "contentId": "easy-food-6a307f20",
+      "totalScore": 51.22,
+      "maxScore": 95,
+      "completedAt": "2026-05-19T20:36:51.328Z"
+    },
+    {
+      "sessionId": "b4303bc8-2270-4d23-b10e-aac1e6ad3b7b",
+      "contentId": "easy-travel-93c5c341",
+      "totalScore": 32.13,
+      "maxScore": 123,
+      "completedAt": "2026-05-19T20:29:48.471Z"
+    },
+    {
+      "sessionId": "83abf8b3-2928-413f-ad5f-d8bff85335f6",
+      "contentId": "easy-technology-2161260d",
+      "totalScore": 0,
+      "maxScore": 27,
+      "completedAt": "2026-05-19T18:26:12.472Z"
+    },
+    {
+      "sessionId": "7ed2e681-1f82-4e27-9253-4fa2feabbf36",
+      "contentId": "easy-technology-2161260d",
+      "totalScore": 56.49,
+      "maxScore": 132,
+      "completedAt": "2026-05-17T22:14:22.057Z"
+    },
+    {
+      "sessionId": "b6358448-e17f-4642-a963-478be7c6b696",
+      "contentId": "easy-technology-2161260d",
+      "totalScore": 3.81,
+      "maxScore": 27,
+      "completedAt": "2026-05-17T21:47:53.091Z"
+    },
+    {
+      "sessionId": "f571e820-f774-42bb-902e-d446f6984144",
+      "contentId": "sci-beg-08d718",
+      "totalScore": 69.51,
+      "maxScore": 196,
+      "completedAt": "2026-05-17T21:21:22.938Z"
+    },
+    {
+      "sessionId": "3d247420-0caf-4cba-bec7-ced247920d33",
+      "contentId": "dai-int-f1a299",
+      "totalScore": 69.78,
+      "maxScore": 254,
+      "completedAt": "2026-05-17T16:47:43.644Z"
+    },
+    {
+      "sessionId": "439a2a0e-478c-4a1e-82fd-5f495821eeda",
+      "contentId": "dai-beg-332123",
+      "totalScore": 31.01,
+      "maxScore": 71,
+      "completedAt": "2026-05-17T16:30:45.792Z"
+    },
+    {
+      "sessionId": "ba98a1d4-c03b-4429-bdf1-0093f7923333",
+      "contentId": "dai-beg-332123",
+      "totalScore": 15.13,
+      "maxScore": 79,
+      "completedAt": "2026-05-16T19:14:27.226Z"
+    },
+    {
+      "sessionId": "e0f6383c-f571-4232-84c4-1c729aa2b560",
+      "contentId": "sci-beg-6f3f97",
+      "totalScore": 27.57,
+      "maxScore": 119,
+      "completedAt": "2026-05-16T19:09:40.754Z"
+    },
+    {
+      "sessionId": "5e0e1219-a163-4a1f-acc0-fa4fca23255e",
+      "contentId": "dai-beg-505316",
+      "totalScore": 75.1,
+      "maxScore": 162,
+      "completedAt": "2026-05-16T19:06:18.188Z"
+    },
+    {
+      "sessionId": "93dc43c6-3613-483c-8142-0d1e76336b02",
+      "contentId": "dai-beg-fc37aa",
+      "totalScore": 82.57,
+      "maxScore": 203,
+      "completedAt": "2026-05-16T19:01:03.781Z"
+    },
+    {
+      "sessionId": "4dd73f45-7863-4016-b77e-0f8646c11e36",
+      "contentId": "dai-beg-f481bc",
+      "totalScore": 53.82,
+      "maxScore": 171,
+      "completedAt": "2026-05-16T18:52:56.755Z"
+    },
+    {
+      "sessionId": "52332e64-d479-4106-9694-cdde1891a5eb",
+      "contentId": "dai-int-8f8120",
+      "totalScore": 127.54,
+      "maxScore": 303,
+      "completedAt": "2026-05-16T18:42:43.364Z"
+    },
+    {
+      "sessionId": "c22eb387-d7fd-4e1b-ae1c-319bab1001da",
+      "contentId": "dai-int-4a7762",
+      "totalScore": 66.75,
+      "maxScore": 206,
+      "completedAt": "2026-05-16T11:04:51.847Z"
+    },
+    {
+      "sessionId": "39d5deb8-d6cd-4db1-b606-396dd0238f2f",
+      "contentId": "sci-beg-b138ae",
+      "totalScore": 5,
+      "maxScore": 43,
+      "completedAt": "2026-05-16T10:54:23.693Z"
+    },
+    {
+      "sessionId": "d22b64b6-a3ea-4cec-bef8-9cce3f7f99aa",
+      "contentId": "sci-beg-08d718",
+      "totalScore": 24.8,
+      "maxScore": 135,
+      "completedAt": "2026-05-16T10:49:43.968Z"
+    },
+    {
+      "sessionId": "9436a00a-4421-4ae7-8ab0-e18df06782c3",
+      "contentId": "sci-beg-08d718",
+      "totalScore": 16.2,
+      "maxScore": 61,
+      "completedAt": "2026-05-16T05:40:16.230Z"
+    },
+    {
+      "sessionId": "495cfe0a-8048-4932-ad86-d6e3e01394b5",
+      "contentId": "dai-int-4a7762",
+      "totalScore": 3.14,
+      "maxScore": 34,
+      "completedAt": "2026-05-16T05:38:00.145Z"
+    },
+    {
+      "sessionId": "0ff53668-6a4e-4bd3-80f5-713d639c153e",
+      "contentId": "pol-beg-849bc7",
+      "totalScore": 11.86,
+      "maxScore": 40,
+      "completedAt": "2026-05-16T05:36:36.359Z"
+    },
+    {
+      "sessionId": "0abefd4a-1dbc-43ca-89bc-3258f674f710",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 23.24,
+      "maxScore": 50,
+      "completedAt": "2026-05-15T19:41:48.825Z"
+    },
+    {
+      "sessionId": "e5ee5cba-dcc0-46ef-beda-001aea02abe8",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 17.29,
+      "maxScore": 25,
+      "completedAt": "2026-05-15T19:39:53.881Z"
+    },
+    {
+      "sessionId": "8e580060-e9b9-40e6-89d9-f19de826b093",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 21.27,
+      "maxScore": 25,
+      "completedAt": "2026-05-15T19:39:25.279Z"
+    },
+    {
+      "sessionId": "4f77e264-503b-466c-8d3d-0d1d39a17daa",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 20.67,
+      "maxScore": 25,
+      "completedAt": "2026-05-15T19:39:00.896Z"
+    },
+    {
+      "sessionId": "bdf821c3-6407-457b-966b-8f87f40a69ed",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 35.85,
+      "maxScore": 134,
+      "completedAt": "2026-05-15T19:34:00.653Z"
+    },
+    {
+      "sessionId": "3393f7e1-86ea-4c91-83f4-ab509be73da6",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 21.49,
+      "maxScore": 25,
+      "completedAt": "2026-05-15T19:13:26.982Z"
+    },
+    {
+      "sessionId": "aabc60a1-3639-4dc0-856d-c77d05591005",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 5.3,
+      "maxScore": 25,
+      "completedAt": "2026-05-15T19:09:10.151Z"
+    },
+    {
+      "sessionId": "2f23987b-2f40-4787-8ff0-f336dc16c154",
+      "contentId": "dai-beg-696ba0",
+      "totalScore": 15.37,
+      "maxScore": 25,
+      "completedAt": "2026-05-15T19:01:29.775Z"
+    },
+    {
+      "totalScore": 106.77,
+      "maxScore": 108,
+      "completedAt": "2026-05-15T13:40:38.511Z"
+    }
+  ]
+}

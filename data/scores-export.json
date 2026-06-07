@@ -1,0 +1,3030 @@
+[
+  {
+    "segments": [],
+    "sessionId": "fbbe1a7a-3edb-4a1c-96f1-da2717904064",
+    "contentId": "easy-culture-608a0289",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T21:35:03.592Z",
+    "sk": "META",
+    "pk": "SESSION#fbbe1a7a-3edb-4a1c-96f1-da2717904064"
+  },
+  {
+    "segments": [],
+    "sessionId": "84c97ee0-10f7-4244-9e22-5ea749d7728a",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:26:48.945Z",
+    "sk": "META",
+    "pk": "SESSION#84c97ee0-10f7-4244-9e22-5ea749d7728a"
+  },
+  {
+    "segments": [],
+    "sessionId": "3393f7e1-86ea-4c91-83f4-ab509be73da6",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 21.493,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:13:26.982Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-15T19:13:26.982Z",
+    "status": "active",
+    "createdAt": "2026-05-15T19:12:48.231Z",
+    "sk": "META",
+    "pk": "SESSION#3393f7e1-86ea-4c91-83f4-ab509be73da6"
+  },
+  {
+    "segments": [],
+    "sessionId": "7a415215-033d-4f60-8ab5-1535ad4e4c19",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:25.392Z",
+    "sk": "META",
+    "pk": "SESSION#7a415215-033d-4f60-8ab5-1535ad4e4c19"
+  },
+  {
+    "segments": [],
+    "sessionId": "d2b30860-d351-408f-abad-c77f992213df",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:41.743Z",
+    "sk": "META",
+    "pk": "SESSION#d2b30860-d351-408f-abad-c77f992213df"
+  },
+  {
+    "segments": [],
+    "sessionId": "8c3240a5-66a8-4dbd-a128-b8f3450db1b1",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:30:00.705Z",
+    "sk": "META",
+    "pk": "SESSION#8c3240a5-66a8-4dbd-a128-b8f3450db1b1"
+  },
+  {
+    "segments": [],
+    "sessionId": "b8648655-11e7-4ac0-a293-43e78c08049f",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:49:56.123Z",
+    "sk": "META",
+    "pk": "SESSION#b8648655-11e7-4ac0-a293-43e78c08049f"
+  },
+  {
+    "segments": [],
+    "sessionId": "b8915115-6f09-4607-b33d-bf3d180e3c71",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T12:19:21.048Z",
+    "sk": "META",
+    "pk": "SESSION#b8915115-6f09-4607-b33d-bf3d180e3c71"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 9.18,
+      "transcribedText": "H. S. Brot mit Butter und Mammelader.",
+      "maxScore": 33,
+      "analyzedAt": "2026-05-15T19:33:30.952Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 1.48,
+      "transcribedText": "Um Aqu. Auch wir.",
+      "maxScore": 26,
+      "analyzedAt": "2026-05-15T19:34:00.653Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 10.540000000000001,
+      "transcribedText": "Gute Morgen, wie geht es das hier?",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:28:12.164Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 6.249999999999999,
+      "transcribedText": "Ich trinkere eine Tasse der Kaffee.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:31:04.313Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 8.4,
+      "transcribedText": "Dann wust ich mich, a sn depressing.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:32:00.649Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-15T19:27:57.277Z",
+    "segments": [],
+    "sessionId": "bdf821c3-6407-457b-966b-8f87f40a69ed",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-15T19:34:00.653Z",
+    "sk": "META",
+    "pk": "SESSION#bdf821c3-6407-457b-966b-8f87f40a69ed"
+  },
+  {
+    "segments": [],
+    "sessionId": "752dfa2e-bf8d-48c8-adff-dd241c3b1266",
+    "contentId": "2552b999-political-beginner",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:12:51.899Z",
+    "sk": "META",
+    "pk": "SESSION#752dfa2e-bf8d-48c8-adff-dd241c3b1266"
+  },
+  {
+    "segments": [],
+    "sessionId": "da9a3c5a-7ff8-40bf-83c4-0f7cebc0da37",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:53:58.263Z",
+    "sk": "META",
+    "pk": "SESSION#da9a3c5a-7ff8-40bf-83c4-0f7cebc0da37"
+  },
+  {
+    "segments": [],
+    "sessionId": "5d6ecb39-9c73-46c7-b9ac-88f47ee094e2",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:11:53.011Z",
+    "sk": "META",
+    "pk": "SESSION#5d6ecb39-9c73-46c7-b9ac-88f47ee094e2"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 18.27,
+      "transcribedText": "Wir kaufen Brot und Käse.",
+      "maxScore": 21,
+      "analyzedAt": "2026-05-31T21:57:03.587Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 11.73,
+      "transcribedText": "Ich trinket Kaffee an morgen.",
+      "maxScore": 24,
+      "analyzedAt": "2026-05-31T21:56:08.197Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 12.86,
+      "transcribedText": "Meines Wester spielt gern Musik.",
+      "maxScore": 31,
+      "analyzedAt": "2026-05-31T21:56:39.304Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 12.99,
+      "transcribedText": "Der Regen kommt heute an die Tech.",
+      "maxScore": 29,
+      "analyzedAt": "2026-05-31T21:56:51.887Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-31T21:55:54.303Z",
+    "segments": [],
+    "sessionId": "bb10a981-30ec-4fb8-8b79-3ee6db6c42b8",
+    "contentId": "easy-daily-c7213f62",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-31T21:57:03.587Z",
+    "sk": "META",
+    "pk": "SESSION#bb10a981-30ec-4fb8-8b79-3ee6db6c42b8"
+  },
+  {
+    "segments": [],
+    "sessionId": "aabc60a1-3639-4dc0-856d-c77d05591005",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 5.3,
+      "transcribedText": "Ich trinkere eine Tassekaffe.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:09:10.151Z"
+    },
+    "updatedAt": "2026-05-15T19:09:10.151Z",
+    "status": "active",
+    "createdAt": "2026-05-15T19:07:27.926Z",
+    "sk": "META",
+    "pk": "SESSION#aabc60a1-3639-4dc0-856d-c77d05591005"
+  },
+  {
+    "segments": [],
+    "sessionId": "19a84fe4-cc99-49b9-85a9-28148bc07ef7",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 19.730999999999998,
+      "transcribedText": "Mein Handy zeigt viele Apps.",
+      "maxScore": 24,
+      "analyzedAt": "2026-05-21T20:21:10.381Z"
+    },
+    "contentId": "easy-technology-d3a064dc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 20.713,
+      "transcribedText": "Ich kaufe online neue Sachen.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-21T20:22:04.264Z"
+    },
+    "updatedAt": "2026-05-21T20:22:04.264Z",
+    "status": "active",
+    "createdAt": "2026-05-21T20:20:09.867Z",
+    "sk": "META",
+    "pk": "SESSION#19a84fe4-cc99-49b9-85a9-28148bc07ef7"
+  },
+  {
+    "segments": [],
+    "sessionId": "53b13633-fa4e-4b78-b4ac-8bd64e54421c",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:12:43.051Z",
+    "sk": "META",
+    "pk": "SESSION#53b13633-fa4e-4b78-b4ac-8bd64e54421c"
+  },
+  {
+    "segments": [],
+    "sessionId": "e45f59f3-4f64-4f70-990e-d8350c1c2d9d",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "test-user",
+    "status": "active",
+    "createdAt": "2026-05-15T08:04:15.187Z",
+    "sk": "META",
+    "pk": "SESSION#e45f59f3-4f64-4f70-990e-d8350c1c2d9d"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 4.800000000000001,
+      "transcribedText": "Freude, Hafen, Zig, Gägen, Zyteck, immer!",
+      "maxScore": 34,
+      "analyzedAt": "2026-06-07T12:03:16.641Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 22.360000000000003,
+      "transcribedText": "Ich bin sehr glücklich mit dir.",
+      "maxScore": 26,
+      "analyzedAt": "2026-06-07T12:03:35.797Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 21.599999999999998,
+      "transcribedText": "Echtere Freundschaft ist wirklich sehr wichtig.",
+      "maxScore": 40,
+      "analyzedAt": "2026-06-07T12:05:06.102Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 17.95,
+      "transcribedText": "Mein Beste, Freund, heißt Jonas.",
+      "maxScore": 27,
+      "analyzedAt": "2026-06-07T12:01:17.135Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 13.23,
+      "transcribedText": "Wir treffen uns Zedin Freitag.",
+      "maxScore": 26,
+      "analyzedAt": "2026-06-07T12:01:34.049Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 6.69,
+      "transcribedText": "Susamens, Pielen, Bier, Fußball, Giane.",
+      "maxScore": 31,
+      "analyzedAt": "2026-06-07T12:02:21.041Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-07T12:00:43.627Z",
+    "segments": [],
+    "sessionId": "f193b5ee-38fe-46b2-923c-a596dc1a00d4",
+    "contentId": "dai-beg-402327",
+    "updatedAt": "2026-06-07T12:05:06.102Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#f193b5ee-38fe-46b2-923c-a596dc1a00d4"
+  },
+  {
+    "segments": [],
+    "sessionId": "8e580060-e9b9-40e6-89d9-f19de826b093",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 21.269999999999996,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:39:25.279Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-15T19:39:25.279Z",
+    "status": "active",
+    "createdAt": "2026-05-15T19:39:11.516Z",
+    "sk": "META",
+    "pk": "SESSION#8e580060-e9b9-40e6-89d9-f19de826b093"
+  },
+  {
+    "segments": [],
+    "sessionId": "7af02240-d3b9-4d76-b19a-0b1585bd19e9",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:15.331Z",
+    "sk": "META",
+    "pk": "SESSION#7af02240-d3b9-4d76-b19a-0b1585bd19e9"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 1.2,
+      "transcribedText": "WirOnS Problems haben wir hinter uns Mediterraneaniminants назывiert.",
+      "maxScore": 33,
+      "analyzedAt": "2026-05-16T18:50:20.040Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 15.61,
+      "transcribedText": "Das Tinnenspiel war sehr spannend.",
+      "maxScore": 30,
+      "analyzedAt": "2026-05-16T18:50:35.511Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 2.14,
+      "transcribedText": "Sie evolve spielstu-barste碗",
+      "maxScore": 26,
+      "analyzedAt": "2026-05-16T18:52:56.755Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0,
+      "transcribedText": "dann liberalchutz",
+      "maxScore": 22,
+      "analyzedAt": "2026-05-16T18:45:19.018Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 21.58,
+      "transcribedText": "Heute gehe ich ins Fitnessstudio.",
+      "maxScore": 29,
+      "analyzedAt": "2026-05-16T18:45:54.860Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 13.290000000000001,
+      "transcribedText": "Mein Lieblingsport ist Schrimmell.",
+      "maxScore": 31,
+      "analyzedAt": "2026-05-16T18:46:48.179Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-16T18:43:25.234Z",
+    "segments": [],
+    "sessionId": "4dd73f45-7863-4016-b77e-0f8646c11e36",
+    "contentId": "dai-beg-f481bc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T18:52:56.755Z",
+    "sk": "META",
+    "pk": "SESSION#4dd73f45-7863-4016-b77e-0f8646c11e36"
+  },
+  {
+    "segments": [],
+    "sessionId": "2dae68a0-15fc-4036-93c5-efab77364ca4",
+    "contentId": "pol-beg-1a2792",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-31T08:14:48.289Z",
+    "sk": "META",
+    "pk": "SESSION#2dae68a0-15fc-4036-93c5-efab77364ca4"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 11.170000000000002,
+      "transcribedText": "Ich spiele gern Fußball, Namitex.",
+      "maxScore": 33,
+      "analyzedAt": "2026-06-05T21:07:46.385Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 14.8,
+      "transcribedText": "Ich grüße meine Mutter Malkans.",
+      "maxScore": 27,
+      "analyzedAt": "2026-06-05T21:06:25.138Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 11.229999999999999,
+      "transcribedText": "Das Wetter ist hartes Jässchen.",
+      "maxScore": 27,
+      "analyzedAt": "2026-06-05T21:06:39.539Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 15.66,
+      "transcribedText": "Mein Vater kauft oft auf dem Markt.",
+      "maxScore": 30,
+      "analyzedAt": "2026-06-05T21:06:57.664Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-05T21:06:07.508Z",
+    "segments": [],
+    "sessionId": "6d0c2ade-12fd-4bba-9ad4-bb19145849b8",
+    "contentId": "easy-daily-f436d27b",
+    "updatedAt": "2026-06-05T21:07:46.385Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#6d0c2ade-12fd-4bba-9ad4-bb19145849b8"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 9.48,
+      "transcribedText": "Im Fernzimmer sterre ich meiner Zauber auf.",
+      "maxScore": 33,
+      "analyzedAt": "2026-05-16T18:58:48.724Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 9.959999999999999,
+      "transcribedText": "Die Mitte kostet Kuhn Hundert, Euro-Promonat.",
+      "maxScore": 38,
+      "analyzedAt": "2026-05-16T19:00:12.458Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 13.46,
+      "transcribedText": "Nächste Wokker ist hier in meiner Wohnung.",
+      "maxScore": 35,
+      "analyzedAt": "2026-05-16T19:01:03.781Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 15.83,
+      "transcribedText": "Ich habe ein neuer Wollung gefunden.",
+      "maxScore": 31,
+      "analyzedAt": "2026-05-16T18:54:13.641Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 21.81,
+      "transcribedText": "Die Wohnung hat drei Kremack und Küche.",
+      "maxScore": 32,
+      "analyzedAt": "2026-05-16T18:54:34.501Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 12.030000000000001,
+      "transcribedText": "Das Plafzimmer ist sehr gross und her.",
+      "maxScore": 34,
+      "analyzedAt": "2026-05-16T18:56:28.949Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-16T18:53:14.904Z",
+    "segments": [],
+    "sessionId": "93dc43c6-3613-483c-8142-0d1e76336b02",
+    "contentId": "dai-beg-fc37aa",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T19:01:03.781Z",
+    "sk": "META",
+    "pk": "SESSION#93dc43c6-3613-483c-8142-0d1e76336b02"
+  },
+  {
+    "segments": [],
+    "sessionId": "5cc5a270-89f1-4f56-a648-f7675c44f6c6",
+    "contentId": "easy-technology-d3a064dc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-23T06:46:20.995Z",
+    "sk": "META",
+    "pk": "SESSION#5cc5a270-89f1-4f56-a648-f7675c44f6c6"
+  },
+  {
+    "segments": [],
+    "sessionId": "2f23987b-2f40-4787-8ff0-f336dc16c154",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 15.37,
+      "transcribedText": "Guten Morgen, wie geht es es dir?",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:01:29.775Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-15T19:01:29.775Z",
+    "status": "active",
+    "createdAt": "2026-05-15T19:00:20.802Z",
+    "sk": "META",
+    "pk": "SESSION#2f23987b-2f40-4787-8ff0-f336dc16c154"
+  },
+  {
+    "segments": [],
+    "sessionId": "04ade892-4fe4-4838-b3c7-c6506f229fe5",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0,
+      "transcribedText": "...........",
+      "maxScore": 57,
+      "analyzedAt": "2026-05-23T07:00:47.294Z"
+    },
+    "contentId": "pol-int-3aa8d8",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-23T07:00:47.294Z",
+    "status": "active",
+    "createdAt": "2026-05-23T07:00:10.595Z",
+    "sk": "META",
+    "pk": "SESSION#04ade892-4fe4-4838-b3c7-c6506f229fe5"
+  },
+  {
+    "segments": [],
+    "sessionId": "7408ae71-0549-472d-8a24-930a41480da2",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T17:54:48.511Z",
+    "sk": "META",
+    "pk": "SESSION#7408ae71-0549-472d-8a24-930a41480da2"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 10.91,
+      "transcribedText": "Europa abeitet zusammen, hier dann Frieden.",
+      "maxScore": 36,
+      "analyzedAt": "2026-05-31T21:53:00.905Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 16.240000000000002,
+      "transcribedText": "Die Bürgerer wollen neue Politiker.",
+      "maxScore": 29,
+      "analyzedAt": "2026-05-31T21:48:07.435Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 3,
+      "transcribedText": "Die Reger CDU do N genetic Lieder soliciter die, und die Man 됩니다.",
+      "maxScore": 40,
+      "analyzedAt": "2026-05-31T21:50:37.575Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 11.739999999999998,
+      "transcribedText": "Die Wisself braucht neue Abarsplätze.",
+      "maxScore": 38,
+      "analyzedAt": "2026-05-31T21:52:03.146Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-31T21:47:33.362Z",
+    "segments": [],
+    "sessionId": "bba8266f-013f-42db-9a78-7fb3fd73e698",
+    "contentId": "easy-political-07059631",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-31T21:53:00.905Z",
+    "sk": "META",
+    "pk": "SESSION#bba8266f-013f-42db-9a78-7fb3fd73e698"
+  },
+  {
+    "segments": [],
+    "sessionId": "ac8b8e2d-ab59-4fff-90f3-74a58ef7d75c",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T17:45:13.888Z",
+    "sk": "META",
+    "pk": "SESSION#ac8b8e2d-ab59-4fff-90f3-74a58ef7d75c"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 8.450000000000001,
+      "transcribedText": "Wir sehen für ein Museum und Packs.",
+      "maxScore": 28,
+      "analyzedAt": "2026-05-19T21:59:05.532Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 2.7400000000000007,
+      "transcribedText": "Der Suffat um neun Uhr.",
+      "maxScore": 21,
+      "analyzedAt": "2026-05-19T21:56:55.657Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 1.5100000000000002,
+      "transcribedText": "1 Bucke placed Sch만fe schön auf Wiedersehen Leoke",
+      "maxScore": 36,
+      "analyzedAt": "2026-05-19T21:57:37.211Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 6.12,
+      "transcribedText": "Wo liegt die Ausstattbiete?",
+      "maxScore": 24,
+      "analyzedAt": "2026-05-19T21:58:48.559Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T21:56:04.660Z",
+    "segments": [],
+    "sessionId": "1a319ef9-c5d7-4618-b215-ac90b48f8d66",
+    "contentId": "easy-travel-ee5e35f3",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T21:59:05.532Z",
+    "sk": "META",
+    "pk": "SESSION#1a319ef9-c5d7-4618-b215-ac90b48f8d66"
+  },
+  {
+    "segments": [],
+    "sessionId": "a61eb621-2b64-49b4-95d2-4edbf58325d9",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:32:07.885Z",
+    "sk": "META",
+    "pk": "SESSION#a61eb621-2b64-49b4-95d2-4edbf58325d9"
+  },
+  {
+    "segments": [],
+    "sessionId": "88665eca-2fb9-459a-9aa5-9b378d1be565",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0,
+      "transcribedText": "",
+      "maxScore": 33,
+      "analyzedAt": "2026-06-04T21:32:03.383Z"
+    },
+    "contentId": "pol-beg-d9a7c1",
+    "updatedAt": "2026-06-04T21:32:03.383Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-04T21:31:14.412Z",
+    "sk": "META",
+    "pk": "SESSION#88665eca-2fb9-459a-9aa5-9b378d1be565"
+  },
+  {
+    "segments": [],
+    "sessionId": "3e667e9d-0d84-43b4-918c-abc5dd2a921f",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T12:34:28.761Z",
+    "sk": "META",
+    "pk": "SESSION#3e667e9d-0d84-43b4-918c-abc5dd2a921f"
+  },
+  {
+    "segments": [],
+    "sessionId": "74eb6402-5701-4e3e-8f50-72b9d432e93c",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:32:15.355Z",
+    "sk": "META",
+    "pk": "SESSION#74eb6402-5701-4e3e-8f50-72b9d432e93c"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 10.049999999999999,
+      "transcribedText": "Wir kaufen Brot im Gasaf.",
+      "maxScore": 24,
+      "analyzedAt": "2026-06-07T11:55:25.434Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 5.0600000000000005,
+      "transcribedText": "Ich trünge Morgan's Cafe.",
+      "maxScore": 23,
+      "analyzedAt": "2026-06-07T11:53:03.500Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 13.06,
+      "transcribedText": "Meines Wester spielt gern Musik.",
+      "maxScore": 31,
+      "analyzedAt": "2026-06-07T11:53:40.241Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 11.71,
+      "transcribedText": "Der Regen kommt heute.",
+      "maxScore": 19,
+      "analyzedAt": "2026-06-07T11:54:18.248Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-07T11:52:18.325Z",
+    "segments": [],
+    "sessionId": "16d2cb0e-409f-4f3e-b740-f6516fc919fa",
+    "contentId": "easy-daily-ae9a8d2d",
+    "updatedAt": "2026-06-07T11:55:25.434Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#16d2cb0e-409f-4f3e-b740-f6516fc919fa"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 17.38,
+      "transcribedText": "Das Kaffee smicked sehr gut heute.",
+      "maxScore": 30,
+      "analyzedAt": "2026-05-19T20:44:42.226Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 8.209999999999999,
+      "transcribedText": "Ich mostre Fisch mit Katopfen.",
+      "maxScore": 28,
+      "analyzedAt": "2026-05-19T20:43:17.084Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 13.260000000000002,
+      "transcribedText": "Die Beikeren verkauft frisches Brot.",
+      "maxScore": 32,
+      "analyzedAt": "2026-05-19T20:43:42.605Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 9.32,
+      "transcribedText": "Wir kaufen ein Afer auf der Mac.",
+      "maxScore": 26,
+      "analyzedAt": "2026-05-19T20:44:19.174Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:41:33.224Z",
+    "segments": [],
+    "sessionId": "55f32bf2-7378-42b7-9f27-9d05660e9c64",
+    "contentId": "easy-food-83998151",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T20:44:42.226Z",
+    "sk": "META",
+    "pk": "SESSION#55f32bf2-7378-42b7-9f27-9d05660e9c64"
+  },
+  {
+    "segments": [],
+    "sessionId": "ba98a1d4-c03b-4429-bdf1-0093f7923333",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0.36,
+      "transcribedText": "gł within be Thank you",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-16T19:11:35.907Z"
+    },
+    "contentId": "dai-beg-332123",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 13.64,
+      "transcribedText": "8 Trinkers, Jeden Morgen, Kaffee.",
+      "maxScore": 27,
+      "analyzedAt": "2026-05-16T19:12:59.721Z"
+    },
+    "updatedAt": "2026-05-16T19:14:27.226Z",
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 1.13,
+      "transcribedText": "Und das ist das hurn. Frusturganna.",
+      "maxScore": 27,
+      "analyzedAt": "2026-05-16T19:14:27.226Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-16T19:10:38.565Z",
+    "sk": "META",
+    "pk": "SESSION#ba98a1d4-c03b-4429-bdf1-0093f7923333"
+  },
+  {
+    "segments": [],
+    "sessionId": "4b1d645b-a841-4b5f-bd94-c83095dddbed",
+    "contentId": "easy-science-d831627e",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-04T06:22:15.578Z",
+    "sk": "META",
+    "pk": "SESSION#4b1d645b-a841-4b5f-bd94-c83095dddbed"
+  },
+  {
+    "segments": [],
+    "sessionId": "e3f19a7c-24e0-4486-8b73-3bd16c73985a",
+    "contentId": "easy-technology-d3a064dc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-22T20:40:05.587Z",
+    "sk": "META",
+    "pk": "SESSION#e3f19a7c-24e0-4486-8b73-3bd16c73985a"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 37.79,
+      "transcribedText": "Ausreichend, schlaf, 5 Uhr den ganzen Tag konzentrieren zu bleiben.",
+      "maxScore": 60,
+      "analyzedAt": "2026-05-17T16:41:54.622Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 0,
+      "transcribedText": "Sheifts",
+      "maxScore": 50,
+      "analyzedAt": "2026-05-17T16:44:41.011Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 0.87,
+      "transcribedText": "8- szitztende Freude und Zutaten einanzig",
+      "maxScore": 54,
+      "analyzedAt": "2026-05-17T16:47:43.644Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 15.480000000000002,
+      "transcribedText": "8 Trinker, Jeden, Magen, ein Glas, Wasser, Mit, See, Trone.",
+      "maxScore": 44,
+      "analyzedAt": "2026-05-17T16:34:39.358Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 15.64,
+      "transcribedText": "Mein Asft empfiehlt mir gezwumme und ob zu essen.",
+      "maxScore": 46,
+      "analyzedAt": "2026-05-17T16:37:34.335Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-17T16:31:04.623Z",
+    "segments": [],
+    "sessionId": "3d247420-0caf-4cba-bec7-ced247920d33",
+    "contentId": "dai-int-f1a299",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-17T16:47:43.644Z",
+    "sk": "META",
+    "pk": "SESSION#3d247420-0caf-4cba-bec7-ced247920d33"
+  },
+  {
+    "segments": [],
+    "sessionId": "a31252c0-2794-49fa-887f-def67d2f2e07",
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T10:56:30.185Z",
+    "sk": "META",
+    "pk": "SESSION#a31252c0-2794-49fa-887f-def67d2f2e07"
+  },
+  {
+    "segments": [],
+    "sessionId": "6e005f51-9dee-46e7-b586-cac21ea26d10",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T13:36:20.253Z",
+    "sk": "META",
+    "pk": "SESSION#6e005f51-9dee-46e7-b586-cac21ea26d10"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 0.53,
+      "transcribedText": "...ideo nieителisch! Und mit dem du hier am Iha했는데 rei recognizable ...nach sie邭算 ...waца",
+      "maxScore": 37,
+      "analyzedAt": "2026-05-16T10:47:34.625Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 16,
+      "transcribedText": "Der Mensch kommt von Aftung ab.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-16T10:48:09.115Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 6.550000000000001,
+      "transcribedText": "Natürlich nur Auslösung ist sehr wistig hier.",
+      "maxScore": 36,
+      "analyzedAt": "2026-05-16T10:49:43.968Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 1.7200000000000002,
+      "transcribedText": "Ciao. Ciao. Wir hatten die diese<|en|>",
+      "maxScore": 37,
+      "analyzedAt": "2026-05-16T10:44:17.044Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-16T10:43:18.642Z",
+    "segments": [],
+    "sessionId": "d22b64b6-a3ea-4cec-bef8-9cce3f7f99aa",
+    "contentId": "sci-beg-08d718",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T10:49:43.968Z",
+    "sk": "META",
+    "pk": "SESSION#d22b64b6-a3ea-4cec-bef8-9cce3f7f99aa"
+  },
+  {
+    "segments": [],
+    "sessionId": "f7d6a9df-9d0b-4fc6-9ce5-b9f7b46cae8c",
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T18:10:06.414Z",
+    "sk": "META",
+    "pk": "SESSION#f7d6a9df-9d0b-4fc6-9ce5-b9f7b46cae8c"
+  },
+  {
+    "segments": [],
+    "sessionId": "1cdcb739-452e-4661-89fd-2adef26c0b8c",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:25:35.490Z",
+    "sk": "META",
+    "pk": "SESSION#1cdcb739-452e-4661-89fd-2adef26c0b8c"
+  },
+  {
+    "segments": [],
+    "sessionId": "5bb8210e-1ce2-4edc-a399-dab0bb725cb3",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:54:18.593Z",
+    "sk": "META",
+    "pk": "SESSION#5bb8210e-1ce2-4edc-a399-dab0bb725cb3"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 16.900000000000002,
+      "transcribedText": "Wir besuchen das Museum heute Nammitak.",
+      "maxScore": 36,
+      "analyzedAt": "2026-05-19T20:29:48.471Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0.36,
+      "transcribedText": "Nunboard, Ages Kopf ARMSOUTER!",
+      "maxScore": 32,
+      "analyzedAt": "2026-05-19T20:24:23.922Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 7.409999999999999,
+      "transcribedText": "Das Hotel lege in den Stats.",
+      "maxScore": 29,
+      "analyzedAt": "2026-05-19T20:24:46.862Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 7.46,
+      "transcribedText": "Wohe finde ich den Bahnhof wieder仔 subir!",
+      "maxScore": 26,
+      "analyzedAt": "2026-05-19T20:29:13.834Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:22:57.531Z",
+    "segments": [],
+    "sessionId": "b4303bc8-2270-4d23-b10e-aac1e6ad3b7b",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T20:29:48.471Z",
+    "sk": "META",
+    "pk": "SESSION#b4303bc8-2270-4d23-b10e-aac1e6ad3b7b"
+  },
+  {
+    "segments": [],
+    "sessionId": "70d83dc1-625b-4f7e-8376-422947fce1a7",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:22:44.248Z",
+    "sk": "META",
+    "pk": "SESSION#70d83dc1-625b-4f7e-8376-422947fce1a7"
+  },
+  {
+    "segments": [],
+    "sessionId": "82d95c68-1b59-4a47-8fff-bd7c3b978974",
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:22:31.264Z",
+    "sk": "META",
+    "pk": "SESSION#82d95c68-1b59-4a47-8fff-bd7c3b978974"
+  },
+  {
+    "segments": [],
+    "sessionId": "38669647-544a-40fc-9faf-76224b81c1df",
+    "contentId": "dai-adv-2b37dd",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-16T19:07:09.080Z",
+    "sk": "META",
+    "pk": "SESSION#38669647-544a-40fc-9faf-76224b81c1df"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 15.19,
+      "transcribedText": "Bergen ist die Hauptstadt DL.",
+      "maxScore": 29,
+      "analyzedAt": "2026-06-05T21:04:29.796Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 15.94,
+      "transcribedText": "Die EU hat sieben unschwanzig Lader.",
+      "maxScore": 31,
+      "analyzedAt": "2026-06-05T21:01:35.954Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 17.79,
+      "transcribedText": "Wir wollen neue Politiker alle vier Jagel.",
+      "maxScore": 36,
+      "analyzedAt": "2026-06-05T21:02:37.755Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 8.450000000000001,
+      "transcribedText": "Die Wurself braucht, abeit ungeld.",
+      "maxScore": 34,
+      "analyzedAt": "2026-06-05T21:04:15.579Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-05T21:00:36.807Z",
+    "segments": [],
+    "sessionId": "f5cb5ec6-7e1b-41bb-83e9-5f4332c4174e",
+    "contentId": "easy-political-0ed448a9",
+    "updatedAt": "2026-06-05T21:04:29.796Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#f5cb5ec6-7e1b-41bb-83e9-5f4332c4174e"
+  },
+  {
+    "segments": [],
+    "sessionId": "e5ee5cba-dcc0-46ef-beda-001aea02abe8",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 17.29,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:39:53.881Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-15T19:39:53.881Z",
+    "status": "active",
+    "createdAt": "2026-05-15T19:39:42.658Z",
+    "sk": "META",
+    "pk": "SESSION#e5ee5cba-dcc0-46ef-beda-001aea02abe8"
+  },
+  {
+    "segments": [],
+    "sessionId": "21499fb5-a536-484a-86d2-95af8b507944",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T19:07:29.817Z",
+    "sk": "META",
+    "pk": "SESSION#21499fb5-a536-484a-86d2-95af8b507944"
+  },
+  {
+    "segments": [],
+    "sessionId": "c2c87bfa-1059-4d49-9efe-3d18319517a0",
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T19:30:25.143Z",
+    "sk": "META",
+    "pk": "SESSION#c2c87bfa-1059-4d49-9efe-3d18319517a0"
+  },
+  {
+    "segments": [],
+    "sessionId": "ea5aa181-e026-418f-ace6-9799e266e66a",
+    "contentId": "easy-technology-d3a064dc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-22T07:05:21.355Z",
+    "sk": "META",
+    "pk": "SESSION#ea5aa181-e026-418f-ace6-9799e266e66a"
+  },
+  {
+    "segments": [],
+    "sessionId": "71701c15-6a72-4001-a580-d1bc0a967f49",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T13:36:37.527Z",
+    "sk": "META",
+    "pk": "SESSION#71701c15-6a72-4001-a580-d1bc0a967f49"
+  },
+  {
+    "segments": [],
+    "sessionId": "277e6dd1-f861-4742-ad10-158aec0d0570",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:22:05.451Z",
+    "sk": "META",
+    "pk": "SESSION#277e6dd1-f861-4742-ad10-158aec0d0570"
+  },
+  {
+    "segments": [],
+    "sessionId": "6c89472a-2cbc-4886-aab8-81424dd1049f",
+    "contentId": "easy-science-d831627e",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-03T07:25:35.918Z",
+    "sk": "META",
+    "pk": "SESSION#6c89472a-2cbc-4886-aab8-81424dd1049f"
+  },
+  {
+    "segments": [],
+    "sessionId": "e0adea5c-8e9b-4f64-a347-e9b6ec47446e",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T17:57:00.985Z",
+    "sk": "META",
+    "pk": "SESSION#e0adea5c-8e9b-4f64-a347-e9b6ec47446e"
+  },
+  {
+    "segments": [],
+    "sessionId": "0bfbec78-2d9b-404c-99fb-79a88bdba168",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T15:20:24.564Z",
+    "sk": "META",
+    "pk": "SESSION#0bfbec78-2d9b-404c-99fb-79a88bdba168"
+  },
+  {
+    "segments": [],
+    "sessionId": "be8d7880-72e4-408b-9399-a5bba7d864e5",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:19:12.818Z",
+    "sk": "META",
+    "pk": "SESSION#be8d7880-72e4-408b-9399-a5bba7d864e5"
+  },
+  {
+    "segments": [],
+    "sessionId": "b42a2b31-7a40-4c44-8ffe-44fc6f5bbe21",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:23:59.403Z",
+    "sk": "META",
+    "pk": "SESSION#b42a2b31-7a40-4c44-8ffe-44fc6f5bbe21"
+  },
+  {
+    "segments": [],
+    "sessionId": "4f77e264-503b-466c-8d3d-0d1d39a17daa",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 20.67,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:39:00.896Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-15T19:39:00.896Z",
+    "status": "active",
+    "createdAt": "2026-05-15T19:38:44.563Z",
+    "sk": "META",
+    "pk": "SESSION#4f77e264-503b-466c-8d3d-0d1d39a17daa"
+  },
+  {
+    "segments": [],
+    "sessionId": "6a114762-e989-44f4-9450-a488707c8289",
+    "contentId": "2552b999-political-beginner",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:27:16.510Z",
+    "sk": "META",
+    "pk": "SESSION#6a114762-e989-44f4-9450-a488707c8289"
+  },
+  {
+    "segments": [],
+    "sessionId": "ffd959ed-aaab-4b55-bb76-64d960f7ca33",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:53:43.793Z",
+    "sk": "META",
+    "pk": "SESSION#ffd959ed-aaab-4b55-bb76-64d960f7ca33"
+  },
+  {
+    "segments": [],
+    "sessionId": "9692b970-c71c-4f7d-8f82-c367e93e9b08",
+    "contentId": "easy-technology-d3a064dc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-22T12:28:37.243Z",
+    "sk": "META",
+    "pk": "SESSION#9692b970-c71c-4f7d-8f82-c367e93e9b08"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 16.24,
+      "transcribedText": "Ich spiel gern Fußball, nach der Schule.",
+      "maxScore": 35,
+      "analyzedAt": "2026-05-19T20:41:20.281Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 14.04,
+      "transcribedText": "Ich stehe um sieben Uhr auf.",
+      "maxScore": 23,
+      "analyzedAt": "2026-05-19T20:40:09.316Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 16.42,
+      "transcribedText": "Meine Mutter trink, kaffee, am Morgen.",
+      "maxScore": 32,
+      "analyzedAt": "2026-05-19T20:40:24.949Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 16.87,
+      "transcribedText": "Das Wetter ist hartes sehr schön.",
+      "maxScore": 27,
+      "analyzedAt": "2026-05-19T20:40:37.654Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:39:47.536Z",
+    "segments": [],
+    "sessionId": "8b886f81-a28b-4198-8185-9414a99b8112",
+    "contentId": "easy-daily-a0128dc0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T20:41:20.281Z",
+    "sk": "META",
+    "pk": "SESSION#8b886f81-a28b-4198-8185-9414a99b8112"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 3.34,
+      "transcribedText": "Die mansef,52 Absatz.",
+      "maxScore": 31,
+      "analyzedAt": "2026-05-19T20:56:53.316Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 17.24,
+      "transcribedText": "Der Fußball ist sehr belieft.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-19T20:55:02.607Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 9.790000000000001,
+      "transcribedText": "Ich schrimmer gern im Pool.",
+      "maxScore": 23,
+      "analyzedAt": "2026-05-19T20:55:41.886Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 8.68,
+      "transcribedText": "Wir fahren in Park.",
+      "maxScore": 23,
+      "analyzedAt": "2026-05-19T20:55:54.421Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:54:14.921Z",
+    "segments": [],
+    "sessionId": "ae8b6907-7df9-4451-944d-a690f0d5810f",
+    "contentId": "easy-sports-de42fec6",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T20:56:53.316Z",
+    "sk": "META",
+    "pk": "SESSION#ae8b6907-7df9-4451-944d-a690f0d5810f"
+  },
+  {
+    "segments": [],
+    "sessionId": "02c2bbe5-da7e-4187-8554-31aed1bd1341",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T13:42:06.210Z",
+    "sk": "META",
+    "pk": "SESSION#02c2bbe5-da7e-4187-8554-31aed1bd1341"
+  },
+  {
+    "segments": [],
+    "sessionId": "15783cb7-affc-430a-b469-a10e3554814a",
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T11:25:17.432Z",
+    "sk": "META",
+    "pk": "SESSION#15783cb7-affc-430a-b469-a10e3554814a"
+  },
+  {
+    "segments": [],
+    "sessionId": "edd7c9ce-28ce-49d1-adff-dcc8d1500eaf",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 23.528,
+      "transcribedText": "Ich zahle jeden Monat Steuern.",
+      "maxScore": 26,
+      "analyzedAt": "2026-05-30T21:48:00.274Z"
+    },
+    "contentId": "pol-beg-1a2792",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 13.97,
+      "transcribedText": "Die Regehrgung braucht Geld für Skulen.",
+      "maxScore": 34,
+      "analyzedAt": "2026-05-30T21:52:50.749Z"
+    },
+    "updatedAt": "2026-05-30T21:55:11.383Z",
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 0.27,
+      "transcribedText": "Gegenemed St girlfriend trennt Worf aber Blue",
+      "maxScore": 40,
+      "analyzedAt": "2026-05-30T21:55:11.383Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-30T21:46:41.607Z",
+    "sk": "META",
+    "pk": "SESSION#edd7c9ce-28ce-49d1-adff-dcc8d1500eaf"
+  },
+  {
+    "segments": [],
+    "sessionId": "337ebf39-c9a2-4254-8c5f-2da7c395bada",
+    "contentId": "pol-beg-f1de8b",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:30:17.531Z",
+    "sk": "META",
+    "pk": "SESSION#337ebf39-c9a2-4254-8c5f-2da7c395bada"
+  },
+  {
+    "segments": [],
+    "sessionId": "12b49043-d0d6-4def-ae98-6634a36e43d5",
+    "contentId": "easy-travel-98c19404",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-30T21:33:01.327Z",
+    "sk": "META",
+    "pk": "SESSION#12b49043-d0d6-4def-ae98-6634a36e43d5"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 28.699999999999996,
+      "transcribedText": "Musik und Bier gehören zu Deutschland.",
+      "maxScore": 33,
+      "analyzedAt": "2026-06-02T21:14:39.467Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 34.434,
+      "transcribedText": "Das Oktoberfest findet in München statt.",
+      "maxScore": 35,
+      "analyzedAt": "2026-06-02T21:10:48.733Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 9.56,
+      "transcribedText": "Wir tanzen bei einem Kranavan in Crane.",
+      "maxScore": 28,
+      "analyzedAt": "2026-06-02T21:13:31.973Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 10.02,
+      "transcribedText": "Die Weihnacht-Machster-Offenen in December.",
+      "maxScore": 36,
+      "analyzedAt": "2026-06-02T21:13:55.421Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-02T21:09:48.370Z",
+    "segments": [],
+    "sessionId": "50b72c8a-e395-47af-b797-7d222876623a",
+    "contentId": "easy-culture-c9c868a7",
+    "updatedAt": "2026-06-02T21:14:39.467Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#50b72c8a-e395-47af-b797-7d222876623a"
+  },
+  {
+    "segments": [],
+    "sessionId": "2378d91b-84c1-48c2-ad5a-b2b8bcf4e18d",
+    "contentId": "pol-beg-d9a7c1",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-05T08:05:12.159Z",
+    "sk": "META",
+    "pk": "SESSION#2378d91b-84c1-48c2-ad5a-b2b8bcf4e18d"
+  },
+  {
+    "segments": [],
+    "sessionId": "d6deb9ab-fdf9-4e00-874a-c11416aaed2d",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:07:59.882Z",
+    "sk": "META",
+    "pk": "SESSION#d6deb9ab-fdf9-4e00-874a-c11416aaed2d"
+  },
+  {
+    "segments": [],
+    "sessionId": "2a2aaff8-d908-4ea9-9d38-0561279ed0b6",
+    "contentId": "sci-beg-08d718",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:10:52.461Z",
+    "sk": "META",
+    "pk": "SESSION#2a2aaff8-d908-4ea9-9d38-0561279ed0b6"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 8.84,
+      "transcribedText": "Ich esse ein Apfel.",
+      "maxScore": 16,
+      "analyzedAt": "2026-06-07T10:17:33.436Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 14.32,
+      "transcribedText": "Der Baum hat grüner Blätter.",
+      "maxScore": 23,
+      "analyzedAt": "2026-06-07T10:15:17.557Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 10.72,
+      "transcribedText": "Die Katze klingt Wasser.",
+      "maxScore": 21,
+      "analyzedAt": "2026-06-07T10:15:34.377Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 11.39,
+      "transcribedText": "Der Regent kommt heute.",
+      "maxScore": 19,
+      "analyzedAt": "2026-06-07T10:16:18.161Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-07T10:09:54.593Z",
+    "segments": [],
+    "sessionId": "60815b09-6bed-4835-b987-cb8dd94714d9",
+    "contentId": "easy-science-ed336a8e",
+    "updatedAt": "2026-06-07T10:17:33.436Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#60815b09-6bed-4835-b987-cb8dd94714d9"
+  },
+  {
+    "segments": [],
+    "sessionId": "b6358448-e17f-4642-a963-478be7c6b696",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 3.8100000000000005,
+      "transcribedText": "Das händesight mir neue Bühne.",
+      "maxScore": 27,
+      "analyzedAt": "2026-05-17T21:47:53.091Z"
+    },
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-17T21:47:53.091Z",
+    "status": "active",
+    "createdAt": "2026-05-17T21:47:28.254Z",
+    "sk": "META",
+    "pk": "SESSION#b6358448-e17f-4642-a963-478be7c6b696"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 32.852000000000004,
+      "transcribedText": "Ich esse Brot mit Butter und Marmelade.",
+      "maxScore": 33,
+      "analyzedAt": "2026-05-15T13:40:38.511Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 24.166,
+      "transcribedText": "Guten Morgen, wie geht es dir?",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T13:37:32.615Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 24.898,
+      "transcribedText": "Ich trinke eine Tasse Kaffee.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T13:39:06.917Z"
+    },
+    "updatedAt": "2026-05-15T13:40:38.511Z",
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 24.851000000000003,
+      "transcribedText": "Dann dusche ich mich schnell.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T13:39:54.834Z"
+    },
+    "sk": "META",
+    "pk": "SESSION#undefined"
+  },
+  {
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 2.37,
+      "transcribedText": "Ich geherl, grymmel, bro und voices darin konzer. Machen Sie auf einen Из und improvisieren Fußball!",
+      "maxScore": 54,
+      "analyzedAt": "2026-06-07T12:11:49.776Z"
+    },
+    "segments": [],
+    "sessionId": "14e1a1f6-36d5-4c16-99c1-3a3040064e95",
+    "contentId": "dai-int-f1a299",
+    "updatedAt": "2026-06-07T12:11:49.776Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-07T12:11:05.578Z",
+    "sk": "META",
+    "pk": "SESSION#14e1a1f6-36d5-4c16-99c1-3a3040064e95"
+  },
+  {
+    "segments": [],
+    "sessionId": "d6f0bb9c-c46b-4e16-bbb7-afcd768f8f34",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:30:23.392Z",
+    "sk": "META",
+    "pk": "SESSION#d6f0bb9c-c46b-4e16-bbb7-afcd768f8f34"
+  },
+  {
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 18.509999999999998,
+      "transcribedText": "Ich bin fertig für den Tag.",
+      "maxScore": 22,
+      "analyzedAt": "2026-06-05T21:00:17.580Z"
+    },
+    "segments": [],
+    "sessionId": "d5947045-302d-4824-bbb3-9ccc77ff69f8",
+    "contentId": "dai-beg-696ba0",
+    "updatedAt": "2026-06-05T21:00:17.580Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-05T21:00:01.691Z",
+    "sk": "META",
+    "pk": "SESSION#d5947045-302d-4824-bbb3-9ccc77ff69f8"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 6.390000000000001,
+      "transcribedText": "Mit Tax, äh, äh, ich mit Tax essen, mit meinen Kollegen in der Kanteel.",
+      "maxScore": 55,
+      "analyzedAt": "2026-05-16T18:41:24.734Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 36.47,
+      "transcribedText": "Nachmittags arbeite ich an verschiedenen Projekten, an Computer.",
+      "maxScore": 56,
+      "analyzedAt": "2026-05-16T18:41:45.081Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 28.13,
+      "transcribedText": "vom Südseln war Ende ich meine Arbeit und fahren nach Hause.",
+      "maxScore": 49,
+      "analyzedAt": "2026-05-16T18:42:43.364Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 23.790000000000003,
+      "transcribedText": "Ich bekenne mein Arbeitstag um 9 Uhr morgens.",
+      "maxScore": 43,
+      "analyzedAt": "2026-05-16T18:36:41.686Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 0.4,
+      "transcribedText": "<|pl|> diez und plante Letze und Teach",
+      "maxScore": 52,
+      "analyzedAt": "2026-05-16T18:38:26.227Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 32.36,
+      "transcribedText": "Um elf Uhr habe ich ein wichtiges Treffen mit meinen Fests.",
+      "maxScore": 48,
+      "analyzedAt": "2026-05-16T18:38:52.481Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-16T18:35:40.895Z",
+    "segments": [],
+    "sessionId": "52332e64-d479-4106-9694-cdde1891a5eb",
+    "contentId": "dai-int-8f8120",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T18:42:43.364Z",
+    "sk": "META",
+    "pk": "SESSION#52332e64-d479-4106-9694-cdde1891a5eb"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 12.437,
+      "transcribedText": "Regentage sind gut für. Pflanzen.",
+      "maxScore": 28,
+      "analyzedAt": "2026-06-02T20:50:26.380Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 20.764000000000003,
+      "transcribedText": "Der Vogel fleht über den Wald.",
+      "maxScore": 26,
+      "analyzedAt": "2026-06-02T20:46:49.864Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 29.894,
+      "transcribedText": "Die Blume braucht Wasser und Sonne.",
+      "maxScore": 30,
+      "analyzedAt": "2026-06-02T20:47:33.512Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 17.5,
+      "transcribedText": "Der Fisch schwimmt im Gen Back.",
+      "maxScore": 29,
+      "analyzedAt": "2026-06-02T20:49:19.476Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-02T20:45:33.692Z",
+    "segments": [],
+    "sessionId": "bfae733b-8afd-43ea-92e7-124d7689e84f",
+    "contentId": "easy-science-d831627e",
+    "updatedAt": "2026-06-02T20:50:26.380Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#bfae733b-8afd-43ea-92e7-124d7689e84f"
+  },
+  {
+    "segments": [],
+    "sessionId": "0abefd4a-1dbc-43ca-89bc-3258f674f710",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 12.28,
+      "transcribedText": "Guten Morgen, wie geht es es dir?",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:41:19.832Z"
+    },
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 10.959999999999999,
+      "transcribedText": "Ich trinke eine Tasse Café.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-15T19:41:48.825Z"
+    },
+    "updatedAt": "2026-05-15T19:41:48.825Z",
+    "status": "active",
+    "createdAt": "2026-05-15T19:41:08.196Z",
+    "sk": "META",
+    "pk": "SESSION#0abefd4a-1dbc-43ca-89bc-3258f674f710"
+  },
+  {
+    "segments": [],
+    "sessionId": "39d5deb8-d6cd-4db1-b606-396dd0238f2f",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 5,
+      "transcribedText": "Hösste Niedergie ist die Wissenschaft des Verhaltens.",
+      "maxScore": 43,
+      "analyzedAt": "2026-05-16T10:54:23.693Z"
+    },
+    "contentId": "sci-beg-b138ae",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T10:54:23.693Z",
+    "status": "active",
+    "createdAt": "2026-05-16T10:51:21.729Z",
+    "sk": "META",
+    "pk": "SESSION#39d5deb8-d6cd-4db1-b606-396dd0238f2f"
+  },
+  {
+    "segments": [],
+    "sessionId": "009ea889-dd6b-4f61-929e-dfe6314c88b5",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:03:08.251Z",
+    "sk": "META",
+    "pk": "SESSION#009ea889-dd6b-4f61-929e-dfe6314c88b5"
+  },
+  {
+    "segments": [],
+    "sessionId": "444ceef0-d6bd-4b24-87e8-99bd317b162c",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 9.860000000000001,
+      "transcribedText": "Die EU, Diskutier, Nahrer, Regen.",
+      "maxScore": 26,
+      "analyzedAt": "2026-06-07T15:50:46.749Z"
+    },
+    "contentId": "v2-political-65fe83c2",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 3.92,
+      "transcribedText": "Alle Landeer mussten Süßstimmen.",
+      "maxScore": 26,
+      "analyzedAt": "2026-06-07T15:52:22.318Z"
+    },
+    "updatedAt": "2026-06-07T15:52:44.393Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 10.370000000000001,
+      "transcribedText": "Das dauert alt. Zirr langer.",
+      "maxScore": 22,
+      "analyzedAt": "2026-06-07T15:52:44.393Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-07T15:50:08.497Z",
+    "sk": "META",
+    "pk": "SESSION#444ceef0-d6bd-4b24-87e8-99bd317b162c"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 10.349999999999998,
+      "transcribedText": "Einer, ein Twistcaster kostet Function Euro.",
+      "maxScore": 37,
+      "analyzedAt": "2026-05-30T21:36:34.966Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 20.595,
+      "transcribedText": "Der Zug fährt um neun Uhr.",
+      "maxScore": 21,
+      "analyzedAt": "2026-05-30T21:35:13.314Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 13.799999999999999,
+      "transcribedText": "Ich buchere ein Zimmer im Hotel.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-30T21:35:06.666Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 22.41,
+      "transcribedText": "Wo ist die nächste Kirche hier?",
+      "maxScore": 26,
+      "analyzedAt": "2026-05-30T21:35:32.608Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-30T21:33:04.794Z",
+    "segments": [],
+    "sessionId": "e30a18b7-e9ea-4614-bdda-11cfe623ff34",
+    "contentId": "easy-travel-98c19404",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-30T21:36:34.966Z",
+    "sk": "META",
+    "pk": "SESSION#e30a18b7-e9ea-4614-bdda-11cfe623ff34"
+  },
+  {
+    "segments": [],
+    "sessionId": "bf9cf366-868c-49a1-9275-56c5d86e0cce",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T15:24:26.344Z",
+    "sk": "META",
+    "pk": "SESSION#bf9cf366-868c-49a1-9275-56c5d86e0cce"
+  },
+  {
+    "segments": [],
+    "sessionId": "53335d83-b395-48e7-b9aa-ee2f17b838b0",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:43.975Z",
+    "sk": "META",
+    "pk": "SESSION#53335d83-b395-48e7-b9aa-ee2f17b838b0"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 22.04,
+      "transcribedText": "Ich trinke Wasser für die Gesundheit.",
+      "maxScore": 32,
+      "analyzedAt": "2026-06-07T11:50:11.987Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 10.149999999999999,
+      "transcribedText": "Ein Fuchs lebt im Wald.",
+      "maxScore": 19,
+      "analyzedAt": "2026-06-07T11:48:16.090Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 10.34,
+      "transcribedText": "Der Regen fällt heute.",
+      "maxScore": 19,
+      "analyzedAt": "2026-06-07T11:48:33.114Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 7.72,
+      "transcribedText": "Bäume, Bralken, Wasser, Unzone.",
+      "maxScore": 28,
+      "analyzedAt": "2026-06-07T11:49:51.367Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-07T11:43:54.481Z",
+    "segments": [],
+    "sessionId": "ae25824b-2729-42be-8d17-36ee0fcb330b",
+    "contentId": "easy-science-697d3f34",
+    "updatedAt": "2026-06-07T11:50:11.987Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#ae25824b-2729-42be-8d17-36ee0fcb330b"
+  },
+  {
+    "segments": [],
+    "sessionId": "4414a3d1-9fac-46af-9c82-77ee68c2a9b6",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T09:01:35.077Z",
+    "sk": "META",
+    "pk": "SESSION#4414a3d1-9fac-46af-9c82-77ee68c2a9b6"
+  },
+  {
+    "segments": [],
+    "sessionId": "7d0e4ded-80e1-4aae-84d4-73c46a58961a",
+    "contentId": "pol-beg-a2f50b",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T20:50:10.732Z",
+    "sk": "META",
+    "pk": "SESSION#7d0e4ded-80e1-4aae-84d4-73c46a58961a"
+  },
+  {
+    "segments": [],
+    "sessionId": "dca50b10-542e-4779-9e4d-540758bb0112",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:21:43.880Z",
+    "sk": "META",
+    "pk": "SESSION#dca50b10-542e-4779-9e4d-540758bb0112"
+  },
+  {
+    "segments": [],
+    "sessionId": "2a7f2591-9d16-45af-90c2-c888c3e9529e",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T17:55:20.831Z",
+    "sk": "META",
+    "pk": "SESSION#2a7f2591-9d16-45af-90c2-c888c3e9529e"
+  },
+  {
+    "segments": [],
+    "sessionId": "0f7608f8-6432-44a6-ae5c-43da52161230",
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T19:46:20.417Z",
+    "sk": "META",
+    "pk": "SESSION#0f7608f8-6432-44a6-ae5c-43da52161230"
+  },
+  {
+    "segments": [],
+    "sessionId": "9b178a5f-fbad-45c9-a170-ca38443b3777",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:47:23.888Z",
+    "sk": "META",
+    "pk": "SESSION#9b178a5f-fbad-45c9-a170-ca38443b3777"
+  },
+  {
+    "segments": [],
+    "sessionId": "ff729da4-15ac-4399-904f-bd946e2f38b7",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:31:22.399Z",
+    "sk": "META",
+    "pk": "SESSION#ff729da4-15ac-4399-904f-bd946e2f38b7"
+  },
+  {
+    "segments": [],
+    "sessionId": "e927459a-34fe-4d89-bfe8-d0a2dee4c28e",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T21:48:03.737Z",
+    "sk": "META",
+    "pk": "SESSION#e927459a-34fe-4d89-bfe8-d0a2dee4c28e"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 2.97,
+      "transcribedText": "Das beenoireskunter. Damit die können.",
+      "maxScore": 33,
+      "analyzedAt": "2026-05-23T06:57:32.544Z"
+    },
+    "segments": [],
+    "sessionId": "1c6d1d9d-36a7-4868-a55a-c4383832c427",
+    "contentId": "easy-technology-d3a064dc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-23T06:57:32.544Z",
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 4.6000000000000005,
+      "transcribedText": "Funktioniert sehr schnell.",
+      "maxScore": 35,
+      "analyzedAt": "2026-05-23T06:48:11.983Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-23T06:47:06.662Z",
+    "sk": "META",
+    "pk": "SESSION#1c6d1d9d-36a7-4868-a55a-c4383832c427"
+  },
+  {
+    "segments": [],
+    "sessionId": "495cfe0a-8048-4932-ad86-d6e3e01394b5",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 3.1400000000000006,
+      "transcribedText": "Extersehen in morgen um 7 Uhr auf.",
+      "maxScore": 34,
+      "analyzedAt": "2026-05-16T05:38:00.145Z"
+    },
+    "contentId": "dai-int-4a7762",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T05:38:00.145Z",
+    "status": "active",
+    "createdAt": "2026-05-16T05:37:07.631Z",
+    "sk": "META",
+    "pk": "SESSION#495cfe0a-8048-4932-ad86-d6e3e01394b5"
+  },
+  {
+    "segments": [],
+    "sessionId": "83abf8b3-2928-413f-ad5f-d8bff85335f6",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0,
+      "transcribedText": "springspod",
+      "maxScore": 27,
+      "analyzedAt": "2026-05-19T18:26:12.472Z"
+    },
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T18:26:12.472Z",
+    "status": "active",
+    "createdAt": "2026-05-19T18:24:59.740Z",
+    "sk": "META",
+    "pk": "SESSION#83abf8b3-2928-413f-ad5f-d8bff85335f6"
+  },
+  {
+    "segments": [],
+    "sessionId": "b00772d3-de8b-4d22-9c4b-75e3756f4b1c",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:23:46.721Z",
+    "sk": "META",
+    "pk": "SESSION#b00772d3-de8b-4d22-9c4b-75e3756f4b1c"
+  },
+  {
+    "segments": [],
+    "sessionId": "6e9a186b-9a5e-438c-9b1b-94e449f2df40",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:08.994Z",
+    "sk": "META",
+    "pk": "SESSION#6e9a186b-9a5e-438c-9b1b-94e449f2df40"
+  },
+  {
+    "segments": [],
+    "sessionId": "0fe46a7a-14d3-42ae-a010-f87c2b944e2d",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:22:18.654Z",
+    "sk": "META",
+    "pk": "SESSION#0fe46a7a-14d3-42ae-a010-f87c2b944e2d"
+  },
+  {
+    "segments": [],
+    "sessionId": "e3ad8931-33e2-4937-acf9-df3612a4353a",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:50.585Z",
+    "sk": "META",
+    "pk": "SESSION#e3ad8931-33e2-4937-acf9-df3612a4353a"
+  },
+  {
+    "segments": [],
+    "sessionId": "5dfeda4e-d49e-4774-9ed4-a28729ad642a",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:03:49.788Z",
+    "sk": "META",
+    "pk": "SESSION#5dfeda4e-d49e-4774-9ed4-a28729ad642a"
+  },
+  {
+    "segments": [],
+    "sessionId": "23b4aba5-2a83-46fa-8c5e-21e98cfe9f36",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T12:19:16.418Z",
+    "sk": "META",
+    "pk": "SESSION#23b4aba5-2a83-46fa-8c5e-21e98cfe9f36"
+  },
+  {
+    "segments": [],
+    "sessionId": "e2a6abcc-b2b1-41c5-8458-d877bb8f6a19",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T17:56:33.376Z",
+    "sk": "META",
+    "pk": "SESSION#e2a6abcc-b2b1-41c5-8458-d877bb8f6a19"
+  },
+  {
+    "segments": [],
+    "sessionId": "d38d3481-2591-4604-823b-298dcb3fb11e",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T19:00:06.475Z",
+    "sk": "META",
+    "pk": "SESSION#d38d3481-2591-4604-823b-298dcb3fb11e"
+  },
+  {
+    "segments": [],
+    "sessionId": "dfba506d-77e2-453f-a895-04f985363a9b",
+    "contentId": "pol-beg-849bc7",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 1.04,
+      "transcribedText": "Wie ist der Öl? Tbrush gut.",
+      "maxScore": 40,
+      "analyzedAt": "2026-06-05T10:29:28.391Z"
+    },
+    "updatedAt": "2026-06-05T10:29:28.391Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-05T10:28:48.833Z",
+    "sk": "META",
+    "pk": "SESSION#dfba506d-77e2-453f-a895-04f985363a9b"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 16.66,
+      "transcribedText": "Meine Talkternut ist vieler anwendungen täglich.",
+      "maxScore": 41,
+      "analyzedAt": "2026-05-17T22:14:22.057Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 10.82,
+      "transcribedText": "Das hände zeigt mir neue Bilder.",
+      "maxScore": 27,
+      "analyzedAt": "2026-05-17T22:05:10.025Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 8.86,
+      "transcribedText": "Ich kauf Bücher im Online Shop.",
+      "maxScore": 28,
+      "analyzedAt": "2026-05-17T22:06:33.142Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 20.15,
+      "transcribedText": "Der Computer braucht, schnellst Internet.",
+      "maxScore": 36,
+      "analyzedAt": "2026-05-17T22:10:09.979Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-17T22:03:43.604Z",
+    "segments": [],
+    "sessionId": "7ed2e681-1f82-4e27-9253-4fa2feabbf36",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-17T22:14:22.057Z",
+    "sk": "META",
+    "pk": "SESSION#7ed2e681-1f82-4e27-9253-4fa2feabbf36"
+  },
+  {
+    "segments": [],
+    "sessionId": "3d7e8c25-b0d3-456a-b33e-c586c328328c",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T21:27:34.832Z",
+    "sk": "META",
+    "pk": "SESSION#3d7e8c25-b0d3-456a-b33e-c586c328328c"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 18.66,
+      "transcribedText": "Die Tomaten sind sehr frisch.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-19T20:36:51.328Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 10.589999999999998,
+      "transcribedText": "Ich musste einen Kaffee bieder.",
+      "maxScore": 26,
+      "analyzedAt": "2026-05-19T20:36:03.236Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 8.190000000000001,
+      "transcribedText": "Das bröt kostet der Euryol.",
+      "maxScore": 22,
+      "analyzedAt": "2026-05-19T20:36:21.274Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 13.78,
+      "transcribedText": "Wir kaufen mich im Markt.",
+      "maxScore": 22,
+      "analyzedAt": "2026-05-19T20:36:33.514Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:31:48.240Z",
+    "segments": [],
+    "sessionId": "2290edbf-15ff-443b-beed-17b02fe0336d",
+    "contentId": "easy-food-6a307f20",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T20:36:51.328Z",
+    "sk": "META",
+    "pk": "SESSION#2290edbf-15ff-443b-beed-17b02fe0336d"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 0.87,
+      "transcribedText": "und gegen Tatschen, dann gut führer Transplant.",
+      "maxScore": 28,
+      "analyzedAt": "2026-06-04T20:37:46.160Z"
+    },
+    "segments": [],
+    "sessionId": "64472745-7266-4bdb-9c97-c529a433a145",
+    "contentId": "easy-science-d831627e",
+    "updatedAt": "2026-06-04T20:37:46.160Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-04T20:34:01.899Z",
+    "sk": "META",
+    "pk": "SESSION#64472745-7266-4bdb-9c97-c529a433a145"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 0.9700000000000001,
+      "transcribedText": "Vielen方 ambitioniert die Physik Junein zu אדe shorteren Tritzer hat einen",
+      "maxScore": 41,
+      "analyzedAt": "2026-05-19T21:44:44.748Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 1.25,
+      "transcribedText": "In December gift, als wenn las FDA skyszen.",
+      "maxScore": 33,
+      "analyzedAt": "2026-05-19T21:39:12.961Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 7.970000000000001,
+      "transcribedText": "Menschen, Tansen, Bayern, Kammel, in Köln.",
+      "maxScore": 33,
+      "analyzedAt": "2026-05-19T21:40:14.810Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 14.459999999999999,
+      "transcribedText": "Die Musik spielt überall auf, denn schraßen.",
+      "maxScore": 35,
+      "analyzedAt": "2026-05-19T21:41:39.005Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T21:36:56.134Z",
+    "segments": [],
+    "sessionId": "44937f76-2c33-4d23-b4b6-40cfe75692d1",
+    "contentId": "easy-culture-608a0289",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T21:44:44.748Z",
+    "sk": "META",
+    "pk": "SESSION#44937f76-2c33-4d23-b4b6-40cfe75692d1"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 11.11,
+      "transcribedText": "Über Millionen, Jaja, Antesien, Nöier, Arten.",
+      "maxScore": 37,
+      "analyzedAt": "2026-05-17T21:17:20.470Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 16.699999999999996,
+      "transcribedText": "Der Mensch kommt von Affen App.",
+      "maxScore": 25,
+      "analyzedAt": "2026-05-17T21:18:25.985Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 0.32,
+      "transcribedText": "Nach dem ich dennie mal zu überhalten, vor allem quiten Steppe, so wie geht das mit deritable redefiningen Speaker protein.",
+      "maxScore": 36,
+      "analyzedAt": "2026-05-17T21:21:22.938Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 21.659999999999997,
+      "transcribedText": "Die Evolution ist die Veränderung.",
+      "maxScore": 30,
+      "analyzedAt": "2026-05-17T21:12:45.945Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 3.43,
+      "transcribedText": "Liebe Wissen, Patzen, Sieg und die Umwelt.",
+      "maxScore": 31,
+      "analyzedAt": "2026-05-17T21:15:32.025Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 16.290000000000003,
+      "transcribedText": "Charles Darwin hat die Theory & Wicked.",
+      "maxScore": 37,
+      "analyzedAt": "2026-05-17T21:15:58.145Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-17T21:12:10.088Z",
+    "segments": [],
+    "sessionId": "f571e820-f774-42bb-902e-d446f6984144",
+    "contentId": "sci-beg-08d718",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-17T21:21:22.938Z",
+    "sk": "META",
+    "pk": "SESSION#f571e820-f774-42bb-902e-d446f6984144"
+  },
+  {
+    "segments": [],
+    "sessionId": "1d6e6983-85da-4e40-a822-62a6757bfd6f",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:03:15.568Z",
+    "sk": "META",
+    "pk": "SESSION#1d6e6983-85da-4e40-a822-62a6757bfd6f"
+  },
+  {
+    "segments": [],
+    "sessionId": "62a5b298-dd47-4a0b-a892-a031331d8390",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T22:14:52.091Z",
+    "sk": "META",
+    "pk": "SESSION#62a5b298-dd47-4a0b-a892-a031331d8390"
+  },
+  {
+    "segments": [],
+    "sessionId": "a96ce218-63e1-429c-9b08-1827d8e36fe5",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:01:34.971Z",
+    "sk": "META",
+    "pk": "SESSION#a96ce218-63e1-429c-9b08-1827d8e36fe5"
+  },
+  {
+    "segments": [],
+    "sessionId": "58f86d2e-f912-4f3e-96ef-ef46ece8af70",
+    "contentId": "pol-beg-f1de8b",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-21T20:19:49.800Z",
+    "sk": "META",
+    "pk": "SESSION#58f86d2e-f912-4f3e-96ef-ef46ece8af70"
+  },
+  {
+    "segments": [],
+    "sessionId": "89203482-afdd-45e3-b7b3-00aaf7212f17",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:31:14.316Z",
+    "sk": "META",
+    "pk": "SESSION#89203482-afdd-45e3-b7b3-00aaf7212f17"
+  },
+  {
+    "segments": [],
+    "sessionId": "9c29f862-a7a4-43ad-9cd8-a62a8cbf5b1c",
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-17T19:35:35.812Z",
+    "sk": "META",
+    "pk": "SESSION#9c29f862-a7a4-43ad-9cd8-a62a8cbf5b1c"
+  },
+  {
+    "segments": [],
+    "sessionId": "fa42cd06-2266-41ae-a09f-f00f19ab8a8f",
+    "contentId": "easy-technology-d3a064dc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-22T08:20:16.783Z",
+    "sk": "META",
+    "pk": "SESSION#fa42cd06-2266-41ae-a09f-f00f19ab8a8f"
+  },
+  {
+    "segments": [],
+    "sessionId": "e45d6cac-39b2-4788-9037-63647308dda6",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:57:00.435Z",
+    "sk": "META",
+    "pk": "SESSION#e45d6cac-39b2-4788-9037-63647308dda6"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 15.23,
+      "transcribedText": "Die Reggagon kontrolliert die Wiss-Afft.",
+      "maxScore": 38,
+      "analyzedAt": "2026-05-19T20:52:01.995Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 2.59,
+      "transcribedText": "Ab als Pläser sind vier alle Wistig.",
+      "maxScore": 32,
+      "analyzedAt": "2026-05-19T20:53:20.568Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 0.15,
+      "transcribedText": "Gar Buffujuns Ber clinically Aff dazu",
+      "maxScore": 39,
+      "analyzedAt": "2026-05-19T20:54:02.955Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 9.07,
+      "transcribedText": "Die Wursaf ist sehr wixtig.",
+      "maxScore": 28,
+      "analyzedAt": "2026-05-19T20:50:39.317Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 9.359999999999998,
+      "transcribedText": "Mention, Arbeiten und Fanden in Geld",
+      "maxScore": 33,
+      "analyzedAt": "2026-05-19T20:50:58.669Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 7.47,
+      "transcribedText": "Für Kaufeln und wir Kaufeln Produkte.",
+      "maxScore": 30,
+      "analyzedAt": "2026-05-19T20:51:14.756Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-19T20:50:20.823Z",
+    "segments": [],
+    "sessionId": "444001c0-a453-4222-908c-d5d579bf5a37",
+    "contentId": "pol-beg-a2f50b",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T20:54:02.955Z",
+    "sk": "META",
+    "pk": "SESSION#444001c0-a453-4222-908c-d5d579bf5a37"
+  },
+  {
+    "segments": [],
+    "sessionId": "ec8c4700-9142-4020-b00b-eab9a82c7912",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0.13,
+      "transcribedText": "Die Eyes guckt auch über drei Minuten.",
+      "maxScore": 31,
+      "analyzedAt": "2026-06-07T12:32:16.782Z"
+    },
+    "contentId": "v2-humor-c5c21b39",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 2.5300000000000002,
+      "transcribedText": "Alie, Bess Fernz, Sieken so fort!",
+      "maxScore": 25,
+      "analyzedAt": "2026-06-07T12:32:48.980Z"
+    },
+    "updatedAt": "2026-06-07T12:32:48.980Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-07T12:29:32.306Z",
+    "sk": "META",
+    "pk": "SESSION#ec8c4700-9142-4020-b00b-eab9a82c7912"
+  },
+  {
+    "segments": [],
+    "sessionId": "4be1c9f9-896f-4fd8-8443-f3d0e3303595",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T09:02:47.671Z",
+    "sk": "META",
+    "pk": "SESSION#4be1c9f9-896f-4fd8-8443-f3d0e3303595"
+  },
+  {
+    "segments": [],
+    "sessionId": "0c80cb14-724f-44fe-b996-5ae9c186869f",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T12:13:28.331Z",
+    "sk": "META",
+    "pk": "SESSION#0c80cb14-724f-44fe-b996-5ae9c186869f"
+  },
+  {
+    "segments": [],
+    "sessionId": "135fe6a8-22a1-48d2-aaf5-275f061ac7a9",
+    "contentId": "pol-beg-d9a7c1",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-04T21:31:12.879Z",
+    "sk": "META",
+    "pk": "SESSION#135fe6a8-22a1-48d2-aaf5-275f061ac7a9"
+  },
+  {
+    "segments": [],
+    "sessionId": "fea82753-bba2-41fa-86bd-a81eabe65e3d",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T20:06:21.741Z",
+    "sk": "META",
+    "pk": "SESSION#fea82753-bba2-41fa-86bd-a81eabe65e3d"
+  },
+  {
+    "segments": [],
+    "sessionId": "d005ff50-f269-42a0-956d-a467261883b4",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T17:56:19.592Z",
+    "sk": "META",
+    "pk": "SESSION#d005ff50-f269-42a0-956d-a467261883b4"
+  },
+  {
+    "segments": [],
+    "sessionId": "35d5500a-8fda-4784-b25f-4a340bda85c0",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:12:33.883Z",
+    "sk": "META",
+    "pk": "SESSION#35d5500a-8fda-4784-b25f-4a340bda85c0"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 16.060000000000002,
+      "transcribedText": "Wir hat diese Sprache erfunden.",
+      "maxScore": 27,
+      "analyzedAt": "2026-06-07T16:16:53.659Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 1.81,
+      "transcribedText": "Der Details, ganz eindfack.",
+      "maxScore": 22,
+      "analyzedAt": "2026-06-07T16:11:39.932Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 2.43,
+      "transcribedText": "Dreighartikover hier ein Wort.",
+      "maxScore": 22,
+      "analyzedAt": "2026-06-07T16:13:05.281Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 2.3000000000000003,
+      "transcribedText": "Das zu vier Falle kein Problem.",
+      "maxScore": 26,
+      "analyzedAt": "2026-06-07T16:16:22.101Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-07T16:00:28.549Z",
+    "segments": [],
+    "sessionId": "2d526303-9ebc-45b8-82f5-3cf1a0ab04fe",
+    "contentId": "v2-humor-88d2bf0f",
+    "updatedAt": "2026-06-07T16:16:53.659Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#2d526303-9ebc-45b8-82f5-3cf1a0ab04fe"
+  },
+  {
+    "segments": [],
+    "sessionId": "e0f6383c-f571-4232-84c4-1c729aa2b560",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 10.490000000000002,
+      "transcribedText": "Elektriat ist die Energie aus beweglichen Elektronen.",
+      "maxScore": 47,
+      "analyzedAt": "2026-05-16T19:08:26.752Z"
+    },
+    "contentId": "sci-beg-6f3f97",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 11.73,
+      "transcribedText": "Jetzt drohen Fließt es präter und kabel.",
+      "maxScore": 34,
+      "analyzedAt": "2026-05-16T19:08:47.460Z"
+    },
+    "updatedAt": "2026-05-16T19:09:40.754Z",
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 5.35,
+      "transcribedText": "eine Pedizione gift uns Alekysie Energy",
+      "maxScore": 38,
+      "analyzedAt": "2026-05-16T19:09:40.754Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-16T19:07:25.355Z",
+    "sk": "META",
+    "pk": "SESSION#e0f6383c-f571-4232-84c4-1c729aa2b560"
+  },
+  {
+    "segments": [],
+    "sessionId": "3ea42393-a601-4caf-8318-202aa5eae00d",
+    "contentId": "easy-political-07059631",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-31T21:39:54.977Z",
+    "sk": "META",
+    "pk": "SESSION#3ea42393-a601-4caf-8318-202aa5eae00d"
+  },
+  {
+    "segments": [],
+    "sessionId": "a78b772a-13f5-4873-b32d-7da07ef4bcab",
+    "contentId": "02adfcf1-science-advanced",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T08:08:03.055Z",
+    "sk": "META",
+    "pk": "SESSION#a78b772a-13f5-4873-b32d-7da07ef4bcab"
+  },
+  {
+    "segments": [],
+    "sessionId": "997223f4-df80-4e58-bd57-b32eee2f4932",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0.38,
+      "transcribedText": "brauchend nicht ricchen –ihr auch.",
+      "maxScore": 28,
+      "analyzedAt": "2026-05-23T07:05:04.399Z"
+    },
+    "contentId": "pol-beg-f1de8b",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-23T07:05:04.399Z",
+    "status": "active",
+    "createdAt": "2026-05-23T07:01:49.699Z",
+    "sk": "META",
+    "pk": "SESSION#997223f4-df80-4e58-bd57-b32eee2f4932"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 11.74,
+      "transcribedText": "Ich gehe zu Arbeit um acht.",
+      "maxScore": 23,
+      "analyzedAt": "2026-05-17T16:27:21.207Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 9.32,
+      "transcribedText": "Am Abend sehe ich Fern gerne.",
+      "maxScore": 24,
+      "analyzedAt": "2026-05-17T16:28:24.546Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 9.950000000000001,
+      "transcribedText": "Guten App, bis morgen für...",
+      "maxScore": 24,
+      "analyzedAt": "2026-05-17T16:30:45.792Z"
+    },
+    "segments": [],
+    "sessionId": "439a2a0e-478c-4a1e-82fd-5f495821eeda",
+    "contentId": "dai-beg-332123",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-17T16:30:45.792Z",
+    "status": "active",
+    "createdAt": "2026-05-17T16:17:27.191Z",
+    "sk": "META",
+    "pk": "SESSION#439a2a0e-478c-4a1e-82fd-5f495821eeda"
+  },
+  {
+    "segments": [],
+    "sessionId": "a117faf5-d5fb-4840-b4c4-b7d5f6647e2e",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T22:03:34.155Z",
+    "sk": "META",
+    "pk": "SESSION#a117faf5-d5fb-4840-b4c4-b7d5f6647e2e"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 5.64,
+      "transcribedText": "Meine Tochter Nues Filare und Ventungin-Taklish.",
+      "maxScore": 41,
+      "analyzedAt": "2026-05-19T21:51:32.875Z"
+    },
+    "segments": [],
+    "sessionId": "5a8de666-c893-4446-b4e6-ff0b405a104a",
+    "contentId": "easy-technology-2161260d",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-19T21:51:32.875Z",
+    "status": "active",
+    "createdAt": "2026-05-19T21:49:46.653Z",
+    "sk": "META",
+    "pk": "SESSION#5a8de666-c893-4446-b4e6-ff0b405a104a"
+  },
+  {
+    "segments": [],
+    "sessionId": "eb23ed47-ad73-458b-8b74-7bcb36a2115c",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:27:00.863Z",
+    "sk": "META",
+    "pk": "SESSION#eb23ed47-ad73-458b-8b74-7bcb36a2115c"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 11.78,
+      "transcribedText": "Wir mussten die Rente für die Zücken.",
+      "maxScore": 38,
+      "analyzedAt": "2026-06-05T20:58:13.474Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 16.36,
+      "transcribedText": "Junge, un'anter, mentioned, diskutieren. Darüber.",
+      "maxScore": 39,
+      "analyzedAt": "2026-06-05T20:59:28.614Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 3.54,
+      "transcribedText": "Viele Mansions, Abboten, Bism, Rnanten, A priori",
+      "maxScore": 39,
+      "analyzedAt": "2026-06-05T20:56:50.513Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 9.33,
+      "transcribedText": "Die Renten reformen unter die Aterfonds-Sugger.",
+      "maxScore": 39,
+      "analyzedAt": "2026-06-05T20:57:30.913Z"
+    },
+    "status": "active",
+    "createdAt": "2026-06-05T20:49:37.443Z",
+    "segments": [],
+    "sessionId": "a73cd7ed-43b2-4b3b-aa91-f02a310557f7",
+    "contentId": "pol-beg-d9a7c1",
+    "updatedAt": "2026-06-05T20:59:28.614Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "sk": "META",
+    "pk": "SESSION#a73cd7ed-43b2-4b3b-aa91-f02a310557f7"
+  },
+  {
+    "segments": [],
+    "sessionId": "146818e3-ed86-4dea-ab7b-2f90dc2b2c81",
+    "contentId": "pol-beg-f1de8b",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:30:04.337Z",
+    "sk": "META",
+    "pk": "SESSION#146818e3-ed86-4dea-ab7b-2f90dc2b2c81"
+  },
+  {
+    "segments": [],
+    "sessionId": "8be946b7-15a5-4d91-9f7f-dba76df8243e",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:05:32.561Z",
+    "sk": "META",
+    "pk": "SESSION#8be946b7-15a5-4d91-9f7f-dba76df8243e"
+  },
+  {
+    "segments": [],
+    "sessionId": "0f058310-306e-44b6-b8d2-072d38c03ac4",
+    "contentId": "easy-travel-ee5e35f3",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T21:55:54.856Z",
+    "sk": "META",
+    "pk": "SESSION#0f058310-306e-44b6-b8d2-072d38c03ac4"
+  },
+  {
+    "segments": [],
+    "sessionId": "0a87b530-8d9c-4bf9-ac53-5b4a89215180",
+    "contentId": "easy-technology-d3a064dc",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-21T21:32:31.683Z",
+    "sk": "META",
+    "pk": "SESSION#0a87b530-8d9c-4bf9-ac53-5b4a89215180"
+  },
+  {
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 19.7,
+      "transcribedText": "Storien, Finanzieren, Strassen, Polizei und Krakenhose.",
+      "maxScore": 50,
+      "analyzedAt": "2026-05-31T21:36:56.807Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 19.06,
+      "transcribedText": "Die Steuerkrieg ist in Deutschland hoht.",
+      "maxScore": 35,
+      "analyzedAt": "2026-05-31T21:38:03.890Z"
+    },
+    "segments": [],
+    "sessionId": "e08a8d07-7553-40d1-aa25-d034d5b11869",
+    "contentId": "pol-beg-1a2792",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-31T21:38:03.890Z",
+    "status": "active",
+    "createdAt": "2026-05-31T21:27:41.707Z",
+    "sk": "META",
+    "pk": "SESSION#e08a8d07-7553-40d1-aa25-d034d5b11869"
+  },
+  {
+    "segments": [],
+    "sessionId": "de21d497-01ed-41ed-8b2a-0cef0ad45e3b",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T20:20:30.659Z",
+    "sk": "META",
+    "pk": "SESSION#de21d497-01ed-41ed-8b2a-0cef0ad45e3b"
+  },
+  {
+    "segments": [],
+    "sessionId": "6c69863a-3afb-4147-bad0-598cdfb5bc97",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 0,
+      "transcribedText": "",
+      "maxScore": 33,
+      "analyzedAt": "2026-06-04T21:30:53.654Z"
+    },
+    "contentId": "pol-beg-d9a7c1",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 0,
+      "transcribedText": "れた ;)",
+      "maxScore": 39,
+      "analyzedAt": "2026-06-04T20:44:29.709Z"
+    },
+    "updatedAt": "2026-06-04T21:30:53.654Z",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-06-04T20:42:10.419Z",
+    "sk": "META",
+    "pk": "SESSION#6c69863a-3afb-4147-bad0-598cdfb5bc97"
+  },
+  {
+    "segments": [],
+    "sessionId": "0ff53668-6a4e-4bd3-80f5-713d639c153e",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 11.86,
+      "transcribedText": "Die Euro-Pastia Union hat 27 Miss Glastasien.",
+      "maxScore": 40,
+      "analyzedAt": "2026-05-16T05:36:36.359Z"
+    },
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T05:36:36.359Z",
+    "status": "active",
+    "createdAt": "2026-05-16T05:36:08.791Z",
+    "sk": "META",
+    "pk": "SESSION#0ff53668-6a4e-4bd3-80f5-713d639c153e"
+  },
+  {
+    "segments": [],
+    "sessionId": "36dba3a5-3699-40c8-a4c6-2e21d99b9a35",
+    "contentId": "dai-beg-696ba0",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:03:36.275Z",
+    "sk": "META",
+    "pk": "SESSION#36dba3a5-3699-40c8-a4c6-2e21d99b9a35"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 13.29,
+      "transcribedText": "Was empfehlen Sie heute bezonder?",
+      "maxScore": 30,
+      "analyzedAt": "2026-05-16T19:04:12.853Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 1.74,
+      "transcribedText": "die rechten Ohm mites der",
+      "maxScore": 21,
+      "analyzedAt": "2026-05-16T19:05:37.761Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 20.5,
+      "transcribedText": "Das Essen war sehr lecker.",
+      "maxScore": 22,
+      "analyzedAt": "2026-05-16T19:06:18.188Z"
+    },
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 16.91,
+      "transcribedText": "Guten Tag, ich musste einen Tisch.",
+      "maxScore": 29,
+      "analyzedAt": "2026-05-16T19:02:12.637Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 12.3,
+      "transcribedText": "Haben Sie einen Tisch für Streis?",
+      "maxScore": 26,
+      "analyzedAt": "2026-05-16T19:02:36.820Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 10.36,
+      "transcribedText": "Ich nehme das Niesler mit Katafan.",
+      "maxScore": 34,
+      "analyzedAt": "2026-05-16T19:03:08.716Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-16T19:01:27.177Z",
+    "segments": [],
+    "sessionId": "5e0e1219-a163-4a1f-acc0-fa4fca23255e",
+    "contentId": "dai-beg-505316",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T19:06:18.188Z",
+    "sk": "META",
+    "pk": "SESSION#5e0e1219-a163-4a1f-acc0-fa4fca23255e"
+  },
+  {
+    "segments": [],
+    "sessionId": "42f10bb6-b8cf-47dc-a8be-5ab156480acd",
+    "contentId": "easy-travel-93c5c341",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T20:16:54.068Z",
+    "sk": "META",
+    "pk": "SESSION#42f10bb6-b8cf-47dc-a8be-5ab156480acd"
+  },
+  {
+    "segments": [],
+    "sessionId": "5d2f1953-8d55-4d38-b831-8f9283e08dbd",
+    "contentId": "pol-beg-849bc7",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-19T18:24:36.002Z",
+    "sk": "META",
+    "pk": "SESSION#5d2f1953-8d55-4d38-b831-8f9283e08dbd"
+  },
+  {
+    "segments": [],
+    "sessionId": "9436a00a-4421-4ae7-8ab0-e18df06782c3",
+    "score_seg0": {
+      "segmentIndex": 0,
+      "score": 16.02,
+      "transcribedText": "Die Evolution ist die Venterung.",
+      "maxScore": 30,
+      "analyzedAt": "2026-05-16T05:39:45.968Z"
+    },
+    "contentId": "sci-beg-08d718",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 0.18,
+      "transcribedText": "Wir historicallystoryAllah Wir căster partekamen Wir innovationieren wir viuerst",
+      "maxScore": 31,
+      "analyzedAt": "2026-05-16T05:40:16.230Z"
+    },
+    "updatedAt": "2026-05-16T05:40:16.230Z",
+    "status": "active",
+    "createdAt": "2026-05-16T05:39:02.387Z",
+    "sk": "META",
+    "pk": "SESSION#9436a00a-4421-4ae7-8ab0-e18df06782c3"
+  },
+  {
+    "segments": [],
+    "sessionId": "54d0ebf8-0d72-4e96-93f8-1274a57fcd09",
+    "contentId": "pol-int-d10f21",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "status": "active",
+    "createdAt": "2026-05-15T18:31:05.985Z",
+    "sk": "META",
+    "pk": "SESSION#54d0ebf8-0d72-4e96-93f8-1274a57fcd09"
+  },
+  {
+    "segments": [],
+    "sessionId": "c3706701-8eef-4f9b-8096-ab8a094cc546",
+    "contentId": "dai-beg-test",
+    "userId": "test-user",
+    "status": "active",
+    "createdAt": "2026-05-15T17:58:16.898Z",
+    "sk": "META",
+    "pk": "SESSION#c3706701-8eef-4f9b-8096-ab8a094cc546"
+  },
+  {
+    "score_seg3": {
+      "segmentIndex": 3,
+      "score": 10.96,
+      "transcribedText": "Mit der S8-Gern zalat oder eine Sandwich.",
+      "maxScore": 40,
+      "analyzedAt": "2026-05-16T11:02:16.834Z"
+    },
+    "score_seg4": {
+      "segmentIndex": 4,
+      "score": 19.56,
+      "transcribedText": "Naht der Arbeit, Frara, ich mit dem Auto nach Hause.",
+      "maxScore": 41,
+      "analyzedAt": "2026-05-16T11:04:07.999Z"
+    },
+    "score_seg5": {
+      "segmentIndex": 5,
+      "score": 10.889999999999999,
+      "transcribedText": "Abend und Pan. Ich mich ohne Schau einer Film.",
+      "maxScore": 42,
+      "analyzedAt": "2026-05-16T11:04:51.847Z"
+    },
+    "score_seg1": {
+      "segmentIndex": 1,
+      "score": 15.05,
+      "transcribedText": "Zum Frühstück trinkert es Café und es ist sehr brauche ich Ihnen.",
+      "maxScore": 43,
+      "analyzedAt": "2026-05-16T10:55:29.801Z"
+    },
+    "score_seg2": {
+      "segmentIndex": 2,
+      "score": 10.29,
+      "transcribedText": "Mein A-Beyesstag beginnt um Neuura in dem Büro.",
+      "maxScore": 40,
+      "analyzedAt": "2026-05-16T11:01:17.696Z"
+    },
+    "status": "active",
+    "createdAt": "2026-05-16T10:54:46.831Z",
+    "segments": [],
+    "sessionId": "c22eb387-d7fd-4e1b-ae1c-319bab1001da",
+    "contentId": "dai-int-4a7762",
+    "userId": "c4b80428-f0d1-7013-2b2b-c298abe9ab60",
+    "updatedAt": "2026-05-16T11:04:51.847Z",
+    "sk": "META",
+    "pk": "SESSION#c22eb387-d7fd-4e1b-ae1c-319bab1001da"
+  }
+]

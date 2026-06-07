@@ -1,0 +1,220 @@
+{
+  "id": "goethe-b1-mock-2",
+  "level": "B1",
+  "title": "Goethe B1 Mock Exam 2",
+  "timeLimit": 90,
+  "sections": [
+    {
+      "id": "hoeren",
+      "name": "Hoeren",
+      "nameEn": "Listening",
+      "questions": [
+        {
+          "id": "h1",
+          "type": "listening",
+          "germanText": "Welche Meinung vertritt der Experte?",
+          "question": "Welche Meinung vertritt der Experte?",
+          "options": [
+            "Homeoffice ist schlecht",
+            "Homeoffice hat Vor- und Nachteile",
+            "Alle sollten ins Buero"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "h2",
+          "type": "listening",
+          "germanText": "Was kritisiert die Anruferin?",
+          "question": "Was kritisiert die Anruferin?",
+          "options": [
+            "Den Kundenservice",
+            "Die Produktqualitaet",
+            "Die Lieferzeit"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": "h3",
+          "type": "listening",
+          "germanText": "Wofuer wirbt die Anzeige?",
+          "question": "Wofuer wirbt die Anzeige?",
+          "options": [
+            "Sprachkurs",
+            "Fitnessstudio",
+            "Online-Banking"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": "h4",
+          "type": "listening",
+          "germanText": "Was ist das Ergebnis der Umfrage?",
+          "question": "Was ist das Ergebnis der Umfrage?",
+          "options": [
+            "60% sind zufrieden",
+            "40% wollen umziehen",
+            "75% arbeiten gern von zuhause"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": "h5",
+          "type": "listening",
+          "germanText": "Was ist das Hauptthema des Radioberichts?",
+          "question": "Was ist das Hauptthema des Radioberichts?",
+          "options": [
+            "Klimawandel",
+            "Arbeitsmarkt",
+            "Digitalisierung"
+          ],
+          "correctAnswer": 2
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "name": "Lesen",
+      "nameEn": "Reading",
+      "questions": [
+        {
+          "id": "r1",
+          "type": "reading",
+          "text": "Leserbrief: Ich finde es unverantwortlich, dass die Stadt den Park bebaut. Wo sollen unsere Kinder spielen?",
+          "question": "Was kritisiert der Leser?",
+          "options": [
+            "Bebauung des Parks",
+            "Mangel an Schulen",
+            "Verkehrslage"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": "r2",
+          "type": "reading",
+          "text": "Grafik zeigt: Homeoffice stieg von 12% (2019) auf 47% (2023). Seit 2024 leichter Rueckgang auf 38%.",
+          "question": "Wie entwickelt sich Homeoffice seit 2024?",
+          "options": [
+            "Steigt weiter",
+            "Bleibt gleich",
+            "Geht leicht zurueck"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": "r3",
+          "type": "reading",
+          "text": "Vertrag: Bei Vertragsbruch behaelt sich der Vermieter vor, eine Vertragsstrafe in Hoehe einer Monatsmiete zu erheben.",
+          "question": "Was passiert bei Vertragsbruch?",
+          "options": [
+            "Kuendigung",
+            "Geldstrafe",
+            "Nichts"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "r4",
+          "type": "reading",
+          "text": "Artikel: Die Vier-Tage-Woche wird in mehreren Laendern getestet. Erste Ergebnisse zeigen hoehere Produktivitaet bei weniger Stress.",
+          "question": "Was zeigen die ersten Ergebnisse?",
+          "options": [
+            "Weniger Produktivitaet",
+            "Gleiche Produktivitaet",
+            "Hoehere Produktivitaet"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": "r5",
+          "type": "reading",
+          "text": "Studie: 68% der Deutschen finden, dass soziale Medien die Gesellschaft negativ beeinflussen. Besonders aeltere Menschen sehen Risiken fuer Jugendliche.",
+          "question": "Was denkt die Mehrheit ueber soziale Medien?",
+          "options": [
+            "Sie sind positiv",
+            "Sie sind negativ",
+            "Sie sind neutral"
+          ],
+          "correctAnswer": 1
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "name": "Schreiben",
+      "nameEn": "Writing",
+      "questions": [
+        {
+          "id": "w1",
+          "type": "writing-form",
+          "instruction": "Sie bewerben sich um eine Stelle. Fuellen Sie das Formular aus.",
+          "fields": [
+            "Name",
+            "Adresse",
+            "Berufserfahrung",
+            "Qualifikationen",
+            "Fruehester Eintrittstermin",
+            "Gehaltsvorstellung"
+          ]
+        },
+        {
+          "id": "w2",
+          "type": "writing-message",
+          "instruction": "Schreiben Sie einen Text: Sollten Kinder Handys benutzen duerfen? Nennen Sie Vor- und Nachteile. Begruenden Sie Ihre Meinung. (mindestens 80 Woerter)",
+          "keywords": [
+            "Kinder",
+            "Handy",
+            "Vorteil",
+            "Nachteil",
+            "Meinung",
+            "weil",
+            "obwohl",
+            "einerseits",
+            "andererseits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "name": "Sprechen",
+      "nameEn": "Speaking",
+      "questions": [
+        {
+          "id": "s1",
+          "type": "speaking",
+          "instruction": "Halten Sie einen kurzen Vortrag zum Thema: Vorteile und Nachteile von Homeoffice.",
+          "expected": [
+            "Vorteil",
+            "Nachteil",
+            "flexibel",
+            "Konzentration",
+            "sozial"
+          ]
+        },
+        {
+          "id": "s2",
+          "type": "speaking",
+          "instruction": "Diskutieren Sie mit Ihrem Partner: Soll man Plastiktueten verbieten?",
+          "expected": [
+            "Umwelt",
+            "Verbot",
+            "Alternative",
+            "meiner Meinung nach"
+          ]
+        },
+        {
+          "id": "s3",
+          "type": "speaking",
+          "instruction": "Reagieren Sie auf die Situation: Ihr Nachbar feiert jede Nacht laut. Was tun Sie?",
+          "expected": [
+            "Gespraech",
+            "bitten",
+            "Ruhe",
+            "Polizei",
+            "Loesung"
+          ]
+        }
+      ]
+    }
+  ]
+}

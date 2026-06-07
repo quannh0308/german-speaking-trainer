@@ -1,0 +1,216 @@
+{
+  "id": "goethe-a2-mock-2",
+  "level": "A2",
+  "title": "Goethe A2 Mock Exam 2",
+  "timeLimit": 60,
+  "sections": [
+    {
+      "id": "hoeren",
+      "name": "Hoeren",
+      "nameEn": "Listening",
+      "questions": [
+        {
+          "id": "h1",
+          "type": "listening",
+          "germanText": "Was ist das Problem mit der Wohnung?",
+          "question": "Was ist das Problem mit der Wohnung?",
+          "options": [
+            "Zu teuer",
+            "Zu laut",
+            "Zu klein"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "h2",
+          "type": "listening",
+          "germanText": "Wann beginnt der Deutschkurs?",
+          "question": "Wann beginnt der Deutschkurs?",
+          "options": [
+            "Naechsten Montag",
+            "Naechsten Mittwoch",
+            "Naechsten Freitag"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": "h3",
+          "type": "listening",
+          "germanText": "Was soll der Mann mitbringen?",
+          "question": "Was soll der Mann mitbringen?",
+          "options": [
+            "Seinen Ausweis",
+            "Seine Versicherungskarte",
+            "Beides"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": "h4",
+          "type": "listening",
+          "germanText": "Wie lange dauert die Zugfahrt?",
+          "question": "Wie lange dauert die Zugfahrt?",
+          "options": [
+            "2 Stunden",
+            "3,5 Stunden",
+            "4 Stunden"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "h5",
+          "type": "listening",
+          "germanText": "Warum ruft die Frau an?",
+          "question": "Warum ruft die Frau an?",
+          "options": [
+            "Sie will einen Termin verschieben",
+            "Sie will sich beschweren",
+            "Sie braucht Hilfe"
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "name": "Lesen",
+      "nameEn": "Reading",
+      "questions": [
+        {
+          "id": "r1",
+          "type": "reading",
+          "text": "Mietvertrag: Die Kuendigung muss schriftlich erfolgen. Kuendigungsfrist: 3 Monate zum Monatsende.",
+          "question": "Wie lange vorher muss man kuendigen?",
+          "options": [
+            "1 Monat",
+            "2 Monate",
+            "3 Monate"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": "r2",
+          "type": "reading",
+          "text": "Blog: Seit ich in Berlin lebe, fahre ich nur noch Fahrrad. Das Wetter ist nicht immer gut, aber es ist schneller als die U-Bahn.",
+          "question": "Warum faehrt der Autor Fahrrad?",
+          "options": [
+            "Es ist billig",
+            "Es ist schneller",
+            "Er mag Sport"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "r3",
+          "type": "reading",
+          "text": "Hinweis: Das Schwimmbad ist am 15. und 16. Januar wegen Reinigung geschlossen.",
+          "question": "Warum ist das Schwimmbad geschlossen?",
+          "options": [
+            "Ferien",
+            "Reinigung",
+            "Reparatur"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "r4",
+          "type": "reading",
+          "text": "Rezept: 200g Mehl, 3 Eier, 250ml Milch verruehren. In der Pfanne goldbraun backen.",
+          "question": "Was wird gemacht?",
+          "options": [
+            "Brot",
+            "Pfannkuchen",
+            "Kuchen"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": "r5",
+          "type": "reading",
+          "text": "Stellenanzeige: Wir suchen eine Verkaeuferin (m/w/d) fuer unser Schuhgeschaeft. Teilzeit moeglich. Erfahrung erwuenscht.",
+          "question": "Was wird gesucht?",
+          "options": [
+            "Koch",
+            "Verkaeuferin",
+            "Fahrer"
+          ],
+          "correctAnswer": 1
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "name": "Schreiben",
+      "nameEn": "Writing",
+      "questions": [
+        {
+          "id": "w1",
+          "type": "writing-form",
+          "instruction": "Sie moechten sich fuer einen Deutschkurs anmelden. Fuellen Sie das Formular aus.",
+          "fields": [
+            "Name",
+            "Adresse",
+            "Telefon",
+            "Aktuelles Niveau",
+            "Gewuenschter Kurs",
+            "Zeitraum"
+          ]
+        },
+        {
+          "id": "w2",
+          "type": "writing-message",
+          "instruction": "Schreiben Sie eine E-Mail an Ihren Vermieter. Die Heizung funktioniert nicht. Beschreiben Sie das Problem und bitten Sie um einen Termin.",
+          "keywords": [
+            "Heizung",
+            "kalt",
+            "seit",
+            "Montag",
+            "Techniker",
+            "Termin",
+            "bitte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "name": "Sprechen",
+      "nameEn": "Speaking",
+      "questions": [
+        {
+          "id": "s1",
+          "type": "speaking",
+          "instruction": "Erzaehlen Sie von Ihrem letzten Urlaub.",
+          "expected": [
+            "war",
+            "gefahren",
+            "gemacht",
+            "Wetter"
+          ]
+        },
+        {
+          "id": "s2",
+          "type": "speaking",
+          "instruction": "Sie moechten einen Arzttermin vereinbaren. Fuehren Sie das Telefongespraech.",
+          "expected": [
+            "Termin",
+            "wann",
+            "Beschwerden"
+          ]
+        },
+        {
+          "id": "s3",
+          "type": "speaking",
+          "instruction": "Beschreiben Sie Ihre Wohnung.",
+          "expected": [
+            "Zimmer",
+            "Kueche",
+            "Bad",
+            "Balkon",
+            "gross"
+          ]
+        }
+      ]
+    }
+  ]
+}
