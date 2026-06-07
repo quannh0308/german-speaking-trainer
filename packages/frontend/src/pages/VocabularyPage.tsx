@@ -23,10 +23,11 @@ export default function VocabularyPage() {
   const dueCount = getDueWords().length;
 
   const filtered = useMemo(() => {
-    if (tab === 'all') return vocabulary;
-    if (tab === 'new') return vocabulary.filter(w => w.mastery === 0);
-    if (tab === 'learning') return vocabulary.filter(w => w.mastery === 1 || w.mastery === 2);
-    return vocabulary.filter(w => w.mastery === 3);
+    let list = vocabulary;
+    if (tab === 'new') list = vocabulary.filter(w => w.mastery === 0);
+    else if (tab === 'learning') list = vocabulary.filter(w => w.mastery === 1 || w.mastery === 2);
+    else if (tab === 'mastered') list = vocabulary.filter(w => w.mastery === 3);
+    return [...list].sort((a, b) => a.mastery - b.mastery || a.german.localeCompare(b.german));
   }, [vocabulary, tab]);
 
   const practiceWords = useMemo(() =>
