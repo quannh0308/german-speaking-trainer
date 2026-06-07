@@ -2,7 +2,7 @@
   "name": "german-speaking-trainer",
   "version": "0.0.1",
   "private": true,
-  "description": "German Speaking Trainer — learn German through speaking practice",
+  "description": "German Speaking Trainer \u2014 learn German through speaking practice",
   "workspaces": [
     "packages/frontend",
     "packages/backend",
@@ -13,7 +13,13 @@
   "scripts": {
     "sync:push": "cd packages/cli && npx ts-node src/commands/sync-push.ts",
     "sync:pull": "cd packages/cli && npx ts-node src/commands/sync-pull.ts",
-    "post-deploy": "cd packages/cli && npx ts-node src/commands/post-deploy.ts"
+    "post-deploy": "cd packages/cli && npx ts-node src/commands/post-deploy.ts",
+    "progress:export": "node scripts/progress-export.js",
+    "progress:import": "node scripts/progress-import.js",
+    "generate:audio": "node scripts/generate-audio-v2.js",
+    "generate:exercises": "node scripts/generate-exercises.js",
+    "seed:vocabulary": "node scripts/enrich-vocabulary.js",
+    "deploy:frontend": "cd packages/frontend && npm run build && aws s3 sync dist/ s3://germantrainer-frontend-websitebucket75c24d94-dq6s332up7ll --delete --region us-east-1"
   },
   "engines": {
     "node": ">=20.0.0"

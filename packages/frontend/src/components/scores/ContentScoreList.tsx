@@ -1,5 +1,16 @@
 import { useNavigate } from 'react-router-dom';
 import type { RecentScore } from '../../services/api-provider';
+import { listContent } from '../../services/local-data';
+
+// Build a title lookup from local content
+const contentTitleMap: Record<string, string> = {};
+try {
+  const all = listContent();
+  for (const item of all.items) {
+    const label = item.title + (item.englishTitle ? ` / ${item.englishTitle}` : '');
+    contentTitleMap[item.id] = label;
+  }
+} catch { /* ignore */ }
 
 interface ContentScoreListProps {
   scores: RecentScore[];
@@ -45,7 +56,7 @@ function ContentScoreList({ scores }: ContentScoreListProps) {
             >
               <div className="flex items-center justify-between">
                 <span className="text-sm font-medium text-gray-900 truncate max-w-[200px]">
-                  {item.title || item.contentId}
+                  {item.title || contentTitleMap[item.contentId] || item.contentId}
                 </span>
                 <span className="ml-2 text-sm text-gray-600">
                   {item.totalScore} / {item.maxScore}

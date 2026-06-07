@@ -1,6 +1,6 @@
 import type { VocabWord } from './useVocabularyBank';
 
-const SEEDED_KEY = 'vocab_seeded';
+const SEEDED_KEY = 'vocab_seeded_v3';
 const STORAGE_KEY = 'vocabulary_bank';
 
 export async function seedVocabularyBank() {

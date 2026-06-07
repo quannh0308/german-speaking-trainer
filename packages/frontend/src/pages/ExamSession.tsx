@@ -3,7 +3,8 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { useExamProgress, type ExamAttempt } from '../hooks/useExamProgress';
 import { useTTS } from '../hooks/useTTS';
 import { useRecorder } from '../hooks/useRecorder';
-import examDataRaw from '../../../../data/exams/goethe-a1-mock-1.json';
+const examModules = import.meta.glob('/data/exams/*.json', { eager: true }) as Record<string, any>;
+const allExams = Object.values(examModules).map((m: any) => m.default ?? m);
 
 interface ExamQuestion {
   id: string;
@@ -37,7 +38,6 @@ interface ExamData {
   sections: ExamSection[];
 }
 
-const examData = examDataRaw as ExamData;
 
 type Answers = Record<string, number | string | Record<string, string>>;
 
@@ -45,9 +45,10 @@ function ExamSession() {
   const { examId } = useParams<{ examId: string }>();
   const navigate = useNavigate();
   const { saveAttempt } = useExamProgress();
-  const { speak } = useTTS();
-  const { state: recState, audioBlob, startRecording, stopRecording } = useRecorder();
+  const { speak: speak } = useTTS();
+  const { state: recState, audioBlob: audioBlob, startRecording: startRecording, stopRecording: stopRecording } = useRecorder();
 
+  const examData = (allExams.find((e: any) => e.id === examId) ?? allExams[0]) as ExamData;
   const [activeSection, setActiveSection] = useState(0);
   const [answers, setAnswers] = useState<Answers>({});
   const [timeLeft, setTimeLeft] = useState(examData.timeLimit * 60);
@@ -116,23 +117,18 @@ function ExamSession() {
 
   const formatTime = (s: number) => `${Math.floor(s / 60)}:${(s % 60).toString().padStart(2, '0')}`;
 
-  if (!examId || examData.id !== examId) {
-    return <div className="text-center py-8 text-gray-500">Exam not found</div>;
-  }
-
-  if (submitted && result) {
-    const pct = Math.round((result.score / result.maxScore) * 100);
+  if (result) {
     return (
       <div className="max-w-2xl mx-auto space-y-6">
-        <div className={`text-center p-8 rounded-lg ${result.passed ? 'bg-green-50 dark:bg-green-900/30' : 'bg-red-50 dark:bg-red-900/30'}`}>
-          <div className="text-4xl mb-2">{result.passed ? '🎉' : '📚'}</div>
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white">{result.passed ? 'Bestanden!' : 'Nicht bestanden'}</h2>
-          <p className="text-lg mt-2 text-gray-700 dark:text-gray-300">{pct}% ({result.score}/{result.maxScore} points)</p>
+        <div className={`text-center p-8 rounded-lg ${result!.passed ? 'bg-green-50 dark:bg-green-900/30' : 'bg-red-50 dark:bg-red-900/30'}`}>
+          <div className="text-4xl mb-2">{result!.passed ? '🎉' : '📚'}</div>
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white">{result!.passed ? 'Bestanden!' : 'Nicht bestanden'}</h2>
+          <p className="text-lg mt-2 text-gray-700 dark:text-gray-300">{Math.round((result!.score / result!.maxScore) * 100)}% ({result!.score}/{result!.maxScore} points)</p>
           <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">60% needed to pass</p>
         </div>
 
         <div className="space-y-3">
-          {result.sections.map(s => {
+          {result!.sections.map(s => {
             const sec = examData.sections.find(x => x.id === s.id)!;
             const secPct = Math.round((s.score / s.maxScore) * 100);
             return (
