@@ -21,19 +21,10 @@ export default function GrammarReview({ contentId, onContinue }: Props) {
   useEffect(() => {
     (async () => {
       try {
-        // Try cached grammar review from localStorage first
-        const cacheKey = `grammar-review-${contentId}`;
-        const cached = localStorage.getItem(cacheKey);
-        if (cached) {
-          setData(JSON.parse(cached));
-          setLoading(false);
-          return;
-        }
-        // Generate via API (Bedrock) - slow first time, cached after
         const { api } = await import('../../services/api');
+        // POST generates (with DDB cache on server side)
         const result = await api.post<GrammarData>(`/lessons/${contentId}/grammar-review`);
         setData(result);
-        localStorage.setItem(cacheKey, JSON.stringify(result));
       } catch (e) {
         setError(e instanceof Error ? e.message : 'Failed to load grammar review');
       } finally {
@@ -45,7 +36,7 @@ export default function GrammarReview({ contentId, onContinue }: Props) {
   if (loading) return (
     <div className="text-center py-8">
       <div className="animate-spin w-8 h-8 border-4 border-indigo-600 border-t-transparent rounded-full mx-auto mb-3" />
-      <p className="text-gray-500 dark:text-gray-400">Generating grammar review...</p>
+      <p className="text-gray-500 dark:text-gray-400">Loading grammar review...</p>
     </div>
   );
 
