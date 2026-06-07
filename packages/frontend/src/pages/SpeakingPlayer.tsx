@@ -1,5 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
+import { useStreak } from '../hooks/useStreak';
+import { useXP } from '../hooks/useXP';
 import { getContent, createSession } from '../services/api-provider';
 import type { ContentDetail, ContentSegment } from '../services/api-provider';
 import { useVocabularyBank } from '../hooks/useVocabularyBank';
@@ -27,6 +29,8 @@ const DIFFICULTY_POINTS: Record<string, number> = {
 export default function SpeakingPlayer() {
   const { id: contentId } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const { recordActivity } = useStreak();
+  const { addXP } = useXP();
   const { addWordsFromContent } = useVocabularyBank();
 
   const [content, setContent] = useState<ContentDetail | null>(null);
@@ -245,6 +249,8 @@ export default function SpeakingPlayer() {
       addWordsFromContent(contentId, currentSegment.words.map(w => ({ german: w.german, english: w.english })));
     }
     if (segIndex >= content.segments.length - 1) {
+      recordActivity("speaking");
+      addXP(15, "speaking");
       setPhase('grammar-review');
     } else {
       setSegIndex(i => i + 1);

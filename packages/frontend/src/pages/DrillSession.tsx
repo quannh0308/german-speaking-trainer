@@ -1,5 +1,7 @@
 import { useState, useMemo, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
+import { useStreak } from '../hooks/useStreak';
+import { useXP } from '../hooks/useXP';
 import { useDrillProgress } from '../hooks/useDrillProgress';
 
 interface DrillQuestion {
@@ -28,6 +30,8 @@ type Phase = 'active' | 'feedback' | 'done';
 export default function DrillSession() {
   const { drillId } = useParams<{ drillId: string }>();
   const navigate = useNavigate();
+  const { recordActivity } = useStreak();
+  const { addXP } = useXP();
   const { saveScore } = useDrillProgress();
 
   const drill = useMemo(() => {
@@ -65,6 +69,8 @@ export default function DrillSession() {
     if (qIdx + 1 >= total) {
       saveScore({ drillId: drillId!, correct: score, total, completedAt: new Date().toISOString() });
       setPhase('done');
+      recordActivity("grammar");
+      addXP(8, "grammar");
     } else {
       setQIdx(i => i + 1);
       setPhase('active');
