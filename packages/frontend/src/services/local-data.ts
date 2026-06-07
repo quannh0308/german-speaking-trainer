@@ -5,6 +5,7 @@ interface RawContentJson {
     PK: string;
     SK: string;
     title: string;
+    englishTitle?: string;
     topic: string;
     difficulty: string;
     mediaType: string;
@@ -39,6 +40,7 @@ function parseItem(raw: RawContentJson): ContentItem {
   return {
     id: extractId(c.PK),
     title: c.title,
+    englishTitle: c.englishTitle,
     topic: c.topic,
     difficulty: c.difficulty,
     mediaType: c.mediaType,

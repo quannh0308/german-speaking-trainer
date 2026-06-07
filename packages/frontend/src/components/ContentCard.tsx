@@ -38,6 +38,11 @@ function ContentCard({ item, currentScore, onClick }: ContentCardProps) {
         <h3 className="text-sm font-semibold text-gray-900 dark:text-gray-100 line-clamp-2">
           {item.title}
         </h3>
+        {item.englishTitle && (
+          <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-1">
+            {item.englishTitle}
+          </p>
+        )}
 
         {/* Difficulty badge (inline placeholder — replaced by DifficultyBadge in 5.3) */}
         <span

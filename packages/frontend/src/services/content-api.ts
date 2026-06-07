@@ -5,6 +5,7 @@ import { api } from './api';
 export interface ContentItem {
   id: string;
   title: string;
+  englishTitle?: string;
   topic: string;
   difficulty: string;
   mediaType: string;

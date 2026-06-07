@@ -13,7 +13,8 @@
     "monetizable": true,
     "totalSegments": 3,
     "maxScore": 205,
-    "createdAt": "2026-05-14T10:05:00.000Z"
+    "createdAt": "2026-05-14T10:05:00.000Z",
+    "englishTitle": "Parliament Decides"
   },
   "segments": [
     {
@@ -24,19 +25,84 @@
       "startTime": 0,
       "endTime": 5500,
       "words": [
-        { "german": "Der", "english": "The", "startTime": 0, "endTime": 300 },
-        { "german": "Bundestag", "english": "Bundestag", "startTime": 300, "endTime": 1000 },
-        { "german": "ist", "english": "is", "startTime": 1000, "endTime": 1200 },
-        { "german": "das", "english": "the", "startTime": 1200, "endTime": 1400 },
-        { "german": "Parlament", "english": "parliament", "startTime": 1400, "endTime": 2000 },
-        { "german": "von", "english": "of", "startTime": 2000, "endTime": 2200 },
-        { "german": "Deutschland", "english": "Germany", "startTime": 2200, "endTime": 2900 },
-        { "german": "Hier", "english": "Here", "startTime": 3100, "endTime": 3400 },
-        { "german": "machen", "english": "make", "startTime": 3400, "endTime": 3800 },
-        { "german": "die", "english": "the", "startTime": 3800, "endTime": 4000 },
-        { "german": "Politiker", "english": "politicians", "startTime": 4000, "endTime": 4600 },
-        { "german": "neue", "english": "new", "startTime": 4600, "endTime": 4900 },
-        { "german": "Gesetze", "english": "laws", "startTime": 4900, "endTime": 5500 }
+        {
+          "german": "Der",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 300
+        },
+        {
+          "german": "Bundestag",
+          "english": "Bundestag",
+          "startTime": 300,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1200
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 1200,
+          "endTime": 1400
+        },
+        {
+          "german": "Parlament",
+          "english": "parliament",
+          "startTime": 1400,
+          "endTime": 2000
+        },
+        {
+          "german": "von",
+          "english": "of",
+          "startTime": 2000,
+          "endTime": 2200
+        },
+        {
+          "german": "Deutschland",
+          "english": "Germany",
+          "startTime": 2200,
+          "endTime": 2900
+        },
+        {
+          "german": "Hier",
+          "english": "Here",
+          "startTime": 3100,
+          "endTime": 3400
+        },
+        {
+          "german": "machen",
+          "english": "make",
+          "startTime": 3400,
+          "endTime": 3800
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 3800,
+          "endTime": 4000
+        },
+        {
+          "german": "Politiker",
+          "english": "politicians",
+          "startTime": 4000,
+          "endTime": 4600
+        },
+        {
+          "german": "neue",
+          "english": "new",
+          "startTime": 4600,
+          "endTime": 4900
+        },
+        {
+          "german": "Gesetze",
+          "english": "laws",
+          "startTime": 4900,
+          "endTime": 5500
+        }
       ]
     },
     {
@@ -47,19 +113,84 @@
       "startTime": 5800,
       "endTime": 10500,
       "words": [
-        { "german": "Heute", "english": "Today", "startTime": 5800, "endTime": 6200 },
-        { "german": "sprechen", "english": "speak", "startTime": 6200, "endTime": 6700 },
-        { "german": "wir", "english": "we", "startTime": 6700, "endTime": 6900 },
-        { "german": "über", "english": "about", "startTime": 6900, "endTime": 7200 },
-        { "german": "das", "english": "the", "startTime": 7200, "endTime": 7400 },
-        { "german": "Klimagesetz", "english": "climate law", "startTime": 7400, "endTime": 8200 },
-        { "german": "Es", "english": "It", "startTime": 8400, "endTime": 8600 },
-        { "german": "ist", "english": "is", "startTime": 8600, "endTime": 8800 },
-        { "german": "sehr", "english": "very", "startTime": 8800, "endTime": 9100 },
-        { "german": "wichtig", "english": "important", "startTime": 9100, "endTime": 9600 },
-        { "german": "für", "english": "for", "startTime": 9600, "endTime": 9800 },
-        { "german": "die", "english": "the", "startTime": 9800, "endTime": 10000 },
-        { "german": "Umwelt", "english": "environment", "startTime": 10000, "endTime": 10500 }
+        {
+          "german": "Heute",
+          "english": "Today",
+          "startTime": 5800,
+          "endTime": 6200
+        },
+        {
+          "german": "sprechen",
+          "english": "speak",
+          "startTime": 6200,
+          "endTime": 6700
+        },
+        {
+          "german": "wir",
+          "english": "we",
+          "startTime": 6700,
+          "endTime": 6900
+        },
+        {
+          "german": "über",
+          "english": "about",
+          "startTime": 6900,
+          "endTime": 7200
+        },
+        {
+          "german": "das",
+          "english": "the",
+          "startTime": 7200,
+          "endTime": 7400
+        },
+        {
+          "german": "Klimagesetz",
+          "english": "climate law",
+          "startTime": 7400,
+          "endTime": 8200
+        },
+        {
+          "german": "Es",
+          "english": "It",
+          "startTime": 8400,
+          "endTime": 8600
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 8600,
+          "endTime": 8800
+        },
+        {
+          "german": "sehr",
+          "english": "very",
+          "startTime": 8800,
+          "endTime": 9100
+        },
+        {
+          "german": "wichtig",
+          "english": "important",
+          "startTime": 9100,
+          "endTime": 9600
+        },
+        {
+          "german": "für",
+          "english": "for",
+          "startTime": 9600,
+          "endTime": 9800
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 9800,
+          "endTime": 10000
+        },
+        {
+          "german": "Umwelt",
+          "english": "environment",
+          "startTime": 10000,
+          "endTime": 10500
+        }
       ]
     },
     {
@@ -70,16 +201,66 @@
       "startTime": 10800,
       "endTime": 15200,
       "words": [
-        { "german": "Alle", "english": "All", "startTime": 10800, "endTime": 11100 },
-        { "german": "Parteien", "english": "parties", "startTime": 11100, "endTime": 11700 },
-        { "german": "müssen", "english": "must", "startTime": 11700, "endTime": 12100 },
-        { "german": "zusammenarbeiten", "english": "work together", "startTime": 12100, "endTime": 13000 },
-        { "german": "Die", "english": "The", "startTime": 13200, "endTime": 13400 },
-        { "german": "Bürger", "english": "citizens", "startTime": 13400, "endTime": 13900 },
-        { "german": "wollen", "english": "want", "startTime": 13900, "endTime": 14200 },
-        { "german": "eine", "english": "a", "startTime": 14200, "endTime": 14400 },
-        { "german": "gute", "english": "good", "startTime": 14400, "endTime": 14700 },
-        { "german": "Lösung", "english": "solution", "startTime": 14700, "endTime": 15200 }
+        {
+          "german": "Alle",
+          "english": "All",
+          "startTime": 10800,
+          "endTime": 11100
+        },
+        {
+          "german": "Parteien",
+          "english": "parties",
+          "startTime": 11100,
+          "endTime": 11700
+        },
+        {
+          "german": "müssen",
+          "english": "must",
+          "startTime": 11700,
+          "endTime": 12100
+        },
+        {
+          "german": "zusammenarbeiten",
+          "english": "work together",
+          "startTime": 12100,
+          "endTime": 13000
+        },
+        {
+          "german": "Die",
+          "english": "The",
+          "startTime": 13200,
+          "endTime": 13400
+        },
+        {
+          "german": "Bürger",
+          "english": "citizens",
+          "startTime": 13400,
+          "endTime": 13900
+        },
+        {
+          "german": "wollen",
+          "english": "want",
+          "startTime": 13900,
+          "endTime": 14200
+        },
+        {
+          "german": "eine",
+          "english": "a",
+          "startTime": 14200,
+          "endTime": 14400
+        },
+        {
+          "german": "gute",
+          "english": "good",
+          "startTime": 14400,
+          "endTime": 14700
+        },
+        {
+          "german": "Lösung",
+          "english": "solution",
+          "startTime": 14700,
+          "endTime": 15200
+        }
       ]
     }
   ]
