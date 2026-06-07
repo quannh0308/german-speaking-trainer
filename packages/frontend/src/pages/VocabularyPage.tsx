@@ -18,6 +18,7 @@ export default function VocabularyPage() {
   const [tab, setTab] = useState<Tab>('all');
   const [mode, setMode] = useState<Mode>('list');
   const [flashcardIdx, setFlashcardIdx] = useState(0);
+  const [selectedAnswer, setSelectedAnswer] = useState<{opt: string; correct: boolean} | null>(null);
   const [revealed, setRevealed] = useState(false);
 
   const dueCount = getDueWords().length;
@@ -74,7 +75,7 @@ export default function VocabularyPage() {
       return (
         <div className="text-center py-16">
           <p className="text-xl mb-4 dark:text-white">Practice complete! 🎉</p>
-          <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
+          <button onClick={() => { if (selectedAnswer) return; setMode('list'); setFlashcardIdx(0); }}
             className="px-4 py-2 bg-indigo-600 text-white rounded-md">
             Back to List
           </button>
@@ -100,10 +101,11 @@ export default function VocabularyPage() {
             <div className="grid grid-cols-1 gap-3">
               {practiceOptions.map((opt, i) => (
                 <button key={i} onClick={() => {
+                  if (selectedAnswer) return;
                   const correct = opt === (current.english || current.german);
-                  handlePracticeAnswer(correct);
-                  setRevealed(false);
-                }} className="w-full px-4 py-3 rounded-lg border border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 text-left dark:text-white transition">
+                  setSelectedAnswer({ opt, correct });
+                  setTimeout(() => { handlePracticeAnswer(correct); setSelectedAnswer(null); setRevealed(false); }, 1200);
+                }} className={`w-full px-4 py-3 rounded-lg border text-left dark:text-white transition ${selectedAnswer?.opt === opt ? (selectedAnswer.correct ? 'bg-green-100 border-green-500 dark:bg-green-900/40' : 'bg-red-100 border-red-500 dark:bg-red-900/40') : selectedAnswer && opt === (current.english || current.german) ? 'bg-green-100 border-green-500 dark:bg-green-900/40' : 'border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'}`}>
                   {opt}
                 </button>
               ))}
@@ -126,8 +128,8 @@ export default function VocabularyPage() {
               <div>
                 <p className="text-lg text-green-700 dark:text-green-400 mb-4">Answer: {current.english || '(unknown)'}</p>
                 <div className="flex gap-3 justify-center">
-                  <button onClick={() => { handlePracticeAnswer(false); setRevealed(false); }} className="px-5 py-2 bg-red-100 text-red-700 rounded-lg">✗ Wrong</button>
-                  <button onClick={() => { handlePracticeAnswer(true); setRevealed(false); }} className="px-5 py-2 bg-green-100 text-green-700 rounded-lg">✓ Correct</button>
+                  <button onClick={() => { if (selectedAnswer) return; handlePracticeAnswer(false); setRevealed(false); }} className="px-5 py-2 bg-red-100 text-red-700 rounded-lg">✗ Wrong</button>
+                  <button onClick={() => { if (selectedAnswer) return; handlePracticeAnswer(true); setRevealed(false); }} className="px-5 py-2 bg-green-100 text-green-700 rounded-lg">✓ Correct</button>
                 </div>
               </div>
             )}
@@ -142,9 +144,11 @@ export default function VocabularyPage() {
             <div className="grid grid-cols-2 gap-3">
               {[current.german, ...practiceWords.filter(w => w.german !== current.german).sort(() => Math.random() - 0.5).slice(0, 3).map(w => w.german)].sort(() => Math.random() - 0.5).map((word, i) => (
                 <button key={i} onClick={() => {
-                  handlePracticeAnswer(word === current.german);
-                  setRevealed(false);
-                }} className="px-4 py-3 rounded-lg border border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 dark:text-white font-medium transition">
+                  if (selectedAnswer) return;
+                  const correct = word === current.german;
+                  setSelectedAnswer({ opt: word, correct });
+                  setTimeout(() => { handlePracticeAnswer(correct); setSelectedAnswer(null); setRevealed(false); }, 1200);
+                }} className={`px-4 py-3 rounded-lg border dark:text-white font-medium transition ${selectedAnswer?.opt === word ? (selectedAnswer.correct ? 'bg-green-100 border-green-500' : 'bg-red-100 border-red-500') : selectedAnswer && word === current.german ? 'bg-green-100 border-green-500' : 'border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'}`}>
                   {word}
                 </button>
               ))}
@@ -152,7 +156,7 @@ export default function VocabularyPage() {
           </div>
         )}
 
-        <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
+        <button onClick={() => { if (selectedAnswer) return; setMode('list'); setFlashcardIdx(0); }}
           className="mt-4 text-sm text-gray-500 hover:underline">Cancel</button>
       </div>
     );
@@ -169,7 +173,7 @@ export default function VocabularyPage() {
 
       <div className="flex items-center justify-between mb-6">
         <h2 className="text-2xl font-bold dark:text-white">Vocabulary ({vocabulary.length})</h2>
-        <button onClick={() => { setMode('practice'); setFlashcardIdx(0); setRevealed(false); }}
+        <button onClick={() => { if (selectedAnswer) return; setMode('practice'); setFlashcardIdx(0); setRevealed(false); }}
           className="px-4 py-2 bg-indigo-600 text-white rounded-md text-sm font-medium hover:bg-indigo-700"
           disabled={vocabulary.filter(w => w.mastery < 3).length === 0}>
           Practice
