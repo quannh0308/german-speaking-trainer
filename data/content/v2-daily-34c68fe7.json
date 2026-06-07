@@ -1,0 +1,156 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-daily-34c68fe7",
+    "sk": "META",
+    "id": "v2-daily-34c68fe7",
+    "title": "Einkaufen gehen",
+    "topic": "daily",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 170,
+    "voiceId": "Vicki",
+    "tone": "casual",
+    "createdAt": "2026-06-07T12:11:18.734Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-daily-34c68fe7",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich brauche Milch und Brot.",
+      "englishTranslation": "I need milk and bread.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "brauche",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Milch",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Brot.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-daily-34c68fe7",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Laden ist gleich um die Ecke.",
+      "englishTranslation": "The store is right around the corner.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Laden",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gleich",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "um",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "die",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Ecke.",
+          "english": "",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-daily-34c68fe7",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich nehme auch Schokolade mit.",
+      "englishTranslation": "I'll also take chocolate.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "nehme",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "auch",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Schokolade",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "mit.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

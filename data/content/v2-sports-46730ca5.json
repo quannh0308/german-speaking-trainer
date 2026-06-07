@@ -1,0 +1,150 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-sports-46730ca5",
+    "sk": "META",
+    "id": "v2-sports-46730ca5",
+    "title": "Fitness-Vorsatz",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Vicki",
+    "tone": "sarcastic",
+    "createdAt": "2026-06-07T12:11:18.737Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-sports-46730ca5",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Dieses Jahr jogge ich jeden Tag.",
+      "englishTranslation": "This year I jog every day.",
+      "words": [
+        {
+          "german": "Dieses",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Jahr",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "jogge",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ich",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "jeden",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Tag.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-sports-46730ca5",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Es ist erst der dritte Januar.",
+      "englishTranslation": "It is only January third.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "erst",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "der",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "dritte",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Januar.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-sports-46730ca5",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Meine Couch ruft schon.",
+      "englishTranslation": "My couch is already calling.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Couch",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ruft",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "schon.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

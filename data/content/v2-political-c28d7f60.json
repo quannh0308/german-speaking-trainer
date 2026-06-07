@@ -1,0 +1,138 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-political-c28d7f60",
+    "sk": "META",
+    "id": "v2-political-c28d7f60",
+    "title": "Versprechen",
+    "topic": "political",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Vicki",
+    "tone": "sarcastic",
+    "createdAt": "2026-06-07T12:11:18.740Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-political-c28d7f60",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Politiker verspricht viel.",
+      "englishTranslation": "The politician promises a lot.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Politiker",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "verspricht",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "viel.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-political-c28d7f60",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wie jedes Jahr im September.",
+      "englishTranslation": "Like every year in September.",
+      "words": [
+        {
+          "german": "Wie",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "jedes",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Jahr",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "September.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-political-c28d7f60",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Mal sehen was wirklich passiert.",
+      "englishTranslation": "Let's see what actually happens.",
+      "words": [
+        {
+          "german": "Mal",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sehen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "was",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wirklich",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "passiert.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

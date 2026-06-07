@@ -1,0 +1,144 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-travel-eb93cab5",
+    "sk": "META",
+    "id": "v2-travel-eb93cab5",
+    "title": "Am Flughafen",
+    "topic": "travel",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "casual",
+    "createdAt": "2026-06-07T12:11:18.734Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-travel-eb93cab5",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Mein Flug geht um zehn.",
+      "englishTranslation": "My flight is at ten.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Flug",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "geht",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "um",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zehn.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-travel-eb93cab5",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wo ist Gate B zwölf?",
+      "englishTranslation": "Where is Gate B twelve?",
+      "words": [
+        {
+          "german": "Wo",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Gate",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "B",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zwölf?",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-travel-eb93cab5",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich habe meinen Pass dabei.",
+      "englishTranslation": "I have my passport with me.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "habe",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "meinen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Pass",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "dabei.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

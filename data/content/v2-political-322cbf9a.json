@@ -1,0 +1,126 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-political-322cbf9a",
+    "sk": "META",
+    "id": "v2-political-322cbf9a",
+    "title": "Die Wahl",
+    "topic": "political",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 120,
+    "voiceId": "Daniel",
+    "tone": "serious",
+    "createdAt": "2026-06-07T12:11:18.740Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-political-322cbf9a",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Am Sonntag ist Wahltag.",
+      "englishTranslation": "On Sunday is election day.",
+      "words": [
+        {
+          "german": "Am",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sonntag",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Wahltag.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-political-322cbf9a",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jede Stimme zählt.",
+      "englishTranslation": "Every vote counts.",
+      "words": [
+        {
+          "german": "Jede",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Stimme",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zählt.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-political-322cbf9a",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Demokratie braucht uns alle.",
+      "englishTranslation": "Democracy needs all of us.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Demokratie",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "braucht",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "uns",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "alle.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

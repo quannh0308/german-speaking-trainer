@@ -1,0 +1,138 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-food-b8861251",
+    "sk": "META",
+    "id": "v2-food-b8861251",
+    "title": "Das letzte Stück",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Daniel",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T12:11:18.736Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-food-b8861251",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Nur noch ein Stück Kuchen!",
+      "englishTranslation": "Only one piece of cake left!",
+      "words": [
+        {
+          "german": "Nur",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "noch",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Stück",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Kuchen!",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-food-b8861251",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wer hat den Rest gegessen?",
+      "englishTranslation": "Who ate the rest?",
+      "words": [
+        {
+          "german": "Wer",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hat",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Rest",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gegessen?",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-food-b8861251",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Das war MEIN Kuchen!",
+      "englishTranslation": "That was MY cake!",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "war",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "MEIN",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Kuchen!",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

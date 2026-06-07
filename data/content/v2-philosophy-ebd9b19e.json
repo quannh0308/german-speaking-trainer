@@ -1,0 +1,150 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-philosophy-ebd9b19e",
+    "sk": "META",
+    "id": "v2-philosophy-ebd9b19e",
+    "title": "Der Sinn",
+    "topic": "philosophy",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Daniel",
+    "tone": "sarcastic",
+    "createdAt": "2026-06-07T12:11:18.743Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-philosophy-ebd9b19e",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Alle suchen den Sinn des Lebens.",
+      "englishTranslation": "Everyone searches for the meaning of life.",
+      "words": [
+        {
+          "german": "Alle",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "suchen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Sinn",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "des",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Lebens.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-ebd9b19e",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Vielleicht gibt es keinen.",
+      "englishTranslation": "Maybe there is none.",
+      "words": [
+        {
+          "german": "Vielleicht",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gibt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "es",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "keinen.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-ebd9b19e",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Oder er liegt im Kaffee trinken.",
+      "englishTranslation": "Or it lies in drinking coffee.",
+      "words": [
+        {
+          "german": "Oder",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "er",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "liegt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Kaffee",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "trinken.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

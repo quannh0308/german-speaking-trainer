@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import TopicTabs from '../components/TopicTabs';
 import ContentCard from '../components/ContentCard';
@@ -75,6 +75,32 @@ function ContentBrowser() {
     };
   }, [selectedTopic, selectedDifficulty]);
 
+  type PracticeStatus = 'new' | 'in-progress' | 'completed';
+
+  const getStatus = (item: ContentItem): PracticeStatus => {
+    const p = progress[item.id];
+    if (!p || p.segmentsCompleted === 0) return 'new';
+    if (p.segmentsCompleted >= item.totalSegments) return 'completed';
+    return 'in-progress';
+  };
+
+  const sortedItems = useMemo(() => {
+    const statusOrder: Record<PracticeStatus, number> = { 'new': 0, 'in-progress': 1, 'completed': 2 };
+    const status = (item: ContentItem): PracticeStatus => {
+      const p = progress[item.id];
+      if (!p || p.segmentsCompleted === 0) return 'new';
+      if (p.segmentsCompleted >= item.totalSegments) return 'completed';
+      return 'in-progress';
+    };
+    return [...items].sort((a, b) => statusOrder[status(a)] - statusOrder[status(b)]);
+  }, [items, progress]);
+
+  const statusBadge = (status: PracticeStatus) => {
+    if (status === 'new') return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-green-100 text-green-800 z-10">New</span>;
+    if (status === 'in-progress') return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-yellow-100 text-yellow-800 z-10">In Progress</span>;
+    return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-blue-100 text-blue-800 z-10">Completed</span>;
+  };
+
   return (
     <div>
       <h2 className="text-2xl font-bold text-gray-900">Content Browser</h2>
@@ -141,8 +167,11 @@ function ContentBrowser() {
       {/* Content grid */}
       {!loading && !error && items.length > 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {items.map((item) => (
-            <ContentCard key={item.id} item={item} currentScore={progress[item.id]?.totalScore} onClick={() => navigate(`/player/${item.id}`)} />
+          {sortedItems.map((item) => (
+            <div key={item.id} className="relative">
+              {statusBadge(getStatus(item))}
+              <ContentCard item={item} currentScore={progress[item.id]?.totalScore} onClick={() => navigate(`/player/${item.id}`)} />
+            </div>
           ))}
         </div>
       )}

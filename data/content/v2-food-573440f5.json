@@ -1,0 +1,173 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-food-573440f5",
+    "sk": "META",
+    "id": "v2-food-573440f5",
+    "title": "Gesund essen",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 180,
+    "voiceId": "Daniel",
+    "tone": "serious",
+    "createdAt": "2026-06-07T12:11:18.736Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-food-573440f5",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Gemüse ist sehr wichtig.",
+      "englishTranslation": "Vegetables are very important.",
+      "words": [
+        {
+          "german": "Gemüse",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sehr",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wichtig.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-food-573440f5",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich esse jeden Tag Obst.",
+      "englishTranslation": "I eat fruit every day.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "esse",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "jeden",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Tag",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Obst.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-food-573440f5",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wasser trinken hilft dem Körper.",
+      "englishTranslation": "Drinking water helps the body.",
+      "words": [
+        {
+          "german": "Wasser",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trinken",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "hilft",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "dem",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Körper.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-food-573440f5",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Zucker ist nicht gesund.",
+      "englishTranslation": "Sugar is not healthy.",
+      "words": [
+        {
+          "german": "Zucker",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "nicht",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gesund.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

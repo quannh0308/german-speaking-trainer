@@ -1,0 +1,173 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-sports-d689f9f7",
+    "sk": "META",
+    "id": "v2-sports-d689f9f7",
+    "title": "Erster Ski-Tag",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 180,
+    "voiceId": "Daniel",
+    "tone": "funny",
+    "createdAt": "2026-06-07T12:11:18.737Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-sports-d689f9f7",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich falle sofort hin.",
+      "englishTranslation": "I fall down immediately.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "falle",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sofort",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "hin.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-sports-d689f9f7",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Schnee ist überall.",
+      "englishTranslation": "The snow is everywhere.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schnee",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "überall.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-sports-d689f9f7",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Meine Brille beschlägt komplett.",
+      "englishTranslation": "My glasses fog up completely.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Brille",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beschlägt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "komplett.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-sports-d689f9f7",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ski fahren ist einfach, sagen sie.",
+      "englishTranslation": "Skiing is easy, they say.",
+      "words": [
+        {
+          "german": "Ski",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fahren",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "einfach,",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "sagen",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "sie.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

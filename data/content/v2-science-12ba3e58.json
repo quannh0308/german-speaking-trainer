@@ -1,0 +1,191 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-science-12ba3e58",
+    "sk": "META",
+    "id": "v2-science-12ba3e58",
+    "title": "Das Gewitter",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 210,
+    "voiceId": "Vicki",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T12:11:18.741Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-science-12ba3e58",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Himmel wird dunkel.",
+      "englishTranslation": "The sky turns dark.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Himmel",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wird",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "dunkel.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-science-12ba3e58",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ein Blitz erhellt die Nacht!",
+      "englishTranslation": "A lightning bolt lights up the night!",
+      "words": [
+        {
+          "german": "Ein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Blitz",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "erhellt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "die",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Nacht!",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-science-12ba3e58",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Donner rollt über das Land.",
+      "englishTranslation": "The thunder rolls across the land.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Donner",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "rollt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "über",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "das",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Land.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-science-12ba3e58",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Der Regen prasselt auf das Dach.",
+      "englishTranslation": "The rain pounds on the roof.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Regen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "prasselt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auf",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "das",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Dach.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-travel-fd1c66f0",
+    "sk": "META",
+    "id": "v2-travel-fd1c66f0",
+    "title": "Verpasster Zug",
+    "topic": "travel",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 180,
+    "voiceId": "Daniel",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T12:11:18.734Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-travel-fd1c66f0",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Zug ist weg!",
+      "englishTranslation": "The train is gone!",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Zug",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "weg!",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-travel-fd1c66f0",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich stehe allein am Gleis.",
+      "englishTranslation": "I stand alone at the platform.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "stehe",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "allein",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "am",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Gleis.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-travel-fd1c66f0",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Mein Koffer ist noch drin!",
+      "englishTranslation": "My suitcase is still in there!",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Koffer",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "noch",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "drin!",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-travel-fd1c66f0",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Was mache ich jetzt?",
+      "englishTranslation": "What do I do now?",
+      "words": [
+        {
+          "german": "Was",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "mache",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ich",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "jetzt?",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

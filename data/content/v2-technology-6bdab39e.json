@@ -1,0 +1,132 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-technology-6bdab39e",
+    "sk": "META",
+    "id": "v2-technology-6bdab39e",
+    "title": "Online Sicherheit",
+    "topic": "technology",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 130,
+    "voiceId": "Hannah",
+    "tone": "serious",
+    "createdAt": "2026-06-07T12:11:18.739Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-technology-6bdab39e",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Sichere Passwörter sind wichtig.",
+      "englishTranslation": "Secure passwords are important.",
+      "words": [
+        {
+          "german": "Sichere",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Passwörter",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sind",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wichtig.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-technology-6bdab39e",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Klicke nicht auf fremde Links.",
+      "englishTranslation": "Don't click on unknown links.",
+      "words": [
+        {
+          "german": "Klicke",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "nicht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "auf",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "fremde",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Links.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-technology-6bdab39e",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Updates schützen den Computer.",
+      "englishTranslation": "Updates protect the computer.",
+      "words": [
+        {
+          "german": "Updates",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schützen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Computer.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

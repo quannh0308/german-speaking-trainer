@@ -1,0 +1,132 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-technology-c0f72259",
+    "sk": "META",
+    "id": "v2-technology-c0f72259",
+    "title": "Tech Nachrichten",
+    "topic": "technology",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 130,
+    "voiceId": "Hannah",
+    "tone": "news",
+    "createdAt": "2026-06-07T12:11:18.740Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-technology-c0f72259",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Das neue Smartphone erscheint morgen.",
+      "englishTranslation": "The new smartphone comes out tomorrow.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "neue",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Smartphone",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "erscheint",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "morgen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-technology-c0f72259",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "KI verändert unsere Arbeit.",
+      "englishTranslation": "AI is changing our work.",
+      "words": [
+        {
+          "german": "KI",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "verändert",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "unsere",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Arbeit.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-technology-c0f72259",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Roboter helfen im Haushalt.",
+      "englishTranslation": "Robots help in the household.",
+      "words": [
+        {
+          "german": "Roboter",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "helfen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Haushalt.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

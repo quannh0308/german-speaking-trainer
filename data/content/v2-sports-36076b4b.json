@@ -1,0 +1,138 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-sports-36076b4b",
+    "sk": "META",
+    "id": "v2-sports-36076b4b",
+    "title": "Sportnachrichten",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Daniel",
+    "tone": "news",
+    "createdAt": "2026-06-07T12:11:18.737Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-sports-36076b4b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Bayern München gewinnt wieder.",
+      "englishTranslation": "Bayern Munich wins again.",
+      "words": [
+        {
+          "german": "Bayern",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "München",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "gewinnt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wieder.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-sports-36076b4b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der neue Rekord ist beeindruckend.",
+      "englishTranslation": "The new record is impressive.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "neue",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Rekord",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "beeindruckend.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-sports-36076b4b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Olympischen Spiele kommen bald.",
+      "englishTranslation": "The Olympic Games are coming soon.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Olympischen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Spiele",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kommen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "bald.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

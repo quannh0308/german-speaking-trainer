@@ -1,0 +1,162 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-science-757e36cb",
+    "sk": "META",
+    "id": "v2-science-757e36cb",
+    "title": "Sternennacht",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 180,
+    "voiceId": "Hannah",
+    "tone": "romantic",
+    "createdAt": "2026-06-07T12:11:18.742Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-science-757e36cb",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Wir liegen im Gras und schauen hoch.",
+      "englishTranslation": "We lie in the grass and look up.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "liegen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Gras",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "schauen",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "hoch.",
+          "english": "",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-science-757e36cb",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Sterne funkeln für uns.",
+      "englishTranslation": "The stars sparkle for us.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Sterne",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "funkeln",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "für",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "uns.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-science-757e36cb",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Nacht ist warm und still.",
+      "englishTranslation": "The night is warm and quiet.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Nacht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "warm",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "still.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

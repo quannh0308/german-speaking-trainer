@@ -1,0 +1,173 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-sports-8adaca81",
+    "sk": "META",
+    "id": "v2-sports-8adaca81",
+    "title": "Das Finale",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 180,
+    "voiceId": "Hannah",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T12:11:18.737Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-sports-8adaca81",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Es steht eins zu eins.",
+      "englishTranslation": "The score is one to one.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "steht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eins",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zu",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eins.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-sports-8adaca81",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Noch zwei Minuten zu spielen.",
+      "englishTranslation": "Two minutes left to play.",
+      "words": [
+        {
+          "german": "Noch",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "zwei",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Minuten",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zu",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "spielen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-sports-8adaca81",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Er schießt... TOR!",
+      "englishTranslation": "He shoots... GOAL!",
+      "words": [
+        {
+          "german": "Er",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schießt...",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "TOR!",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-sports-8adaca81",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Die Fans schreien vor Freude.",
+      "englishTranslation": "The fans scream with joy.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Fans",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schreien",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "vor",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Freude.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

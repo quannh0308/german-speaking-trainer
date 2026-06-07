@@ -1,0 +1,191 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-philosophy-06f5681f",
+    "sk": "META",
+    "id": "v2-philosophy-06f5681f",
+    "title": "Am Fluss sitzen",
+    "topic": "philosophy",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 210,
+    "voiceId": "Daniel",
+    "tone": "casual",
+    "createdAt": "2026-06-07T12:11:18.743Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-philosophy-06f5681f",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich sitze am Fluss und denke.",
+      "englishTranslation": "I sit by the river and think.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sitze",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "am",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Fluss",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "denke.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-06f5681f",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das Wasser fließt immer weiter.",
+      "englishTranslation": "The water keeps flowing on.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wasser",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fließt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "immer",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "weiter.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-06f5681f",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Nichts bleibt wie es ist.",
+      "englishTranslation": "Nothing stays as it is.",
+      "words": [
+        {
+          "german": "Nichts",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bleibt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wie",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "es",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ist.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-06f5681f",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Und das ist gut so.",
+      "englishTranslation": "And that is okay.",
+      "words": [
+        {
+          "german": "Und",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "das",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gut",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "so.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

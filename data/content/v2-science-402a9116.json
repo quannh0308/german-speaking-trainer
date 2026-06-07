@@ -1,0 +1,144 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-science-402a9116",
+    "sk": "META",
+    "id": "v2-science-402a9116",
+    "title": "Im Garten",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Vicki",
+    "tone": "casual",
+    "createdAt": "2026-06-07T12:11:18.742Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-science-402a9116",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Blumen wachsen so schnell.",
+      "englishTranslation": "The flowers grow so fast.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Blumen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wachsen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "so",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "schnell.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-science-402a9116",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Bienen fliegen von Blüte zu Blüte.",
+      "englishTranslation": "Bees fly from flower to flower.",
+      "words": [
+        {
+          "german": "Bienen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fliegen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "von",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Blüte",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zu",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Blüte.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-science-402a9116",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Natur ist wunderbar.",
+      "englishTranslation": "Nature is wonderful.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Natur",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wunderbar.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

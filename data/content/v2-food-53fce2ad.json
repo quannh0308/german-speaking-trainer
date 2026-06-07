@@ -1,0 +1,179 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-food-53fce2ad",
+    "sk": "META",
+    "id": "v2-food-53fce2ad",
+    "title": "Dinner für zwei",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 190,
+    "voiceId": "Hannah",
+    "tone": "romantic",
+    "createdAt": "2026-06-07T12:11:18.736Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-food-53fce2ad",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich koche heute für dich.",
+      "englishTranslation": "I cook for you today.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "koche",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "heute",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "für",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "dich.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-food-53fce2ad",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Kerzen stehen auf dem Tisch.",
+      "englishTranslation": "Candles are on the table.",
+      "words": [
+        {
+          "german": "Kerzen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "stehen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "auf",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "dem",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tisch.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-food-53fce2ad",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Wein ist perfekt.",
+      "englishTranslation": "The wine is perfect.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wein",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "perfekt.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-food-53fce2ad",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Lass uns den Abend genießen.",
+      "englishTranslation": "Let us enjoy the evening.",
+      "words": [
+        {
+          "german": "Lass",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "uns",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Abend",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "genießen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

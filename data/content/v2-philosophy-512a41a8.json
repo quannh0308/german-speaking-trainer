@@ -1,0 +1,126 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-philosophy-512a41a8",
+    "sk": "META",
+    "id": "v2-philosophy-512a41a8",
+    "title": "Zeit und Sein",
+    "topic": "philosophy",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 120,
+    "voiceId": "Vicki",
+    "tone": "philosophical",
+    "createdAt": "2026-06-07T12:11:18.742Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-philosophy-512a41a8",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Zeit wartet auf niemanden.",
+      "englishTranslation": "Time waits for nobody.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Zeit",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wartet",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "auf",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "niemanden.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-512a41a8",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Jeder Moment ist einzigartig.",
+      "englishTranslation": "Every moment is unique.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Moment",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "einzigartig.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-512a41a8",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Lebe im Jetzt.",
+      "englishTranslation": "Live in the now.",
+      "words": [
+        {
+          "german": "Lebe",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Jetzt.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

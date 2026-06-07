@@ -1,0 +1,138 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-daily-c7929e6b",
+    "sk": "META",
+    "id": "v2-daily-c7929e6b",
+    "title": "Neuer Tag",
+    "topic": "daily",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Vicki",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T12:11:18.733Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-daily-c7929e6b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Heute wird ein guter Tag.",
+      "englishTranslation": "Today will be a good day.",
+      "words": [
+        {
+          "german": "Heute",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wird",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "guter",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tag.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-daily-c7929e6b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich schaffe alles was ich will.",
+      "englishTranslation": "I can do anything I want.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schaffe",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "alles",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "was",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ich",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "will.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-daily-c7929e6b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Jeder Schritt zählt.",
+      "englishTranslation": "Every step counts.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schritt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zählt.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

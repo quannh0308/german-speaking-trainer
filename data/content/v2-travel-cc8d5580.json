@@ -1,0 +1,150 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-travel-cc8d5580",
+    "sk": "META",
+    "id": "v2-travel-cc8d5580",
+    "title": "Reisehinweise",
+    "topic": "travel",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Hannah",
+    "tone": "news",
+    "createdAt": "2026-06-07T12:11:18.735Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-travel-cc8d5580",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Es gibt neue Regeln am Flughafen.",
+      "englishTranslation": "There are new rules at the airport.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gibt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "neue",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Regeln",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "am",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Flughafen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-travel-cc8d5580",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Alle Reisenden brauchen einen Test.",
+      "englishTranslation": "All travelers need a test.",
+      "words": [
+        {
+          "german": "Alle",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Reisenden",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "brauchen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "einen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Test.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-travel-cc8d5580",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Grenzen sind wieder offen.",
+      "englishTranslation": "The borders are open again.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Grenzen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sind",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wieder",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "offen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

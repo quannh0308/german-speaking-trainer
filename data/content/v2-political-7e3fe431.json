@@ -1,0 +1,126 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-political-7e3fe431",
+    "sk": "META",
+    "id": "v2-political-7e3fe431",
+    "title": "Freiheit",
+    "topic": "political",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 120,
+    "voiceId": "Hannah",
+    "tone": "philosophical",
+    "createdAt": "2026-06-07T12:11:18.741Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-political-7e3fe431",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Was bedeutet Freiheit wirklich?",
+      "englishTranslation": "What does freedom really mean?",
+      "words": [
+        {
+          "german": "Was",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bedeutet",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Freiheit",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wirklich?",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-political-7e3fe431",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Alle Menschen sind gleich.",
+      "englishTranslation": "All people are equal.",
+      "words": [
+        {
+          "german": "Alle",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Menschen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sind",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gleich.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-political-7e3fe431",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Rechte brauchen auch Pflichten.",
+      "englishTranslation": "Rights also need duties.",
+      "words": [
+        {
+          "german": "Rechte",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "brauchen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "auch",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Pflichten.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

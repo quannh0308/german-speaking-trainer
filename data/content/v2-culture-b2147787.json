@@ -1,0 +1,132 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-culture-b2147787",
+    "sk": "META",
+    "id": "v2-culture-b2147787",
+    "title": "Kino Abend",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 130,
+    "voiceId": "Hannah",
+    "tone": "casual",
+    "createdAt": "2026-06-07T12:11:18.739Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-culture-b2147787",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Welchen Film schauen wir?",
+      "englishTranslation": "Which movie do we watch?",
+      "words": [
+        {
+          "german": "Welchen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Film",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schauen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wir?",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-culture-b2147787",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich bringe Popcorn mit.",
+      "englishTranslation": "I bring popcorn.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bringe",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Popcorn",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mit.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-culture-b2147787",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Film war wirklich gut.",
+      "englishTranslation": "The movie was really good.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Film",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "war",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wirklich",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gut.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

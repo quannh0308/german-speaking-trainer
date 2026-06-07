@@ -1,0 +1,138 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-travel-b51f5d6b",
+    "sk": "META",
+    "id": "v2-travel-b51f5d6b",
+    "title": "Paris zu zweit",
+    "topic": "travel",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Vicki",
+    "tone": "romantic",
+    "createdAt": "2026-06-07T12:11:18.735Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-travel-b51f5d6b",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Wir gehen Hand in Hand.",
+      "englishTranslation": "We walk hand in hand.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "gehen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Hand",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Hand.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-travel-b51f5d6b",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Stadt leuchtet nachts.",
+      "englishTranslation": "The city glows at night.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Stadt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "leuchtet",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nachts.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-travel-b51f5d6b",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Diesen Moment vergesse ich nie.",
+      "englishTranslation": "I will never forget this moment.",
+      "words": [
+        {
+          "german": "Diesen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Moment",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "vergesse",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ich",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "nie.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

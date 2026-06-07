@@ -1,0 +1,138 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-science-4851931e",
+    "sk": "META",
+    "id": "v2-science-4851931e",
+    "title": "Neue Entdeckung",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Daniel",
+    "tone": "news",
+    "createdAt": "2026-06-07T12:11:18.741Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-science-4851931e",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Forscher finden eine neue Tierart.",
+      "englishTranslation": "Researchers find a new animal species.",
+      "words": [
+        {
+          "german": "Forscher",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "finden",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neue",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tierart.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-science-4851931e",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Sie lebt tief im Ozean.",
+      "englishTranslation": "It lives deep in the ocean.",
+      "words": [
+        {
+          "german": "Sie",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "lebt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "tief",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Ozean.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-science-4851931e",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Wissenschaft macht Fortschritte.",
+      "englishTranslation": "Science is making progress.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wissenschaft",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "macht",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Fortschritte.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

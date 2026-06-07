@@ -1,0 +1,132 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-food-b5108aab",
+    "sk": "META",
+    "id": "v2-food-b5108aab",
+    "title": "Essen und Leben",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 130,
+    "voiceId": "Vicki",
+    "tone": "philosophical",
+    "createdAt": "2026-06-07T12:11:18.737Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-food-b5108aab",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Man ist was man isst.",
+      "englishTranslation": "You are what you eat.",
+      "words": [
+        {
+          "german": "Man",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "was",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "man",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "isst.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-food-b5108aab",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Essen verbindet Menschen.",
+      "englishTranslation": "Food connects people.",
+      "words": [
+        {
+          "german": "Essen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "verbindet",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Menschen.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-food-b5108aab",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Jede Mahlzeit ist ein Geschenk.",
+      "englishTranslation": "Every meal is a gift.",
+      "words": [
+        {
+          "german": "Jede",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Mahlzeit",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Geschenk.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

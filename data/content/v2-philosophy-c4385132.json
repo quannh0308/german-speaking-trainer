@@ -1,0 +1,120 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-philosophy-c4385132",
+    "sk": "META",
+    "id": "v2-philosophy-c4385132",
+    "title": "Mut haben",
+    "topic": "philosophy",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 110,
+    "voiceId": "Vicki",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T12:11:18.743Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-philosophy-c4385132",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Angst ist normal.",
+      "englishTranslation": "Fear is normal.",
+      "words": [
+        {
+          "german": "Angst",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "normal.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-c4385132",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Mut heißt trotzdem handeln.",
+      "englishTranslation": "Courage means acting anyway.",
+      "words": [
+        {
+          "german": "Mut",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "heißt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "trotzdem",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "handeln.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-c4385132",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Wachstum beginnt am Rand.",
+      "englishTranslation": "Growth begins at the edge.",
+      "words": [
+        {
+          "german": "Wachstum",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "beginnt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "am",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Rand.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

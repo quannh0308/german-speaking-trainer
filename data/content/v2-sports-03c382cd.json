@@ -1,0 +1,185 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-sports-03c382cd",
+    "sk": "META",
+    "id": "v2-sports-03c382cd",
+    "title": "Fahrradtour",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "voiceId": "Daniel",
+    "tone": "casual",
+    "createdAt": "2026-06-07T12:11:18.738Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-sports-03c382cd",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Heute fahre ich ans Meer.",
+      "englishTranslation": "Today I ride to the sea.",
+      "words": [
+        {
+          "german": "Heute",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "fahre",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ich",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ans",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Meer.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-sports-03c382cd",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Wind weht stark.",
+      "englishTranslation": "The wind blows hard.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wind",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "weht",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "stark.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-sports-03c382cd",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Landschaft ist so schön.",
+      "englishTranslation": "The landscape is so beautiful.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Landschaft",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "so",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "schön.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-sports-03c382cd",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich mache eine Pause im Dorf.",
+      "englishTranslation": "I take a break in the village.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "mache",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Pause",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Dorf.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

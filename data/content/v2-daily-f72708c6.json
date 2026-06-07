@@ -1,0 +1,179 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-daily-f72708c6",
+    "sk": "META",
+    "id": "v2-daily-f72708c6",
+    "title": "Montag wieder",
+    "topic": "daily",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 190,
+    "voiceId": "Daniel",
+    "tone": "sarcastic",
+    "createdAt": "2026-06-07T12:11:18.733Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-daily-f72708c6",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Oh toll, schon wieder Montag.",
+      "englishTranslation": "Oh great, Monday again.",
+      "words": [
+        {
+          "german": "Oh",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "toll,",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schon",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "wieder",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Montag.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-daily-f72708c6",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Wecker klingelt viel zu früh.",
+      "englishTranslation": "The alarm rings way too early.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wecker",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "klingelt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "viel",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zu",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "früh.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-daily-f72708c6",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Mein Chef ruft schon an.",
+      "englishTranslation": "My boss is already calling.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Chef",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ruft",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "schon",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "an.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-daily-f72708c6",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Welch eine Freude.",
+      "englishTranslation": "What a joy.",
+      "words": [
+        {
+          "german": "Welch",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Freude.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

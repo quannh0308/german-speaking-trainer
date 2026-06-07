@@ -1,0 +1,138 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-humor-542228c7",
+    "sk": "META",
+    "id": "v2-humor-542228c7",
+    "title": "Behördengang",
+    "topic": "humor",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Hannah",
+    "tone": "sarcastic",
+    "createdAt": "2026-06-07T12:11:18.742Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-humor-542228c7",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Bitte nehmen Sie eine Nummer.",
+      "englishTranslation": "Please take a number.",
+      "words": [
+        {
+          "german": "Bitte",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "nehmen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Sie",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Nummer.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-humor-542228c7",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wartezeit nur drei Stunden.",
+      "englishTranslation": "Waiting time only three hours.",
+      "words": [
+        {
+          "german": "Wartezeit",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "nur",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "drei",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Stunden.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-humor-542228c7",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Sie brauchen noch ein Formular.",
+      "englishTranslation": "You still need another form.",
+      "words": [
+        {
+          "german": "Sie",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "brauchen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "noch",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Formular.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

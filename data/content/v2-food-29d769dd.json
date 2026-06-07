@@ -1,0 +1,132 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-food-29d769dd",
+    "sk": "META",
+    "id": "v2-food-29d769dd",
+    "title": "Kochen lernen",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 130,
+    "voiceId": "Daniel",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T12:11:18.737Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-food-29d769dd",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Jeder kann kochen lernen.",
+      "englishTranslation": "Everyone can learn to cook.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kann",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kochen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "lernen.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-food-29d769dd",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Fang mit einfachen Rezepten an.",
+      "englishTranslation": "Start with simple recipes.",
+      "words": [
+        {
+          "german": "Fang",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "mit",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "einfachen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Rezepten",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "an.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-food-29d769dd",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Übung macht den Meister.",
+      "englishTranslation": "Practice makes perfect.",
+      "words": [
+        {
+          "german": "Übung",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "macht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Meister.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

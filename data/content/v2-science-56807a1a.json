@@ -1,0 +1,150 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-science-56807a1a",
+    "sk": "META",
+    "id": "v2-science-56807a1a",
+    "title": "Tiere und wir",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Vicki",
+    "tone": "funny",
+    "createdAt": "2026-06-07T12:11:18.741Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-science-56807a1a",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Mein Hund ist schlauer als ich.",
+      "englishTranslation": "My dog is smarter than me.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Hund",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "schlauer",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "als",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ich.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-science-56807a1a",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Er öffnet den Kühlschrank allein.",
+      "englishTranslation": "He opens the fridge by himself.",
+      "words": [
+        {
+          "german": "Er",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "öffnet",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Kühlschrank",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "allein.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-science-56807a1a",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Katze ignoriert uns beide.",
+      "englishTranslation": "The cat ignores us both.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Katze",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ignoriert",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "uns",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "beide.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

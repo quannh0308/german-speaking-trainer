@@ -1,0 +1,150 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-culture-641b90fe",
+    "sk": "META",
+    "id": "v2-culture-641b90fe",
+    "title": "Musik der Liebe",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Hannah",
+    "tone": "romantic",
+    "createdAt": "2026-06-07T12:11:18.738Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-culture-641b90fe",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Dieses Lied erinnert mich an dich.",
+      "englishTranslation": "This song reminds me of you.",
+      "words": [
+        {
+          "german": "Dieses",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Lied",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "erinnert",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mich",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "an",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "dich.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-culture-641b90fe",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir haben es zusammen gehört.",
+      "englishTranslation": "We listened to it together.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "haben",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "es",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zusammen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "gehört.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-culture-641b90fe",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Melodie bleibt im Herzen.",
+      "englishTranslation": "The melody stays in the heart.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Melodie",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bleibt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Herzen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

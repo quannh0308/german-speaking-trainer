@@ -1,0 +1,150 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-humor-03ee8c29",
+    "sk": "META",
+    "id": "v2-humor-03ee8c29",
+    "title": "Baustelle",
+    "topic": "humor",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 160,
+    "voiceId": "Daniel",
+    "tone": "funny",
+    "createdAt": "2026-06-07T12:11:18.742Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-humor-03ee8c29",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Vor meinem Haus ist eine Baustelle.",
+      "englishTranslation": "There is a construction site in front of my house.",
+      "words": [
+        {
+          "german": "Vor",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "meinem",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Haus",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Baustelle.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-humor-03ee8c29",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Sie bohren seit drei Monaten.",
+      "englishTranslation": "They have been drilling for three months.",
+      "words": [
+        {
+          "german": "Sie",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bohren",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "seit",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "drei",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Monaten.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-humor-03ee8c29",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Niemand weiß was sie bauen.",
+      "englishTranslation": "Nobody knows what they are building.",
+      "words": [
+        {
+          "german": "Niemand",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "weiß",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "was",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sie",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "bauen.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

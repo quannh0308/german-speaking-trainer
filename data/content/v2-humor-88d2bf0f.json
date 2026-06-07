@@ -1,0 +1,185 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-humor-88d2bf0f",
+    "sk": "META",
+    "id": "v2-humor-88d2bf0f",
+    "title": "Deutsch lernen",
+    "topic": "humor",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "voiceId": "Vicki",
+    "tone": "sarcastic",
+    "createdAt": "2026-06-07T12:11:18.742Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-humor-88d2bf0f",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Die Das, ganz einfach.",
+      "englishTranslation": "Der Die Das, very easy.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Das,",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ganz",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einfach.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-humor-88d2bf0f",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Drei Artikel für ein Wort.",
+      "englishTranslation": "Three articles for one word.",
+      "words": [
+        {
+          "german": "Drei",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Artikel",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "für",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ein",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Wort.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-humor-88d2bf0f",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Dazu vier Fälle, kein Problem.",
+      "englishTranslation": "Plus four cases, no problem.",
+      "words": [
+        {
+          "german": "Dazu",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "vier",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Fälle,",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kein",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Problem.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-humor-88d2bf0f",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Wer hat diese Sprache erfunden?",
+      "englishTranslation": "Who invented this language?",
+      "words": [
+        {
+          "german": "Wer",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hat",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "diese",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Sprache",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "erfunden?",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

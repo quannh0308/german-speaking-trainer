@@ -1,0 +1,120 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-culture-0a3a9272",
+    "sk": "META",
+    "id": "v2-culture-0a3a9272",
+    "title": "Deutsche Geschichte",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 110,
+    "voiceId": "Hannah",
+    "tone": "serious",
+    "createdAt": "2026-06-07T12:11:18.738Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-culture-0a3a9272",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Mauer fiel neunzehnachtundneunzig.",
+      "englishTranslation": "The wall fell in 1989.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Mauer",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fiel",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neunzehnachtundneunzig.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-culture-0a3a9272",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Deutschland wurde wieder eins.",
+      "englishTranslation": "Germany became one again.",
+      "words": [
+        {
+          "german": "Deutschland",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wurde",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wieder",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "eins.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-culture-0a3a9272",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Viele Menschen feierten.",
+      "englishTranslation": "Many people celebrated.",
+      "words": [
+        {
+          "german": "Viele",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Menschen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "feierten.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

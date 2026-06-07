@@ -1,0 +1,144 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-philosophy-8c891676",
+    "sk": "META",
+    "id": "v2-philosophy-8c891676",
+    "title": "Was ist Wahrheit?",
+    "topic": "philosophy",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "serious",
+    "createdAt": "2026-06-07T12:11:18.743Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-philosophy-8c891676",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Jeder sieht die Welt anders.",
+      "englishTranslation": "Everyone sees the world differently.",
+      "words": [
+        {
+          "german": "Jeder",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sieht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Welt",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "anders.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-8c891676",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Meine Wahrheit ist nicht deine.",
+      "englishTranslation": "My truth is not yours.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wahrheit",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nicht",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "deine.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-8c891676",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Zuhören ist der erste Schritt.",
+      "englishTranslation": "Listening is the first step.",
+      "words": [
+        {
+          "german": "Zuhören",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "der",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "erste",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Schritt.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

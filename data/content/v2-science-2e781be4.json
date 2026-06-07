@@ -1,0 +1,156 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-science-2e781be4",
+    "sk": "META",
+    "id": "v2-science-2e781be4",
+    "title": "Das Wetter",
+    "topic": "science",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 170,
+    "voiceId": "Hannah",
+    "tone": "casual",
+    "createdAt": "2026-06-07T12:11:18.741Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-science-2e781be4",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Heute regnet es den ganzen Tag.",
+      "englishTranslation": "Today it rains all day.",
+      "words": [
+        {
+          "german": "Heute",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "regnet",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "es",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "den",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ganzen",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Tag.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-science-2e781be4",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Morgen kommt die Sonne zurück.",
+      "englishTranslation": "Tomorrow the sun comes back.",
+      "words": [
+        {
+          "german": "Morgen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "kommt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Sonne",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zurück.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-science-2e781be4",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Wind wird stärker am Abend.",
+      "englishTranslation": "The wind gets stronger in the evening.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wind",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wird",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "stärker",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "am",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Abend.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import SpeakingPlayer from './pages/SpeakingPlayer'
 import ExerciseView from './pages/ExerciseView'
 import ScoresDashboard from './pages/ScoresDashboard'
 import Settings from './pages/Settings'
+import VocabularyPage from './pages/VocabularyPage'
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
           <Route path="/exercises/:id" element={<ExerciseView />} />
           <Route path="/scores" element={<ScoresDashboard />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/vocabulary" element={<VocabularyPage />} />
         </Route>
       </Route>
     </Routes>

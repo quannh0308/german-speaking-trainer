@@ -34,6 +34,9 @@ function Layout() {
                 <NavLink to="/scores" className={linkClasses}>
                   Scores
                 </NavLink>
+                <NavLink to="/vocabulary" className={linkClasses}>
+                  Vocabulary
+                </NavLink>
                 <NavLink to="/settings" className={linkClasses}>
                   Settings
                 </NavLink>

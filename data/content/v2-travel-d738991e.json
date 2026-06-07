@@ -1,0 +1,161 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-travel-d738991e",
+    "sk": "META",
+    "id": "v2-travel-d738991e",
+    "title": "Reisevorbereitung",
+    "topic": "travel",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 160,
+    "voiceId": "Daniel",
+    "tone": "serious",
+    "createdAt": "2026-06-07T12:11:18.734Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-travel-d738991e",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich packe meinen Koffer.",
+      "englishTranslation": "I pack my suitcase.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "packe",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "meinen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Koffer.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-travel-d738991e",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Reisepass muss gültig sein.",
+      "englishTranslation": "The passport must be valid.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Reisepass",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "muss",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gültig",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "sein.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-travel-d738991e",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich buche eine Versicherung.",
+      "englishTranslation": "I book insurance.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "buche",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Versicherung.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-travel-d738991e",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Alles ist organisiert.",
+      "englishTranslation": "Everything is organized.",
+      "words": [
+        {
+          "german": "Alles",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "organisiert.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

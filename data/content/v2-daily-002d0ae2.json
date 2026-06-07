@@ -1,0 +1,185 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-daily-002d0ae2",
+    "sk": "META",
+    "id": "v2-daily-002d0ae2",
+    "title": "Der letzte Bus",
+    "topic": "daily",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "voiceId": "Hannah",
+    "tone": "dramatic",
+    "createdAt": "2026-06-07T12:11:18.733Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-daily-002d0ae2",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich renne zur Haltestelle.",
+      "englishTranslation": "I run to the bus stop.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "renne",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "zur",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Haltestelle.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-daily-002d0ae2",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Bus fährt gerade ab!",
+      "englishTranslation": "The bus is just leaving!",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Bus",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fährt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "gerade",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "ab!",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-daily-002d0ae2",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Nein! Ich bin zu spät!",
+      "englishTranslation": "No! I am too late!",
+      "words": [
+        {
+          "german": "Nein!",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bin",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zu",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "spät!",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-daily-002d0ae2",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Der nächste kommt in einer Stunde.",
+      "englishTranslation": "The next one comes in an hour.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "nächste",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kommt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einer",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Stunde.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-technology-d12903d2",
+    "sk": "META",
+    "id": "v2-technology-d12903d2",
+    "title": "Passwort vergessen",
+    "topic": "technology",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 190,
+    "voiceId": "Vicki",
+    "tone": "funny",
+    "createdAt": "2026-06-07T12:11:18.739Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-technology-d12903d2",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich vergesse immer mein Passwort.",
+      "englishTranslation": "I always forget my password.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "vergesse",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "immer",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mein",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Passwort.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-technology-d12903d2",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "War es der Name meiner Katze?",
+      "englishTranslation": "Was it my cat's name?",
+      "words": [
+        {
+          "german": "War",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "es",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "der",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Name",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "meiner",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Katze?",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-technology-d12903d2",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Oder mein Geburtstag rückwärts?",
+      "englishTranslation": "Or my birthday backwards?",
+      "words": [
+        {
+          "german": "Oder",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "mein",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Geburtstag",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "rückwärts?",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-technology-d12903d2",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich klicke auf \"Vergessen\".",
+      "englishTranslation": "I click on \"Forgot\".",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "klicke",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "auf",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "\"Vergessen\".",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

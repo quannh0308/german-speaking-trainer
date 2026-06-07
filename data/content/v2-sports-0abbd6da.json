@@ -1,0 +1,155 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-sports-0abbd6da",
+    "sk": "META",
+    "id": "v2-sports-0abbd6da",
+    "title": "Training beginnt",
+    "topic": "sports",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "serious",
+    "createdAt": "2026-06-07T12:11:18.737Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-sports-0abbd6da",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Disziplin ist der Schlüssel.",
+      "englishTranslation": "Discipline is the key.",
+      "words": [
+        {
+          "german": "Disziplin",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "der",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Schlüssel.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-sports-0abbd6da",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ich trainiere jeden Morgen.",
+      "englishTranslation": "I train every morning.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "trainiere",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "jeden",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Morgen.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-sports-0abbd6da",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Meine Ziele sind klar.",
+      "englishTranslation": "My goals are clear.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Ziele",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "sind",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "klar.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-sports-0abbd6da",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Erfolg braucht Geduld.",
+      "englishTranslation": "Success needs patience.",
+      "words": [
+        {
+          "german": "Erfolg",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "braucht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Geduld.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

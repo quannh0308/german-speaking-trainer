@@ -1,0 +1,191 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-humor-8e088481",
+    "sk": "META",
+    "id": "v2-humor-8e088481",
+    "title": "Mülltrennung",
+    "topic": "humor",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 210,
+    "voiceId": "Vicki",
+    "tone": "funny",
+    "createdAt": "2026-06-07T12:11:18.742Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-humor-8e088481",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ist das Restmüll oder Biomüll?",
+      "englishTranslation": "Is this waste or bio waste?",
+      "words": [
+        {
+          "german": "Ist",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "das",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Restmüll",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "oder",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Biomüll?",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-humor-8e088481",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Plastik hat eine eigene Tonne.",
+      "englishTranslation": "Plastic has its own bin.",
+      "words": [
+        {
+          "german": "Plastik",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "hat",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "eigene",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tonne.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-humor-8e088481",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Papier auch, und Glas getrennt.",
+      "englishTranslation": "Paper too, and glass separated.",
+      "words": [
+        {
+          "german": "Papier",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "auch,",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "und",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Glas",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "getrennt.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-humor-8e088481",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich brauche fünf Tonnen zu Hause.",
+      "englishTranslation": "I need five bins at home.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "brauche",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "fünf",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Tonnen",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zu",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Hause.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

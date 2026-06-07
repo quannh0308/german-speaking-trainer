@@ -1,0 +1,173 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-food-7f90cab4",
+    "sk": "META",
+    "id": "v2-food-7f90cab4",
+    "title": "Diät Tag eins",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 180,
+    "voiceId": "Vicki",
+    "tone": "sarcastic",
+    "createdAt": "2026-06-07T12:11:18.736Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-food-7f90cab4",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Heute esse ich nur Salat.",
+      "englishTranslation": "Today I only eat salad.",
+      "words": [
+        {
+          "german": "Heute",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "esse",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ich",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "nur",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Salat.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-food-7f90cab4",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Salat schmeckt wie Hoffnung.",
+      "englishTranslation": "Salad tastes like hope.",
+      "words": [
+        {
+          "german": "Salat",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "schmeckt",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "wie",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Hoffnung.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-food-7f90cab4",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Neben mir isst jemand Burger.",
+      "englishTranslation": "Next to me someone eats a burger.",
+      "words": [
+        {
+          "german": "Neben",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "mir",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "isst",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "jemand",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Burger.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-food-7f90cab4",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Morgen starte ich neu.",
+      "englishTranslation": "Tomorrow I start fresh.",
+      "words": [
+        {
+          "german": "Morgen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "starte",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ich",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "neu.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

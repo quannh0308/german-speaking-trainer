@@ -1,0 +1,120 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-food-49b80189",
+    "sk": "META",
+    "id": "v2-food-49b80189",
+    "title": "Neue Restaurants",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 110,
+    "voiceId": "Hannah",
+    "tone": "news",
+    "createdAt": "2026-06-07T12:11:18.737Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-food-49b80189",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ein veganes Restaurant öffnet.",
+      "englishTranslation": "A vegan restaurant is opening.",
+      "words": [
+        {
+          "german": "Ein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "veganes",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Restaurant",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "öffnet.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-food-49b80189",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Die Preise steigen überall.",
+      "englishTranslation": "Prices are rising everywhere.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Preise",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "steigen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "überall.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-food-49b80189",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Bio-Essen wird beliebter.",
+      "englishTranslation": "Organic food becomes more popular.",
+      "words": [
+        {
+          "german": "Bio-Essen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wird",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beliebter.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

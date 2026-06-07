@@ -1,0 +1,138 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-technology-f0b07945",
+    "sk": "META",
+    "id": "v2-technology-f0b07945",
+    "title": "Mensch und Maschine",
+    "topic": "technology",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 140,
+    "voiceId": "Vicki",
+    "tone": "philosophical",
+    "createdAt": "2026-06-07T12:11:18.740Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-technology-f0b07945",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Brauchen wir so viel Technik?",
+      "englishTranslation": "Do we need so much technology?",
+      "words": [
+        {
+          "german": "Brauchen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "wir",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "so",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "viel",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Technik?",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-technology-f0b07945",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das Handy stiehlt unsere Zeit.",
+      "englishTranslation": "The phone steals our time.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Handy",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "stiehlt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "unsere",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Zeit.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-technology-f0b07945",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Manchmal ist weniger mehr.",
+      "englishTranslation": "Sometimes less is more.",
+      "words": [
+        {
+          "german": "Manchmal",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "weniger",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "mehr.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

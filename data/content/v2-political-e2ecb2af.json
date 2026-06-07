@@ -1,0 +1,161 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-political-e2ecb2af",
+    "sk": "META",
+    "id": "v2-political-e2ecb2af",
+    "title": "Klimapolitik",
+    "topic": "political",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 160,
+    "voiceId": "Daniel",
+    "tone": "serious",
+    "createdAt": "2026-06-07T12:11:18.741Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-political-e2ecb2af",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Der Klimawandel ist real.",
+      "englishTranslation": "Climate change is real.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Klimawandel",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "real.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-political-e2ecb2af",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir brauchen schnelle Lösungen.",
+      "englishTranslation": "We need fast solutions.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "brauchen",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "schnelle",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Lösungen.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-political-e2ecb2af",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Jedes Land muss handeln.",
+      "englishTranslation": "Every country must act.",
+      "words": [
+        {
+          "german": "Jedes",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Land",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "muss",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "handeln.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-political-e2ecb2af",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Die Zeit läuft ab.",
+      "englishTranslation": "Time is running out.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Zeit",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "läuft",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "ab.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

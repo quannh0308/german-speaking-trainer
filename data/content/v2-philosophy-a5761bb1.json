@@ -1,0 +1,161 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-philosophy-a5761bb1",
+    "sk": "META",
+    "id": "v2-philosophy-a5761bb1",
+    "title": "Vergänglichkeit",
+    "topic": "philosophy",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 160,
+    "voiceId": "Vicki",
+    "tone": "philosophical",
+    "createdAt": "2026-06-07T12:11:18.743Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-philosophy-a5761bb1",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Alles endet irgendwann.",
+      "englishTranslation": "Everything ends eventually.",
+      "words": [
+        {
+          "german": "Alles",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "endet",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "irgendwann.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-a5761bb1",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Das macht es kostbar.",
+      "englishTranslation": "That makes it precious.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "macht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "es",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kostbar.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-a5761bb1",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Genieße was du hast.",
+      "englishTranslation": "Enjoy what you have.",
+      "words": [
+        {
+          "german": "Genieße",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "was",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "du",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "hast.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-philosophy-a5761bb1",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Jetzt ist alles was zählt.",
+      "englishTranslation": "Now is all that counts.",
+      "words": [
+        {
+          "german": "Jetzt",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "alles",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "was",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zählt.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

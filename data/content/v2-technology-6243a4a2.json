@@ -1,0 +1,185 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-technology-6243a4a2",
+    "sk": "META",
+    "id": "v2-technology-6243a4a2",
+    "title": "Social Media",
+    "topic": "technology",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 200,
+    "voiceId": "Daniel",
+    "tone": "casual",
+    "createdAt": "2026-06-07T12:11:18.740Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-technology-6243a4a2",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Ich poste ein Foto vom Essen.",
+      "englishTranslation": "I post a photo of the food.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "poste",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ein",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Foto",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "vom",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Essen.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-technology-6243a4a2",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Schon zwanzig Likes in einer Minute.",
+      "englishTranslation": "Already twenty likes in one minute.",
+      "words": [
+        {
+          "german": "Schon",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "zwanzig",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Likes",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "in",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "einer",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Minute.",
+          "english": "",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-technology-6243a4a2",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Meine Oma kommentiert immer.",
+      "englishTranslation": "My grandma always comments.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Oma",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "kommentiert",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "immer.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-technology-6243a4a2",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Das macht mich glücklich.",
+      "englishTranslation": "That makes me happy.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "macht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mich",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "glücklich.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

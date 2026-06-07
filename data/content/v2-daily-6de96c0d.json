@@ -1,0 +1,126 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-daily-6de96c0d",
+    "sk": "META",
+    "id": "v2-daily-6de96c0d",
+    "title": "Stadtmeldungen",
+    "topic": "daily",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 120,
+    "voiceId": "Daniel",
+    "tone": "news",
+    "createdAt": "2026-06-07T12:11:18.733Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-daily-6de96c0d",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Straßenbahn hat Verspätung.",
+      "englishTranslation": "The tram is delayed.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Straßenbahn",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "hat",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Verspätung.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-daily-6de96c0d",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Ein neuer Supermarkt öffnet.",
+      "englishTranslation": "A new supermarket is opening.",
+      "words": [
+        {
+          "german": "Ein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "neuer",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "Supermarkt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "öffnet.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-daily-6de96c0d",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Das Wetter bleibt warm.",
+      "englishTranslation": "The weather stays warm.",
+      "words": [
+        {
+          "german": "Das",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wetter",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "bleibt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "warm.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

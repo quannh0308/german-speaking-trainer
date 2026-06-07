@@ -1,0 +1,167 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-daily-bea27657",
+    "sk": "META",
+    "id": "v2-daily-bea27657",
+    "title": "Chaos im Bad",
+    "topic": "daily",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 4,
+    "maxScore": 170,
+    "voiceId": "Hannah",
+    "tone": "funny",
+    "createdAt": "2026-06-07T12:11:18.733Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-daily-bea27657",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Zahnpasta ist leer.",
+      "englishTranslation": "The toothpaste is empty.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Zahnpasta",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "leer.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-daily-bea27657",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Mein Handtuch liegt im Garten.",
+      "englishTranslation": "My towel is in the garden.",
+      "words": [
+        {
+          "german": "Mein",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Handtuch",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "liegt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "im",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Garten.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-daily-bea27657",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Spiegel beschlägt immer.",
+      "englishTranslation": "The mirror always fogs up.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Spiegel",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "beschlägt",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "immer.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    },
+    {
+      "pk": "CONTENT#v2-daily-bea27657",
+      "sk": "SEG#3",
+      "segmentIndex": 3,
+      "germanText": "Ich dusche heute kalt.",
+      "englishTranslation": "I shower cold today.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "dusche",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "heute",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "kalt.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 15000,
+      "endTime": 20000
+    }
+  ]
+}

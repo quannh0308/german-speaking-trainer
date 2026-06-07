@@ -1,0 +1,155 @@
+import { useState, useMemo, useCallback } from 'react';
+import { useVocabularyBank } from '../hooks/useVocabularyBank';
+import { useTTS } from '../hooks/useTTS';
+
+type Tab = 'all' | 'new' | 'learning' | 'mastered';
+type Mode = 'list' | 'practice';
+
+const MASTERY_LABELS = ['New', 'Seen', 'Familiar', 'Mastered'] as const;
+const MASTERY_DOTS = ['○○○', '●○○', '●●○', '●●●'];
+
+export default function VocabularyPage() {
+  const { vocabulary, updateWord } = useVocabularyBank();
+  const { speak } = useTTS();
+  const [tab, setTab] = useState<Tab>('all');
+  const [mode, setMode] = useState<Mode>('list');
+  const [flashcardIdx, setFlashcardIdx] = useState(0);
+  const [revealed, setRevealed] = useState(false);
+
+  const filtered = useMemo(() => {
+    if (tab === 'all') return vocabulary;
+    if (tab === 'new') return vocabulary.filter(w => w.mastery === 0);
+    if (tab === 'learning') return vocabulary.filter(w => w.mastery === 1 || w.mastery === 2);
+    return vocabulary.filter(w => w.mastery === 3);
+  }, [vocabulary, tab]);
+
+  const practiceWords = useMemo(() =>
+    vocabulary.filter(w => w.mastery < 3).sort(() => Math.random() - 0.5),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [mode]
+  );
+
+  const handlePracticeAnswer = useCallback((correct: boolean) => {
+    const word = practiceWords[flashcardIdx];
+    if (!word) return;
+    const newMastery = correct
+      ? Math.min(3, word.mastery + 1) as 0|1|2|3
+      : Math.max(0, word.mastery - 1) as 0|1|2|3;
+    updateWord(word.german, {
+      mastery: newMastery,
+      timesReviewed: word.timesReviewed + 1,
+      lastReviewed: new Date().toISOString(),
+    });
+    setRevealed(false);
+    setFlashcardIdx(i => i + 1);
+  }, [practiceWords, flashcardIdx, updateWord]);
+
+  if (vocabulary.length === 0) {
+    return (
+      <div className="text-center py-16 text-gray-500 dark:text-gray-400">
+        <p className="text-xl mb-2">No vocabulary yet</p>
+        <p>Complete speaking sessions to accumulate words here.</p>
+      </div>
+    );
+  }
+
+  if (mode === 'practice') {
+    const current = practiceWords[flashcardIdx];
+    if (!current) {
+      return (
+        <div className="text-center py-16">
+          <p className="text-xl mb-4 dark:text-white">Practice complete!</p>
+          <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
+            className="px-4 py-2 bg-indigo-600 text-white rounded-md">
+            Back to List
+          </button>
+        </div>
+      );
+    }
+    return (
+      <div className="max-w-md mx-auto py-12 text-center">
+        <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
+          {flashcardIdx + 1} / {practiceWords.length}
+        </p>
+        <div className="bg-white dark:bg-gray-800 rounded-xl shadow p-8 mb-6">
+          <p className="text-3xl font-bold mb-4 dark:text-white">{current.german}</p>
+          <button onClick={() => speak(current.german)}
+            className="text-indigo-600 text-sm mb-4 hover:underline">🔊 Listen</button>
+          {revealed ? (
+            <p className="text-xl text-green-700 dark:text-green-400 mt-4">
+              {current.english || '(no translation yet)'}
+            </p>
+          ) : (
+            <button onClick={() => setRevealed(true)}
+              className="mt-4 px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-md text-sm dark:text-white">
+              Reveal Translation
+            </button>
+          )}
+        </div>
+        {revealed && (
+          <div className="flex gap-4 justify-center">
+            <button onClick={() => handlePracticeAnswer(false)}
+              className="px-6 py-2 bg-red-100 text-red-700 rounded-md font-medium">✗ Incorrect</button>
+            <button onClick={() => handlePracticeAnswer(true)}
+              className="px-6 py-2 bg-green-100 text-green-700 rounded-md font-medium">✓ Correct</button>
+          </div>
+        )}
+        <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
+          className="mt-6 text-sm text-gray-500 hover:underline">Cancel</button>
+      </div>
+    );
+  }
+
+  return (
+    <div>
+      <div className="flex items-center justify-between mb-6">
+        <h2 className="text-2xl font-bold dark:text-white">Vocabulary ({vocabulary.length})</h2>
+        <button onClick={() => { setMode('practice'); setFlashcardIdx(0); setRevealed(false); }}
+          className="px-4 py-2 bg-indigo-600 text-white rounded-md text-sm font-medium hover:bg-indigo-700"
+          disabled={vocabulary.filter(w => w.mastery < 3).length === 0}>
+          Practice
+        </button>
+      </div>
+
+      <div className="flex gap-1 mb-4">
+        {(['all', 'new', 'learning', 'mastered'] as Tab[]).map(t => (
+          <button key={t} onClick={() => setTab(t)}
+            className={`px-3 py-1.5 rounded-md text-sm font-medium capitalize ${
+              tab === t ? 'bg-indigo-600 text-white' : 'bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300'
+            }`}>
+            {t}
+          </button>
+        ))}
+      </div>
+
+      <div className="bg-white dark:bg-gray-800 rounded-lg shadow overflow-hidden">
+        <table className="w-full text-sm">
+          <thead className="bg-gray-50 dark:bg-gray-700">
+            <tr>
+              <th className="px-4 py-2 text-left dark:text-gray-200">German</th>
+              <th className="px-4 py-2 text-left dark:text-gray-200">English</th>
+              <th className="px-4 py-2 text-left dark:text-gray-200">Mastery</th>
+              <th className="px-4 py-2 text-right dark:text-gray-200">Reviewed</th>
+            </tr>
+          </thead>
+          <tbody>
+            {filtered.map((w, i) => (
+              <tr key={i} onClick={() => speak(w.german)}
+                className="border-t border-gray-100 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-750 cursor-pointer">
+                <td className="px-4 py-2 font-medium dark:text-white">{w.german}</td>
+                <td className="px-4 py-2 text-gray-600 dark:text-gray-400">{w.english || '?'}</td>
+                <td className="px-4 py-2">
+                  <span className="text-xs" title={MASTERY_LABELS[w.mastery]}>{MASTERY_DOTS[w.mastery]}</span>
+                </td>
+                <td className="px-4 py-2 text-right text-gray-500">{w.timesReviewed}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {filtered.length === 0 && (
+          <p className="text-center py-6 text-gray-400">No words in this category.</p>
+        )}
+      </div>
+    </div>
+  );
+}

@@ -2,6 +2,7 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { getContent, createSession } from '../services/api-provider';
 import type { ContentDetail, ContentSegment } from '../services/api-provider';
+import { useVocabularyBank } from '../hooks/useVocabularyBank';
 import GrammarReview from '../components/player/GrammarReview';
 import PracticeDrills from '../components/player/PracticeDrills';
 
@@ -25,6 +26,7 @@ const DIFFICULTY_POINTS: Record<string, number> = {
 export default function SpeakingPlayer() {
   const { id: contentId } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const { addWordsFromContent } = useVocabularyBank();
 
   const [content, setContent] = useState<ContentDetail | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -236,6 +238,10 @@ export default function SpeakingPlayer() {
   // Next segment
   const nextSegment = useCallback(() => {
     if (!content) return;
+    // Accumulate vocabulary from completed segment
+    if (contentId && currentSegment?.words) {
+      addWordsFromContent(contentId, currentSegment.words.map(w => ({ german: w.german })));
+    }
     if (segIndex >= content.segments.length - 1) {
       setPhase('grammar-review');
     } else {
@@ -249,7 +255,7 @@ export default function SpeakingPlayer() {
       setScoreError(null);
       setPhase('listen');
     }
-  }, [content, segIndex]);
+  }, [content, segIndex, contentId, currentSegment, addWordsFromContent]);
 
   // Re-record (try again)
   const tryAgain = useCallback(() => {

@@ -1,0 +1,120 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-food-4a28cb83",
+    "sk": "META",
+    "id": "v2-food-4a28cb83",
+    "title": "Koch-Katastrophe",
+    "topic": "food",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 110,
+    "voiceId": "Hannah",
+    "tone": "funny",
+    "createdAt": "2026-06-07T12:11:18.735Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-food-4a28cb83",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Die Nudeln brennen an.",
+      "englishTranslation": "The noodles are burning.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Nudeln",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "brennen",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "an.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-food-4a28cb83",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Der Rauchmelder piept.",
+      "englishTranslation": "The smoke detector beeps.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Rauchmelder",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "piept.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-food-4a28cb83",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Ich bestelle lieber Pizza.",
+      "englishTranslation": "I better order pizza.",
+      "words": [
+        {
+          "german": "Ich",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "bestelle",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "lieber",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Pizza.",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v2-culture-56dde9f1",
+    "sk": "META",
+    "id": "v2-culture-56dde9f1",
+    "title": "Sprache lernen",
+    "topic": "culture",
+    "difficulty": "beginner",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 130,
+    "voiceId": "Daniel",
+    "tone": "motivational",
+    "createdAt": "2026-06-07T12:11:18.739Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v2-culture-56dde9f1",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Jedes Wort öffnet eine Tür.",
+      "englishTranslation": "Every word opens a door.",
+      "words": [
+        {
+          "german": "Jedes",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wort",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "öffnet",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "eine",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Tür.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 0,
+      "endTime": 5000
+    },
+    {
+      "pk": "CONTENT#v2-culture-56dde9f1",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Fehler sind der beste Lehrer.",
+      "englishTranslation": "Mistakes are the best teacher.",
+      "words": [
+        {
+          "german": "Fehler",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "sind",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "der",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "beste",
+          "english": "",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Lehrer.",
+          "english": "",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ],
+      "startTime": 5000,
+      "endTime": 10000
+    },
+    {
+      "pk": "CONTENT#v2-culture-56dde9f1",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Sprechen macht mutig.",
+      "englishTranslation": "Speaking makes you brave.",
+      "words": [
+        {
+          "german": "Sprechen",
+          "english": "",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "macht",
+          "english": "",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "mutig.",
+          "english": "",
+          "startTime": 1000,
+          "endTime": 1500
+        }
+      ],
+      "startTime": 10000,
+      "endTime": 15000
+    }
+  ]
+}
