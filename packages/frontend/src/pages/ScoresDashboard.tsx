@@ -44,14 +44,26 @@ function ScoresDashboard() {
             localSummary.cumulative.totalMaxScore = Math.round(localSummary.cumulative.totalMaxScore);
             localSummary.recentScores = localSummary.recentScores.map(s => ({ ...s, totalScore: Math.round(s.totalScore) }));
             setSummary(localSummary);
+            // Compute weekly from recentScores
+            const weeks: Record<string, { weeklyScore: number; sessionsCompleted: number }> = {};
+            for (const s of localSummary.recentScores || []) {
+              const d = new Date(s.completedAt);
+              const oneJan = new Date(d.getFullYear(), 0, 1);
+              const wk = Math.ceil(((d.getTime() - oneJan.getTime()) / 86400000 + oneJan.getDay() + 1) / 7);
+              const key = `${d.getFullYear()}-W${String(wk).padStart(2, '0')}`;
+              if (!weeks[key]) weeks[key] = { weeklyScore: 0, sessionsCompleted: 0 };
+              weeks[key].weeklyScore += Math.round(s.totalScore);
+              weeks[key].sessionsCompleted++;
+            }
+            setWeeklyData(Object.entries(weeks).map(([yearWeek, v]) => ({ yearWeek, ...v })).sort((a, b) => a.yearWeek.localeCompare(b.yearWeek)));
           } else {
             setSummary({
               cumulative: { totalScore: 0, totalMaxScore: 0, contentItemsCompleted: 0 },
               weekly: { yearWeek: new Date().toISOString().slice(0, 4) + '-W' + String(Math.ceil((Date.now() - new Date(new Date().getFullYear(), 0, 1).getTime()) / 604800000)).padStart(2, '0'), weeklyScore: 0, sessionsCompleted: 0 },
               recentScores: [],
             });
+            setWeeklyData([]);
           }
-          setWeeklyData([]);
         }
       } finally {
         if (!cancelled) {

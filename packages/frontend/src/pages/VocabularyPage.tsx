@@ -65,7 +65,7 @@ export default function VocabularyPage() {
     if (!current) {
       return (
         <div className="text-center py-16">
-          <p className="text-xl mb-4 dark:text-white">Practice complete!</p>
+          <p className="text-xl mb-4 dark:text-white">Practice complete! 🎉</p>
           <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
             className="px-4 py-2 bg-indigo-600 text-white rounded-md">
             Back to List
@@ -73,36 +73,92 @@ export default function VocabularyPage() {
         </div>
       );
     }
+
+    // Rotate game types based on index
+    const gameType = flashcardIdx % 3; // 0=multiple-choice, 1=type-answer, 2=listen-pick
+
+    // Get 3 random wrong answers from other words
+    const getDistractors = () => {
+      const others = practiceWords.filter(w => w.german !== current.german && w.english);
+      const shuffled = [...others].sort(() => Math.random() - 0.5).slice(0, 3);
+      return shuffled.map(w => w.english || w.german);
+    };
+
+    const options = (() => {
+      const correct = current.english || current.german;
+      const wrong = getDistractors();
+      return [correct, ...wrong].sort(() => Math.random() - 0.5);
+    })();
+
     return (
-      <div className="max-w-md mx-auto py-12 text-center">
-        <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
+      <div className="max-w-md mx-auto py-8 text-center">
+        <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
           {flashcardIdx + 1} / {practiceWords.length}
         </p>
-        <div className="bg-white dark:bg-gray-800 rounded-xl shadow p-8 mb-6">
-          <p className="text-3xl font-bold mb-4 dark:text-white">{current.german}</p>
-          <button onClick={() => speak(current.german)}
-            className="text-indigo-600 text-sm mb-4 hover:underline">🔊 Listen</button>
-          {revealed ? (
-            <p className="text-xl text-green-700 dark:text-green-400 mt-4">
-              {current.english || '(no translation yet)'}
-            </p>
-          ) : (
-            <button onClick={() => setRevealed(true)}
-              className="mt-4 px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-md text-sm dark:text-white">
-              Reveal Translation
-            </button>
-          )}
-        </div>
-        {revealed && (
-          <div className="flex gap-4 justify-center">
-            <button onClick={() => handlePracticeAnswer(false)}
-              className="px-6 py-2 bg-red-100 text-red-700 rounded-md font-medium">✗ Incorrect</button>
-            <button onClick={() => handlePracticeAnswer(true)}
-              className="px-6 py-2 bg-green-100 text-green-700 rounded-md font-medium">✓ Correct</button>
+
+        {/* Game Type 0: Multiple Choice - "What does X mean?" */}
+        {gameType === 0 && (
+          <div className="bg-white dark:bg-gray-800 rounded-xl shadow p-6 mb-4">
+            <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">What does this word mean?</p>
+            <p className="text-3xl font-bold mb-6 dark:text-white">{current.german}</p>
+            <button onClick={() => speak(current.german)} className="text-indigo-600 text-sm mb-6 hover:underline block mx-auto">🔊 Listen</button>
+            <div className="grid grid-cols-1 gap-3">
+              {options.map((opt, i) => (
+                <button key={i} onClick={() => {
+                  const correct = opt === (current.english || current.german);
+                  handlePracticeAnswer(correct);
+                  setRevealed(false);
+                }} className="w-full px-4 py-3 rounded-lg border border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 text-left dark:text-white transition">
+                  {opt}
+                </button>
+              ))}
+            </div>
           </div>
         )}
+
+        {/* Game Type 1: Type the translation */}
+        {gameType === 1 && (
+          <div className="bg-white dark:bg-gray-800 rounded-xl shadow p-6 mb-4">
+            <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">Type the English translation:</p>
+            <p className="text-3xl font-bold mb-6 dark:text-white">{current.german}</p>
+            <button onClick={() => speak(current.german)} className="text-indigo-600 text-sm mb-4 hover:underline block mx-auto">🔊 Listen</button>
+            {!revealed ? (
+              <form onSubmit={e => { e.preventDefault(); setRevealed(true); }} className="flex gap-2">
+                <input type="text" id="vocab-answer" autoFocus className="flex-1 px-3 py-2 border rounded-lg dark:bg-gray-700 dark:border-gray-600 dark:text-white" placeholder="Type translation..." />
+                <button type="submit" className="px-4 py-2 bg-indigo-600 text-white rounded-lg">Check</button>
+              </form>
+            ) : (
+              <div>
+                <p className="text-lg text-green-700 dark:text-green-400 mb-4">Answer: {current.english || '(unknown)'}</p>
+                <div className="flex gap-3 justify-center">
+                  <button onClick={() => { handlePracticeAnswer(false); setRevealed(false); }} className="px-5 py-2 bg-red-100 text-red-700 rounded-lg">✗ Wrong</button>
+                  <button onClick={() => { handlePracticeAnswer(true); setRevealed(false); }} className="px-5 py-2 bg-green-100 text-green-700 rounded-lg">✓ Correct</button>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* Game Type 2: Listen and pick the word */}
+        {gameType === 2 && (
+          <div className="bg-white dark:bg-gray-800 rounded-xl shadow p-6 mb-4">
+            <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">Listen and pick the correct word:</p>
+            <button onClick={() => speak(current.german)} className="text-4xl mb-6 block mx-auto hover:scale-110 transition">🔊</button>
+            <div className="grid grid-cols-2 gap-3">
+              {[current.german, ...practiceWords.filter(w => w.german !== current.german).sort(() => Math.random() - 0.5).slice(0, 3).map(w => w.german)].sort(() => Math.random() - 0.5).map((word, i) => (
+                <button key={i} onClick={() => {
+                  handlePracticeAnswer(word === current.german);
+                  setRevealed(false);
+                }} className="px-4 py-3 rounded-lg border border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 dark:text-white font-medium transition">
+                  {word}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
         <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
-          className="mt-6 text-sm text-gray-500 hover:underline">Cancel</button>
+          className="mt-4 text-sm text-gray-500 hover:underline">Cancel</button>
       </div>
     );
   }
