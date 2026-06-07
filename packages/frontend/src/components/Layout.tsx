@@ -28,7 +28,7 @@ function Layout() {
               <h1 className="text-white text-lg font-bold tracking-tight">
                 German Speaking Trainer
               </h1>
-              <div className="flex items-center gap-1 overflow-x-auto">
+              <div className="flex items-center gap-1 overflow-x-auto whitespace-nowrap pb-1 -mb-1">
                 <NavLink to="/" className={linkClasses} end>
                   Content
                 </NavLink>
