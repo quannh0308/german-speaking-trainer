@@ -78,18 +78,12 @@ export default function VocabularyPage() {
     const gameType = flashcardIdx % 3; // 0=multiple-choice, 1=type-answer, 2=listen-pick
 
     // Get 3 random wrong answers from other words
-    const getDistractors = () => {
+    const options = useMemo(() => {
       const others = practiceWords.filter(w => w.german !== current.german && w.english);
-      const shuffled = [...others].sort(() => Math.random() - 0.5).slice(0, 3);
-      return shuffled.map(w => w.english || w.german);
-    };
-
-    const options = (() => {
+      const wrong = [...others].sort(() => Math.random() - 0.5).slice(0, 3).map(w => w.english || w.german);
       const correct = current.english || current.german;
-      const wrong = getDistractors();
       return [correct, ...wrong].sort(() => Math.random() - 0.5);
-    })();
-
+    }, [flashcardIdx]);
     return (
       <div className="max-w-md mx-auto py-8 text-center">
         <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
