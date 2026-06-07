@@ -97,7 +97,6 @@ export default function DialogPlayer() {
     setIsRecording(true);
     setLastTranscript('');
     setTurnScore(null);
-    setShowExpected(false);
     const SpeechRecognition = (window as any).webkitSpeechRecognition || (window as any).SpeechRecognition;
     if (!SpeechRecognition) return;
     const recognition = new (window as any).webkitSpeechRecognition();

@@ -1,4 +1,4 @@
-const CLEANUP_KEY = 'vocab_cleanup_v1';
+const CLEANUP_KEY = 'vocab_cleanup_v2';
 const STORAGE_KEY = 'vocabulary_bank';
 
 const STOP_WORDS = new Set(['der','die','das','ein','eine','einer','einem','einen','im','am','zum','zur','vom','beim','und','oder','aber','denn','weil','dass','wenn','als','ob','ich','du','er','sie','es','wir','ihr','mein','dein','sein','ist','sind','war','hat','haben','wird','werden','kann','muss','soll','will','nicht','auch','noch','schon','nur','sehr','hier','dort','da','so','wie','auf','in','an','von','mit','zu','fuer','aus','nach','bei','um','durch','den','dem','des']);
@@ -30,7 +30,7 @@ export function cleanupVocabulary() {
   
   const words = JSON.parse(raw);
   const cleaned = words
-    .filter((w: any) => !STOP_WORDS.has(w.german.toLowerCase()) && w.german.length > 2)
+    .filter((w: any) => !STOP_WORDS.has(w.german.toLowerCase()) && w.german.length > 2 && w.english?.toLowerCase().replace(/[.]/g,"") !== w.german.toLowerCase().replace(/[.]/g,""))
     .map((w: any) => {
       if (!w.english || w.english === '?' || w.english === '') {
         const match = DICT[w.german] || DICT[w.german.toLowerCase()];

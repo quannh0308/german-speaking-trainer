@@ -1,0 +1,659 @@
+{
+  "id": "grammar-content-verbs-a1-2",
+  "level": "A1",
+  "topic": "mixed",
+  "title": "Mehr Verben",
+  "englishTitle": "More Verbs",
+  "drills": [
+    {
+      "type": "fill-blank",
+      "prompt": "Meine Mutter ___ Kaffee am Morgen.",
+      "options": [
+        "trinke",
+        "trinkst",
+        "trinkt"
+      ],
+      "correct": "trinkt",
+      "verb": "trinken",
+      "contentId": "easy-daily-a0128dc0",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ich ___ gerne Fußball nach der Schule.",
+      "options": [
+        "spiele",
+        "spielst",
+        "spielt"
+      ],
+      "correct": "spiele",
+      "verb": "spielen",
+      "contentId": "easy-daily-a0128dc0",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ich ___ Frühstück um sieben.",
+      "options": [
+        "esse",
+        "essen",
+        "isst"
+      ],
+      "correct": "esse",
+      "verb": "essen",
+      "contentId": "easy-daily-a78067d1",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Meine Schwester ___ gern Gitarre.",
+      "options": [
+        "spiele",
+        "spielst",
+        "spielt"
+      ],
+      "correct": "spielt",
+      "verb": "spielen",
+      "contentId": "easy-daily-a78067d1",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Milch und Käse.",
+      "options": [
+        "kaufe",
+        "kaufen",
+        "kaufst"
+      ],
+      "correct": "kaufen",
+      "verb": "kaufen",
+      "contentId": "easy-daily-a78067d1",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Der Regen ___ heute.",
+      "options": [
+        "komme",
+        "kommst",
+        "kommt"
+      ],
+      "correct": "kommt",
+      "verb": "kommen",
+      "contentId": "easy-daily-ae9a8d2d",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Meine Mutter ___ Kaffee zum Frühstück.",
+      "options": [
+        "trinke",
+        "trinkst",
+        "trinkt"
+      ],
+      "correct": "trinkt",
+      "verb": "trinken",
+      "contentId": "easy-daily-b0d48572",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Der Himmel ___ heute grau und kalt.",
+      "options": [
+        "bin",
+        "bist",
+        "ist"
+      ],
+      "correct": "ist",
+      "verb": "sein",
+      "contentId": "easy-daily-b0d48572",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Am Wochenende ___ ich gerne Fußball.",
+      "options": [
+        "spiele",
+        "spielst",
+        "spielt"
+      ],
+      "correct": "spiele",
+      "verb": "spielen",
+      "contentId": "easy-daily-b0d48572",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Der Himmel ___ heute grau.",
+      "options": [
+        "bin",
+        "bist",
+        "ist"
+      ],
+      "correct": "ist",
+      "verb": "sein",
+      "contentId": "easy-daily-b3608ff6",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Obst auf dem Markt.",
+      "options": [
+        "kaufe",
+        "kaufen",
+        "kaufst"
+      ],
+      "correct": "kaufen",
+      "verb": "kaufen",
+      "contentId": "easy-daily-b3608ff6",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Der Regen ___ heute Nachmittag.",
+      "options": [
+        "komme",
+        "kommst",
+        "kommt"
+      ],
+      "correct": "kommt",
+      "verb": "kommen",
+      "contentId": "easy-daily-c7213f62",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Brot und Käse.",
+      "options": [
+        "kaufe",
+        "kaufen",
+        "kaufst"
+      ],
+      "correct": "kaufen",
+      "verb": "kaufen",
+      "contentId": "easy-daily-c7213f62",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Mein Vater ___ Obst auf dem Markt.",
+      "options": [
+        "kaufe",
+        "kaufst",
+        "kauft"
+      ],
+      "correct": "kauft",
+      "verb": "kaufen",
+      "contentId": "easy-daily-f436d27b",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ich ___ gerne Fußball nachmittags.",
+      "options": [
+        "spiele",
+        "spielst",
+        "spielt"
+      ],
+      "correct": "spiele",
+      "verb": "spielen",
+      "contentId": "easy-daily-f436d27b",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Milch im Supermarkt.",
+      "options": [
+        "kaufe",
+        "kaufen",
+        "kaufst"
+      ],
+      "correct": "kaufen",
+      "verb": "kaufen",
+      "contentId": "easy-food-0852b05a",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Sie ___ eine Suppe heute.",
+      "options": [
+        "mache",
+        "machst",
+        "macht"
+      ],
+      "correct": "macht",
+      "verb": "machen",
+      "contentId": "easy-food-0852b05a",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die Bäckerei ___ frisches Brot heute.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "correct": "hat",
+      "verb": "haben",
+      "contentId": "easy-food-2839f7f7",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ich ___ zwei Kaffee und ein Croissant.",
+      "options": [
+        "nehme",
+        "nimmst",
+        "nimmt"
+      ],
+      "correct": "nehme",
+      "verb": "nehmen",
+      "contentId": "easy-food-2839f7f7",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Käse und Milch.",
+      "options": [
+        "kaufe",
+        "kaufen",
+        "kaufst"
+      ],
+      "correct": "kaufen",
+      "verb": "kaufen",
+      "contentId": "easy-food-6a0b8b64",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Milch im Markt.",
+      "options": [
+        "kaufe",
+        "kaufen",
+        "kaufst"
+      ],
+      "correct": "kaufen",
+      "verb": "kaufen",
+      "contentId": "easy-food-6a307f20",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ich möchte einen Kaffee ___.",
+      "options": [
+        "trinke",
+        "trinken",
+        "trinkst"
+      ],
+      "correct": "trinken",
+      "verb": "trinken",
+      "contentId": "easy-food-94611386",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Äpfel und Käse.",
+      "options": [
+        "kaufe",
+        "kaufen",
+        "kaufst"
+      ],
+      "correct": "kaufen",
+      "verb": "kaufen",
+      "contentId": "easy-food-965417a3",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die Kellnerin ___ die Suppe.",
+      "options": [
+        "bringe",
+        "bringst",
+        "bringt"
+      ],
+      "correct": "bringt",
+      "verb": "bringen",
+      "contentId": "easy-food-965417a3",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Kuchen hier.",
+      "options": [
+        "esse",
+        "essen",
+        "isst"
+      ],
+      "correct": "essen",
+      "verb": "essen",
+      "contentId": "easy-food-9a26e967",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Der Koch ___ eine gute Suppe.",
+      "options": [
+        "mache",
+        "machst",
+        "macht"
+      ],
+      "correct": "macht",
+      "verb": "machen",
+      "contentId": "easy-food-9adc9931",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Butter und Milch schnell.",
+      "options": [
+        "kaufe",
+        "kaufen",
+        "kaufst"
+      ],
+      "correct": "kaufen",
+      "verb": "kaufen",
+      "contentId": "easy-food-a5902d4c",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ Fisch mit Kartoffeln.",
+      "options": [
+        "esse",
+        "essen",
+        "isst"
+      ],
+      "correct": "essen",
+      "verb": "essen",
+      "contentId": "easy-food-ca3bac82",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die Milch ___ im Kühlschrank.",
+      "options": [
+        "bin",
+        "bist",
+        "ist"
+      ],
+      "correct": "ist",
+      "verb": "sein",
+      "contentId": "easy-food-ca3bac82",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die Regierung ___ wichtige Entscheidungen.",
+      "options": [
+        "mache",
+        "machst",
+        "macht"
+      ],
+      "correct": "macht",
+      "verb": "machen",
+      "contentId": "easy-political-07059631",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Europa ___ zusammen für den Frieden.",
+      "options": [
+        "arbeite",
+        "arbeitest",
+        "arbeitet"
+      ],
+      "correct": "arbeitet",
+      "verb": "arbeiten",
+      "contentId": "easy-political-07059631",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die EU ___ siebenundzwanzig Länder.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "correct": "hat",
+      "verb": "haben",
+      "contentId": "easy-political-0ed448a9",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Belgien ___ die Hauptstadt der EU.",
+      "options": [
+        "bin",
+        "bist",
+        "ist"
+      ],
+      "correct": "ist",
+      "verb": "sein",
+      "contentId": "easy-political-0ed448a9",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Das Parlament ___ wichtige Gesetze.",
+      "options": [
+        "mache",
+        "machst",
+        "macht"
+      ],
+      "correct": "macht",
+      "verb": "machen",
+      "contentId": "easy-political-4107328d",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Europa ___ viele verschiedene Länder und Staaten.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "correct": "hat",
+      "verb": "haben",
+      "contentId": "easy-political-42194c00",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Regierungen ___ Gesetze für alle Menschen.",
+      "options": [
+        "mache",
+        "machen",
+        "machst"
+      ],
+      "correct": "machen",
+      "verb": "machen",
+      "contentId": "easy-political-42194c00",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Europa ___ viele Länder zusammen.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "correct": "hat",
+      "verb": "haben",
+      "contentId": "easy-political-43ac26a7",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die Bank ___ Geld für Arbeit.",
+      "options": [
+        "gebe",
+        "gibst",
+        "gibt"
+      ],
+      "correct": "gibt",
+      "verb": "geben",
+      "contentId": "easy-political-5ade43ca",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Geld ___ wichtig für alle Menschen.",
+      "options": [
+        "bin",
+        "bist",
+        "ist"
+      ],
+      "correct": "ist",
+      "verb": "sein",
+      "contentId": "easy-political-64146543",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Brüssel ___ Regeln für alle.",
+      "options": [
+        "mache",
+        "machst",
+        "macht"
+      ],
+      "correct": "macht",
+      "verb": "machen",
+      "contentId": "easy-political-7ebd9a6d",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die EU ___ viele Länder.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "correct": "hat",
+      "verb": "haben",
+      "contentId": "easy-political-824304a7",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die Europäische Union ___ viele Länder.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "correct": "hat",
+      "verb": "haben",
+      "contentId": "easy-political-9a58e069",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Das Geld ___ für alle Menschen wichtig.",
+      "options": [
+        "bin",
+        "bist",
+        "ist"
+      ],
+      "correct": "ist",
+      "verb": "sein",
+      "contentId": "easy-political-9a58e069",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Jedes Land ___ eine eigene Regierung.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "correct": "hat",
+      "verb": "haben",
+      "contentId": "easy-political-9a58e069",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Preise steigen für ___.",
+      "options": [
+        "esse",
+        "essen",
+        "isst"
+      ],
+      "correct": "essen",
+      "verb": "essen",
+      "contentId": "easy-political-a99a191d",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Der Baum ___ Luft.",
+      "options": [
+        "gebe",
+        "gibst",
+        "gibt"
+      ],
+      "correct": "gibt",
+      "verb": "geben",
+      "contentId": "easy-science-1fd20251",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Die Sonne ___ warm.",
+      "options": [
+        "mache",
+        "machst",
+        "macht"
+      ],
+      "correct": "macht",
+      "verb": "machen",
+      "contentId": "easy-science-1fd20251",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wir ___ frisches Wasser.",
+      "options": [
+        "trinke",
+        "trinken",
+        "trinkst"
+      ],
+      "correct": "trinken",
+      "verb": "trinken",
+      "contentId": "easy-science-1fd20251",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Der Baum ___ grüne Blätter.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "correct": "hat",
+      "verb": "haben",
+      "contentId": "easy-science-25d07271",
+      "level": "A1"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Der Vogel ___ am Morgen.",
+      "options": [
+        "singe",
+        "singst",
+        "singt"
+      ],
+      "correct": "singt",
+      "verb": "singen",
+      "contentId": "easy-science-25d07271",
+      "level": "A1"
+    }
+  ]
+}
