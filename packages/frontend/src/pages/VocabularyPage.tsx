@@ -104,7 +104,7 @@ export default function VocabularyPage() {
                   if (selectedAnswer) return;
                   const correct = opt === (current.english || current.german);
                   setSelectedAnswer({ opt, correct });
-                  setTimeout(() => { handlePracticeAnswer(correct); setSelectedAnswer(null); setRevealed(false); }, 1200);
+                  setTimeout(() => { handlePracticeAnswer(correct); setSelectedAnswer(null); setRevealed(false); }, 2000);
                 }} className={`w-full px-4 py-3 rounded-lg border text-left dark:text-white transition ${selectedAnswer?.opt === opt ? (selectedAnswer.correct ? 'bg-green-100 border-green-500 dark:bg-green-900/40' : 'bg-red-100 border-red-500 dark:bg-red-900/40') : selectedAnswer && opt === (current.english || current.german) ? 'bg-green-100 border-green-500 dark:bg-green-900/40' : 'border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'}`}>
                   {opt}
                 </button>
@@ -147,7 +147,7 @@ export default function VocabularyPage() {
                   if (selectedAnswer) return;
                   const correct = word === current.german;
                   setSelectedAnswer({ opt: word, correct });
-                  setTimeout(() => { handlePracticeAnswer(correct); setSelectedAnswer(null); setRevealed(false); }, 1200);
+                  setTimeout(() => { handlePracticeAnswer(correct); setSelectedAnswer(null); setRevealed(false); }, 2000);
                 }} className={`px-4 py-3 rounded-lg border dark:text-white font-medium transition ${selectedAnswer?.opt === word ? (selectedAnswer.correct ? 'bg-green-100 border-green-500' : 'bg-red-100 border-red-500') : selectedAnswer && word === current.german ? 'bg-green-100 border-green-500' : 'border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'}`}>
                   {word}
                 </button>
@@ -156,6 +156,12 @@ export default function VocabularyPage() {
           </div>
         )}
 
+        {/* Answer feedback banner */}
+        {selectedAnswer && (
+          <div className={`rounded-lg p-3 mb-2 text-center font-medium ${selectedAnswer.correct ? "bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300" : "bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300"}`}>
+            {selectedAnswer.correct ? "✅ Correct!" : `❌ Wrong — answer: ${current.english || current.german}`}
+          </div>
+        )}
         <div className="flex gap-4 justify-center mt-4">
           <button onClick={() => { setSelectedAnswer(null); setRevealed(false); setFlashcardIdx(i => i + 1); }}
             className="text-sm text-indigo-500 hover:underline">Skip u2192</button>
