@@ -2,8 +2,9 @@ import type { ContentItem, ContentDetail, ContentFilters, ContentListResponse } 
 
 interface RawContentJson {
   contentItem: {
-    PK: string;
-    SK: string;
+    PK?: string; pk?: string;
+    SK?: string; sk?: string;
+    id?: string;
     title: string;
     englishTitle?: string;
     topic: string;
@@ -19,8 +20,9 @@ interface RawContentJson {
     createdAt: string;
   };
   segments: Array<{
-    PK: string;
-    SK: string;
+    PK?: string; pk?: string;
+    SK?: string; sk?: string;
+    id?: string;
     germanText: string;
     englishTranslation: string;
     startTime: number;
@@ -38,7 +40,7 @@ function extractId(pk: string): string {
 function parseItem(raw: RawContentJson): ContentItem {
   const c = raw.contentItem;
   return {
-    id: extractId(c.PK),
+    id: c.id || extractId(c.pk || c.PK || ''),
     title: c.title,
     englishTitle: c.englishTitle,
     topic: c.topic,
@@ -101,7 +103,7 @@ export function listContent(filters?: ContentFilters): ContentListResponse {
  * Get full content detail by ID from local JSON files.
  */
 export function getContent(id: string): ContentDetail | null {
-  const raw = getAllRaw().find((r) => extractId(r.contentItem.PK) === id);
+  const raw = getAllRaw().find((r) => r.contentItem.id || extractId(r.contentItem.pk || r.contentItem.PK || '') === id);
   return raw ? parseDetail(raw) : null;
 }
 
