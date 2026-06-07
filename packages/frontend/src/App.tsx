@@ -23,7 +23,7 @@ import WritingPage from './pages/WritingPage'
 import WritingExercise from './pages/WritingExercise'
 
 function App() {
-  useEffect(() => { seedVocabularyBank() }, [])
+  useEffect(() => { seedVocabularyBank(); }, [])
 
   return (
     <Routes>

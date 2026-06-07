@@ -32,7 +32,7 @@ export default function DrillSession() {
 
   const drill = useMemo(() => {
     const entry = Object.values(grammarFiles).find((m: any) => ((m as any).default ?? m).id === drillId);
-    return entry ? ((entry as any).default ?? entry) : null;
+    const raw = entry ? ((entry as any).default ?? entry) : null; if (raw && raw.drills && !raw.questions) raw.questions = raw.drills; return raw;
   }, [drillId]);
 
   const [qIdx, setQIdx] = useState(0);
