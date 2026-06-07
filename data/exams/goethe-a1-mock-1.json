@@ -12,35 +12,35 @@
         {
           "id": "h1",
           "type": "listening",
-          "germanText": "Sie hoeren eine Ansage am Bahnhof. Wann faehrt der Zug?",
-          "question": "Sie hoeren eine Ansage am Bahnhof. Wann faehrt der Zug?",
+          "germanText": "Wann faehrt der naechste Zug nach Hamburg?",
+          "question": "Wann faehrt der naechste Zug nach Hamburg?",
           "options": [
-            "Um 9:15",
-            "Um 9:45",
-            "Um 10:15"
+            "9:15",
+            "9:45",
+            "10:15"
           ],
           "correctAnswer": 1
         },
         {
           "id": "h2",
           "type": "listening",
-          "germanText": "Was bestellt der Mann im Restaurant?",
-          "question": "Was bestellt der Mann im Restaurant?",
+          "germanText": "Was bestellt die Frau?",
+          "question": "Was bestellt die Frau?",
           "options": [
-            "Pizza",
-            "Suppe",
-            "Salat"
+            "Kaffee und Kuchen",
+            "Tee und Brot",
+            "Wasser und Salat"
           ],
           "correctAnswer": 0
         },
         {
           "id": "h3",
           "type": "listening",
-          "germanText": "Wo ist die Apotheke?",
-          "question": "Wo ist die Apotheke?",
+          "germanText": "Wo ist die naechste Apotheke?",
+          "question": "Wo ist die naechste Apotheke?",
           "options": [
-            "Neben der Post",
-            "Gegenueber dem Supermarkt",
+            "Links an der Ampel",
+            "Rechts nach der Bruecke",
             "Am Marktplatz"
           ],
           "correctAnswer": 2
@@ -48,26 +48,26 @@
         {
           "id": "h4",
           "type": "listening",
-          "germanText": "Wann hat der Arzt heute Sprechstunde?",
-          "question": "Wann hat der Arzt heute Sprechstunde?",
+          "germanText": "Um wie viel Uhr beginnt der Film?",
+          "question": "Um wie viel Uhr beginnt der Film?",
           "options": [
-            "8-12 Uhr",
-            "14-18 Uhr",
-            "9-13 Uhr"
+            "19:30",
+            "20:00",
+            "20:30"
           ],
           "correctAnswer": 1
         },
         {
           "id": "h5",
           "type": "listening",
-          "germanText": "Was kostet die Fahrkarte nach Muenchen?",
-          "question": "Was kostet die Fahrkarte nach Muenchen?",
+          "germanText": "Was kostet das Zimmer pro Nacht?",
+          "question": "Was kostet das Zimmer pro Nacht?",
           "options": [
-            "35 Euro",
-            "45 Euro",
-            "55 Euro"
+            "65 Euro",
+            "75 Euro",
+            "85 Euro"
           ],
-          "correctAnswer": 1
+          "correctAnswer": 2
         }
       ]
     },
@@ -79,60 +79,60 @@
         {
           "id": "r1",
           "type": "reading",
-          "text": "Oeffnungszeiten: Mo-Fr 8:00-18:00, Sa 9:00-14:00. Sonntag geschlossen.",
-          "question": "Wann kann man samstags einkaufen?",
+          "text": "Oeffnungszeiten: Mo-Fr 8-18, Sa 9-14. Sonntag geschlossen.",
+          "question": "Kann man sonntags einkaufen?",
           "options": [
-            "8-18 Uhr",
-            "9-14 Uhr",
-            "Gar nicht"
+            "Ja",
+            "Nein",
+            "Nur vormittags"
           ],
           "correctAnswer": 1
         },
         {
           "id": "r2",
           "type": "reading",
-          "text": "Zimmer frei: 2-Zimmer-Wohnung, 65qm, Balkon, 680 Euro warm. Haustiere erlaubt.",
+          "text": "2-Zimmer-Wohnung, 55qm, Balkon, 620 Euro warm. Keine Haustiere.",
           "question": "Darf man einen Hund haben?",
           "options": [
             "Ja",
             "Nein",
-            "Nur Katzen"
+            "Nur kleine Hunde"
           ],
-          "correctAnswer": 0
+          "correctAnswer": 1
         },
         {
           "id": "r3",
           "type": "reading",
-          "text": "Lieber Tom, kommst du am Samstag zu meiner Party? Ab 19 Uhr. Bring gerne Freunde mit! Lisa",
-          "question": "Was soll Tom am Samstag machen?",
+          "text": "Liebe Anna, meine Party ist am Samstag um 20 Uhr. Kommst du? Max",
+          "question": "Wann ist die Party?",
           "options": [
-            "Arbeiten",
-            "Zu einer Party kommen",
-            "Lisa anrufen"
+            "Freitag 20 Uhr",
+            "Samstag 20 Uhr",
+            "Sonntag 20 Uhr"
           ],
           "correctAnswer": 1
         },
         {
           "id": "r4",
           "type": "reading",
-          "text": "Busfahrplan Linie 5: Abfahrt Hauptbahnhof alle 15 Minuten. Letzte Fahrt: 23:30 Uhr.",
+          "text": "Bus Linie 7: Alle 10 Minuten. Letzte Fahrt 23:45.",
           "question": "Wie oft faehrt der Bus?",
           "options": [
-            "Alle 10 Minuten",
-            "Alle 15 Minuten",
-            "Alle 30 Minuten"
+            "Alle 5 Min",
+            "Alle 10 Min",
+            "Alle 15 Min"
           ],
           "correctAnswer": 1
         },
         {
           "id": "r5",
           "type": "reading",
-          "text": "Sonderangebot: Alle Pullover 30% reduziert. Nur diese Woche!",
+          "text": "SALE: Alle Jacken 40% reduziert! Nur bis Freitag!",
           "question": "Was ist im Angebot?",
           "options": [
-            "Hosen",
-            "Pullover",
-            "Schuhe"
+            "Schuhe",
+            "Jacken",
+            "Hemden"
           ],
           "correctAnswer": 1
         }
@@ -146,7 +146,7 @@
         {
           "id": "w1",
           "type": "writing-form",
-          "instruction": "Fuellen Sie das Formular aus.",
+          "instruction": "Fuellen Sie das Anmeldeformular aus.",
           "fields": [
             "Name",
             "Adresse",
@@ -158,13 +158,11 @@
         {
           "id": "w2",
           "type": "writing-message",
-          "instruction": "Schreiben Sie eine kurze Nachricht an Ihren Freund. Sie koennen morgen nicht kommen. Schreiben Sie warum und schlagen Sie einen anderen Tag vor.",
+          "instruction": "Schreiben Sie eine Nachricht: Sie koennen morgen nicht zum Kurs kommen. Schreiben Sie warum und wann Sie wiederkommen.",
           "keywords": [
             "leider",
-            "nicht kommen",
             "krank",
-            "naechste Woche",
-            "Dienstag"
+            "naechste Woche"
           ]
         }
       ]
@@ -181,29 +179,28 @@
           "expected": [
             "Name",
             "Alter",
-            "Wohnort",
-            "Beruf"
+            "Wohnort"
           ]
         },
         {
           "id": "s2",
           "type": "speaking",
-          "instruction": "Fragen Sie Ihren Partner nach seinem Hobby.",
+          "instruction": "Fragen Sie nach dem Weg zum Bahnhof.",
           "expected": [
-            "Was",
-            "Hobby",
-            "gern"
+            "Wo",
+            "Bahnhof",
+            "links",
+            "rechts"
           ]
         },
         {
           "id": "s3",
           "type": "speaking",
-          "instruction": "Bestellen Sie in einem Restaurant: ein Getaenk und ein Essen.",
+          "instruction": "Bestellen Sie im Cafe: ein Getraenk und etwas zu essen.",
           "expected": [
-            "Ich moechte",
+            "moechte",
             "bitte",
-            "trinken",
-            "essen"
+            "Kaffee"
           ]
         }
       ]

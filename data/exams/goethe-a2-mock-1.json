@@ -2,7 +2,7 @@
   "id": "goethe-a2-mock-1",
   "level": "A2",
   "title": "Goethe A2 Mock Exam 1",
-  "timeLimit": 60,
+  "timeLimit": 75,
   "sections": [
     {
       "id": "hoeren",
@@ -12,60 +12,60 @@
         {
           "id": "h1",
           "type": "listening",
-          "germanText": "Warum ruft die Frau an?",
-          "question": "Warum ruft die Frau an?",
+          "germanText": "Warum ruft die Frau beim Arzt an?",
+          "question": "Warum ruft die Frau beim Arzt an?",
           "options": [
-            "Sie will einen Termin verschieben",
-            "Sie will sich beschweren",
-            "Sie braucht Hilfe"
+            "Termin verschieben",
+            "Rezept abholen",
+            "Ergebnisse fragen"
           ],
           "correctAnswer": 0
         },
         {
           "id": "h2",
           "type": "listening",
-          "germanText": "Was ist das Problem mit der Wohnung?",
-          "question": "Was ist das Problem mit der Wohnung?",
+          "germanText": "Was ist das Problem in der Wohnung?",
+          "question": "Was ist das Problem in der Wohnung?",
           "options": [
-            "Zu teuer",
-            "Zu laut",
-            "Zu klein"
-          ],
-          "correctAnswer": 1
-        },
-        {
-          "id": "h3",
-          "type": "listening",
-          "germanText": "Wann beginnt der Deutschkurs?",
-          "question": "Wann beginnt der Deutschkurs?",
-          "options": [
-            "Naechsten Montag",
-            "Naechsten Mittwoch",
-            "Naechsten Freitag"
+            "Heizung kaputt",
+            "Fenster undicht",
+            "Tuer klemmt"
           ],
           "correctAnswer": 0
         },
         {
-          "id": "h4",
+          "id": "h3",
           "type": "listening",
-          "germanText": "Was soll der Mann mitbringen?",
-          "question": "Was soll der Mann mitbringen?",
+          "germanText": "Wann faehrt der letzte Bus?",
+          "question": "Wann faehrt der letzte Bus?",
           "options": [
-            "Seinen Ausweis",
-            "Seine Versicherungskarte",
-            "Beides"
+            "22:30",
+            "23:00",
+            "23:30"
           ],
           "correctAnswer": 2
         },
         {
+          "id": "h4",
+          "type": "listening",
+          "germanText": "Was soll man zum Kurs mitbringen?",
+          "question": "Was soll man zum Kurs mitbringen?",
+          "options": [
+            "Foto und Ausweis",
+            "Nur den Ausweis",
+            "Ausweis und Geld"
+          ],
+          "correctAnswer": 0
+        },
+        {
           "id": "h5",
           "type": "listening",
-          "germanText": "Wie lange dauert die Zugfahrt?",
-          "question": "Wie lange dauert die Zugfahrt?",
+          "germanText": "Wie lange dauert die Reparatur?",
+          "question": "Wie lange dauert die Reparatur?",
           "options": [
-            "2 Stunden",
-            "3,5 Stunden",
-            "4 Stunden"
+            "2 Tage",
+            "3-4 Tage",
+            "Eine Woche"
           ],
           "correctAnswer": 1
         }
@@ -79,60 +79,60 @@
         {
           "id": "r1",
           "type": "reading",
-          "text": "Stellenanzeige: Wir suchen eine Verkaeuferin (m/w/d) fuer unser Schuhgeschaeft. Teilzeit moeglich. Erfahrung erwuenscht.",
+          "text": "Stellenanzeige: Kellner gesucht, Vollzeit, Erfahrung erwuenscht, ab sofort.",
           "question": "Was wird gesucht?",
           "options": [
             "Koch",
-            "Verkaeuferin",
-            "Fahrer"
+            "Kellner",
+            "Barkeeper"
           ],
           "correctAnswer": 1
         },
         {
           "id": "r2",
           "type": "reading",
-          "text": "Mietvertrag: Die Kuendigung muss schriftlich erfolgen. Kuendigungsfrist: 3 Monate zum Monatsende.",
-          "question": "Wie lange vorher muss man kuendigen?",
+          "text": "Kuendigungsfrist: 3 Monate zum Monatsende. Schriftlich an den Vermieter.",
+          "question": "Wie muss man kuendigen?",
           "options": [
-            "1 Monat",
-            "2 Monate",
-            "3 Monate"
+            "Muendlich",
+            "Per E-Mail",
+            "Schriftlich"
           ],
           "correctAnswer": 2
         },
         {
           "id": "r3",
           "type": "reading",
-          "text": "Blog: Seit ich in Berlin lebe, fahre ich nur noch Fahrrad. Das Wetter ist nicht immer gut, aber es ist schneller als die U-Bahn.",
-          "question": "Warum faehrt der Autor Fahrrad?",
+          "text": "Seit ich in Muenchen lebe, fahre ich mit der U-Bahn. Schneller als das Auto!",
+          "question": "Warum faehrt die Person U-Bahn?",
           "options": [
-            "Es ist billig",
-            "Es ist schneller",
-            "Er mag Sport"
+            "Billiger",
+            "Schneller",
+            "Gesuender"
           ],
           "correctAnswer": 1
         },
         {
           "id": "r4",
           "type": "reading",
-          "text": "Hinweis: Das Schwimmbad ist am 15. und 16. Januar wegen Reinigung geschlossen.",
-          "question": "Warum ist das Schwimmbad geschlossen?",
+          "text": "Schwimmbad geschlossen: 10.-12. Maerz wegen Wartung.",
+          "question": "Warum ist es geschlossen?",
           "options": [
             "Ferien",
-            "Reinigung",
-            "Reparatur"
+            "Wartung",
+            "Unwetter"
           ],
           "correctAnswer": 1
         },
         {
           "id": "r5",
           "type": "reading",
-          "text": "Rezept: 200g Mehl, 3 Eier, 250ml Milch verruehren. In der Pfanne goldbraun backen.",
-          "question": "Was wird gemacht?",
+          "text": "200g Mehl, 2 Eier, 300ml Milch, Salz. In der Pfanne goldbraun backen.",
+          "question": "Was macht man?",
           "options": [
             "Brot",
             "Pfannkuchen",
-            "Kuchen"
+            "Pizza"
           ],
           "correctAnswer": 1
         }
@@ -146,28 +146,23 @@
         {
           "id": "w1",
           "type": "writing-form",
-          "instruction": "Sie moechten sich fuer einen Deutschkurs anmelden. Fuellen Sie das Formular aus.",
+          "instruction": "Melden Sie sich fuer einen Sprachkurs an.",
           "fields": [
             "Name",
-            "Adresse",
-            "Telefon",
-            "Aktuelles Niveau",
-            "Gewuenschter Kurs",
-            "Zeitraum"
+            "Niveau",
+            "Wunschtermin",
+            "Telefon"
           ]
         },
         {
           "id": "w2",
           "type": "writing-message",
-          "instruction": "Schreiben Sie eine E-Mail an Ihren Vermieter. Die Heizung funktioniert nicht. Beschreiben Sie das Problem und bitten Sie um einen Termin.",
+          "instruction": "Schreiben Sie an Ihren Vermieter: Die Heizung ist kaputt. Beschreiben Sie das Problem und bitten Sie um Hilfe.",
           "keywords": [
             "Heizung",
             "kalt",
-            "seit",
-            "Montag",
             "Techniker",
-            "Termin",
-            "bitte"
+            "Termin"
           ]
         }
       ]
@@ -180,10 +175,9 @@
         {
           "id": "s1",
           "type": "speaking",
-          "instruction": "Erzaehlen Sie von Ihrem letzten Urlaub.",
+          "instruction": "Erzaehlen Sie von Ihrem letzten Wochenende.",
           "expected": [
             "war",
-            "gefahren",
             "gemacht",
             "Wetter"
           ]
@@ -191,7 +185,7 @@
         {
           "id": "s2",
           "type": "speaking",
-          "instruction": "Sie moechten einen Arzttermin vereinbaren. Fuehren Sie das Telefongespraech.",
+          "instruction": "Rufen Sie beim Arzt an und machen Sie einen Termin.",
           "expected": [
             "Termin",
             "wann",
@@ -201,13 +195,12 @@
         {
           "id": "s3",
           "type": "speaking",
-          "instruction": "Beschreiben Sie Ihre Wohnung.",
+          "instruction": "Beschreiben Sie Ihre Traumwohnung.",
           "expected": [
             "Zimmer",
-            "Kueche",
-            "Bad",
+            "gross",
             "Balkon",
-            "gross"
+            "ruhig"
           ]
         }
       ]

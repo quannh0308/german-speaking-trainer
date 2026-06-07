@@ -12,14 +12,14 @@
         {
           "id": "h1",
           "type": "listening",
-          "germanText": "Was ist das Hauptthema des Radioberichts?",
-          "question": "Was ist das Hauptthema des Radioberichts?",
+          "germanText": "Was ist das Hauptthema des Berichts?",
+          "question": "Was ist das Hauptthema des Berichts?",
           "options": [
             "Klimawandel",
-            "Arbeitsmarkt",
-            "Digitalisierung"
+            "Digitalisierung der Arbeit",
+            "Wohnungsmangel"
           ],
-          "correctAnswer": 2
+          "correctAnswer": 1
         },
         {
           "id": "h2",
@@ -27,9 +27,9 @@
           "germanText": "Welche Meinung vertritt der Experte?",
           "question": "Welche Meinung vertritt der Experte?",
           "options": [
-            "Homeoffice ist schlecht",
+            "Homeoffice ist problematisch",
             "Homeoffice hat Vor- und Nachteile",
-            "Alle sollten ins Buero"
+            "Homeoffice sollte Pflicht sein"
           ],
           "correctAnswer": 1
         },
@@ -40,19 +40,19 @@
           "question": "Was kritisiert die Anruferin?",
           "options": [
             "Den Kundenservice",
-            "Die Produktqualitaet",
-            "Die Lieferzeit"
+            "Die Lieferzeit",
+            "Die Rechnung"
           ],
           "correctAnswer": 0
         },
         {
           "id": "h4",
           "type": "listening",
-          "germanText": "Wofuer wirbt die Anzeige?",
-          "question": "Wofuer wirbt die Anzeige?",
+          "germanText": "Wofuer wirbt die Radioanzeige?",
+          "question": "Wofuer wirbt die Radioanzeige?",
           "options": [
             "Sprachkurs",
-            "Fitnessstudio",
+            "Versicherung",
             "Online-Banking"
           ],
           "correctAnswer": 2
@@ -60,14 +60,14 @@
         {
           "id": "h5",
           "type": "listening",
-          "germanText": "Was ist das Ergebnis der Umfrage?",
-          "question": "Was ist das Ergebnis der Umfrage?",
+          "germanText": "Was zeigt die Umfrage?",
+          "question": "Was zeigt die Umfrage?",
           "options": [
-            "60% sind zufrieden",
-            "40% wollen umziehen",
-            "75% arbeiten gern von zuhause"
+            "Mehrheit will mehr Urlaub",
+            "Mehrheit arbeitet gern von zuhause",
+            "Mehrheit ist unzufrieden"
           ],
-          "correctAnswer": 2
+          "correctAnswer": 1
         }
       ]
     },
@@ -79,43 +79,43 @@
         {
           "id": "r1",
           "type": "reading",
-          "text": "Studie: 68% der Deutschen finden, dass soziale Medien die Gesellschaft negativ beeinflussen. Besonders aeltere Menschen sehen Risiken fuer Jugendliche.",
-          "question": "Was denkt die Mehrheit ueber soziale Medien?",
+          "text": "68% der Befragten finden soziale Medien schaedlich fuer Jugendliche.",
+          "question": "Was denkt die Mehrheit?",
           "options": [
-            "Sie sind positiv",
-            "Sie sind negativ",
-            "Sie sind neutral"
+            "Soziale Medien sind gut",
+            "Soziale Medien schaden Jugendlichen",
+            "Keine Meinung"
           ],
           "correctAnswer": 1
         },
         {
           "id": "r2",
           "type": "reading",
-          "text": "Leserbrief: Ich finde es unverantwortlich, dass die Stadt den Park bebaut. Wo sollen unsere Kinder spielen?",
+          "text": "Leserbrief: Die Stadt plant, den Park durch Wohnungen zu ersetzen. Das ist falsch.",
           "question": "Was kritisiert der Leser?",
           "options": [
-            "Bebauung des Parks",
-            "Mangel an Schulen",
-            "Verkehrslage"
+            "Parkbebauung",
+            "Verkehr",
+            "Laerm"
           ],
           "correctAnswer": 0
         },
         {
           "id": "r3",
           "type": "reading",
-          "text": "Grafik zeigt: Homeoffice stieg von 12% (2019) auf 47% (2023). Seit 2024 leichter Rueckgang auf 38%.",
-          "question": "Wie entwickelt sich Homeoffice seit 2024?",
+          "text": "Homeoffice: 2019 nur 12%, 2023 dann 47%, seit 2024 Rueckgang auf 38%.",
+          "question": "Wie entwickelt sich Homeoffice?",
           "options": [
-            "Steigt weiter",
+            "Steigt",
             "Bleibt gleich",
-            "Geht leicht zurueck"
+            "Geht zurueck"
           ],
           "correctAnswer": 2
         },
         {
           "id": "r4",
           "type": "reading",
-          "text": "Vertrag: Bei Vertragsbruch behaelt sich der Vermieter vor, eine Vertragsstrafe in Hoehe einer Monatsmiete zu erheben.",
+          "text": "Bei Vertragsbruch kann eine Strafe von einer Monatsmiete erhoben werden.",
           "question": "Was passiert bei Vertragsbruch?",
           "options": [
             "Kuendigung",
@@ -127,12 +127,12 @@
         {
           "id": "r5",
           "type": "reading",
-          "text": "Artikel: Die Vier-Tage-Woche wird in mehreren Laendern getestet. Erste Ergebnisse zeigen hoehere Produktivitaet bei weniger Stress.",
-          "question": "Was zeigen die ersten Ergebnisse?",
+          "text": "Die Vier-Tage-Woche zeigt: hoehere Produktivitaet, weniger Stress.",
+          "question": "Was zeigen Ergebnisse?",
           "options": [
-            "Weniger Produktivitaet",
-            "Gleiche Produktivitaet",
-            "Hoehere Produktivitaet"
+            "Weniger Leistung",
+            "Gleich",
+            "Mehr Leistung"
           ],
           "correctAnswer": 2
         }
@@ -146,30 +146,24 @@
         {
           "id": "w1",
           "type": "writing-form",
-          "instruction": "Sie bewerben sich um eine Stelle. Fuellen Sie das Formular aus.",
+          "instruction": "Bewerben Sie sich um eine Stelle.",
           "fields": [
             "Name",
-            "Adresse",
             "Berufserfahrung",
             "Qualifikationen",
-            "Fruehester Eintrittstermin",
-            "Gehaltsvorstellung"
+            "Eintrittstermin"
           ]
         },
         {
           "id": "w2",
           "type": "writing-message",
-          "instruction": "Schreiben Sie einen Text: Sollten Kinder Handys benutzen duerfen? Nennen Sie Vor- und Nachteile. Begruenden Sie Ihre Meinung. (mindestens 80 Woerter)",
+          "instruction": "Schreiben Sie einen Aufsatz (80+ Woerter): Sollten Kinder Handys haben? Nennen Sie Vor- und Nachteile mit Begruendung.",
           "keywords": [
-            "Kinder",
-            "Handy",
             "Vorteil",
             "Nachteil",
             "Meinung",
             "weil",
-            "obwohl",
-            "einerseits",
-            "andererseits"
+            "obwohl"
           ]
         }
       ]
@@ -182,35 +176,30 @@
         {
           "id": "s1",
           "type": "speaking",
-          "instruction": "Halten Sie einen kurzen Vortrag zum Thema: Vorteile und Nachteile von Homeoffice.",
+          "instruction": "Vortrag: Vorteile und Nachteile von Homeoffice.",
           "expected": [
             "Vorteil",
             "Nachteil",
-            "flexibel",
-            "Konzentration",
-            "sozial"
+            "flexibel"
           ]
         },
         {
           "id": "s2",
           "type": "speaking",
-          "instruction": "Diskutieren Sie mit Ihrem Partner: Soll man Plastiktueten verbieten?",
+          "instruction": "Diskussion: Soll Plastik verboten werden?",
           "expected": [
             "Umwelt",
             "Verbot",
-            "Alternative",
-            "meiner Meinung nach"
+            "Alternative"
           ]
         },
         {
           "id": "s3",
           "type": "speaking",
-          "instruction": "Reagieren Sie auf die Situation: Ihr Nachbar feiert jede Nacht laut. Was tun Sie?",
+          "instruction": "Reagieren Sie: Ihr Nachbar ist jede Nacht laut. Was tun Sie?",
           "expected": [
-            "Gespraech",
+            "sprechen",
             "bitten",
-            "Ruhe",
-            "Polizei",
             "Loesung"
           ]
         }
