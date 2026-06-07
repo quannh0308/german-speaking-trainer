@@ -144,7 +144,15 @@ export async function getWeeklyScores(): Promise<WeeklyScoresResponse> {
 
 // --- Mock TTS ---
 
-export async function getTTS(_text: string): Promise<TTSResult> {
+export async function getTTS(text: string): Promise<TTSResult> {
+  // In local mode, use browser speech synthesis directly
+  if ('speechSynthesis' in window) {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'de-DE';
+    u.rate = 0.8;
+    speechSynthesis.speak(u);
+  }
   return { audioUrl: '' };
 }
 
@@ -172,7 +180,7 @@ export async function translate(text: string): Promise<TranslationResult> {
       for (const word of seg.words) {
         if (word.german.toLowerCase().replace(/[.,!?;:]$/, '') === text.toLowerCase().replace(/[.,!?;:]$/, '')) {
           const cleanWord = text.toLowerCase().replace(/[.,!?;:]$/, '');
-          return { translation: word.english || text, ipa: ipaMap[cleanWord] };
+          if (word.english) return { translation: word.english, ipa: ipaMap[cleanWord] }; break;
         }
       }
     }
