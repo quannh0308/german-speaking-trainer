@@ -88,7 +88,7 @@ export function listContent(filters?: ContentFilters): ContentListResponse {
   }
 
   const page = filters?.page ?? 1;
-  const pageSize = filters?.pageSize ?? 20;
+  const pageSize = filters?.pageSize ?? 9999;
   const start = (page - 1) * pageSize;
 
   return {
