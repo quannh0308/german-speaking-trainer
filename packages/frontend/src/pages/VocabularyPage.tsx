@@ -104,7 +104,7 @@ export default function VocabularyPage() {
                   if (selectedAnswer) return;
                   const correct = opt === (current.english || current.german);
                   setSelectedAnswer({ opt, correct });
-                  setTimeout(() => { handlePracticeAnswer(correct); setSelectedAnswer(null); setRevealed(false); }, 2000);
+                  
                 }} className={`w-full px-4 py-3 rounded-lg border text-left dark:text-white transition ${selectedAnswer?.opt === opt ? (selectedAnswer.correct ? 'bg-green-100 border-green-500 dark:bg-green-900/40' : 'bg-red-100 border-red-500 dark:bg-red-900/40') : selectedAnswer && opt === (current.english || current.german) ? 'bg-green-100 border-green-500 dark:bg-green-900/40' : 'border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'}`}>
                   {opt}
                 </button>
@@ -126,10 +126,12 @@ export default function VocabularyPage() {
               </form>
             ) : (
               <div>
-                <p className="text-lg text-green-700 dark:text-green-400 mb-4">Answer: {current.english || '(unknown)'}</p>
+                <p className="text-sm text-gray-500 mb-1">Correct answer:</p>
+                <p className="text-lg font-bold text-green-700 dark:text-green-400 mb-3">{current.english || "(unknown)"}</p>
+                <p className="text-sm text-gray-500 mb-2">Did you get it right?</p>
                 <div className="flex gap-3 justify-center">
-                  <button onClick={() => { if (selectedAnswer) return; handlePracticeAnswer(false); setRevealed(false); }} className="px-5 py-2 bg-red-100 text-red-700 rounded-lg">✗ Wrong</button>
-                  <button onClick={() => { if (selectedAnswer) return; handlePracticeAnswer(true); setRevealed(false); }} className="px-5 py-2 bg-green-100 text-green-700 rounded-lg">✓ Correct</button>
+                  <button onClick={() => setSelectedAnswer({ opt: "typed", correct: false })} className="px-5 py-2 bg-red-100 text-red-700 rounded-lg font-medium">u274c No</button>
+                  <button onClick={() => setSelectedAnswer({ opt: "typed", correct: true })} className="px-5 py-2 bg-green-100 text-green-700 rounded-lg font-medium">u2705 Yes</button>
                 </div>
               </div>
             )}
@@ -147,7 +149,7 @@ export default function VocabularyPage() {
                   if (selectedAnswer) return;
                   const correct = word === current.german;
                   setSelectedAnswer({ opt: word, correct });
-                  setTimeout(() => { handlePracticeAnswer(correct); setSelectedAnswer(null); setRevealed(false); }, 2000);
+                  
                 }} className={`px-4 py-3 rounded-lg border dark:text-white font-medium transition ${selectedAnswer?.opt === word ? (selectedAnswer.correct ? 'bg-green-100 border-green-500' : 'bg-red-100 border-red-500') : selectedAnswer && word === current.german ? 'bg-green-100 border-green-500' : 'border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'}`}>
                   {word}
                 </button>
@@ -163,10 +165,17 @@ export default function VocabularyPage() {
           </div>
         )}
         <div className="flex gap-4 justify-center mt-4">
-          <button onClick={() => { setSelectedAnswer(null); setRevealed(false); setFlashcardIdx(i => i + 1); }}
-            className="text-sm text-indigo-500 hover:underline">Skip u2192</button>
-          <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
-            className="text-sm text-gray-500 hover:underline">Cancel</button>
+          {selectedAnswer ? (
+            <button onClick={() => { handlePracticeAnswer(selectedAnswer.correct); setSelectedAnswer(null); setRevealed(false); }}
+              className="px-6 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">Next u2192</button>
+          ) : (
+            <>
+              <button onClick={() => { setSelectedAnswer(null); setRevealed(false); setFlashcardIdx(i => i + 1); }}
+                className="text-sm text-indigo-500 hover:underline">Skip</button>
+              <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
+                className="text-sm text-gray-500 hover:underline">Cancel</button>
+            </>
+          )}
         </div>
       </div>
     );
