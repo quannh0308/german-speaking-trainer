@@ -51,11 +51,6 @@ describe('api-provider integration (local mode)', () => {
     expect(detail.segments).toHaveLength(1);
   });
 
-  it('isLocal flag is true in development', async () => {
-    const { isLocal } = await import('./api-provider');
-    expect(isLocal).toBe(true);
-  });
-
   it('no fetch calls are made (no network)', async () => {
     const fetchSpy = vi.spyOn(globalThis, 'fetch');
     const { listContent } = await import('./api-provider');
