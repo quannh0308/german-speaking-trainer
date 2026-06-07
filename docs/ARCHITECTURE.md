@@ -390,7 +390,277 @@ All new features reuse existing infrastructure (DynamoDB tables + S3 + API Gatew
 
 ---
 
-## 7. Open Design Questions
+## 7. User Interaction Scenarios (Step-by-Step)
+
+These describe exactly how you (the learner) interact with the app, screen by screen.
+
+---
+
+### Scenario A: Daily Speaking Practice (existing, core flow)
+
+```
+1. Open app → Home screen shows:
+   - 🔥 Streak: 3 days
+   - 🎯 Daily goal: 0/5 done
+   - 📝 "12 words due for review" badge
+   - 📚 "Continue: Unit 2, Lesson 3" (if curriculum active)
+
+2. Tap "Browse Content" → Content list:
+   - Items sorted: unspoken on top (green "New" badge)
+   - Each card shows: German title + English subtitle + difficulty + progress bar
+   - Filter by topic: All | Food | Travel | Culture | Humor | Politics...
+
+3. Tap a card (e.g., "Im Café bestellen / Ordering at the Café") → SpeakingPlayer:
+   - See segment 1: "Guten Morgen! Einen Kaffee, bitte."
+   - English below: "Good morning! One coffee, please."
+   - ▶️ Play native audio (Daniel's voice)
+   - Tap any word → popup: translation + IPA pronunciation
+   - 🎤 Tap Record → speak the sentence → stop
+   - Score appears: 85/100 — word-by-word breakdown:
+     ✅ Guten (95) ✅ Morgen (90) ⚠️ Einen (70) ✅ Kaffee (88) ✅ bitte (92)
+   - Scoring method badge shows: [SageMaker] or [Bedrock] or [Browser]
+   - Words "Guten", "Morgen", "Einen", "Kaffee", "bitte" → added to vocabulary bank
+
+4. Complete all segments (3-5 per item) → Completion screen:
+   - Total score: 82/100
+   - ⭐ +15 XP earned
+   - 📝 "5 new words learned"
+   - 🎯 Daily goal: 1/5 done
+
+5. "Start Practice" button → Exercise session (PRE-GENERATED, instant load):
+   - Q1 (vocabulary): "What does 'Kaffee' mean?" → [Coffee / Tea / Juice / Water]
+   - Q2 (fill-blank): "Einen ___, bitte." → [Kaffee / Tee / Wasser]
+   - Q3 (listening): Play audio → "Which word did you hear?" → [Morgen / Abend / Nacht]
+   - Q4 (translation): "Translate: One coffee, please" → type "Einen Kaffee, bitte"
+   - Score: 4/4 → ⭐ +10 XP
+   - Wrong answers → automatically enter SRS review queue
+```
+
+---
+
+### Scenario B: Vocabulary SRS Review (new, P0)
+
+```
+1. Home screen → tap "12 words due" badge → Review Session:
+
+2. Card 1 appears:
+   - Front: "Frühstück" + 🔊 audio plays automatically
+   - (you think... or speak it out loud)
+
+3. Tap card → flip reveals:
+   - English: "Breakfast"
+   - IPA: /ˈfʁyːʃtʏk/
+   - Example: "Ich esse Frühstück um acht Uhr."
+   - Source: from "Mein Morgen" lesson
+
+4. Rate yourself:
+   [Again — 1min] [Hard — 10min] [Good — 1day] [Easy — 4days]
+   - Tap "Good" → next card
+
+5. After 12 cards → session complete:
+   - ⭐ +12 XP
+   - 🎯 Daily goal: 2/5 done
+   - "Next review: 3 words due in 10 minutes, 5 words due tomorrow"
+
+6. If you tap "Again" on a word → it comes back in 1 minute within same session
+```
+
+---
+
+### Scenario C: Grammar Drill (new, P0)
+
+```
+1. Tap Grammar tab → Topic picker:
+   - 🔵 Articles (der/die/das) — A1
+   - 🟢 Verb Conjugation — A1
+   - 🟡 Cases (Akkusativ) — A2
+   - 🔴 Word Order (V2) — A2
+   - Progress bar under each topic
+
+2. Tap "Articles" → Drill session (10 questions, PRE-GENERATED):
+
+3. Q1: Type B — Article drill:
+   - "___ Kaffee" → [der] [die] [das]
+   - Tap "der" → ✅ Correct!
+   - "der Kaffee (masculine — drinks are often masculine)"
+
+4. Q2: Type A — Fill blank:
+   - "Ich trinke ___ Kaffee." → [einen/eine/ein]
+   - Tap "einen" → ✅ (Akkusativ masculine)
+
+5. Q3: Type C — Sentence builder:
+   - Scrambled: [trinke / ich / morgens / Kaffee / immer]
+   - Drag to order: "Ich trinke morgens immer Kaffee"
+   - Or: "Morgens trinke ich immer Kaffee" (V2 — also accepted!)
+
+6. Session complete: 8/10 correct
+   - ⭐ +8 XP
+   - 🎯 Daily goal: 3/5 done
+   - 2 wrong answers → "einen" and word order → added to SRS queue
+```
+
+---
+
+### Scenario D: Dictation Practice (new, P1)
+
+```
+1. While in SpeakingPlayer → toggle "Dictation Mode" switch at top
+
+2. Audio plays segment: 🔊 "Im Dezember öffnen Weihnachtsmärkte ihre Türen."
+   - Text area appears (empty)
+   - No German text shown (hidden!)
+
+3. You type: "Im Dezember öfnen Weinachtsmarkte ire Türen."
+
+4. Tap Submit → Character diff:
+   ✅ "Im Dezember "
+   ❌ "öfnen" → "öffnen" (missing f)
+   ✅ " "
+   ❌ "Weinachtsmarkte" → "Weihnachtsmärkte" (missing h, ä)
+   ✅ " "
+   ❌ "ire" → "ihre" (missing h)
+   ✅ " Türen."
+
+5. Score: 85% character accuracy
+   - Replay button: 🔊 normal speed / 🐢 slow speed
+   - Option: try again → clear and retype
+
+6. ⭐ +5 XP | 🎯 Daily goal: 4/5 done
+```
+
+---
+
+### Scenario E: Guided Learning Path (new, P1)
+
+```
+1. Tap "My Journey" tab → vertical path:
+
+   ══════════════════════════════
+   🟢 UNIT 1: Greetings (A1)        ← COMPLETED
+      ✅ Hallo & Tschüss (speaking)
+      ✅ Sich vorstellen (speaking)
+      ✅ Grammar: sein/haben
+      ✅ Unit Test: 85%
+   ══════════════════════════════
+   🟡 UNIT 2: At the Café (A1)      ← CURRENT
+      ✅ Im Café bestellen (speaking)
+      ✅ Zahlen 1-20 (vocabulary)
+      ⬜ Grammar: Articles
+      🔒 Unit Test (complete lessons)
+   ══════════════════════════════
+   ⚪ UNIT 3: Daily Routine (A1)     ← LOCKED
+      🔒 Mein Morgen (speaking)
+      🔒 ...
+   ══════════════════════════════
+
+2. Tap current lesson "Grammar: Articles" → opens Grammar Drill (Scenario C)
+
+3. Complete it → lesson marked ✅ → Unit Test unlocks
+
+4. Pass Unit Test (70%+) → Unit 3 unlocks → celebration animation 🎉
+```
+
+---
+
+### Scenario F: Conversation Practice (new, P2)
+
+```
+1. Tap "Conversations" tab → scenario cards:
+   - 🛒 At the Supermarket (A1)
+   - ☕ At the Café (A1)
+   - 🚌 Buying a Ticket (A1)
+   - 🏥 At the Doctor (A2)
+   - 💼 Job Interview (B1)
+
+2. Tap "At the Café" → Dialog screen:
+   - NPC avatar (barista) appears
+   - 🔊 "Hallo! Was darf es sein?"
+   - Subtitle: "Hello! What can I get you?"
+
+3. Prompt appears: "Order a coffee and a cake"
+   - Suggested answer shown faintly: "Einen Kaffee und ein Stück Kuchen, bitte."
+   - 🎤 You speak your response
+
+4. Scoring:
+   - Pronunciation: 78/100
+   - Content match: ✅ (you said the right thing)
+   - Alternative accepted: "Ich hätte gerne einen Kaffee und Kuchen"
+
+5. NPC responds: 🔊 "Sehr gerne! Möchten Sie Milch im Kaffee?"
+   - Prompt: "Say yes, with milk please"
+   - ...continues 4-6 turns
+
+6. Dialog complete:
+   - Pronunciation avg: 80/100
+   - Fluency: 3/4 turns correct
+   - ⭐ +20 XP | 🎯 Daily goal: 5/5 done ← 🎉 GOAL MET!
+```
+
+---
+
+### Scenario G: End of Day (Gamification in action)
+
+```
+Home screen at end of day:
+  🔥 Streak: 4 days! (keep it going tomorrow)
+  🎯 Daily goal: 5/5 COMPLETE ✅
+  ⭐ Today: +70 XP (total: 1,310 XP)
+  📝 Words learned today: 12 (total: 156)
+  🏅 NEW BADGE: "Cafe Regular" — completed all café-related content
+
+  Tomorrow preview:
+  - 8 SRS words due
+  - Unit 2 test ready
+  - New content unlocked: "Deutsche Pünktlichkeit"
+```
+
+---
+
+## 8. Design Decision: Pre-Generated Exercises
+
+**DECISION:** All practice exercises are PRE-GENERATED at content creation time and stored in DynamoDB + local JSON.
+
+**Before (current — slow, expensive):**
+```
+User clicks Practice → POST /exercises/generate → Bedrock Claude (3-5s, $$) → DynamoDB → return
+```
+
+**After (target — instant, free):**
+```
+Content generation script → generates exercises alongside content → stored in data/exercises/{contentId}.json
+Deploy: sync:push → DynamoDB Exercises table
+Runtime: User clicks Practice → GET from DynamoDB (or localStorage) → instant
+```
+
+**Structure:**
+```json
+// data/exercises/easy-cafe-abc123.json
+{
+  "contentId": "easy-cafe-abc123",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        { "type": "vocabulary", "question": "What does 'Kaffee' mean?", "options": ["Coffee","Tea","Juice","Water"], "correctAnswer": "Coffee" },
+        { "type": "fill-blank", "sentence": "Einen ___, bitte.", "options": ["Kaffee","Tee","Wasser"], "correctAnswer": "Kaffee" },
+        { "type": "listening", "audioRef": "content/easy-cafe-abc123/seg-0.mp3", "question": "Which word?", "options": ["Morgen","Abend","Nacht"], "correctAnswer": "Morgen" }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [ /* different variation */ ]
+    }
+  ]
+}
+```
+
+Multiple sets per content item → randomly pick one at runtime → feels fresh without generation cost.
+
+**Fallback:** Keep the Bedrock runtime generator for NEW content that hasn't been pre-generated yet (e.g., user imports a custom YouTube video). But for the 202+ standard items, always use pre-generated.
+
+---
+
+## 9. Open Design Questions
 
 1. **SRS scope** — Review only vocabulary words? Or also grammar mistakes (wrong articles, wrong conjugations)?
    - Recommendation: BOTH. Wrong grammar answers → auto-create SRS card.
