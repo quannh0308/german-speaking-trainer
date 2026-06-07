@@ -59,7 +59,7 @@ function ContentScoreList({ scores }: ContentScoreListProps) {
                   {item.title || contentTitleMap[item.contentId] || item.contentId}
                 </span>
                 <span className="ml-2 text-sm text-gray-600">
-                  {item.totalScore} / {item.maxScore}
+                  {Math.round(item.totalScore)} / {item.maxScore}
                 </span>
               </div>
 

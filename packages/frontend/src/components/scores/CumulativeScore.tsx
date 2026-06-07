@@ -67,7 +67,7 @@ function CumulativeScore({ data }: CumulativeScoreProps) {
 
         {/* Score details */}
         <div className="flex flex-col">
-          <p className="text-4xl font-bold text-gray-900">{totalScore}</p>
+          <p className="text-4xl font-bold text-gray-900">{Math.round(totalScore)}</p>
           <p className="text-sm text-gray-500">
             of {totalMaxScore} possible points
           </p>
