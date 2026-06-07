@@ -9,7 +9,7 @@ interface DialogMeta {
   turns: { speaker: string }[];
 }
 
-const dialogFiles = import.meta.glob('/../../data/dialogs/*.json', { eager: true }) as Record<string, { default?: DialogMeta } & DialogMeta>;
+const dialogFiles = import.meta.glob('/data/dialogs/*.json', { eager: true }) as Record<string, { default?: DialogMeta } & DialogMeta>;
 
 function loadDialogs(): DialogMeta[] {
   return Object.values(dialogFiles).map(m => ('default' in m && m.default) ? m.default : m as DialogMeta);

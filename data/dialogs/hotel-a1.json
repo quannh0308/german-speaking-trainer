@@ -1,0 +1,17 @@
+{
+  "id": "dialog-hotel-a1",
+  "level": "A1",
+  "scenario": "At the Hotel",
+  "scenarioEmoji": "🏨",
+  "characters": [{ "name": "Rezeptionistin", "voice": "Hannah" }],
+  "turns": [
+    { "speaker": "npc", "german": "Willkommen! Haben Sie eine Reservierung?", "english": "Welcome! Do you have a reservation?" },
+    { "speaker": "user", "german": "Ja, auf den Namen Müller. Zwei Nächte.", "english": "Yes, under the name Müller. Two nights.", "prompt": "Confirm reservation for 2 nights", "expected": "Ja, auf den Namen Müller. Zwei Nächte.", "alternatives": ["Ja, Müller. Für zwei Nächte.", "Ich habe reserviert, Name Müller."] },
+    { "speaker": "npc", "german": "Zimmer 205, zweiter Stock. Frühstück ist von sieben bis zehn.", "english": "Room 205, second floor. Breakfast is from seven to ten." },
+    { "speaker": "user", "german": "Wo ist das Frühstück?", "english": "Where is breakfast?", "prompt": "Ask where breakfast is served", "expected": "Wo ist das Frühstück?", "alternatives": ["In welchem Raum ist das Frühstück?", "Wo kann ich frühstücken?"] },
+    { "speaker": "npc", "german": "Im Erdgeschoss, gleich links. Brauchen Sie noch etwas?", "english": "On the ground floor, just to the left. Do you need anything else?" },
+    { "speaker": "user", "german": "Kann ich ein extra Handtuch bekommen?", "english": "Can I get an extra towel?", "prompt": "Request an extra towel", "expected": "Kann ich ein extra Handtuch bekommen?", "alternatives": ["Haben Sie noch ein Handtuch?", "Ich brauche noch ein Handtuch, bitte."] },
+    { "speaker": "npc", "german": "Natürlich, ich bringe es gleich aufs Zimmer. Hier ist Ihr Schlüssel.", "english": "Of course, I'll bring it to the room right away. Here is your key." },
+    { "speaker": "user", "german": "Danke schön! Um wie viel Uhr ist Checkout?", "english": "Thank you! What time is checkout?", "prompt": "Ask about checkout time", "expected": "Danke schön! Um wie viel Uhr ist Checkout?", "alternatives": ["Wann muss ich auschecken?", "Bis wann muss ich das Zimmer verlassen?"] }
+  ]
+}

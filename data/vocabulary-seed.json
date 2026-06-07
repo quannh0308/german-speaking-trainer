@@ -1,32 +1,189 @@
 [
   {
-    "german": "Guten",
-    "english": "Good",
+    "german": "Abend",
+    "english": "the evening",
+    "contentId": "easy-daily-8c5f375e",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Aber",
+    "english": "but",
+    "contentId": "v2-culture-76b8eb53",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "Alle",
+    "english": "All",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "alles",
+    "english": "all",
     "contentId": "sample-daily-001"
   },
   {
-    "german": "Tag",
-    "english": "day",
+    "german": "alt",
+    "english": "old",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "an",
+    "english": "at/on",
+    "contentId": "v2-culture-641b90fe",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "ändern",
+    "english": "to change",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "antworten",
+    "english": "to answer",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Arbeit",
+    "english": "the work",
+    "contentId": "easy-political-0ed448a9",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "arbeiten",
+    "english": "to work",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "auch",
+    "english": "also",
     "contentId": "sample-daily-001"
   },
   {
-    "german": "ich",
-    "english": "I",
+    "german": "auf",
+    "english": "on/onto",
+    "contentId": "easy-culture-608a0289",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "Auge",
+    "english": "the eye",
+    "contentId": "v2-culture-ae85a0b2",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Bahnhof",
+    "english": "the train station",
+    "contentId": "easy-travel-8a9f0b82",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "bauen",
+    "english": "to build",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Baum",
+    "english": "the tree",
+    "contentId": "easy-science-1fd20251",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "beginnen",
+    "english": "to begin",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "bekommen",
+    "english": "to receive",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Bett",
+    "english": "the bed",
+    "contentId": "v2-travel-dd3ccb27",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "bevor",
+    "english": "before",
+    "contentId": "dictionary",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "bezahlen",
+    "english": "pay",
     "contentId": "sample-daily-001"
   },
   {
-    "german": "möchte",
-    "english": "would like",
-    "contentId": "sample-daily-001"
+    "german": "Bild",
+    "english": "the picture",
+    "contentId": "v2-culture-ae85a0b2",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "billig",
+    "english": "cheap",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "bis",
+    "english": "until/to",
+    "contentId": "v2-daily-2aa5485f",
+    "partOfSpeech": "preposition"
   },
   {
     "german": "bitte",
     "english": "please",
-    "contentId": "sample-daily-001"
+    "contentId": "easy-travel-04a463a5",
+    "partOfSpeech": "adverb"
   },
   {
-    "german": "zwei",
-    "english": "two",
+    "german": "bitten",
+    "english": "to ask/request",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "bleiben",
+    "english": "to stay/remain",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Blume",
+    "english": "the flower",
+    "contentId": "easy-science-d831627e",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "böse",
+    "english": "angry/evil",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "brauchen",
+    "english": "to need",
+    "contentId": "easy-political-43ac26a7",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "bringen",
+    "english": "to bring",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Brot",
+    "english": "bread",
     "contentId": "sample-daily-001"
   },
   {
@@ -35,233 +192,8 @@
     "contentId": "sample-daily-001"
   },
   {
-    "german": "und",
-    "english": "and",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "ein",
-    "english": "a",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Brot",
-    "english": "bread",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Haben",
-    "english": "Have",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Sie",
-    "english": "you",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "auch",
-    "english": "also",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "frische",
-    "english": "fresh",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Milch",
-    "english": "milk",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Die",
-    "english": "It",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "kostet",
-    "english": "costs",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "einen",
-    "english": "one",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Euro",
-    "english": "euro",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "fünfzig",
-    "english": "fifty",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Danke",
-    "english": "Thank",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "schön",
-    "english": "you",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "das",
-    "english": "that",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "ist",
-    "english": "is",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "alles",
-    "english": "all",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Kann",
-    "english": "Can",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "mit",
-    "english": "by",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Karte",
-    "english": "card",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "bezahlen",
-    "english": "pay",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Der",
-    "english": "The",
-    "contentId": "sample-political-001"
-  },
-  {
     "german": "Bundestag",
     "english": "Bundestag",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Parlament",
-    "english": "parliament",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "von",
-    "english": "of",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Deutschland",
-    "english": "Germany",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Hier",
-    "english": "Here",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "machen",
-    "english": "make",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Politiker",
-    "english": "politicians",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "neue",
-    "english": "new",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Gesetze",
-    "english": "laws",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Heute",
-    "english": "Today",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "sprechen",
-    "english": "speak",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "wir",
-    "english": "we",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "über",
-    "english": "about",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Klimagesetz",
-    "english": "climate law",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Es",
-    "english": "It",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "sehr",
-    "english": "very",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "wichtig",
-    "english": "important",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "für",
-    "english": "for",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Umwelt",
-    "english": "environment",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Alle",
-    "english": "All",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "Parteien",
-    "english": "parties",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "müssen",
-    "english": "must",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "zusammenarbeiten",
-    "english": "work together",
     "contentId": "sample-political-001"
   },
   {
@@ -270,9 +202,682 @@
     "contentId": "sample-political-001"
   },
   {
-    "german": "wollen",
-    "english": "want",
+    "german": "Danke",
+    "english": "Thank",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "dann",
+    "english": "then",
+    "contentId": "dictionary",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "das",
+    "english": "that",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "das Auge",
+    "english": "the eye",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Auto",
+    "english": "the car",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Beispiel",
+    "english": "the example",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Bett",
+    "english": "the bed",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Bild",
+    "english": "the picture",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Buch",
+    "english": "the book",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Ende",
+    "english": "the end",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Essen",
+    "english": "the food/meal",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Fenster",
+    "english": "the window",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Feuer",
+    "english": "the fire",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Geld",
+    "english": "the money",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Geschenk",
+    "english": "the gift",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Gesicht",
+    "english": "the face",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Haar",
+    "english": "the hair",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Haus",
+    "english": "the house",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Herz",
+    "english": "the heart",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Jahr",
+    "english": "the year",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Kind",
+    "english": "the child",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Krankenhaus",
+    "english": "the hospital",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Land",
+    "english": "the country/land",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Leben",
+    "english": "the life",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Licht",
+    "english": "the light",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Mädchen",
+    "english": "the girl",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Meer",
+    "english": "the sea",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Problem",
+    "english": "the problem",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Restaurant",
+    "english": "the restaurant",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Spiel",
+    "english": "the game",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Stück",
+    "english": "the piece",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Telefon",
+    "english": "the telephone",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Tier",
+    "english": "the animal",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Wasser",
+    "english": "the water",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Wort",
+    "english": "the word",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "das Zimmer",
+    "english": "the room",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "dass",
+    "english": "that",
+    "contentId": "dictionary",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "denken",
+    "english": "to think",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Der",
+    "english": "The",
     "contentId": "sample-political-001"
+  },
+  {
+    "german": "der Abend",
+    "english": "the evening",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Anfang",
+    "english": "the beginning",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Arzt",
+    "english": "the doctor",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Bahnhof",
+    "english": "the train station",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Baum",
+    "english": "the tree",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Berg",
+    "english": "the mountain",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Brief",
+    "english": "the letter",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Bruder",
+    "english": "the brother",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Film",
+    "english": "the film/movie",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Flughafen",
+    "english": "the airport",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Freund",
+    "english": "the friend",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Fuß",
+    "english": "the foot",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Garten",
+    "english": "the garden",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Himmel",
+    "english": "the sky/heaven",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Hund",
+    "english": "the dog",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Kopf",
+    "english": "the head",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Lehrer",
+    "english": "the teacher",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Mann",
+    "english": "the man",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Markt",
+    "english": "the market",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Mensch",
+    "english": "the human/person",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Morgen",
+    "english": "the morning",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Name",
+    "english": "the name",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Platz",
+    "english": "the place/square",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Regen",
+    "english": "the rain",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Schlüssel",
+    "english": "the key",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Sohn",
+    "english": "the son",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Stuhl",
+    "english": "the chair",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Tag",
+    "english": "the day",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Teil",
+    "english": "the part",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Tisch",
+    "english": "the table",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Tod",
+    "english": "the death",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Vater",
+    "english": "the father",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Weg",
+    "english": "the way/path",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "der Zug",
+    "english": "the train",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Deutschland",
+    "english": "Germany",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Die",
+    "english": "It",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "die Antwort",
+    "english": "the answer",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Arbeit",
+    "english": "the work",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Blume",
+    "english": "the flower",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Brücke",
+    "english": "the bridge",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Erde",
+    "english": "the earth",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Familie",
+    "english": "the family",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Frage",
+    "english": "the question",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Frau",
+    "english": "the woman",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Geschichte",
+    "english": "the story/history",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Hand",
+    "english": "the hand",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Katze",
+    "english": "the cat",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Kirche",
+    "english": "the church",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Klasse",
+    "english": "the class",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Küche",
+    "english": "the kitchen",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Liebe",
+    "english": "the love",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Luft",
+    "english": "the air",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Musik",
+    "english": "the music",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Mutter",
+    "english": "the mother",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Nacht",
+    "english": "the night",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Reise",
+    "english": "the journey",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Schule",
+    "english": "the school",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Schwester",
+    "english": "the sister",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Seite",
+    "english": "the side/page",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Sonne",
+    "english": "the sun",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Sprache",
+    "english": "the language",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Stadt",
+    "english": "the city",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Straße",
+    "english": "the street",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Tochter",
+    "english": "the daughter",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Tür",
+    "english": "the door",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Uhr",
+    "english": "the clock/watch",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Welt",
+    "english": "the world",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Zeit",
+    "english": "the time",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "die Zeitung",
+    "english": "the newspaper",
+    "contentId": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "dort",
+    "english": "there",
+    "contentId": "dictionary",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "Du",
+    "english": "you (informal)",
+    "contentId": "easy-daily-689f3e45",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "dunkel",
+    "english": "dark",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "durch",
+    "english": "through",
+    "contentId": "easy-sports-260eb066",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "dürfen",
+    "english": "to be allowed to",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "ein",
+    "english": "a",
+    "contentId": "sample-daily-001"
   },
   {
     "german": "eine",
@@ -280,13 +885,1326 @@
     "contentId": "sample-political-001"
   },
   {
+    "german": "einen",
+    "english": "one",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "einfach",
+    "english": "simple/easy",
+    "contentId": "v2-philosophy-bddcf4c0",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Er",
+    "english": "he",
+    "contentId": "easy-sports-2999ac64",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "Erde",
+    "english": "the earth",
+    "contentId": "v2-science-0b71bab3",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "erklären",
+    "english": "to explain",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "erreichen",
+    "english": "to reach/achieve",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "es",
+    "english": "it",
+    "contentId": "easy-culture-608a0289",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "essen",
+    "english": "to eat",
+    "contentId": "easy-culture-53310395",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Euro",
+    "english": "euro",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "fahren",
+    "english": "to drive/travel",
+    "contentId": "easy-sports-49e88192",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "fallen",
+    "english": "to fall",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "falsch",
+    "english": "wrong/false",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Fenster",
+    "english": "the window",
+    "contentId": "v2-humor-38821c09",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "fertig",
+    "english": "ready/finished",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Film",
+    "english": "the film/movie",
+    "contentId": "v2-culture-033c26df",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "finden",
+    "english": "to find",
+    "contentId": "v2-science-4851931e",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Flughafen",
+    "english": "the airport",
+    "contentId": "v2-travel-daeadcf4",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "folgen",
+    "english": "to follow",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Fragen",
+    "english": "to ask",
+    "contentId": "v2-science-495a0a8b",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "frei",
+    "english": "free",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Freund",
+    "english": "the friend",
+    "contentId": "easy-sports-1c3ac663",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "frische",
+    "english": "fresh",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "früh",
+    "english": "early",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "fühlen",
+    "english": "to feel",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "führen",
+    "english": "to lead",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "fünfzig",
+    "english": "fifty",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "für",
+    "english": "for",
+    "contentId": "easy-food-2839f7f7",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "geben",
+    "english": "to give",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "gefährlich",
+    "english": "dangerous",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "gegen",
+    "english": "against",
+    "contentId": "dictionary",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "gehen",
+    "english": "to go",
+    "contentId": "v2-travel-b51f5d6b",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Geld",
+    "english": "the money",
+    "contentId": "easy-political-43ac26a7",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "gern",
+    "english": "gladly/willingly",
+    "contentId": "easy-daily-9255af20",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "Gesetze",
+    "english": "laws",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Gesicht",
+    "english": "the face",
+    "contentId": "v2-technology-3b833b20",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Gestern",
+    "english": "yesterday",
+    "contentId": "v2-science-2c328af0",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "gesund",
+    "english": "healthy",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "gewinnen",
+    "english": "to win",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "glauben",
+    "english": "to believe",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "glücklich",
+    "english": "happy",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "groß",
+    "english": "big/tall",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "gut",
+    "english": "good",
+    "contentId": "easy-food-83998151",
+    "partOfSpeech": "adjective"
+  },
+  {
     "german": "gute",
     "english": "good",
     "contentId": "sample-political-001"
   },
   {
+    "german": "Guten",
+    "english": "Good",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "haben",
+    "english": "to have",
+    "contentId": "easy-culture-566e9b6b",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "halten",
+    "english": "to hold/stop",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Hand",
+    "english": "the hand",
+    "contentId": "v2-sports-33be437d",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Haus",
+    "english": "the house",
+    "contentId": "v2-humor-03ee8c29",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "heiß",
+    "english": "hot",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "heißen",
+    "english": "to be called",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "helfen",
+    "english": "to help",
+    "contentId": "easy-technology-81dc8845",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "hell",
+    "english": "bright/light",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "heute",
+    "english": "today",
+    "contentId": "easy-daily-510304f7",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "Hier",
+    "english": "Here",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Himmel",
+    "english": "the sky/heaven",
+    "contentId": "easy-daily-7899da2c",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "hinter",
+    "english": "behind",
+    "contentId": "dictionary",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "Hund",
+    "english": "the dog",
+    "contentId": "v2-science-56807a1a",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Ich",
+    "english": "I",
+    "contentId": "easy-daily-510304f7",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "ihr",
+    "english": "you (plural)",
+    "contentId": "dictionary",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "immer",
+    "english": "always",
+    "contentId": "v2-philosophy-06f5681f",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "in",
+    "english": "in/into",
+    "contentId": "easy-culture-00f7f326",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "interessant",
+    "english": "interesting",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "ist",
+    "english": "is",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "ja",
+    "english": "yes",
+    "contentId": "dictionary",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "Jahr",
+    "english": "the year",
+    "contentId": "v2-political-c28d7f60",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Jetzt",
+    "english": "now",
+    "contentId": "v2-philosophy-a5761bb1",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "jung",
+    "english": "young",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "kalt",
+    "english": "cold",
+    "contentId": "easy-science-9ce566a4",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Kann",
+    "english": "Can",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "Karte",
+    "english": "card",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "Katze",
+    "english": "the cat",
+    "contentId": "easy-science-437e758b",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "kaufen",
+    "english": "to buy",
+    "contentId": "easy-culture-ced52b81",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "kennen",
+    "english": "to know (person)",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Kind",
+    "english": "the child",
+    "contentId": "easy-science-fe796018",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Kirche",
+    "english": "the church",
+    "contentId": "easy-travel-98c19404",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "klein",
+    "english": "small",
+    "contentId": "v2-science-90114ff3",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Klimagesetz",
+    "english": "climate law",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "kommen",
+    "english": "to come",
+    "contentId": "v2-political-dba96b5c",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "können",
+    "english": "to be able to",
+    "contentId": "v2-philosophy-b265d262",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Kopf",
+    "english": "the head",
+    "contentId": "easy-science-baeb62c5",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "kostet",
+    "english": "costs",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "krank",
+    "english": "sick",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "kurz",
+    "english": "short",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Land",
+    "english": "the country/land",
+    "contentId": "easy-political-9a58e069",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "lang",
+    "english": "long",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "langsam",
+    "english": "slow",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "lassen",
+    "english": "to let/leave",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "laufen",
+    "english": "to run/walk",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "laut",
+    "english": "loud",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "leben",
+    "english": "to live",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "leer",
+    "english": "empty",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "legen",
+    "english": "to lay/put",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "leicht",
+    "english": "light/easy",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "leise",
+    "english": "quiet",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "lernen",
+    "english": "to learn",
+    "contentId": "v2-sports-33be437d",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "lesen",
+    "english": "to read",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Liebe",
+    "english": "the love",
+    "contentId": "v2-philosophy-a75ea9b7",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "liegen",
+    "english": "to lie/be located",
+    "contentId": "v2-science-757e36cb",
+    "partOfSpeech": "verb"
+  },
+  {
     "german": "Lösung",
     "english": "solution",
     "contentId": "sample-political-001"
+  },
+  {
+    "german": "Luft",
+    "english": "the air",
+    "contentId": "v2-humor-38821c09",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "machen",
+    "english": "to make/do",
+    "contentId": "easy-political-42194c00",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Manchmal",
+    "english": "sometimes",
+    "contentId": "v2-philosophy-a75ea9b7",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "Milch",
+    "english": "milk",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "mit",
+    "english": "with",
+    "contentId": "easy-food-83998151",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "möchte",
+    "english": "would like",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "mögen",
+    "english": "to like",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "möglich",
+    "english": "possible",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Morgen",
+    "english": "tomorrow",
+    "contentId": "easy-science-fe796018",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "müde",
+    "english": "tired",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Musik",
+    "english": "the music",
+    "contentId": "easy-culture-00f7f326",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "müssen",
+    "english": "must",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Mutter",
+    "english": "the mother",
+    "contentId": "easy-daily-8c5f375e",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "nach",
+    "english": "after/to",
+    "contentId": "easy-daily-a0128dc0",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "nachdem",
+    "english": "after",
+    "contentId": "dictionary",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "Nacht",
+    "english": "the night",
+    "contentId": "v2-science-757e36cb",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "nah",
+    "english": "near/close",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Name",
+    "english": "the name",
+    "contentId": "v2-technology-d12903d2",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Neben",
+    "english": "next to",
+    "contentId": "v2-food-7f90cab4",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "nehmen",
+    "english": "to take",
+    "contentId": "v2-humor-542228c7",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "nein",
+    "english": "no",
+    "contentId": "dictionary",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "nett",
+    "english": "nice/kind",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "neu",
+    "english": "new",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "neue",
+    "english": "new",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "nicht",
+    "english": "not",
+    "contentId": "v2-culture-ae85a0b2",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "nie",
+    "english": "never",
+    "contentId": "dictionary",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "noch",
+    "english": "still/yet",
+    "contentId": "v2-food-b8861251",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "nur",
+    "english": "only",
+    "contentId": "v2-food-7f90cab4",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "obwohl",
+    "english": "although",
+    "contentId": "dictionary",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "oder",
+    "english": "or",
+    "contentId": "easy-political-42194c00",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "offen",
+    "english": "open",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "öffnen",
+    "english": "to open",
+    "contentId": "easy-culture-00f7f326",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "oft",
+    "english": "often",
+    "contentId": "v2-political-65fe83c2",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "ohne",
+    "english": "without",
+    "contentId": "dictionary",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "Parlament",
+    "english": "parliament",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Parteien",
+    "english": "parties",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Politiker",
+    "english": "politicians",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Regen",
+    "english": "the rain",
+    "contentId": "easy-daily-ae9a8d2d",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Reise",
+    "english": "the journey",
+    "contentId": "v2-travel-53061654",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "Restaurant",
+    "english": "the restaurant",
+    "contentId": "v2-food-49b80189",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "richtig",
+    "english": "correct/right",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "rufen",
+    "english": "to call/shout",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "sagen",
+    "english": "to say",
+    "contentId": "v2-science-2c328af0",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "schlafen",
+    "english": "to sleep",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "schlecht",
+    "english": "bad",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "schließen",
+    "english": "to close",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "schnell",
+    "english": "fast",
+    "contentId": "easy-technology-f7542bf0",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "schon",
+    "english": "already",
+    "contentId": "v2-daily-f72708c6",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "schön",
+    "english": "you",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "schreiben",
+    "english": "to write",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "schwach",
+    "english": "weak",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "schwer",
+    "english": "heavy/difficult",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Schwester",
+    "english": "the sister",
+    "contentId": "easy-daily-510304f7",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "schwierig",
+    "english": "difficult",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "sehen",
+    "english": "to see",
+    "contentId": "easy-travel-8a9f0b82",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "sehr",
+    "english": "very",
+    "contentId": "easy-culture-566e9b6b",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "sein",
+    "english": "to be",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "seit",
+    "english": "since/for (time)",
+    "contentId": "v2-humor-03ee8c29",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "setzen",
+    "english": "to set/place",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "sicher",
+    "english": "safe/certain",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Sie",
+    "english": "she/they",
+    "contentId": "easy-culture-ced52b81",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "sollen",
+    "english": "to should",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Sonne",
+    "english": "the sun",
+    "contentId": "easy-science-1fd20251",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "spät",
+    "english": "late",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Spiel",
+    "english": "the game",
+    "contentId": "easy-technology-6f270417",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "spielen",
+    "english": "to play",
+    "contentId": "easy-culture-00f7f326",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Sprache",
+    "english": "the language",
+    "contentId": "v2-humor-88d2bf0f",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "sprechen",
+    "english": "speak",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Stadt",
+    "english": "the city",
+    "contentId": "v2-travel-b51f5d6b",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "stark",
+    "english": "strong",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "stehen",
+    "english": "to stand",
+    "contentId": "v2-food-53fce2ad",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Stück",
+    "english": "the piece",
+    "contentId": "v2-food-b8861251",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "suchen",
+    "english": "to search",
+    "contentId": "v2-philosophy-ebd9b19e",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Tag",
+    "english": "the day",
+    "contentId": "easy-sports-50de571c",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "teuer",
+    "english": "expensive",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Tochter",
+    "english": "the daughter",
+    "contentId": "easy-daily-689f3e45",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "tragen",
+    "english": "to carry/wear",
+    "contentId": "easy-culture-ce48192f",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "traurig",
+    "english": "sad",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "trinken",
+    "english": "to drink",
+    "contentId": "easy-culture-53310395",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "über",
+    "english": "over/about",
+    "contentId": "easy-science-28d71a7f",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "Uhr",
+    "english": "the clock/watch",
+    "contentId": "easy-daily-8c5f375e",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "um",
+    "english": "around/at (time)",
+    "contentId": "easy-daily-8c5f375e",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "Umwelt",
+    "english": "environment",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "und",
+    "english": "and",
+    "contentId": "easy-culture-00f7f326",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "unter",
+    "english": "under",
+    "contentId": "dictionary",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "Vater",
+    "english": "the father",
+    "contentId": "easy-daily-f436d27b",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "vergessen",
+    "english": "to forget",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "verlieren",
+    "english": "to lose",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "verstehen",
+    "english": "to understand",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "versuchen",
+    "english": "to try",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Vielleicht",
+    "english": "maybe/perhaps",
+    "contentId": "v2-philosophy-ebd9b19e",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "voll",
+    "english": "full",
+    "contentId": "dictionary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "von",
+    "english": "from/of",
+    "contentId": "easy-travel-35b6fb6e",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "Vor",
+    "english": "before/in front of",
+    "contentId": "v2-humor-03ee8c29",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "während",
+    "english": "while/during",
+    "contentId": "dictionary",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "wann",
+    "english": "when",
+    "contentId": "v2-philosophy-a75ea9b7",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "warm",
+    "english": "warm",
+    "contentId": "v2-science-757e36cb",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "warten",
+    "english": "to wait",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Warum",
+    "english": "why",
+    "contentId": "v2-technology-faf62a2c",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "was",
+    "english": "what",
+    "contentId": "v2-culture-ae85a0b2",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "Wasser",
+    "english": "the water",
+    "contentId": "easy-science-25d07271",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "weg",
+    "english": "the way/path",
+    "contentId": "v2-technology-3b833b20",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "weil",
+    "english": "because",
+    "contentId": "dictionary",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "weit",
+    "english": "far/wide",
+    "contentId": "v2-technology-3b833b20",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "Welt",
+    "english": "the world",
+    "contentId": "v2-philosophy-8c891676",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "wenn",
+    "english": "if/when",
+    "contentId": "dictionary",
+    "partOfSpeech": "conjunction"
+  },
+  {
+    "german": "Wer",
+    "english": "who",
+    "contentId": "v2-food-b8861251",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "werden",
+    "english": "to become",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "wichtig",
+    "english": "important",
+    "contentId": "easy-political-64146543",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "german": "wie",
+    "english": "how",
+    "contentId": "v2-food-7f90cab4",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "wieder",
+    "english": "again",
+    "contentId": "v2-culture-0a3a9272",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "wir",
+    "english": "we",
+    "contentId": "easy-culture-0a2587ba",
+    "partOfSpeech": "pronoun"
+  },
+  {
+    "german": "wissen",
+    "english": "to know (fact)",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Wo",
+    "english": "where",
+    "contentId": "easy-travel-04a463a5",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "wollen",
+    "english": "want",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "Wort",
+    "english": "the word",
+    "contentId": "v2-culture-56dde9f1",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "zeigen",
+    "english": "to show",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Zeit",
+    "english": "the time",
+    "contentId": "v2-daily-475c2c4d",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "ziehen",
+    "english": "to pull/move",
+    "contentId": "dictionary",
+    "partOfSpeech": "verb"
+  },
+  {
+    "german": "Zimmer",
+    "english": "the room",
+    "contentId": "easy-travel-1c66c19d",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "zu",
+    "english": "to",
+    "contentId": "easy-culture-c9c868a7",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "german": "Zug",
+    "english": "the train",
+    "contentId": "easy-travel-04a463a5",
+    "partOfSpeech": "noun"
+  },
+  {
+    "german": "zusammen",
+    "english": "together",
+    "contentId": "easy-culture-00f7f326",
+    "partOfSpeech": "adverb"
+  },
+  {
+    "german": "zusammenarbeiten",
+    "english": "work together",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "zwei",
+    "english": "two",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "zwischen",
+    "english": "between",
+    "contentId": "dictionary",
+    "partOfSpeech": "preposition"
   }
 ]

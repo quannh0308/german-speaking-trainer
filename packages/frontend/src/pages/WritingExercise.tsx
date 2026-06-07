@@ -11,7 +11,7 @@ const exerciseFiles = import.meta.glob<{ default: Exercise[] }>(
   '/data/writing/*.json',
   { eager: true }
 );
-const allExercises: Exercise[] = Object.values(exerciseFiles).flatMap(m => m.default);
+const allExercises: Exercise[] = Object.values(exerciseFiles).flatMap(m => (m as any).default ?? m);
 
 const STORAGE_KEY = 'writing_scores';
 

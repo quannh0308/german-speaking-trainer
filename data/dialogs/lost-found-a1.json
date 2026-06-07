@@ -1,0 +1,17 @@
+{
+  "id": "dialog-lost-found-a1",
+  "level": "A1",
+  "scenario": "Lost and Found",
+  "scenarioEmoji": "🔍",
+  "characters": [{ "name": "Mitarbeiter", "voice": "Daniel" }],
+  "turns": [
+    { "speaker": "npc", "german": "Fundbüro, guten Tag. Was kann ich für Sie tun?", "english": "Lost and found, hello. What can I do for you?" },
+    { "speaker": "user", "german": "Ich habe meinen Rucksack verloren. Im Bus Linie sieben.", "english": "I lost my backpack. On bus line seven.", "prompt": "Report losing your backpack on bus 7", "expected": "Ich habe meinen Rucksack verloren. Im Bus Linie sieben.", "alternatives": ["Mein Rucksack ist weg. Im Bus Nummer sieben.", "Ich habe im Bus 7 meinen Rucksack vergessen."] },
+    { "speaker": "npc", "german": "Wann war das ungefähr?", "english": "When was that approximately?" },
+    { "speaker": "user", "german": "Heute Morgen, gegen acht Uhr.", "english": "This morning, around eight o'clock.", "prompt": "Say this morning around 8", "expected": "Heute Morgen, gegen acht Uhr.", "alternatives": ["Heute früh um acht.", "So gegen acht Uhr heute Morgen."] },
+    { "speaker": "npc", "german": "Wie sieht der Rucksack aus?", "english": "What does the backpack look like?" },
+    { "speaker": "user", "german": "Er ist blau und hat einen roten Streifen. Nicht sehr groß.", "english": "It's blue with a red stripe. Not very big.", "prompt": "Describe: blue with red stripe, not big", "expected": "Er ist blau und hat einen roten Streifen. Nicht sehr groß.", "alternatives": ["Ein kleiner blauer Rucksack mit rotem Streifen.", "Blau, mit rot, und er ist klein."] },
+    { "speaker": "npc", "german": "Wir haben einen blauen Rucksack hier. Können Sie morgen vorbeikommen?", "english": "We have a blue backpack here. Can you come by tomorrow?" },
+    { "speaker": "user", "german": "Ja, morgen komme ich! Brauche ich meinen Ausweis?", "english": "Yes, I'll come tomorrow! Do I need my ID?", "prompt": "Confirm and ask about ID", "expected": "Ja, morgen komme ich! Brauche ich meinen Ausweis?", "alternatives": ["Super! Muss ich etwas mitbringen?", "Toll, ich komme morgen. Brauche ich den Personalausweis?"] }
+  ]
+}

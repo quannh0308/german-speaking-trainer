@@ -1,8 +1,8 @@
 import { useNavigate } from 'react-router-dom';
 import { useExamProgress } from '../hooks/useExamProgress';
-import examData from '../../../../data/exams/goethe-a1-mock-1.json';
 
-const exams = [examData];
+const examModules = import.meta.glob('/data/exams/*.json', { eager: true });
+const exams = Object.values(examModules).map((m: any) => m.default || m);
 
 function ExamsPage() {
   const navigate = useNavigate();
@@ -33,7 +33,7 @@ function ExamsPage() {
                 </div>
                 <div className="flex items-center gap-4 mt-2 text-sm text-gray-500 dark:text-gray-400">
                   <span>⏱ {exam.timeLimit} min</span>
-                  <span>📝 {exam.sections.reduce((t, s) => t + s.questions.length, 0)} questions</span>
+                  <span>📝 {exam.sections.reduce((t: number, s: any) => t + s.questions.length, 0)} questions</span>
                   {best !== null && <span>🏆 Best: {best}%</span>}
                   {count > 0 && <span>🔄 {count} attempt{count > 1 ? 's' : ''}</span>}
                 </div>

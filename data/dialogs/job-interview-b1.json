@@ -1,0 +1,17 @@
+{
+  "id": "dialog-job-interview-b1",
+  "level": "B1",
+  "scenario": "Job Interview",
+  "scenarioEmoji": "💼",
+  "characters": [{ "name": "Personalchefin", "voice": "Hannah" }],
+  "turns": [
+    { "speaker": "npc", "german": "Willkommen! Erzählen Sie mir bitte etwas über sich.", "english": "Welcome! Please tell me something about yourself." },
+    { "speaker": "user", "german": "Ich heiße Anna und habe drei Jahre Erfahrung im Marketing.", "english": "My name is Anna and I have three years of experience in marketing.", "prompt": "Introduce yourself with experience", "expected": "Ich heiße Anna und habe drei Jahre Erfahrung im Marketing.", "alternatives": ["Mein Name ist Anna. Ich arbeite seit drei Jahren im Marketing.", "Ich bin Anna und bringe drei Jahre Marketingerfahrung mit."] },
+    { "speaker": "npc", "german": "Interessant. Warum möchten Sie die Stelle wechseln?", "english": "Interesting. Why do you want to change positions?" },
+    { "speaker": "user", "german": "Ich suche eine neue Herausforderung und möchte mehr Verantwortung übernehmen.", "english": "I'm looking for a new challenge and want to take on more responsibility.", "prompt": "Explain wanting more challenge and responsibility", "expected": "Ich suche eine neue Herausforderung und möchte mehr Verantwortung übernehmen.", "alternatives": ["Ich möchte mich weiterentwickeln.", "Ich suche mehr Verantwortung in einer größeren Firma."] },
+    { "speaker": "npc", "german": "Was sind Ihre größten Stärken?", "english": "What are your greatest strengths?" },
+    { "speaker": "user", "german": "Ich bin sehr organisiert und arbeite gut im Team.", "english": "I am very organized and work well in a team.", "prompt": "Mention organization and teamwork", "expected": "Ich bin sehr organisiert und arbeite gut im Team.", "alternatives": ["Meine Stärken sind Teamarbeit und Organisation.", "Ich kann gut organisieren und im Team arbeiten."] },
+    { "speaker": "npc", "german": "Wann könnten Sie frühestens anfangen?", "english": "When could you start at the earliest?" },
+    { "speaker": "user", "german": "Ich habe eine Kündigungsfrist von einem Monat. Also ab dem ersten August.", "english": "I have a notice period of one month. So from August first.", "prompt": "Mention one-month notice period", "expected": "Ich habe eine Kündigungsfrist von einem Monat. Also ab dem ersten August.", "alternatives": ["In einem Monat kann ich anfangen.", "Nach meiner Kündigungsfrist, ab August."] }
+  ]
+}

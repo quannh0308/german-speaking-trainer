@@ -1,0 +1,17 @@
+{
+  "id": "dialog-pharmacy-a1",
+  "level": "A1",
+  "scenario": "At the Pharmacy",
+  "scenarioEmoji": "💊",
+  "characters": [{ "name": "Apothekerin", "voice": "Vicki" }],
+  "turns": [
+    { "speaker": "npc", "german": "Guten Tag! Wie kann ich Ihnen helfen?", "english": "Hello! How can I help you?" },
+    { "speaker": "user", "german": "Ich habe Halsschmerzen. Haben Sie etwas dagegen?", "english": "I have a sore throat. Do you have something for it?", "prompt": "Say you have a sore throat and ask for medicine", "expected": "Ich habe Halsschmerzen. Haben Sie etwas dagegen?", "alternatives": ["Mein Hals tut weh. Was können Sie empfehlen?", "Ich brauche etwas gegen Halsschmerzen."] },
+    { "speaker": "npc", "german": "Ja, diese Lutschtabletten helfen gut. Dreimal täglich eine.", "english": "Yes, these lozenges help well. One three times daily." },
+    { "speaker": "user", "german": "Haben Sie auch einen Hustensaft?", "english": "Do you also have cough syrup?", "prompt": "Also ask for cough syrup", "expected": "Haben Sie auch einen Hustensaft?", "alternatives": ["Ich brauche auch Hustensaft.", "Und etwas gegen Husten?"] },
+    { "speaker": "npc", "german": "Ja, hier. Den nehmen Sie abends vor dem Schlafen. Brauchen Sie ein Rezept?", "english": "Yes, here. Take this in the evening before sleep. Do you need a prescription?" },
+    { "speaker": "user", "german": "Nein, das geht ohne Rezept, oder?", "english": "No, it works without a prescription, right?", "prompt": "Confirm it's over-the-counter", "expected": "Nein, das geht ohne Rezept, oder?", "alternatives": ["Ist das rezeptfrei?", "Brauche ich kein Rezept dafür?"] },
+    { "speaker": "npc", "german": "Richtig, beides ist rezeptfrei. Das macht zusammen acht Euro zwanzig.", "english": "Correct, both are over-the-counter. That's eight euros twenty together." },
+    { "speaker": "user", "german": "Kann ich mit Karte zahlen?", "english": "Can I pay by card?", "prompt": "Ask to pay by card", "expected": "Kann ich mit Karte zahlen?", "alternatives": ["Nehmen Sie Karte?", "Geht auch Kartenzahlung?"] }
+  ]
+}

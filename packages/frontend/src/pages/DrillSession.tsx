@@ -31,8 +31,8 @@ export default function DrillSession() {
   const { saveScore } = useDrillProgress();
 
   const drill = useMemo(() => {
-    const entry = Object.values(grammarFiles).find(m => m.default.id === drillId);
-    return entry?.default ?? null;
+    const entry = Object.values(grammarFiles).find((m: any) => ((m as any).default ?? m).id === drillId);
+    return entry ? ((entry as any).default ?? entry) : null;
   }, [drillId]);
 
   const [qIdx, setQIdx] = useState(0);
@@ -50,7 +50,7 @@ export default function DrillSession() {
     let correct = false;
     if (question.type === 'sentence-builder') {
       const validAnswers = Array.isArray(question.answer) ? question.answer : [question.answer];
-      correct = validAnswers.some(a => a.toLowerCase() === answer.toLowerCase());
+      correct = validAnswers.some((a: string) => a.toLowerCase() === answer.toLowerCase());
     } else {
       const expected = Array.isArray(question.answer) ? question.answer[0] : question.answer;
       correct = expected.toLowerCase() === answer.toLowerCase();
@@ -129,7 +129,7 @@ export default function DrillSession() {
 
         {phase === 'active' && question!.type === 'fill-blank' && question!.options && (
           <div className="flex flex-wrap gap-2 justify-center">
-            {question!.options.map(opt => (
+            {question!.options.map((opt: string) => (
               <button key={opt} onClick={() => checkAnswer(opt)}
                 className="px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-700 font-medium hover:bg-indigo-100 dark:hover:bg-indigo-900 dark:text-white transition-colors">
                 {opt}
@@ -141,7 +141,7 @@ export default function DrillSession() {
         {phase === 'active' && question!.type === 'conjugation' && (
           <div className="flex gap-2 justify-center">
             {question!.options ? (
-              question!.options.map(opt => (
+              question!.options.map((opt: string) => (
                 <button key={opt} onClick={() => checkAnswer(opt)}
                   className="px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-700 font-medium hover:bg-indigo-100 dark:hover:bg-indigo-900 dark:text-white transition-colors">
                   {opt}
@@ -161,7 +161,7 @@ export default function DrillSession() {
         {phase === 'active' && question!.type === 'sentence-builder' && question!.options && (
           <div>
             <div className="min-h-[48px] border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-lg p-3 mb-4 flex flex-wrap gap-2">
-              {sentenceWords.map((w, i) => (
+              {sentenceWords.map((w: string, i: number) => (
                 <button key={i} onClick={() => setSentenceWords(ws => ws.filter((_, j) => j !== i))}
                   className="px-3 py-1 bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded text-sm font-medium">
                   {w}
@@ -169,8 +169,8 @@ export default function DrillSession() {
               ))}
             </div>
             <div className="flex flex-wrap gap-2 justify-center mb-4">
-              {question!.options.filter(w => !sentenceWords.includes(w) || sentenceWords.filter(x => x === w).length < question!.options!.filter(x => x === w).length)
-                .map((w, i) => (
+              {question!.options.filter((w: string) => !sentenceWords.includes(w) || sentenceWords.filter((x: string) => x === w).length < question!.options!.filter((x: string) => x === w).length)
+                .map((w: string, i: number) => (
                   <button key={i} onClick={() => setSentenceWords(ws => [...ws, w])}
                     className="px-3 py-1.5 bg-gray-100 dark:bg-gray-700 rounded text-sm font-medium dark:text-white hover:bg-gray-200 dark:hover:bg-gray-600">
                     {w}

@@ -1,0 +1,17 @@
+{
+  "id": "dialog-restaurant-a1",
+  "level": "A1",
+  "scenario": "At the Restaurant",
+  "scenarioEmoji": "🍽️",
+  "characters": [{ "name": "Kellner", "voice": "Daniel" }],
+  "turns": [
+    { "speaker": "npc", "german": "Guten Abend! Haben Sie reserviert?", "english": "Good evening! Do you have a reservation?" },
+    { "speaker": "user", "german": "Nein, haben Sie noch einen Tisch für zwei?", "english": "No, do you still have a table for two?", "prompt": "Ask for a table for two without reservation", "expected": "Nein, haben Sie noch einen Tisch für zwei?", "alternatives": ["Nein, ist noch ein Tisch frei?", "Nein, einen Tisch für zwei, bitte."] },
+    { "speaker": "npc", "german": "Ja, hier am Fenster. Hier ist die Speisekarte.", "english": "Yes, here by the window. Here is the menu." },
+    { "speaker": "user", "german": "Was können Sie empfehlen?", "english": "What can you recommend?", "prompt": "Ask for a recommendation", "expected": "Was können Sie empfehlen?", "alternatives": ["Was ist heute gut?", "Haben Sie eine Empfehlung?"] },
+    { "speaker": "npc", "german": "Das Schnitzel ist heute sehr gut. Dazu Pommes oder Salat.", "english": "The schnitzel is very good today. With fries or salad." },
+    { "speaker": "user", "german": "Ich nehme das Schnitzel mit Salat, bitte.", "english": "I'll take the schnitzel with salad, please.", "prompt": "Order the schnitzel with salad", "expected": "Ich nehme das Schnitzel mit Salat, bitte.", "alternatives": ["Ein Schnitzel mit Salat, bitte.", "Das Schnitzel mit Salat für mich."] },
+    { "speaker": "npc", "german": "Und zu trinken?", "english": "And to drink?" },
+    { "speaker": "user", "german": "Ein Wasser, bitte. Und die Rechnung später.", "english": "A water, please. And the bill later.", "prompt": "Order water and mention the bill", "expected": "Ein Wasser, bitte. Und die Rechnung später.", "alternatives": ["Ein Mineralwasser, bitte.", "Wasser, bitte. Können wir später zahlen?"] }
+  ]
+}

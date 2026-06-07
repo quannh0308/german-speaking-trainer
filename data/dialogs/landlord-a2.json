@@ -1,0 +1,17 @@
+{
+  "id": "dialog-landlord-a2",
+  "level": "A2",
+  "scenario": "Calling the Landlord",
+  "scenarioEmoji": "🔧",
+  "characters": [{ "name": "Vermieter", "voice": "Daniel" }],
+  "turns": [
+    { "speaker": "npc", "german": "Hallo, hier Schneider. Was gibt es?", "english": "Hello, Schneider here. What's up?" },
+    { "speaker": "user", "german": "Guten Tag, Herr Schneider. Die Heizung in meiner Wohnung funktioniert nicht.", "english": "Hello, Mr. Schneider. The heating in my apartment isn't working.", "prompt": "Report broken heating", "expected": "Guten Tag, Herr Schneider. Die Heizung in meiner Wohnung funktioniert nicht.", "alternatives": ["Hallo, meine Heizung ist kaputt.", "Die Heizung geht nicht mehr."] },
+    { "speaker": "npc", "german": "Oh, seit wann ist das Problem?", "english": "Oh, since when is that a problem?" },
+    { "speaker": "user", "german": "Seit gestern Abend. Es ist sehr kalt in der Wohnung.", "english": "Since last night. It's very cold in the apartment.", "prompt": "Say since last night, it's cold", "expected": "Seit gestern Abend. Es ist sehr kalt in der Wohnung.", "alternatives": ["Seit gestern. Die Wohnung ist eiskalt.", "Seit gestern Nacht funktioniert sie nicht."] },
+    { "speaker": "npc", "german": "Ich schicke morgen einen Handwerker. Passt es Ihnen zwischen zehn und zwölf?", "english": "I'll send a repairman tomorrow. Does between ten and twelve work for you?" },
+    { "speaker": "user", "german": "Morgen Vormittag geht leider nicht. Geht es auch am Nachmittag?", "english": "Tomorrow morning doesn't work, unfortunately. Is the afternoon possible?", "prompt": "Morning doesn't work, suggest afternoon", "expected": "Morgen Vormittag geht leider nicht. Geht es auch am Nachmittag?", "alternatives": ["Vormittags kann ich nicht. Nachmittags vielleicht?", "Zwischen zehn und zwölf bin ich nicht da. Kann er nachmittags kommen?"] },
+    { "speaker": "npc", "german": "Gut, dann zwischen vierzehn und sechzehn Uhr. Bitte jemanden in der Wohnung haben.", "english": "Okay, then between two and four PM. Please have someone in the apartment." },
+    { "speaker": "user", "german": "Gut, ich bin dann da. Vielen Dank, Herr Schneider.", "english": "Good, I'll be there. Thank you very much, Mr. Schneider.", "prompt": "Confirm you'll be home and thank him", "expected": "Gut, ich bin dann da. Vielen Dank, Herr Schneider.", "alternatives": ["Perfekt, danke schön!", "Ich werde da sein. Danke!"] }
+  ]
+}

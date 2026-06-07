@@ -1,0 +1,17 @@
+{
+  "id": "dialog-shopping-clothes-a1",
+  "level": "A1",
+  "scenario": "Clothes Shopping",
+  "scenarioEmoji": "👕",
+  "characters": [{ "name": "Verkäuferin", "voice": "Vicki" }],
+  "turns": [
+    { "speaker": "npc", "german": "Hallo! Kann ich Ihnen helfen?", "english": "Hello! Can I help you?" },
+    { "speaker": "user", "german": "Ja, ich suche einen Pullover in Größe M.", "english": "Yes, I'm looking for a sweater in size M.", "prompt": "Ask for a sweater in medium", "expected": "Ja, ich suche einen Pullover in Größe M.", "alternatives": ["Haben Sie Pullover in M?", "Ich brauche einen Pullover, Größe Medium."] },
+    { "speaker": "npc", "german": "Hier haben wir schöne Pullover. Welche Farbe möchten Sie?", "english": "Here we have nice sweaters. What color would you like?" },
+    { "speaker": "user", "german": "Haben Sie den in Dunkelblau?", "english": "Do you have it in dark blue?", "prompt": "Ask for dark blue", "expected": "Haben Sie den in Dunkelblau?", "alternatives": ["In Blau, bitte. Dunkelblau.", "Gibt es den auch in Dunkelblau?"] },
+    { "speaker": "npc", "german": "Ja, hier. Die Umkleidekabine ist dort hinten.", "english": "Yes, here. The fitting room is back there." },
+    { "speaker": "user", "german": "Danke. Kann ich den anprobieren?", "english": "Thanks. Can I try it on?", "prompt": "Ask to try it on", "expected": "Danke. Kann ich den anprobieren?", "alternatives": ["Darf ich den kurz anprobieren?", "Ich probiere ihn an, danke."] },
+    { "speaker": "npc", "german": "Natürlich! Und, passt er?", "english": "Of course! And, does it fit?" },
+    { "speaker": "user", "german": "Er passt gut. Was kostet er?", "english": "It fits well. How much is it?", "prompt": "Say it fits, ask the price", "expected": "Er passt gut. Was kostet er?", "alternatives": ["Ja, er sitzt perfekt. Wie viel kostet er?", "Der passt. Was macht das?"] }
+  ]
+}

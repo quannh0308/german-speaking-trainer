@@ -1,0 +1,17 @@
+{
+  "id": "dialog-doctor-a2",
+  "level": "A2",
+  "scenario": "At the Doctor",
+  "scenarioEmoji": "🏥",
+  "characters": [{ "name": "Ärztin", "voice": "Vicki" }],
+  "turns": [
+    { "speaker": "npc", "german": "Guten Tag, was fehlt Ihnen denn?", "english": "Hello, what's the matter?" },
+    { "speaker": "user", "german": "Ich habe seit drei Tagen starke Kopfschmerzen.", "english": "I've had severe headaches for three days.", "prompt": "Describe your headache (3 days)", "expected": "Ich habe seit drei Tagen starke Kopfschmerzen.", "alternatives": ["Mein Kopf tut seit drei Tagen sehr weh.", "Seit drei Tagen habe ich Kopfschmerzen."] },
+    { "speaker": "npc", "german": "Haben Sie auch Fieber oder Übelkeit?", "english": "Do you also have fever or nausea?" },
+    { "speaker": "user", "german": "Kein Fieber, aber mir ist manchmal schwindelig.", "english": "No fever, but I sometimes feel dizzy.", "prompt": "No fever but mention dizziness", "expected": "Kein Fieber, aber mir ist manchmal schwindelig.", "alternatives": ["Nein, kein Fieber. Aber Schwindel.", "Fieber nicht, aber mir wird oft schwindelig."] },
+    { "speaker": "npc", "german": "Ich verschreibe Ihnen Tabletten. Nehmen Sie morgens und abends eine.", "english": "I'll prescribe you tablets. Take one morning and evening." },
+    { "speaker": "user", "german": "Vor oder nach dem Essen?", "english": "Before or after eating?", "prompt": "Ask when to take the medicine", "expected": "Vor oder nach dem Essen?", "alternatives": ["Soll ich sie vor dem Essen nehmen?", "Wann soll ich die Tabletten nehmen?"] },
+    { "speaker": "npc", "german": "Nach dem Essen. Und trinken Sie viel Wasser. Kommen Sie in einer Woche wieder.", "english": "After eating. And drink lots of water. Come back in a week." },
+    { "speaker": "user", "german": "Vielen Dank. Brauche ich eine Krankschreibung?", "english": "Thank you very much. Do I need a sick note?", "prompt": "Ask about a sick note", "expected": "Vielen Dank. Brauche ich eine Krankschreibung?", "alternatives": ["Danke. Können Sie mich krankschreiben?", "Kann ich eine Krankschreibung bekommen?"] }
+  ]
+}

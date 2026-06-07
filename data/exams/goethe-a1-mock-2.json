@@ -1,0 +1,171 @@
+{
+  "id": "goethe-a1-mock-2",
+  "level": "A1",
+  "title": "Goethe A1 Mock Exam 2",
+  "timeLimit": 60,
+  "sections": [
+    {
+      "id": "hoeren",
+      "name": "Hören",
+      "nameEn": "Listening",
+      "questions": [
+        {
+          "id": "h1",
+          "type": "listening",
+          "audioText": "Die Bibliothek ist von Montag bis Freitag geöffnet, von acht bis achtzehn Uhr.",
+          "question": "Wann ist die Bibliothek geöffnet?",
+          "options": ["Am Wochenende", "Montag bis Freitag, 8-18 Uhr", "Jeden Tag, 9-17 Uhr"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h2",
+          "type": "listening",
+          "audioText": "Meine Schwester hat zwei Kinder. Der Sohn ist fünf und die Tochter ist drei Jahre alt.",
+          "question": "Wie alt ist die Tochter?",
+          "options": ["Fünf Jahre", "Drei Jahre", "Zwei Jahre"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h3",
+          "type": "listening",
+          "audioText": "Der Supermarkt ist in der Hauptstraße, neben der Post.",
+          "question": "Wo ist der Supermarkt?",
+          "options": ["Gegenüber der Post", "Neben der Post", "Hinter der Post"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h4",
+          "type": "listening",
+          "audioText": "Ich fahre jeden Morgen mit dem Bus zur Arbeit. Die Fahrt dauert zwanzig Minuten.",
+          "question": "Wie lange dauert die Fahrt?",
+          "options": ["Zehn Minuten", "Zwanzig Minuten", "Dreißig Minuten"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h5",
+          "type": "listening",
+          "audioText": "Heute Abend gehen wir ins Kino. Der Film beginnt um halb acht.",
+          "question": "Wann beginnt der Film?",
+          "options": ["Um 7:30 Uhr", "Um 8:00 Uhr", "Um 8:30 Uhr"],
+          "correctAnswer": 0,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "name": "Lesen",
+      "nameEn": "Reading",
+      "questions": [
+        {
+          "id": "l1",
+          "type": "reading",
+          "text": "Anzeige: Schöne 2-Zimmer-Wohnung in der Stadtmitte. 65 Quadratmeter, Balkon, Küche mit Spülmaschine. 650 Euro kalt. Ab sofort frei.",
+          "question": "Was hat die Wohnung?",
+          "options": ["Einen Garten", "Einen Balkon", "Eine Garage"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l2",
+          "type": "reading",
+          "text": "Liebe Frau Müller, ich kann morgen leider nicht zum Deutschkurs kommen. Ich bin krank und habe Fieber. Können wir die Hausaufgabe per E-Mail schicken? Viele Grüße, Tom",
+          "question": "Warum kann Tom nicht kommen?",
+          "options": ["Er hat einen Termin", "Er ist krank", "Er ist im Urlaub"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l3",
+          "type": "reading",
+          "text": "Öffnungszeiten Schwimmbad: Mo-Fr 6:00-21:00, Sa-So 8:00-20:00. Eintritt: Erwachsene 5€, Kinder (6-16 Jahre) 3€, unter 6 Jahre frei.",
+          "question": "Wie viel kostet der Eintritt für ein Kind von 8 Jahren?",
+          "options": ["Frei", "3 Euro", "5 Euro"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l4",
+          "type": "reading",
+          "text": "Am Samstag mache ich einen Ausflug mit meiner Familie. Wir fahren mit dem Auto an den See. Wir wollen schwimmen und grillen.",
+          "question": "Was macht die Familie am Samstag?",
+          "options": ["Sie gehen ins Kino", "Sie fahren an den See", "Sie besuchen Freunde"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l5",
+          "type": "reading",
+          "text": "Hinweis: Der Aufzug ist kaputt. Bitte benutzen Sie die Treppe. Wir reparieren den Aufzug bis Freitag. Danke für Ihr Verständnis.",
+          "question": "Was sollen die Leute machen?",
+          "options": ["Den Aufzug benutzen", "Die Treppe benutzen", "Bis Freitag warten"],
+          "correctAnswer": 1,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "name": "Schreiben",
+      "nameEn": "Writing",
+      "questions": [
+        {
+          "id": "s1",
+          "type": "writing-form",
+          "instruction": "Füllen Sie das Formular für die Anmeldung im Fitnessstudio aus.",
+          "fields": [
+            { "label": "Vorname", "key": "firstName", "placeholder": "Ihr Vorname" },
+            { "label": "Nachname", "key": "lastName", "placeholder": "Ihr Nachname" },
+            { "label": "Geburtsdatum", "key": "birthDate", "placeholder": "TT.MM.JJJJ" },
+            { "label": "Telefonnummer", "key": "phone", "placeholder": "Ihre Nummer" },
+            { "label": "Gewünschte Mitgliedschaft", "key": "membership", "placeholder": "z.B. Monat, Jahr" }
+          ],
+          "points": 5
+        },
+        {
+          "id": "s2",
+          "type": "writing-message",
+          "instruction": "Schreiben Sie eine E-Mail an Ihren Nachbarn. Sie machen am Samstag eine Party. Schreiben Sie: Wann ist die Party? Was soll er mitbringen? Wie lange dauert die Party?",
+          "keywords": ["Party", "Samstag", "mitbringen", "Uhr", "einladen"],
+          "minWords": 30,
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "name": "Sprechen",
+      "nameEn": "Speaking",
+      "questions": [
+        {
+          "id": "sp1",
+          "type": "speaking",
+          "instruction": "Stellen Sie sich vor. Sagen Sie: Ihren Namen, Ihr Alter, Ihre Hobbys, und Ihre Lieblingsfarbe.",
+          "expectedTopics": ["Name", "Alter", "Hobbys", "Lieblingsfarbe"],
+          "exampleAnswer": "Ich heiße Anna. Ich bin 25 Jahre alt. Meine Hobbys sind Lesen und Schwimmen. Meine Lieblingsfarbe ist Blau.",
+          "points": 5
+        },
+        {
+          "id": "sp2",
+          "type": "speaking",
+          "instruction": "Stellen Sie Fragen zum Thema 'Wohnung'. Fragen Sie nach: der Größe, der Miete, und den Zimmern.",
+          "expectedTopics": ["Größe", "Miete", "Zimmer"],
+          "exampleAnswer": "Wie groß ist die Wohnung? Wie viel kostet die Miete? Wie viele Zimmer hat die Wohnung?",
+          "points": 5
+        },
+        {
+          "id": "sp3",
+          "type": "speaking",
+          "instruction": "Situation: Sie sind beim Arzt. Beschreiben Sie Ihre Probleme: Was tut weh? Seit wann? Was haben Sie schon gemacht?",
+          "expectedTopics": ["Schmerzen", "Zeitraum", "Maßnahmen"],
+          "exampleAnswer": "Ich habe Kopfschmerzen. Seit drei Tagen tut mir der Kopf weh. Ich habe schon Tabletten genommen.",
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

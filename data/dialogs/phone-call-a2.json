@@ -1,0 +1,17 @@
+{
+  "id": "dialog-phone-call-a2",
+  "level": "A2",
+  "scenario": "Phone Call",
+  "scenarioEmoji": "📞",
+  "characters": [{ "name": "Sprechstundenhilfe", "voice": "Hannah" }],
+  "turns": [
+    { "speaker": "npc", "german": "Praxis Dr. Weber, guten Tag. Wie kann ich helfen?", "english": "Dr. Weber's office, hello. How can I help?" },
+    { "speaker": "user", "german": "Guten Tag, ich möchte einen Termin machen.", "english": "Hello, I'd like to make an appointment.", "prompt": "Say you want an appointment", "expected": "Guten Tag, ich möchte einen Termin machen.", "alternatives": ["Hallo, kann ich einen Termin bekommen?", "Ich brauche einen Termin, bitte."] },
+    { "speaker": "npc", "german": "Worum geht es? Ist es dringend?", "english": "What is it about? Is it urgent?" },
+    { "speaker": "user", "german": "Es ist nicht dringend. Ich brauche eine Routineuntersuchung.", "english": "It's not urgent. I need a routine checkup.", "prompt": "Not urgent, routine checkup", "expected": "Es ist nicht dringend. Ich brauche eine Routineuntersuchung.", "alternatives": ["Nein, nicht dringend. Nur eine normale Untersuchung.", "Eine Vorsorgeuntersuchung, nichts Dringendes."] },
+    { "speaker": "npc", "german": "Mittwoch um vierzehn Uhr hätten wir noch frei. Passt das?", "english": "We have an opening Wednesday at two PM. Does that work?" },
+    { "speaker": "user", "german": "Mittwoch kann ich leider nicht. Haben Sie etwas am Donnerstag?", "english": "Wednesday doesn't work for me. Do you have anything on Thursday?", "prompt": "Wednesday doesn't work, ask about Thursday", "expected": "Mittwoch kann ich leider nicht. Haben Sie etwas am Donnerstag?", "alternatives": ["Mittwoch geht nicht. Geht Donnerstag?", "Am Mittwoch bin ich beschäftigt. Donnerstag vielleicht?"] },
+    { "speaker": "npc", "german": "Donnerstag um neun Uhr. Bitte bringen Sie Ihre Versichertenkarte mit.", "english": "Thursday at nine. Please bring your insurance card." },
+    { "speaker": "user", "german": "Perfekt, Donnerstag um neun. Vielen Dank, bis dann!", "english": "Perfect, Thursday at nine. Thank you, see you then!", "prompt": "Confirm the appointment and say goodbye", "expected": "Perfekt, Donnerstag um neun. Vielen Dank, bis dann!", "alternatives": ["Sehr gut, ich komme Donnerstag. Danke!", "Alles klar, neun Uhr Donnerstag. Tschüss!"] }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "goethe-a2-mock-1",
+  "level": "A2",
+  "title": "Goethe A2 Mock Exam 1",
+  "timeLimit": 60,
+  "sections": [
+    {
+      "id": "hoeren",
+      "name": "Hören",
+      "nameEn": "Listening",
+      "questions": [
+        {
+          "id": "h1",
+          "type": "listening",
+          "audioText": "Achtung, eine Durchsage: Der ICE 578 nach Hamburg hat heute leider fünfzehn Minuten Verspätung. Er fährt jetzt um vierzehn Uhr fünfundvierzig auf Gleis drei ab. Wir bitten um Entschuldigung.",
+          "question": "Was erfahren die Fahrgäste?",
+          "options": ["Der Zug fällt aus", "Der Zug hat 15 Minuten Verspätung", "Der Zug fährt von einem anderen Bahnhof"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h2",
+          "type": "listening",
+          "audioText": "Letztes Wochenende waren wir wandern. Das Wetter war erst schön, aber am Nachmittag hat es plötzlich angefangen zu regnen. Wir mussten in einer Hütte warten, bis der Regen aufgehört hat.",
+          "question": "Was ist beim Wandern passiert?",
+          "options": ["Sie haben sich verlaufen", "Es hat nachmittags geregnet", "Das Wetter war den ganzen Tag schlecht"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h3",
+          "type": "listening",
+          "audioText": "Ich suche einen neuen Job. Meine aktuelle Stelle ist okay, aber ich möchte mehr Geld verdienen und weniger Überstunden machen. Außerdem ist der Weg zur Arbeit zu lang — eine Stunde mit dem Auto.",
+          "question": "Warum sucht die Person einen neuen Job?",
+          "options": ["Die Kollegen sind unfreundlich", "Sie will mehr Gehalt und kürzeren Arbeitsweg", "Die Firma schließt"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h4",
+          "type": "listening",
+          "audioText": "Frau Schmidt, Ihr Termin beim Zahnarzt am Donnerstag um zehn Uhr muss leider verschoben werden. Können Sie stattdessen am Freitag um elf Uhr kommen? Bitte rufen Sie uns zurück.",
+          "question": "Was soll Frau Schmidt machen?",
+          "options": ["Am Donnerstag kommen", "Die Praxis zurückrufen", "Den Termin absagen"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "h5",
+          "type": "listening",
+          "audioText": "Im Sommer fahren wir nach Italien an den Gardasee. Wir haben ein kleines Hotel direkt am See gebucht. Die Kinder freuen sich schon aufs Schwimmen und Eis essen.",
+          "question": "Was hat die Familie für den Urlaub geplant?",
+          "options": ["Camping in den Bergen", "Ein Hotel am Gardasee", "Eine Städtereise nach Rom"],
+          "correctAnswer": 1,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "name": "Lesen",
+      "nameEn": "Reading",
+      "questions": [
+        {
+          "id": "l1",
+          "type": "reading",
+          "text": "Stellenanzeige: Wir suchen eine Verkäuferin/einen Verkäufer für unsere Bäckerei. Arbeitszeit: Mo-Sa, 6:00-12:00 Uhr. Sie sollten freundlich sein und gern früh aufstehen. Erfahrung ist nicht nötig — wir bilden Sie aus. Bewerbung an: info@baeckerei-schmidt.de",
+          "question": "Was ist für die Stelle wichtig?",
+          "options": ["Man braucht Erfahrung als Bäcker", "Man sollte gern früh aufstehen", "Man muss einen Führerschein haben"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l2",
+          "type": "reading",
+          "text": "Lieber Marco, vielen Dank für deine Einladung zur Geburtstagsfeier! Ich komme gerne am Samstag. Soll ich etwas mitbringen? Ich könnte einen Kuchen backen oder Getränke kaufen. Sag mir Bescheid! Liebe Grüße, Sophie",
+          "question": "Was bietet Sophie an?",
+          "options": ["Sie will die Party organisieren", "Sie könnte Kuchen oder Getränke mitbringen", "Sie möchte die Einladung absagen"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l3",
+          "type": "reading",
+          "text": "Stadtbibliothek — Neue Regeln ab Mai: Bücher können jetzt vier Wochen ausgeliehen werden (vorher drei Wochen). Die Verlängerung ist online möglich. Achtung: Bei Verspätung kostet es jetzt 2€ pro Woche statt 1€.",
+          "question": "Was hat sich geändert?",
+          "options": ["Die Bibliothek hat neue Öffnungszeiten", "Die Ausleihfrist ist länger, aber Verspätung kostet mehr", "Bücher können nicht mehr verlängert werden"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l4",
+          "type": "reading",
+          "text": "Blog-Eintrag: Gestern habe ich zum ersten Mal Sushi selbst gemacht. Es war schwieriger als gedacht! Der Reis war zu klebrig und das Rollen hat nicht gut funktioniert. Aber geschmeckt hat es trotzdem. Nächstes Mal nehme ich weniger Reis.",
+          "question": "Wie war die Erfahrung?",
+          "options": ["Alles hat perfekt funktioniert", "Es war schwierig, aber es hat geschmeckt", "Das Sushi war ungenießbar"],
+          "correctAnswer": 1,
+          "points": 2
+        },
+        {
+          "id": "l5",
+          "type": "reading",
+          "text": "Hinweis an alle Mieter: Am Mittwoch, den 15. März, wird die Heizung von 9-15 Uhr abgestellt. Die Firma Wärmetechnik GmbH führt Wartungsarbeiten durch. Bitte schließen Sie alle Fenster. Bei Fragen wenden Sie sich an die Hausverwaltung.",
+          "question": "Was passiert am 15. März?",
+          "options": ["Die Mieter müssen ausziehen", "Die Heizung wird gewartet und ist tagsüber aus", "Die Fenster werden repariert"],
+          "correctAnswer": 1,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "name": "Schreiben",
+      "nameEn": "Writing",
+      "questions": [
+        {
+          "id": "s1",
+          "type": "writing-form",
+          "instruction": "Füllen Sie das Anmeldeformular für einen Sprachkurs aus.",
+          "fields": [
+            { "label": "Name", "key": "name", "placeholder": "Vor- und Nachname" },
+            { "label": "E-Mail", "key": "email", "placeholder": "ihre@email.de" },
+            { "label": "Muttersprache", "key": "nativeLanguage", "placeholder": "z.B. Englisch" },
+            { "label": "Gewünschtes Niveau", "key": "level", "placeholder": "z.B. A2, B1" },
+            { "label": "Bevorzugte Kurszeit", "key": "time", "placeholder": "Vormittag / Abend" }
+          ],
+          "points": 5
+        },
+        {
+          "id": "s2",
+          "type": "writing-message",
+          "instruction": "Sie haben ein Zimmer in einem Hotel gebucht, aber Sie müssen die Reservierung ändern. Schreiben Sie eine E-Mail: Wann hatten Sie gebucht? Warum müssen Sie ändern? Was ist der neue Wunschtermin? Bitten Sie um Bestätigung.",
+          "keywords": ["Reservierung", "ändern", "Termin", "Bestätigung", "leider"],
+          "minWords": 40,
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "name": "Sprechen",
+      "nameEn": "Speaking",
+      "questions": [
+        {
+          "id": "sp1",
+          "type": "speaking",
+          "instruction": "Erzählen Sie von Ihrem letzten Urlaub. Sagen Sie: Wohin sind Sie gefahren? Mit wem? Was haben Sie gemacht? Hat es Ihnen gefallen?",
+          "expectedTopics": ["Reiseziel", "Begleitung", "Aktivitäten", "Bewertung"],
+          "exampleAnswer": "Letzten Sommer bin ich mit meiner Freundin nach Spanien gefahren. Wir waren am Meer und haben viel geschwommen. Das Essen war lecker. Es hat mir sehr gut gefallen.",
+          "points": 5
+        },
+        {
+          "id": "sp2",
+          "type": "speaking",
+          "instruction": "Sie möchten mit einem Freund ein Wochenende planen. Machen Sie Vorschläge: Was können Sie machen? Wann und wo treffen Sie sich? Was brauchen Sie?",
+          "expectedTopics": ["Aktivität", "Treffpunkt", "Zeit", "Vorbereitung"],
+          "exampleAnswer": "Wollen wir am Samstag wandern gehen? Wir können uns um neun Uhr am Bahnhof treffen. Bring bitte gute Schuhe und Wasser mit.",
+          "points": 5
+        },
+        {
+          "id": "sp3",
+          "type": "speaking",
+          "instruction": "Situation: Sie rufen beim Arzt an. Erklären Sie Ihr Problem, fragen Sie nach einem Termin, und sagen Sie wann Sie Zeit haben.",
+          "expectedTopics": ["Symptome", "Terminwunsch", "Verfügbarkeit"],
+          "exampleAnswer": "Guten Tag, ich hätte gerne einen Termin. Ich habe seit zwei Tagen starke Rückenschmerzen. Geht es diese Woche noch? Am Mittwoch oder Donnerstag habe ich nachmittags Zeit.",
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

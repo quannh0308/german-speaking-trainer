@@ -1,0 +1,17 @@
+{
+  "id": "dialog-bank-a2",
+  "level": "A2",
+  "scenario": "At the Bank",
+  "scenarioEmoji": "🏦",
+  "characters": [{ "name": "Bankberater", "voice": "Daniel" }],
+  "turns": [
+    { "speaker": "npc", "german": "Guten Tag, was kann ich für Sie tun?", "english": "Hello, what can I do for you?" },
+    { "speaker": "user", "german": "Ich möchte ein Girokonto eröffnen.", "english": "I would like to open a checking account.", "prompt": "Say you want to open a checking account", "expected": "Ich möchte ein Girokonto eröffnen.", "alternatives": ["Ich brauche ein neues Konto.", "Kann ich hier ein Girokonto eröffnen?"] },
+    { "speaker": "npc", "german": "Gerne. Ich brauche Ihren Ausweis und eine Meldebescheinigung.", "english": "Sure. I need your ID and a registration certificate." },
+    { "speaker": "user", "german": "Hier ist mein Reisepass. Die Meldebescheinigung habe ich auch dabei.", "english": "Here is my passport. I have the registration certificate too.", "prompt": "Present your passport and registration", "expected": "Hier ist mein Reisepass. Die Meldebescheinigung habe ich auch dabei.", "alternatives": ["Mein Reisepass und die Meldebescheinigung, bitte.", "Hier, mein Pass. Und hier die Anmeldung."] },
+    { "speaker": "npc", "german": "Sehr gut. Möchten Sie auch eine EC-Karte dazu?", "english": "Very good. Would you also like a debit card?" },
+    { "speaker": "user", "german": "Ja, bitte. Ist das Konto kostenlos?", "english": "Yes, please. Is the account free?", "prompt": "Accept the card and ask about fees", "expected": "Ja, bitte. Ist das Konto kostenlos?", "alternatives": ["Ja gerne. Was kostet das Konto?", "Ja. Gibt es monatliche Gebühren?"] },
+    { "speaker": "npc", "german": "Die ersten sechs Monate sind kostenlos, danach fünf Euro im Monat.", "english": "The first six months are free, then five euros per month." },
+    { "speaker": "user", "german": "Gut. Kann ich auch Geld ins Ausland überweisen?", "english": "Good. Can I also transfer money abroad?", "prompt": "Ask about international transfers", "expected": "Gut. Kann ich auch Geld ins Ausland überweisen?", "alternatives": ["Sind Auslandsüberweisungen möglich?", "Kann ich damit auch ins Ausland Geld senden?"] }
+  ]
+}

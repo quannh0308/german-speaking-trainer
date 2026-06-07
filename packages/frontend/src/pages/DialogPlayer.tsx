@@ -25,7 +25,7 @@ interface TurnResult {
   score?: number;
 }
 
-const dialogFiles = import.meta.glob('/../../data/dialogs/*.json', { eager: true }) as Record<string, { default?: Dialog } & Dialog>;
+const dialogFiles = import.meta.glob('/data/dialogs/*.json', { eager: true }) as Record<string, { default?: Dialog } & Dialog>;
 
 function findDialog(dialogId: string): Dialog | null {
   for (const m of Object.values(dialogFiles)) {

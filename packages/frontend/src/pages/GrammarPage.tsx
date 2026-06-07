@@ -37,7 +37,7 @@ export default function GrammarPage() {
   const bestScores = getAllBestScores();
 
   const drills = useMemo(() =>
-    Object.values(grammarFiles).map(m => m.default),
+    Object.values(grammarFiles).map(m => (m as any).default ?? m),
     []
   );
 
