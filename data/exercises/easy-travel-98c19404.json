@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-98c19404",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-98c19404-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Zimmer im Hotel.",
+          "options": [
+            "buche",
+            "für",
+            "Tag"
+          ],
+          "correctAnswer": "buche"
+        },
+        {
+          "id": "fill-easy-travel-98c19404-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Eintrittskarte kostet fünfzehn Euro.",
+          "options": [
+            "frische",
+            "Heute",
+            "Eine"
+          ],
+          "correctAnswer": "Eine"
+        },
+        {
+          "id": "trans-easy-travel-98c19404-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The train departs at nine o'clock.\"",
+          "correctAnswer": "Der Zug fährt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-98c19404-s3-w1",
+          "type": "fill-blank",
+          "question": "Eine ___ kostet fünfzehn Euro.",
+          "options": [
+            "Der",
+            "sprechen",
+            "Eintrittskarte"
+          ],
+          "correctAnswer": "Eintrittskarte"
+        },
+        {
+          "id": "fill-easy-travel-98c19404-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo ist die nächste ___ hier?",
+          "options": [
+            "Guten",
+            "wollen",
+            "Kirche"
+          ],
+          "correctAnswer": "Kirche"
+        },
+        {
+          "id": "trans-easy-travel-98c19404-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the nearest church here?\"",
+          "correctAnswer": "Wo ist die nächste Kirche hier?"
+        }
+      ]
+    }
+  ]
+}

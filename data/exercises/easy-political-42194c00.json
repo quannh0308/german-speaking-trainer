@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-42194c00",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-42194c00-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wächst oder fällt manchmal.",
+          "options": [
+            "Wirtschaft",
+            "Danke",
+            "Karte"
+          ],
+          "correctAnswer": "Wirtschaft"
+        },
+        {
+          "id": "fill-easy-political-42194c00-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wählen einen neuen Präsidenten.",
+          "options": [
+            "Bürger",
+            "möchte",
+            "Sie"
+          ],
+          "correctAnswer": "Bürger"
+        },
+        {
+          "id": "trans-easy-political-42194c00-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The citizens choose a new president.\"",
+          "correctAnswer": "Die Bürger wählen einen neuen Präsidenten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-42194c00-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Bürger ___ einen neuen Präsidenten.",
+          "options": [
+            "wählen",
+            "frische",
+            "wir"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "fill-easy-political-42194c00-s1-w1",
+          "type": "fill-blank",
+          "question": "Europa hat ___ verschiedene Länder und Staaten.",
+          "options": [
+            "Haben",
+            "viele",
+            "Heute"
+          ],
+          "correctAnswer": "viele"
+        },
+        {
+          "id": "trans-easy-political-42194c00-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The economy grows or falls sometimes.\"",
+          "correctAnswer": "Die Wirtschaft wächst oder fällt manchmal."
+        }
+      ]
+    }
+  ]
+}

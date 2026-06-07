@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-science-495a0a8b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-science-495a0a8b-s0-w0",
+          "type": "fill-blank",
+          "question": "___ stellen macht schlau.",
+          "options": [
+            "Fragen",
+            "eine",
+            "zwei"
+          ],
+          "correctAnswer": "Fragen"
+        },
+        {
+          "id": "fill-v2-science-495a0a8b-s2-w0",
+          "type": "fill-blank",
+          "question": "___ die Welt um dich.",
+          "options": [
+            "müssen",
+            "Entdecke",
+            "zwei"
+          ],
+          "correctAnswer": "Entdecke"
+        },
+        {
+          "id": "trans-v2-science-495a0a8b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Asking questions makes you smart.\"",
+          "correctAnswer": "Fragen stellen macht schlau."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-science-495a0a8b-s0-w1",
+          "type": "fill-blank",
+          "question": "Fragen ___ macht schlau.",
+          "options": [
+            "Klimagesetz",
+            "Lösung",
+            "stellen"
+          ],
+          "correctAnswer": "stellen"
+        },
+        {
+          "id": "fill-v2-science-495a0a8b-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Natur hat so ___ Geheimnisse.",
+          "options": [
+            "Haben",
+            "viele",
+            "Guten"
+          ],
+          "correctAnswer": "viele"
+        },
+        {
+          "id": "trans-v2-science-495a0a8b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Discover the world around you.\"",
+          "correctAnswer": "Entdecke die Welt um dich."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-65fe83c2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-65fe83c2-s0-w0",
+          "type": "fill-blank",
+          "question": "Die EU ___ neue Regeln.",
+          "options": [
+            "und",
+            "schön",
+            "diskutiert"
+          ],
+          "correctAnswer": "diskutiert"
+        },
+        {
+          "id": "fill-v2-political-65fe83c2-s2-w0",
+          "type": "fill-blank",
+          "question": "Das ___ oft sehr lange.",
+          "options": [
+            "Der",
+            "kostet",
+            "dauert"
+          ],
+          "correctAnswer": "dauert"
+        },
+        {
+          "id": "trans-v2-political-65fe83c2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The EU discusses new rules.\"",
+          "correctAnswer": "Die EU diskutiert neue Regeln."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-65fe83c2-s2-w1",
+          "type": "fill-blank",
+          "question": "Das dauert oft ___ lange.",
+          "options": [
+            "fünfzig",
+            "sehr",
+            "Bürger"
+          ],
+          "correctAnswer": "sehr"
+        },
+        {
+          "id": "fill-v2-political-65fe83c2-s1-w1",
+          "type": "fill-blank",
+          "question": "Alle ___ müssen zustimmen.",
+          "options": [
+            "Der",
+            "Länder",
+            "auch"
+          ],
+          "correctAnswer": "Länder"
+        },
+        {
+          "id": "trans-v2-political-65fe83c2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"That often takes very long.\"",
+          "correctAnswer": "Das dauert oft sehr lange."
+        }
+      ]
+    }
+  ]
+}

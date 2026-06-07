@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-3209dcb5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-3209dcb5-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ scheint heute hell.",
+          "options": [
+            "wichtig",
+            "Die",
+            "Sonne"
+          ],
+          "correctAnswer": "Sonne"
+        },
+        {
+          "id": "fill-easy-science-3209dcb5-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Wasser für die Gesundheit.",
+          "options": [
+            "trinken",
+            "Klimagesetz",
+            "Die"
+          ],
+          "correctAnswer": "trinken"
+        },
+        {
+          "id": "trans-easy-science-3209dcb5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The tree grows very green.\"",
+          "correctAnswer": "Der Baum wächst sehr grün."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-3209dcb5-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Baum ___ sehr grün.",
+          "options": [
+            "wächst",
+            "Brot",
+            "Klimagesetz"
+          ],
+          "correctAnswer": "wächst"
+        },
+        {
+          "id": "fill-easy-science-3209dcb5-s1-w1",
+          "type": "fill-blank",
+          "question": "Vögel ___ über das Wasser.",
+          "options": [
+            "Tag",
+            "wollen",
+            "fliegen"
+          ],
+          "correctAnswer": "fliegen"
+        },
+        {
+          "id": "trans-easy-science-3209dcb5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We drink water for health.\"",
+          "correctAnswer": "Wir trinken Wasser für die Gesundheit."
+        }
+      ]
+    }
+  ]
+}

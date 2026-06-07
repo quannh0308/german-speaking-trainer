@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-2839f7f7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-2839f7f7-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ fünf Euro für alles.",
+          "options": [
+            "schön",
+            "frische",
+            "bezahlen"
+          ],
+          "correctAnswer": "bezahlen"
+        },
+        {
+          "id": "fill-easy-food-2839f7f7-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ schmeckt sehr süß und lecker.",
+          "options": [
+            "Danke",
+            "Kuchen",
+            "Karte"
+          ],
+          "correctAnswer": "Kuchen"
+        },
+        {
+          "id": "trans-easy-food-2839f7f7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The bakery has fresh bread today.\"",
+          "correctAnswer": "Die Bäckerei hat frisches Brot heute."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-2839f7f7-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir bezahlen ___ Euro für alles.",
+          "options": [
+            "und",
+            "fünf",
+            "Der"
+          ],
+          "correctAnswer": "fünf"
+        },
+        {
+          "id": "fill-easy-food-2839f7f7-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Kuchen ___ sehr süß und lecker.",
+          "options": [
+            "Deutschland",
+            "schmeckt",
+            "Brötchen"
+          ],
+          "correctAnswer": "schmeckt"
+        },
+        {
+          "id": "trans-easy-food-2839f7f7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The cake tastes very sweet and delicious.\"",
+          "correctAnswer": "Der Kuchen schmeckt sehr süß und lecker."
+        }
+      ]
+    }
+  ]
+}

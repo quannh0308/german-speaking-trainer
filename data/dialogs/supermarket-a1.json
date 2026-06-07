@@ -1,0 +1,16 @@
+{
+  "id": "dialog-supermarket-a1",
+  "level": "A1",
+  "scenario": "At the Supermarket",
+  "scenarioEmoji": "🛒",
+  "characters": [{ "name": "Mitarbeiter", "voice": "Daniel" }],
+  "turns": [
+    { "speaker": "user", "german": "Entschuldigung, wo finde ich die Milch?", "english": "Excuse me, where can I find the milk?", "prompt": "Ask where the milk is", "expected": "Entschuldigung, wo finde ich die Milch?", "alternatives": ["Wo ist die Milch?", "Können Sie mir sagen, wo die Milch ist?"] },
+    { "speaker": "npc", "german": "Die Milch ist in Gang drei, links.", "english": "The milk is in aisle three, on the left." },
+    { "speaker": "user", "german": "Danke! Und wo sind die Eier?", "english": "Thanks! And where are the eggs?", "prompt": "Ask where the eggs are", "expected": "Danke! Und wo sind die Eier?", "alternatives": ["Und die Eier?", "Wo finde ich auch Eier?"] },
+    { "speaker": "npc", "german": "Die Eier sind gleich daneben, im Kühlregal.", "english": "The eggs are right next to it, in the refrigerated section." },
+    { "speaker": "user", "german": "Super, vielen Dank für die Hilfe!", "english": "Great, thanks a lot for the help!", "prompt": "Thank them for the help", "expected": "Super, vielen Dank für die Hilfe!", "alternatives": ["Danke schön!", "Vielen Dank!"] },
+    { "speaker": "npc", "german": "Gerne! Brauchen Sie eine Tüte an der Kasse?", "english": "You're welcome! Do you need a bag at the checkout?" },
+    { "speaker": "user", "german": "Nein danke, ich habe einen Beutel dabei.", "english": "No thanks, I have a bag with me.", "prompt": "Say you brought your own bag", "expected": "Nein danke, ich habe einen Beutel dabei.", "alternatives": ["Nein, ich habe eine Tasche.", "Danke, ich brauche keine Tüte."] }
+  ]
+}

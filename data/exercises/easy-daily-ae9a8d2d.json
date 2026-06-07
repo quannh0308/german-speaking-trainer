@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-ae9a8d2d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-ae9a8d2d-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ morgens Kaffee.",
+          "options": [
+            "frische",
+            "mit",
+            "trinke"
+          ],
+          "correctAnswer": "trinke"
+        },
+        {
+          "id": "fill-easy-daily-ae9a8d2d-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Schwester spielt gerne Musik.",
+          "options": [
+            "Karte",
+            "Meine",
+            "Umwelt"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-easy-daily-ae9a8d2d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I drink coffee in the morning.\"",
+          "correctAnswer": "Ich trinke morgens Kaffee."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-ae9a8d2d-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ im Geschäft.",
+          "options": [
+            "Parlament",
+            "Karte",
+            "Brot"
+          ],
+          "correctAnswer": "Brot"
+        },
+        {
+          "id": "fill-easy-daily-ae9a8d2d-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Regen ___ heute.",
+          "options": [
+            "möchte",
+            "bezahlen",
+            "kommt"
+          ],
+          "correctAnswer": "kommt"
+        },
+        {
+          "id": "trans-easy-daily-ae9a8d2d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The rain is coming today.\"",
+          "correctAnswer": "Der Regen kommt heute."
+        }
+      ]
+    }
+  ]
+}

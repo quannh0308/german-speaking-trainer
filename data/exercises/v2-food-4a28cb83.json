@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-food-4a28cb83",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-food-4a28cb83-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ piept.",
+          "options": [
+            "und",
+            "Rauchmelder",
+            "Brötchen"
+          ],
+          "correctAnswer": "Rauchmelder"
+        },
+        {
+          "id": "fill-v2-food-4a28cb83-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ brennen an.",
+          "options": [
+            "Nudeln",
+            "ich",
+            "möchte"
+          ],
+          "correctAnswer": "Nudeln"
+        },
+        {
+          "id": "trans-v2-food-4a28cb83-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The noodles are burning.\"",
+          "correctAnswer": "Die Nudeln brennen an."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-food-4a28cb83-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich bestelle ___ Pizza.",
+          "options": [
+            "Hier",
+            "lieber",
+            "das"
+          ],
+          "correctAnswer": "lieber"
+        },
+        {
+          "id": "fill-v2-food-4a28cb83-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Rauchmelder ___",
+          "options": [
+            "piept",
+            "Guten",
+            "möchte"
+          ],
+          "correctAnswer": "piept"
+        },
+        {
+          "id": "trans-v2-food-4a28cb83-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I better order pizza.\"",
+          "correctAnswer": "Ich bestelle lieber Pizza."
+        }
+      ]
+    }
+  ]
+}

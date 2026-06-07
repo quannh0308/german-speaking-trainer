@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-c7929e6b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-c7929e6b-s0-w0",
+          "type": "fill-blank",
+          "question": "___ wird ein guter Tag.",
+          "options": [
+            "Heute",
+            "Guten",
+            "Gesetze"
+          ],
+          "correctAnswer": "Heute"
+        },
+        {
+          "id": "fill-v2-daily-c7929e6b-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Schritt zählt.",
+          "options": [
+            "schön",
+            "Jeder",
+            "Milch"
+          ],
+          "correctAnswer": "Jeder"
+        },
+        {
+          "id": "trans-v2-daily-c7929e6b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Today will be a good day.\"",
+          "correctAnswer": "Heute wird ein guter Tag."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-c7929e6b-s0-w1",
+          "type": "fill-blank",
+          "question": "Heute ___ ein guter Tag.",
+          "options": [
+            "wird",
+            "gute",
+            "Parteien"
+          ],
+          "correctAnswer": "wird"
+        },
+        {
+          "id": "fill-v2-daily-c7929e6b-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich schaffe ___ was ich will.",
+          "options": [
+            "alles",
+            "frische",
+            "möchte"
+          ],
+          "correctAnswer": "alles"
+        },
+        {
+          "id": "trans-v2-daily-c7929e6b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Every step counts.\"",
+          "correctAnswer": "Jeder Schritt zählt."
+        }
+      ]
+    }
+  ]
+}

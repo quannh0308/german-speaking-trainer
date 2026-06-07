@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-43ac26a7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-43ac26a7-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wächst in Deutschland.",
+          "options": [
+            "Karte",
+            "Wirtschaft",
+            "Guten"
+          ],
+          "correctAnswer": "Wirtschaft"
+        },
+        {
+          "id": "fill-easy-political-43ac26a7-s3-w0",
+          "type": "fill-blank",
+          "question": "___ brauchen Geld und Arbeit.",
+          "options": [
+            "Tag",
+            "Brötchen",
+            "Firmen"
+          ],
+          "correctAnswer": "Firmen"
+        },
+        {
+          "id": "trans-easy-political-43ac26a7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The citizens elect a new president.\"",
+          "correctAnswer": "Die Bürger wählen einen neuen Präsidenten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-43ac26a7-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Bürger ___ einen neuen Präsidenten.",
+          "options": [
+            "wählen",
+            "Guten",
+            "Haben"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "fill-easy-political-43ac26a7-s1-w1",
+          "type": "fill-blank",
+          "question": "Europa hat ___ Länder zusammen.",
+          "options": [
+            "Gesetze",
+            "viele",
+            "Lösung"
+          ],
+          "correctAnswer": "viele"
+        },
+        {
+          "id": "trans-easy-political-43ac26a7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The economy grows in Germany.\"",
+          "correctAnswer": "Die Wirtschaft wächst in Deutschland."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-travel-d738991e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-d738991e-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ muss gültig sein.",
+          "options": [
+            "Reisepass",
+            "Parteien",
+            "Tag"
+          ],
+          "correctAnswer": "Reisepass"
+        },
+        {
+          "id": "fill-v2-travel-d738991e-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Versicherung.",
+          "options": [
+            "buche",
+            "sprechen",
+            "Politiker"
+          ],
+          "correctAnswer": "buche"
+        },
+        {
+          "id": "trans-v2-travel-d738991e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I pack my suitcase.\"",
+          "correctAnswer": "Ich packe meinen Koffer."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-d738991e-s3-w1",
+          "type": "fill-blank",
+          "question": "Alles ist ___",
+          "options": [
+            "möchte",
+            "organisiert",
+            "Parlament"
+          ],
+          "correctAnswer": "organisiert"
+        },
+        {
+          "id": "fill-v2-travel-d738991e-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich buche ___ Versicherung.",
+          "options": [
+            "auch",
+            "neue",
+            "eine"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "trans-v2-travel-d738991e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I book insurance.\"",
+          "correctAnswer": "Ich buche eine Versicherung."
+        }
+      ]
+    }
+  ]
+}

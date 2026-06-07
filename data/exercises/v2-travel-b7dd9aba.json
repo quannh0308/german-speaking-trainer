@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-travel-b7dd9aba",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-b7dd9aba-s1-w0",
+          "type": "fill-blank",
+          "question": "___ liegt hier ein Hund?",
+          "options": [
+            "Warum",
+            "eine",
+            "bitte"
+          ],
+          "correctAnswer": "Warum"
+        },
+        {
+          "id": "fill-v2-travel-b7dd9aba-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ist ___ mein Zimmer.",
+          "options": [
+            "Alle",
+            "ich",
+            "nicht"
+          ],
+          "correctAnswer": "nicht"
+        },
+        {
+          "id": "trans-v2-travel-b7dd9aba-s0",
+          "type": "listening",
+          "question": "Translate to German: \"This is not my room.\"",
+          "correctAnswer": "Das ist nicht mein Zimmer."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-b7dd9aba-s1-w1",
+          "type": "fill-blank",
+          "question": "Warum ___ hier ein Hund?",
+          "options": [
+            "ich",
+            "Milch",
+            "liegt"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "fill-v2-travel-b7dd9aba-s0-w1",
+          "type": "fill-blank",
+          "question": "Das ist nicht ___ Zimmer.",
+          "options": [
+            "wollen",
+            "Danke",
+            "mein"
+          ],
+          "correctAnswer": "mein"
+        },
+        {
+          "id": "trans-v2-travel-b7dd9aba-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The reception just laughs.\"",
+          "correctAnswer": "Die Rezeption lacht nur."
+        }
+      ]
+    }
+  ]
+}

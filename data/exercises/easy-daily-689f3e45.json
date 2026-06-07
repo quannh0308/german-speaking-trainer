@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-689f3e45",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-689f3e45-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Milch und Brot.",
+          "options": [
+            "kaufe",
+            "zwei",
+            "machen"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-daily-689f3e45-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Tochter spielt gerne Fußball.",
+          "options": [
+            "Meine",
+            "Parlament",
+            "Umwelt"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-easy-daily-689f3e45-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I buy milk and bread.\"",
+          "correctAnswer": "Ich kaufe Milch und Brot."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-689f3e45-s1-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ spielt gerne Fußball.",
+          "options": [
+            "Tochter",
+            "Milch",
+            "ein"
+          ],
+          "correctAnswer": "Tochter"
+        },
+        {
+          "id": "fill-easy-daily-689f3e45-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich kaufe ___ und Brot.",
+          "options": [
+            "Bürger",
+            "Sie",
+            "Milch"
+          ],
+          "correctAnswer": "Milch"
+        },
+        {
+          "id": "trans-easy-daily-689f3e45-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The weather is very warm today.\"",
+          "correctAnswer": "Das Wetter ist heute sehr warm."
+        }
+      ]
+    }
+  ]
+}

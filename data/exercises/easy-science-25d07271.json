@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-25d07271",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-25d07271-s2-w0",
+          "type": "fill-blank",
+          "question": "___ ist wichtig für Tiere.",
+          "options": [
+            "Tag",
+            "das",
+            "Wasser"
+          ],
+          "correctAnswer": "Wasser"
+        },
+        {
+          "id": "fill-easy-science-25d07271-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ singt am Morgen.",
+          "options": [
+            "Vogel",
+            "das",
+            "Bundestag"
+          ],
+          "correctAnswer": "Vogel"
+        },
+        {
+          "id": "trans-easy-science-25d07271-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The tree has green leaves.\"",
+          "correctAnswer": "Der Baum hat grüne Blätter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-25d07271-s2-w1",
+          "type": "fill-blank",
+          "question": "Wasser ist ___ für Tiere.",
+          "options": [
+            "das",
+            "Brötchen",
+            "wichtig"
+          ],
+          "correctAnswer": "wichtig"
+        },
+        {
+          "id": "fill-easy-science-25d07271-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Baum hat ___ Blätter.",
+          "options": [
+            "Der",
+            "fünfzig",
+            "grüne"
+          ],
+          "correctAnswer": "grüne"
+        },
+        {
+          "id": "trans-easy-science-25d07271-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Water is important for animals.\"",
+          "correctAnswer": "Wasser ist wichtig für Tiere."
+        }
+      ]
+    }
+  ]
+}

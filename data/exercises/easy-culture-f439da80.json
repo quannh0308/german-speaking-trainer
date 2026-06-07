@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-f439da80",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-f439da80-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ erklingt überall im Dezember.",
+          "options": [
+            "Der",
+            "Lösung",
+            "Musik"
+          ],
+          "correctAnswer": "Musik"
+        },
+        {
+          "id": "fill-easy-culture-f439da80-s2-w0",
+          "type": "fill-blank",
+          "question": "___ verkaufen Glühwein und Nüsse.",
+          "options": [
+            "ich",
+            "Brötchen",
+            "Weihnachtsmärkte"
+          ],
+          "correctAnswer": "Weihnachtsmärkte"
+        },
+        {
+          "id": "trans-easy-culture-f439da80-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Oktoberfest brings people together.\"",
+          "correctAnswer": "Das Oktoberfest bringt Menschen zusammen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-f439da80-s2-w1",
+          "type": "fill-blank",
+          "question": "Weihnachtsmärkte ___ Glühwein und Nüsse.",
+          "options": [
+            "verkaufen",
+            "Klimagesetz",
+            "frische"
+          ],
+          "correctAnswer": "verkaufen"
+        },
+        {
+          "id": "fill-easy-culture-f439da80-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir tanzen ___ Karneval in Köln.",
+          "options": [
+            "Milch",
+            "Die",
+            "beim"
+          ],
+          "correctAnswer": "beim"
+        },
+        {
+          "id": "trans-easy-culture-f439da80-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Christmas markets sell mulled wine and nuts.\"",
+          "correctAnswer": "Weihnachtsmärkte verkaufen Glühwein und Nüsse."
+        }
+      ]
+    }
+  ]
+}

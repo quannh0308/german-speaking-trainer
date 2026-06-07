@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-technology-6a86a45a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-6a86a45a-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Handy hat viele Apps.",
+          "options": [
+            "mit",
+            "die",
+            "Mein"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-easy-technology-6a86a45a-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Dinge im Internet.",
+          "options": [
+            "kaufe",
+            "wir",
+            "Klimagesetz"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "trans-easy-technology-6a86a45a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My smartphone has many apps.\"",
+          "correctAnswer": "Mein Handy hat viele Apps."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-6a86a45a-s0-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ hat viele Apps.",
+          "options": [
+            "Handy",
+            "Guten",
+            "über"
+          ],
+          "correctAnswer": "Handy"
+        },
+        {
+          "id": "fill-easy-technology-6a86a45a-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Computer ist ___ schnell.",
+          "options": [
+            "Heute",
+            "Lösung",
+            "sehr"
+          ],
+          "correctAnswer": "sehr"
+        },
+        {
+          "id": "trans-easy-technology-6a86a45a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The computer is very fast.\"",
+          "correctAnswer": "Der Computer ist sehr schnell."
+        }
+      ]
+    }
+  ]
+}

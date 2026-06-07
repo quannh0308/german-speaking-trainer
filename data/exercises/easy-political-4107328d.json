@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-4107328d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-4107328d-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wählen einen neuen Präsidenten.",
+          "options": [
+            "Brötchen",
+            "fünfzig",
+            "Bürger"
+          ],
+          "correctAnswer": "Bürger"
+        },
+        {
+          "id": "fill-easy-political-4107328d-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ macht wichtige Gesetze.",
+          "options": [
+            "ich",
+            "Parlament",
+            "ein"
+          ],
+          "correctAnswer": "Parlament"
+        },
+        {
+          "id": "trans-easy-political-4107328d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The citizens elect a new president.\"",
+          "correctAnswer": "Die Bürger wählen einen neuen Präsidenten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-4107328d-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Parlament ___ wichtige Gesetze.",
+          "options": [
+            "macht",
+            "frische",
+            "Guten"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "fill-easy-political-4107328d-s3-w1",
+          "type": "fill-blank",
+          "question": "Europa ___ zusammen für den Frieden.",
+          "options": [
+            "arbeitet",
+            "Guten",
+            "bitte"
+          ],
+          "correctAnswer": "arbeitet"
+        },
+        {
+          "id": "trans-easy-political-4107328d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The economy grows this year.\"",
+          "correctAnswer": "Die Wirtschaft wächst in diesem Jahr."
+        }
+      ]
+    }
+  ]
+}

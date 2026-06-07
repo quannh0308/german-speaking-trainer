@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-0ed448a9",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-0ed448a9-s0-w0",
+          "type": "fill-blank",
+          "question": "Die EU hat ___ Länder.",
+          "options": [
+            "ein",
+            "Deutschland",
+            "siebenundzwanzig"
+          ],
+          "correctAnswer": "siebenundzwanzig"
+        },
+        {
+          "id": "fill-easy-political-0ed448a9-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ neue Politiker alle vier Jahre.",
+          "options": [
+            "Brot",
+            "wählen",
+            "bitte"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "trans-easy-political-0ed448a9-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The EU has twenty-seven countries.\"",
+          "correctAnswer": "Die EU hat siebenundzwanzig Länder."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-0ed448a9-s0-w1",
+          "type": "fill-blank",
+          "question": "Die EU hat siebenundzwanzig ___",
+          "options": [
+            "ist",
+            "Länder",
+            "Parlament"
+          ],
+          "correctAnswer": "Länder"
+        },
+        {
+          "id": "fill-easy-political-0ed448a9-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir wählen ___ Politiker alle vier Jahre.",
+          "options": [
+            "neue",
+            "Guten",
+            "Heute"
+          ],
+          "correctAnswer": "neue"
+        },
+        {
+          "id": "trans-easy-political-0ed448a9-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The economy needs work and money.\"",
+          "correctAnswer": "Die Wirtschaft braucht Arbeit und Geld."
+        }
+      ]
+    }
+  ]
+}

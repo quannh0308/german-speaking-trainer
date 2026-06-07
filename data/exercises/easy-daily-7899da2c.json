@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-7899da2c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-7899da2c-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Schwester spielt gerne Musik.",
+          "options": [
+            "bitte",
+            "Die",
+            "Meine"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-easy-daily-7899da2c-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Brot im Geschäft.",
+          "options": [
+            "kaufen",
+            "Parteien",
+            "für"
+          ],
+          "correctAnswer": "kaufen"
+        },
+        {
+          "id": "trans-easy-daily-7899da2c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I drink coffee in the morning.\"",
+          "correctAnswer": "Ich trinke morgens Kaffee."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-7899da2c-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Himmel ist ___ blau.",
+          "options": [
+            "alles",
+            "Heute",
+            "heute"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "fill-easy-daily-7899da2c-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich trinke ___ Kaffee.",
+          "options": [
+            "morgens",
+            "Politiker",
+            "Guten"
+          ],
+          "correctAnswer": "morgens"
+        },
+        {
+          "id": "trans-easy-daily-7899da2c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The sky is blue today.\"",
+          "correctAnswer": "Der Himmel ist heute blau."
+        }
+      ]
+    }
+  ]
+}

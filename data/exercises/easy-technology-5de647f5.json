@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-technology-5de647f5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-5de647f5-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Handy hat viele Apps.",
+          "options": [
+            "mit",
+            "Kann",
+            "Mein"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-easy-technology-5de647f5-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Bücher online.",
+          "options": [
+            "Der",
+            "Bürger",
+            "kaufe"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "trans-easy-technology-5de647f5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My smartphone has many apps.\"",
+          "correctAnswer": "Mein Handy hat viele Apps."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-5de647f5-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Computer ___ Bilder.",
+          "options": [
+            "zeigt",
+            "Karte",
+            "Die"
+          ],
+          "correctAnswer": "zeigt"
+        },
+        {
+          "id": "fill-easy-technology-5de647f5-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Internet ___ heute.",
+          "options": [
+            "funktioniert",
+            "Brötchen",
+            "Parteien"
+          ],
+          "correctAnswer": "funktioniert"
+        },
+        {
+          "id": "trans-easy-technology-5de647f5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The computer shows pictures.\"",
+          "correctAnswer": "Der Computer zeigt Bilder."
+        }
+      ]
+    }
+  ]
+}

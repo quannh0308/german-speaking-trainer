@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-humor-a82718af",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-a82718af-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ hat dreißig Seiten.",
+          "options": [
+            "Formular",
+            "und",
+            "möchte"
+          ],
+          "correctAnswer": "Formular"
+        },
+        {
+          "id": "fill-v2-humor-a82718af-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ kein einziges Wort.",
+          "options": [
+            "Brötchen",
+            "Tag",
+            "verstehe"
+          ],
+          "correctAnswer": "verstehe"
+        },
+        {
+          "id": "trans-v2-humor-a82718af-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The form has thirty pages.\"",
+          "correctAnswer": "Das Formular hat dreißig Seiten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-a82718af-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Formular hat ___ Seiten.",
+          "options": [
+            "dreißig",
+            "für",
+            "wollen"
+          ],
+          "correctAnswer": "dreißig"
+        },
+        {
+          "id": "fill-v2-humor-a82718af-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich verstehe ___ einziges Wort.",
+          "options": [
+            "Tag",
+            "Brot",
+            "kein"
+          ],
+          "correctAnswer": "kein"
+        },
+        {
+          "id": "trans-v2-humor-a82718af-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My tax advisor just laughs.\"",
+          "correctAnswer": "Mein Steuerberater lacht nur."
+        }
+      ]
+    }
+  ]
+}

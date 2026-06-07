@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-sports-46730ca5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-46730ca5-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Jahr jogge ich jeden Tag.",
+          "options": [
+            "Dieses",
+            "möchte",
+            "Der"
+          ],
+          "correctAnswer": "Dieses"
+        },
+        {
+          "id": "fill-v2-sports-46730ca5-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Couch ruft schon.",
+          "options": [
+            "Meine",
+            "und",
+            "schön"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-v2-sports-46730ca5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"This year I jog every day.\"",
+          "correctAnswer": "Dieses Jahr jogge ich jeden Tag."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-46730ca5-s2-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ ruft schon.",
+          "options": [
+            "Couch",
+            "wir",
+            "Danke"
+          ],
+          "correctAnswer": "Couch"
+        },
+        {
+          "id": "fill-v2-sports-46730ca5-s1-w1",
+          "type": "fill-blank",
+          "question": "Es ist erst der ___ Januar.",
+          "options": [
+            "alles",
+            "die",
+            "dritte"
+          ],
+          "correctAnswer": "dritte"
+        },
+        {
+          "id": "trans-v2-sports-46730ca5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My couch is already calling.\"",
+          "correctAnswer": "Meine Couch ruft schon."
+        }
+      ]
+    }
+  ]
+}

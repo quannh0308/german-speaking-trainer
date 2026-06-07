@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-philosophy-c4385132",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-c4385132-s0-w0",
+          "type": "fill-blank",
+          "question": "___ ist normal.",
+          "options": [
+            "Angst",
+            "mit",
+            "Lösung"
+          ],
+          "correctAnswer": "Angst"
+        },
+        {
+          "id": "fill-v2-philosophy-c4385132-s1-w0",
+          "type": "fill-blank",
+          "question": "Mut ___ trotzdem handeln.",
+          "options": [
+            "Sie",
+            "über",
+            "heißt"
+          ],
+          "correctAnswer": "heißt"
+        },
+        {
+          "id": "trans-v2-philosophy-c4385132-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Fear is normal.\"",
+          "correctAnswer": "Angst ist normal."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-c4385132-s0-w1",
+          "type": "fill-blank",
+          "question": "Angst ist ___",
+          "options": [
+            "normal",
+            "Sie",
+            "Der"
+          ],
+          "correctAnswer": "normal"
+        },
+        {
+          "id": "fill-v2-philosophy-c4385132-s2-w1",
+          "type": "fill-blank",
+          "question": "Wachstum ___ am Rand.",
+          "options": [
+            "Guten",
+            "auch",
+            "beginnt"
+          ],
+          "correctAnswer": "beginnt"
+        },
+        {
+          "id": "trans-v2-philosophy-c4385132-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Growth begins at the edge.\"",
+          "correctAnswer": "Wachstum beginnt am Rand."
+        }
+      ]
+    }
+  ]
+}

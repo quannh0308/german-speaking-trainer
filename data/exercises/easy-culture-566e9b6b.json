@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-566e9b6b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-566e9b6b-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist sehr beliebt.",
+          "options": [
+            "Tag",
+            "Oktoberfest",
+            "ich"
+          ],
+          "correctAnswer": "Oktoberfest"
+        },
+        {
+          "id": "fill-easy-culture-566e9b6b-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ beim Karneval gerne.",
+          "options": [
+            "Bürger",
+            "Brot",
+            "tanzen"
+          ],
+          "correctAnswer": "tanzen"
+        },
+        {
+          "id": "trans-easy-culture-566e9b6b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The Oktoberfest is very popular.\"",
+          "correctAnswer": "Das Oktoberfest ist sehr beliebt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-566e9b6b-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Weihnachtsmärkte ___ schöne Lichter.",
+          "options": [
+            "müssen",
+            "haben",
+            "Milch"
+          ],
+          "correctAnswer": "haben"
+        },
+        {
+          "id": "fill-easy-culture-566e9b6b-s3-w1",
+          "type": "fill-blank",
+          "question": "Musik und ___ gehören dazu.",
+          "options": [
+            "Bier",
+            "Tag",
+            "und"
+          ],
+          "correctAnswer": "Bier"
+        },
+        {
+          "id": "trans-easy-culture-566e9b6b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The Christmas markets have beautiful lights.\"",
+          "correctAnswer": "Die Weihnachtsmärkte haben schöne Lichter."
+        }
+      ]
+    }
+  ]
+}

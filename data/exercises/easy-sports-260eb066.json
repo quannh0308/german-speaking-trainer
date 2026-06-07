@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-260eb066",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-260eb066-s1-w0",
+          "type": "fill-blank",
+          "question": "Du ___ Fahrrad durch die Stadt.",
+          "options": [
+            "fährst",
+            "Bundestag",
+            "kostet"
+          ],
+          "correctAnswer": "fährst"
+        },
+        {
+          "id": "fill-easy-sports-260eb066-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne im Pool.",
+          "options": [
+            "Kann",
+            "das",
+            "schwimme"
+          ],
+          "correctAnswer": "schwimme"
+        },
+        {
+          "id": "trans-easy-sports-260eb066-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to swim in the pool.\"",
+          "correctAnswer": "Ich schwimme gerne im Pool."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-260eb066-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir wandern ___ Sonntag in den Bergen.",
+          "options": [
+            "kostet",
+            "frische",
+            "jeden"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "fill-easy-sports-260eb066-s3-w1",
+          "type": "fill-blank",
+          "question": "Sie spielen ___ mit ihren Freunden.",
+          "options": [
+            "zwei",
+            "Die",
+            "Fußball"
+          ],
+          "correctAnswer": "Fußball"
+        },
+        {
+          "id": "trans-easy-sports-260eb066-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We hike every Sunday in the mountains.\"",
+          "correctAnswer": "Wir wandern jeden Sonntag in den Bergen."
+        }
+      ]
+    }
+  ]
+}

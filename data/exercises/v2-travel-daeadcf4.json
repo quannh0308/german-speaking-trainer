@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-travel-daeadcf4",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-daeadcf4-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Sandwich kostet zwölf Euro.",
+          "options": [
+            "für",
+            "Mein",
+            "bitte"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-v2-travel-daeadcf4-s3-w0",
+          "type": "fill-blank",
+          "question": "___ fängt gut an.",
+          "options": [
+            "möchte",
+            "Urlaub",
+            "Guten"
+          ],
+          "correctAnswer": "Urlaub"
+        },
+        {
+          "id": "trans-v2-travel-daeadcf4-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Three hours delay, great.\"",
+          "correctAnswer": "Drei Stunden Verspätung, toll."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-daeadcf4-s0-w1",
+          "type": "fill-blank",
+          "question": "Drei ___ Verspätung, toll.",
+          "options": [
+            "Stunden",
+            "Guten",
+            "Parlament"
+          ],
+          "correctAnswer": "Stunden"
+        },
+        {
+          "id": "fill-v2-travel-daeadcf4-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Flughafen hat ___ WLAN.",
+          "options": [
+            "Sie",
+            "wir",
+            "kein"
+          ],
+          "correctAnswer": "kein"
+        },
+        {
+          "id": "trans-v2-travel-daeadcf4-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My sandwich costs twelve euros.\"",
+          "correctAnswer": "Mein Sandwich kostet zwölf Euro."
+        }
+      ]
+    }
+  ]
+}

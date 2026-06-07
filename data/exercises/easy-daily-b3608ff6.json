@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-b3608ff6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-b3608ff6-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Obst auf dem Markt.",
+          "options": [
+            "Bundestag",
+            "kaufen",
+            "ich"
+          ],
+          "correctAnswer": "kaufen"
+        },
+        {
+          "id": "fill-easy-daily-b3608ff6-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ ist heute grau.",
+          "options": [
+            "Himmel",
+            "fünfzig",
+            "möchte"
+          ],
+          "correctAnswer": "Himmel"
+        },
+        {
+          "id": "trans-easy-daily-b3608ff6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I drink coffee in the morning.\"",
+          "correctAnswer": "Ich trinke Kaffee am Morgen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-b3608ff6-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ auf dem Markt.",
+          "options": [
+            "Obst",
+            "gute",
+            "und"
+          ],
+          "correctAnswer": "Obst"
+        },
+        {
+          "id": "fill-easy-daily-b3608ff6-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich trinke ___ am Morgen.",
+          "options": [
+            "Milch",
+            "Klimagesetz",
+            "Kaffee"
+          ],
+          "correctAnswer": "Kaffee"
+        },
+        {
+          "id": "trans-easy-daily-b3608ff6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The sky is gray today.\"",
+          "correctAnswer": "Der Himmel ist heute grau."
+        }
+      ]
+    }
+  ]
+}

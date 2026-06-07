@@ -1,0 +1,17 @@
+{
+  "id": "dialog-train-station-a1",
+  "level": "A1",
+  "scenario": "At the Train Station",
+  "scenarioEmoji": "🚉",
+  "characters": [{ "name": "Schaffner", "voice": "Daniel" }],
+  "turns": [
+    { "speaker": "user", "german": "Guten Tag. Eine Fahrkarte nach Berlin, bitte.", "english": "Good day. One ticket to Berlin, please.", "prompt": "Buy a ticket to Berlin", "expected": "Guten Tag. Eine Fahrkarte nach Berlin, bitte.", "alternatives": ["Ein Ticket nach Berlin, bitte.", "Ich brauche eine Fahrkarte nach Berlin."] },
+    { "speaker": "npc", "german": "Einfach oder hin und zurück?", "english": "One way or round trip?" },
+    { "speaker": "user", "german": "Hin und zurück, bitte.", "english": "Round trip, please.", "prompt": "Say round trip", "expected": "Hin und zurück, bitte.", "alternatives": ["Hin und zurück.", "Eine Rückfahrkarte, bitte."] },
+    { "speaker": "npc", "german": "Das macht fünfundvierzig Euro. Zweite Klasse?", "english": "That's forty-five euros. Second class?" },
+    { "speaker": "user", "german": "Ja, zweite Klasse. Von welchem Gleis fährt der Zug?", "english": "Yes, second class. From which platform does the train depart?", "prompt": "Confirm second class and ask which platform", "expected": "Ja, zweite Klasse. Von welchem Gleis fährt der Zug?", "alternatives": ["Zweite Klasse, bitte. Welches Gleis?", "Ja. Und von wo fährt der Zug ab?"] },
+    { "speaker": "npc", "german": "Gleis sieben. Der Zug fährt um vierzehn Uhr dreißig.", "english": "Platform seven. The train departs at fourteen thirty." },
+    { "speaker": "user", "german": "Danke schön! Gibt es einen Speisewagen?", "english": "Thank you! Is there a dining car?", "prompt": "Ask if there's a dining car", "expected": "Danke schön! Gibt es einen Speisewagen?", "alternatives": ["Hat der Zug einen Speisewagen?", "Kann man im Zug etwas essen?"] },
+    { "speaker": "npc", "german": "Ja, in Wagen vier. Gute Reise!", "english": "Yes, in carriage four. Have a good trip!" }
+  ]
+}

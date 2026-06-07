@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-humor-c5c21b39",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-c5c21b39-s1-w0",
+          "type": "fill-blank",
+          "question": "___ beschweren sich sofort.",
+          "options": [
+            "Der",
+            "Alle",
+            "Kann"
+          ],
+          "correctAnswer": "Alle"
+        },
+        {
+          "id": "fill-v2-humor-c5c21b39-s3-w0",
+          "type": "fill-blank",
+          "question": "In ___ Ländern lacht man darüber.",
+          "options": [
+            "anderen",
+            "eine",
+            "über"
+          ],
+          "correctAnswer": "anderen"
+        },
+        {
+          "id": "trans-v2-humor-c5c21b39-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The train is two minutes late.\"",
+          "correctAnswer": "Der Zug hat zwei Minuten Verspätung."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-c5c21b39-s2-w1",
+          "type": "fill-blank",
+          "question": "Das ist eine ___",
+          "options": [
+            "Parlament",
+            "Katastrophe",
+            "Guten"
+          ],
+          "correctAnswer": "Katastrophe"
+        },
+        {
+          "id": "fill-v2-humor-c5c21b39-s3-w1",
+          "type": "fill-blank",
+          "question": "In anderen ___ lacht man darüber.",
+          "options": [
+            "Ländern",
+            "ein",
+            "Parteien"
+          ],
+          "correctAnswer": "Ländern"
+        },
+        {
+          "id": "trans-v2-humor-c5c21b39-s2",
+          "type": "listening",
+          "question": "Translate to German: \"This is a catastrophe!\"",
+          "correctAnswer": "Das ist eine Katastrophe!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-d6625422",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-d6625422-s0-w0",
+          "type": "fill-blank",
+          "question": "___ entscheidet sich alles.",
+          "options": [
+            "Heute",
+            "wollen",
+            "Parlament"
+          ],
+          "correctAnswer": "Heute"
+        },
+        {
+          "id": "fill-v2-political-d6625422-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ wartet auf das Ergebnis.",
+          "options": [
+            "bezahlen",
+            "Brötchen",
+            "Land"
+          ],
+          "correctAnswer": "Land"
+        },
+        {
+          "id": "trans-v2-political-d6625422-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Today everything is decided.\"",
+          "correctAnswer": "Heute entscheidet sich alles."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-d6625422-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Land ___ auf das Ergebnis.",
+          "options": [
+            "wartet",
+            "Parlament",
+            "neue"
+          ],
+          "correctAnswer": "wartet"
+        },
+        {
+          "id": "fill-v2-political-d6625422-s0-w1",
+          "type": "fill-blank",
+          "question": "Heute ___ sich alles.",
+          "options": [
+            "Lösung",
+            "entscheidet",
+            "Guten"
+          ],
+          "correctAnswer": "entscheidet"
+        },
+        {
+          "id": "trans-v2-political-d6625422-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The tension is barely bearable.\"",
+          "correctAnswer": "Die Spannung ist kaum auszuhalten."
+        }
+      ]
+    }
+  ]
+}

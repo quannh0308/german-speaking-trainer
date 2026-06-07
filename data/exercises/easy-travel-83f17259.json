@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-83f17259",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-83f17259-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Fahrkarte online.",
+          "options": [
+            "buche",
+            "auch",
+            "Bürger"
+          ],
+          "correctAnswer": "buche"
+        },
+        {
+          "id": "fill-easy-travel-83f17259-s1-w0",
+          "type": "fill-blank",
+          "question": "Wo ist das ___ bitte?",
+          "options": [
+            "mit",
+            "für",
+            "Hotel"
+          ],
+          "correctAnswer": "Hotel"
+        },
+        {
+          "id": "trans-easy-travel-83f17259-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The train leaves at nine o'clock.\"",
+          "correctAnswer": "Der Zug fährt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-83f17259-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Museum ___ in der Stadt.",
+          "options": [
+            "ist",
+            "Guten",
+            "liegt"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "fill-easy-travel-83f17259-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich buche ___ Fahrkarte online.",
+          "options": [
+            "alles",
+            "Lösung",
+            "eine"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "trans-easy-travel-83f17259-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I book a ticket online.\"",
+          "correctAnswer": "Ich buche eine Fahrkarte online."
+        }
+      ]
+    }
+  ]
+}

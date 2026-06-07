@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-travel-53061654",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-53061654-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Reise beginnt mit einem Schritt.",
+          "options": [
+            "Jede",
+            "das",
+            "frische"
+          ],
+          "correctAnswer": "Jede"
+        },
+        {
+          "id": "fill-v2-travel-53061654-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ neue Kulturen.",
+          "options": [
+            "Die",
+            "entdecke",
+            "Brot"
+          ],
+          "correctAnswer": "entdecke"
+        },
+        {
+          "id": "trans-v2-travel-53061654-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The world is so big.\"",
+          "correctAnswer": "Die Welt ist so groß."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-53061654-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich entdecke ___ Kulturen.",
+          "options": [
+            "neue",
+            "und",
+            "Euro"
+          ],
+          "correctAnswer": "neue"
+        },
+        {
+          "id": "fill-v2-travel-53061654-s1-w1",
+          "type": "fill-blank",
+          "question": "Jede ___ beginnt mit einem Schritt.",
+          "options": [
+            "Reise",
+            "Bundestag",
+            "Brötchen"
+          ],
+          "correctAnswer": "Reise"
+        },
+        {
+          "id": "trans-v2-travel-53061654-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I discover new cultures.\"",
+          "correctAnswer": "Ich entdecke neue Kulturen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-humor-68ed912d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-68ed912d-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wartet ungeduldig.",
+          "options": [
+            "Verkäuferin",
+            "Klimagesetz",
+            "wir"
+          ],
+          "correctAnswer": "Verkäuferin"
+        },
+        {
+          "id": "fill-v2-humor-68ed912d-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ nur fünf davon.",
+          "options": [
+            "Der",
+            "Alle",
+            "kenne"
+          ],
+          "correctAnswer": "kenne"
+        },
+        {
+          "id": "trans-v2-humor-68ed912d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"There are a hundred types of bread.\"",
+          "correctAnswer": "Es gibt hundert Sorten Brot."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-68ed912d-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Verkäuferin ___ ungeduldig.",
+          "options": [
+            "Umwelt",
+            "wartet",
+            "Hier"
+          ],
+          "correctAnswer": "wartet"
+        },
+        {
+          "id": "fill-v2-humor-68ed912d-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich kenne nur ___ davon.",
+          "options": [
+            "Guten",
+            "fünf",
+            "müssen"
+          ],
+          "correctAnswer": "fünf"
+        },
+        {
+          "id": "trans-v2-humor-68ed912d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The saleswoman waits impatiently.\"",
+          "correctAnswer": "Die Verkäuferin wartet ungeduldig."
+        }
+      ]
+    }
+  ]
+}

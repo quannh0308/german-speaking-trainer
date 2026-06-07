@@ -5,6 +5,7 @@ import type { ContentDetail, ContentSegment } from '../services/api-provider';
 import { useVocabularyBank } from '../hooks/useVocabularyBank';
 import GrammarReview from '../components/player/GrammarReview';
 import PracticeDrills from '../components/player/PracticeDrills';
+import DictationMode from '../components/DictationMode';
 
 type Phase = 'loading' | 'listen' | 'speak' | 'scoring' | 'score' | 'grammar-review' | 'drills' | 'complete';
 
@@ -45,6 +46,7 @@ export default function SpeakingPlayer() {
   const [drillScore, setDrillScore] = useState<{ total: number; max: number } | null>(null);
   const [instantScore, setInstantScore] = useState<number | null>(null); // % from the most recent attempt (current segment)
   const [scoreError, setScoreError] = useState<string | null>(null);
+  const [dictationMode, setDictationMode] = useState(false);
 
   const audioRef = useRef<HTMLAudioElement>(null);
   const myAudioRef = useRef<HTMLAudioElement>(null);
@@ -428,6 +430,17 @@ export default function SpeakingPlayer() {
 
       {/* Title + Segment Nav + Progress */}
       <h1 className="text-xl font-bold text-gray-900">{content.title}</h1>
+
+      {/* Dictation Mode Toggle */}
+      <label className="flex items-center gap-2 cursor-pointer self-start">
+        <span className="text-sm text-gray-600">✍️ Dictation Mode</span>
+        <div className="relative">
+          <input type="checkbox" checked={dictationMode} onChange={e => setDictationMode(e.target.checked)} className="sr-only" />
+          <div className={`w-10 h-5 rounded-full transition-colors ${dictationMode ? 'bg-indigo-600' : 'bg-gray-300'}`} />
+          <div className={`absolute top-0.5 left-0.5 w-4 h-4 bg-white rounded-full transition-transform ${dictationMode ? 'translate-x-5' : ''}`} />
+        </div>
+      </label>
+
       <div className="flex items-center gap-2">
         <button
           onClick={() => { setSegIndex(i => i - 1); setWordScores([]); setSelectedWord(null); setWordTranslation(null); setRecordingUrl(null); setInstantScore(null); setScoreError(null); setPhase('listen'); }}
@@ -449,6 +462,16 @@ export default function SpeakingPlayer() {
         <audio ref={audioRef} onEnded={handleAudioEnded} onError={playTTSFallback} className="hidden" />
         <audio ref={myAudioRef} className="hidden" />
 
+        {dictationMode ? (
+          <DictationMode
+            germanText={currentSegment.germanText}
+            audioUrl={(currentSegment as any).audioUrl || content?.mediaUrl}
+            onScore={(pct) => {
+              setSegmentScores(prev => { const n = [...prev]; n[segIndex] = Math.max(n[segIndex] ?? 0, pct); return n; });
+            }}
+          />
+        ) : (
+        <>
         {/* LISTEN */}
         {phase === 'listen' && (
           <>
@@ -599,6 +622,8 @@ export default function SpeakingPlayer() {
               </button>
             </div>
           </>
+        )}
+        </>
         )}
       </div>
 

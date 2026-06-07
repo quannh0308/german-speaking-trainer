@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-7ebd9a6d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-7ebd9a6d-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wächst langsam.",
+          "options": [
+            "Wirtschaft",
+            "Der",
+            "bezahlen"
+          ],
+          "correctAnswer": "Wirtschaft"
+        },
+        {
+          "id": "fill-easy-political-7ebd9a6d-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wählen neue Führung.",
+          "options": [
+            "Hier",
+            "auch",
+            "Bürger"
+          ],
+          "correctAnswer": "Bürger"
+        },
+        {
+          "id": "trans-easy-political-7ebd9a6d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The citizens choose new leadership.\"",
+          "correctAnswer": "Die Bürger wählen neue Führung."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-7ebd9a6d-s3-w1",
+          "type": "fill-blank",
+          "question": "Menschen ___ mehr Geld jetzt.",
+          "options": [
+            "verdienen",
+            "ich",
+            "Haben"
+          ],
+          "correctAnswer": "verdienen"
+        },
+        {
+          "id": "fill-easy-political-7ebd9a6d-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Wirtschaft ___ langsam.",
+          "options": [
+            "auch",
+            "wächst",
+            "Umwelt"
+          ],
+          "correctAnswer": "wächst"
+        },
+        {
+          "id": "trans-easy-political-7ebd9a6d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The economy grows slowly.\"",
+          "correctAnswer": "Die Wirtschaft wächst langsam."
+        }
+      ]
+    }
+  ]
+}

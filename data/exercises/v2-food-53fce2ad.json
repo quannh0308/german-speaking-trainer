@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-food-53fce2ad",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-food-53fce2ad-s3-w0",
+          "type": "fill-blank",
+          "question": "___ uns den Abend genießen.",
+          "options": [
+            "Lass",
+            "Tag",
+            "Guten"
+          ],
+          "correctAnswer": "Lass"
+        },
+        {
+          "id": "fill-v2-food-53fce2ad-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ heute für dich.",
+          "options": [
+            "sehr",
+            "machen",
+            "koche"
+          ],
+          "correctAnswer": "koche"
+        },
+        {
+          "id": "trans-v2-food-53fce2ad-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I cook for you today.\"",
+          "correctAnswer": "Ich koche heute für dich."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-food-53fce2ad-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Wein ist ___",
+          "options": [
+            "perfekt",
+            "Tag",
+            "Brötchen"
+          ],
+          "correctAnswer": "perfekt"
+        },
+        {
+          "id": "fill-v2-food-53fce2ad-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich koche ___ für dich.",
+          "options": [
+            "das",
+            "heute",
+            "Alle"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "trans-v2-food-53fce2ad-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The wine is perfect.\"",
+          "correctAnswer": "Der Wein ist perfekt."
+        }
+      ]
+    }
+  ]
+}

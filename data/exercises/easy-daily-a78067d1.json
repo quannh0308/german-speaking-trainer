@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-a78067d1",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-a78067d1-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Milch und Käse.",
+          "options": [
+            "fünfzig",
+            "Milch",
+            "kaufen"
+          ],
+          "correctAnswer": "kaufen"
+        },
+        {
+          "id": "fill-easy-daily-a78067d1-s2-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist heute sehr schön.",
+          "options": [
+            "Kann",
+            "Wetter",
+            "Parteien"
+          ],
+          "correctAnswer": "Wetter"
+        },
+        {
+          "id": "trans-easy-daily-a78067d1-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I eat breakfast at seven.\"",
+          "correctAnswer": "Ich esse Frühstück um sieben."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-a78067d1-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich esse ___ um sieben.",
+          "options": [
+            "Lösung",
+            "alles",
+            "Frühstück"
+          ],
+          "correctAnswer": "Frühstück"
+        },
+        {
+          "id": "fill-easy-daily-a78067d1-s1-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ spielt gern Gitarre.",
+          "options": [
+            "Schwester",
+            "müssen",
+            "Umwelt"
+          ],
+          "correctAnswer": "Schwester"
+        },
+        {
+          "id": "trans-easy-daily-a78067d1-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The weather is very nice today.\"",
+          "correctAnswer": "Das Wetter ist heute sehr schön."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-437e758b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-437e758b-s2-w0",
+          "type": "fill-blank",
+          "question": "___ macht die Wiese nass.",
+          "options": [
+            "Hier",
+            "Regen",
+            "sehr"
+          ],
+          "correctAnswer": "Regen"
+        },
+        {
+          "id": "fill-easy-science-437e758b-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ trinkt frisches Wasser.",
+          "options": [
+            "sehr",
+            "Katze",
+            "wichtig"
+          ],
+          "correctAnswer": "Katze"
+        },
+        {
+          "id": "trans-easy-science-437e758b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The tree has green leaves.\"",
+          "correctAnswer": "Der Baum hat grüne Blätter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-437e758b-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Katze ___ frisches Wasser.",
+          "options": [
+            "Gesetze",
+            "trinkt",
+            "möchte"
+          ],
+          "correctAnswer": "trinkt"
+        },
+        {
+          "id": "fill-easy-science-437e758b-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Baum hat ___ Blätter.",
+          "options": [
+            "Politiker",
+            "grüne",
+            "schön"
+          ],
+          "correctAnswer": "grüne"
+        },
+        {
+          "id": "trans-easy-science-437e758b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Rain makes the meadow wet.\"",
+          "correctAnswer": "Regen macht die Wiese nass."
+        }
+      ]
+    }
+  ]
+}

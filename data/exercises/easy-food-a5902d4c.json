@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-a5902d4c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-a5902d4c-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ kostet fünf Euro hier.",
+          "options": [
+            "zwei",
+            "Kuchen",
+            "machen"
+          ],
+          "correctAnswer": "Kuchen"
+        },
+        {
+          "id": "fill-easy-food-a5902d4c-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ zwei Kaffee bitte.",
+          "options": [
+            "Klimagesetz",
+            "Danke",
+            "möchte"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "trans-easy-food-a5902d4c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The rolls are very fresh today.\"",
+          "correctAnswer": "Die Brötchen sind sehr frisch heute."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-a5902d4c-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ und Milch schnell.",
+          "options": [
+            "Butter",
+            "das",
+            "und"
+          ],
+          "correctAnswer": "Butter"
+        },
+        {
+          "id": "fill-easy-food-a5902d4c-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Kuchen ___ fünf Euro hier.",
+          "options": [
+            "fünfzig",
+            "Gesetze",
+            "kostet"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "trans-easy-food-a5902d4c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The cake costs five euros here.\"",
+          "correctAnswer": "Der Kuchen kostet fünf Euro hier."
+        }
+      ]
+    }
+  ]
+}

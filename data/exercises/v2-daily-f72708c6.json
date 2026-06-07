@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-f72708c6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-f72708c6-s0-w0",
+          "type": "fill-blank",
+          "question": "Oh ___ schon wieder Montag.",
+          "options": [
+            "Bundestag",
+            "von",
+            "toll"
+          ],
+          "correctAnswer": "toll"
+        },
+        {
+          "id": "fill-v2-daily-f72708c6-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ klingelt viel zu früh.",
+          "options": [
+            "zusammenarbeiten",
+            "Wecker",
+            "machen"
+          ],
+          "correctAnswer": "Wecker"
+        },
+        {
+          "id": "trans-v2-daily-f72708c6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Oh great, Monday again.\"",
+          "correctAnswer": "Oh toll, schon wieder Montag."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-f72708c6-s0-w1",
+          "type": "fill-blank",
+          "question": "Oh toll, ___ wieder Montag.",
+          "options": [
+            "müssen",
+            "schon",
+            "kostet"
+          ],
+          "correctAnswer": "schon"
+        },
+        {
+          "id": "fill-v2-daily-f72708c6-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Wecker ___ viel zu früh.",
+          "options": [
+            "Brötchen",
+            "und",
+            "klingelt"
+          ],
+          "correctAnswer": "klingelt"
+        },
+        {
+          "id": "trans-v2-daily-f72708c6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My boss is already calling.\"",
+          "correctAnswer": "Mein Chef ruft schon an."
+        }
+      ]
+    }
+  ]
+}

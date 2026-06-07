@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-608a0289",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-608a0289-s0-w0",
+          "type": "fill-blank",
+          "question": "Im ___ gibt es Weihnachtsmärkte.",
+          "options": [
+            "Deutschland",
+            "Euro",
+            "Dezember"
+          ],
+          "correctAnswer": "Dezember"
+        },
+        {
+          "id": "fill-easy-culture-608a0289-s1-w0",
+          "type": "fill-blank",
+          "question": "___ tanzen beim Karneval in Köln.",
+          "options": [
+            "wichtig",
+            "Menschen",
+            "ein"
+          ],
+          "correctAnswer": "Menschen"
+        },
+        {
+          "id": "trans-easy-culture-608a0289-s0",
+          "type": "listening",
+          "question": "Translate to German: \"In December there are Christmas markets.\"",
+          "correctAnswer": "Im Dezember gibt es Weihnachtsmärkte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-608a0289-s0-w1",
+          "type": "fill-blank",
+          "question": "Im Dezember ___ es Weihnachtsmärkte.",
+          "options": [
+            "gibt",
+            "gute",
+            "Tag"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "fill-easy-culture-608a0289-s3-w1",
+          "type": "fill-blank",
+          "question": "Viele ___ feiern gerne deutsche Traditionen.",
+          "options": [
+            "Milch",
+            "und",
+            "Leute"
+          ],
+          "correctAnswer": "Leute"
+        },
+        {
+          "id": "trans-easy-culture-608a0289-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The music plays everywhere on the streets.\"",
+          "correctAnswer": "Die Musik spielt überall auf den Straßen."
+        }
+      ]
+    }
+  ]
+}

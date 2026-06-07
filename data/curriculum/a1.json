@@ -1,0 +1,82 @@
+{
+  "level": "A1",
+  "units": [
+    {
+      "id": "unit-daily-life",
+      "title": "Alltag",
+      "englishTitle": "Daily Life",
+      "lessons": [
+        { "type": "vocabulary", "contentId": "v2-daily-0eb5d9f5", "title": "Mein Morgen", "englishTitle": "My Morning" },
+        { "type": "speaking", "contentId": "easy-daily-510304f7", "title": "Mein Alltag", "englishTitle": "My Daily Life" },
+        { "type": "speaking", "contentId": "v2-daily-002d0ae2", "title": "Der letzte Bus", "englishTitle": "The Last Bus" },
+        { "type": "test", "contentId": "easy-daily-689f3e45", "title": "Alltag-Test", "englishTitle": "Daily Life Test" }
+      ]
+    },
+    {
+      "id": "unit-food-drink",
+      "title": "Essen und Trinken",
+      "englishTitle": "Food & Drink",
+      "lessons": [
+        { "type": "vocabulary", "contentId": "easy-food-0852b05a", "title": "Essen und Trinken", "englishTitle": "Food and Drink" },
+        { "type": "speaking", "contentId": "easy-food-6a0b8b64", "title": "Im Café bestellen", "englishTitle": "Ordering at the Café" },
+        { "type": "speaking", "contentId": "v2-food-29d769dd", "title": "Kochen lernen", "englishTitle": "Learning to Cook" },
+        { "type": "test", "contentId": "easy-food-2839f7f7", "title": "Essen-Test", "englishTitle": "Food Test" }
+      ]
+    },
+    {
+      "id": "unit-travel",
+      "title": "Reisen",
+      "englishTitle": "Travel",
+      "lessons": [
+        { "type": "vocabulary", "contentId": "easy-travel-04a463a5", "title": "Reise durch Deutschland", "englishTitle": "Journey through Germany" },
+        { "type": "speaking", "contentId": "v2-travel-33c23937", "title": "Unterwegs sein", "englishTitle": "Being on the Road" },
+        { "type": "speaking", "contentId": "v2-travel-53061654", "title": "Neue Orte", "englishTitle": "New Places" },
+        { "type": "test", "contentId": "easy-travel-1c66c19d", "title": "Reise-Test", "englishTitle": "Travel Test" }
+      ]
+    },
+    {
+      "id": "unit-culture",
+      "title": "Kultur",
+      "englishTitle": "Culture",
+      "lessons": [
+        { "type": "vocabulary", "contentId": "easy-culture-00f7f326", "title": "Deutschlands Feste", "englishTitle": "Germany's Festivals" },
+        { "type": "speaking", "contentId": "easy-culture-0a2587ba", "title": "Deutsche Feste", "englishTitle": "German Festivals" },
+        { "type": "speaking", "contentId": "easy-culture-305d9209", "title": "Feste und Bräuche", "englishTitle": "Festivals & Customs" },
+        { "type": "test", "contentId": "easy-culture-53310395", "title": "Kultur-Test", "englishTitle": "Culture Test" }
+      ]
+    },
+    {
+      "id": "unit-sports",
+      "title": "Sport und Freizeit",
+      "englishTitle": "Sports & Leisure",
+      "lessons": [
+        { "type": "vocabulary", "contentId": "easy-sports-1c3ac663", "title": "Sport und Bewegung", "englishTitle": "Sports and Movement" },
+        { "type": "speaking", "contentId": "easy-sports-260eb066", "title": "Sportarten", "englishTitle": "Sports & Activities" },
+        { "type": "speaking", "contentId": "v2-humor-03ee8c29", "title": "Baustelle", "englishTitle": "Construction Site" },
+        { "type": "test", "contentId": "easy-sports-2999ac64", "title": "Sport-Test", "englishTitle": "Sports Test" }
+      ]
+    },
+    {
+      "id": "unit-technology",
+      "title": "Technik",
+      "englishTitle": "Technology",
+      "lessons": [
+        { "type": "vocabulary", "contentId": "easy-technology-2161260d", "title": "Mein digitales Leben", "englishTitle": "My Digital Life" },
+        { "type": "speaking", "contentId": "easy-technology-5de647f5", "title": "Technik im Alltag", "englishTitle": "Technology in Everyday Life" },
+        { "type": "speaking", "contentId": "easy-technology-289dd591", "title": "Digitales Leben", "englishTitle": "Digital Life" },
+        { "type": "test", "contentId": "easy-technology-6a86a45a", "title": "Technik-Test", "englishTitle": "Technology Test" }
+      ]
+    },
+    {
+      "id": "unit-nature",
+      "title": "Natur und Umwelt",
+      "englishTitle": "Nature & Environment",
+      "lessons": [
+        { "type": "vocabulary", "contentId": "easy-science-25d07271", "title": "Die Natur um uns", "englishTitle": "Nature Around Us" },
+        { "type": "speaking", "contentId": "easy-science-28d71a7f", "title": "Natur und Tiere", "englishTitle": "Nature and Animals" },
+        { "type": "speaking", "contentId": "easy-science-1fd20251", "title": "Baum und Luft", "englishTitle": "Tree and Air" },
+        { "type": "test", "contentId": "easy-science-3209dcb5", "title": "Natur-Test", "englishTitle": "Nature Test" }
+      ]
+    }
+  ]
+}

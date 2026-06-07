@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-e2ecb2af",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-e2ecb2af-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ läuft ab.",
+          "options": [
+            "ich",
+            "Zeit",
+            "Hier"
+          ],
+          "correctAnswer": "Zeit"
+        },
+        {
+          "id": "fill-v2-political-e2ecb2af-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ schnelle Lösungen.",
+          "options": [
+            "kostet",
+            "brauchen",
+            "möchte"
+          ],
+          "correctAnswer": "brauchen"
+        },
+        {
+          "id": "trans-v2-political-e2ecb2af-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Climate change is real.\"",
+          "correctAnswer": "Der Klimawandel ist real."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-e2ecb2af-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir brauchen ___ Lösungen.",
+          "options": [
+            "schnelle",
+            "Der",
+            "Sie"
+          ],
+          "correctAnswer": "schnelle"
+        },
+        {
+          "id": "fill-v2-political-e2ecb2af-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Klimawandel ist ___",
+          "options": [
+            "bezahlen",
+            "real",
+            "Haben"
+          ],
+          "correctAnswer": "real"
+        },
+        {
+          "id": "trans-v2-political-e2ecb2af-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Every country must act.\"",
+          "correctAnswer": "Jedes Land muss handeln."
+        }
+      ]
+    }
+  ]
+}

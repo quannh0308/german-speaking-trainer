@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-8a9f0b82",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-8a9f0b82-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Fahrkarte.",
+          "options": [
+            "Guten",
+            "kaufe",
+            "und"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-travel-8a9f0b82-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ den Dom und die Kirche.",
+          "options": [
+            "sehen",
+            "Die",
+            "Brötchen"
+          ],
+          "correctAnswer": "sehen"
+        },
+        {
+          "id": "trans-easy-travel-8a9f0b82-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I buy a ticket.\"",
+          "correctAnswer": "Ich kaufe eine Fahrkarte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-8a9f0b82-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo ist der Bahnhof ___",
+          "options": [
+            "Tag",
+            "hier",
+            "sprechen"
+          ],
+          "correctAnswer": "hier"
+        },
+        {
+          "id": "fill-easy-travel-8a9f0b82-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir sehen den Dom und die ___",
+          "options": [
+            "bezahlen",
+            "Kirche",
+            "Milch"
+          ],
+          "correctAnswer": "Kirche"
+        },
+        {
+          "id": "trans-easy-travel-8a9f0b82-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the train station here?\"",
+          "correctAnswer": "Wo ist der Bahnhof hier?"
+        }
+      ]
+    }
+  ]
+}

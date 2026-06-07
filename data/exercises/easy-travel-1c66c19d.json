@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-1c66c19d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-1c66c19d-s3-w0",
+          "type": "fill-blank",
+          "question": "Wo ist die ___ bitte?",
+          "options": [
+            "Euro",
+            "Guten",
+            "Bushaltestelle"
+          ],
+          "correctAnswer": "Bushaltestelle"
+        },
+        {
+          "id": "fill-easy-travel-1c66c19d-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Zimmer im Hotel.",
+          "options": [
+            "buche",
+            "und",
+            "Lösung"
+          ],
+          "correctAnswer": "buche"
+        },
+        {
+          "id": "trans-easy-travel-1c66c19d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The airplane arrives at nine o'clock.\"",
+          "correctAnswer": "Das Flugzeug kommt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-1c66c19d-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Flugzeug ___ um neun Uhr.",
+          "options": [
+            "Kann",
+            "kommt",
+            "die"
+          ],
+          "correctAnswer": "kommt"
+        },
+        {
+          "id": "fill-easy-travel-1c66c19d-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich buche ein ___ im Hotel.",
+          "options": [
+            "Zimmer",
+            "alles",
+            "Die"
+          ],
+          "correctAnswer": "Zimmer"
+        },
+        {
+          "id": "trans-easy-travel-1c66c19d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The train goes to Berlin today.\"",
+          "correctAnswer": "Der Zug fährt nach Berlin heute."
+        }
+      ]
+    }
+  ]
+}

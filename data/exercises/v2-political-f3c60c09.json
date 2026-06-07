@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-f3c60c09",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-f3c60c09-s2-w0",
+          "type": "fill-blank",
+          "question": "In ___ Woche ist alles vergessen.",
+          "options": [
+            "wollen",
+            "Brot",
+            "einer"
+          ],
+          "correctAnswer": "einer"
+        },
+        {
+          "id": "fill-v2-political-f3c60c09-s1-w0",
+          "type": "fill-blank",
+          "question": "Sie ___ sogar Babys.",
+          "options": [
+            "Guten",
+            "möchte",
+            "küssen"
+          ],
+          "correctAnswer": "küssen"
+        },
+        {
+          "id": "trans-v2-political-f3c60c09-s0",
+          "type": "listening",
+          "question": "Translate to German: \"All politicians suddenly smile.\"",
+          "correctAnswer": "Alle Politiker lächeln plötzlich."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-f3c60c09-s0-w1",
+          "type": "fill-blank",
+          "question": "Alle ___ lächeln plötzlich.",
+          "options": [
+            "frische",
+            "Guten",
+            "Politiker"
+          ],
+          "correctAnswer": "Politiker"
+        },
+        {
+          "id": "fill-v2-political-f3c60c09-s1-w1",
+          "type": "fill-blank",
+          "question": "Sie küssen ___ Babys.",
+          "options": [
+            "Bundestag",
+            "Bürger",
+            "sogar"
+          ],
+          "correctAnswer": "sogar"
+        },
+        {
+          "id": "trans-v2-political-f3c60c09-s2",
+          "type": "listening",
+          "question": "Translate to German: \"In one week everything is forgotten.\"",
+          "correctAnswer": "In einer Woche ist alles vergessen."
+        }
+      ]
+    }
+  ]
+}

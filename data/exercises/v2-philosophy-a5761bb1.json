@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-philosophy-a5761bb1",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-a5761bb1-s3-w0",
+          "type": "fill-blank",
+          "question": "___ ist alles was zählt.",
+          "options": [
+            "für",
+            "Guten",
+            "Jetzt"
+          ],
+          "correctAnswer": "Jetzt"
+        },
+        {
+          "id": "fill-v2-philosophy-a5761bb1-s2-w0",
+          "type": "fill-blank",
+          "question": "___ was du hast.",
+          "options": [
+            "Genieße",
+            "bezahlen",
+            "über"
+          ],
+          "correctAnswer": "Genieße"
+        },
+        {
+          "id": "trans-v2-philosophy-a5761bb1-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Everything ends eventually.\"",
+          "correctAnswer": "Alles endet irgendwann."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-a5761bb1-s3-w1",
+          "type": "fill-blank",
+          "question": "Jetzt ist ___ was zählt.",
+          "options": [
+            "Sie",
+            "Parteien",
+            "alles"
+          ],
+          "correctAnswer": "alles"
+        },
+        {
+          "id": "fill-v2-philosophy-a5761bb1-s2-w1",
+          "type": "fill-blank",
+          "question": "Genieße was du ___",
+          "options": [
+            "müssen",
+            "hast",
+            "Sie"
+          ],
+          "correctAnswer": "hast"
+        },
+        {
+          "id": "trans-v2-philosophy-a5761bb1-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Enjoy what you have.\"",
+          "correctAnswer": "Genieße was du hast."
+        }
+      ]
+    }
+  ]
+}

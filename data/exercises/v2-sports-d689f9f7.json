@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-sports-d689f9f7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-d689f9f7-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ sofort hin.",
+          "options": [
+            "Bundestag",
+            "Hier",
+            "falle"
+          ],
+          "correctAnswer": "falle"
+        },
+        {
+          "id": "fill-v2-sports-d689f9f7-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ ist überall.",
+          "options": [
+            "Sie",
+            "Schnee",
+            "Parlament"
+          ],
+          "correctAnswer": "Schnee"
+        },
+        {
+          "id": "trans-v2-sports-d689f9f7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I fall down immediately.\"",
+          "correctAnswer": "Ich falle sofort hin."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-d689f9f7-s3-w1",
+          "type": "fill-blank",
+          "question": "Ski fahren ist ___ sagen sie.",
+          "options": [
+            "einfach",
+            "sehr",
+            "Lösung"
+          ],
+          "correctAnswer": "einfach"
+        },
+        {
+          "id": "fill-v2-sports-d689f9f7-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich falle ___ hin.",
+          "options": [
+            "das",
+            "ist",
+            "sofort"
+          ],
+          "correctAnswer": "sofort"
+        },
+        {
+          "id": "trans-v2-sports-d689f9f7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My glasses fog up completely.\"",
+          "correctAnswer": "Meine Brille beschlägt komplett."
+        }
+      ]
+    }
+  ]
+}

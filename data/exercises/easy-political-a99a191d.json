@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-a99a191d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-a99a191d-s0-w0",
+          "type": "fill-blank",
+          "question": "___ wählen neue Politiker.",
+          "options": [
+            "Karte",
+            "Die",
+            "Bürger"
+          ],
+          "correctAnswer": "Bürger"
+        },
+        {
+          "id": "fill-easy-political-a99a191d-s3-w0",
+          "type": "fill-blank",
+          "question": "___ braucht gute Regierung.",
+          "options": [
+            "Klimagesetz",
+            "Deutschland",
+            "Karte"
+          ],
+          "correctAnswer": "Deutschland"
+        },
+        {
+          "id": "trans-easy-political-a99a191d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Citizens choose new politicians.\"",
+          "correctAnswer": "Bürger wählen neue Politiker."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-a99a191d-s2-w1",
+          "type": "fill-blank",
+          "question": "Preise ___ für Essen.",
+          "options": [
+            "steigen",
+            "bezahlen",
+            "ist"
+          ],
+          "correctAnswer": "steigen"
+        },
+        {
+          "id": "fill-easy-political-a99a191d-s0-w1",
+          "type": "fill-blank",
+          "question": "Bürger ___ neue Politiker.",
+          "options": [
+            "wählen",
+            "Kann",
+            "Sie"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "trans-easy-political-a99a191d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Prices rise for food.\"",
+          "correctAnswer": "Preise steigen für Essen."
+        }
+      ]
+    }
+  ]
+}

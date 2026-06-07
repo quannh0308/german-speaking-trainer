@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-01c5c6b2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-01c5c6b2-s2-w0",
+          "type": "fill-blank",
+          "question": "___ sind wir stärker.",
+          "options": [
+            "Der",
+            "Gemeinsam",
+            "Sie"
+          ],
+          "correctAnswer": "Gemeinsam"
+        },
+        {
+          "id": "fill-v2-political-01c5c6b2-s1-w0",
+          "type": "fill-blank",
+          "question": "Geh ___ und verändere etwas.",
+          "options": [
+            "bitte",
+            "wählen",
+            "Hier"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "trans-v2-political-01c5c6b2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Your opinion is important.\"",
+          "correctAnswer": "Deine Meinung ist wichtig."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-01c5c6b2-s2-w1",
+          "type": "fill-blank",
+          "question": "Gemeinsam ___ wir stärker.",
+          "options": [
+            "möchte",
+            "sind",
+            "frische"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "fill-v2-political-01c5c6b2-s1-w1",
+          "type": "fill-blank",
+          "question": "Geh wählen und ___ etwas.",
+          "options": [
+            "verändere",
+            "Gesetze",
+            "Politiker"
+          ],
+          "correctAnswer": "verändere"
+        },
+        {
+          "id": "trans-v2-political-01c5c6b2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Together we are stronger.\"",
+          "correctAnswer": "Gemeinsam sind wir stärker."
+        }
+      ]
+    }
+  ]
+}

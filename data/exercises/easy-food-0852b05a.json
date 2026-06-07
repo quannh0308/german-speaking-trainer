@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-0852b05a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-0852b05a-s3-w0",
+          "type": "fill-blank",
+          "question": "Sie ___ eine Suppe heute.",
+          "options": [
+            "macht",
+            "Guten",
+            "und"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "fill-easy-food-0852b05a-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Milch im Supermarkt.",
+          "options": [
+            "möchte",
+            "bezahlen",
+            "kaufen"
+          ],
+          "correctAnswer": "kaufen"
+        },
+        {
+          "id": "trans-easy-food-0852b05a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like a coffee please.\"",
+          "correctAnswer": "Ich möchte einen Kaffee bitte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-0852b05a-s3-w1",
+          "type": "fill-blank",
+          "question": "Sie macht ___ Suppe heute.",
+          "options": [
+            "eine",
+            "müssen",
+            "Bundestag"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "fill-easy-food-0852b05a-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ___ Kaffee bitte.",
+          "options": [
+            "einen",
+            "wir",
+            "gute"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "trans-easy-food-0852b05a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We buy milk at the supermarket.\"",
+          "correctAnswer": "Wir kaufen Milch im Supermarkt."
+        }
+      ]
+    }
+  ]
+}

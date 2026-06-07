@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-travel-eb93cab5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-eb93cab5-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Flug geht um zehn.",
+          "options": [
+            "für",
+            "Mein",
+            "wichtig"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-v2-travel-eb93cab5-s1-w0",
+          "type": "fill-blank",
+          "question": "Wo ist ___ B zwölf?",
+          "options": [
+            "Haben",
+            "Lösung",
+            "Gate"
+          ],
+          "correctAnswer": "Gate"
+        },
+        {
+          "id": "trans-v2-travel-eb93cab5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My flight is at ten.\"",
+          "correctAnswer": "Mein Flug geht um zehn."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-eb93cab5-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich habe ___ Pass dabei.",
+          "options": [
+            "meinen",
+            "frische",
+            "machen"
+          ],
+          "correctAnswer": "meinen"
+        },
+        {
+          "id": "fill-v2-travel-eb93cab5-s1-w1",
+          "type": "fill-blank",
+          "question": "Wo ist Gate B ___",
+          "options": [
+            "Parteien",
+            "zwölf",
+            "müssen"
+          ],
+          "correctAnswer": "zwölf"
+        },
+        {
+          "id": "trans-v2-travel-eb93cab5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I have my passport with me.\"",
+          "correctAnswer": "Ich habe meinen Pass dabei."
+        }
+      ]
+    }
+  ]
+}

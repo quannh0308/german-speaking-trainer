@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-49e88192",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-49e88192-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne Fußball.",
+          "options": [
+            "spiele",
+            "Umwelt",
+            "Alle"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "fill-easy-sports-49e88192-s3-w0",
+          "type": "fill-blank",
+          "question": "___ wandert gerne in den Bergen.",
+          "options": [
+            "Politiker",
+            "Anna",
+            "Umwelt"
+          ],
+          "correctAnswer": "Anna"
+        },
+        {
+          "id": "trans-easy-sports-49e88192-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to play football.\"",
+          "correctAnswer": "Ich spiele gerne Fußball."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-49e88192-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir fahren ___ im Park.",
+          "options": [
+            "Fahrrad",
+            "Alle",
+            "von"
+          ],
+          "correctAnswer": "Fahrrad"
+        },
+        {
+          "id": "fill-easy-sports-49e88192-s3-w1",
+          "type": "fill-blank",
+          "question": "Anna ___ gerne in den Bergen.",
+          "options": [
+            "wandert",
+            "bitte",
+            "wichtig"
+          ],
+          "correctAnswer": "wandert"
+        },
+        {
+          "id": "trans-easy-sports-49e88192-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We ride bicycles in the park.\"",
+          "correctAnswer": "Wir fahren Fahrrad im Park."
+        }
+      ]
+    }
+  ]
+}

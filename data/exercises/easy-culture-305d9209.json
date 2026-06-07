@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-305d9209",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-305d9209-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ bringt Menschen zusammen.",
+          "options": [
+            "neue",
+            "Oktoberfest",
+            "Der"
+          ],
+          "correctAnswer": "Oktoberfest"
+        },
+        {
+          "id": "fill-easy-culture-305d9209-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ beim Karneval in Köln.",
+          "options": [
+            "tanzen",
+            "möchte",
+            "Lösung"
+          ],
+          "correctAnswer": "tanzen"
+        },
+        {
+          "id": "trans-easy-culture-305d9209-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Oktoberfest brings people together.\"",
+          "correctAnswer": "Das Oktoberfest bringt Menschen zusammen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-305d9209-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir tanzen ___ Karneval in Köln.",
+          "options": [
+            "beim",
+            "möchte",
+            "ich"
+          ],
+          "correctAnswer": "beim"
+        },
+        {
+          "id": "fill-easy-culture-305d9209-s2-w1",
+          "type": "fill-blank",
+          "question": "Weihnachtsmärkte ___ Glühwein und Lebkuchen.",
+          "options": [
+            "möchte",
+            "Tag",
+            "verkaufen"
+          ],
+          "correctAnswer": "verkaufen"
+        },
+        {
+          "id": "trans-easy-culture-305d9209-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Christmas markets sell mulled wine and gingerbread.\"",
+          "correctAnswer": "Weihnachtsmärkte verkaufen Glühwein und Lebkuchen."
+        }
+      ]
+    }
+  ]
+}

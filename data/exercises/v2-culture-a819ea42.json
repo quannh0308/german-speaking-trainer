@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-a819ea42",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-a819ea42-s2-w0",
+          "type": "fill-blank",
+          "question": "Das ___ hält den Atem an.",
+          "options": [
+            "Publikum",
+            "Bundestag",
+            "ein"
+          ],
+          "correctAnswer": "Publikum"
+        },
+        {
+          "id": "fill-v2-culture-a819ea42-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Stimme füllt den Raum.",
+          "options": [
+            "zusammenarbeiten",
+            "Ihre",
+            "bitte"
+          ],
+          "correctAnswer": "Ihre"
+        },
+        {
+          "id": "trans-v2-culture-a819ea42-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The singer enters the stage.\"",
+          "correctAnswer": "Die Sängerin betritt die Bühne."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-a819ea42-s2-w1",
+          "type": "fill-blank",
+          "question": "Das Publikum ___ den Atem an.",
+          "options": [
+            "müssen",
+            "Die",
+            "hält"
+          ],
+          "correctAnswer": "hält"
+        },
+        {
+          "id": "fill-v2-culture-a819ea42-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Sängerin ___ die Bühne.",
+          "options": [
+            "Brötchen",
+            "Bundestag",
+            "betritt"
+          ],
+          "correctAnswer": "betritt"
+        },
+        {
+          "id": "trans-v2-culture-a819ea42-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The audience holds its breath.\"",
+          "correctAnswer": "Das Publikum hält den Atem an."
+        }
+      ]
+    }
+  ]
+}

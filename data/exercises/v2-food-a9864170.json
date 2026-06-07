@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-food-a9864170",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-food-a9864170-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gern einen Kaffee.",
+          "options": [
+            "Klimagesetz",
+            "schön",
+            "hätte"
+          ],
+          "correctAnswer": "hätte"
+        },
+        {
+          "id": "fill-v2-food-a9864170-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ sieht lecker aus.",
+          "options": [
+            "Croissant",
+            "Alle",
+            "schön"
+          ],
+          "correctAnswer": "Croissant"
+        },
+        {
+          "id": "trans-v2-food-a9864170-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like a coffee.\"",
+          "correctAnswer": "Ich hätte gern einen Kaffee."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-food-a9864170-s2-w1",
+          "type": "fill-blank",
+          "question": "Hier ist es so ___",
+          "options": [
+            "gemütlich",
+            "Brötchen",
+            "Deutschland"
+          ],
+          "correctAnswer": "gemütlich"
+        },
+        {
+          "id": "fill-v2-food-a9864170-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Croissant ___ lecker aus.",
+          "options": [
+            "bitte",
+            "Die",
+            "sieht"
+          ],
+          "correctAnswer": "sieht"
+        },
+        {
+          "id": "trans-v2-food-a9864170-s2",
+          "type": "listening",
+          "question": "Translate to German: \"It is so cozy here.\"",
+          "correctAnswer": "Hier ist es so gemütlich."
+        }
+      ]
+    }
+  ]
+}

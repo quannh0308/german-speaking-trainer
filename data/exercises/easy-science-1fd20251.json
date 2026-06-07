@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-1fd20251",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-1fd20251-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ macht warm.",
+          "options": [
+            "Klimagesetz",
+            "Sonne",
+            "Guten"
+          ],
+          "correctAnswer": "Sonne"
+        },
+        {
+          "id": "fill-easy-science-1fd20251-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ frisches Wasser.",
+          "options": [
+            "Parteien",
+            "trinken",
+            "Umwelt"
+          ],
+          "correctAnswer": "trinken"
+        },
+        {
+          "id": "trans-easy-science-1fd20251-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The tree gives air.\"",
+          "correctAnswer": "Der Baum gibt Luft."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-1fd20251-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Sonne ___ warm.",
+          "options": [
+            "schön",
+            "macht",
+            "Milch"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "fill-easy-science-1fd20251-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Baum ___ Luft.",
+          "options": [
+            "kostet",
+            "zwei",
+            "gibt"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "trans-easy-science-1fd20251-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The bird flies high.\"",
+          "correctAnswer": "Der Vogel fliegt hoch."
+        }
+      ]
+    }
+  ]
+}

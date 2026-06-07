@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-food-49b80189",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-food-49b80189-s2-w0",
+          "type": "fill-blank",
+          "question": "___ wird beliebter.",
+          "options": [
+            "Guten",
+            "Parlament",
+            "Bio-Essen"
+          ],
+          "correctAnswer": "Bio-Essen"
+        },
+        {
+          "id": "fill-v2-food-49b80189-s0-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ Restaurant öffnet.",
+          "options": [
+            "zwei",
+            "veganes",
+            "zusammenarbeiten"
+          ],
+          "correctAnswer": "veganes"
+        },
+        {
+          "id": "trans-v2-food-49b80189-s0",
+          "type": "listening",
+          "question": "Translate to German: \"A vegan restaurant is opening.\"",
+          "correctAnswer": "Ein veganes Restaurant öffnet."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-food-49b80189-s0-w1",
+          "type": "fill-blank",
+          "question": "Ein veganes ___ öffnet.",
+          "options": [
+            "Lösung",
+            "Restaurant",
+            "alles"
+          ],
+          "correctAnswer": "Restaurant"
+        },
+        {
+          "id": "fill-v2-food-49b80189-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Preise ___ überall.",
+          "options": [
+            "Danke",
+            "machen",
+            "steigen"
+          ],
+          "correctAnswer": "steigen"
+        },
+        {
+          "id": "trans-v2-food-49b80189-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Organic food becomes more popular.\"",
+          "correctAnswer": "Bio-Essen wird beliebter."
+        }
+      ]
+    }
+  ]
+}

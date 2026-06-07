@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-b0d48572",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-b0d48572-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Mutter trinkt Kaffee zum Frühstück.",
+          "options": [
+            "frische",
+            "Meine",
+            "Deutschland"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "fill-easy-daily-b0d48572-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ um sieben Uhr auf.",
+          "options": [
+            "ein",
+            "stehe",
+            "Alle"
+          ],
+          "correctAnswer": "stehe"
+        },
+        {
+          "id": "trans-easy-daily-b0d48572-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I get up at seven o'clock.\"",
+          "correctAnswer": "Ich stehe um sieben Uhr auf."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-b0d48572-s3-w1",
+          "type": "fill-blank",
+          "question": "Am Wochenende ___ ich gerne Fußball.",
+          "options": [
+            "über",
+            "eine",
+            "spiele"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "fill-easy-daily-b0d48572-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Himmel ist ___ grau und kalt.",
+          "options": [
+            "bitte",
+            "Tag",
+            "heute"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "trans-easy-daily-b0d48572-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The sky is gray and cold today.\"",
+          "correctAnswer": "Der Himmel ist heute grau und kalt."
+        }
+      ]
+    }
+  ]
+}

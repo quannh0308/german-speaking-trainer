@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-00f7f326",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-00f7f326-s0-w0",
+          "type": "fill-blank",
+          "question": "Im ___ öffnen Weihnachtsmärkte ihre Türen.",
+          "options": [
+            "Dezember",
+            "Gesetze",
+            "Die"
+          ],
+          "correctAnswer": "Dezember"
+        },
+        {
+          "id": "fill-easy-culture-00f7f326-s1-w0",
+          "type": "fill-blank",
+          "question": "___ tanzen beim Karneval in Kostümen.",
+          "options": [
+            "Menschen",
+            "bezahlen",
+            "möchte"
+          ],
+          "correctAnswer": "Menschen"
+        },
+        {
+          "id": "trans-easy-culture-00f7f326-s0",
+          "type": "listening",
+          "question": "Translate to German: \"In December, Christmas markets open their doors.\"",
+          "correctAnswer": "Im Dezember öffnen Weihnachtsmärkte ihre Türen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-00f7f326-s2-w1",
+          "type": "fill-blank",
+          "question": "Musik und ___ spielen große Rollen.",
+          "options": [
+            "zwei",
+            "Bier",
+            "Die"
+          ],
+          "correctAnswer": "Bier"
+        },
+        {
+          "id": "fill-easy-culture-00f7f326-s1-w1",
+          "type": "fill-blank",
+          "question": "Menschen ___ beim Karneval in Kostümen.",
+          "options": [
+            "bezahlen",
+            "tanzen",
+            "müssen"
+          ],
+          "correctAnswer": "tanzen"
+        },
+        {
+          "id": "trans-easy-culture-00f7f326-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Music and beer play big roles.\"",
+          "correctAnswer": "Musik und Bier spielen große Rollen."
+        }
+      ]
+    }
+  ]
+}

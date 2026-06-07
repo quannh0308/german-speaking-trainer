@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-28d71a7f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-28d71a7f-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ fliegt über den Baum.",
+          "options": [
+            "Vogel",
+            "Sie",
+            "möchte"
+          ],
+          "correctAnswer": "Vogel"
+        },
+        {
+          "id": "fill-easy-science-28d71a7f-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Wasser für meine Gesundheit.",
+          "options": [
+            "zwei",
+            "Parteien",
+            "trinke"
+          ],
+          "correctAnswer": "trinke"
+        },
+        {
+          "id": "trans-easy-science-28d71a7f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The bird flies over the tree.\"",
+          "correctAnswer": "Der Vogel fliegt über den Baum."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-28d71a7f-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Vogel ___ über den Baum.",
+          "options": [
+            "fliegt",
+            "Parteien",
+            "ich"
+          ],
+          "correctAnswer": "fliegt"
+        },
+        {
+          "id": "fill-easy-science-28d71a7f-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Sonne ___ das Wasser warm.",
+          "options": [
+            "und",
+            "macht",
+            "Karte"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "trans-easy-science-28d71a7f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Fish swim in the cold river.\"",
+          "correctAnswer": "Fische schwimmen im kalten Fluss."
+        }
+      ]
+    }
+  ]
+}

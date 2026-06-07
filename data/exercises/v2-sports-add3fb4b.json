@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-sports-add3fb4b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-add3fb4b-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Körper ist stark.",
+          "options": [
+            "Dein",
+            "für",
+            "ein"
+          ],
+          "correctAnswer": "Dein"
+        },
+        {
+          "id": "fill-v2-sports-add3fb4b-s1-w0",
+          "type": "fill-blank",
+          "question": "Nur ___ hundert Meter.",
+          "options": [
+            "müssen",
+            "Milch",
+            "noch"
+          ],
+          "correctAnswer": "noch"
+        },
+        {
+          "id": "trans-v2-sports-add3fb4b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"You can do this!\"",
+          "correctAnswer": "Du kannst das schaffen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-add3fb4b-s1-w1",
+          "type": "fill-blank",
+          "question": "Nur noch ___ Meter.",
+          "options": [
+            "hundert",
+            "Der",
+            "Politiker"
+          ],
+          "correctAnswer": "hundert"
+        },
+        {
+          "id": "fill-v2-sports-add3fb4b-s0-w1",
+          "type": "fill-blank",
+          "question": "Du kannst das ___",
+          "options": [
+            "schaffen",
+            "mit",
+            "Die"
+          ],
+          "correctAnswer": "schaffen"
+        },
+        {
+          "id": "trans-v2-sports-add3fb4b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Your body is strong.\"",
+          "correctAnswer": "Dein Körper ist stark."
+        }
+      ]
+    }
+  ]
+}

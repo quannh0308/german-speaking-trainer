@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-8c5f375e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-8c5f375e-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ um sieben Uhr auf.",
+          "options": [
+            "Brot",
+            "stehe",
+            "wichtig"
+          ],
+          "correctAnswer": "stehe"
+        },
+        {
+          "id": "fill-easy-daily-8c5f375e-s3-w0",
+          "type": "fill-blank",
+          "question": "Am ___ spiele ich gerne Gitarre.",
+          "options": [
+            "Haben",
+            "ich",
+            "Abend"
+          ],
+          "correctAnswer": "Abend"
+        },
+        {
+          "id": "trans-easy-daily-8c5f375e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I get up at seven o'clock.\"",
+          "correctAnswer": "Ich stehe um sieben Uhr auf."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-8c5f375e-s3-w1",
+          "type": "fill-blank",
+          "question": "Am Abend ___ ich gerne Gitarre.",
+          "options": [
+            "Bundestag",
+            "spiele",
+            "Karte"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "fill-easy-daily-8c5f375e-s2-w1",
+          "type": "fill-blank",
+          "question": "Das Wetter ist ___ sehr schön.",
+          "options": [
+            "Die",
+            "heute",
+            "Heute"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "trans-easy-daily-8c5f375e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The weather is very nice today.\"",
+          "correctAnswer": "Das Wetter ist heute sehr schön."
+        }
+      ]
+    }
+  ]
+}

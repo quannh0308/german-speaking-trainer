@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-travel-cc8d5580",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-cc8d5580-s0-w0",
+          "type": "fill-blank",
+          "question": "Es ___ neue Regeln am Flughafen.",
+          "options": [
+            "Bürger",
+            "gibt",
+            "sprechen"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "fill-v2-travel-cc8d5580-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Reisenden brauchen einen Test.",
+          "options": [
+            "Alle",
+            "zwei",
+            "frische"
+          ],
+          "correctAnswer": "Alle"
+        },
+        {
+          "id": "trans-v2-travel-cc8d5580-s0",
+          "type": "listening",
+          "question": "Translate to German: \"There are new rules at the airport.\"",
+          "correctAnswer": "Es gibt neue Regeln am Flughafen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-cc8d5580-s0-w1",
+          "type": "fill-blank",
+          "question": "Es gibt ___ Regeln am Flughafen.",
+          "options": [
+            "frische",
+            "Sie",
+            "neue"
+          ],
+          "correctAnswer": "neue"
+        },
+        {
+          "id": "fill-v2-travel-cc8d5580-s1-w1",
+          "type": "fill-blank",
+          "question": "Alle ___ brauchen einen Test.",
+          "options": [
+            "bezahlen",
+            "Die",
+            "Reisenden"
+          ],
+          "correctAnswer": "Reisenden"
+        },
+        {
+          "id": "trans-v2-travel-cc8d5580-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The borders are open again.\"",
+          "correctAnswer": "Die Grenzen sind wieder offen."
+        }
+      ]
+    }
+  ]
+}

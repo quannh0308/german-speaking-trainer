@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-c28d7f60",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-c28d7f60-s2-w0",
+          "type": "fill-blank",
+          "question": "Mal ___ was wirklich passiert.",
+          "options": [
+            "sehen",
+            "und",
+            "auch"
+          ],
+          "correctAnswer": "sehen"
+        },
+        {
+          "id": "fill-v2-political-c28d7f60-s1-w0",
+          "type": "fill-blank",
+          "question": "Wie ___ Jahr im September.",
+          "options": [
+            "jedes",
+            "Milch",
+            "Parlament"
+          ],
+          "correctAnswer": "jedes"
+        },
+        {
+          "id": "trans-v2-political-c28d7f60-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The politician promises a lot.\"",
+          "correctAnswer": "Der Politiker verspricht viel."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-c28d7f60-s2-w1",
+          "type": "fill-blank",
+          "question": "Mal sehen was ___ passiert.",
+          "options": [
+            "bitte",
+            "wirklich",
+            "ist"
+          ],
+          "correctAnswer": "wirklich"
+        },
+        {
+          "id": "fill-v2-political-c28d7f60-s1-w1",
+          "type": "fill-blank",
+          "question": "Wie jedes ___ im September.",
+          "options": [
+            "Jahr",
+            "Guten",
+            "Heute"
+          ],
+          "correctAnswer": "Jahr"
+        },
+        {
+          "id": "trans-v2-political-c28d7f60-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Let's see what actually happens.\"",
+          "correctAnswer": "Mal sehen was wirklich passiert."
+        }
+      ]
+    }
+  ]
+}

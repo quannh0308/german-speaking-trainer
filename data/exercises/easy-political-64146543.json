@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-64146543",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-64146543-s3-w0",
+          "type": "fill-blank",
+          "question": "___ ist wichtig für alle Menschen.",
+          "options": [
+            "wir",
+            "Guten",
+            "Geld"
+          ],
+          "correctAnswer": "Geld"
+        },
+        {
+          "id": "fill-easy-political-64146543-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wächst in Deutschland.",
+          "options": [
+            "Wirtschaft",
+            "Der",
+            "ein"
+          ],
+          "correctAnswer": "Wirtschaft"
+        },
+        {
+          "id": "trans-easy-political-64146543-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The citizens elect a new president.\"",
+          "correctAnswer": "Die Bürger wählen einen neuen Präsidenten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-64146543-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Wirtschaft ___ in Deutschland.",
+          "options": [
+            "alles",
+            "wollen",
+            "wächst"
+          ],
+          "correctAnswer": "wächst"
+        },
+        {
+          "id": "fill-easy-political-64146543-s3-w1",
+          "type": "fill-blank",
+          "question": "Geld ist ___ für alle Menschen.",
+          "options": [
+            "wichtig",
+            "wollen",
+            "und"
+          ],
+          "correctAnswer": "wichtig"
+        },
+        {
+          "id": "trans-easy-political-64146543-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The economy is growing in Germany.\"",
+          "correctAnswer": "Die Wirtschaft wächst in Deutschland."
+        }
+      ]
+    }
+  ]
+}

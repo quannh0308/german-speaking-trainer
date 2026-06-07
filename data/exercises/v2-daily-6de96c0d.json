@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-6de96c0d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-6de96c0d-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ hat Verspätung.",
+          "options": [
+            "für",
+            "Der",
+            "Straßenbahn"
+          ],
+          "correctAnswer": "Straßenbahn"
+        },
+        {
+          "id": "fill-v2-daily-6de96c0d-s1-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ Supermarkt öffnet.",
+          "options": [
+            "Der",
+            "neuer",
+            "von"
+          ],
+          "correctAnswer": "neuer"
+        },
+        {
+          "id": "trans-v2-daily-6de96c0d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The tram is delayed.\"",
+          "correctAnswer": "Die Straßenbahn hat Verspätung."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-6de96c0d-s2-w1",
+          "type": "fill-blank",
+          "question": "Das Wetter ___ warm.",
+          "options": [
+            "Parteien",
+            "Euro",
+            "bleibt"
+          ],
+          "correctAnswer": "bleibt"
+        },
+        {
+          "id": "fill-v2-daily-6de96c0d-s1-w1",
+          "type": "fill-blank",
+          "question": "Ein neuer ___ öffnet.",
+          "options": [
+            "Deutschland",
+            "Parteien",
+            "Supermarkt"
+          ],
+          "correctAnswer": "Supermarkt"
+        },
+        {
+          "id": "trans-v2-daily-6de96c0d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The weather stays warm.\"",
+          "correctAnswer": "Das Wetter bleibt warm."
+        }
+      ]
+    }
+  ]
+}

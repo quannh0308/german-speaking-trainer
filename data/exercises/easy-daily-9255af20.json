@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-9255af20",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-9255af20-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Brot zum Frühstück.",
+          "options": [
+            "Deutschland",
+            "esse",
+            "frische"
+          ],
+          "correctAnswer": "esse"
+        },
+        {
+          "id": "fill-easy-daily-9255af20-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Tochter spielt gern Musik.",
+          "options": [
+            "Brötchen",
+            "gute",
+            "Meine"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-easy-daily-9255af20-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I eat bread for breakfast.\"",
+          "correctAnswer": "Ich esse Brot zum Frühstück."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-9255af20-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ auf dem Markt.",
+          "options": [
+            "Äpfel",
+            "ein",
+            "bitte"
+          ],
+          "correctAnswer": "Äpfel"
+        },
+        {
+          "id": "fill-easy-daily-9255af20-s2-w1",
+          "type": "fill-blank",
+          "question": "Das Wetter ist ___ sehr kalt.",
+          "options": [
+            "heute",
+            "bezahlen",
+            "Danke"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "trans-easy-daily-9255af20-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The weather is very cold today.\"",
+          "correctAnswer": "Das Wetter ist heute sehr kalt."
+        }
+      ]
+    }
+  ]
+}

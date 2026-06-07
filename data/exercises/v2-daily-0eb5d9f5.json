@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-0eb5d9f5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-0eb5d9f5-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ um sieben Uhr auf.",
+          "options": [
+            "und",
+            "Guten",
+            "stehe"
+          ],
+          "correctAnswer": "stehe"
+        },
+        {
+          "id": "fill-v2-daily-0eb5d9f5-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Katze schläft noch.",
+          "options": [
+            "wollen",
+            "Meine",
+            "bitte"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-v2-daily-0eb5d9f5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I get up at seven o'clock.\"",
+          "correctAnswer": "Ich stehe um sieben Uhr auf."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-0eb5d9f5-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich ___ mit dem Bus.",
+          "options": [
+            "Euro",
+            "fahre",
+            "für"
+          ],
+          "correctAnswer": "fahre"
+        },
+        {
+          "id": "fill-v2-daily-0eb5d9f5-s2-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ schläft noch.",
+          "options": [
+            "schön",
+            "bitte",
+            "Katze"
+          ],
+          "correctAnswer": "Katze"
+        },
+        {
+          "id": "trans-v2-daily-0eb5d9f5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My cat is still sleeping.\"",
+          "correctAnswer": "Meine Katze schläft noch."
+        }
+      ]
+    }
+  ]
+}

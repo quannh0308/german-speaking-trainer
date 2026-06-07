@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-ce48192f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-ce48192f-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Menschen tragen bunte Kostüme beim Fest.",
+          "options": [
+            "Bundestag",
+            "Viele",
+            "Brot"
+          ],
+          "correctAnswer": "Viele"
+        },
+        {
+          "id": "fill-easy-culture-ce48192f-s1-w0",
+          "type": "fill-blank",
+          "question": "Im ___ öffnen Weihnachtsmärkte in allen Städten.",
+          "options": [
+            "die",
+            "Deutschland",
+            "Dezember"
+          ],
+          "correctAnswer": "Dezember"
+        },
+        {
+          "id": "trans-easy-culture-ce48192f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Oktoberfest takes place in Munich.\"",
+          "correctAnswer": "Das Oktoberfest findet in München statt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-ce48192f-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Oktoberfest ___ in München statt.",
+          "options": [
+            "möchte",
+            "findet",
+            "Karte"
+          ],
+          "correctAnswer": "findet"
+        },
+        {
+          "id": "fill-easy-culture-ce48192f-s1-w1",
+          "type": "fill-blank",
+          "question": "Im Dezember ___ Weihnachtsmärkte in allen Städten.",
+          "options": [
+            "öffnen",
+            "müssen",
+            "Brötchen"
+          ],
+          "correctAnswer": "öffnen"
+        },
+        {
+          "id": "trans-easy-culture-ce48192f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Carnival brings music, dancing, and joy.\"",
+          "correctAnswer": "Karneval bringt Musik, Tanz und Freude."
+        }
+      ]
+    }
+  ]
+}

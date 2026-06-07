@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-food-29d769dd",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-food-29d769dd-s0-w0",
+          "type": "fill-blank",
+          "question": "___ kann kochen lernen.",
+          "options": [
+            "schön",
+            "Guten",
+            "Jeder"
+          ],
+          "correctAnswer": "Jeder"
+        },
+        {
+          "id": "fill-v2-food-29d769dd-s1-w0",
+          "type": "fill-blank",
+          "question": "___ mit einfachen Rezepten an.",
+          "options": [
+            "Fang",
+            "bitte",
+            "zwei"
+          ],
+          "correctAnswer": "Fang"
+        },
+        {
+          "id": "trans-v2-food-29d769dd-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Everyone can learn to cook.\"",
+          "correctAnswer": "Jeder kann kochen lernen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-food-29d769dd-s1-w1",
+          "type": "fill-blank",
+          "question": "Fang mit ___ Rezepten an.",
+          "options": [
+            "Danke",
+            "einfachen",
+            "von"
+          ],
+          "correctAnswer": "einfachen"
+        },
+        {
+          "id": "fill-v2-food-29d769dd-s0-w1",
+          "type": "fill-blank",
+          "question": "Jeder ___ kochen lernen.",
+          "options": [
+            "zwei",
+            "das",
+            "kann"
+          ],
+          "correctAnswer": "kann"
+        },
+        {
+          "id": "trans-v2-food-29d769dd-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Practice makes perfect.\"",
+          "correctAnswer": "Übung macht den Meister."
+        }
+      ]
+    }
+  ]
+}

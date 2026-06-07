@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-sports-33be437d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-33be437d-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ die ganze Nacht.",
+          "options": [
+            "bezahlen",
+            "tanzen",
+            "einen"
+          ],
+          "correctAnswer": "tanzen"
+        },
+        {
+          "id": "fill-v2-sports-33be437d-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Hand liegt auf meiner.",
+          "options": [
+            "für",
+            "Brot",
+            "Deine"
+          ],
+          "correctAnswer": "Deine"
+        },
+        {
+          "id": "trans-v2-sports-33be437d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"We learn tango together.\"",
+          "correctAnswer": "Wir lernen zusammen Tango."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-33be437d-s0-w1",
+          "type": "fill-blank",
+          "question": "Wir lernen ___ Tango.",
+          "options": [
+            "bitte",
+            "Brötchen",
+            "zusammen"
+          ],
+          "correctAnswer": "zusammen"
+        },
+        {
+          "id": "fill-v2-sports-33be437d-s1-w1",
+          "type": "fill-blank",
+          "question": "Deine ___ liegt auf meiner.",
+          "options": [
+            "wichtig",
+            "Hand",
+            "ein"
+          ],
+          "correctAnswer": "Hand"
+        },
+        {
+          "id": "trans-v2-sports-33be437d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The music is beautiful.\"",
+          "correctAnswer": "Die Musik ist wunderschön."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "contentId": "sample-political-001",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-sample-political-001-ist",
+          "type": "vocabulary",
+          "question": "What does \"ist\" mean?",
+          "options": [
+            "milk",
+            "euro",
+            "rolls",
+            "is"
+          ],
+          "correctAnswer": "is"
+        },
+        {
+          "id": "vocab-sample-political-001-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "Today",
+            "work together",
+            "the",
+            "and"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "vocab-sample-political-001-müssen",
+          "type": "vocabulary",
+          "question": "What does \"müssen\" mean?",
+          "options": [
+            "Have",
+            "parties",
+            "a",
+            "must"
+          ],
+          "correctAnswer": "must"
+        },
+        {
+          "id": "vocab-sample-political-001-zusammenarbeiten",
+          "type": "vocabulary",
+          "question": "What does \"zusammenarbeiten\" mean?",
+          "options": [
+            "Good",
+            "also",
+            "work together",
+            "important"
+          ],
+          "correctAnswer": "work together"
+        },
+        {
+          "id": "fill-sample-political-001-s1-w0",
+          "type": "fill-blank",
+          "question": "___ sprechen wir über das Klimagesetz. Es ist sehr wichtig für die Umwelt.",
+          "options": [
+            "Heute",
+            "alles",
+            "Parlament"
+          ],
+          "correctAnswer": "Heute"
+        },
+        {
+          "id": "fill-sample-political-001-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ ist das Parlament von Deutschland. Hier machen die Politiker neue Gesetze.",
+          "options": [
+            "Bundestag",
+            "wir",
+            "sprechen"
+          ],
+          "correctAnswer": "Bundestag"
+        },
+        {
+          "id": "trans-sample-political-001-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The Bundestag is the parliament of Germany. Here the politicians make new laws.\"",
+          "correctAnswer": "Der Bundestag ist das Parlament von Deutschland. Hier machen die Politiker neue Gesetze."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-sample-political-001-wollen",
+          "type": "vocabulary",
+          "question": "What does \"wollen\" mean?",
+          "options": [
+            "make",
+            "Bundestag",
+            "want",
+            "Have"
+          ],
+          "correctAnswer": "want"
+        },
+        {
+          "id": "vocab-sample-political-001-sehr",
+          "type": "vocabulary",
+          "question": "What does \"sehr\" mean?",
+          "options": [
+            "you",
+            "and",
+            "day",
+            "very"
+          ],
+          "correctAnswer": "very"
+        },
+        {
+          "id": "vocab-sample-political-001-bürger",
+          "type": "vocabulary",
+          "question": "What does \"Bürger\" mean?",
+          "options": [
+            "citizens",
+            "about",
+            "we",
+            "of"
+          ],
+          "correctAnswer": "citizens"
+        },
+        {
+          "id": "vocab-sample-political-001-das",
+          "type": "vocabulary",
+          "question": "What does \"das\" mean?",
+          "options": [
+            "want",
+            "parties",
+            "the",
+            "and"
+          ],
+          "correctAnswer": "the"
+        },
+        {
+          "id": "fill-sample-political-001-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Bundestag ist das ___ von Deutschland. Hier machen die Politiker neue Gesetze.",
+          "options": [
+            "Tag",
+            "Guten",
+            "Parlament"
+          ],
+          "correctAnswer": "Parlament"
+        },
+        {
+          "id": "fill-sample-political-001-s1-w1",
+          "type": "fill-blank",
+          "question": "Heute ___ wir über das Klimagesetz. Es ist sehr wichtig für die Umwelt.",
+          "options": [
+            "sprechen",
+            "Karte",
+            "Tag"
+          ],
+          "correctAnswer": "sprechen"
+        },
+        {
+          "id": "trans-sample-political-001-s2",
+          "type": "listening",
+          "question": "Translate to German: \"All parties must work together. The citizens want a good solution.\"",
+          "correctAnswer": "Alle Parteien müssen zusammenarbeiten. Die Bürger wollen eine gute Lösung."
+        }
+      ]
+    }
+  ]
+}

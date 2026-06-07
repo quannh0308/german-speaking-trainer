@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-ca6cd99d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-ca6cd99d-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Kind malt besser.",
+          "options": [
+            "fünfzig",
+            "Mein",
+            "alles"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-v2-culture-ca6cd99d-s1-w0",
+          "type": "fill-blank",
+          "question": "Es ___ zwei Millionen Euro.",
+          "options": [
+            "Parlament",
+            "gute",
+            "kostet"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "trans-v2-culture-ca6cd99d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"That is a white square.\"",
+          "correctAnswer": "Das ist ein weißes Quadrat."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-ca6cd99d-s0-w1",
+          "type": "fill-blank",
+          "question": "Das ist ein weißes ___",
+          "options": [
+            "Quadrat",
+            "zwei",
+            "und"
+          ],
+          "correctAnswer": "Quadrat"
+        },
+        {
+          "id": "fill-v2-culture-ca6cd99d-s1-w1",
+          "type": "fill-blank",
+          "question": "Es kostet ___ Millionen Euro.",
+          "options": [
+            "bezahlen",
+            "möchte",
+            "zwei"
+          ],
+          "correctAnswer": "zwei"
+        },
+        {
+          "id": "trans-v2-culture-ca6cd99d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I don't understand modern art.\"",
+          "correctAnswer": "Ich verstehe moderne Kunst nicht."
+        }
+      ]
+    }
+  ]
+}

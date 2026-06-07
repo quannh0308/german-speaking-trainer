@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-1c3ac663",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-1c3ac663-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ zusammen in den Bergen.",
+          "options": [
+            "wandern",
+            "für",
+            "fünfzig"
+          ],
+          "correctAnswer": "wandern"
+        },
+        {
+          "id": "fill-easy-sports-1c3ac663-s3-w0",
+          "type": "fill-blank",
+          "question": "Du ___ Fußball mit der Mannschaft.",
+          "options": [
+            "spielst",
+            "Der",
+            "frische"
+          ],
+          "correctAnswer": "spielst"
+        },
+        {
+          "id": "trans-easy-sports-1c3ac663-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to swim in the water.\"",
+          "correctAnswer": "Ich schwimme gerne im Wasser."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-1c3ac663-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir wandern ___ in den Bergen.",
+          "options": [
+            "zusammen",
+            "ist",
+            "Parlament"
+          ],
+          "correctAnswer": "zusammen"
+        },
+        {
+          "id": "fill-easy-sports-1c3ac663-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ fährt Fahrrad sehr schnell.",
+          "options": [
+            "Tag",
+            "müssen",
+            "Freund"
+          ],
+          "correctAnswer": "Freund"
+        },
+        {
+          "id": "trans-easy-sports-1c3ac663-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We hike together in the mountains.\"",
+          "correctAnswer": "Wir wandern zusammen in den Bergen."
+        }
+      ]
+    }
+  ]
+}

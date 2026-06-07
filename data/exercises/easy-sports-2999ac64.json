@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-2999ac64",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-2999ac64-s3-w0",
+          "type": "fill-blank",
+          "question": "Er ___ Fußball mit Freunden.",
+          "options": [
+            "Die",
+            "spielt",
+            "Brötchen"
+          ],
+          "correctAnswer": "spielt"
+        },
+        {
+          "id": "fill-easy-sports-2999ac64-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ in den Bergen.",
+          "options": [
+            "ich",
+            "wandern",
+            "wichtig"
+          ],
+          "correctAnswer": "wandern"
+        },
+        {
+          "id": "trans-easy-sports-2999ac64-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to swim in the pool.\"",
+          "correctAnswer": "Ich schwimme gerne im Pool."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-2999ac64-s3-w1",
+          "type": "fill-blank",
+          "question": "Er spielt ___ mit Freunden.",
+          "options": [
+            "bitte",
+            "Parteien",
+            "Fußball"
+          ],
+          "correctAnswer": "Fußball"
+        },
+        {
+          "id": "fill-easy-sports-2999ac64-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich schwimme ___ im Pool.",
+          "options": [
+            "gerne",
+            "Kann",
+            "möchte"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "trans-easy-sports-2999ac64-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We hike in the mountains.\"",
+          "correctAnswer": "Wir wandern in den Bergen."
+        }
+      ]
+    }
+  ]
+}

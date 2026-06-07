@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-0a3a9272",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-0a3a9272-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Menschen feierten.",
+          "options": [
+            "auch",
+            "wollen",
+            "Viele"
+          ],
+          "correctAnswer": "Viele"
+        },
+        {
+          "id": "fill-v2-culture-0a3a9272-s1-w0",
+          "type": "fill-blank",
+          "question": "___ wurde wieder eins.",
+          "options": [
+            "sehr",
+            "alles",
+            "Deutschland"
+          ],
+          "correctAnswer": "Deutschland"
+        },
+        {
+          "id": "trans-v2-culture-0a3a9272-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The wall fell in 1989.\"",
+          "correctAnswer": "Die Mauer fiel neunzehnachtundneunzig."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-0a3a9272-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Mauer ___ neunzehnachtundneunzig.",
+          "options": [
+            "und",
+            "von",
+            "fiel"
+          ],
+          "correctAnswer": "fiel"
+        },
+        {
+          "id": "fill-v2-culture-0a3a9272-s2-w1",
+          "type": "fill-blank",
+          "question": "Viele ___ feierten.",
+          "options": [
+            "machen",
+            "möchte",
+            "Menschen"
+          ],
+          "correctAnswer": "Menschen"
+        },
+        {
+          "id": "trans-v2-culture-0a3a9272-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Many people celebrated.\"",
+          "correctAnswer": "Viele Menschen feierten."
+        }
+      ]
+    }
+  ]
+}

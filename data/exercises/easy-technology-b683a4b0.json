@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-technology-b683a4b0",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-b683a4b0-s3-w0",
+          "type": "fill-blank",
+          "question": "Du ___ eine gute Internetverbindung.",
+          "options": [
+            "Sie",
+            "neue",
+            "brauchst"
+          ],
+          "correctAnswer": "brauchst"
+        },
+        {
+          "id": "fill-easy-technology-b683a4b0-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ ist sehr schnell.",
+          "options": [
+            "Computer",
+            "Brötchen",
+            "müssen"
+          ],
+          "correctAnswer": "Computer"
+        },
+        {
+          "id": "trans-easy-technology-b683a4b0-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My smartphone has many apps.\"",
+          "correctAnswer": "Mein Handy hat viele Apps."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-b683a4b0-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Computer ist ___ schnell.",
+          "options": [
+            "alles",
+            "sehr",
+            "Brötchen"
+          ],
+          "correctAnswer": "sehr"
+        },
+        {
+          "id": "fill-easy-technology-b683a4b0-s0-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ hat viele Apps.",
+          "options": [
+            "Sie",
+            "gute",
+            "Handy"
+          ],
+          "correctAnswer": "Handy"
+        },
+        {
+          "id": "trans-easy-technology-b683a4b0-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The computer is very fast.\"",
+          "correctAnswer": "Der Computer ist sehr schnell."
+        }
+      ]
+    }
+  ]
+}

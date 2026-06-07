@@ -1,5 +1,7 @@
 import { useState, useMemo, useCallback } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useVocabularyBank } from '../hooks/useVocabularyBank';
+import { useSpacedRepetition } from '../hooks/useSpacedRepetition';
 import { useTTS } from '../hooks/useTTS';
 
 type Tab = 'all' | 'new' | 'learning' | 'mastered';
@@ -11,10 +13,14 @@ const MASTERY_DOTS = ['○○○', '●○○', '●●○', '●●●'];
 export default function VocabularyPage() {
   const { vocabulary, updateWord } = useVocabularyBank();
   const { speak } = useTTS();
+  const { getDueWords } = useSpacedRepetition();
+  const navigate = useNavigate();
   const [tab, setTab] = useState<Tab>('all');
   const [mode, setMode] = useState<Mode>('list');
   const [flashcardIdx, setFlashcardIdx] = useState(0);
   const [revealed, setRevealed] = useState(false);
+
+  const dueCount = getDueWords().length;
 
   const filtered = useMemo(() => {
     if (tab === 'all') return vocabulary;
@@ -102,6 +108,13 @@ export default function VocabularyPage() {
 
   return (
     <div>
+      {dueCount > 0 && (
+        <button onClick={() => navigate('/review')}
+          className="w-full mb-4 px-4 py-3 bg-indigo-50 dark:bg-indigo-900/30 border border-indigo-200 dark:border-indigo-700 rounded-lg text-indigo-700 dark:text-indigo-300 font-medium text-sm hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition">
+          📝 {dueCount} word{dueCount !== 1 ? 's' : ''} due for review → Start Review
+        </button>
+      )}
+
       <div className="flex items-center justify-between mb-6">
         <h2 className="text-2xl font-bold dark:text-white">Vocabulary ({vocabulary.length})</h2>
         <button onClick={() => { setMode('practice'); setFlashcardIdx(0); setRevealed(false); }}

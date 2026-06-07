@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-50de571c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-50de571c-s3-w0",
+          "type": "fill-blank",
+          "question": "Sie ___ drei Mal pro Woche.",
+          "options": [
+            "für",
+            "ist",
+            "trainiert"
+          ],
+          "correctAnswer": "trainiert"
+        },
+        {
+          "id": "fill-easy-sports-50de571c-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Freund spielt gerne Fußball.",
+          "options": [
+            "zwei",
+            "Parlament",
+            "Mein"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-easy-sports-50de571c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My friend likes to play football.\"",
+          "correctAnswer": "Mein Freund spielt gerne Fußball."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-50de571c-s3-w1",
+          "type": "fill-blank",
+          "question": "Sie trainiert ___ Mal pro Woche.",
+          "options": [
+            "drei",
+            "die",
+            "Guten"
+          ],
+          "correctAnswer": "drei"
+        },
+        {
+          "id": "fill-easy-sports-50de571c-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir schwimmen ___ Tag im See.",
+          "options": [
+            "jeden",
+            "Tag",
+            "Sie"
+          ],
+          "correctAnswer": "jeden"
+        },
+        {
+          "id": "trans-easy-sports-50de571c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We swim in the lake every day.\"",
+          "correctAnswer": "Wir schwimmen jeden Tag im See."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-science-0b71bab3",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-science-0b71bab3-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist über vier Milliarden Jahre alt.",
+          "options": [
+            "Erde",
+            "Bundestag",
+            "Danke"
+          ],
+          "correctAnswer": "Erde"
+        },
+        {
+          "id": "fill-v2-science-0b71bab3-s1-w0",
+          "type": "fill-blank",
+          "question": "___ bedeckt siebzig Prozent.",
+          "options": [
+            "ich",
+            "Wasser",
+            "Alle"
+          ],
+          "correctAnswer": "Wasser"
+        },
+        {
+          "id": "trans-v2-science-0b71bab3-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The Earth is over four billion years old.\"",
+          "correctAnswer": "Die Erde ist über vier Milliarden Jahre alt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-science-0b71bab3-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Erde ist ___ vier Milliarden Jahre alt.",
+          "options": [
+            "über",
+            "eine",
+            "bitte"
+          ],
+          "correctAnswer": "über"
+        },
+        {
+          "id": "fill-v2-science-0b71bab3-s1-w1",
+          "type": "fill-blank",
+          "question": "Wasser ___ siebzig Prozent.",
+          "options": [
+            "bedeckt",
+            "Bundestag",
+            "sprechen"
+          ],
+          "correctAnswer": "bedeckt"
+        },
+        {
+          "id": "trans-v2-science-0b71bab3-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We must protect it.\"",
+          "correctAnswer": "Wir müssen sie schützen."
+        }
+      ]
+    }
+  ]
+}

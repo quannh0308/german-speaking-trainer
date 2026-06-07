@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-baeb62c5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-baeb62c5-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ hat grüne Blätter.",
+          "options": [
+            "Baum",
+            "Guten",
+            "Alle"
+          ],
+          "correctAnswer": "Baum"
+        },
+        {
+          "id": "fill-easy-science-baeb62c5-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ trinkt Wasser.",
+          "options": [
+            "Katze",
+            "Bundestag",
+            "Der"
+          ],
+          "correctAnswer": "Katze"
+        },
+        {
+          "id": "trans-easy-science-baeb62c5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The tree has green leaves.\"",
+          "correctAnswer": "Der Baum hat grüne Blätter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-baeb62c5-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Baum hat ___ Blätter.",
+          "options": [
+            "von",
+            "grüne",
+            "Brot"
+          ],
+          "correctAnswer": "grüne"
+        },
+        {
+          "id": "fill-easy-science-baeb62c5-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Katze ___ Wasser.",
+          "options": [
+            "Alle",
+            "trinkt",
+            "gute"
+          ],
+          "correctAnswer": "trinkt"
+        },
+        {
+          "id": "trans-easy-science-baeb62c5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My head hurts.\"",
+          "correctAnswer": "Mein Kopf tut weh."
+        }
+      ]
+    }
+  ]
+}

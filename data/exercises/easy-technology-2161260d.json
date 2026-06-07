@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-technology-2161260d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-2161260d-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Bücher im Online-Shop.",
+          "options": [
+            "kaufe",
+            "Bundestag",
+            "wichtig"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-technology-2161260d-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Tochter nutzt viele Anwendungen täglich.",
+          "options": [
+            "Meine",
+            "Haben",
+            "ich"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-easy-technology-2161260d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The smartphone shows me new pictures.\"",
+          "correctAnswer": "Das Handy zeigt mir neue Bilder."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-2161260d-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich kaufe ___ im Online-Shop.",
+          "options": [
+            "ich",
+            "Bücher",
+            "Tag"
+          ],
+          "correctAnswer": "Bücher"
+        },
+        {
+          "id": "fill-easy-technology-2161260d-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Computer ___ schnelles Internet.",
+          "options": [
+            "braucht",
+            "wir",
+            "ein"
+          ],
+          "correctAnswer": "braucht"
+        },
+        {
+          "id": "trans-easy-technology-2161260d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The computer needs fast internet.\"",
+          "correctAnswer": "Der Computer braucht schnelles Internet."
+        }
+      ]
+    }
+  ]
+}

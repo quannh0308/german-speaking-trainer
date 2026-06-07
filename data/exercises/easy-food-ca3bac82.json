@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-ca3bac82",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-ca3bac82-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist im Kühlschrank.",
+          "options": [
+            "Lösung",
+            "Karte",
+            "Milch"
+          ],
+          "correctAnswer": "Milch"
+        },
+        {
+          "id": "fill-easy-food-ca3bac82-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ kostet drei Euro.",
+          "options": [
+            "wollen",
+            "Guten",
+            "Brot"
+          ],
+          "correctAnswer": "Brot"
+        },
+        {
+          "id": "trans-easy-food-ca3bac82-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like a coffee, please.\"",
+          "correctAnswer": "Ich möchte einen Kaffee, bitte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-ca3bac82-s3-w1",
+          "type": "fill-blank",
+          "question": "Die Milch ist im ___",
+          "options": [
+            "Kühlschrank",
+            "Klimagesetz",
+            "müssen"
+          ],
+          "correctAnswer": "Kühlschrank"
+        },
+        {
+          "id": "fill-easy-food-ca3bac82-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir essen ___ mit Kartoffeln.",
+          "options": [
+            "über",
+            "Fisch",
+            "Lösung"
+          ],
+          "correctAnswer": "Fisch"
+        },
+        {
+          "id": "trans-easy-food-ca3bac82-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We eat fish with potatoes.\"",
+          "correctAnswer": "Wir essen Fisch mit Kartoffeln."
+        }
+      ]
+    }
+  ]
+}

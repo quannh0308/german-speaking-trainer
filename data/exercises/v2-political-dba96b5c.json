@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-dba96b5c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-dba96b5c-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ kritisiert.",
+          "options": [
+            "Bürger",
+            "möchte",
+            "Opposition"
+          ],
+          "correctAnswer": "Opposition"
+        },
+        {
+          "id": "fill-v2-political-dba96b5c-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Debatte beginnt im Parlament.",
+          "options": [
+            "Brötchen",
+            "Eine",
+            "das"
+          ],
+          "correctAnswer": "Eine"
+        },
+        {
+          "id": "trans-v2-political-dba96b5c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The government has a plan.\"",
+          "correctAnswer": "Die Regierung hat einen Plan."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-dba96b5c-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Regierung hat ___ Plan.",
+          "options": [
+            "einen",
+            "ein",
+            "möchte"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "fill-v2-political-dba96b5c-s1-w1",
+          "type": "fill-blank",
+          "question": "Neue ___ kommen im Herbst.",
+          "options": [
+            "Gesetze",
+            "für",
+            "möchte"
+          ],
+          "correctAnswer": "Gesetze"
+        },
+        {
+          "id": "trans-v2-political-dba96b5c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The opposition criticizes.\"",
+          "correctAnswer": "Die Opposition kritisiert."
+        }
+      ]
+    }
+  ]
+}

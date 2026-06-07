@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-sports-02028539",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-02028539-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ dreimal pro Woche.",
+          "options": [
+            "gehe",
+            "Bürger",
+            "Gesetze"
+          ],
+          "correctAnswer": "gehe"
+        },
+        {
+          "id": "fill-v2-sports-02028539-s2-w0",
+          "type": "fill-blank",
+          "question": "___ trinke ich einen Shake.",
+          "options": [
+            "Politiker",
+            "Guten",
+            "Danach"
+          ],
+          "correctAnswer": "Danach"
+        },
+        {
+          "id": "trans-v2-sports-02028539-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I go three times per week.\"",
+          "correctAnswer": "Ich gehe dreimal pro Woche."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-02028539-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich gehe ___ pro Woche.",
+          "options": [
+            "Sie",
+            "Parlament",
+            "dreimal"
+          ],
+          "correctAnswer": "dreimal"
+        },
+        {
+          "id": "fill-v2-sports-02028539-s2-w1",
+          "type": "fill-blank",
+          "question": "Danach ___ ich einen Shake.",
+          "options": [
+            "ist",
+            "trinke",
+            "Brötchen"
+          ],
+          "correctAnswer": "trinke"
+        },
+        {
+          "id": "trans-v2-sports-02028539-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Afterwards I drink a shake.\"",
+          "correctAnswer": "Danach trinke ich einen Shake."
+        }
+      ]
+    }
+  ]
+}

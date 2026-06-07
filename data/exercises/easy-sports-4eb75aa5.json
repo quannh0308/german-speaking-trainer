@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-4eb75aa5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-4eb75aa5-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne im Pool.",
+          "options": [
+            "schwimme",
+            "ist",
+            "Parteien"
+          ],
+          "correctAnswer": "schwimme"
+        },
+        {
+          "id": "fill-easy-sports-4eb75aa5-s1-w0",
+          "type": "fill-blank",
+          "question": "Du ___ Fahrrad jeden Tag.",
+          "options": [
+            "fährst",
+            "zusammenarbeiten",
+            "Die"
+          ],
+          "correctAnswer": "fährst"
+        },
+        {
+          "id": "trans-easy-sports-4eb75aa5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to swim in the pool.\"",
+          "correctAnswer": "Ich schwimme gerne im Pool."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-4eb75aa5-s3-w1",
+          "type": "fill-blank",
+          "question": "Die Mannschaft ___ Fußball zusammen.",
+          "options": [
+            "Brötchen",
+            "von",
+            "spielt"
+          ],
+          "correctAnswer": "spielt"
+        },
+        {
+          "id": "fill-easy-sports-4eb75aa5-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich schwimme ___ im Pool.",
+          "options": [
+            "gerne",
+            "Guten",
+            "alles"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "trans-easy-sports-4eb75aa5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We hike in the mountains.\"",
+          "correctAnswer": "Wir wandern in den Bergen."
+        }
+      ]
+    }
+  ]
+}

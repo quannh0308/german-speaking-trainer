@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-b2147787",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-b2147787-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ war wirklich gut.",
+          "options": [
+            "Film",
+            "zwei",
+            "Der"
+          ],
+          "correctAnswer": "Film"
+        },
+        {
+          "id": "fill-v2-culture-b2147787-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Popcorn mit.",
+          "options": [
+            "bringe",
+            "und",
+            "bezahlen"
+          ],
+          "correctAnswer": "bringe"
+        },
+        {
+          "id": "trans-v2-culture-b2147787-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Which movie do we watch?\"",
+          "correctAnswer": "Welchen Film schauen wir?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-b2147787-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Film war ___ gut.",
+          "options": [
+            "wirklich",
+            "Danke",
+            "möchte"
+          ],
+          "correctAnswer": "wirklich"
+        },
+        {
+          "id": "fill-v2-culture-b2147787-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich bringe ___ mit.",
+          "options": [
+            "Popcorn",
+            "Parlament",
+            "müssen"
+          ],
+          "correctAnswer": "Popcorn"
+        },
+        {
+          "id": "trans-v2-culture-b2147787-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The movie was really good.\"",
+          "correctAnswer": "Der Film war wirklich gut."
+        }
+      ]
+    }
+  ]
+}

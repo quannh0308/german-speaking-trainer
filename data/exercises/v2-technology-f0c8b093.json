@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-f0c8b093",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-f0c8b093-s0-w0",
+          "type": "fill-blank",
+          "question": "___ lernen ist die Zukunft.",
+          "options": [
+            "Online",
+            "und",
+            "für"
+          ],
+          "correctAnswer": "Online"
+        },
+        {
+          "id": "fill-v2-technology-f0c8b093-s1-w0",
+          "type": "fill-blank",
+          "question": "___ App macht dich schlauer.",
+          "options": [
+            "Milch",
+            "Brötchen",
+            "Jede"
+          ],
+          "correctAnswer": "Jede"
+        },
+        {
+          "id": "trans-v2-technology-f0c8b093-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Online learning is the future.\"",
+          "correctAnswer": "Online lernen ist die Zukunft."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-f0c8b093-s2-w1",
+          "type": "fill-blank",
+          "question": "Technologie ___ die Welt.",
+          "options": [
+            "schön",
+            "die",
+            "verbindet"
+          ],
+          "correctAnswer": "verbindet"
+        },
+        {
+          "id": "fill-v2-technology-f0c8b093-s1-w1",
+          "type": "fill-blank",
+          "question": "Jede App ___ dich schlauer.",
+          "options": [
+            "Guten",
+            "macht",
+            "Parlament"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "trans-v2-technology-f0c8b093-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Technology connects the world.\"",
+          "correctAnswer": "Technologie verbindet die Welt."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-philosophy-84111d25",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-84111d25-s2-w0",
+          "type": "fill-blank",
+          "question": "___ öffnet das Herz.",
+          "options": [
+            "für",
+            "Dankbarkeit",
+            "Guten"
+          ],
+          "correctAnswer": "Dankbarkeit"
+        },
+        {
+          "id": "fill-v2-philosophy-84111d25-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Freuden zählen am meisten.",
+          "options": [
+            "Kleine",
+            "zusammenarbeiten",
+            "auch"
+          ],
+          "correctAnswer": "Kleine"
+        },
+        {
+          "id": "trans-v2-philosophy-84111d25-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Happiness is not a goal but a path.\"",
+          "correctAnswer": "Glück ist kein Ziel sondern ein Weg."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-84111d25-s0-w1",
+          "type": "fill-blank",
+          "question": "Glück ist ___ Ziel sondern ein Weg.",
+          "options": [
+            "und",
+            "möchte",
+            "kein"
+          ],
+          "correctAnswer": "kein"
+        },
+        {
+          "id": "fill-v2-philosophy-84111d25-s1-w1",
+          "type": "fill-blank",
+          "question": "Kleine ___ zählen am meisten.",
+          "options": [
+            "auch",
+            "Freuden",
+            "ein"
+          ],
+          "correctAnswer": "Freuden"
+        },
+        {
+          "id": "trans-v2-philosophy-84111d25-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Gratitude opens the heart.\"",
+          "correctAnswer": "Dankbarkeit öffnet das Herz."
+        }
+      ]
+    }
+  ]
+}

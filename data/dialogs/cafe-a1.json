@@ -1,0 +1,17 @@
+{
+  "id": "dialog-cafe-a1",
+  "level": "A1",
+  "scenario": "At the Café",
+  "scenarioEmoji": "☕",
+  "characters": [{ "name": "Kellnerin", "voice": "Vicki" }],
+  "turns": [
+    { "speaker": "npc", "german": "Hallo! Haben Sie schon gewählt?", "english": "Hello! Have you chosen already?" },
+    { "speaker": "user", "german": "Kann ich bitte die Karte sehen?", "english": "Can I see the menu, please?", "prompt": "Ask to see the menu", "expected": "Kann ich bitte die Karte sehen?", "alternatives": ["Die Karte, bitte.", "Haben Sie eine Speisekarte?"] },
+    { "speaker": "npc", "german": "Natürlich, hier bitte. Möchten Sie etwas trinken?", "english": "Of course, here you go. Would you like something to drink?" },
+    { "speaker": "user", "german": "Einen Cappuccino, bitte.", "english": "A cappuccino, please.", "prompt": "Order a cappuccino", "expected": "Einen Cappuccino, bitte.", "alternatives": ["Ich nehme einen Cappuccino.", "Ich hätte gerne einen Cappuccino."] },
+    { "speaker": "npc", "german": "Mit Milch oder ohne?", "english": "With milk or without?" },
+    { "speaker": "user", "german": "Mit Hafermilch, bitte.", "english": "With oat milk, please.", "prompt": "Ask for oat milk", "expected": "Mit Hafermilch, bitte.", "alternatives": ["Hafermilch, bitte.", "Kann ich Hafermilch haben?"] },
+    { "speaker": "npc", "german": "Kommt sofort. Das macht drei Euro achtzig.", "english": "Coming right up. That's three euros eighty." },
+    { "speaker": "user", "german": "Kann ich mit Karte zahlen?", "english": "Can I pay by card?", "prompt": "Ask if you can pay by card", "expected": "Kann ich mit Karte zahlen?", "alternatives": ["Nehmen Sie Karte?", "Geht auch Kartenzahlung?"] }
+  ]
+}

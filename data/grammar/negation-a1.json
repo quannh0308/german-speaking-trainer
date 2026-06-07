@@ -1,0 +1,33 @@
+{
+  "id": "grammar-negation-a1",
+  "level": "A1",
+  "topic": "negation",
+  "title": "Verneinung: nicht & kein",
+  "englishTitle": "Negation: nicht & kein",
+  "description": "German has TWO ways to say 'not': 'nicht' and 'kein'. Use 'kein' to negate nouns with ein/eine/ein (or no article). Use 'nicht' for everything else (verbs, adjectives, adverbs, nouns with der/die/das). 'Nicht' usually goes at the END of the sentence, or BEFORE the thing it negates.",
+  "rules": [
+    { "rule": "kein replaces ein/eine/ein → negates indefinite nouns", "example": "Ich habe einen Hund → Ich habe keinen Hund" },
+    { "rule": "kein replaces zero article → negates uncountable/general nouns", "example": "Ich trinke Milch → Ich trinke keine Milch" },
+    { "rule": "nicht negates verbs → goes at end of sentence", "example": "Ich schlafe → Ich schlafe nicht" },
+    { "rule": "nicht negates adjectives → goes before adjective", "example": "Das ist gut → Das ist nicht gut" },
+    { "rule": "nicht negates specific nouns (with der/die/das) → goes before noun phrase", "example": "Das ist der Lehrer → Das ist nicht der Lehrer" },
+    { "rule": "kein declines like ein: keinen (Akk. m.), keine (f./pl.), kein (n.)", "example": "keinen Kaffee, keine Milch, kein Bier" }
+  ],
+  "drills": [
+    { "type": "fill-blank", "prompt": "Ich habe ___ Auto. (negate: ein Auto)", "options": ["nicht", "kein", "keine", "keinen"], "answer": "kein", "explanation": "Auto is neuter (das Auto). kein for neuter = kein. Replaces 'ein Auto' → 'kein Auto'" },
+    { "type": "fill-blank", "prompt": "Ich habe ___ Bruder. (negate: einen Bruder)", "options": ["nicht", "kein", "keinen", "keine"], "answer": "keinen", "explanation": "Bruder is masculine (der Bruder). Accusative masculine: einen → keinen" },
+    { "type": "fill-blank", "prompt": "Ich trinke ___ Milch. (negate: Milch)", "options": ["nicht", "kein", "keine", "keinen"], "answer": "keine", "explanation": "Milch is feminine (die Milch). No article → kein. Feminine kein = keine" },
+    { "type": "fill-blank", "prompt": "Das ist ___ gut.", "options": ["nicht", "kein", "keine"], "answer": "nicht", "explanation": "'gut' is an adjective. Use 'nicht' before adjectives!" },
+    { "type": "fill-blank", "prompt": "Ich komme ___ aus Deutschland.", "options": ["nicht", "kein", "keine"], "answer": "nicht", "explanation": "'nicht' negates the prepositional phrase 'aus Deutschland'. Goes before what it negates." },
+    { "type": "fill-blank", "prompt": "Er spricht ___ Deutsch.", "options": ["nicht", "kein", "keine"], "answer": "kein", "explanation": "'Deutsch' here is a noun without article (general). kein replaces zero article. Neuter: kein Deutsch." },
+    { "type": "fill-blank", "prompt": "Ich schlafe ___.", "options": ["nicht", "kein", "keine"], "answer": "nicht", "explanation": "Negating the verb 'schlafe'. 'nicht' goes at end when negating the whole verb." },
+    { "type": "fill-blank", "prompt": "Das ist ___ der Lehrer.", "options": ["nicht", "kein", "keinen"], "answer": "nicht", "explanation": "'der Lehrer' has a definite article. Use 'nicht' (not kein!) before definite articles." },
+    { "type": "fill-blank", "prompt": "Wir haben ___ Kinder. (negate: Kinder)", "options": ["nicht", "keine", "kein", "keinen"], "answer": "keine", "explanation": "Kinder is plural. Plural kein = keine. 'Wir haben keine Kinder.'" },
+    { "type": "fill-blank", "prompt": "Ich esse ___ Fleisch. (negate: Fleisch)", "options": ["nicht", "kein", "keine", "keinen"], "answer": "kein", "explanation": "Fleisch is neuter (das Fleisch), no article. kein replaces zero article. Neuter = kein" },
+    { "type": "fill-blank", "prompt": "Er ist ___ müde.", "options": ["nicht", "kein", "keine"], "answer": "nicht", "explanation": "'müde' is an adjective. Use 'nicht' before adjectives." },
+    { "type": "fill-blank", "prompt": "Ich kaufe ___ Blumen. (negate: Blumen)", "options": ["nicht", "keine", "kein", "keinen"], "answer": "keine", "explanation": "Blumen is plural (die Blumen). Plural kein = keine." },
+    { "type": "fill-blank", "prompt": "Das Wetter ist ___ schön.", "options": ["nicht", "kein", "keine"], "answer": "nicht", "explanation": "'schön' is an adjective. nicht goes before what it negates." },
+    { "type": "fill-blank", "prompt": "Ich habe ___ Hunger.", "options": ["nicht", "keinen", "keine", "kein"], "answer": "keinen", "explanation": "Hunger is masculine (der Hunger), no article. Accusative masculine kein = keinen." },
+    { "type": "fill-blank", "prompt": "Sie kommt heute ___.", "options": ["nicht", "kein", "keine"], "answer": "nicht", "explanation": "Negating the whole sentence/verb. 'nicht' at the end." }
+  ]
+}

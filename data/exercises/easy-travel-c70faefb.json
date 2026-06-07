@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-c70faefb",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-c70faefb-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ___ ich das Museum hier?",
+          "options": [
+            "Haben",
+            "zwei",
+            "finde"
+          ],
+          "correctAnswer": "finde"
+        },
+        {
+          "id": "fill-easy-travel-c70faefb-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ liegt in der Innenstadt.",
+          "options": [
+            "Guten",
+            "Hotel",
+            "schön"
+          ],
+          "correctAnswer": "Hotel"
+        },
+        {
+          "id": "trans-easy-travel-c70faefb-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I buy a ticket at the counter.\"",
+          "correctAnswer": "Ich kaufe eine Fahrkarte am Schalter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-c70faefb-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo finde ich das ___ hier?",
+          "options": [
+            "Guten",
+            "schön",
+            "Museum"
+          ],
+          "correctAnswer": "Museum"
+        },
+        {
+          "id": "fill-easy-travel-c70faefb-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Hotel ___ in der Innenstadt.",
+          "options": [
+            "Guten",
+            "wir",
+            "liegt"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "trans-easy-travel-c70faefb-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where do I find the museum here?\"",
+          "correctAnswer": "Wo finde ich das Museum hier?"
+        }
+      ]
+    }
+  ]
+}

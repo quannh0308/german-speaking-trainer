@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-34c68fe7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-34c68fe7-s1-w0",
+          "type": "fill-blank",
+          "question": "Der ___ ist gleich um die Ecke.",
+          "options": [
+            "Brot",
+            "fünfzig",
+            "Laden"
+          ],
+          "correctAnswer": "Laden"
+        },
+        {
+          "id": "fill-v2-daily-34c68fe7-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Milch und Brot.",
+          "options": [
+            "Brötchen",
+            "brauche",
+            "ich"
+          ],
+          "correctAnswer": "brauche"
+        },
+        {
+          "id": "trans-v2-daily-34c68fe7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I need milk and bread.\"",
+          "correctAnswer": "Ich brauche Milch und Brot."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-34c68fe7-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich brauche ___ und Brot.",
+          "options": [
+            "bitte",
+            "Milch",
+            "Heute"
+          ],
+          "correctAnswer": "Milch"
+        },
+        {
+          "id": "fill-v2-daily-34c68fe7-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Laden ist ___ um die Ecke.",
+          "options": [
+            "wollen",
+            "bitte",
+            "gleich"
+          ],
+          "correctAnswer": "gleich"
+        },
+        {
+          "id": "trans-v2-daily-34c68fe7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I'll also take chocolate.\"",
+          "correctAnswer": "Ich nehme auch Schokolade mit."
+        }
+      ]
+    }
+  ]
+}

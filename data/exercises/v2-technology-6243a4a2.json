@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-6243a4a2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-6243a4a2-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Foto vom Essen.",
+          "options": [
+            "neue",
+            "Haben",
+            "poste"
+          ],
+          "correctAnswer": "poste"
+        },
+        {
+          "id": "fill-v2-technology-6243a4a2-s1-w0",
+          "type": "fill-blank",
+          "question": "___ zwanzig Likes in einer Minute.",
+          "options": [
+            "Schon",
+            "Bundestag",
+            "Brötchen"
+          ],
+          "correctAnswer": "Schon"
+        },
+        {
+          "id": "trans-v2-technology-6243a4a2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I post a photo of the food.\"",
+          "correctAnswer": "Ich poste ein Foto vom Essen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-6243a4a2-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich poste ein ___ vom Essen.",
+          "options": [
+            "kostet",
+            "bitte",
+            "Foto"
+          ],
+          "correctAnswer": "Foto"
+        },
+        {
+          "id": "fill-v2-technology-6243a4a2-s1-w1",
+          "type": "fill-blank",
+          "question": "Schon ___ Likes in einer Minute.",
+          "options": [
+            "zwanzig",
+            "alles",
+            "Klimagesetz"
+          ],
+          "correctAnswer": "zwanzig"
+        },
+        {
+          "id": "trans-v2-technology-6243a4a2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My grandma always comments.\"",
+          "correctAnswer": "Meine Oma kommentiert immer."
+        }
+      ]
+    }
+  ]
+}

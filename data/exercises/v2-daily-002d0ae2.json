@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-002d0ae2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-002d0ae2-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Ich bin zu spät!",
+          "options": [
+            "Parlament",
+            "Haben",
+            "Nein"
+          ],
+          "correctAnswer": "Nein"
+        },
+        {
+          "id": "fill-v2-daily-002d0ae2-s1-w0",
+          "type": "fill-blank",
+          "question": "Der Bus ___ gerade ab!",
+          "options": [
+            "Hier",
+            "Bundestag",
+            "fährt"
+          ],
+          "correctAnswer": "fährt"
+        },
+        {
+          "id": "trans-v2-daily-002d0ae2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I run to the bus stop.\"",
+          "correctAnswer": "Ich renne zur Haltestelle."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-002d0ae2-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich renne zur ___",
+          "options": [
+            "sehr",
+            "Milch",
+            "Haltestelle"
+          ],
+          "correctAnswer": "Haltestelle"
+        },
+        {
+          "id": "fill-v2-daily-002d0ae2-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Bus fährt ___ ab!",
+          "options": [
+            "alles",
+            "gerade",
+            "Umwelt"
+          ],
+          "correctAnswer": "gerade"
+        },
+        {
+          "id": "trans-v2-daily-002d0ae2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"No! I am too late!\"",
+          "correctAnswer": "Nein! Ich bin zu spät!"
+        }
+      ]
+    }
+  ]
+}

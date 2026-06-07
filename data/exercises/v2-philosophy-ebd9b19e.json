@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-philosophy-ebd9b19e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-ebd9b19e-s2-w0",
+          "type": "fill-blank",
+          "question": "___ er liegt im Kaffee trinken.",
+          "options": [
+            "Oder",
+            "neue",
+            "Milch"
+          ],
+          "correctAnswer": "Oder"
+        },
+        {
+          "id": "fill-v2-philosophy-ebd9b19e-s1-w0",
+          "type": "fill-blank",
+          "question": "___ gibt es keinen.",
+          "options": [
+            "Vielleicht",
+            "Guten",
+            "Brötchen"
+          ],
+          "correctAnswer": "Vielleicht"
+        },
+        {
+          "id": "trans-v2-philosophy-ebd9b19e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Everyone searches for the meaning of life.\"",
+          "correctAnswer": "Alle suchen den Sinn des Lebens."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-ebd9b19e-s2-w1",
+          "type": "fill-blank",
+          "question": "Oder er ___ im Kaffee trinken.",
+          "options": [
+            "liegt",
+            "fünfzig",
+            "und"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "fill-v2-philosophy-ebd9b19e-s0-w1",
+          "type": "fill-blank",
+          "question": "Alle ___ den Sinn des Lebens.",
+          "options": [
+            "suchen",
+            "Milch",
+            "kostet"
+          ],
+          "correctAnswer": "suchen"
+        },
+        {
+          "id": "trans-v2-philosophy-ebd9b19e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Or it lies in drinking coffee.\"",
+          "correctAnswer": "Oder er liegt im Kaffee trinken."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-2aa5485f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-2aa5485f-s3-w0",
+          "type": "fill-blank",
+          "question": "___ ist mir wichtig.",
+          "options": [
+            "Ruhe",
+            "Euro",
+            "eine"
+          ],
+          "correctAnswer": "Ruhe"
+        },
+        {
+          "id": "fill-v2-daily-2aa5485f-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ morgen mit ihm.",
+          "options": [
+            "neue",
+            "schön",
+            "spreche"
+          ],
+          "correctAnswer": "spreche"
+        },
+        {
+          "id": "trans-v2-daily-2aa5485f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My neighbor is very loud.\"",
+          "correctAnswer": "Mein Nachbar ist sehr laut."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-2aa5485f-s0-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ ist sehr laut.",
+          "options": [
+            "Bundestag",
+            "Nachbar",
+            "zwei"
+          ],
+          "correctAnswer": "Nachbar"
+        },
+        {
+          "id": "fill-v2-daily-2aa5485f-s1-w1",
+          "type": "fill-blank",
+          "question": "Er hört ___ bis Mitternacht.",
+          "options": [
+            "Die",
+            "Umwelt",
+            "Musik"
+          ],
+          "correctAnswer": "Musik"
+        },
+        {
+          "id": "trans-v2-daily-2aa5485f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I will talk to him tomorrow.\"",
+          "correctAnswer": "Ich spreche morgen mit ihm."
+        }
+      ]
+    }
+  ]
+}

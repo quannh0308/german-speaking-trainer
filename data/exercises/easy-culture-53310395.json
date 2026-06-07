@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-53310395",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-53310395-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ verkauft Kerzen und Spielzeug.",
+          "options": [
+            "schön",
+            "Weihnachtsmarkt",
+            "möchte"
+          ],
+          "correctAnswer": "Weihnachtsmarkt"
+        },
+        {
+          "id": "fill-easy-culture-53310395-s1-w0",
+          "type": "fill-blank",
+          "question": "___ trinken Bier und essen Leberkäse.",
+          "options": [
+            "Die",
+            "Menschen",
+            "wollen"
+          ],
+          "correctAnswer": "Menschen"
+        },
+        {
+          "id": "trans-easy-culture-53310395-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Oktoberfest takes place in Munich.\"",
+          "correctAnswer": "Das Oktoberfest findet in München statt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-53310395-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Weihnachtsmarkt ___ Kerzen und Spielzeug.",
+          "options": [
+            "Gesetze",
+            "Guten",
+            "verkauft"
+          ],
+          "correctAnswer": "verkauft"
+        },
+        {
+          "id": "fill-easy-culture-53310395-s3-w1",
+          "type": "fill-blank",
+          "question": "Karneval ___ Musik, Tanz und Konfetti.",
+          "options": [
+            "Die",
+            "kostet",
+            "bringt"
+          ],
+          "correctAnswer": "bringt"
+        },
+        {
+          "id": "trans-easy-culture-53310395-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The Christmas market sells candles and toys.\"",
+          "correctAnswer": "Der Weihnachtsmarkt verkauft Kerzen und Spielzeug."
+        }
+      ]
+    }
+  ]
+}

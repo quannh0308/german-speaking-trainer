@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-humor-38821c09",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-38821c09-s0-w0",
+          "type": "fill-blank",
+          "question": "Es ist ___ aber Fenster auf.",
+          "options": [
+            "Karte",
+            "kalt",
+            "Brötchen"
+          ],
+          "correctAnswer": "kalt"
+        },
+        {
+          "id": "fill-v2-humor-38821c09-s3-w0",
+          "type": "fill-blank",
+          "question": "___ geht vor Wärme.",
+          "options": [
+            "Lüften",
+            "zusammenarbeiten",
+            "Brötchen"
+          ],
+          "correctAnswer": "Lüften"
+        },
+        {
+          "id": "trans-v2-humor-38821c09-s0",
+          "type": "listening",
+          "question": "Translate to German: \"It is cold, but window open.\"",
+          "correctAnswer": "Es ist kalt, aber Fenster auf."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-38821c09-s3-w1",
+          "type": "fill-blank",
+          "question": "Lüften ___ vor Wärme.",
+          "options": [
+            "geht",
+            "Guten",
+            "Brötchen"
+          ],
+          "correctAnswer": "geht"
+        },
+        {
+          "id": "fill-v2-humor-38821c09-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich trage ___ Pullover im Büro.",
+          "options": [
+            "drei",
+            "Kann",
+            "alles"
+          ],
+          "correctAnswer": "drei"
+        },
+        {
+          "id": "trans-v2-humor-38821c09-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I wear three sweaters in the office.\"",
+          "correctAnswer": "Ich trage drei Pullover im Büro."
+        }
+      ]
+    }
+  ]
+}

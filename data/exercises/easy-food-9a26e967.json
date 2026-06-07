@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-9a26e967",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-9a26e967-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Kuchen hier.",
+          "options": [
+            "essen",
+            "machen",
+            "Milch"
+          ],
+          "correctAnswer": "essen"
+        },
+        {
+          "id": "fill-easy-food-9a26e967-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ schmeckt sehr warm.",
+          "options": [
+            "Bürger",
+            "Kaffee",
+            "das"
+          ],
+          "correctAnswer": "Kaffee"
+        },
+        {
+          "id": "trans-easy-food-9a26e967-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The coffee tastes very warm.\"",
+          "correctAnswer": "Der Kaffee schmeckt sehr warm."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-9a26e967-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Kaffee ___ sehr warm.",
+          "options": [
+            "müssen",
+            "Die",
+            "schmeckt"
+          ],
+          "correctAnswer": "schmeckt"
+        },
+        {
+          "id": "fill-easy-food-9a26e967-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ___ Brötchen bitte.",
+          "options": [
+            "ein",
+            "von",
+            "zwei"
+          ],
+          "correctAnswer": "zwei"
+        },
+        {
+          "id": "trans-easy-food-9a26e967-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The bread costs three euros.\"",
+          "correctAnswer": "Das Brot kostet drei Euro."
+        }
+      ]
+    }
+  ]
+}

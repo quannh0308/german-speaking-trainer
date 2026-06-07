@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-science-56807a1a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-science-56807a1a-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ignoriert uns beide.",
+          "options": [
+            "über",
+            "fünfzig",
+            "Katze"
+          ],
+          "correctAnswer": "Katze"
+        },
+        {
+          "id": "fill-v2-science-56807a1a-s1-w0",
+          "type": "fill-blank",
+          "question": "Er ___ den Kühlschrank allein.",
+          "options": [
+            "Karte",
+            "Parteien",
+            "öffnet"
+          ],
+          "correctAnswer": "öffnet"
+        },
+        {
+          "id": "trans-v2-science-56807a1a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My dog is smarter than me.\"",
+          "correctAnswer": "Mein Hund ist schlauer als ich."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-science-56807a1a-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Katze ___ uns beide.",
+          "options": [
+            "ignoriert",
+            "zusammenarbeiten",
+            "Tag"
+          ],
+          "correctAnswer": "ignoriert"
+        },
+        {
+          "id": "fill-v2-science-56807a1a-s1-w1",
+          "type": "fill-blank",
+          "question": "Er öffnet den ___ allein.",
+          "options": [
+            "für",
+            "Haben",
+            "Kühlschrank"
+          ],
+          "correctAnswer": "Kühlschrank"
+        },
+        {
+          "id": "trans-v2-science-56807a1a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The cat ignores us both.\"",
+          "correctAnswer": "Die Katze ignoriert uns beide."
+        }
+      ]
+    }
+  ]
+}

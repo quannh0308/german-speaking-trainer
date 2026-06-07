@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-food-7f90cab4",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-food-7f90cab4-s3-w0",
+          "type": "fill-blank",
+          "question": "___ starte ich neu.",
+          "options": [
+            "das",
+            "Morgen",
+            "Guten"
+          ],
+          "correctAnswer": "Morgen"
+        },
+        {
+          "id": "fill-v2-food-7f90cab4-s0-w0",
+          "type": "fill-blank",
+          "question": "___ esse ich nur Salat.",
+          "options": [
+            "Heute",
+            "Sie",
+            "gute"
+          ],
+          "correctAnswer": "Heute"
+        },
+        {
+          "id": "trans-v2-food-7f90cab4-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Today I only eat salad.\"",
+          "correctAnswer": "Heute esse ich nur Salat."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-food-7f90cab4-s1-w1",
+          "type": "fill-blank",
+          "question": "Salat ___ wie Hoffnung.",
+          "options": [
+            "schmeckt",
+            "einen",
+            "wir"
+          ],
+          "correctAnswer": "schmeckt"
+        },
+        {
+          "id": "fill-v2-food-7f90cab4-s2-w1",
+          "type": "fill-blank",
+          "question": "Neben mir ___ jemand Burger.",
+          "options": [
+            "isst",
+            "möchte",
+            "Brötchen"
+          ],
+          "correctAnswer": "isst"
+        },
+        {
+          "id": "trans-v2-food-7f90cab4-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Next to me someone eats a burger.\"",
+          "correctAnswer": "Neben mir isst jemand Burger."
+        }
+      ]
+    }
+  ]
+}

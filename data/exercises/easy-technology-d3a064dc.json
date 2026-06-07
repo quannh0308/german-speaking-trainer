@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-technology-d3a064dc",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-d3a064dc-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Handy zeigt viele Apps.",
+          "options": [
+            "Mein",
+            "von",
+            "wichtig"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-easy-technology-d3a064dc-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ online neue Sachen.",
+          "options": [
+            "Die",
+            "kaufe",
+            "von"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "trans-easy-technology-d3a064dc-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My phone shows many apps.\"",
+          "correctAnswer": "Mein Handy zeigt viele Apps."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-d3a064dc-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Internet ___ die ganze Welt.",
+          "options": [
+            "kostet",
+            "verbindet",
+            "Guten"
+          ],
+          "correctAnswer": "verbindet"
+        },
+        {
+          "id": "fill-easy-technology-d3a064dc-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Computer ___ sehr schnell.",
+          "options": [
+            "Haben",
+            "Alle",
+            "funktioniert"
+          ],
+          "correctAnswer": "funktioniert"
+        },
+        {
+          "id": "trans-easy-technology-d3a064dc-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The computer works very fast.\"",
+          "correctAnswer": "Der Computer funktioniert sehr schnell."
+        }
+      ]
+    }
+  ]
+}

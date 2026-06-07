@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-93c5c341",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-93c5c341-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Fahrkarte am Schalter.",
+          "options": [
+            "neue",
+            "mit",
+            "kaufe"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-travel-93c5c341-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ___ ich den Bahnhof bitte?",
+          "options": [
+            "Kann",
+            "finde",
+            "sehr"
+          ],
+          "correctAnswer": "finde"
+        },
+        {
+          "id": "trans-easy-travel-93c5c341-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I buy a ticket at the counter.\"",
+          "correctAnswer": "Ich kaufe eine Fahrkarte am Schalter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-93c5c341-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo finde ich den ___ bitte?",
+          "options": [
+            "schön",
+            "kostet",
+            "Bahnhof"
+          ],
+          "correctAnswer": "Bahnhof"
+        },
+        {
+          "id": "fill-easy-travel-93c5c341-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Hotel ___ in der Innenstadt.",
+          "options": [
+            "Guten",
+            "möchte",
+            "liegt"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "trans-easy-travel-93c5c341-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where do I find the train station please?\"",
+          "correctAnswer": "Wo finde ich den Bahnhof bitte?"
+        }
+      ]
+    }
+  ]
+}

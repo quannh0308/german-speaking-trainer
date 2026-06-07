@@ -1,0 +1,49 @@
+{
+  "contentId": "v2-philosophy-06f5681f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-06f5681f-s2-w0",
+          "type": "fill-blank",
+          "question": "___ bleibt wie es ist.",
+          "options": [
+            "ist",
+            "Bundestag",
+            "Nichts"
+          ],
+          "correctAnswer": "Nichts"
+        },
+        {
+          "id": "trans-v2-philosophy-06f5681f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I sit by the river and think.\"",
+          "correctAnswer": "Ich sitze am Fluss und denke."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-06f5681f-s2-w1",
+          "type": "fill-blank",
+          "question": "Nichts ___ wie es ist.",
+          "options": [
+            "bleibt",
+            "ist",
+            "Euro"
+          ],
+          "correctAnswer": "bleibt"
+        },
+        {
+          "id": "trans-v2-philosophy-06f5681f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Nothing stays as it is.\"",
+          "correctAnswer": "Nichts bleibt wie es ist."
+        }
+      ]
+    }
+  ]
+}

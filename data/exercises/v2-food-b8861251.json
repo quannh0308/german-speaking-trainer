@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-food-b8861251",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-food-b8861251-s2-w0",
+          "type": "fill-blank",
+          "question": "Das war ___ Kuchen!",
+          "options": [
+            "MEIN",
+            "Kann",
+            "ich"
+          ],
+          "correctAnswer": "MEIN"
+        },
+        {
+          "id": "fill-v2-food-b8861251-s0-w0",
+          "type": "fill-blank",
+          "question": "Nur ___ ein Stück Kuchen!",
+          "options": [
+            "Parlament",
+            "möchte",
+            "noch"
+          ],
+          "correctAnswer": "noch"
+        },
+        {
+          "id": "trans-v2-food-b8861251-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Only one piece of cake left!\"",
+          "correctAnswer": "Nur noch ein Stück Kuchen!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-food-b8861251-s0-w1",
+          "type": "fill-blank",
+          "question": "Nur noch ein ___ Kuchen!",
+          "options": [
+            "Stück",
+            "Der",
+            "Die"
+          ],
+          "correctAnswer": "Stück"
+        },
+        {
+          "id": "fill-v2-food-b8861251-s1-w1",
+          "type": "fill-blank",
+          "question": "Wer hat den Rest ___",
+          "options": [
+            "gegessen",
+            "einen",
+            "die"
+          ],
+          "correctAnswer": "gegessen"
+        },
+        {
+          "id": "trans-v2-food-b8861251-s2",
+          "type": "listening",
+          "question": "Translate to German: \"That was MY cake!\"",
+          "correctAnswer": "Das war MEIN Kuchen!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-53dafdf6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-53dafdf6-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ hält zwei Tage.",
+          "options": [
+            "Umwelt",
+            "sprechen",
+            "Akku"
+          ],
+          "correctAnswer": "Akku"
+        },
+        {
+          "id": "fill-v2-technology-53dafdf6-s0-w0",
+          "type": "fill-blank",
+          "question": "___ neues Handy ist schnell.",
+          "options": [
+            "Karte",
+            "Mein",
+            "alles"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v2-technology-53dafdf6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"My new phone is fast.\"",
+          "correctAnswer": "Mein neues Handy ist schnell."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-53dafdf6-s0-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ Handy ist schnell.",
+          "options": [
+            "Alle",
+            "Brot",
+            "neues"
+          ],
+          "correctAnswer": "neues"
+        },
+        {
+          "id": "fill-v2-technology-53dafdf6-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Akku ___ zwei Tage.",
+          "options": [
+            "hält",
+            "Die",
+            "zwei"
+          ],
+          "correctAnswer": "hält"
+        },
+        {
+          "id": "trans-v2-technology-53dafdf6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The battery lasts two days.\"",
+          "correctAnswer": "Der Akku hält zwei Tage."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-dac71f5e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-dac71f5e-s1-w0",
+          "type": "fill-blank",
+          "question": "___ ist sehr lustig und bunt.",
+          "options": [
+            "Karneval",
+            "zwei",
+            "bitte"
+          ],
+          "correctAnswer": "Karneval"
+        },
+        {
+          "id": "fill-easy-culture-dac71f5e-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ spielt überall in Deutschland.",
+          "options": [
+            "frische",
+            "Musik",
+            "Haben"
+          ],
+          "correctAnswer": "Musik"
+        },
+        {
+          "id": "trans-easy-culture-dac71f5e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"In December there are Christmas markets.\"",
+          "correctAnswer": "Im Dezember gibt es Weihnachtsmärkte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-dac71f5e-s3-w1",
+          "type": "fill-blank",
+          "question": "Die Musik ___ überall in Deutschland.",
+          "options": [
+            "spielt",
+            "Politiker",
+            "bezahlen"
+          ],
+          "correctAnswer": "spielt"
+        },
+        {
+          "id": "fill-easy-culture-dac71f5e-s2-w1",
+          "type": "fill-blank",
+          "question": "Menschen ___ und singen auf Festen.",
+          "options": [
+            "bitte",
+            "Bundestag",
+            "tanzen"
+          ],
+          "correctAnswer": "tanzen"
+        },
+        {
+          "id": "trans-easy-culture-dac71f5e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"People dance and sing at festivals.\"",
+          "correctAnswer": "Menschen tanzen und singen auf Festen."
+        }
+      ]
+    }
+  ]
+}

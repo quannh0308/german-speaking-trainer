@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-07059631",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-07059631-s3-w0",
+          "type": "fill-blank",
+          "question": "___ arbeitet zusammen für den Frieden.",
+          "options": [
+            "Europa",
+            "Heute",
+            "Karte"
+          ],
+          "correctAnswer": "Europa"
+        },
+        {
+          "id": "fill-easy-political-07059631-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ braucht neue Arbeitsplätze.",
+          "options": [
+            "Wirtschaft",
+            "machen",
+            "Parteien"
+          ],
+          "correctAnswer": "Wirtschaft"
+        },
+        {
+          "id": "trans-easy-political-07059631-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Citizens vote for new politicians.\"",
+          "correctAnswer": "Die Bürger wählen neue Politiker."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-07059631-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Bürger ___ neue Politiker.",
+          "options": [
+            "Brötchen",
+            "fünfzig",
+            "wählen"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "fill-easy-political-07059631-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Regierung ___ wichtige Entscheidungen.",
+          "options": [
+            "Danke",
+            "macht",
+            "Heute"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "trans-easy-political-07059631-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The economy needs new jobs.\"",
+          "correctAnswer": "Die Wirtschaft braucht neue Arbeitsplätze."
+        }
+      ]
+    }
+  ]
+}

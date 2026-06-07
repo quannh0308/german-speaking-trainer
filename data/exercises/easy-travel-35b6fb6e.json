@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-35b6fb6e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-35b6fb6e-s0-w0",
+          "type": "fill-blank",
+          "question": "Der Zug ___ um neun Uhr.",
+          "options": [
+            "Umwelt",
+            "wir",
+            "fährt"
+          ],
+          "correctAnswer": "fährt"
+        },
+        {
+          "id": "fill-easy-travel-35b6fb6e-s1-w0",
+          "type": "fill-blank",
+          "question": "Wo ist das ___ hier?",
+          "options": [
+            "wollen",
+            "Hotel",
+            "neue"
+          ],
+          "correctAnswer": "Hotel"
+        },
+        {
+          "id": "trans-easy-travel-35b6fb6e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The train leaves at nine o'clock.\"",
+          "correctAnswer": "Der Zug fährt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-35b6fb6e-s2-w1",
+          "type": "fill-blank",
+          "question": "Ich buche ___ Fahrkarte online.",
+          "options": [
+            "das",
+            "eine",
+            "Der"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "fill-easy-travel-35b6fb6e-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Museum ___ links von hier.",
+          "options": [
+            "liegt",
+            "Milch",
+            "über"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "trans-easy-travel-35b6fb6e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I book a ticket online.\"",
+          "correctAnswer": "Ich buche eine Fahrkarte online."
+        }
+      ]
+    }
+  ]
+}

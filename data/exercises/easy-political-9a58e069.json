@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-9a58e069",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-9a58e069-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wählen neue Politiker.",
+          "options": [
+            "Bürger",
+            "Brötchen",
+            "auch"
+          ],
+          "correctAnswer": "Bürger"
+        },
+        {
+          "id": "fill-easy-political-9a58e069-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ Union hat viele Länder.",
+          "options": [
+            "Europäische",
+            "schön",
+            "alles"
+          ],
+          "correctAnswer": "Europäische"
+        },
+        {
+          "id": "trans-easy-political-9a58e069-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Citizens choose new politicians.\"",
+          "correctAnswer": "Die Bürger wählen neue Politiker."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-9a58e069-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Europäische ___ hat viele Länder.",
+          "options": [
+            "Union",
+            "eine",
+            "frische"
+          ],
+          "correctAnswer": "Union"
+        },
+        {
+          "id": "fill-easy-political-9a58e069-s3-w1",
+          "type": "fill-blank",
+          "question": "Jedes ___ hat eine eigene Regierung.",
+          "options": [
+            "Parlament",
+            "Der",
+            "Land"
+          ],
+          "correctAnswer": "Land"
+        },
+        {
+          "id": "trans-easy-political-9a58e069-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Money is important for all people.\"",
+          "correctAnswer": "Das Geld ist für alle Menschen wichtig."
+        }
+      ]
+    }
+  ]
+}

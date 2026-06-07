@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-technology-e1983ffc",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-e1983ffc-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ mein Smartphone täglich.",
+          "options": [
+            "Karte",
+            "nutze",
+            "Bundestag"
+          ],
+          "correctAnswer": "nutze"
+        },
+        {
+          "id": "fill-easy-technology-e1983ffc-s1-w0",
+          "type": "fill-blank",
+          "question": "Die App ___ mir neue Produkte.",
+          "options": [
+            "zeigt",
+            "schön",
+            "ein"
+          ],
+          "correctAnswer": "zeigt"
+        },
+        {
+          "id": "trans-easy-technology-e1983ffc-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I use my smartphone daily.\"",
+          "correctAnswer": "Ich nutze mein Smartphone täglich."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-e1983ffc-s3-w1",
+          "type": "fill-blank",
+          "question": "Online ___ ich Kleidung und Bücher.",
+          "options": [
+            "sehr",
+            "Brot",
+            "kaufe"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-technology-e1983ffc-s2-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ verbindet mich mit allem.",
+          "options": [
+            "Computer",
+            "frische",
+            "möchte"
+          ],
+          "correctAnswer": "Computer"
+        },
+        {
+          "id": "trans-easy-technology-e1983ffc-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My computer connects me with everything.\"",
+          "correctAnswer": "Mein Computer verbindet mich mit allem."
+        }
+      ]
+    }
+  ]
+}

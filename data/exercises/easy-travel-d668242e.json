@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-d668242e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-d668242e-s0-w0",
+          "type": "fill-blank",
+          "question": "Der Zug ___ um neun Uhr.",
+          "options": [
+            "Parteien",
+            "ist",
+            "fährt"
+          ],
+          "correctAnswer": "fährt"
+        },
+        {
+          "id": "fill-easy-travel-d668242e-s1-w0",
+          "type": "fill-blank",
+          "question": "Wo ist das ___ bitte?",
+          "options": [
+            "Hotel",
+            "und",
+            "Brötchen"
+          ],
+          "correctAnswer": "Hotel"
+        },
+        {
+          "id": "trans-easy-travel-d668242e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The train departs at nine o'clock.\"",
+          "correctAnswer": "Der Zug fährt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-d668242e-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Museum ___ um zehn Uhr.",
+          "options": [
+            "Heute",
+            "öffnet",
+            "müssen"
+          ],
+          "correctAnswer": "öffnet"
+        },
+        {
+          "id": "fill-easy-travel-d668242e-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Zug fährt um ___ Uhr.",
+          "options": [
+            "zusammenarbeiten",
+            "wichtig",
+            "neun"
+          ],
+          "correctAnswer": "neun"
+        },
+        {
+          "id": "trans-easy-travel-d668242e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I book two flight tickets online.\"",
+          "correctAnswer": "Ich buche zwei Flugtickets online."
+        }
+      ]
+    }
+  ]
+}

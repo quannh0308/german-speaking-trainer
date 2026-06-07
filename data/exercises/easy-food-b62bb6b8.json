@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-b62bb6b8",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-b62bb6b8-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ einen Kaffee, bitte.",
+          "options": [
+            "Kann",
+            "Sie",
+            "möchte"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-easy-food-b62bb6b8-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ kostet zwei Euro.",
+          "options": [
+            "Bundestag",
+            "Milch",
+            "Brötchen"
+          ],
+          "correctAnswer": "Brötchen"
+        },
+        {
+          "id": "trans-easy-food-b62bb6b8-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like a coffee, please.\"",
+          "correctAnswer": "Ich möchte einen Kaffee, bitte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-b62bb6b8-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ___ Kaffee, bitte.",
+          "options": [
+            "einen",
+            "machen",
+            "bitte"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "fill-easy-food-b62bb6b8-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Brötchen ___ zwei Euro.",
+          "options": [
+            "Klimagesetz",
+            "Danke",
+            "kostet"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "trans-easy-food-b62bb6b8-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We buy apples at the market.\"",
+          "correctAnswer": "Wir kaufen Äpfel auf dem Markt."
+        }
+      ]
+    }
+  ]
+}

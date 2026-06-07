@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-d12903d2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-d12903d2-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ immer mein Passwort.",
+          "options": [
+            "Bundestag",
+            "das",
+            "vergesse"
+          ],
+          "correctAnswer": "vergesse"
+        },
+        {
+          "id": "fill-v2-technology-d12903d2-s1-w0",
+          "type": "fill-blank",
+          "question": "War es der ___ meiner Katze?",
+          "options": [
+            "Milch",
+            "Name",
+            "fünfzig"
+          ],
+          "correctAnswer": "Name"
+        },
+        {
+          "id": "trans-v2-technology-d12903d2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I always forget my password.\"",
+          "correctAnswer": "Ich vergesse immer mein Passwort."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-d12903d2-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich klicke auf ___",
+          "options": [
+            "Karte",
+            "Parlament",
+            "\"Vergessen\""
+          ],
+          "correctAnswer": "\"Vergessen\""
+        },
+        {
+          "id": "fill-v2-technology-d12903d2-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich vergesse ___ mein Passwort.",
+          "options": [
+            "und",
+            "neue",
+            "immer"
+          ],
+          "correctAnswer": "immer"
+        },
+        {
+          "id": "trans-v2-technology-d12903d2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Or my birthday backwards?\"",
+          "correctAnswer": "Oder mein Geburtstag rückwärts?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-322cbf9a",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-322cbf9a-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ braucht uns alle.",
+          "options": [
+            "Milch",
+            "Demokratie",
+            "wir"
+          ],
+          "correctAnswer": "Demokratie"
+        },
+        {
+          "id": "fill-v2-political-322cbf9a-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Stimme zählt.",
+          "options": [
+            "Der",
+            "Jede",
+            "Milch"
+          ],
+          "correctAnswer": "Jede"
+        },
+        {
+          "id": "trans-v2-political-322cbf9a-s0",
+          "type": "listening",
+          "question": "Translate to German: \"On Sunday is election day.\"",
+          "correctAnswer": "Am Sonntag ist Wahltag."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-322cbf9a-s1-w1",
+          "type": "fill-blank",
+          "question": "Jede ___ zählt.",
+          "options": [
+            "Stimme",
+            "Parlament",
+            "über"
+          ],
+          "correctAnswer": "Stimme"
+        },
+        {
+          "id": "fill-v2-political-322cbf9a-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Demokratie ___ uns alle.",
+          "options": [
+            "braucht",
+            "Parlament",
+            "Milch"
+          ],
+          "correctAnswer": "braucht"
+        },
+        {
+          "id": "trans-v2-political-322cbf9a-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Democracy needs all of us.\"",
+          "correctAnswer": "Die Demokratie braucht uns alle."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-a0128dc0",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-a0128dc0-s2-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist heute sehr schön.",
+          "options": [
+            "Wetter",
+            "Tag",
+            "Hier"
+          ],
+          "correctAnswer": "Wetter"
+        },
+        {
+          "id": "fill-easy-daily-a0128dc0-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Mutter trinkt Kaffee am Morgen.",
+          "options": [
+            "Sie",
+            "Bürger",
+            "Meine"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-easy-daily-a0128dc0-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I get up at seven o'clock.\"",
+          "correctAnswer": "Ich stehe um sieben Uhr auf."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-a0128dc0-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich stehe um ___ Uhr auf.",
+          "options": [
+            "neue",
+            "sieben",
+            "Guten"
+          ],
+          "correctAnswer": "sieben"
+        },
+        {
+          "id": "fill-easy-daily-a0128dc0-s1-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ trinkt Kaffee am Morgen.",
+          "options": [
+            "Mutter",
+            "und",
+            "wir"
+          ],
+          "correctAnswer": "Mutter"
+        },
+        {
+          "id": "trans-easy-daily-a0128dc0-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The weather is very nice today.\"",
+          "correctAnswer": "Das Wetter ist heute sehr schön."
+        }
+      ]
+    }
+  ]
+}

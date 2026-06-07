@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-c7213f62",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-c7213f62-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Kaffee am Morgen.",
+          "options": [
+            "gute",
+            "schön",
+            "trinke"
+          ],
+          "correctAnswer": "trinke"
+        },
+        {
+          "id": "fill-easy-daily-c7213f62-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Brot und Käse.",
+          "options": [
+            "für",
+            "sprechen",
+            "kaufen"
+          ],
+          "correctAnswer": "kaufen"
+        },
+        {
+          "id": "trans-easy-daily-c7213f62-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I drink coffee in the morning.\"",
+          "correctAnswer": "Ich trinke Kaffee am Morgen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-c7213f62-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich trinke ___ am Morgen.",
+          "options": [
+            "Kaffee",
+            "Bundestag",
+            "schön"
+          ],
+          "correctAnswer": "Kaffee"
+        },
+        {
+          "id": "fill-easy-daily-c7213f62-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ und Käse.",
+          "options": [
+            "kostet",
+            "Heute",
+            "Brot"
+          ],
+          "correctAnswer": "Brot"
+        },
+        {
+          "id": "trans-easy-daily-c7213f62-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The rain comes this afternoon.\"",
+          "correctAnswer": "Der Regen kommt heute Nachmittag."
+        }
+      ]
+    }
+  ]
+}

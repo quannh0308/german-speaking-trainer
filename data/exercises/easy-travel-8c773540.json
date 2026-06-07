@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-8c773540",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-8c773540-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ist das ___ bitte?",
+          "options": [
+            "Hotel",
+            "alles",
+            "ein"
+          ],
+          "correctAnswer": "Hotel"
+        },
+        {
+          "id": "fill-easy-travel-8c773540-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ ein Flugticket online.",
+          "options": [
+            "buche",
+            "Euro",
+            "alles"
+          ],
+          "correctAnswer": "buche"
+        },
+        {
+          "id": "trans-easy-travel-8c773540-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I book a flight ticket online.\"",
+          "correctAnswer": "Ich buche ein Flugticket online."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-8c773540-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Museum ___ morgen um zehn.",
+          "options": [
+            "öffnet",
+            "zusammenarbeiten",
+            "einen"
+          ],
+          "correctAnswer": "öffnet"
+        },
+        {
+          "id": "fill-easy-travel-8c773540-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo ist das Hotel ___",
+          "options": [
+            "Guten",
+            "bitte",
+            "und"
+          ],
+          "correctAnswer": "bitte"
+        },
+        {
+          "id": "trans-easy-travel-8c773540-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the hotel please?\"",
+          "correctAnswer": "Wo ist das Hotel bitte?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-475c2c4d",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-475c2c4d-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Dinge machen glücklich.",
+          "options": [
+            "eine",
+            "Kleine",
+            "Guten"
+          ],
+          "correctAnswer": "Kleine"
+        },
+        {
+          "id": "fill-v2-daily-475c2c4d-s0-w0",
+          "type": "fill-blank",
+          "question": "___ vergeht schnell.",
+          "options": [
+            "zwei",
+            "Zeit",
+            "Alle"
+          ],
+          "correctAnswer": "Zeit"
+        },
+        {
+          "id": "trans-v2-daily-475c2c4d-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Time passes quickly.\"",
+          "correctAnswer": "Zeit vergeht schnell."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-475c2c4d-s1-w1",
+          "type": "fill-blank",
+          "question": "Was mache ich mit ___ Tag?",
+          "options": [
+            "für",
+            "alles",
+            "meinem"
+          ],
+          "correctAnswer": "meinem"
+        },
+        {
+          "id": "fill-v2-daily-475c2c4d-s0-w1",
+          "type": "fill-blank",
+          "question": "Zeit ___ schnell.",
+          "options": [
+            "Tag",
+            "vergeht",
+            "Alle"
+          ],
+          "correctAnswer": "vergeht"
+        },
+        {
+          "id": "trans-v2-daily-475c2c4d-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Small things make you happy.\"",
+          "correctAnswer": "Kleine Dinge machen glücklich."
+        }
+      ]
+    }
+  ]
+}

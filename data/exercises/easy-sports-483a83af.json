@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-483a83af",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-483a83af-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne Fußball.",
+          "options": [
+            "machen",
+            "spiele",
+            "Bürger"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "fill-easy-sports-483a83af-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Freund schwimmt jeden Tag.",
+          "options": [
+            "Gesetze",
+            "Mein",
+            "Tag"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-easy-sports-483a83af-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to play football.\"",
+          "correctAnswer": "Ich spiele gerne Fußball."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-483a83af-s3-w1",
+          "type": "fill-blank",
+          "question": "Du fährst ___ mit dem Fahrrad.",
+          "options": [
+            "Der",
+            "gerne",
+            "bezahlen"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "fill-easy-sports-483a83af-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir wandern in den ___",
+          "options": [
+            "Karte",
+            "möchte",
+            "Bergen"
+          ],
+          "correctAnswer": "Bergen"
+        },
+        {
+          "id": "trans-easy-sports-483a83af-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We hike in the mountains.\"",
+          "correctAnswer": "Wir wandern in den Bergen."
+        }
+      ]
+    }
+  ]
+}

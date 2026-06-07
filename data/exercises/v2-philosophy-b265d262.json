@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-philosophy-b265d262",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-b265d262-s1-w0",
+          "type": "fill-blank",
+          "question": "Und ___ eine andere.",
+          "options": [
+            "öffnet",
+            "möchte",
+            "Der"
+          ],
+          "correctAnswer": "öffnet"
+        },
+        {
+          "id": "fill-v2-philosophy-b265d262-s3-w0",
+          "type": "fill-blank",
+          "question": "Nur ___ bleibt uns.",
+          "options": [
+            "vorwärts",
+            "Tag",
+            "Deutschland"
+          ],
+          "correctAnswer": "vorwärts"
+        },
+        {
+          "id": "trans-v2-philosophy-b265d262-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Every choice closes a door.\"",
+          "correctAnswer": "Jede Wahl schließt eine Tür."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-b265d262-s0-w1",
+          "type": "fill-blank",
+          "question": "Jede ___ schließt eine Tür.",
+          "options": [
+            "Wahl",
+            "Parteien",
+            "und"
+          ],
+          "correctAnswer": "Wahl"
+        },
+        {
+          "id": "fill-v2-philosophy-b265d262-s1-w1",
+          "type": "fill-blank",
+          "question": "Und öffnet ___ andere.",
+          "options": [
+            "Kann",
+            "Brötchen",
+            "eine"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "trans-v2-philosophy-b265d262-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We cannot go back.\"",
+          "correctAnswer": "Wir können nicht zurück."
+        }
+      ]
+    }
+  ]
+}

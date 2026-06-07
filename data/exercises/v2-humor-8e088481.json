@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-humor-8e088481",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-8e088481-s1-w0",
+          "type": "fill-blank",
+          "question": "___ hat eine eigene Tonne.",
+          "options": [
+            "eine",
+            "Plastik",
+            "und"
+          ],
+          "correctAnswer": "Plastik"
+        },
+        {
+          "id": "fill-v2-humor-8e088481-s2-w0",
+          "type": "fill-blank",
+          "question": "___ auch, und Glas getrennt.",
+          "options": [
+            "Papier",
+            "Der",
+            "schön"
+          ],
+          "correctAnswer": "Papier"
+        },
+        {
+          "id": "trans-v2-humor-8e088481-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Is this waste or bio waste?\"",
+          "correctAnswer": "Ist das Restmüll oder Biomüll?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-8e088481-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich brauche ___ Tonnen zu Hause.",
+          "options": [
+            "Guten",
+            "fünf",
+            "neue"
+          ],
+          "correctAnswer": "fünf"
+        },
+        {
+          "id": "fill-v2-humor-8e088481-s0-w1",
+          "type": "fill-blank",
+          "question": "Ist das Restmüll ___ Biomüll?",
+          "options": [
+            "oder",
+            "bitte",
+            "und"
+          ],
+          "correctAnswer": "oder"
+        },
+        {
+          "id": "trans-v2-humor-8e088481-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Paper too, and glass separated.\"",
+          "correctAnswer": "Papier auch, und Glas getrennt."
+        }
+      ]
+    }
+  ]
+}

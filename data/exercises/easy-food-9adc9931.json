@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-9adc9931",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-9adc9931-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ einen Kaffee, bitte.",
+          "options": [
+            "Der",
+            "Karte",
+            "möchte"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-easy-food-9adc9931-s3-w0",
+          "type": "fill-blank",
+          "question": "Der ___ macht eine gute Suppe.",
+          "options": [
+            "Koch",
+            "Parlament",
+            "machen"
+          ],
+          "correctAnswer": "Koch"
+        },
+        {
+          "id": "trans-easy-food-9adc9931-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like a coffee, please.\"",
+          "correctAnswer": "Ich möchte einen Kaffee, bitte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-9adc9931-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Brot ___ drei Euro.",
+          "options": [
+            "kostet",
+            "zwei",
+            "wichtig"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "fill-easy-food-9adc9931-s3-w1",
+          "type": "fill-blank",
+          "question": "Der Koch ___ eine gute Suppe.",
+          "options": [
+            "Heute",
+            "macht",
+            "eine"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "trans-easy-food-9adc9931-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We buy apples and cheese.\"",
+          "correctAnswer": "Wir kaufen Äpfel und Käse."
+        }
+      ]
+    }
+  ]
+}

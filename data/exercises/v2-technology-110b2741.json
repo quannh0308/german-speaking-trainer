@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-110b2741",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-110b2741-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ den Router zum dritten Mal.",
+          "options": [
+            "ich",
+            "starte",
+            "und"
+          ],
+          "correctAnswer": "starte"
+        },
+        {
+          "id": "fill-v2-technology-110b2741-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ funktioniert mal wieder nicht.",
+          "options": [
+            "Umwelt",
+            "WLAN",
+            "frische"
+          ],
+          "correctAnswer": "WLAN"
+        },
+        {
+          "id": "trans-v2-technology-110b2741-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The WiFi isn't working again.\"",
+          "correctAnswer": "Das WLAN funktioniert mal wieder nicht."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-110b2741-s0-w1",
+          "type": "fill-blank",
+          "question": "Das WLAN ___ mal wieder nicht.",
+          "options": [
+            "funktioniert",
+            "zwei",
+            "möchte"
+          ],
+          "correctAnswer": "funktioniert"
+        },
+        {
+          "id": "fill-v2-technology-110b2741-s2-w1",
+          "type": "fill-blank",
+          "question": "Dreißig ___ im Monat dafür.",
+          "options": [
+            "zusammenarbeiten",
+            "alles",
+            "Euro"
+          ],
+          "correctAnswer": "Euro"
+        },
+        {
+          "id": "trans-v2-technology-110b2741-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Thirty euros a month for this.\"",
+          "correctAnswer": "Dreißig Euro im Monat dafür."
+        }
+      ]
+    }
+  ]
+}

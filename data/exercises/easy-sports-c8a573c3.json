@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-c8a573c3",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-c8a573c3-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Freund fährt Fahrrad sehr schnell.",
+          "options": [
+            "Brötchen",
+            "Mein",
+            "frische"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "fill-easy-sports-c8a573c3-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ in den Bergen.",
+          "options": [
+            "wandern",
+            "auch",
+            "eine"
+          ],
+          "correctAnswer": "wandern"
+        },
+        {
+          "id": "trans-easy-sports-c8a573c3-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to swim in the pool.\"",
+          "correctAnswer": "Ich schwimme gerne im Pool."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-c8a573c3-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich schwimme ___ im Pool.",
+          "options": [
+            "Klimagesetz",
+            "gerne",
+            "auch"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "fill-easy-sports-c8a573c3-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir wandern in den ___",
+          "options": [
+            "Bergen",
+            "das",
+            "zusammenarbeiten"
+          ],
+          "correctAnswer": "Bergen"
+        },
+        {
+          "id": "trans-easy-sports-c8a573c3-s2",
+          "type": "listening",
+          "question": "Translate to German: \"You play football with energy.\"",
+          "correctAnswer": "Du spielst Fußball mit Energie."
+        }
+      ]
+    }
+  ]
+}

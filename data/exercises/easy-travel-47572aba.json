@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-47572aba",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-47572aba-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Fahrkarte am Schalter.",
+          "options": [
+            "auch",
+            "kaufe",
+            "Parteien"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-travel-47572aba-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ hat ein schönes Zimmer frei.",
+          "options": [
+            "Hotel",
+            "Bürger",
+            "müssen"
+          ],
+          "correctAnswer": "Hotel"
+        },
+        {
+          "id": "trans-easy-travel-47572aba-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I buy a ticket at the counter.\"",
+          "correctAnswer": "Ich kaufe eine Fahrkarte am Schalter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-47572aba-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich kaufe ___ Fahrkarte am Schalter.",
+          "options": [
+            "möchte",
+            "eine",
+            "Danke"
+          ],
+          "correctAnswer": "eine"
+        },
+        {
+          "id": "fill-easy-travel-47572aba-s2-w1",
+          "type": "fill-blank",
+          "question": "Wo liegt die ___ bitte sehr?",
+          "options": [
+            "Die",
+            "Sehenswürdigkeit",
+            "Kann"
+          ],
+          "correctAnswer": "Sehenswürdigkeit"
+        },
+        {
+          "id": "trans-easy-travel-47572aba-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the sightseeing spot, please?\"",
+          "correctAnswer": "Wo liegt die Sehenswürdigkeit bitte sehr?"
+        }
+      ]
+    }
+  ]
+}

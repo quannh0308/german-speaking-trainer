@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-0a2587ba",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-0a2587ba-s1-w0",
+          "type": "fill-blank",
+          "question": "___ verkaufen Glühwein und Spielzeug.",
+          "options": [
+            "und",
+            "Umwelt",
+            "Weihnachtsmärkte"
+          ],
+          "correctAnswer": "Weihnachtsmärkte"
+        },
+        {
+          "id": "fill-easy-culture-0a2587ba-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ bringt Musik und Freude.",
+          "options": [
+            "Karneval",
+            "Kann",
+            "alles"
+          ],
+          "correctAnswer": "Karneval"
+        },
+        {
+          "id": "trans-easy-culture-0a2587ba-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Carnival brings music and joy.\"",
+          "correctAnswer": "Der Karneval bringt Musik und Freude."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-0a2587ba-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Karneval ___ Musik und Freude.",
+          "options": [
+            "sehr",
+            "ist",
+            "bringt"
+          ],
+          "correctAnswer": "bringt"
+        },
+        {
+          "id": "fill-easy-culture-0a2587ba-s1-w1",
+          "type": "fill-blank",
+          "question": "Weihnachtsmärkte ___ Glühwein und Spielzeug.",
+          "options": [
+            "Haben",
+            "frische",
+            "verkaufen"
+          ],
+          "correctAnswer": "verkaufen"
+        },
+        {
+          "id": "trans-easy-culture-0a2587ba-s2",
+          "type": "listening",
+          "question": "Translate to German: \"In December we decorate the tree.\"",
+          "correctAnswer": "Im Dezember schmücken wir den Baum."
+        }
+      ]
+    }
+  ]
+}

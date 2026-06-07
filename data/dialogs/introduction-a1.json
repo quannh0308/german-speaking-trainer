@@ -1,0 +1,17 @@
+{
+  "id": "dialog-introduction-a1",
+  "level": "A1",
+  "scenario": "Meeting Someone New",
+  "scenarioEmoji": "👋",
+  "characters": [{ "name": "Anna", "voice": "Hannah" }],
+  "turns": [
+    { "speaker": "npc", "german": "Hallo! Ich bin Anna. Wie heißt du?", "english": "Hello! I'm Anna. What's your name?" },
+    { "speaker": "user", "german": "Hallo Anna! Ich heiße Max. Freut mich!", "english": "Hello Anna! My name is Max. Nice to meet you!", "prompt": "Introduce yourself as Max", "expected": "Hallo Anna! Ich heiße Max. Freut mich!", "alternatives": ["Hi! Ich bin Max. Freut mich!", "Mein Name ist Max. Freut mich, dich kennenzulernen!"] },
+    { "speaker": "npc", "german": "Freut mich auch, Max! Woher kommst du?", "english": "Nice to meet you too, Max! Where are you from?" },
+    { "speaker": "user", "german": "Ich komme aus England. Und du?", "english": "I'm from England. And you?", "prompt": "Say you're from England and ask back", "expected": "Ich komme aus England. Und du?", "alternatives": ["Aus England. Und woher kommst du?", "Ich bin aus England. Was ist mit dir?"] },
+    { "speaker": "npc", "german": "Ich komme aus München. Was machst du hier in Berlin?", "english": "I'm from Munich. What are you doing here in Berlin?" },
+    { "speaker": "user", "german": "Ich lerne Deutsch und arbeite hier.", "english": "I'm learning German and working here.", "prompt": "Say you're learning German and working here", "expected": "Ich lerne Deutsch und arbeite hier.", "alternatives": ["Ich arbeite und lerne Deutsch.", "Ich bin hier zum Arbeiten und lerne Deutsch."] },
+    { "speaker": "npc", "german": "Toll! Dein Deutsch ist schon gut. Wie lange bist du schon hier?", "english": "Great! Your German is already good. How long have you been here?" },
+    { "speaker": "user", "german": "Seit drei Monaten. Ich übe jeden Tag!", "english": "For three months. I practice every day!", "prompt": "Say three months, you practice daily", "expected": "Seit drei Monaten. Ich übe jeden Tag!", "alternatives": ["Drei Monate. Ich übe täglich!", "Seit drei Monaten. Ich lerne jeden Tag."] }
+  ]
+}

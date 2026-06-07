@@ -1,0 +1,167 @@
+{
+  "contentId": "sample-daily-001",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "vocab-sample-daily-001-bitte",
+          "type": "vocabulary",
+          "question": "What does \"bitte\" mean?",
+          "options": [
+            "good",
+            "The",
+            "fifty",
+            "please"
+          ],
+          "correctAnswer": "please"
+        },
+        {
+          "id": "vocab-sample-daily-001-möchte",
+          "type": "vocabulary",
+          "question": "What does \"möchte\" mean?",
+          "options": [
+            "would like",
+            "Bundestag",
+            "speak",
+            "environment"
+          ],
+          "correctAnswer": "would like"
+        },
+        {
+          "id": "vocab-sample-daily-001-tag",
+          "type": "vocabulary",
+          "question": "What does \"Tag\" mean?",
+          "options": [
+            "one",
+            "want",
+            "day",
+            "All"
+          ],
+          "correctAnswer": "day"
+        },
+        {
+          "id": "vocab-sample-daily-001-brot",
+          "type": "vocabulary",
+          "question": "What does \"Brot\" mean?",
+          "options": [
+            "is",
+            "bread",
+            "very",
+            "Have"
+          ],
+          "correctAnswer": "bread"
+        },
+        {
+          "id": "fill-sample-daily-001-s2-w0",
+          "type": "fill-blank",
+          "question": "___ schön, das ist alles. Kann ich mit Karte bezahlen?",
+          "options": [
+            "müssen",
+            "Danke",
+            "wichtig"
+          ],
+          "correctAnswer": "Danke"
+        },
+        {
+          "id": "fill-sample-daily-001-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Sie auch frische Milch? Die kostet einen Euro fünfzig.",
+          "options": [
+            "Haben",
+            "bitte",
+            "schön"
+          ],
+          "correctAnswer": "Haben"
+        },
+        {
+          "id": "trans-sample-daily-001-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Good day, I would like two rolls and a bread, please.\"",
+          "correctAnswer": "Guten Tag, ich möchte bitte zwei Brötchen und ein Brot."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "vocab-sample-daily-001-und",
+          "type": "vocabulary",
+          "question": "What does \"und\" mean?",
+          "options": [
+            "the",
+            "and",
+            "Can",
+            "is"
+          ],
+          "correctAnswer": "and"
+        },
+        {
+          "id": "vocab-sample-daily-001-frische",
+          "type": "vocabulary",
+          "question": "What does \"frische\" mean?",
+          "options": [
+            "also",
+            "Good",
+            "fresh",
+            "speak"
+          ],
+          "correctAnswer": "fresh"
+        },
+        {
+          "id": "vocab-sample-daily-001-fünfzig",
+          "type": "vocabulary",
+          "question": "What does \"fünfzig\" mean?",
+          "options": [
+            "laws",
+            "pay",
+            "fifty",
+            "costs"
+          ],
+          "correctAnswer": "fifty"
+        },
+        {
+          "id": "vocab-sample-daily-001-milch",
+          "type": "vocabulary",
+          "question": "What does \"Milch\" mean?",
+          "options": [
+            "milk",
+            "day",
+            "Good",
+            "bread"
+          ],
+          "correctAnswer": "milk"
+        },
+        {
+          "id": "fill-sample-daily-001-s2-w1",
+          "type": "fill-blank",
+          "question": "Danke ___ das ist alles. Kann ich mit Karte bezahlen?",
+          "options": [
+            "schön",
+            "ein",
+            "Bürger"
+          ],
+          "correctAnswer": "schön"
+        },
+        {
+          "id": "fill-sample-daily-001-s1-w1",
+          "type": "fill-blank",
+          "question": "Haben Sie ___ frische Milch? Die kostet einen Euro fünfzig.",
+          "options": [
+            "Die",
+            "für",
+            "auch"
+          ],
+          "correctAnswer": "auch"
+        },
+        {
+          "id": "trans-sample-daily-001-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Thank you very much, that is all. Can I pay by card?\"",
+          "correctAnswer": "Danke schön, das ist alles. Kann ich mit Karte bezahlen?"
+        }
+      ]
+    }
+  ]
+}

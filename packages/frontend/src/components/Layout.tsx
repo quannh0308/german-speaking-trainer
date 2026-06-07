@@ -2,6 +2,7 @@ import { NavLink, Outlet } from 'react-router-dom'
 import { useEffect } from 'react'
 import DisclaimerBanner from './DisclaimerBanner'
 import Onboarding from './Onboarding'
+import StreakBanner from './StreakBanner'
 
 function Layout() {
   useEffect(() => {
@@ -37,8 +38,17 @@ function Layout() {
                 <NavLink to="/vocabulary" className={linkClasses}>
                   Vocabulary
                 </NavLink>
+                <NavLink to="/grammar" className={linkClasses}>
+                  Grammar
+                </NavLink>
+                <NavLink to="/conversations" className={linkClasses}>
+                  Conversations
+                </NavLink>
                 <NavLink to="/settings" className={linkClasses}>
                   Settings
+                </NavLink>
+                <NavLink to="/profile" className={linkClasses}>
+                  Profile
                 </NavLink>
               </div>
             </div>
@@ -49,6 +59,7 @@ function Layout() {
       <DisclaimerBanner />
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <StreakBanner />
         <Outlet />
       </main>
     </div>

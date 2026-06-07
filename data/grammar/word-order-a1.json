@@ -1,0 +1,29 @@
+{
+  "id": "grammar-word-order-a1",
+  "level": "A1",
+  "topic": "word-order",
+  "title": "Satzstellung (V2-Regel)",
+  "englishTitle": "Word Order (V2 Rule)",
+  "description": "In German statements, the VERB is ALWAYS in position 2. This is the V2 rule! Position 1 can be the subject, a time word, or any other element — but the verb must come second. If something other than the subject is in position 1, the subject moves after the verb (inversion).",
+  "rules": [
+    { "rule": "V2 Rule: The conjugated verb is ALWAYS in position 2 in statements", "example": "Ich gehe heute ins Kino." },
+    { "rule": "Inversion: When position 1 is NOT the subject, subject moves after verb", "example": "Heute gehe ich ins Kino." },
+    { "rule": "Time-Manner-Place (TeKaMoLo): temporal → kausal → modal → lokal", "example": "Ich fahre morgen (T) gerne (M) nach Berlin (P)." },
+    { "rule": "Questions: verb in position 1 (yes/no) or W-word + verb (W-questions)", "example": "Gehst du? / Wohin gehst du?" }
+  ],
+  "drills": [
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["ich", "gehe", "heute", "ins Kino"], "answer": ["Ich gehe heute ins Kino.", "Heute gehe ich ins Kino."], "explanation": "Both are correct! With 'ich' first: normal order. With 'heute' first: verb stays 2nd, subject moves after verb (inversion)." },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["trinke", "ich", "morgens", "Kaffee", "immer"], "answer": ["Ich trinke morgens immer Kaffee.", "Morgens trinke ich immer Kaffee."], "explanation": "V2 rule: verb in position 2. 'Morgens' can go first (time), then verb, then subject." },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["er", "kommt", "aus", "Deutschland"], "answer": ["Er kommt aus Deutschland."], "explanation": "Simple sentence: Subject (er) + Verb (kommt) + Prepositional phrase (aus Deutschland)" },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["wir", "am Montag", "gehen", "in die Schule"], "answer": ["Wir gehen am Montag in die Schule.", "Am Montag gehen wir in die Schule."], "explanation": "Time before place! 'Am Montag' can be in position 1 (with inversion) or after the verb." },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["das Buch", "liest", "sie", "gerne"], "answer": ["Sie liest das Buch gerne.", "Das Buch liest sie gerne."], "explanation": "Object fronting: 'Das Buch' in position 1 emphasizes it. Verb stays 2nd!" },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["spreche", "ich", "Deutsch", "ein bisschen"], "answer": ["Ich spreche ein bisschen Deutsch.", "Deutsch spreche ich ein bisschen."], "explanation": "'Ein bisschen' (a little) modifies how you speak. Object can be fronted for emphasis." },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["mein Bruder", "in Berlin", "wohnt"], "answer": ["Mein Bruder wohnt in Berlin.", "In Berlin wohnt mein Bruder."], "explanation": "V2: Subject first (normal) or place first (inversion, emphasizes location)." },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["jeden Tag", "ich", "lerne", "Deutsch"], "answer": ["Ich lerne jeden Tag Deutsch.", "Jeden Tag lerne ich Deutsch."], "explanation": "Time expression 'jeden Tag' can start the sentence. Verb always position 2!" },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["schreibt", "einen Brief", "er", "heute"], "answer": ["Er schreibt heute einen Brief.", "Heute schreibt er einen Brief."], "explanation": "Time (heute) before object (einen Brief) — TeKaMoLo order." },
+    { "type": "sentence-builder", "prompt": "Build a sentence:", "words": ["nach Hause", "gehen", "wir", "jetzt"], "answer": ["Wir gehen jetzt nach Hause.", "Jetzt gehen wir nach Hause."], "explanation": "Time (jetzt) before place (nach Hause). V2 rule: verb always 2nd." },
+    { "type": "fill-blank", "prompt": "Heute ___ ich ins Kino. (gehen)", "options": ["gehe", "ich gehe", "gehen"], "answer": "gehe", "explanation": "Inversion! 'Heute' is in position 1, so verb (gehe) must be position 2, then subject (ich)." },
+    { "type": "fill-blank", "prompt": "Am Wochenende ___ wir Fußball. (spielen)", "options": ["spielen", "spielt", "spielst"], "answer": "spielen", "explanation": "'Am Wochenende' is position 1, verb 'spielen' (wir form) in position 2." },
+    { "type": "fill-blank", "prompt": "___ du Deutsch? (sprechen)", "options": ["Sprichst", "Spreche", "Spricht"], "answer": "Sprichst", "explanation": "Yes/no question: verb in position 1! 'Sprechen' with du = sprichst (e→i vowel change)." }
+  ]
+}

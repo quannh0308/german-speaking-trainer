@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-824304a7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-824304a7-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ wählen neue Politiker.",
+          "options": [
+            "Bürger",
+            "möchte",
+            "wollen"
+          ],
+          "correctAnswer": "Bürger"
+        },
+        {
+          "id": "fill-easy-political-824304a7-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ macht wichtige Entscheidungen.",
+          "options": [
+            "Bundestag",
+            "ist",
+            "Regierung"
+          ],
+          "correctAnswer": "Regierung"
+        },
+        {
+          "id": "trans-easy-political-824304a7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The citizens elect new politicians.\"",
+          "correctAnswer": "Die Bürger wählen neue Politiker."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-824304a7-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Bürger ___ neue Politiker.",
+          "options": [
+            "fünfzig",
+            "Euro",
+            "wählen"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "fill-easy-political-824304a7-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Regierung ___ wichtige Entscheidungen.",
+          "options": [
+            "Guten",
+            "macht",
+            "ein"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "trans-easy-political-824304a7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The EU has many countries.\"",
+          "correctAnswer": "Die EU hat viele Länder."
+        }
+      ]
+    }
+  ]
+}

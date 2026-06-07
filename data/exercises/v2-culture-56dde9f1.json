@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-56dde9f1",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-56dde9f1-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Wort öffnet eine Tür.",
+          "options": [
+            "Jedes",
+            "Bundestag",
+            "Brötchen"
+          ],
+          "correctAnswer": "Jedes"
+        },
+        {
+          "id": "fill-v2-culture-56dde9f1-s1-w0",
+          "type": "fill-blank",
+          "question": "___ sind der beste Lehrer.",
+          "options": [
+            "bezahlen",
+            "Fehler",
+            "frische"
+          ],
+          "correctAnswer": "Fehler"
+        },
+        {
+          "id": "trans-v2-culture-56dde9f1-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Every word opens a door.\"",
+          "correctAnswer": "Jedes Wort öffnet eine Tür."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-56dde9f1-s1-w1",
+          "type": "fill-blank",
+          "question": "Fehler ___ der beste Lehrer.",
+          "options": [
+            "Milch",
+            "fünfzig",
+            "sind"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "fill-v2-culture-56dde9f1-s0-w1",
+          "type": "fill-blank",
+          "question": "Jedes ___ öffnet eine Tür.",
+          "options": [
+            "wollen",
+            "gute",
+            "Wort"
+          ],
+          "correctAnswer": "Wort"
+        },
+        {
+          "id": "trans-v2-culture-56dde9f1-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Speaking makes you brave.\"",
+          "correctAnswer": "Sprechen macht mutig."
+        }
+      ]
+    }
+  ]
+}

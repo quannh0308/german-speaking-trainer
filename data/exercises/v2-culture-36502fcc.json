@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-36502fcc",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-36502fcc-s2-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ kleine Geschenke.",
+          "options": [
+            "Parlament",
+            "kaufe",
+            "für"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-v2-culture-36502fcc-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Hände sind kalt.",
+          "options": [
+            "Parteien",
+            "mit",
+            "Meine"
+          ],
+          "correctAnswer": "Meine"
+        },
+        {
+          "id": "trans-v2-culture-36502fcc-s0",
+          "type": "listening",
+          "question": "Translate to German: \"It smells like mulled wine.\"",
+          "correctAnswer": "Es riecht nach Glühwein."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-36502fcc-s3-w1",
+          "type": "fill-blank",
+          "question": "Meine ___ sind kalt.",
+          "options": [
+            "ich",
+            "Hände",
+            "möchte"
+          ],
+          "correctAnswer": "Hände"
+        },
+        {
+          "id": "fill-v2-culture-36502fcc-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Lichter ___ so schön.",
+          "options": [
+            "kostet",
+            "sind",
+            "die"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "trans-v2-culture-36502fcc-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I buy small gifts.\"",
+          "correctAnswer": "Ich kaufe kleine Geschenke."
+        }
+      ]
+    }
+  ]
+}

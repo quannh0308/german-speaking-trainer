@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-sports-03c382cd",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-03c382cd-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Pause im Dorf.",
+          "options": [
+            "bitte",
+            "mache",
+            "Euro"
+          ],
+          "correctAnswer": "mache"
+        },
+        {
+          "id": "fill-v2-sports-03c382cd-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist so schön.",
+          "options": [
+            "auch",
+            "Landschaft",
+            "ich"
+          ],
+          "correctAnswer": "Landschaft"
+        },
+        {
+          "id": "trans-v2-sports-03c382cd-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Today I ride to the sea.\"",
+          "correctAnswer": "Heute fahre ich ans Meer."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-03c382cd-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Landschaft ist so ___",
+          "options": [
+            "ein",
+            "schön",
+            "Sie"
+          ],
+          "correctAnswer": "schön"
+        },
+        {
+          "id": "fill-v2-sports-03c382cd-s0-w1",
+          "type": "fill-blank",
+          "question": "Heute ___ ich ans Meer.",
+          "options": [
+            "Kann",
+            "sprechen",
+            "fahre"
+          ],
+          "correctAnswer": "fahre"
+        },
+        {
+          "id": "trans-v2-sports-03c382cd-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The landscape is so beautiful.\"",
+          "correctAnswer": "Die Landschaft ist so schön."
+        }
+      ]
+    }
+  ]
+}

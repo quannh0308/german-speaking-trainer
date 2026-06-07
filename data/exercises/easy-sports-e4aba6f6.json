@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-e4aba6f6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-e4aba6f6-s3-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist sehr schnell.",
+          "options": [
+            "Fahrrad",
+            "bezahlen",
+            "schön"
+          ],
+          "correctAnswer": "Fahrrad"
+        },
+        {
+          "id": "fill-easy-sports-e4aba6f6-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne Fußball.",
+          "options": [
+            "mit",
+            "Politiker",
+            "spiele"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "trans-easy-sports-e4aba6f6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to play football.\"",
+          "correctAnswer": "Ich spiele gerne Fußball."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-e4aba6f6-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Fahrrad ist ___ schnell.",
+          "options": [
+            "Brötchen",
+            "sehr",
+            "und"
+          ],
+          "correctAnswer": "sehr"
+        },
+        {
+          "id": "fill-easy-sports-e4aba6f6-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich spiele ___ Fußball.",
+          "options": [
+            "Milch",
+            "machen",
+            "gerne"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "trans-easy-sports-e4aba6f6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We hike in the mountains.\"",
+          "correctAnswer": "Wir wandern in den Bergen."
+        }
+      ]
+    }
+  ]
+}

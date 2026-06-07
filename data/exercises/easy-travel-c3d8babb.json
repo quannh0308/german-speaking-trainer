@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-c3d8babb",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-c3d8babb-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ viele Museen und Parks.",
+          "options": [
+            "Parlament",
+            "sehe",
+            "neue"
+          ],
+          "correctAnswer": "sehe"
+        },
+        {
+          "id": "fill-easy-travel-c3d8babb-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ liegt in der Stadt.",
+          "options": [
+            "Danke",
+            "Hotel",
+            "Lösung"
+          ],
+          "correctAnswer": "Hotel"
+        },
+        {
+          "id": "trans-easy-travel-c3d8babb-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I buy a ticket.\"",
+          "correctAnswer": "Ich kaufe eine Fahrkarte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-c3d8babb-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich sehe ___ Museen und Parks.",
+          "options": [
+            "viele",
+            "machen",
+            "Bürger"
+          ],
+          "correctAnswer": "viele"
+        },
+        {
+          "id": "fill-easy-travel-c3d8babb-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Hotel ___ in der Stadt.",
+          "options": [
+            "Klimagesetz",
+            "frische",
+            "liegt"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "trans-easy-travel-c3d8babb-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the train station here?\"",
+          "correctAnswer": "Wo ist der Bahnhof hier?"
+        }
+      ]
+    }
+  ]
+}

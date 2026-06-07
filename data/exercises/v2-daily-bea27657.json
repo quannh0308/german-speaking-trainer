@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-daily-bea27657",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-bea27657-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist leer.",
+          "options": [
+            "zwei",
+            "wichtig",
+            "Zahnpasta"
+          ],
+          "correctAnswer": "Zahnpasta"
+        },
+        {
+          "id": "fill-v2-daily-bea27657-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ beschlägt immer.",
+          "options": [
+            "wir",
+            "Lösung",
+            "Spiegel"
+          ],
+          "correctAnswer": "Spiegel"
+        },
+        {
+          "id": "trans-v2-daily-bea27657-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The toothpaste is empty.\"",
+          "correctAnswer": "Die Zahnpasta ist leer."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-daily-bea27657-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Zahnpasta ist ___",
+          "options": [
+            "leer",
+            "wichtig",
+            "sehr"
+          ],
+          "correctAnswer": "leer"
+        },
+        {
+          "id": "fill-v2-daily-bea27657-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Spiegel ___ immer.",
+          "options": [
+            "beschlägt",
+            "Deutschland",
+            "Parlament"
+          ],
+          "correctAnswer": "beschlägt"
+        },
+        {
+          "id": "trans-v2-daily-bea27657-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The mirror always fogs up.\"",
+          "correctAnswer": "Der Spiegel beschlägt immer."
+        }
+      ]
+    }
+  ]
+}

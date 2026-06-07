@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-8f1e2303",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-8f1e2303-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ Äpfel im Supermarkt.",
+          "options": [
+            "eine",
+            "Lösung",
+            "kaufe"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-daily-8f1e2303-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist heute sehr schön.",
+          "options": [
+            "Wetter",
+            "Die",
+            "möchte"
+          ],
+          "correctAnswer": "Wetter"
+        },
+        {
+          "id": "trans-easy-daily-8f1e2303-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I buy apples at the supermarket.\"",
+          "correctAnswer": "Ich kaufe Äpfel im Supermarkt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-8f1e2303-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich kaufe ___ im Supermarkt.",
+          "options": [
+            "Äpfel",
+            "Milch",
+            "Brötchen"
+          ],
+          "correctAnswer": "Äpfel"
+        },
+        {
+          "id": "fill-easy-daily-8f1e2303-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich trinke ___ am Morgen.",
+          "options": [
+            "Die",
+            "eine",
+            "Kaffee"
+          ],
+          "correctAnswer": "Kaffee"
+        },
+        {
+          "id": "trans-easy-daily-8f1e2303-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My sister likes to play music.\"",
+          "correctAnswer": "Meine Schwester spielt gerne Musik."
+        }
+      ]
+    }
+  ]
+}

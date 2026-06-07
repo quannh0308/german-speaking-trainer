@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-philosophy-bddcf4c0",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-bddcf4c0-s0-w0",
+          "type": "fill-blank",
+          "question": "In der ___ hören wir am meisten.",
+          "options": [
+            "Stille",
+            "möchte",
+            "gute"
+          ],
+          "correctAnswer": "Stille"
+        },
+        {
+          "id": "fill-v2-philosophy-bddcf4c0-s1-w0",
+          "type": "fill-blank",
+          "question": "___ sind manchmal zu viel.",
+          "options": [
+            "Bürger",
+            "Worte",
+            "Die"
+          ],
+          "correctAnswer": "Worte"
+        },
+        {
+          "id": "trans-v2-philosophy-bddcf4c0-s0",
+          "type": "listening",
+          "question": "Translate to German: \"In silence we hear the most.\"",
+          "correctAnswer": "In der Stille hören wir am meisten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-bddcf4c0-s0-w1",
+          "type": "fill-blank",
+          "question": "In der Stille ___ wir am meisten.",
+          "options": [
+            "eine",
+            "hören",
+            "Gesetze"
+          ],
+          "correctAnswer": "hören"
+        },
+        {
+          "id": "fill-v2-philosophy-bddcf4c0-s1-w1",
+          "type": "fill-blank",
+          "question": "Worte ___ manchmal zu viel.",
+          "options": [
+            "Bundestag",
+            "mit",
+            "sind"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "trans-v2-philosophy-bddcf4c0-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Breathe and just be there.\"",
+          "correctAnswer": "Atme und sei einfach da."
+        }
+      ]
+    }
+  ]
+}

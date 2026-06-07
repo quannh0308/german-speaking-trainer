@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-697d3f34",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-697d3f34-s0-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ lebt im Wald.",
+          "options": [
+            "Fuchs",
+            "Guten",
+            "Alle"
+          ],
+          "correctAnswer": "Fuchs"
+        },
+        {
+          "id": "fill-easy-science-697d3f34-s2-w0",
+          "type": "fill-blank",
+          "question": "___ brauchen Wasser und Sonne.",
+          "options": [
+            "Bäume",
+            "schön",
+            "Karte"
+          ],
+          "correctAnswer": "Bäume"
+        },
+        {
+          "id": "trans-easy-science-697d3f34-s0",
+          "type": "listening",
+          "question": "Translate to German: \"A fox lives in the forest.\"",
+          "correctAnswer": "Ein Fuchs lebt im Wald."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-697d3f34-s0-w1",
+          "type": "fill-blank",
+          "question": "Ein Fuchs ___ im Wald.",
+          "options": [
+            "lebt",
+            "Kann",
+            "bitte"
+          ],
+          "correctAnswer": "lebt"
+        },
+        {
+          "id": "fill-easy-science-697d3f34-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Regen ___ heute.",
+          "options": [
+            "zusammenarbeiten",
+            "Parlament",
+            "fällt"
+          ],
+          "correctAnswer": "fällt"
+        },
+        {
+          "id": "trans-easy-science-697d3f34-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Trees need water and sun.\"",
+          "correctAnswer": "Bäume brauchen Wasser und Sonne."
+        }
+      ]
+    }
+  ]
+}

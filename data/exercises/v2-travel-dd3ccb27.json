@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-travel-dd3ccb27",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-dd3ccb27-s2-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist gratis.",
+          "options": [
+            "Danke",
+            "das",
+            "Frühstück"
+          ],
+          "correctAnswer": "Frühstück"
+        },
+        {
+          "id": "fill-v2-travel-dd3ccb27-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Nachbar schnarcht laut.",
+          "options": [
+            "Milch",
+            "Guten",
+            "Mein"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-v2-travel-dd3ccb27-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The bed is pretty small.\"",
+          "correctAnswer": "Das Bett ist ziemlich klein."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-dd3ccb27-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich treffe ___ Leute.",
+          "options": [
+            "zwei",
+            "nette",
+            "zusammenarbeiten"
+          ],
+          "correctAnswer": "nette"
+        },
+        {
+          "id": "fill-v2-travel-dd3ccb27-s2-w1",
+          "type": "fill-blank",
+          "question": "Das Frühstück ist ___",
+          "options": [
+            "Gesetze",
+            "zusammenarbeiten",
+            "gratis"
+          ],
+          "correctAnswer": "gratis"
+        },
+        {
+          "id": "trans-v2-travel-dd3ccb27-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Breakfast is free.\"",
+          "correctAnswer": "Das Frühstück ist gratis."
+        }
+      ]
+    }
+  ]
+}

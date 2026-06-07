@@ -1,0 +1,31 @@
+{
+  "id": "grammar-akkusativ-a1",
+  "level": "A1",
+  "topic": "accusative-case",
+  "title": "Der Akkusativ",
+  "englishTitle": "The Accusative Case",
+  "description": "The accusative case is used for the DIRECT OBJECT — the thing being acted upon. Only MASCULINE articles change: der→den, ein→einen. Feminine, neuter, and plural stay the same! Triggered by verbs like: haben, trinken, essen, kaufen, sehen, lesen, nehmen.",
+  "caseTable": {
+    "masculine": { "nominative": "der / ein", "accusative": "den / einen" },
+    "feminine": { "nominative": "die / eine", "accusative": "die / eine" },
+    "neuter": { "nominative": "das / ein", "accusative": "das / ein" },
+    "plural": { "nominative": "die / —", "accusative": "die / —" }
+  },
+  "drills": [
+    { "type": "fill-blank", "prompt": "Ich habe ___ Hund. (masculine)", "options": ["einen", "eine", "ein"], "answer": "einen", "explanation": "Akkusativ masculine: ein → einen. 'Hund' is masculine (der Hund)" },
+    { "type": "fill-blank", "prompt": "Ich trinke ___ Kaffee. (masculine)", "options": ["einen", "eine", "ein"], "answer": "einen", "explanation": "Akkusativ masculine: ein → einen. 'Kaffee' is masculine (der Kaffee)" },
+    { "type": "fill-blank", "prompt": "Sie isst ___ Apfel. (masculine)", "options": ["einen", "eine", "ein"], "answer": "einen", "explanation": "Akkusativ masculine: ein → einen. 'Apfel' is masculine (der Apfel)" },
+    { "type": "fill-blank", "prompt": "Er kauft ___ Zeitung. (feminine)", "options": ["einen", "eine", "ein"], "answer": "eine", "explanation": "Akkusativ feminine: eine stays eine! Only masculine changes." },
+    { "type": "fill-blank", "prompt": "Wir sehen ___ Film. (masculine)", "options": ["einen", "eine", "ein"], "answer": "einen", "explanation": "Akkusativ masculine: ein → einen. 'Film' is masculine (der Film)" },
+    { "type": "fill-blank", "prompt": "Ich lese ___ Buch. (neuter)", "options": ["einen", "eine", "ein"], "answer": "ein", "explanation": "Akkusativ neuter: ein stays ein! Only masculine changes." },
+    { "type": "fill-blank", "prompt": "Sie trinkt ___ Milch. (feminine)", "options": ["einen", "eine", "ein"], "answer": "eine", "explanation": "Wait — 'Milch' doesn't use 'eine' here! Actually: 'Sie trinkt Milch' (no article with uncountable). But with article: eine stays eine in Akkusativ." },
+    { "type": "fill-blank", "prompt": "Ich nehme ___ Kuchen. (masculine)", "options": ["einen", "eine", "ein"], "answer": "einen", "explanation": "Akkusativ masculine: ein → einen. 'Kuchen' is masculine (der Kuchen)" },
+    { "type": "fill-blank", "prompt": "Er hat ___ Katze. (feminine)", "options": ["einen", "eine", "ein"], "answer": "eine", "explanation": "Akkusativ feminine: eine stays eine. 'Katze' is feminine (die Katze)" },
+    { "type": "fill-blank", "prompt": "Ich sehe ___ Mann. (masculine, definite)", "options": ["den", "die", "das"], "answer": "den", "explanation": "Akkusativ masculine definite: der → den. Only masculine changes!" },
+    { "type": "fill-blank", "prompt": "Ich sehe ___ Frau. (feminine, definite)", "options": ["den", "die", "das"], "answer": "die", "explanation": "Akkusativ feminine definite: die stays die. No change!" },
+    { "type": "fill-blank", "prompt": "Ich sehe ___ Kind. (neuter, definite)", "options": ["den", "die", "das"], "answer": "das", "explanation": "Akkusativ neuter definite: das stays das. No change!" },
+    { "type": "fill-blank", "prompt": "Kennst du ___ Lehrer? (masculine, definite)", "options": ["den", "die", "das"], "answer": "den", "explanation": "Akkusativ masculine: der → den. 'kennen' takes accusative object." },
+    { "type": "fill-blank", "prompt": "Ich möchte ___ Tee. (masculine)", "options": ["einen", "eine", "ein"], "answer": "einen", "explanation": "Akkusativ masculine: ein → einen. 'möchte' (would like) takes accusative." },
+    { "type": "fill-blank", "prompt": "Hast du ___ Bruder? (masculine)", "options": ["einen", "eine", "ein"], "answer": "einen", "explanation": "Akkusativ masculine: ein → einen. 'haben' always takes accusative!" }
+  ]
+}

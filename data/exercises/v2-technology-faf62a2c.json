@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-faf62a2c",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-faf62a2c-s3-w0",
+          "type": "fill-blank",
+          "question": "___ habe ich nicht gespeichert?",
+          "options": [
+            "Brötchen",
+            "Guten",
+            "Warum"
+          ],
+          "correctAnswer": "Warum"
+        },
+        {
+          "id": "fill-v2-technology-faf62a2c-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Stunden Arbeit weg!",
+          "options": [
+            "Drei",
+            "wichtig",
+            "alles"
+          ],
+          "correctAnswer": "Drei"
+        },
+        {
+          "id": "trans-v2-technology-faf62a2c-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The screen goes black!\"",
+          "correctAnswer": "Der Bildschirm wird schwarz!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-faf62a2c-s2-w1",
+          "type": "fill-blank",
+          "question": "Drei ___ Arbeit weg!",
+          "options": [
+            "machen",
+            "Stunden",
+            "die"
+          ],
+          "correctAnswer": "Stunden"
+        },
+        {
+          "id": "fill-v2-technology-faf62a2c-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Bildschirm ___ schwarz!",
+          "options": [
+            "wird",
+            "fünfzig",
+            "kostet"
+          ],
+          "correctAnswer": "wird"
+        },
+        {
+          "id": "trans-v2-technology-faf62a2c-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Three hours of work gone!\"",
+          "correctAnswer": "Drei Stunden Arbeit weg!"
+        }
+      ]
+    }
+  ]
+}

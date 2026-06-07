@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-6bdab39e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-6bdab39e-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Passwörter sind wichtig.",
+          "options": [
+            "frische",
+            "Sichere",
+            "Guten"
+          ],
+          "correctAnswer": "Sichere"
+        },
+        {
+          "id": "fill-v2-technology-6bdab39e-s1-w0",
+          "type": "fill-blank",
+          "question": "___ nicht auf fremde Links.",
+          "options": [
+            "Klimagesetz",
+            "Klicke",
+            "Politiker"
+          ],
+          "correctAnswer": "Klicke"
+        },
+        {
+          "id": "trans-v2-technology-6bdab39e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Secure passwords are important.\"",
+          "correctAnswer": "Sichere Passwörter sind wichtig."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-6bdab39e-s2-w1",
+          "type": "fill-blank",
+          "question": "Updates ___ den Computer.",
+          "options": [
+            "Tag",
+            "Guten",
+            "schützen"
+          ],
+          "correctAnswer": "schützen"
+        },
+        {
+          "id": "fill-v2-technology-6bdab39e-s0-w1",
+          "type": "fill-blank",
+          "question": "Sichere ___ sind wichtig.",
+          "options": [
+            "wollen",
+            "Passwörter",
+            "bitte"
+          ],
+          "correctAnswer": "Passwörter"
+        },
+        {
+          "id": "trans-v2-technology-6bdab39e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Updates protect the computer.\"",
+          "correctAnswer": "Updates schützen den Computer."
+        }
+      ]
+    }
+  ]
+}

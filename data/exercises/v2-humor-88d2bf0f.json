@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-humor-88d2bf0f",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-88d2bf0f-s2-w0",
+          "type": "fill-blank",
+          "question": "___ vier Fälle, kein Problem.",
+          "options": [
+            "Milch",
+            "Dazu",
+            "fünfzig"
+          ],
+          "correctAnswer": "Dazu"
+        },
+        {
+          "id": "fill-v2-humor-88d2bf0f-s3-w0",
+          "type": "fill-blank",
+          "question": "Wer hat ___ Sprache erfunden?",
+          "options": [
+            "wichtig",
+            "Bürger",
+            "diese"
+          ],
+          "correctAnswer": "diese"
+        },
+        {
+          "id": "trans-v2-humor-88d2bf0f-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Der Die Das, very easy.\"",
+          "correctAnswer": "Der Die Das, ganz einfach."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-humor-88d2bf0f-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Die Das, ganz ___",
+          "options": [
+            "einfach",
+            "Lösung",
+            "Bundestag"
+          ],
+          "correctAnswer": "einfach"
+        },
+        {
+          "id": "fill-v2-humor-88d2bf0f-s1-w1",
+          "type": "fill-blank",
+          "question": "Drei ___ für ein Wort.",
+          "options": [
+            "wollen",
+            "Artikel",
+            "und"
+          ],
+          "correctAnswer": "Artikel"
+        },
+        {
+          "id": "trans-v2-humor-88d2bf0f-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Plus four cases, no problem.\"",
+          "correctAnswer": "Dazu vier Fälle, kein Problem."
+        }
+      ]
+    }
+  ]
+}

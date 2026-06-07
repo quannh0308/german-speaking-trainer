@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-science-2e781be4",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-science-2e781be4-s0-w0",
+          "type": "fill-blank",
+          "question": "___ regnet es den ganzen Tag.",
+          "options": [
+            "Heute",
+            "Lösung",
+            "frische"
+          ],
+          "correctAnswer": "Heute"
+        },
+        {
+          "id": "fill-v2-science-2e781be4-s1-w0",
+          "type": "fill-blank",
+          "question": "___ kommt die Sonne zurück.",
+          "options": [
+            "Morgen",
+            "Milch",
+            "Tag"
+          ],
+          "correctAnswer": "Morgen"
+        },
+        {
+          "id": "trans-v2-science-2e781be4-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Today it rains all day.\"",
+          "correctAnswer": "Heute regnet es den ganzen Tag."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-science-2e781be4-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Wind ___ stärker am Abend.",
+          "options": [
+            "Kann",
+            "wird",
+            "müssen"
+          ],
+          "correctAnswer": "wird"
+        },
+        {
+          "id": "fill-v2-science-2e781be4-s1-w1",
+          "type": "fill-blank",
+          "question": "Morgen ___ die Sonne zurück.",
+          "options": [
+            "zwei",
+            "Bundestag",
+            "kommt"
+          ],
+          "correctAnswer": "kommt"
+        },
+        {
+          "id": "trans-v2-science-2e781be4-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The wind gets stronger in the evening.\"",
+          "correctAnswer": "Der Wind wird stärker am Abend."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-a8796d26",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-a8796d26-s3-w0",
+          "type": "fill-blank",
+          "question": "___ verdienen Geld für ihre Arbeit.",
+          "options": [
+            "wollen",
+            "Arbeiter",
+            "Der"
+          ],
+          "correctAnswer": "Arbeiter"
+        },
+        {
+          "id": "fill-easy-political-a8796d26-s1-w0",
+          "type": "fill-blank",
+          "question": "___ hat viele verschiedene Länder und Staaten.",
+          "options": [
+            "Europa",
+            "Politiker",
+            "auch"
+          ],
+          "correctAnswer": "Europa"
+        },
+        {
+          "id": "trans-easy-political-a8796d26-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The citizens elect a new president.\"",
+          "correctAnswer": "Die Bürger wählen einen neuen Präsidenten."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-a8796d26-s0-w1",
+          "type": "fill-blank",
+          "question": "Die Bürger ___ einen neuen Präsidenten.",
+          "options": [
+            "zusammenarbeiten",
+            "mit",
+            "wählen"
+          ],
+          "correctAnswer": "wählen"
+        },
+        {
+          "id": "fill-easy-political-a8796d26-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Wirtschaft ___ in diesem Jahr.",
+          "options": [
+            "zwei",
+            "Tag",
+            "wächst"
+          ],
+          "correctAnswer": "wächst"
+        },
+        {
+          "id": "trans-easy-political-a8796d26-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The economy grows in this year.\"",
+          "correctAnswer": "Die Wirtschaft wächst in diesem Jahr."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-76b8eb53",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-76b8eb53-s3-w0",
+          "type": "fill-blank",
+          "question": "___ alle tanzen auf den Tischen.",
+          "options": [
+            "das",
+            "Aber",
+            "gute"
+          ],
+          "correctAnswer": "Aber"
+        },
+        {
+          "id": "fill-v2-culture-76b8eb53-s0-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist zu eng.",
+          "options": [
+            "Gesetze",
+            "Lederhose",
+            "Milch"
+          ],
+          "correctAnswer": "Lederhose"
+        },
+        {
+          "id": "trans-v2-culture-76b8eb53-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The leather pants are too tight.\"",
+          "correctAnswer": "Die Lederhose ist zu eng."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-76b8eb53-s0-w1",
+          "type": "fill-blank",
+          "question": "Die ___ ist zu eng.",
+          "options": [
+            "sprechen",
+            "Alle",
+            "Lederhose"
+          ],
+          "correctAnswer": "Lederhose"
+        },
+        {
+          "id": "fill-v2-culture-76b8eb53-s3-w1",
+          "type": "fill-blank",
+          "question": "Aber ___ tanzen auf den Tischen.",
+          "options": [
+            "Parteien",
+            "sehr",
+            "alle"
+          ],
+          "correctAnswer": "alle"
+        },
+        {
+          "id": "trans-v2-culture-76b8eb53-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I don't understand the music.\"",
+          "correctAnswer": "Ich verstehe die Musik nicht."
+        }
+      ]
+    }
+  ]
+}

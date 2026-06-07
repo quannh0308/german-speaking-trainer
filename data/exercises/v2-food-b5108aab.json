@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-food-b5108aab",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-food-b5108aab-s0-w0",
+          "type": "fill-blank",
+          "question": "Man ist was man ___",
+          "options": [
+            "isst",
+            "Bürger",
+            "das"
+          ],
+          "correctAnswer": "isst"
+        },
+        {
+          "id": "fill-v2-food-b5108aab-s1-w0",
+          "type": "fill-blank",
+          "question": "___ verbindet Menschen.",
+          "options": [
+            "Essen",
+            "kostet",
+            "Brötchen"
+          ],
+          "correctAnswer": "Essen"
+        },
+        {
+          "id": "trans-v2-food-b5108aab-s0",
+          "type": "listening",
+          "question": "Translate to German: \"You are what you eat.\"",
+          "correctAnswer": "Man ist was man isst."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-food-b5108aab-s1-w1",
+          "type": "fill-blank",
+          "question": "Essen ___ Menschen.",
+          "options": [
+            "verbindet",
+            "Die",
+            "Tag"
+          ],
+          "correctAnswer": "verbindet"
+        },
+        {
+          "id": "fill-v2-food-b5108aab-s2-w1",
+          "type": "fill-blank",
+          "question": "Jede ___ ist ein Geschenk.",
+          "options": [
+            "Bürger",
+            "Mahlzeit",
+            "bitte"
+          ],
+          "correctAnswer": "Mahlzeit"
+        },
+        {
+          "id": "trans-v2-food-b5108aab-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Every meal is a gift.\"",
+          "correctAnswer": "Jede Mahlzeit ist ein Geschenk."
+        }
+      ]
+    }
+  ]
+}

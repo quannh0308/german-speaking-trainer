@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-technology-81dc8845",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-81dc8845-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ mein Handy täglich.",
+          "options": [
+            "nutze",
+            "möchte",
+            "Bundestag"
+          ],
+          "correctAnswer": "nutze"
+        },
+        {
+          "id": "fill-easy-technology-81dc8845-s1-w0",
+          "type": "fill-blank",
+          "question": "___ helfen mir beim Einkaufen online.",
+          "options": [
+            "Apps",
+            "Parteien",
+            "neue"
+          ],
+          "correctAnswer": "Apps"
+        },
+        {
+          "id": "trans-easy-technology-81dc8845-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I use my phone daily.\"",
+          "correctAnswer": "Ich nutze mein Handy täglich."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-81dc8845-s1-w1",
+          "type": "fill-blank",
+          "question": "Apps ___ mir beim Einkaufen online.",
+          "options": [
+            "bitte",
+            "Brot",
+            "helfen"
+          ],
+          "correctAnswer": "helfen"
+        },
+        {
+          "id": "fill-easy-technology-81dc8845-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich nutze ___ Handy täglich.",
+          "options": [
+            "mein",
+            "wollen",
+            "möchte"
+          ],
+          "correctAnswer": "mein"
+        },
+        {
+          "id": "trans-easy-technology-81dc8845-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The computer shows me messages and pictures.\"",
+          "correctAnswer": "Der Computer zeigt mir Nachrichten und Bilder."
+        }
+      ]
+    }
+  ]
+}

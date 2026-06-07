@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-philosophy-a75ea9b7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-a75ea9b7-s0-w0",
+          "type": "fill-blank",
+          "question": "___ fragt nicht nach Gründen.",
+          "options": [
+            "möchte",
+            "Liebe",
+            "Brötchen"
+          ],
+          "correctAnswer": "Liebe"
+        },
+        {
+          "id": "fill-v2-philosophy-a75ea9b7-s2-w0",
+          "type": "fill-blank",
+          "question": "___ bleibt sie für immer.",
+          "options": [
+            "Bundestag",
+            "bitte",
+            "Manchmal"
+          ],
+          "correctAnswer": "Manchmal"
+        },
+        {
+          "id": "trans-v2-philosophy-a75ea9b7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Love does not ask for reasons.\"",
+          "correctAnswer": "Liebe fragt nicht nach Gründen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-philosophy-a75ea9b7-s2-w1",
+          "type": "fill-blank",
+          "question": "Manchmal ___ sie für immer.",
+          "options": [
+            "bleibt",
+            "sprechen",
+            "Brötchen"
+          ],
+          "correctAnswer": "bleibt"
+        },
+        {
+          "id": "fill-v2-philosophy-a75ea9b7-s1-w1",
+          "type": "fill-blank",
+          "question": "Sie kommt ___ sie will.",
+          "options": [
+            "von",
+            "über",
+            "wann"
+          ],
+          "correctAnswer": "wann"
+        },
+        {
+          "id": "trans-v2-philosophy-a75ea9b7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Sometimes it stays forever.\"",
+          "correctAnswer": "Manchmal bleibt sie für immer."
+        }
+      ]
+    }
+  ]
+}

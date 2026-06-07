@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-fe796018",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-fe796018-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ hat grüne Blätter.",
+          "options": [
+            "Sie",
+            "Baum",
+            "und"
+          ],
+          "correctAnswer": "Baum"
+        },
+        {
+          "id": "fill-easy-science-fe796018-s1-w0",
+          "type": "fill-blank",
+          "question": "___ singen am Morgen laut.",
+          "options": [
+            "Vögel",
+            "Haben",
+            "möchte"
+          ],
+          "correctAnswer": "Vögel"
+        },
+        {
+          "id": "trans-easy-science-fe796018-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The tree has green leaves.\"",
+          "correctAnswer": "Der Baum hat grüne Blätter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-fe796018-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Kind ___ Milch für Gesundheit.",
+          "options": [
+            "Der",
+            "Parlament",
+            "trinkt"
+          ],
+          "correctAnswer": "trinkt"
+        },
+        {
+          "id": "fill-easy-science-fe796018-s1-w1",
+          "type": "fill-blank",
+          "question": "Vögel ___ am Morgen laut.",
+          "options": [
+            "wichtig",
+            "singen",
+            "Bürger"
+          ],
+          "correctAnswer": "singen"
+        },
+        {
+          "id": "trans-easy-science-fe796018-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Water is cold and wet.\"",
+          "correctAnswer": "Wasser ist kalt und nass."
+        }
+      ]
+    }
+  ]
+}

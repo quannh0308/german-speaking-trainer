@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-ae85a0b2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-ae85a0b2-s2-w0",
+          "type": "fill-blank",
+          "question": "___ liegt im Auge des Betrachters.",
+          "options": [
+            "bezahlen",
+            "die",
+            "Schönheit"
+          ],
+          "correctAnswer": "Schönheit"
+        },
+        {
+          "id": "fill-v2-culture-ae85a0b2-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Bild erzählt eine Geschichte.",
+          "options": [
+            "Alle",
+            "Jedes",
+            "fünfzig"
+          ],
+          "correctAnswer": "Jedes"
+        },
+        {
+          "id": "trans-v2-culture-ae85a0b2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Art expresses what words cannot.\"",
+          "correctAnswer": "Kunst drückt aus was Worte nicht können."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-ae85a0b2-s0-w1",
+          "type": "fill-blank",
+          "question": "Kunst ___ aus was Worte nicht können.",
+          "options": [
+            "Euro",
+            "bitte",
+            "drückt"
+          ],
+          "correctAnswer": "drückt"
+        },
+        {
+          "id": "fill-v2-culture-ae85a0b2-s1-w1",
+          "type": "fill-blank",
+          "question": "Jedes ___ erzählt eine Geschichte.",
+          "options": [
+            "Bundestag",
+            "Bild",
+            "Deutschland"
+          ],
+          "correctAnswer": "Bild"
+        },
+        {
+          "id": "trans-v2-culture-ae85a0b2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Beauty lies in the eye of the beholder.\"",
+          "correctAnswer": "Schönheit liegt im Auge des Betrachters."
+        }
+      ]
+    }
+  ]
+}

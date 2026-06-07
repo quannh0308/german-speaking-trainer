@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-3b833b20",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-3b833b20-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ dein Gesicht am Bildschirm.",
+          "options": [
+            "und",
+            "sehe",
+            "das"
+          ],
+          "correctAnswer": "sehe"
+        },
+        {
+          "id": "fill-v2-technology-3b833b20-s1-w0",
+          "type": "fill-blank",
+          "question": "Du ___ weit weg aber nah.",
+          "options": [
+            "Umwelt",
+            "Brötchen",
+            "bist"
+          ],
+          "correctAnswer": "bist"
+        },
+        {
+          "id": "trans-v2-technology-3b833b20-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I see your face on the screen.\"",
+          "correctAnswer": "Ich sehe dein Gesicht am Bildschirm."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-3b833b20-s1-w1",
+          "type": "fill-blank",
+          "question": "Du bist ___ weg aber nah.",
+          "options": [
+            "weit",
+            "Haben",
+            "möchte"
+          ],
+          "correctAnswer": "weit"
+        },
+        {
+          "id": "fill-v2-technology-3b833b20-s2-w1",
+          "type": "fill-blank",
+          "question": "Technik ___ uns zusammen.",
+          "options": [
+            "hält",
+            "eine",
+            "müssen"
+          ],
+          "correctAnswer": "hält"
+        },
+        {
+          "id": "trans-v2-technology-3b833b20-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Technology keeps us together.\"",
+          "correctAnswer": "Technik hält uns zusammen."
+        }
+      ]
+    }
+  ]
+}

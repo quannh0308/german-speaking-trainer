@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-eb0f14e9",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-eb0f14e9-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ spielt Akkordeon und traditionelle Lieder.",
+          "options": [
+            "Karte",
+            "Musik",
+            "Parlament"
+          ],
+          "correctAnswer": "Musik"
+        },
+        {
+          "id": "fill-easy-culture-eb0f14e9-s3-w0",
+          "type": "fill-blank",
+          "question": "___ Leute besuchen die Märkte jedes Jahr.",
+          "options": [
+            "von",
+            "Viele",
+            "Sie"
+          ],
+          "correctAnswer": "Viele"
+        },
+        {
+          "id": "trans-easy-culture-eb0f14e9-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The Christmas market sells mulled wine and gingerbread.\"",
+          "correctAnswer": "Der Weihnachtsmarkt verkauft Glühwein und Lebkuchen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-eb0f14e9-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Weihnachtsmarkt ___ Glühwein und Lebkuchen.",
+          "options": [
+            "Alle",
+            "verkauft",
+            "frische"
+          ],
+          "correctAnswer": "verkauft"
+        },
+        {
+          "id": "fill-easy-culture-eb0f14e9-s1-w1",
+          "type": "fill-blank",
+          "question": "Im Karneval ___ Menschen in bunten Kostümen.",
+          "options": [
+            "tanzen",
+            "Guten",
+            "Kann"
+          ],
+          "correctAnswer": "tanzen"
+        },
+        {
+          "id": "trans-easy-culture-eb0f14e9-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The music plays accordion and traditional songs.\"",
+          "correctAnswer": "Die Musik spielt Akkordeon und traditionelle Lieder."
+        }
+      ]
+    }
+  ]
+}

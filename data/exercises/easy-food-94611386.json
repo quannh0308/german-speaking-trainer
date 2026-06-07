@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-94611386",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-94611386-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ einen Kaffee trinken.",
+          "options": [
+            "Guten",
+            "Deutschland",
+            "möchte"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-easy-food-94611386-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ kostet drei Euro.",
+          "options": [
+            "ich",
+            "Brot",
+            "auch"
+          ],
+          "correctAnswer": "Brot"
+        },
+        {
+          "id": "trans-easy-food-94611386-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The bread costs three euros.\"",
+          "correctAnswer": "Das Brot kostet drei Euro."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-94611386-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ und Käse.",
+          "options": [
+            "bezahlen",
+            "Milch",
+            "Politiker"
+          ],
+          "correctAnswer": "Milch"
+        },
+        {
+          "id": "fill-easy-food-94611386-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Torte ___ sehr gut.",
+          "options": [
+            "das",
+            "schmeckt",
+            "bezahlen"
+          ],
+          "correctAnswer": "schmeckt"
+        },
+        {
+          "id": "trans-easy-food-94611386-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The cake tastes very good.\"",
+          "correctAnswer": "Die Torte schmeckt sehr gut."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-political-5ade43ca",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-political-5ade43ca-s3-w0",
+          "type": "fill-blank",
+          "question": "Der ___ leitet das Land.",
+          "options": [
+            "Parlament",
+            "sprechen",
+            "Präsident"
+          ],
+          "correctAnswer": "Präsident"
+        },
+        {
+          "id": "fill-easy-political-5ade43ca-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ gibt Geld für Arbeit.",
+          "options": [
+            "auch",
+            "Bank",
+            "ich"
+          ],
+          "correctAnswer": "Bank"
+        },
+        {
+          "id": "trans-easy-political-5ade43ca-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The citizens elect new politicians.\"",
+          "correctAnswer": "Die Bürger wählen neue Politiker."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-political-5ade43ca-s3-w1",
+          "type": "fill-blank",
+          "question": "Der Präsident ___ das Land.",
+          "options": [
+            "Die",
+            "leitet",
+            "die"
+          ],
+          "correctAnswer": "leitet"
+        },
+        {
+          "id": "fill-easy-political-5ade43ca-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Bank ___ Geld für Arbeit.",
+          "options": [
+            "und",
+            "gibt",
+            "Die"
+          ],
+          "correctAnswer": "gibt"
+        },
+        {
+          "id": "trans-easy-political-5ade43ca-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The bank gives money for work.\"",
+          "correctAnswer": "Die Bank gibt Geld für Arbeit."
+        }
+      ]
+    }
+  ]
+}

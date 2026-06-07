@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-f436d27b",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-f436d27b-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne Fußball nachmittags.",
+          "options": [
+            "über",
+            "spiele",
+            "Umwelt"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "fill-easy-daily-f436d27b-s1-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist heute sehr schön.",
+          "options": [
+            "Danke",
+            "und",
+            "Wetter"
+          ],
+          "correctAnswer": "Wetter"
+        },
+        {
+          "id": "trans-easy-daily-f436d27b-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I greet my mother in the morning.\"",
+          "correctAnswer": "Ich grüße meine Mutter morgens."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-f436d27b-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich grüße ___ Mutter morgens.",
+          "options": [
+            "meine",
+            "Politiker",
+            "neue"
+          ],
+          "correctAnswer": "meine"
+        },
+        {
+          "id": "fill-easy-daily-f436d27b-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Wetter ist ___ sehr schön.",
+          "options": [
+            "heute",
+            "und",
+            "Lösung"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "trans-easy-daily-f436d27b-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My father buys fruit at the market.\"",
+          "correctAnswer": "Mein Vater kauft Obst auf dem Markt."
+        }
+      ]
+    }
+  ]
+}

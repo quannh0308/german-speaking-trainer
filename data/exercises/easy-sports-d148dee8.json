@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-d148dee8",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-d148dee8-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne Fußball.",
+          "options": [
+            "Gesetze",
+            "spiele",
+            "sprechen"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "fill-easy-sports-d148dee8-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Freund schwimmt jeden Tag.",
+          "options": [
+            "wollen",
+            "Mein",
+            "zwei"
+          ],
+          "correctAnswer": "Mein"
+        },
+        {
+          "id": "trans-easy-sports-d148dee8-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to play football.\"",
+          "correctAnswer": "Ich spiele gerne Fußball."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-d148dee8-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich spiele ___ Fußball.",
+          "options": [
+            "Bundestag",
+            "Milch",
+            "gerne"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "fill-easy-sports-d148dee8-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ schwimmt jeden Tag.",
+          "options": [
+            "ein",
+            "Freund",
+            "machen"
+          ],
+          "correctAnswer": "Freund"
+        },
+        {
+          "id": "trans-easy-sports-d148dee8-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We hike in the mountains.\"",
+          "correctAnswer": "Wir wandern in den Bergen."
+        }
+      ]
+    }
+  ]
+}

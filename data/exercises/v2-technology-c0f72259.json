@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-c0f72259",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-c0f72259-s1-w0",
+          "type": "fill-blank",
+          "question": "KI ___ unsere Arbeit.",
+          "options": [
+            "verändert",
+            "Bundestag",
+            "Sie"
+          ],
+          "correctAnswer": "verändert"
+        },
+        {
+          "id": "fill-v2-technology-c0f72259-s0-w0",
+          "type": "fill-blank",
+          "question": "Das ___ Smartphone erscheint morgen.",
+          "options": [
+            "ist",
+            "neue",
+            "und"
+          ],
+          "correctAnswer": "neue"
+        },
+        {
+          "id": "trans-v2-technology-c0f72259-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The new smartphone comes out tomorrow.\"",
+          "correctAnswer": "Das neue Smartphone erscheint morgen."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-c0f72259-s1-w1",
+          "type": "fill-blank",
+          "question": "KI verändert ___ Arbeit.",
+          "options": [
+            "gute",
+            "unsere",
+            "einen"
+          ],
+          "correctAnswer": "unsere"
+        },
+        {
+          "id": "fill-v2-technology-c0f72259-s0-w1",
+          "type": "fill-blank",
+          "question": "Das neue ___ erscheint morgen.",
+          "options": [
+            "Lösung",
+            "Brötchen",
+            "Smartphone"
+          ],
+          "correctAnswer": "Smartphone"
+        },
+        {
+          "id": "trans-v2-technology-c0f72259-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Robots help in the household.\"",
+          "correctAnswer": "Roboter helfen im Haushalt."
+        }
+      ]
+    }
+  ]
+}

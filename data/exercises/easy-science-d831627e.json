@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-d831627e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-d831627e-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ braucht Wasser und Sonne.",
+          "options": [
+            "einen",
+            "ist",
+            "Blume"
+          ],
+          "correctAnswer": "Blume"
+        },
+        {
+          "id": "fill-easy-science-d831627e-s2-w0",
+          "type": "fill-blank",
+          "question": "Der ___ schwimmt im klaren Bach.",
+          "options": [
+            "ein",
+            "Fisch",
+            "Tag"
+          ],
+          "correctAnswer": "Fisch"
+        },
+        {
+          "id": "trans-easy-science-d831627e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The bird flies over the forest.\"",
+          "correctAnswer": "Der Vogel fliegt über den Wald."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-d831627e-s3-w1",
+          "type": "fill-blank",
+          "question": "Regentage ___ gut für Pflanzen.",
+          "options": [
+            "möchte",
+            "zwei",
+            "sind"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "fill-easy-science-d831627e-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Vogel ___ über den Wald.",
+          "options": [
+            "fliegt",
+            "und",
+            "die"
+          ],
+          "correctAnswer": "fliegt"
+        },
+        {
+          "id": "trans-easy-science-d831627e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The fish swims in the clear stream.\"",
+          "correctAnswer": "Der Fisch schwimmt im klaren Bach."
+        }
+      ]
+    }
+  ]
+}

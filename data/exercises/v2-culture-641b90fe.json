@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-culture-641b90fe",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-641b90fe-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ es zusammen gehört.",
+          "options": [
+            "haben",
+            "Klimagesetz",
+            "für"
+          ],
+          "correctAnswer": "haben"
+        },
+        {
+          "id": "fill-v2-culture-641b90fe-s0-w0",
+          "type": "fill-blank",
+          "question": "___ Lied erinnert mich an dich.",
+          "options": [
+            "ist",
+            "Dieses",
+            "bitte"
+          ],
+          "correctAnswer": "Dieses"
+        },
+        {
+          "id": "trans-v2-culture-641b90fe-s0",
+          "type": "listening",
+          "question": "Translate to German: \"This song reminds me of you.\"",
+          "correctAnswer": "Dieses Lied erinnert mich an dich."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-culture-641b90fe-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Melodie ___ im Herzen.",
+          "options": [
+            "und",
+            "bleibt",
+            "Bundestag"
+          ],
+          "correctAnswer": "bleibt"
+        },
+        {
+          "id": "fill-v2-culture-641b90fe-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir haben es ___ gehört.",
+          "options": [
+            "zusammen",
+            "Brötchen",
+            "Haben"
+          ],
+          "correctAnswer": "zusammen"
+        },
+        {
+          "id": "trans-v2-culture-641b90fe-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The melody stays in the heart.\"",
+          "correctAnswer": "Die Melodie bleibt im Herzen."
+        }
+      ]
+    }
+  ]
+}

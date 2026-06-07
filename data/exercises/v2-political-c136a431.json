@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-c136a431",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-c136a431-s0-w0",
+          "type": "fill-blank",
+          "question": "___ du die Nachrichten gesehen?",
+          "options": [
+            "möchte",
+            "Hast",
+            "gute"
+          ],
+          "correctAnswer": "Hast"
+        },
+        {
+          "id": "fill-v2-political-c136a431-s1-w0",
+          "type": "fill-blank",
+          "question": "___ reden über die Steuern.",
+          "options": [
+            "wollen",
+            "Alle",
+            "mit"
+          ],
+          "correctAnswer": "Alle"
+        },
+        {
+          "id": "trans-v2-political-c136a431-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Did you see the news?\"",
+          "correctAnswer": "Hast du die Nachrichten gesehen?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-c136a431-s3-w1",
+          "type": "fill-blank",
+          "question": "Aber es ___ uns alle.",
+          "options": [
+            "Tag",
+            "betrifft",
+            "Guten"
+          ],
+          "correctAnswer": "betrifft"
+        },
+        {
+          "id": "fill-v2-political-c136a431-s1-w1",
+          "type": "fill-blank",
+          "question": "Alle ___ über die Steuern.",
+          "options": [
+            "reden",
+            "bitte",
+            "Sie"
+          ],
+          "correctAnswer": "reden"
+        },
+        {
+          "id": "trans-v2-political-c136a431-s2",
+          "type": "listening",
+          "question": "Translate to German: \"I barely understand politics.\"",
+          "correctAnswer": "Ich verstehe Politik kaum."
+        }
+      ]
+    }
+  ]
+}

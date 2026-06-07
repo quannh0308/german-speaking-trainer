@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-science-4851931e",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-science-4851931e-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ macht Fortschritte.",
+          "options": [
+            "Tag",
+            "Wissenschaft",
+            "von"
+          ],
+          "correctAnswer": "Wissenschaft"
+        },
+        {
+          "id": "fill-v2-science-4851931e-s1-w0",
+          "type": "fill-blank",
+          "question": "Sie ___ tief im Ozean.",
+          "options": [
+            "für",
+            "lebt",
+            "und"
+          ],
+          "correctAnswer": "lebt"
+        },
+        {
+          "id": "trans-v2-science-4851931e-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Researchers find a new animal species.\"",
+          "correctAnswer": "Forscher finden eine neue Tierart."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-science-4851931e-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Wissenschaft ___ Fortschritte.",
+          "options": [
+            "alles",
+            "macht",
+            "die"
+          ],
+          "correctAnswer": "macht"
+        },
+        {
+          "id": "fill-v2-science-4851931e-s1-w1",
+          "type": "fill-blank",
+          "question": "Sie lebt ___ im Ozean.",
+          "options": [
+            "tief",
+            "ein",
+            "das"
+          ],
+          "correctAnswer": "tief"
+        },
+        {
+          "id": "trans-v2-science-4851931e-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Science is making progress.\"",
+          "correctAnswer": "Die Wissenschaft macht Fortschritte."
+        }
+      ]
+    }
+  ]
+}

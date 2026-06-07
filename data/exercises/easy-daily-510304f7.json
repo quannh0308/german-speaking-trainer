@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-daily-510304f7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-510304f7-s3-w0",
+          "type": "fill-blank",
+          "question": "Das ___ ist heute sonnig.",
+          "options": [
+            "Wetter",
+            "neue",
+            "Brot"
+          ],
+          "correctAnswer": "Wetter"
+        },
+        {
+          "id": "fill-easy-daily-510304f7-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Obst im Markt.",
+          "options": [
+            "sprechen",
+            "kaufen",
+            "Parlament"
+          ],
+          "correctAnswer": "kaufen"
+        },
+        {
+          "id": "trans-easy-daily-510304f7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I drink coffee in the morning.\"",
+          "correctAnswer": "Ich trinke morgens Kaffee."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-daily-510304f7-s3-w1",
+          "type": "fill-blank",
+          "question": "Das Wetter ist ___ sonnig.",
+          "options": [
+            "machen",
+            "heute",
+            "neue"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "fill-easy-daily-510304f7-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ im Markt.",
+          "options": [
+            "Brot",
+            "Obst",
+            "Milch"
+          ],
+          "correctAnswer": "Obst"
+        },
+        {
+          "id": "trans-easy-daily-510304f7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We buy fruit at the market.\"",
+          "correctAnswer": "Wir kaufen Obst im Markt."
+        }
+      ]
+    }
+  ]
+}

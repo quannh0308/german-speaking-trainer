@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-political-7e3fe431",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-political-7e3fe431-s2-w0",
+          "type": "fill-blank",
+          "question": "___ brauchen auch Pflichten.",
+          "options": [
+            "Rechte",
+            "von",
+            "Der"
+          ],
+          "correctAnswer": "Rechte"
+        },
+        {
+          "id": "fill-v2-political-7e3fe431-s1-w0",
+          "type": "fill-blank",
+          "question": "___ Menschen sind gleich.",
+          "options": [
+            "ein",
+            "neue",
+            "Alle"
+          ],
+          "correctAnswer": "Alle"
+        },
+        {
+          "id": "trans-v2-political-7e3fe431-s0",
+          "type": "listening",
+          "question": "Translate to German: \"What does freedom really mean?\"",
+          "correctAnswer": "Was bedeutet Freiheit wirklich?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-political-7e3fe431-s0-w1",
+          "type": "fill-blank",
+          "question": "Was bedeutet ___ wirklich?",
+          "options": [
+            "Karte",
+            "Guten",
+            "Freiheit"
+          ],
+          "correctAnswer": "Freiheit"
+        },
+        {
+          "id": "fill-v2-political-7e3fe431-s1-w1",
+          "type": "fill-blank",
+          "question": "Alle ___ sind gleich.",
+          "options": [
+            "Menschen",
+            "möchte",
+            "Haben"
+          ],
+          "correctAnswer": "Menschen"
+        },
+        {
+          "id": "trans-v2-political-7e3fe431-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Rights also need duties.\"",
+          "correctAnswer": "Rechte brauchen auch Pflichten."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dialog-bakery-a1",
+  "level": "A1",
+  "scenario": "At the Bakery",
+  "scenarioEmoji": "🥐",
+  "characters": [{ "name": "Bäcker", "voice": "Daniel" }],
+  "turns": [
+    { "speaker": "npc", "german": "Guten Morgen! Was darf es sein?", "english": "Good morning! What can I get you?" },
+    { "speaker": "user", "german": "Ich hätte gerne zwei Brötchen, bitte.", "english": "I would like two bread rolls, please.", "prompt": "Order two bread rolls", "expected": "Ich hätte gerne zwei Brötchen, bitte.", "alternatives": ["Zwei Brötchen, bitte.", "Kann ich zwei Brötchen haben?"] },
+    { "speaker": "npc", "german": "Sehr gerne. Darf es sonst noch etwas sein?", "english": "With pleasure. Anything else?" },
+    { "speaker": "user", "german": "Ja, ein Roggenbrot, bitte.", "english": "Yes, a rye bread, please.", "prompt": "Ask for a rye bread too", "expected": "Ja, ein Roggenbrot, bitte.", "alternatives": ["Und ein Roggenbrot.", "Noch ein Roggenbrot, bitte."] },
+    { "speaker": "npc", "german": "Das macht drei Euro fünfzig.", "english": "That will be three euros fifty." },
+    { "speaker": "user", "german": "Hier, bitte. Stimmt so.", "english": "Here you go. Keep the change.", "prompt": "Pay and say keep the change", "expected": "Hier, bitte. Stimmt so.", "alternatives": ["Bitte schön. Stimmt so.", "Hier sind vier Euro, stimmt so."] },
+    { "speaker": "npc", "german": "Vielen Dank! Einen schönen Tag noch!", "english": "Thank you very much! Have a nice day!" },
+    { "speaker": "user", "german": "Danke, Ihnen auch! Tschüss!", "english": "Thanks, you too! Bye!", "prompt": "Say thanks and goodbye", "expected": "Danke, Ihnen auch! Tschüss!", "alternatives": ["Danke schön! Auf Wiedersehen!", "Ihnen auch! Tschüss!"] }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-ee5e35f3",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-ee5e35f3-s3-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ viele Museen und Parks.",
+          "options": [
+            "Hier",
+            "zusammenarbeiten",
+            "sehen"
+          ],
+          "correctAnswer": "sehen"
+        },
+        {
+          "id": "fill-easy-travel-ee5e35f3-s2-w0",
+          "type": "fill-blank",
+          "question": "Wo ___ die Altstadt bitte?",
+          "options": [
+            "die",
+            "liegt",
+            "Politiker"
+          ],
+          "correctAnswer": "liegt"
+        },
+        {
+          "id": "trans-easy-travel-ee5e35f3-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The train leaves at nine o'clock.\"",
+          "correctAnswer": "Der Zug fährt um neun Uhr."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-ee5e35f3-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Zug fährt um ___ Uhr.",
+          "options": [
+            "neun",
+            "auch",
+            "und"
+          ],
+          "correctAnswer": "neun"
+        },
+        {
+          "id": "fill-easy-travel-ee5e35f3-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich buche ein ___ für zwei Nächte.",
+          "options": [
+            "neue",
+            "Hotelzimmer",
+            "Guten"
+          ],
+          "correctAnswer": "Hotelzimmer"
+        },
+        {
+          "id": "trans-easy-travel-ee5e35f3-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the old town please?\"",
+          "correctAnswer": "Wo liegt die Altstadt bitte?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-6a0b8b64",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-6a0b8b64-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ einen Kaffee bitte.",
+          "options": [
+            "Danke",
+            "möchte",
+            "frische"
+          ],
+          "correctAnswer": "möchte"
+        },
+        {
+          "id": "fill-easy-food-6a0b8b64-s3-w0",
+          "type": "fill-blank",
+          "question": "Der ___ schmeckt sehr gut.",
+          "options": [
+            "Fisch",
+            "Parlament",
+            "Die"
+          ],
+          "correctAnswer": "Fisch"
+        },
+        {
+          "id": "trans-easy-food-6a0b8b64-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like a coffee please.\"",
+          "correctAnswer": "Ich möchte einen Kaffee bitte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-6a0b8b64-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Brot ___ drei Euro.",
+          "options": [
+            "Parteien",
+            "kostet",
+            "zwei"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "fill-easy-food-6a0b8b64-s3-w1",
+          "type": "fill-blank",
+          "question": "Der Fisch ___ sehr gut.",
+          "options": [
+            "eine",
+            "schmeckt",
+            "Alle"
+          ],
+          "correctAnswer": "schmeckt"
+        },
+        {
+          "id": "trans-easy-food-6a0b8b64-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We buy cheese and milk.\"",
+          "correctAnswer": "Wir kaufen Käse und Milch."
+        }
+      ]
+    }
+  ]
+}

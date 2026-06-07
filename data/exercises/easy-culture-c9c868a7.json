@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-culture-c9c868a7",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-c9c868a7-s3-w0",
+          "type": "fill-blank",
+          "question": "___ und Bier gehören zu Deutschland.",
+          "options": [
+            "für",
+            "Musik",
+            "wichtig"
+          ],
+          "correctAnswer": "Musik"
+        },
+        {
+          "id": "fill-easy-culture-c9c868a7-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ öffnen im Dezember.",
+          "options": [
+            "Danke",
+            "Milch",
+            "Weihnachtsmärkte"
+          ],
+          "correctAnswer": "Weihnachtsmärkte"
+        },
+        {
+          "id": "trans-easy-culture-c9c868a7-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Oktoberfest takes place in Munich.\"",
+          "correctAnswer": "Das Oktoberfest findet in München statt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-culture-c9c868a7-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Weihnachtsmärkte ___ im Dezember.",
+          "options": [
+            "machen",
+            "öffnen",
+            "Haben"
+          ],
+          "correctAnswer": "öffnen"
+        },
+        {
+          "id": "fill-easy-culture-c9c868a7-s3-w1",
+          "type": "fill-blank",
+          "question": "Musik und ___ gehören zu Deutschland.",
+          "options": [
+            "wir",
+            "Bier",
+            "ist"
+          ],
+          "correctAnswer": "Bier"
+        },
+        {
+          "id": "trans-easy-culture-c9c868a7-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Christmas markets open in December.\"",
+          "correctAnswer": "Die Weihnachtsmärkte öffnen im Dezember."
+        }
+      ]
+    }
+  ]
+}

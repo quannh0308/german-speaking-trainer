@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-ebdaf6e2",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-ebdaf6e2-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ gerne Fußball.",
+          "options": [
+            "spiele",
+            "wichtig",
+            "über"
+          ],
+          "correctAnswer": "spiele"
+        },
+        {
+          "id": "fill-easy-sports-ebdaf6e2-s3-w0",
+          "type": "fill-blank",
+          "question": "Das ___ trainiert sehr hart.",
+          "options": [
+            "Brot",
+            "bezahlen",
+            "Team"
+          ],
+          "correctAnswer": "Team"
+        },
+        {
+          "id": "trans-easy-sports-ebdaf6e2-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I like to play football.\"",
+          "correctAnswer": "Ich spiele gerne Fußball."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-ebdaf6e2-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich spiele ___ Fußball.",
+          "options": [
+            "alles",
+            "gerne",
+            "gute"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "fill-easy-sports-ebdaf6e2-s1-w1",
+          "type": "fill-blank",
+          "question": "Mein ___ schwimmt jeden Tag.",
+          "options": [
+            "Freund",
+            "Guten",
+            "Umwelt"
+          ],
+          "correctAnswer": "Freund"
+        },
+        {
+          "id": "trans-easy-sports-ebdaf6e2-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We cycle in the park.\"",
+          "correctAnswer": "Wir fahren Rad im Park."
+        }
+      ]
+    }
+  ]
+}

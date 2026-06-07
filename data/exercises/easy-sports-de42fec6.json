@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-sports-de42fec6",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-de42fec6-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ trainiert zusammen.",
+          "options": [
+            "Mannschaft",
+            "zwei",
+            "Heute"
+          ],
+          "correctAnswer": "Mannschaft"
+        },
+        {
+          "id": "fill-easy-sports-de42fec6-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ ist sehr beliebt.",
+          "options": [
+            "Bürger",
+            "Guten",
+            "Fußball"
+          ],
+          "correctAnswer": "Fußball"
+        },
+        {
+          "id": "trans-easy-sports-de42fec6-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Football is very popular.\"",
+          "correctAnswer": "Der Fußball ist sehr beliebt."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-sports-de42fec6-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Fußball ist ___ beliebt.",
+          "options": [
+            "sehr",
+            "möchte",
+            "kostet"
+          ],
+          "correctAnswer": "sehr"
+        },
+        {
+          "id": "fill-easy-sports-de42fec6-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich schwimme ___ im Pool.",
+          "options": [
+            "gerne",
+            "Der",
+            "Bürger"
+          ],
+          "correctAnswer": "gerne"
+        },
+        {
+          "id": "trans-easy-sports-de42fec6-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We ride bikes in the park.\"",
+          "correctAnswer": "Wir fahren Fahrrad im Park."
+        }
+      ]
+    }
+  ]
+}

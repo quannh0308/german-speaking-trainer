@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-technology-289dd591",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-289dd591-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ mein Smartphone täglich.",
+          "options": [
+            "und",
+            "nutze",
+            "eine"
+          ],
+          "correctAnswer": "nutze"
+        },
+        {
+          "id": "fill-easy-technology-289dd591-s1-w0",
+          "type": "fill-blank",
+          "question": "Die App ___ mir neue Produkte.",
+          "options": [
+            "zeigt",
+            "zusammenarbeiten",
+            "wir"
+          ],
+          "correctAnswer": "zeigt"
+        },
+        {
+          "id": "trans-easy-technology-289dd591-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I use my smartphone daily.\"",
+          "correctAnswer": "Ich nutze mein Smartphone täglich."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-technology-289dd591-s3-w1",
+          "type": "fill-blank",
+          "question": "Der Computer ___ sehr schnell.",
+          "options": [
+            "Guten",
+            "funktioniert",
+            "Hier"
+          ],
+          "correctAnswer": "funktioniert"
+        },
+        {
+          "id": "fill-easy-technology-289dd591-s2-w1",
+          "type": "fill-blank",
+          "question": "Wir kaufen ___ Kleidung und Bücher.",
+          "options": [
+            "online",
+            "Brot",
+            "das"
+          ],
+          "correctAnswer": "online"
+        },
+        {
+          "id": "trans-easy-technology-289dd591-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We buy clothes and books online.\"",
+          "correctAnswer": "Wir kaufen online Kleidung und Bücher."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-science-90114ff3",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-science-90114ff3-s2-w0",
+          "type": "fill-blank",
+          "question": "___ Stern erzählt eine Geschichte.",
+          "options": [
+            "Jeder",
+            "Gesetze",
+            "Sie"
+          ],
+          "correctAnswer": "Jeder"
+        },
+        {
+          "id": "fill-v2-science-90114ff3-s1-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ so klein darin.",
+          "options": [
+            "mit",
+            "frische",
+            "sind"
+          ],
+          "correctAnswer": "sind"
+        },
+        {
+          "id": "trans-v2-science-90114ff3-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The universe is infinitely large.\"",
+          "correctAnswer": "Das Universum ist unendlich groß."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-science-90114ff3-s0-w1",
+          "type": "fill-blank",
+          "question": "Das Universum ist ___ groß.",
+          "options": [
+            "unendlich",
+            "Die",
+            "Heute"
+          ],
+          "correctAnswer": "unendlich"
+        },
+        {
+          "id": "fill-v2-science-90114ff3-s1-w1",
+          "type": "fill-blank",
+          "question": "Wir sind so ___ darin.",
+          "options": [
+            "sprechen",
+            "Bürger",
+            "klein"
+          ],
+          "correctAnswer": "klein"
+        },
+        {
+          "id": "trans-v2-science-90114ff3-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Every star tells a story.\"",
+          "correctAnswer": "Jeder Stern erzählt eine Geschichte."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-science-757e36cb",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-science-757e36cb-s2-w0",
+          "type": "fill-blank",
+          "question": "Die ___ ist warm und still.",
+          "options": [
+            "Nacht",
+            "Brot",
+            "wichtig"
+          ],
+          "correctAnswer": "Nacht"
+        },
+        {
+          "id": "fill-v2-science-757e36cb-s1-w0",
+          "type": "fill-blank",
+          "question": "Die ___ funkeln für uns.",
+          "options": [
+            "kostet",
+            "Sterne",
+            "wichtig"
+          ],
+          "correctAnswer": "Sterne"
+        },
+        {
+          "id": "trans-v2-science-757e36cb-s0",
+          "type": "listening",
+          "question": "Translate to German: \"We lie in the grass and look up.\"",
+          "correctAnswer": "Wir liegen im Gras und schauen hoch."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-science-757e36cb-s2-w1",
+          "type": "fill-blank",
+          "question": "Die Nacht ist ___ und still.",
+          "options": [
+            "warm",
+            "und",
+            "Euro"
+          ],
+          "correctAnswer": "warm"
+        },
+        {
+          "id": "fill-v2-science-757e36cb-s1-w1",
+          "type": "fill-blank",
+          "question": "Die Sterne ___ für uns.",
+          "options": [
+            "und",
+            "funkeln",
+            "kostet"
+          ],
+          "correctAnswer": "funkeln"
+        },
+        {
+          "id": "trans-v2-science-757e36cb-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The night is warm and quiet.\"",
+          "correctAnswer": "Die Nacht ist warm und still."
+        }
+      ]
+    }
+  ]
+}

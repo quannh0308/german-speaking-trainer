@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-science-12ba3e58",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-science-12ba3e58-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ wird dunkel.",
+          "options": [
+            "Danke",
+            "möchte",
+            "Himmel"
+          ],
+          "correctAnswer": "Himmel"
+        },
+        {
+          "id": "fill-v2-science-12ba3e58-s1-w0",
+          "type": "fill-blank",
+          "question": "Ein ___ erhellt die Nacht!",
+          "options": [
+            "Haben",
+            "Blitz",
+            "möchte"
+          ],
+          "correctAnswer": "Blitz"
+        },
+        {
+          "id": "trans-v2-science-12ba3e58-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The sky turns dark.\"",
+          "correctAnswer": "Der Himmel wird dunkel."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-science-12ba3e58-s1-w1",
+          "type": "fill-blank",
+          "question": "Ein Blitz ___ die Nacht!",
+          "options": [
+            "für",
+            "alles",
+            "erhellt"
+          ],
+          "correctAnswer": "erhellt"
+        },
+        {
+          "id": "fill-v2-science-12ba3e58-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Himmel ___ dunkel.",
+          "options": [
+            "Bürger",
+            "Kann",
+            "wird"
+          ],
+          "correctAnswer": "wird"
+        },
+        {
+          "id": "trans-v2-science-12ba3e58-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The thunder rolls across the land.\"",
+          "correctAnswer": "Der Donner rollt über das Land."
+        }
+      ]
+    }
+  ]
+}

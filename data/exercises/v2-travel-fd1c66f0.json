@@ -1,0 +1,49 @@
+{
+  "contentId": "v2-travel-fd1c66f0",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-fd1c66f0-s1-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ allein am Gleis.",
+          "options": [
+            "stehe",
+            "Tag",
+            "möchte"
+          ],
+          "correctAnswer": "stehe"
+        },
+        {
+          "id": "trans-v2-travel-fd1c66f0-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The train is gone!\"",
+          "correctAnswer": "Der Zug ist weg!"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-fd1c66f0-s1-w1",
+          "type": "fill-blank",
+          "question": "Ich stehe ___ am Gleis.",
+          "options": [
+            "Danke",
+            "allein",
+            "Brötchen"
+          ],
+          "correctAnswer": "allein"
+        },
+        {
+          "id": "trans-v2-travel-fd1c66f0-s2",
+          "type": "listening",
+          "question": "Translate to German: \"My suitcase is still in there!\"",
+          "correctAnswer": "Mein Koffer ist noch drin!"
+        }
+      ]
+    }
+  ]
+}

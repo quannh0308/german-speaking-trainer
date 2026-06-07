@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-travel-04a463a5",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-04a463a5-s0-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ eine Fahrkarte am Schalter.",
+          "options": [
+            "wir",
+            "über",
+            "kaufe"
+          ],
+          "correctAnswer": "kaufe"
+        },
+        {
+          "id": "fill-easy-travel-04a463a5-s1-w0",
+          "type": "fill-blank",
+          "question": "Der Zug ___ um neun Uhr ab.",
+          "options": [
+            "Die",
+            "fährt",
+            "von"
+          ],
+          "correctAnswer": "fährt"
+        },
+        {
+          "id": "trans-easy-travel-04a463a5-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I buy a ticket at the counter.\"",
+          "correctAnswer": "Ich kaufe eine Fahrkarte am Schalter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-travel-04a463a5-s1-w1",
+          "type": "fill-blank",
+          "question": "Der Zug fährt um ___ Uhr ab.",
+          "options": [
+            "mit",
+            "wir",
+            "neun"
+          ],
+          "correctAnswer": "neun"
+        },
+        {
+          "id": "fill-easy-travel-04a463a5-s3-w1",
+          "type": "fill-blank",
+          "question": "Wir besichtigen den Dom ___ Nachmittag.",
+          "options": [
+            "zusammenarbeiten",
+            "bezahlen",
+            "heute"
+          ],
+          "correctAnswer": "heute"
+        },
+        {
+          "id": "trans-easy-travel-04a463a5-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Where is the hotel please?\"",
+          "correctAnswer": "Wo ist das Hotel bitte sehr?"
+        }
+      ]
+    }
+  ]
+}

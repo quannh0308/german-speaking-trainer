@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-travel-33c23937",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-33c23937-s2-w0",
+          "type": "fill-blank",
+          "question": "Wer ___ lernt sich selbst kennen.",
+          "options": [
+            "frische",
+            "Milch",
+            "reist"
+          ],
+          "correctAnswer": "reist"
+        },
+        {
+          "id": "fill-v2-travel-33c23937-s1-w0",
+          "type": "fill-blank",
+          "question": "___ öffnet den Geist.",
+          "options": [
+            "Deutschland",
+            "Gesetze",
+            "Reisen"
+          ],
+          "correctAnswer": "Reisen"
+        },
+        {
+          "id": "trans-v2-travel-33c23937-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The journey is the destination.\"",
+          "correctAnswer": "Der Weg ist das Ziel."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-travel-33c23937-s0-w1",
+          "type": "fill-blank",
+          "question": "Der Weg ist das ___",
+          "options": [
+            "Deutschland",
+            "Ziel",
+            "auch"
+          ],
+          "correctAnswer": "Ziel"
+        },
+        {
+          "id": "fill-v2-travel-33c23937-s1-w1",
+          "type": "fill-blank",
+          "question": "Reisen ___ den Geist.",
+          "options": [
+            "öffnet",
+            "wollen",
+            "Gesetze"
+          ],
+          "correctAnswer": "öffnet"
+        },
+        {
+          "id": "trans-v2-travel-33c23937-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Who travels, learns about themselves.\"",
+          "correctAnswer": "Wer reist, lernt sich selbst kennen."
+        }
+      ]
+    }
+  ]
+}

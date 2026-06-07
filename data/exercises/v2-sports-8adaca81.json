@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-sports-8adaca81",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-8adaca81-s2-w0",
+          "type": "fill-blank",
+          "question": "Er ___ TOR!",
+          "options": [
+            "schießt",
+            "die",
+            "Guten"
+          ],
+          "correctAnswer": "schießt"
+        },
+        {
+          "id": "fill-v2-sports-8adaca81-s1-w0",
+          "type": "fill-blank",
+          "question": "___ zwei Minuten zu spielen.",
+          "options": [
+            "Noch",
+            "kostet",
+            "Hier"
+          ],
+          "correctAnswer": "Noch"
+        },
+        {
+          "id": "trans-v2-sports-8adaca81-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The score is one to one.\"",
+          "correctAnswer": "Es steht eins zu eins."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-sports-8adaca81-s3-w1",
+          "type": "fill-blank",
+          "question": "Die Fans ___ vor Freude.",
+          "options": [
+            "Milch",
+            "schreien",
+            "Heute"
+          ],
+          "correctAnswer": "schreien"
+        },
+        {
+          "id": "fill-v2-sports-8adaca81-s1-w1",
+          "type": "fill-blank",
+          "question": "Noch ___ Minuten zu spielen.",
+          "options": [
+            "Deutschland",
+            "zwei",
+            "Alle"
+          ],
+          "correctAnswer": "zwei"
+        },
+        {
+          "id": "trans-v2-sports-8adaca81-s2",
+          "type": "listening",
+          "question": "Translate to German: \"He shoots... GOAL!\"",
+          "correctAnswer": "Er schießt... TOR!"
+        }
+      ]
+    }
+  ]
+}

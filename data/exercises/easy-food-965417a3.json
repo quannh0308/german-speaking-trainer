@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-food-965417a3",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-food-965417a3-s3-w0",
+          "type": "fill-blank",
+          "question": "Die ___ bringt die Suppe.",
+          "options": [
+            "Kellnerin",
+            "auch",
+            "Milch"
+          ],
+          "correctAnswer": "Kellnerin"
+        },
+        {
+          "id": "fill-easy-food-965417a3-s2-w0",
+          "type": "fill-blank",
+          "question": "Wir ___ Äpfel und Käse.",
+          "options": [
+            "möchte",
+            "frische",
+            "kaufen"
+          ],
+          "correctAnswer": "kaufen"
+        },
+        {
+          "id": "trans-easy-food-965417a3-s0",
+          "type": "listening",
+          "question": "Translate to German: \"I would like a coffee, please.\"",
+          "correctAnswer": "Ich möchte einen Kaffee, bitte."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-food-965417a3-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Brot ___ drei Euro.",
+          "options": [
+            "Brot",
+            "Der",
+            "kostet"
+          ],
+          "correctAnswer": "kostet"
+        },
+        {
+          "id": "fill-easy-food-965417a3-s0-w1",
+          "type": "fill-blank",
+          "question": "Ich möchte ___ Kaffee, bitte.",
+          "options": [
+            "alles",
+            "ein",
+            "einen"
+          ],
+          "correctAnswer": "einen"
+        },
+        {
+          "id": "trans-easy-food-965417a3-s2",
+          "type": "listening",
+          "question": "Translate to German: \"We buy apples and cheese.\"",
+          "correctAnswer": "Wir kaufen Äpfel und Käse."
+        }
+      ]
+    }
+  ]
+}

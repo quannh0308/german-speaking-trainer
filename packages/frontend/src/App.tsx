@@ -8,6 +8,13 @@ import ExerciseView from './pages/ExerciseView'
 import ScoresDashboard from './pages/ScoresDashboard'
 import Settings from './pages/Settings'
 import VocabularyPage from './pages/VocabularyPage'
+import ReviewSession from './pages/ReviewSession'
+import GrammarPage from './pages/GrammarPage'
+import DrillSession from './pages/DrillSession'
+import JourneyPage from './pages/JourneyPage'
+import ProfilePage from './pages/ProfilePage'
+import ConversationsPage from './pages/ConversationsPage'
+import DialogPlayer from './pages/DialogPlayer'
 
 function App() {
   return (
@@ -21,6 +28,13 @@ function App() {
           <Route path="/scores" element={<ScoresDashboard />} />
           <Route path="/settings" element={<Settings />} />
           <Route path="/vocabulary" element={<VocabularyPage />} />
+          <Route path="/review" element={<ReviewSession />} />
+          <Route path="/grammar" element={<GrammarPage />} />
+          <Route path="/grammar/:drillId" element={<DrillSession />} />
+          <Route path="/journey" element={<JourneyPage />} />
+          <Route path="/conversations" element={<ConversationsPage />} />
+          <Route path="/conversations/:dialogId" element={<DialogPlayer />} />
+          <Route path="/profile" element={<ProfilePage />} />
         </Route>
       </Route>
     </Routes>

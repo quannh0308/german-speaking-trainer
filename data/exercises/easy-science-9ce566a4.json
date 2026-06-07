@@ -1,0 +1,71 @@
+{
+  "contentId": "easy-science-9ce566a4",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-easy-science-9ce566a4-s0-w0",
+          "type": "fill-blank",
+          "question": "Der ___ hat grüne Blätter.",
+          "options": [
+            "Baum",
+            "Euro",
+            "Milch"
+          ],
+          "correctAnswer": "Baum"
+        },
+        {
+          "id": "fill-easy-science-9ce566a4-s3-w0",
+          "type": "fill-blank",
+          "question": "Ich ___ frische Luft.",
+          "options": [
+            "Euro",
+            "atme",
+            "Guten"
+          ],
+          "correctAnswer": "atme"
+        },
+        {
+          "id": "trans-easy-science-9ce566a4-s0",
+          "type": "listening",
+          "question": "Translate to German: \"The tree has green leaves.\"",
+          "correctAnswer": "Der Baum hat grüne Blätter."
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-easy-science-9ce566a4-s2-w1",
+          "type": "fill-blank",
+          "question": "Der Vogel ___ am Morgen.",
+          "options": [
+            "Deutschland",
+            "singt",
+            "zusammenarbeiten"
+          ],
+          "correctAnswer": "singt"
+        },
+        {
+          "id": "fill-easy-science-9ce566a4-s3-w1",
+          "type": "fill-blank",
+          "question": "Ich atme ___ Luft.",
+          "options": [
+            "Brot",
+            "frische",
+            "ich"
+          ],
+          "correctAnswer": "frische"
+        },
+        {
+          "id": "trans-easy-science-9ce566a4-s2",
+          "type": "listening",
+          "question": "Translate to German: \"The bird sings in the morning.\"",
+          "correctAnswer": "Der Vogel singt am Morgen."
+        }
+      ]
+    }
+  ]
+}

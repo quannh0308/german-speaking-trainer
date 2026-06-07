@@ -1,0 +1,71 @@
+{
+  "contentId": "v2-technology-f0b07945",
+  "sets": [
+    {
+      "setId": "set-1",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-f0b07945-s2-w0",
+          "type": "fill-blank",
+          "question": "___ ist weniger mehr.",
+          "options": [
+            "Manchmal",
+            "Guten",
+            "Milch"
+          ],
+          "correctAnswer": "Manchmal"
+        },
+        {
+          "id": "fill-v2-technology-f0b07945-s0-w0",
+          "type": "fill-blank",
+          "question": "___ wir so viel Technik?",
+          "options": [
+            "Brauchen",
+            "Tag",
+            "Lösung"
+          ],
+          "correctAnswer": "Brauchen"
+        },
+        {
+          "id": "trans-v2-technology-f0b07945-s0",
+          "type": "listening",
+          "question": "Translate to German: \"Do we need so much technology?\"",
+          "correctAnswer": "Brauchen wir so viel Technik?"
+        }
+      ]
+    },
+    {
+      "setId": "set-2",
+      "exercises": [
+        {
+          "id": "fill-v2-technology-f0b07945-s1-w1",
+          "type": "fill-blank",
+          "question": "Das Handy ___ unsere Zeit.",
+          "options": [
+            "Brot",
+            "stiehlt",
+            "zwei"
+          ],
+          "correctAnswer": "stiehlt"
+        },
+        {
+          "id": "fill-v2-technology-f0b07945-s0-w1",
+          "type": "fill-blank",
+          "question": "Brauchen wir so ___ Technik?",
+          "options": [
+            "viel",
+            "müssen",
+            "Klimagesetz"
+          ],
+          "correctAnswer": "viel"
+        },
+        {
+          "id": "trans-v2-technology-f0b07945-s2",
+          "type": "listening",
+          "question": "Translate to German: \"Sometimes less is more.\"",
+          "correctAnswer": "Manchmal ist weniger mehr."
+        }
+      ]
+    }
+  ]
+}
