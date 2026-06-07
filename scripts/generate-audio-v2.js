@@ -11,7 +11,7 @@ const { DynamoDBDocumentClient, ScanCommand, QueryCommand, UpdateCommand } = req
 
 const REGION = 'us-east-1';
 const TABLE = 'GermanTrainer-Storage-Content';
-const BUCKET = 'germantrainer-v2-media-540280373855';
+const BUCKET = 'germantrainer-v2-media-097279985859';
 
 const polly = new PollyClient({ region: REGION });
 const s3 = new S3Client({ region: REGION });

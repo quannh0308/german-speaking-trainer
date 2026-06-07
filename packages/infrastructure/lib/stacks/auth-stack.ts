@@ -61,7 +61,7 @@ export class AuthStack extends cdk.Stack {
     // Cognito-hosted domain for the login UI (globally unique)
     this.userPoolDomain = this.userPool.addDomain("CognitoDomain", {
       cognitoDomain: {
-        domainPrefix: "germantrainer-540280",
+        domainPrefix: "germantrainer-097279",
       },
     });
 
