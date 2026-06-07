@@ -1,0 +1,151 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v4-weather-880dc929",
+    "sk": "META",
+    "id": "v4-weather-880dc929",
+    "title": "Temperatur",
+    "englishTitle": "Weather: Temperatur",
+    "topic": "weather",
+    "difficulty": "advanced",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Hannah",
+    "tone": "storytelling",
+    "createdAt": "2026-06-07T22:57:10.908Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v4-weather-880dc929",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Heute scheint die Sonne den ganzen Tag.",
+      "englishTranslation": "The sun is shining all day today.",
+      "words": [
+        {
+          "german": "Heute",
+          "english": "Today",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "scheint",
+          "english": "shines",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "die",
+          "english": "the",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Sonne",
+          "english": "sun",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "den",
+          "english": "the",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "ganzen",
+          "english": "whole",
+          "startTime": 2500,
+          "endTime": 3000
+        },
+        {
+          "german": "Tag",
+          "english": "day",
+          "startTime": 3000,
+          "endTime": 3500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v4-weather-880dc929",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Es regnet seit heute Morgen.",
+      "englishTranslation": "It has been raining since this morning.",
+      "words": [
+        {
+          "german": "Es",
+          "english": "It",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "regnet",
+          "english": "rains",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "seit",
+          "english": "since",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "heute",
+          "english": "today",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Morgen",
+          "english": "morning",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v4-weather-880dc929",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Der Wind ist sehr stark.",
+      "englishTranslation": "The wind is very strong.",
+      "words": [
+        {
+          "german": "Der",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Wind",
+          "english": "wind",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "ist",
+          "english": "is",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "sehr",
+          "english": "very",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "stark",
+          "english": "strong",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "contentItem": {
+    "pk": "CONTENT#v4-family-d1e19585",
+    "sk": "META",
+    "id": "v4-family-d1e19585",
+    "title": "Familienfest",
+    "englishTitle": "Family: Familienfest",
+    "topic": "family",
+    "difficulty": "intermediate",
+    "mediaType": "audio-with-image",
+    "license": "owned",
+    "sourceAttribution": "AI-generated",
+    "monetizable": true,
+    "totalSegments": 3,
+    "maxScore": 150,
+    "voiceId": "Vicki",
+    "tone": "factual",
+    "createdAt": "2026-06-07T22:57:10.908Z"
+  },
+  "segments": [
+    {
+      "pk": "CONTENT#v4-family-d1e19585",
+      "sk": "SEG#0",
+      "segmentIndex": 0,
+      "germanText": "Meine Schwester hat zwei Kinder.",
+      "englishTranslation": "My sister has two children.",
+      "words": [
+        {
+          "german": "Meine",
+          "english": "My",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Schwester",
+          "english": "sister",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "hat",
+          "english": "has",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zwei",
+          "english": "two",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "Kinder",
+          "english": "children",
+          "startTime": 2000,
+          "endTime": 2500
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v4-family-d1e19585",
+      "sk": "SEG#1",
+      "segmentIndex": 1,
+      "germanText": "Wir besuchen unsere Großeltern am Sonntag.",
+      "englishTranslation": "We visit our grandparents on Sunday.",
+      "words": [
+        {
+          "german": "Wir",
+          "english": "We",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "besuchen",
+          "english": "visit",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "unsere",
+          "english": "our",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "Großeltern",
+          "english": "grandparents",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "am",
+          "english": "on",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Sonntag",
+          "english": "Sunday",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ]
+    },
+    {
+      "pk": "CONTENT#v4-family-d1e19585",
+      "sk": "SEG#2",
+      "segmentIndex": 2,
+      "germanText": "Die Familie isst zusammen zu Abend.",
+      "englishTranslation": "The family eats dinner together.",
+      "words": [
+        {
+          "german": "Die",
+          "english": "The",
+          "startTime": 0,
+          "endTime": 500
+        },
+        {
+          "german": "Familie",
+          "english": "family",
+          "startTime": 500,
+          "endTime": 1000
+        },
+        {
+          "german": "isst",
+          "english": "eats",
+          "startTime": 1000,
+          "endTime": 1500
+        },
+        {
+          "german": "zusammen",
+          "english": "together",
+          "startTime": 1500,
+          "endTime": 2000
+        },
+        {
+          "german": "zu",
+          "english": "for",
+          "startTime": 2000,
+          "endTime": 2500
+        },
+        {
+          "german": "Abend",
+          "english": "evening",
+          "startTime": 2500,
+          "endTime": 3000
+        }
+      ]
+    }
+  ]
+}
