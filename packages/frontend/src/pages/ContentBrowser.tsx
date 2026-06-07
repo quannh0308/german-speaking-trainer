@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useEffect, useMemo, useState, useCallback } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import TopicTabs from '../components/TopicTabs';
 import ContentCard from '../components/ContentCard';
 import { listContent } from '../services/api-provider';
@@ -16,13 +16,22 @@ const DIFFICULTIES = [
 
 function ContentBrowser() {
   const navigate = useNavigate();
-  const [selectedTopic, setSelectedTopic] = useState<string | null>(null);
-  const [selectedDifficulty, setSelectedDifficulty] = useState<string | null>(null);
+  const [searchParams, setSearchParams] = useSearchParams();
+  const selectedTopic = searchParams.get("topic") || null;
+  const selectedDifficulty = searchParams.get("difficulty") || null;
+  const page = parseInt(searchParams.get("page") || "1");
+  const setPage = useCallback((p: number | ((prev: number) => number)) => {
+    setSearchParams(prev => {
+      const next = new URLSearchParams(prev);
+      const val = typeof p === "function" ? p(parseInt(next.get("page") || "1")) : p;
+      next.set("page", String(val));
+      return next;
+    });
+  }, [setSearchParams]);
   const [items, setItems] = useState<ContentItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [progress, setProgress] = useState<ProgressMap>({});
-  const [page, setPage] = useState(1);
   const [totalPages, setTotalPages] = useState(1);
   const [total, setTotal] = useState(0);
 
@@ -120,7 +129,7 @@ function ContentBrowser() {
       <div className="mt-6">
         <TopicTabs
           selectedTopic={selectedTopic}
-          onTopicChange={(t: string | null) => { setSelectedTopic(t); setPage(1); }}
+          onTopicChange={(t: string | null) => { setSearchParams(p => { const n = new URLSearchParams(p); if (t) n.set("topic", t); else n.delete("topic"); n.set("page", "1"); return n; }); }}
         />
       </div>
 
@@ -132,7 +141,7 @@ function ContentBrowser() {
             <button
               key={d.label}
               type="button"
-              onClick={() => { setSelectedDifficulty(d.value); setPage(1); }}
+              onClick={() => { setSearchParams(p => { const n = new URLSearchParams(p); if (d.value) n.set("difficulty", d.value); else n.delete("difficulty"); n.set("page", "1"); return n; }); }}
               className={`px-3 py-1.5 text-xs font-medium rounded-full transition-colors ${
                 isActive
                   ? 'bg-indigo-600 text-white'
