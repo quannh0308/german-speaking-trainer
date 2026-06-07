@@ -1,4 +1,5 @@
 import { useCallback } from 'react';
+import { saveToCloud } from "../services/user-state-sync";
 
 const STORAGE_KEY = 'german_streak';
 const DAILY_GOAL = 5;
@@ -30,7 +31,7 @@ function loadStreak(): StreakData {
 }
 
 function saveStreak(data: StreakData): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); saveToCloud("streak", data);
 }
 
 export function useStreak() {

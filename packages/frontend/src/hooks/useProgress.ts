@@ -1,4 +1,5 @@
 const STORAGE_KEY = 'germanapp_progress';
+import { saveToCloud } from "../services/user-state-sync";
 
 interface ProgressData {
   completed: Record<string, number[]>; // unitId -> lesson indices
@@ -10,7 +11,7 @@ function getProgress(): ProgressData {
 }
 
 function saveProgress(data: ProgressData) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); saveToCloud("progress", data);
 }
 
 export function markLessonComplete(unitId: string, lessonIdx: number) {

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Routes, Route } from 'react-router-dom'
-import { seedVocabularyBank } from './hooks/useVocabularySeed'
+import { seedVocabularyBank } from './hooks/useVocabularySeed';
+import { syncAllUserState } from './services/user-state-sync';
 import { cleanupVocabulary } from './hooks/useVocabCleanup'
 import { migrateScores } from './hooks/useScoreMigration'
 import Layout from './components/Layout'
@@ -25,7 +26,7 @@ import WritingPage from './pages/WritingPage'
 import WritingExercise from './pages/WritingExercise'
 
 function App() {
-  useEffect(() => { migrateScores(); seedVocabularyBank(); cleanupVocabulary(); }, [])
+  useEffect(() => { migrateScores(); seedVocabularyBank(); cleanupVocabulary(); syncAllUserState(); }, [])
 
   return (
     <Routes>

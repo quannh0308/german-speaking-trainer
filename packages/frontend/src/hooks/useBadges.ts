@@ -1,4 +1,5 @@
 import { useCallback } from 'react';
+import { saveToCloud } from "../services/user-state-sync";
 
 const STORAGE_KEY = 'german_badges';
 
@@ -95,7 +96,7 @@ function loadUnlocked(): string[] {
 }
 
 function saveUnlocked(ids: string[]): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(ids));
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(ids)); saveToCloud("badges", ids);
 }
 
 export function useBadges() {

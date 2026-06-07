@@ -1,4 +1,5 @@
 import { useState, useCallback } from 'react';
+import { saveToCloud } from "../services/user-state-sync";
 
 export interface SRSCard {
   word: string;
@@ -28,7 +29,7 @@ function loadState(): SRSState {
 }
 
 function saveState(state: SRSState) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); saveToCloud("srs", state);
 }
 
 // SM-2 intervals for first ratings

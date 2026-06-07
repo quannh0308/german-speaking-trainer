@@ -1,4 +1,5 @@
 const STORAGE_KEY = 'grammar_drill_progress';
+import { saveToCloud } from "../services/user-state-sync";
 
 export interface DrillScore {
   drillId: string;
@@ -21,7 +22,7 @@ function load(): DrillProgress {
 }
 
 function save(data: DrillProgress) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); saveToCloud("drillprogress", data);
 }
 
 export function useDrillProgress() {

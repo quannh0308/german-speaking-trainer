@@ -1,4 +1,5 @@
 import { useState, useCallback } from 'react';
+import { saveToCloud } from "../services/user-state-sync";
 
 export interface VocabWord {
   german: string;
@@ -20,7 +21,7 @@ function loadBank(): VocabWord[] {
 }
 
 function saveBank(words: VocabWord[]) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(words));
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(words)); saveToCloud("vocabulary", words);
 }
 
 export function useVocabularyBank() {

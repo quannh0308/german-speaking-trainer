@@ -1,4 +1,5 @@
 import { useCallback } from 'react';
+import { saveToCloud } from "../services/user-state-sync";
 
 const STORAGE_KEY = 'german_xp';
 
@@ -36,7 +37,7 @@ function loadXP(): XPData {
 }
 
 function saveXP(data: XPData): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); saveToCloud("xp", data);
 }
 
 export function useXP() {
