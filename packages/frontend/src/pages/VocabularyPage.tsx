@@ -167,7 +167,7 @@ export default function VocabularyPage() {
         <div className="flex gap-4 justify-center mt-4">
           {selectedAnswer ? (
             <button onClick={() => { handlePracticeAnswer(selectedAnswer.correct); setSelectedAnswer(null); setRevealed(false); }}
-              className="px-6 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">Next u2192</button>
+              className="px-6 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">Next →</button>
           ) : (
             <>
               <button onClick={() => { setSelectedAnswer(null); setRevealed(false); setFlashcardIdx(i => i + 1); }}
