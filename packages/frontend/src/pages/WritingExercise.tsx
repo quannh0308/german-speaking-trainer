@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useXP } from '../hooks/useXP';
+import { saveActivityScore } from '../services/activity-scores';
 
 interface ArrangeEx { id: string; type: 'arrange'; words: string[]; answer: string[] }
 interface GapEx { id: string; type: 'gap-fill'; sentence: string; answer: string; hint: string; full: string }
@@ -101,6 +102,7 @@ export default function WritingExercise() {
     if (idx + 1 >= exercises.length) {
       const finalScore = score;
       saveScore(type!, finalScore, exercises.length);
+      saveActivityScore('writing', finalScore, exercises.length, { exerciseId: type, wordCount: exercises.length });
       addXP(XP_VALUES.grammar, 'grammar');
       setDone(true);
     } else {

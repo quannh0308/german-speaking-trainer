@@ -1,10 +1,16 @@
 import { APIGatewayProxyHandler } from "aws-lambda";
 import { handler as summaryHandler } from "./scores-summary.js";
 import { handler as contentHandler } from "./scores-content.js";
+import { handler as activityHandler } from "./activity-scores.js";
 
 export const handler: APIGatewayProxyHandler = async (event, context, callback) => {
   const params = event.queryStringParameters || {};
+  const path = event.path || "";
 
+  // Route /scores/activity to activity-scores handler
+  if (path.endsWith("/activity") || params.activity !== undefined) {
+    return activityHandler(event, context, callback) as any;
+  }
   if (params.contentId) {
     return contentHandler(event, context, callback) as any;
   }

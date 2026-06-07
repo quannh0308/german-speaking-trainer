@@ -8,6 +8,7 @@ import { useVocabularyBank } from '../hooks/useVocabularyBank';
 import GrammarReview from '../components/player/GrammarReview';
 import PracticeDrills from '../components/player/PracticeDrills';
 import DictationMode from '../components/DictationMode';
+import { saveActivityScore } from '../services/activity-scores';
 
 type Phase = 'loading' | 'listen' | 'speak' | 'scoring' | 'score' | 'grammar-review' | 'drills' | 'complete';
 
@@ -359,7 +360,7 @@ export default function SpeakingPlayer() {
 
   // Practice Drills phase
   if (phase === 'drills') {
-    return <PracticeDrills contentId={contentId!} onComplete={(total, max) => { setDrillScore({ total, max }); setPhase('complete'); }} />;
+    return <PracticeDrills contentId={contentId!} onComplete={(total, max) => { setDrillScore({ total, max }); saveActivityScore('speaking', segmentScores.reduce((sum, pct) => sum + Math.round(maxPoints * ((pct ?? 0) / 100)), 0), content.segments.length * maxPoints, { contentId, segmentCount: content.segments.length }); setPhase('complete'); }} />;
   }
 
   // Session complete

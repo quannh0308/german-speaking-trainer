@@ -3,6 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { useStreak } from '../hooks/useStreak';
 import { useXP } from '../hooks/useXP';
 import { useDrillProgress } from '../hooks/useDrillProgress';
+import { saveActivityScore } from '../services/activity-scores';
 
 interface DrillQuestion {
   type: 'article-choice' | 'fill-blank' | 'conjugation' | 'sentence-builder';
@@ -68,6 +69,7 @@ export default function DrillSession() {
   const next = useCallback(() => {
     if (qIdx + 1 >= total) {
       saveScore({ drillId: drillId!, correct: score, total, completedAt: new Date().toISOString() });
+      saveActivityScore('grammar', score, total, { topic: drill?.topic, drillCount: total });
       setPhase('done');
       recordActivity("grammar");
       addXP(8, "grammar");

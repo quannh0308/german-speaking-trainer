@@ -47,14 +47,14 @@ export function useActivityScore(type: ActivityType): UseActivityScoreReturn {
       const entry: ActivityScore = { type, score, maxScore, details, completedAt: new Date().toISOString() };
       setRecentScores(prev => [entry, ...prev].slice(0, 20));
       setSummary(prev => {
-        const attempts = (prev?.totalAttempts ?? 0) + 1;
+        const sessions = (prev?.totalSessions ?? 0) + 1;
         const pct = Math.round((score / maxScore) * 100);
         return {
           type,
-          totalAttempts: attempts,
-          averageScore: prev ? Math.round((prev.averageScore * (attempts - 1) + pct) / attempts) : pct,
+          totalSessions: sessions,
+          averageScore: prev ? Math.round((prev.averageScore * (sessions - 1) + pct) / sessions) : pct,
           bestScore: Math.max(prev?.bestScore ?? 0, pct),
-          lastAttempt: entry.completedAt,
+          lastActivityAt: entry.completedAt,
         };
       });
       await saveActivityScore(type, score, maxScore, details);

@@ -17,7 +17,7 @@ const ACTIVITY_META: Record<string, { icon: string; label: string }> = {
   speaking: { icon: '🗣️', label: 'Speaking' },
   vocabulary: { icon: '📚', label: 'Vocabulary' },
   grammar: { icon: '📝', label: 'Grammar' },
-  dialog: { icon: '💬', label: 'Conversations' },
+  conversation: { icon: '💬', label: 'Conversations' },
   exam: { icon: '🎓', label: 'Exams' },
   writing: { icon: '✍️', label: 'Writing' },
 };
@@ -26,7 +26,7 @@ const WEIGHTS: Record<string, number> = {
   speaking: 0.3,
   vocabulary: 0.2,
   grammar: 0.2,
-  dialog: 0.15,
+  conversation: 0.15,
   exam: 0.1,
   writing: 0.05,
 };
@@ -156,7 +156,7 @@ function ScoresDashboard() {
   const strokeDashoffset = circumference - (overallScore / 100) * circumference;
 
   // Build card data for all 6 types
-  const cardTypes = ['speaking', 'vocabulary', 'grammar', 'dialog', 'exam', 'writing'];
+  const cardTypes = ['speaking', 'vocabulary', 'grammar', 'conversation', 'exam', 'writing'];
 
   return (
     <div>
@@ -192,9 +192,9 @@ function ScoresDashboard() {
         {cardTypes.map(type => {
           const meta = ACTIVITY_META[type];
           const actSummary = type === 'speaking'
-            ? { type: 'speaking', totalAttempts: summary?.cumulative.contentItemsCompleted ?? 0, averageScore: speakingAvg, bestScore: speakingAvg, lastAttempt: '' }
+            ? { type: 'speaking' as const, totalSessions: summary?.cumulative.contentItemsCompleted ?? 0, averageScore: speakingAvg, bestScore: speakingAvg, lastActivityAt: '' }
             : activityData[type];
-          const hasData = actSummary && actSummary.totalAttempts > 0;
+          const hasData = actSummary && actSummary.totalSessions > 0;
           const avg = hasData ? actSummary.averageScore : 0;
           const isExpanded = expandedType === type;
 
@@ -211,8 +211,8 @@ function ScoresDashboard() {
                       <p className="font-semibold text-gray-900 dark:text-gray-100">{meta.label}</p>
                       {hasData ? (
                         <p className="text-xs text-gray-500 dark:text-gray-400">
-                          {actSummary.totalAttempts} sessions · Best: {actSummary.bestScore}%
-                          {actSummary.lastAttempt && ` · ${relativeTime(actSummary.lastAttempt)}`}
+                          {actSummary.totalSessions} sessions · Best: {actSummary.bestScore}%
+                          {actSummary.lastActivityAt && ` · ${relativeTime(actSummary.lastActivityAt)}`}
                         </p>
                       ) : (
                         <p className="text-xs text-gray-400 dark:text-gray-500">-- No data yet</p>

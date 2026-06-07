@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
+import { saveActivityScore } from '../services/activity-scores';
 
 interface DialogTurn {
   speaker: 'npc' | 'user';
@@ -62,6 +63,7 @@ export default function DialogPlayer() {
   const [lastTranscript, setLastTranscript] = useState('');
   const [turnScore, setTurnScore] = useState<number | null>(null);
   const synthRef = useRef(window.speechSynthesis);
+  const dialogScoreSavedRef = useRef(false);
 
   useEffect(() => {
     if (dialogId) {
@@ -149,6 +151,11 @@ export default function DialogPlayer() {
     ? Math.round(userResults.reduce((sum, r) => sum + (r.score ?? 0), 0) / userResults.length)
     : 0;
 
+  if (isComplete && !dialogScoreSavedRef.current) {
+    dialogScoreSavedRef.current = true;
+    saveActivityScore('conversation', avgScore, 100, { dialogId, turnsCompleted: userResults.length });
+  }
+
   return (
     <div className="max-w-2xl mx-auto">
       <div className="flex items-center gap-3 mb-6">
@@ -227,7 +234,7 @@ export default function DialogPlayer() {
           <p className="text-2xl font-bold mt-2 text-indigo-600">{avgScore}%</p>
           <p className="text-sm text-gray-500 mt-1">Average pronunciation score</p>
           <div className="flex gap-3 justify-center mt-4">
-            <button onClick={() => { setCurrentTurn(0); setResults([]); }} className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">
+            <button onClick={() => { setCurrentTurn(0); setResults([]); dialogScoreSavedRef.current = false; }} className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">
               Try Again
             </button>
             <button onClick={() => navigate('/conversations')} className="px-4 py-2 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200 rounded-lg hover:bg-gray-300">

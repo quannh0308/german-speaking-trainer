@@ -3,6 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { useExamProgress, type ExamAttempt } from '../hooks/useExamProgress';
 import { useTTS } from '../hooks/useTTS';
 import { useRecorder } from '../hooks/useRecorder';
+import { saveActivityScore } from '../services/activity-scores';
 const examModules = import.meta.glob('/data/exams/*.json', { eager: true }) as Record<string, any>;
 const allExams = Object.values(examModules).map((m: any) => m.default ?? m);
 
@@ -108,6 +109,7 @@ function ExamSession() {
       passed: (totalScore / totalMax) >= 0.6,
     };
     saveAttempt(attempt);
+    saveActivityScore('exam', totalScore, totalMax, { examId: examData.id, level: examData.level, passed: attempt.passed, sections: sectionScores });
     setResult(attempt);
   }, [answers, saveAttempt]);
 
