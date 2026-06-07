@@ -306,6 +306,19 @@ export default function SpeakingPlayer() {
       if (result.ipa) parts.unshift(`/${result.ipa}/`);
       if (result.partOfSpeech) parts.push(`(${result.partOfSpeech})`);
       setWordTranslation(parts.join(' '));
+      // Enrich vocabulary bank with Bedrock-quality translation
+      if (result.translation && result.translation !== word) {
+        const vocabRaw = localStorage.getItem('vocabulary_bank');
+        if (vocabRaw) {
+          const vocab = JSON.parse(vocabRaw);
+          const match = vocab.find((w: any) => w.german.toLowerCase() === word.toLowerCase());
+          if (match && (!match.english || match.english === '?')) {
+            match.english = result.translation;
+            if (result.ipa) match.ipa = result.ipa;
+            localStorage.setItem('vocabulary_bank', JSON.stringify(vocab));
+          }
+        }
+      }
     } catch (err) {
       console.error('[Translate] Failed:', err);
       setWordTranslation('(translation unavailable)');

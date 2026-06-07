@@ -149,3 +149,23 @@ These are write-through caches: write to both localStorage (instant UI) AND Dyna
 | `/translate` | POST | Translations (cache) + Bedrock (miss) |
 | `/tts` | POST | Polly → S3 |
 | `/sessions/{id}/analyze` | POST | Transcribe + SageMaker/Bedrock → Scores |
+
+---
+
+## Content Generation Guidelines
+
+When generating new content (lessons), each batch should include:
+
+1. **Varied tones** — not just one single tone. Rotate across: instructional, conversational, formal, informal, humorous, dramatic, motivational, factual, storytelling, poetic, sarcastic, philosophical, news, political, romantic
+2. **Varied voices** — rotate across Polly voices: Daniel, Vicki, Hannah (de-DE neural)
+3. **Varied difficulty** — mix of beginner (40%), intermediate (40%), advanced (20%)
+4. **Complete data unit** — each lesson generates ALL related data atomically:
+   - `data/content/{id}.json` — lesson with segments + word translations
+   - `data/exercises/{id}.json` — pre-generated practice exercises
+   - Grammar contribution (if applicable)
+   - Vocabulary entries (deduplicated)
+   - Audio (Polly, regeneratable)
+5. **Non-empty word translations** — every word in every segment MUST have a non-empty `english` field
+6. **English title** — every content item MUST have `englishTitle` field
+
+Tone and voice are stored as metadata on each content item (`tone`, `voiceId` fields).
