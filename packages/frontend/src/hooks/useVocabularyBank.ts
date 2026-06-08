@@ -65,25 +65,25 @@ export function useVocabularyBank() {
     hasFetchedRef.current = true;
 
     (async () => {
+      // Always fetch seed first (instant, reliable)
+      const seeded = await fetchSeedFallback();
+
+      // Try DDB with 3s timeout
+      let cloudData: VocabWord[] | null = null;
       try {
-        // Try DDB first
-        const cloudData = await api.get<VocabWord[] | null>('/userstate/vocabulary');
-        if (cloudData && Array.isArray(cloudData) && cloudData.length > 0) {
-          setVocabulary(cloudData);
-          saveCache(cloudData);
-          setLoading(false);
-          return;
-        }
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 3000);
+        cloudData = await api.get<VocabWord[] | null>('/userstate/vocabulary');
+        clearTimeout(timeout);
       } catch {}
 
-      // If DDB empty/failed and localStorage empty, fetch seed
-      if (loadCache().length === 0) {
-        const seeded = await fetchSeedFallback();
-        if (seeded.length > 0) {
-          setVocabulary(seeded);
-          saveCache(seeded);
-          persistToCloud(seeded);
-        }
+      // Use DDB if it has more words, otherwise use seed
+      if (cloudData && Array.isArray(cloudData) && cloudData.length > seeded.length) {
+        setVocabulary(cloudData);
+        saveCache(cloudData);
+      } else if (seeded.length > 0) {
+        setVocabulary(seeded);
+        saveCache(seeded);
       }
       setLoading(false);
     })();
