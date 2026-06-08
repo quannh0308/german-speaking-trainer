@@ -6,32 +6,38 @@
   },
   {
     "german": "Abenteuer.",
-    "english": "he(compound)",
+    "english": "adventure",
     "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "Aber",
+    "english": "but",
+    "partOfSpeech": "conjunction",
+    "contentId": "v2-culture-76b8eb53"
   },
   {
     "german": "abfahren",
     "english": "to depart",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "abholen",
     "english": "to pick up",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "absagen",
     "english": "to cancel",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "abschließen",
     "english": "to lock/conclude",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "absetzen?",
@@ -39,15 +45,25 @@
     "contentId": "v3-finance-b3946f59"
   },
   {
+    "german": "Abwasch",
+    "english": "dishwashing",
+    "contentId": "v3-housing-0ceca908"
+  },
+  {
     "german": "abzugeben.",
-    "english": "to give(compound)",
+    "english": "to give away",
     "contentId": "v3-education-a3170519"
   },
   {
     "german": "acht",
     "english": "eight",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "achten",
+    "english": "to pay attention",
+    "contentId": "v3-education-2099a5bc"
   },
   {
     "german": "achthundert",
@@ -55,9 +71,24 @@
     "contentId": "v3-housing-063a3e0c"
   },
   {
+    "german": "achtzehn",
+    "english": "eighteen",
+    "contentId": "v3-emergencies-947de8f6"
+  },
+  {
+    "german": "Adresse",
+    "english": "address",
+    "contentId": "v3-healthcare-07641a4c"
+  },
+  {
     "german": "Alle",
     "english": "All",
     "contentId": "sample-political-001"
+  },
+  {
+    "german": "allen",
+    "english": "all",
+    "contentId": "v3-transportation-263b52e7"
   },
   {
     "german": "alles",
@@ -70,13 +101,24 @@
     "contentId": "v3-shopping-75e32bcd"
   },
   {
+    "german": "alt",
+    "english": "old",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
     "german": "alt.",
     "english": "old",
     "contentId": "v3-healthcare-68eb4f9d"
   },
   {
+    "german": "alte",
+    "english": "Old",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
     "german": "alter",
-    "english": "he(compound)",
+    "english": "age",
     "contentId": "v3-transportation-20e00a07"
   },
   {
@@ -97,8 +139,8 @@
   {
     "german": "anfangen",
     "english": "to start",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Angebot",
@@ -106,10 +148,20 @@
     "contentId": "v3-shopping-75e32bcd"
   },
   {
+    "german": "angegossen",
+    "english": "watered",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
     "german": "ankommen",
     "english": "to arrive",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Anlage",
+    "english": "facility",
+    "contentId": "v3-finance-315af3fc"
   },
   {
     "german": "Anlagemöglichkeit.",
@@ -124,8 +176,8 @@
   {
     "german": "anrufen",
     "english": "to call (phone)",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "anrufen.",
@@ -138,15 +190,21 @@
     "contentId": "v3-relationships-a69192f6"
   },
   {
-    "german": "anziehen",
-    "english": "to put on/dress",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "german": "Anzeige",
+    "english": "display",
+    "contentId": "v3-emergencies-947de8f6"
   },
   {
-    "german": "Arbeit?",
-    "english": "work",
-    "contentId": "v3-transportation-34e5af74"
+    "german": "anziehen",
+    "english": "to put on/dress",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Arbeit",
+    "english": "the work",
+    "partOfSpeech": "noun",
+    "contentId": "easy-political-0ed448a9"
   },
   {
     "german": "Arbeit.",
@@ -154,20 +212,30 @@
     "contentId": "v3-finance-1d52ad70"
   },
   {
+    "german": "Arbeit?",
+    "english": "work",
+    "contentId": "v3-transportation-34e5af74"
+  },
+  {
+    "german": "arbeiten",
+    "english": "to work",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
     "german": "arbeiten?",
     "english": "arbeiten",
     "contentId": "v3-workplace-54036bb6"
   },
   {
-    "german": "Arbeitnehmer",
-    "english": "he(compound)",
-    "contentId": "v3-workplace-c141d7d8"
+    "german": "arbeitet",
+    "english": "to work",
+    "contentId": "v3-healthcare-4f7b37d9"
   },
   {
-    "german": "ärgern",
-    "english": "to annoy",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "german": "Arbeitnehmer",
+    "english": "employee",
+    "contentId": "v3-workplace-c141d7d8"
   },
   {
     "german": "Art.",
@@ -175,9 +243,24 @@
     "contentId": "v3-hobbies-1e4a4d8d"
   },
   {
+    "german": "Artikel",
+    "english": "item",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
     "german": "Arzt",
     "english": "doctor",
     "contentId": "v3-healthcare-17f7b04f"
+  },
+  {
+    "german": "Atemzug",
+    "english": "breath",
+    "contentId": "v3-healthcare-646c32d5"
+  },
+  {
+    "german": "auch",
+    "english": "also",
+    "contentId": "sample-daily-001"
   },
   {
     "german": "auf",
@@ -192,32 +275,38 @@
   {
     "german": "aufgeregt",
     "english": "excited",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "aufhören",
     "english": "to stop",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "aufräumen",
     "english": "to tidy up",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "aufstehen",
     "english": "to get up",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "aufwachen",
     "english": "to wake up",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Auge",
+    "english": "the eye",
+    "partOfSpeech": "noun",
+    "contentId": "v2-culture-ae85a0b2"
   },
   {
     "german": "aus!",
@@ -230,10 +319,20 @@
     "contentId": "v3-finance-8a5f01b5"
   },
   {
+    "german": "Ausbildungssystem",
+    "english": "training system",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "Ausgaben",
+    "english": "expenses",
+    "contentId": "v3-finance-b3946f59"
+  },
+  {
     "german": "ausgeben",
     "english": "to spend (money)",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "ausgedacht?",
@@ -242,20 +341,19 @@
   },
   {
     "german": "ausgegeben.",
-    "english": "to give(compound)",
+    "english": "To spend",
     "contentId": "v3-finance-1d52ad70"
+  },
+  {
+    "german": "ausgeglichen",
+    "english": "balanced",
+    "contentId": "v3-workplace-c141d7d8"
   },
   {
     "german": "ausprobieren",
     "english": "to try out",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
-  },
-  {
-    "german": "außerdem",
-    "english": "besides/moreover",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "aussieht.",
@@ -263,10 +361,15 @@
     "contentId": "v3-hobbies-1e4a4d8d"
   },
   {
+    "german": "Ausstellungsstücke",
+    "english": "exhibition pieces",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
     "german": "ausziehen",
     "english": "to take off/undress",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Auto",
@@ -289,14 +392,30 @@
     "contentId": "v3-transportation-31d9ae6b"
   },
   {
+    "german": "außerdem",
+    "english": "besides/moreover",
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
+  },
+  {
     "german": "Bahnhof?",
     "english": "bahnhof",
     "contentId": "v3-transportation-eb0ffa24"
   },
   {
+    "german": "bald",
+    "english": "soon",
+    "contentId": "v3-relationships-804d3fb1"
+  },
+  {
     "german": "Balkon",
     "english": "balcony",
     "contentId": "v3-housing-063a3e0c"
+  },
+  {
+    "german": "Band",
+    "english": "volume",
+    "contentId": "v3-hobbies-d120279a"
   },
   {
     "german": "Bank.",
@@ -319,21 +438,51 @@
     "contentId": "v3-workplace-0bc82041"
   },
   {
+    "german": "beglaubigte",
+    "english": "certified",
+    "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "beide",
+    "english": "both",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
+    "german": "Beine",
+    "english": "legs",
+    "contentId": "v3-hobbies-502eb979"
+  },
+  {
+    "german": "Beispiel",
+    "english": "example",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
     "german": "bekam.",
     "english": "bekam",
     "contentId": "v3-finance-1d52ad70"
   },
   {
+    "german": "beliebteste",
+    "english": "most popular",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
     "german": "benutzen",
     "english": "to use",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "benötigen",
+    "english": "to need",
+    "contentId": "v3-education-8c6d7cab"
   },
   {
     "german": "bequem",
     "english": "comfortable",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Beratung.",
@@ -341,21 +490,26 @@
     "contentId": "v3-healthcare-ff8b4cbb"
   },
   {
+    "german": "Bereitschaftsdienst",
+    "english": "on-call duty",
+    "contentId": "v3-emergencies-2c580502"
+  },
+  {
     "german": "beruflich",
-    "english": "I(compound)",
+    "english": "professional",
     "contentId": "v3-relationships-0ca32635"
   },
   {
     "german": "berühmt",
     "english": "famous",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "beschreiben",
     "english": "to describe",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "beschützen.",
@@ -365,17 +519,17 @@
   {
     "german": "besonders",
     "english": "especially",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "besser",
-    "english": "he(compound)",
+    "english": "better",
     "contentId": "v3-shopping-b530030e"
   },
   {
     "german": "besser.",
-    "english": "he(compound)",
+    "english": "better",
     "contentId": "v3-workplace-09edb253"
   },
   {
@@ -384,21 +538,36 @@
     "contentId": "v3-education-19b6fcc4"
   },
   {
+    "german": "beste",
+    "english": "best",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
     "german": "bestehen.",
     "english": "bestehen",
     "contentId": "v3-education-8c6d7cab"
   },
   {
+    "german": "besteht",
+    "english": "consists",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "bestelle",
+    "english": "to order",
+    "contentId": "v3-shopping-56191fe6"
+  },
+  {
     "german": "bestellen",
     "english": "to order",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "besuchen",
     "english": "to visit",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "besuchte.",
@@ -411,8 +580,24 @@
     "contentId": "v3-housing-063a3e0c"
   },
   {
+    "german": "Bett",
+    "english": "the bed",
+    "partOfSpeech": "noun",
+    "contentId": "v2-travel-dd3ccb27"
+  },
+  {
+    "german": "bewegt",
+    "english": "moved",
+    "contentId": "v3-healthcare-07641a4c"
+  },
+  {
+    "german": "Bewegung",
+    "english": "movement",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
     "german": "Bewerbungsfrist",
-    "english": "is(compound)",
+    "english": "application deadline",
     "contentId": "v3-education-8c6d7cab"
   },
   {
@@ -427,12 +612,28 @@
   },
   {
     "german": "Bezüglich",
-    "english": "I(compound)",
+    "english": "Regarding",
     "contentId": "v3-workplace-007ae60e"
   },
   {
+    "german": "Bier",
+    "english": "beer",
+    "contentId": "v3-housing-0ceca908"
+  },
+  {
+    "german": "bieten",
+    "english": "to offer",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "Bild",
+    "english": "the picture",
+    "partOfSpeech": "noun",
+    "contentId": "v2-culture-ae85a0b2"
+  },
+  {
     "german": "Bilder",
-    "english": "he(compound)",
+    "english": "pictures",
     "contentId": "v3-transportation-84b8b8d5"
   },
   {
@@ -441,14 +642,30 @@
     "contentId": "v3-transportation-a77c775f"
   },
   {
+    "german": "billig",
+    "english": "cheap",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
     "german": "bin",
     "english": "am",
     "contentId": "v3-healthcare-f5e8ca2b"
   },
   {
+    "german": "bis",
+    "english": "until",
+    "contentId": "v3-education-a3170519"
+  },
+  {
     "german": "bisher",
-    "english": "he(compound)",
+    "english": "so far",
     "contentId": "v3-relationships-24b0a718"
+  },
+  {
+    "german": "bisschen",
+    "english": "a little",
+    "contentId": "v3-healthcare-4f7b37d9"
   },
   {
     "german": "bitte",
@@ -456,15 +673,57 @@
     "contentId": "sample-daily-001"
   },
   {
+    "german": "bitten",
+    "english": "to ask/request",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
     "german": "blau",
     "english": "blue",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "bleibe",
+    "english": "to stay",
+    "contentId": "v3-healthcare-07641a4c"
+  },
+  {
+    "german": "Bleiben",
+    "english": "to stay",
+    "contentId": "v3-emergencies-2363ad80"
+  },
+  {
+    "german": "bleibt",
+    "english": "To remain",
+    "contentId": "v3-finance-4d9d5734"
+  },
+  {
+    "german": "blinkt",
+    "english": "To blink",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "Blume",
+    "english": "the flower",
+    "partOfSpeech": "noun",
+    "contentId": "easy-science-d831627e"
+  },
+  {
+    "german": "Boden",
+    "english": "floor",
+    "contentId": "v3-emergencies-fd76ab07"
   },
   {
     "german": "Bohrer",
-    "english": "he(compound)",
+    "english": "drill",
     "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "bot",
+    "english": "To offer",
+    "contentId": "v3-relationships-44114328"
   },
   {
     "german": "brauchst.",
@@ -474,19 +733,29 @@
   {
     "german": "braun",
     "english": "brown",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "breit",
     "english": "wide/broad",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "brennen.",
     "english": "brennen",
     "contentId": "v3-hobbies-502eb979"
+  },
+  {
+    "german": "Bringen",
+    "english": "to bring",
+    "contentId": "v3-finance-3e8a1941"
+  },
+  {
+    "german": "bringt",
+    "english": "brings",
+    "contentId": "v3-education-5817d5d9"
   },
   {
     "german": "Brot",
@@ -507,6 +776,22 @@
     "german": "Budget.",
     "english": "budget",
     "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "Bundestag",
+    "english": "German parliament",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "bunten",
+    "english": "colorful",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
+    "german": "böse",
+    "english": "angry/evil",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Bürger",
@@ -544,10 +829,15 @@
     "contentId": "v3-workplace-1ad3662f"
   },
   {
+    "german": "Dank",
+    "english": "thanks",
+    "contentId": "v3-housing-e7ee298c"
+  },
+  {
     "german": "dankbar",
     "english": "grateful",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Danke",
@@ -566,326 +856,445 @@
   },
   {
     "german": "darüber.",
-    "english": "he(compound)",
+    "english": "about it",
     "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "das Auge",
+    "english": "the eye",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Badezimmer",
     "english": "the bathroom",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Bein",
     "english": "the leg",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Bett",
+    "english": "the bed",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Bier",
     "english": "the beer",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Bild",
+    "english": "the picture",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Blatt",
     "english": "the leaf",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Blut",
     "english": "the blood",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Brot",
     "english": "the bread",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Büro",
     "english": "the office",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Dach",
     "english": "the roof",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Ei",
     "english": "the egg",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Eis",
     "english": "the ice cream",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Ende",
+    "english": "the end",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Fahrrad",
     "english": "the bicycle",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Fenster",
+    "english": "the window",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Feuer",
+    "english": "the fire",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Fieber",
     "english": "the fever",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Fleisch",
     "english": "the meat",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Flugzeug",
     "english": "the airplane",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Gehalt",
     "english": "the salary",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Gehirn",
     "english": "the brain",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Geld",
+    "english": "the money",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Gemüse",
     "english": "the vegetables",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Gesicht",
+    "english": "the face",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Glas",
     "english": "the glass",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Gleis",
     "english": "the platform/track",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Glück",
     "english": "the happiness/luck",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Gras",
     "english": "the grass",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
-  },
-  {
-    "german": "das Hähnchen",
-    "english": "the chicken",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Handy",
     "english": "the mobile phone",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Haus",
+    "english": "the house",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Hemd",
     "english": "the shirt",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Hähnchen",
+    "english": "the chicken",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Jahr",
+    "english": "the year",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Kaufhaus",
     "english": "the department store",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Kino",
     "english": "the cinema",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Kleid",
     "english": "the dress",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Knie",
     "english": "the knee",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Land",
+    "english": "the country/land",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Leben",
+    "english": "the life",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Medikament",
     "english": "the medication",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Meer",
+    "english": "the sea",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Messer",
     "english": "the knife",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Mitleid",
     "english": "the sympathy",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Obst",
     "english": "the fruit",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Ohr",
     "english": "the ear",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
-  },
-  {
-    "german": "das Öl",
-    "english": "the oil",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Passwort",
     "english": "the password",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Pferd",
     "english": "the horse",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Problem",
+    "english": "the problem",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Rathaus",
     "english": "the town hall",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Regal",
     "english": "the shelf",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Rezept",
     "english": "the prescription/recipe",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Salz",
     "english": "the salt",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Schiff",
     "english": "the ship",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Schlafzimmer",
     "english": "the bedroom",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Schloss",
     "english": "the castle",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Schwein",
     "english": "the pig",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Schwimmbad",
     "english": "the swimming pool",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Spiel",
+    "english": "the game",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Studium",
     "english": "the studies (university)",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Stück",
+    "english": "the piece",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Telefon",
+    "english": "the telephone",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Trinkgeld",
     "english": "the tip",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Verständnis",
     "english": "the understanding",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Vertrauen",
     "english": "the trust",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Vorstellungsgespräch",
     "english": "the job interview",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Wohnzimmer",
     "english": "the living room",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Wort",
+    "english": "the word",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Wörterbuch",
     "english": "the dictionary",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "das Zeugnis",
     "english": "the certificate/report",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Zimmer",
+    "english": "the room",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "das Öl",
+    "english": "the oil",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Date",
+    "english": "date (appointment)",
+    "contentId": "v3-relationships-853c8e26"
   },
   {
     "german": "dauern.",
@@ -908,670 +1317,812 @@
     "contentId": "v3-housing-062467bb"
   },
   {
+    "german": "deine",
+    "english": "your",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "denken",
+    "english": "to think",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Der",
+    "english": "The",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "der Anfang",
+    "english": "the beginning",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
     "german": "der Anzug",
     "english": "the suit",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Apfel",
     "english": "the apple",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
-    "german": "der Ärger",
-    "english": "the anger/annoyance",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "german": "der Arzt",
+    "english": "the doctor",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Aufzug",
     "english": "the elevator",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Ausgang",
     "english": "the exit",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Bahnhof",
+    "english": "the train station",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Bauch",
     "english": "the belly/stomach",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Berg",
+    "english": "the mountain",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Beruf",
     "english": "the profession",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Bildschirm",
     "english": "the screen",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Blitz",
     "english": "the lightning",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Bruder",
+    "english": "the brother",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Chef",
     "english": "the boss",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Cousin",
     "english": "the cousin (m)",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Dezember",
     "english": "December",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Dienstag",
     "english": "Tuesday",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Donner",
     "english": "the thunder",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Donnerstag",
     "english": "Thursday",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Drucker",
     "english": "the printer",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Ehemann",
     "english": "the husband",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Eingang",
     "english": "the entrance",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Fahrplan",
     "english": "the timetable",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Februar",
     "english": "February",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Fehler",
     "english": "the mistake",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Film",
+    "english": "the film/movie",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Fisch",
     "english": "the fish",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Flughafen",
+    "english": "the airport",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Flur",
     "english": "the hallway",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Fluss",
     "english": "the river",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Freitag",
     "english": "Friday",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Freund",
+    "english": "the friend",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Friedhof",
     "english": "the cemetery",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Frühling",
     "english": "spring",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Fuß",
+    "english": "the foot",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Führerschein",
     "english": "the drivers license",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Großvater",
     "english": "the grandfather",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Gürtel",
     "english": "the belt",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Hals",
     "english": "the neck/throat",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Herbst",
     "english": "autumn/fall",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Herd",
     "english": "the stove",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Honig",
     "english": "the honey",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Hund",
+    "english": "the dog",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Husten",
     "english": "the cough",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Hut",
     "english": "the hat",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Januar",
     "english": "January",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Juli",
     "english": "July",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Junge",
     "english": "the boy",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Juni",
     "english": "June",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Kaffee",
     "english": "the coffee",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
-  },
-  {
-    "german": "der Käse",
-    "english": "the cheese",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Keller",
     "english": "the basement",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Knoblauch",
     "english": "the garlic",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Knochen",
     "english": "the bone",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Kollege",
     "english": "the colleague",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Kopf",
+    "english": "the head",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Krankenwagen",
     "english": "the ambulance",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Kuchen",
     "english": "the cake",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
-  },
-  {
-    "german": "der Kühlschrank",
-    "english": "the refrigerator",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Kurs",
     "english": "the course",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Käse",
+    "english": "the cheese",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Kühlschrank",
+    "english": "the refrigerator",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Lebenslauf",
     "english": "the resume/CV",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Lehrer",
+    "english": "the teacher",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Löffel",
     "english": "the spoon",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Magen",
     "english": "the stomach",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Mai",
     "english": "May",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Mantel",
     "english": "the coat",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
-    "german": "der März",
-    "english": "March",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "german": "der Markt",
+    "english": "the market",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Mittwoch",
     "english": "Wednesday",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Monat",
     "english": "the month",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Mond",
     "english": "the moon",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Montag",
     "english": "Monday",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Mund",
     "english": "the mouth",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der März",
+    "english": "March",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Nachbar",
     "english": "the neighbor",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Name",
+    "english": "the name",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Nebel",
     "english": "the fog",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Neffe",
     "english": "the nephew",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Notfall",
     "english": "the emergency",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Oktober",
     "english": "October",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Onkel",
     "english": "the uncle",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Parkplatz",
     "english": "the parking lot",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Pfeffer",
     "english": "the pepper",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Platz",
+    "english": "the place/square",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Pullover",
     "english": "the sweater",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Regenbogen",
     "english": "the rainbow",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Reis",
     "english": "the rice",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Respekt",
     "english": "the respect",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Rock",
     "english": "the skirt",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Rücken",
     "english": "the back",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Saft",
     "english": "the juice",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Salat",
     "english": "the salad",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Samstag",
     "english": "Saturday",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Satz",
     "english": "the sentence",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Schal",
     "english": "the scarf",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Schinken",
     "english": "the ham",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Schlüssel",
+    "english": "the key",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Schnee",
     "english": "the snow",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Schnupfen",
     "english": "the runny nose",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Schrank",
     "english": "the cupboard/wardrobe",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Schuh",
     "english": "the shoe",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der See",
     "english": "the lake",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Sohn",
+    "english": "the son",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Sommer",
     "english": "summer",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Sonntag",
     "english": "Sunday",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Spiegel",
     "english": "the mirror",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Spielplatz",
     "english": "the playground",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Stein",
     "english": "the stone",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Stern",
     "english": "the star",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Strand",
     "english": "the beach",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Strom",
     "english": "the electricity",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Sturm",
     "english": "the storm",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Supermarkt",
     "english": "the supermarket",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Tag",
+    "english": "the day",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Tee",
     "english": "the tea",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Teller",
     "english": "the plate",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Teppich",
     "english": "the carpet",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Termin",
     "english": "the appointment",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Tisch",
+    "english": "the table",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Tod",
+    "english": "the death",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Umzug",
     "english": "the move (house)",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Vater",
+    "english": "the father",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Verband",
     "english": "the bandage",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Vermieter",
     "english": "the landlord",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Vogel",
     "english": "the bird",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Wald",
     "english": "the forest",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Wein",
     "english": "the wine",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Wortschatz",
     "english": "the vocabulary",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Zahn",
     "english": "the tooth",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Zahnarzt",
     "english": "the dentist",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "der Zucker",
     "english": "the sugar",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "der Ärger",
+    "english": "the anger/annoyance",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "deswegen",
     "english": "therefore",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "Deutsch",
@@ -1584,710 +2135,886 @@
     "contentId": "v3-education-de4d4f3b"
   },
   {
+    "german": "Deutschen",
+    "english": "Germans",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
     "german": "Deutschland",
     "english": "Germany",
     "contentId": "sample-political-001"
   },
   {
+    "german": "Deutschlandticket",
+    "english": "Germany ticket",
+    "contentId": "v3-transportation-263b52e7"
+  },
+  {
     "german": "Deutschlehrer",
-    "english": "he(compound)",
+    "english": "German teacher",
     "contentId": "v3-education-2099a5bc"
   },
   {
     "german": "dick",
     "english": "thick/fat",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Die",
+    "english": "It",
+    "contentId": "sample-daily-001"
   },
   {
     "german": "die Ampel",
     "english": "the traffic light",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Angst",
     "english": "the fear",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Antwort",
+    "english": "the answer",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Apotheke",
     "english": "the pharmacy",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Aufgabe",
     "english": "the task/assignment",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Aufregung",
     "english": "the excitement",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Ausbildung",
     "english": "the training/education",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Aussprache",
     "english": "the pronunciation",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
-  },
-  {
-    "german": "die Bäckerei",
-    "english": "the bakery",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Banane",
     "english": "the banana",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Bedeutung",
     "english": "the meaning",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Besprechung",
     "english": "the meeting",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Bewerbung",
     "english": "the application",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Beziehung",
     "english": "the relationship",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Bibliothek",
     "english": "the library",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Blume",
+    "english": "the flower",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Brille",
     "english": "the glasses",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Brust",
     "english": "the chest",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Brücke",
+    "english": "the bridge",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Bäckerei",
+    "english": "the bakery",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Cousine",
     "english": "the cousin (f)",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Dusche",
     "english": "the shower",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die E-Mail",
     "english": "the email",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Ehefrau",
     "english": "the wife",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Eifersucht",
     "english": "the jealousy",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Einsamkeit",
     "english": "the loneliness",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Eltern",
     "english": "the parents",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Enttäuschung",
     "english": "the disappointment",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Erdbeere",
     "english": "the strawberry",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Erde",
+    "english": "the earth",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Erfahrung",
     "english": "the experience",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Erkältung",
     "english": "the cold (illness)",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Fabrik",
     "english": "the factory",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Fahrkarte",
     "english": "the ticket (transport)",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Familie",
+    "english": "the family",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Feuerwehr",
     "english": "the fire department",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Flasche",
     "english": "the bottle",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Freude",
     "english": "the joy",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Freundschaft",
     "english": "the friendship",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Gabel",
     "english": "the fork",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Geduld",
     "english": "the patience",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Geschwister",
     "english": "the siblings",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Gesundheit",
     "english": "the health",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Grammatik",
     "english": "the grammar",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Großmutter",
     "english": "the grandmother",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Gurke",
     "english": "the cucumber",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Haltestelle",
     "english": "the bus stop",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Hand",
+    "english": "the hand",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Handschuhe",
     "english": "the gloves",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Hausaufgabe",
     "english": "the homework",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Haut",
     "english": "the skin",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Heizung",
     "english": "the heating",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Hoffnung",
     "english": "the hope",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Hose",
     "english": "the pants",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Insel",
     "english": "the island",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Jacke",
     "english": "the jacket",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Kartoffel",
     "english": "the potato",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Katze",
+    "english": "the cat",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Kirche",
+    "english": "the church",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Kirsche",
     "english": "the cherry",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Kopfschmerzen",
     "english": "the headache",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Krankenschwester",
     "english": "the nurse",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Krankheit",
     "english": "the illness",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Krawatte",
     "english": "the tie",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Kuh",
     "english": "the cow",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Lampe",
     "english": "the lamp",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Langeweile",
     "english": "the boredom",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Lippe",
     "english": "the lip",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
-  },
-  {
-    "german": "die Lösung",
-    "english": "the solution",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Lunge",
     "english": "the lung",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Lösung",
+    "english": "the solution",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Marmelade",
     "english": "the jam",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Maus",
     "english": "the mouse",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Metzgerei",
     "english": "the butcher shop",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Miete",
     "english": "the rent",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Milch",
     "english": "the milk",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Musik",
+    "english": "the music",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Mutter",
+    "english": "the mother",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Möbel",
     "english": "the furniture",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Mütze",
     "english": "the cap/beanie",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Nachricht",
     "english": "the message/news",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Nase",
     "english": "the nose",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Nichte",
     "english": "the niece",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Nudeln",
     "english": "the noodles/pasta",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Operation",
     "english": "the operation/surgery",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Polizei",
     "english": "the police",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Prüfung",
     "english": "the exam",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Rechnung",
     "english": "the bill/invoice",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Regel",
     "english": "the rule",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Reise",
+    "english": "the journey",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Schokolade",
     "english": "the chocolate",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Schule",
+    "english": "the school",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Schulter",
     "english": "the shoulder",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Seite",
+    "english": "the side/page",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Sekunde",
     "english": "the second",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Socke",
     "english": "the sock",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Sonne",
+    "english": "the sun",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Sorge",
     "english": "the worry",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Soße",
     "english": "the sauce",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Sprache",
+    "english": "the language",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Spritze",
     "english": "the injection",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Stadt",
+    "english": "the city",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Stelle",
     "english": "the job/position",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Straße",
+    "english": "the street",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Straßenbahn",
     "english": "the tram",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Stunde",
     "english": "the hour",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Suppe",
     "english": "the soup",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Tablette",
     "english": "the pill/tablet",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Tankstelle",
     "english": "the gas station",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Tante",
     "english": "the aunt",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Tasche",
     "english": "the bag/pocket",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Tasse",
     "english": "the cup",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Tastatur",
     "english": "the keyboard",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Tochter",
+    "english": "the daughter",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Toilette",
     "english": "the toilet",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Tomate",
     "english": "the tomato",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Treppe",
     "english": "the stairs",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die U-Bahn",
     "english": "the subway",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
-    "german": "die Überraschung",
-    "english": "the surprise",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
-  },
-  {
-    "german": "die Übung",
-    "english": "the exercise",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "german": "die Uhr",
+    "english": "the clock/watch",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Universität",
     "english": "the university",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Untersuchung",
     "english": "the examination",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Unterwäsche",
     "english": "the underwear",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Versicherung",
     "english": "the insurance",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Verspätung",
     "english": "the delay",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Waschmaschine",
     "english": "the washing machine",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Webseite",
     "english": "the website",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Welt",
+    "english": "the world",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Werkstatt",
     "english": "the workshop",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Woche",
     "english": "the week",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Wohnung",
     "english": "the apartment",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Wolke",
     "english": "the cloud",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Wurst",
     "english": "the sausage",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Wüste",
     "english": "the desert",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Zeit",
+    "english": "the time",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Zufriedenheit",
     "english": "the satisfaction",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
   },
   {
     "german": "die Zwiebel",
     "english": "the onion",
-    "contentId": "dictionary",
-    "partOfSpeech": "noun"
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Überraschung",
+    "english": "the surprise",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "die Übung",
+    "english": "the exercise",
+    "partOfSpeech": "noun",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Diebstahls",
+    "english": "theft",
+    "contentId": "v3-emergencies-947de8f6"
+  },
+  {
+    "german": "Dienstag",
+    "english": "Tuesday",
+    "contentId": "v3-hobbies-63b14077"
+  },
+  {
+    "german": "diese",
+    "english": "This",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "diesen",
+    "english": "This",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
+    "german": "dieses",
+    "english": "this",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "dir",
+    "english": "you",
+    "contentId": "v3-finance-4c7eaee6"
+  },
+  {
+    "german": "dokumentiert",
+    "english": "documented",
+    "contentId": "v3-workplace-c141d7d8"
   },
   {
     "german": "Donnerstag.",
@@ -2307,8 +3034,8 @@
   {
     "german": "dreißig",
     "english": "thirty",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "drin!",
@@ -2318,13 +3045,18 @@
   {
     "german": "drucken",
     "english": "to print",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Drucker",
-    "english": "he(compound)",
+    "english": "printer",
     "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "Drücken",
+    "english": "to press",
+    "contentId": "v3-transportation-a77c775f"
   },
   {
     "german": "du?",
@@ -2332,22 +3064,44 @@
     "contentId": "v3-education-de4d4f3b"
   },
   {
-    "german": "dünn",
-    "english": "thin",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "german": "duale",
+    "english": "dual",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "durch",
+    "english": "through",
+    "partOfSpeech": "preposition",
+    "contentId": "easy-sports-260eb066"
+  },
+  {
+    "german": "durchschnittliche",
+    "english": "average",
+    "contentId": "v3-relationships-0c397059"
   },
   {
     "german": "durstig",
     "english": "thirsty",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "duschen",
     "english": "to shower",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "dünn",
+    "english": "thin",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "dürfen",
+    "english": "to be allowed to",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "E-Mail",
@@ -2360,10 +3114,15 @@
     "contentId": "v3-healthcare-3e152610"
   },
   {
+    "german": "echtes",
+    "english": "Genuine",
+    "contentId": "v3-shopping-fc19dc45"
+  },
+  {
     "german": "eckig",
     "english": "angular/square",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "effizient.",
@@ -2371,22 +3130,52 @@
     "contentId": "v3-relationships-853c8e26"
   },
   {
+    "german": "egal",
+    "english": "regardless",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
     "german": "ehrlich",
     "english": "honest",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "eifersüchtig",
     "english": "jealous",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "eigene",
+    "english": "own",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "eigenen",
+    "english": "own",
+    "contentId": "v3-housing-9eb1fd44"
   },
   {
     "german": "eigentlich",
     "english": "actually",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "ein",
+    "english": "a",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "eine",
+    "english": "a",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "einen",
+    "english": "one",
+    "contentId": "sample-daily-001"
   },
   {
     "german": "Eingang.",
@@ -2399,33 +3188,68 @@
     "contentId": "v3-hobbies-b6e90399"
   },
   {
+    "german": "eingetragene",
+    "english": "Registered",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
     "german": "eingezogen.",
     "english": "eingezogen",
     "contentId": "v3-housing-e7ee298c"
   },
   {
+    "german": "Eingriff",
+    "english": "intervention",
+    "contentId": "v3-healthcare-3e152610"
+  },
+  {
+    "german": "einhundertzwanzig",
+    "english": "one hundred twenty",
+    "contentId": "v3-transportation-24184569"
+  },
+  {
     "german": "einkaufen",
     "english": "to shop",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Einkaufswagen",
+    "english": "shopping cart",
+    "contentId": "v3-shopping-c2b9fc63"
   },
   {
     "german": "einladen",
     "english": "to invite",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "einmal",
+    "english": "once",
+    "contentId": "v3-healthcare-5d95aa94"
   },
   {
     "german": "eins",
     "english": "one",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "einschlafen",
     "english": "to fall asleep",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "einunddreißigste",
+    "english": "thirty-first",
+    "contentId": "v3-finance-b3946f59"
+  },
+  {
+    "german": "Einzelfahrkarte",
+    "english": "single ticket",
+    "contentId": "v3-transportation-a77c775f"
   },
   {
     "german": "Eis.",
@@ -2435,24 +3259,39 @@
   {
     "german": "elf",
     "english": "eleven",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Email",
+    "english": "email",
+    "contentId": "v3-workplace-af570e25"
   },
   {
     "german": "empfehlen",
     "english": "to recommend",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Ende",
+    "english": "end",
+    "contentId": "v3-transportation-20e00a07"
   },
   {
     "german": "Endlich",
-    "english": "I(compound)",
+    "english": "finally",
     "contentId": "v3-housing-9eb1fd44"
   },
   {
     "german": "endlich.",
-    "english": "I(compound)",
+    "english": "finally",
     "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "energetische",
+    "english": "energetic",
+    "contentId": "v3-housing-2b431bf2"
   },
   {
     "german": "Energie.",
@@ -2460,16 +3299,31 @@
     "contentId": "v3-shopping-b530030e"
   },
   {
+    "german": "Energieausweis",
+    "english": "energy certificate",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
     "german": "eng",
     "english": "narrow/tight",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Engagement",
+    "english": "commitment",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
+    "german": "entdeckte",
+    "english": "discovered",
+    "contentId": "v3-education-2099a5bc"
   },
   {
     "german": "entschuldigen",
     "english": "to excuse/apologize",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Entschuldigung,",
@@ -2477,10 +3331,15 @@
     "contentId": "v3-transportation-eb0ffa24"
   },
   {
+    "german": "Entschädigung",
+    "english": "compensation",
+    "contentId": "v3-transportation-24184569"
+  },
+  {
     "german": "enttäuscht",
     "english": "disappointed",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "entwendet.",
@@ -2495,13 +3354,23 @@
   {
     "german": "entwickeln",
     "english": "to develop",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Epochen?",
     "english": "epochen",
     "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "Erde",
+    "english": "earth",
+    "contentId": "v3-healthcare-646c32d5"
+  },
+  {
+    "german": "ereignete",
+    "english": "occurred",
+    "contentId": "v3-emergencies-947de8f6"
   },
   {
     "german": "Ergebnis.",
@@ -2514,9 +3383,9 @@
     "contentId": "v3-workplace-e9996aad"
   },
   {
-    "german": "erkältet.",
-    "english": "erkältet",
-    "contentId": "v3-healthcare-f5e8ca2b"
+    "german": "Erinnerungen",
+    "english": "memories",
+    "contentId": "v3-housing-8ae149b9"
   },
   {
     "german": "erkennst.",
@@ -2524,14 +3393,20 @@
     "contentId": "v3-relationships-9d063fce"
   },
   {
+    "german": "erklären",
+    "english": "to explain",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "erkältet.",
+    "english": "erkältet",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
     "german": "erlaubt.",
     "english": "erlaubt",
     "contentId": "v3-housing-e8b4900c"
-  },
-  {
-    "german": "eröffnen",
-    "english": "open",
-    "contentId": "v3-finance-15df88f3"
   },
   {
     "german": "erreichbar.",
@@ -2539,9 +3414,25 @@
     "contentId": "v3-emergencies-2c580502"
   },
   {
+    "german": "erreichen",
+    "english": "to reach/achieve",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
     "german": "Ersatzschlüssel?",
     "english": "ersatzschlüssel",
     "contentId": "v3-emergencies-d91c5e08"
+  },
+  {
+    "german": "Ersparnisse",
+    "english": "Savings",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "erst",
+    "english": "first",
+    "contentId": "v3-education-6f042cd9"
   },
   {
     "german": "erstatten.",
@@ -2556,13 +3447,18 @@
   {
     "german": "erste",
     "english": "first",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "Erste-Hilfe-Kurs",
-    "english": "course(compound)",
+    "english": "first aid course",
     "contentId": "v3-emergencies-6bae5b6e"
+  },
+  {
+    "german": "ersten",
+    "english": "first",
+    "contentId": "v3-finance-1d52ad70"
   },
   {
     "german": "erwartet.",
@@ -2570,9 +3466,20 @@
     "contentId": "v3-shopping-fe970728"
   },
   {
+    "german": "eröffnen",
+    "english": "open",
+    "contentId": "v3-finance-15df88f3"
+  },
+  {
     "german": "es.",
     "english": "es",
     "contentId": "v3-transportation-4e1b3e5a"
+  },
+  {
+    "german": "essen",
+    "english": "to eat",
+    "partOfSpeech": "verb",
+    "contentId": "easy-culture-53310395"
   },
   {
     "german": "essen.",
@@ -2585,6 +3492,27 @@
     "contentId": "v3-housing-063a3e0c"
   },
   {
+    "german": "europaweite",
+    "english": "Europe-wide",
+    "contentId": "v3-emergencies-2c580502"
+  },
+  {
+    "german": "Faden",
+    "english": "Thread",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
+    "german": "fahre",
+    "english": "drive",
+    "contentId": "v3-shopping-75e32bcd"
+  },
+  {
+    "german": "fahren",
+    "english": "to drive/travel",
+    "partOfSpeech": "verb",
+    "contentId": "easy-sports-49e88192"
+  },
+  {
     "german": "Fahrkarte",
     "english": "ticket",
     "contentId": "v3-transport-01386e3c"
@@ -2595,14 +3523,20 @@
     "contentId": "v3-transportation-4e1b3e5a"
   },
   {
-    "german": "fährt",
-    "english": "leaves",
-    "contentId": "v3-transport-01386e3c"
+    "german": "falsch",
+    "english": "wrong/false",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Familie",
     "english": "family",
     "contentId": "v3-relationships-0c397059"
+  },
+  {
+    "german": "fanden",
+    "english": "To find",
+    "contentId": "v3-housing-8ae149b9"
   },
   {
     "german": "Farben.",
@@ -2612,20 +3546,25 @@
   {
     "german": "fast",
     "english": "almost",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "faul",
     "english": "lazy",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "fehlenden",
+    "english": "missing",
+    "contentId": "v3-emergencies-947de8f6"
   },
   {
     "german": "feiern",
     "english": "to celebrate",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Fenster",
@@ -2640,8 +3579,13 @@
   {
     "german": "fernsehen",
     "english": "to watch TV",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Fernverkehrszüge",
+    "english": "Long-distance trains",
+    "contentId": "v3-transportation-263b52e7"
   },
   {
     "german": "Feuer",
@@ -2649,32 +3593,48 @@
     "contentId": "v3-emergencies-2363ad80"
   },
   {
+    "german": "Film",
+    "english": "the film/movie",
+    "partOfSpeech": "noun",
+    "contentId": "v2-culture-033c26df"
+  },
+  {
     "german": "finde",
     "english": "find",
     "contentId": "v3-shopping-29fa01f9"
   },
   {
+    "german": "findet",
+    "english": "finds",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
     "german": "Finger.",
-    "english": "he(compound)",
+    "english": "finger",
     "contentId": "v3-hobbies-fbeb636a"
   },
   {
     "german": "flach",
     "english": "flat",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "fleißig",
     "english": "hardworking",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "fliegen",
     "english": "to fly",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "fließt",
+    "english": "flows",
+    "contentId": "v3-finance-4d9d5734"
   },
   {
     "german": "Flug",
@@ -2682,15 +3642,37 @@
     "contentId": "v3-transport-01386e3c"
   },
   {
+    "german": "Flughafen",
+    "english": "the airport",
+    "partOfSpeech": "noun",
+    "contentId": "v2-travel-daeadcf4"
+  },
+  {
     "german": "folgen.",
     "english": "folgen",
     "contentId": "v3-healthcare-68eb4f9d"
   },
   {
+    "german": "Folgendes",
+    "english": "The following",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
     "german": "fotografieren",
     "english": "to photograph",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Fragen",
+    "english": "To ask",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "frei",
+    "english": "free",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Freitag",
@@ -2699,14 +3681,19 @@
   },
   {
     "german": "Fremder",
-    "english": "he(compound)",
+    "english": "stranger",
     "contentId": "v3-relationships-44114328"
+  },
+  {
+    "german": "freue",
+    "english": "To be glad",
+    "contentId": "v3-relationships-24b0a718"
   },
   {
     "german": "freuen",
     "english": "to be happy/pleased",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Freund",
@@ -2715,14 +3702,29 @@
   },
   {
     "german": "freundlich",
-    "english": "I(compound)",
+    "english": "friendly",
     "contentId": "v3-workplace-09edb253"
+  },
+  {
+    "german": "freundlichen",
+    "english": "friendly",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "Freundschaften",
+    "english": "Friendships",
+    "contentId": "v3-relationships-9e28879a"
+  },
+  {
+    "german": "Freut",
+    "english": "To be glad",
+    "contentId": "v3-housing-e7ee298c"
   },
   {
     "german": "frisch",
     "english": "fresh",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "frische",
@@ -2730,8 +3732,23 @@
     "contentId": "sample-daily-001"
   },
   {
+    "german": "frischen",
+    "english": "to freshen",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "Friseur",
+    "english": "Hairstylist",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "früh",
+    "english": "early",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
     "german": "früher",
-    "english": "he(compound)",
+    "english": "Earlier",
     "contentId": "v3-finance-315af3fc"
   },
   {
@@ -2747,29 +3764,19 @@
   {
     "german": "frühstücken",
     "english": "to have breakfast",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
-  },
-  {
-    "german": "fünf",
-    "english": "five",
-    "contentId": "v3-hobbies-16ae9623"
-  },
-  {
-    "german": "fünfzig",
-    "english": "fifty",
-    "contentId": "sample-daily-001"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "funktionieren",
     "english": "to work/function",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
-    "german": "für",
-    "english": "for",
-    "contentId": "sample-political-001"
+    "german": "funktioniert",
+    "english": "To work",
+    "contentId": "v3-shopping-01f4faf4"
   },
   {
     "german": "Fuß.",
@@ -2778,13 +3785,84 @@
   },
   {
     "german": "Fußballverein?",
-    "english": "a(compound)",
+    "english": "Soccer club",
     "contentId": "v3-hobbies-63b14077"
+  },
+  {
+    "german": "fährt",
+    "english": "leaves",
+    "contentId": "v3-transport-01386e3c"
+  },
+  {
+    "german": "fängt",
+    "english": "catches",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "fühle",
+    "english": "feel",
+    "contentId": "v3-transportation-20e00a07"
+  },
+  {
+    "german": "fühlen",
+    "english": "to feel",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "fühlte",
+    "english": "felt",
+    "contentId": "v3-finance-1d52ad70"
+  },
+  {
+    "german": "fünf",
+    "english": "five",
+    "contentId": "v3-hobbies-16ae9623"
+  },
+  {
+    "german": "fünfunddreißig",
+    "english": "Thirty-five",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "fünfzehnten",
+    "english": "fifteenth",
+    "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "fünfzig",
+    "english": "fifty",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "für",
+    "english": "for",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "ganze",
+    "english": "whole",
+    "contentId": "v3-education-073b698c"
+  },
+  {
+    "german": "gebe",
+    "english": "To give",
+    "contentId": "v3-finance-4c7eaee6"
   },
   {
     "german": "Geburtstag",
     "english": "birthday",
     "contentId": "v3-relations-0d1c51da"
+  },
+  {
+    "german": "Gebäude",
+    "english": "Building",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "Gebühren",
+    "english": "Fees",
+    "contentId": "v3-finance-3e8a1941"
   },
   {
     "german": "Gedanken.",
@@ -2797,9 +3875,25 @@
     "contentId": "v3-healthcare-4f7b37d9"
   },
   {
+    "german": "geehrte",
+    "english": "honored",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
     "german": "Gefahr.",
     "english": "gefahr",
     "contentId": "v3-housing-062467bb"
+  },
+  {
+    "german": "gefährlich",
+    "english": "dangerous",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "gegen",
+    "english": "against",
+    "contentId": "v3-emergencies-947de8f6"
   },
   {
     "german": "gegenseitig.",
@@ -2813,7 +3907,7 @@
   },
   {
     "german": "Gegenüber",
-    "english": "he(compound)",
+    "english": "opposite",
     "contentId": "v3-relationships-0ca32635"
   },
   {
@@ -2832,9 +3926,19 @@
     "contentId": "v3-hobbies-16ae9623"
   },
   {
+    "german": "Geheimnis",
+    "english": "Secret",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
     "german": "gehen",
     "english": "go",
     "contentId": "v3-hobbies-16ae9623"
+  },
+  {
+    "german": "geht",
+    "english": "To go",
+    "contentId": "v3-emergencies-a37ba09f"
   },
   {
     "german": "geklingelt.",
@@ -2844,8 +3948,8 @@
   {
     "german": "gelb",
     "english": "yellow",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Geld",
@@ -2858,26 +3962,51 @@
     "contentId": "v3-education-073b698c"
   },
   {
+    "german": "Gemeinsam",
+    "english": "Together",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "gemeinsame",
+    "english": "shared",
+    "contentId": "v3-relationships-24b0a718"
+  },
+  {
+    "german": "Gemäß",
+    "english": "According to",
+    "contentId": "v3-transportation-24184569"
+  },
+  {
+    "german": "Gemüse",
+    "english": "Vegetables",
+    "contentId": "v3-shopping-c2b9fc63"
+  },
+  {
     "german": "gemütlich",
     "english": "cozy",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Genehmigung",
+    "english": "Approval",
+    "contentId": "v3-housing-e8b4900c"
   },
   {
     "german": "genug",
     "english": "enough",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "gepflanzt",
+    "english": "planted",
+    "contentId": "v3-hobbies-b6e90399"
   },
   {
     "german": "geplant.",
     "english": "geplant",
     "contentId": "v3-healthcare-3e152610"
-  },
-  {
-    "german": "Geräusche.",
-    "english": "geräusche",
-    "contentId": "v3-emergencies-a37ba09f"
   },
   {
     "german": "gern",
@@ -2888,6 +4017,11 @@
     "german": "gerne",
     "english": "like",
     "contentId": "v3-transport-01386e3c"
+  },
+  {
+    "german": "Geräusche.",
+    "english": "geräusche",
+    "contentId": "v3-emergencies-a37ba09f"
   },
   {
     "german": "geschafft!",
@@ -2910,14 +4044,36 @@
     "contentId": "sample-political-001"
   },
   {
+    "german": "gesetzliches",
+    "english": "Legal",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "Gesicht",
+    "english": "the face",
+    "partOfSpeech": "noun",
+    "contentId": "v2-technology-3b833b20"
+  },
+  {
     "german": "gestern",
     "english": "yesterday",
     "contentId": "v3-emergencies-947de8f6"
   },
   {
+    "german": "gestürzt",
+    "english": "fell",
+    "contentId": "v3-healthcare-07641a4c"
+  },
+  {
     "german": "gesucht.",
     "english": "gesucht",
     "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "gesund",
+    "english": "healthy",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Gesundheitscheck.",
@@ -2940,9 +4096,25 @@
     "contentId": "v3-workplace-44c662c5"
   },
   {
+    "german": "gewinnen",
+    "english": "to win",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
     "german": "geworden.",
     "english": "geworden",
     "contentId": "v3-workplace-af570e25"
+  },
+  {
+    "german": "Gewährleistung",
+    "english": "Warranty",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "gewütet",
+    "english": "raged",
+    "contentId": "v3-emergencies-196cbf66"
   },
   {
     "german": "gibt",
@@ -2950,13 +4122,13 @@
     "contentId": "v3-emergency-105da5de"
   },
   {
-    "german": "Gläser",
-    "english": "he(compound)",
-    "contentId": "v3-emergencies-fd76ab07"
+    "german": "Girokonto",
+    "english": "Checking account",
+    "contentId": "v3-finance-3e8a1941"
   },
   {
     "german": "gleich",
-    "english": "I(compound)",
+    "english": "immediately",
     "contentId": "v3-relationships-804d3fb1"
   },
   {
@@ -2970,6 +4142,17 @@
     "contentId": "v3-transportation-d8ff3b38"
   },
   {
+    "german": "Gläser",
+    "english": "Glasses",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "glücklich",
+    "english": "happy",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
     "german": "Glückwunsch",
     "english": "congratulations",
     "contentId": "v3-relations-0d1c51da"
@@ -2977,14 +4160,30 @@
   {
     "german": "gratulieren",
     "english": "to congratulate",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "grau",
     "english": "gray",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "greift",
+    "english": "to grasp",
+    "contentId": "v3-shopping-3244a4be"
+  },
+  {
+    "german": "groß",
+    "english": "big/tall",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Großmutter",
+    "english": "grandmother",
+    "contentId": "v3-healthcare-68eb4f9d"
   },
   {
     "german": "Größe",
@@ -2992,19 +4191,19 @@
     "contentId": "v3-shopping-29fa01f9"
   },
   {
-    "german": "Großmutter",
-    "english": "he(compound)",
-    "contentId": "v3-healthcare-68eb4f9d"
+    "german": "größten",
+    "english": "largest",
+    "contentId": "v3-workplace-54036bb6"
   },
   {
     "german": "grün",
     "english": "green",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "gründlich.",
-    "english": "I(compound)",
+    "english": "thoroughly",
     "contentId": "v3-healthcare-a5830f33"
   },
   {
@@ -3043,36 +4242,57 @@
     "contentId": "v3-education-073b698c"
   },
   {
+    "german": "halb",
+    "english": "half",
+    "contentId": "v3-transportation-34e5af74"
+  },
+  {
+    "german": "halfen",
+    "english": "helped",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
     "german": "Hallo,",
     "english": "hallo",
     "contentId": "v3-housing-e7ee298c"
   },
   {
-    "german": "Hände.",
-    "english": "hände",
-    "contentId": "v3-hobbies-b10c1dbc"
+    "german": "Hals",
+    "english": "Neck",
+    "contentId": "v3-healthcare-a5830f33"
   },
   {
-    "german": "Händler",
-    "english": "he(compound)",
-    "contentId": "v3-shopping-15b04fe8"
+    "german": "halten",
+    "english": "to hold/stop",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Hamburg",
+    "english": "Hamburg (city)",
+    "contentId": "v3-transportation-20e00a07"
+  },
+  {
+    "german": "Hand",
+    "english": "the hand",
+    "partOfSpeech": "noun",
+    "contentId": "v2-sports-33be437d"
+  },
+  {
+    "german": "Handtasche",
+    "english": "Handbag",
+    "contentId": "v3-emergencies-947de8f6"
   },
   {
     "german": "Handwerker",
-    "english": "he(compound)",
+    "english": "craftsman",
     "contentId": "v3-housing-2209c940"
   },
   {
     "german": "hart",
     "english": "hard",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
-  },
-  {
-    "german": "hässlich",
-    "english": "ugly",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Hast",
@@ -3080,9 +4300,9 @@
     "contentId": "v3-hobbies-16ae9623"
   },
   {
-    "german": "hätte",
-    "english": "would",
-    "contentId": "v3-transport-01386e3c"
+    "german": "Hauptstraße",
+    "english": "Main street",
+    "contentId": "v3-healthcare-07641a4c"
   },
   {
     "german": "Haus",
@@ -3090,15 +4310,30 @@
     "contentId": "v3-housing-8ae149b9"
   },
   {
+    "german": "Hausaufgaben",
+    "english": "Homework",
+    "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "Haustiere",
+    "english": "Pets",
+    "contentId": "v3-housing-e8b4900c"
+  },
+  {
     "german": "Haustür.",
     "english": "haustür",
     "contentId": "v3-emergencies-39bdedd4"
   },
   {
+    "german": "Heilung",
+    "english": "Healing",
+    "contentId": "v3-healthcare-4f7b37d9"
+  },
+  {
     "german": "heiraten",
     "english": "to marry",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Heizungsreparatur!",
@@ -3106,9 +4341,26 @@
     "contentId": "v3-finance-56a77886"
   },
   {
+    "german": "helfen",
+    "english": "to help",
+    "partOfSpeech": "verb",
+    "contentId": "easy-technology-81dc8845"
+  },
+  {
     "german": "helfen.",
     "english": "helfen",
     "contentId": "v3-emergencies-6bae5b6e"
+  },
+  {
+    "german": "hell",
+    "english": "bright/light",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Herr",
+    "english": "Mr.",
+    "contentId": "v3-education-2099a5bc"
   },
   {
     "german": "herum.",
@@ -3123,8 +4375,13 @@
   {
     "german": "herunterladen",
     "english": "to download",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Herz",
+    "english": "Heart",
+    "contentId": "v3-education-19b6fcc4"
   },
   {
     "german": "Herzlichen",
@@ -3163,41 +4420,30 @@
   },
   {
     "german": "hinein!",
-    "english": "a(compound)",
+    "english": "Into",
     "contentId": "v3-transportation-d8ff3b38"
   },
   {
     "german": "hintereinander.",
-    "english": "he(compound)",
+    "english": "consecutively",
     "contentId": "v3-workplace-af570e25"
   },
   {
     "german": "hinunter",
-    "english": "he(compound)",
+    "english": "down",
     "contentId": "v3-transportation-d8ff3b38"
   },
   {
     "german": "hoch",
     "english": "high/tall",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "hoffen",
     "english": "to hope",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
-  },
-  {
-    "german": "höflich",
-    "english": "polite",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
-  },
-  {
-    "german": "Hölle.",
-    "english": "hölle",
-    "contentId": "v3-healthcare-5d95aa94"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Honig.",
@@ -3205,22 +4451,70 @@
     "contentId": "v3-healthcare-f5e8ca2b"
   },
   {
-    "german": "hübsch",
-    "english": "pretty",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "german": "Hund",
+    "english": "the dog",
+    "partOfSpeech": "noun",
+    "contentId": "v2-science-56807a1a"
   },
   {
     "german": "hundert",
     "english": "hundred",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "hungrig",
     "english": "hungry",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Hälfte",
+    "english": "Half",
+    "contentId": "v3-finance-1d52ad70"
+  },
+  {
+    "german": "Hände",
+    "english": "Hands",
+    "contentId": "v3-finance-4d9d5734"
+  },
+  {
+    "german": "Hände.",
+    "english": "hände",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
+    "german": "Händler",
+    "english": "dealer",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "hässlich",
+    "english": "ugly",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "hätte",
+    "english": "would",
+    "contentId": "v3-transport-01386e3c"
+  },
+  {
+    "german": "höflich",
+    "english": "polite",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Hölle.",
+    "english": "hölle",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "hübsch",
+    "english": "pretty",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "ich.",
@@ -3233,14 +4527,39 @@
     "contentId": "v3-housing-c3793392"
   },
   {
+    "german": "ihm",
+    "english": "him",
+    "contentId": "v3-healthcare-07641a4c"
+  },
+  {
+    "german": "ihn",
+    "english": "him",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
     "german": "Ihnen",
     "english": "you",
     "contentId": "v3-workplace-0bc82041"
   },
   {
+    "german": "ihrem",
+    "english": "her",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
+    "german": "Ihren",
+    "english": "Your",
+    "contentId": "v3-finance-3e8a1941"
+  },
+  {
     "german": "Ihrer",
-    "english": "he(compound)",
+    "english": "your",
     "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "Immatrikulation",
+    "english": "Enrollment",
+    "contentId": "v3-education-8c6d7cab"
   },
   {
     "german": "immer",
@@ -3248,14 +4567,20 @@
     "contentId": "v3-hobbies-63b14077"
   },
   {
+    "german": "immer.",
+    "english": "always",
+    "contentId": "v3-workplace-e9996aad"
+  },
+  {
     "german": "immer:",
     "english": "always",
     "contentId": "v3-healthcare-68eb4f9d"
   },
   {
-    "german": "immer.",
-    "english": "always",
-    "contentId": "v3-workplace-e9996aad"
+    "german": "in",
+    "english": "in/into",
+    "partOfSpeech": "preposition",
+    "contentId": "easy-culture-00f7f326"
   },
   {
     "german": "inbegriffen.",
@@ -3263,9 +4588,20 @@
     "contentId": "v3-transportation-263b52e7"
   },
   {
+    "german": "interessant",
+    "english": "interesting",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
     "german": "Interessen.",
     "english": "interessen",
     "contentId": "v3-relationships-0ca32635"
+  },
+  {
+    "german": "Internationale",
+    "english": "International",
+    "contentId": "v3-education-8c6d7cab"
   },
   {
     "german": "Internet.",
@@ -3274,18 +4610,29 @@
   },
   {
     "german": "irgendwie",
-    "english": "how(compound)",
+    "english": "Somehow",
     "contentId": "v3-relationships-853c8e26"
   },
   {
     "german": "irgendwo",
-    "english": "where(compound)",
+    "english": "somewhere",
     "contentId": "v3-emergencies-a37ba09f"
+  },
+  {
+    "german": "ist",
+    "english": "is",
+    "contentId": "sample-daily-001"
   },
   {
     "german": "ist.",
     "english": "is",
     "contentId": "v3-emergencies-2363ad80"
+  },
+  {
+    "german": "ja",
+    "english": "yes",
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "Jahre.",
@@ -3303,9 +4650,14 @@
     "contentId": "v3-housing-8ae149b9"
   },
   {
-    "german": "jährlicher",
-    "english": "he(compound)",
-    "contentId": "v3-healthcare-4a170355"
+    "german": "jede",
+    "english": "every",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "jedem",
+    "english": "each",
+    "contentId": "v3-emergencies-196cbf66"
   },
   {
     "german": "jeden",
@@ -3314,7 +4666,7 @@
   },
   {
     "german": "Jeder",
-    "english": "he(compound)",
+    "english": "everyone",
     "contentId": "v3-education-5817d5d9"
   },
   {
@@ -3326,6 +4678,32 @@
     "german": "Juli.",
     "english": "juli",
     "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "jung",
+    "english": "young",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "jährlicher",
+    "english": "annual",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "kalt",
+    "english": "cold",
+    "contentId": "v3-workplace-af570e25"
+  },
+  {
+    "german": "Kampf",
+    "english": "Fight",
+    "contentId": "v3-hobbies-502eb979"
+  },
+  {
+    "german": "Kann",
+    "english": "Can",
+    "contentId": "sample-daily-001"
   },
   {
     "german": "Kantine?",
@@ -3348,9 +4726,19 @@
     "contentId": "v3-shopping-c2b9fc63"
   },
   {
+    "german": "Kauf",
+    "english": "To buy",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
     "german": "Kaufdatum.",
     "english": "kaufdatum",
     "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "kaufe",
+    "english": "buy",
+    "contentId": "v3-hobbies-b6e90399"
   },
   {
     "german": "kaufen",
@@ -3361,6 +4749,11 @@
     "german": "kaufen.",
     "english": "to buy",
     "contentId": "v3-shopping-75e32bcd"
+  },
+  {
+    "german": "kehrt",
+    "english": "returns",
+    "contentId": "v3-healthcare-646c32d5"
   },
   {
     "german": "keine",
@@ -3374,28 +4767,45 @@
   },
   {
     "german": "kennenzulernen.",
-    "english": "to learn(compound)",
+    "english": "to get to know",
     "contentId": "v3-housing-e7ee298c"
   },
   {
     "german": "Kilometer",
-    "english": "he(compound)",
+    "english": "kilometers",
     "contentId": "v3-hobbies-502eb979"
   },
   {
     "german": "Kilometer.",
-    "english": "he(compound)",
+    "english": "kilometers",
     "contentId": "v3-shopping-75e32bcd"
   },
   {
+    "german": "Kilowattstunden",
+    "english": "Kilowatt-hours",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "Kind",
+    "english": "the child",
+    "partOfSpeech": "noun",
+    "contentId": "easy-science-fe796018"
+  },
+  {
     "german": "Kinder.",
-    "english": "he(compound)",
+    "english": "children",
     "contentId": "v3-relationships-0c397059"
   },
   {
     "german": "Kinderbetreuung.",
     "english": "kinderbetreuung",
     "contentId": "v3-relationships-0c397059"
+  },
+  {
+    "german": "Kirche",
+    "english": "the church",
+    "partOfSpeech": "noun",
+    "contentId": "easy-travel-98c19404"
   },
   {
     "german": "Klasse.",
@@ -3408,10 +4818,20 @@
     "contentId": "v3-hobbies-16ae9623"
   },
   {
+    "german": "kleine",
+    "english": "small",
+    "contentId": "v3-finance-9ccacc4d"
+  },
+  {
+    "german": "kleines",
+    "english": "small",
+    "contentId": "v3-healthcare-646c32d5"
+  },
+  {
     "german": "klicken",
     "english": "to click",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Klimagesetz",
@@ -3421,14 +4841,45 @@
   {
     "german": "klingeln",
     "english": "to ring (bell)",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "klingt",
+    "english": "to sound",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "klopft",
+    "english": "knocks",
+    "contentId": "v3-emergencies-aa37661c"
+  },
+  {
+    "german": "knarrt",
+    "english": "creaks",
+    "contentId": "v3-housing-8ae149b9"
   },
   {
     "german": "kochen",
     "english": "to cook",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "kombiniert",
+    "english": "combined",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "komme",
+    "english": "to come",
+    "contentId": "v3-transportation-eb0ffa24"
+  },
+  {
+    "german": "kommen",
+    "english": "to come",
+    "partOfSpeech": "verb",
+    "contentId": "v2-political-dba96b5c"
   },
   {
     "german": "kommen.",
@@ -3436,19 +4887,24 @@
     "contentId": "v3-emergencies-aa37661c"
   },
   {
+    "german": "kommt",
+    "english": "comes",
+    "contentId": "v3-housing-2209c940"
+  },
+  {
     "german": "kommt.",
     "english": "kommt",
     "contentId": "v3-housing-493af6ca"
   },
   {
-    "german": "Können",
-    "english": "Can",
-    "contentId": "v3-education-03692793"
+    "german": "Konjunktiv",
+    "english": "Subjunctive",
+    "contentId": "v3-education-6f042cd9"
   },
   {
-    "german": "können.",
-    "english": "can",
-    "contentId": "v3-hobbies-fbeb636a"
+    "german": "konkretes",
+    "english": "concrete",
+    "contentId": "v3-finance-9ccacc4d"
   },
   {
     "german": "Konto",
@@ -3471,9 +4927,9 @@
     "contentId": "v3-healthcare-ff8b4cbb"
   },
   {
-    "german": "Körper",
-    "english": "he(compound)",
-    "contentId": "v3-healthcare-4f7b37d9"
+    "german": "Kosten",
+    "english": "Costs",
+    "contentId": "v3-healthcare-4a170355"
   },
   {
     "german": "kostenlos.",
@@ -3484,6 +4940,22 @@
     "german": "kostet",
     "english": "costs",
     "contentId": "sample-daily-001"
+  },
+  {
+    "german": "kostete",
+    "english": "cost",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "Kraft",
+    "english": "Strength",
+    "contentId": "v3-healthcare-646c32d5"
+  },
+  {
+    "german": "krank",
+    "english": "sick",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Krankenwagen",
@@ -3501,21 +4973,50 @@
     "contentId": "v3-housing-8ae149b9"
   },
   {
-    "german": "Kündigungsfrist",
-    "english": "is(compound)",
-    "contentId": "v3-housing-e8b4900c"
+    "german": "Kräutern",
+    "english": "Herbs",
+    "contentId": "v3-shopping-f89e4e9e"
   },
   {
-    "german": "lächeln",
-    "english": "to smile",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "german": "Kunst",
+    "english": "Art",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "kurz",
+    "english": "short",
+    "contentId": "v3-relationships-0ca32635"
+  },
+  {
+    "german": "Können",
+    "english": "Can",
+    "contentId": "v3-education-03692793"
+  },
+  {
+    "german": "können.",
+    "english": "can",
+    "contentId": "v3-hobbies-fbeb636a"
+  },
+  {
+    "german": "Körper",
+    "english": "body",
+    "contentId": "v3-healthcare-4f7b37d9"
+  },
+  {
+    "german": "Kühlschrank",
+    "english": "Refrigerator",
+    "contentId": "v3-finance-e0bb5121"
+  },
+  {
+    "german": "Kündigungsfrist",
+    "english": "notice period",
+    "contentId": "v3-housing-e8b4900c"
   },
   {
     "german": "lachen",
     "english": "to laugh",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Laden",
@@ -3528,9 +5029,30 @@
     "contentId": "v3-shopping-fc19dc45"
   },
   {
+    "german": "Land",
+    "english": "the country/land",
+    "partOfSpeech": "noun",
+    "contentId": "easy-political-9a58e069"
+  },
+  {
+    "german": "Landschaft",
+    "english": "Landscape",
+    "contentId": "v3-transportation-20e00a07"
+  },
+  {
     "german": "Landstraße.",
     "english": "landstraße",
     "contentId": "v3-emergencies-a37ba09f"
+  },
+  {
+    "german": "lange",
+    "english": "long",
+    "contentId": "v3-relationships-804d3fb1"
+  },
+  {
+    "german": "langsam",
+    "english": "Slowly",
+    "contentId": "v3-education-19b6fcc4"
   },
   {
     "german": "langsam.",
@@ -3540,13 +5062,31 @@
   {
     "german": "langweilig",
     "english": "boring",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "lassen",
+    "english": "to let/leave",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "lassen.",
     "english": "lassen",
     "contentId": "v3-finance-b3946f59"
+  },
+  {
+    "german": "laut",
+    "english": "loud",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "leben",
+    "english": "to live",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Leben.",
@@ -3561,8 +5101,14 @@
   {
     "german": "lecker",
     "english": "delicious",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "leer",
+    "english": "empty",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "leer.",
@@ -3570,19 +5116,41 @@
     "contentId": "v3-education-073b698c"
   },
   {
+    "german": "Legen",
+    "english": "to Lay",
+    "contentId": "v3-emergencies-2363ad80"
+  },
+  {
     "german": "Lehrer",
     "english": "teacher",
     "contentId": "v3-education-2099a5bc"
   },
   {
+    "german": "leicht",
+    "english": "light/easy",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
     "german": "leichter.",
-    "english": "he(compound)",
+    "english": "easier",
     "contentId": "v3-relationships-9d063fce"
   },
   {
     "german": "leihen?",
     "english": "leihen",
     "contentId": "v3-finance-4c7eaee6"
+  },
+  {
+    "german": "leise",
+    "english": "quiet",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "leite",
+    "english": "to lead",
+    "contentId": "v3-workplace-44c662c5"
   },
   {
     "german": "lerne",
@@ -3595,19 +5163,34 @@
     "contentId": "v3-education-a781706e"
   },
   {
-    "german": "lernen?",
-    "english": "to learn",
-    "contentId": "v3-education-de4d4f3b"
-  },
-  {
     "german": "lernen.",
     "english": "to learn",
     "contentId": "v3-education-5817d5d9"
   },
   {
+    "german": "lernen?",
+    "english": "to learn",
+    "contentId": "v3-education-de4d4f3b"
+  },
+  {
     "german": "Lesen.",
     "english": "to read",
     "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "letzte",
+    "english": "last",
+    "contentId": "v3-housing-0ceca908"
+  },
+  {
+    "german": "leuchten",
+    "english": "to shine",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "Licht",
+    "english": "Light",
+    "contentId": "v3-housing-493af6ca"
   },
   {
     "german": "Liebe",
@@ -3616,13 +5199,28 @@
   },
   {
     "german": "lieber",
-    "english": "he(compound)",
+    "english": "preferred",
     "contentId": "v3-healthcare-5d95aa94"
   },
   {
     "german": "Lied.",
     "english": "lied",
     "contentId": "v3-transportation-84b8b8d5"
+  },
+  {
+    "german": "liefen",
+    "english": "ran",
+    "contentId": "v3-relationships-44114328"
+  },
+  {
+    "german": "Lieferung",
+    "english": "Delivery",
+    "contentId": "v3-shopping-56191fe6"
+  },
+  {
+    "german": "liegen",
+    "english": "to lie",
+    "contentId": "v3-emergencies-196cbf66"
   },
   {
     "german": "liegen!",
@@ -3637,8 +5235,8 @@
   {
     "german": "lila",
     "english": "purple",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "links.",
@@ -3646,15 +5244,9 @@
     "contentId": "v3-shopping-c2b9fc63"
   },
   {
-    "german": "löschen",
-    "english": "to delete",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
-  },
-  {
-    "german": "Lösung",
-    "english": "solution",
-    "contentId": "sample-political-001"
+    "german": "Liste",
+    "english": "List",
+    "contentId": "v3-emergencies-947de8f6"
   },
   {
     "german": "Luft.",
@@ -3669,8 +5261,30 @@
   {
     "german": "lustig",
     "english": "funny",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "lächeln",
+    "english": "to smile",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "längst",
+    "english": "long ago",
+    "contentId": "v3-workplace-af570e25"
+  },
+  {
+    "german": "löschen",
+    "english": "to delete",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Lösung",
+    "english": "solution",
+    "contentId": "sample-political-001"
   },
   {
     "german": "mache.",
@@ -3683,14 +5297,19 @@
     "contentId": "sample-political-001"
   },
   {
+    "german": "machen.",
+    "english": "to make",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
     "german": "machen?",
     "english": "to make",
     "contentId": "v3-housing-0ceca908"
   },
   {
-    "german": "machen.",
-    "english": "to make",
-    "contentId": "v3-finance-56a77886"
+    "german": "macht",
+    "english": "makes",
+    "contentId": "v3-emergencies-a37ba09f"
   },
   {
     "german": "Mai.",
@@ -3705,13 +5324,23 @@
   {
     "german": "malen",
     "english": "to paint",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Manchmal",
+    "english": "Sometimes",
+    "contentId": "v3-shopping-fe970728"
   },
   {
     "german": "Mann,",
     "english": "mann",
     "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
+    "german": "Marktplatz",
+    "english": "Marketplace",
+    "contentId": "v3-shopping-fe970728"
   },
   {
     "german": "Marktstand.",
@@ -3730,8 +5359,13 @@
   },
   {
     "german": "Medizin.",
-    "english": "in(compound)",
+    "english": "medicine",
     "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
+    "german": "Meetings",
+    "english": "meetings",
+    "contentId": "v3-workplace-af570e25"
   },
   {
     "german": "mehr.",
@@ -3739,9 +5373,24 @@
     "contentId": "v3-emergencies-a37ba09f"
   },
   {
+    "german": "meinen",
+    "english": "to mean",
+    "contentId": "v3-housing-9eb1fd44"
+  },
+  {
     "german": "meiner",
-    "english": "he(compound)",
+    "english": "my",
     "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "meisten",
+    "english": "most",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "Menschen",
+    "english": "People",
+    "contentId": "v3-finance-8a5f01b5"
   },
   {
     "german": "Menschen.",
@@ -3771,8 +5420,13 @@
   {
     "german": "mieten",
     "english": "to rent",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Mietvertrag",
+    "english": "Rental Agreement",
+    "contentId": "v3-housing-e8b4900c"
   },
   {
     "german": "Milch",
@@ -3795,6 +5449,11 @@
     "contentId": "v3-education-a3170519"
   },
   {
+    "german": "misst",
+    "english": "measures",
+    "contentId": "v3-finance-4d9d5734"
+  },
+  {
     "german": "mit",
     "english": "by",
     "contentId": "sample-daily-001"
@@ -3805,19 +5464,14 @@
     "contentId": "v3-finance-3e8a1941"
   },
   {
+    "german": "Mittagessen",
+    "english": "Lunch",
+    "contentId": "v3-transportation-31d9ae6b"
+  },
+  {
     "german": "mitteilen.",
     "english": "mitteilen",
     "contentId": "v3-workplace-007ae60e"
-  },
-  {
-    "german": "möchte",
-    "english": "would like",
-    "contentId": "sample-daily-001"
-  },
-  {
-    "german": "Möglichkeiten.",
-    "english": "möglichkeiten",
-    "contentId": "v3-education-5817d5d9"
   },
   {
     "german": "Monat",
@@ -3830,6 +5484,16 @@
     "contentId": "v3-transportation-263b52e7"
   },
   {
+    "german": "Monatelang",
+    "english": "For Months",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "Monaten",
+    "english": "Months",
+    "contentId": "v3-education-de4d4f3b"
+  },
+  {
     "german": "Monaten.",
     "english": "monaten",
     "contentId": "v3-housing-e8b4900c"
@@ -3840,14 +5504,77 @@
     "contentId": "v3-housing-e8b4900c"
   },
   {
+    "german": "monotones",
+    "english": "monotonous",
+    "contentId": "v3-transportation-84b8b8d5"
+  },
+  {
     "german": "Morgen",
     "english": "tomorrow",
     "contentId": "v3-education-073b698c"
   },
   {
+    "german": "Morgenlicht",
+    "english": "Morning Light",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "Museum",
+    "english": "museum",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "Musik",
+    "english": "music",
+    "contentId": "v3-hobbies-fbeb636a"
+  },
+  {
+    "german": "Mutter",
+    "english": "the mother",
+    "partOfSpeech": "noun",
+    "contentId": "easy-daily-8c5f375e"
+  },
+  {
+    "german": "Möbel",
+    "english": "Furniture",
+    "contentId": "v3-housing-062467bb"
+  },
+  {
+    "german": "möchte",
+    "english": "would like",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "möchten",
+    "english": "would like",
+    "contentId": "v3-workplace-54036bb6"
+  },
+  {
+    "german": "möglich",
+    "english": "possible",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Möglichkeiten.",
+    "english": "möglichkeiten",
+    "contentId": "v3-education-5817d5d9"
+  },
+  {
+    "german": "müde",
+    "english": "tired",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
     "german": "Müller,",
-    "english": "he(compound)",
+    "english": "Müller",
     "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "Mülltonnen",
+    "english": "Garbage Cans",
+    "contentId": "v3-housing-e7ee298c"
   },
   {
     "german": "München",
@@ -3855,9 +5582,9 @@
     "contentId": "v3-transport-01386e3c"
   },
   {
-    "german": "Musik",
-    "english": "music",
-    "contentId": "v3-hobbies-fbeb636a"
+    "german": "Münzen",
+    "english": "Coins",
+    "contentId": "v3-transportation-a77c775f"
   },
   {
     "german": "müssen",
@@ -3875,14 +5602,20 @@
     "contentId": "v3-emergencies-aa37661c"
   },
   {
+    "german": "nachdem",
+    "english": "after",
+    "partOfSpeech": "conjunction",
+    "contentId": "dictionary"
+  },
+  {
     "german": "Nachricht.",
     "english": "nachricht",
     "contentId": "v3-workplace-007ae60e"
   },
   {
-    "german": "nächste",
-    "english": "nearest",
-    "contentId": "v3-emergency-105da5de"
+    "german": "Nacht",
+    "english": "Night",
+    "contentId": "v3-education-073b698c"
   },
   {
     "german": "Nacht.",
@@ -3895,14 +5628,14 @@
     "contentId": "v3-hobbies-b10c1dbc"
   },
   {
-    "german": "Nähe",
-    "english": "vicinity",
-    "contentId": "v3-housing-063a3e0c"
+    "german": "Nadeln",
+    "english": "Needles",
+    "contentId": "v3-hobbies-b10c1dbc"
   },
   {
-    "german": "Nähe.",
-    "english": "nähe",
-    "contentId": "v3-relationships-9d063fce"
+    "german": "nah",
+    "english": "near",
+    "contentId": "v3-hobbies-502eb979"
   },
   {
     "german": "Nahverkehrsmitteln.",
@@ -3910,10 +5643,26 @@
     "contentId": "v3-transportation-263b52e7"
   },
   {
+    "german": "Name",
+    "english": "the name",
+    "partOfSpeech": "noun",
+    "contentId": "v2-technology-d12903d2"
+  },
+  {
+    "german": "Namen",
+    "english": "Names",
+    "contentId": "v3-relationships-0ca32635"
+  },
+  {
+    "german": "Nase",
+    "english": "Nose",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
     "german": "nass",
     "english": "wet",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "nass.",
@@ -3922,8 +5671,18 @@
   },
   {
     "german": "Natürlich",
-    "english": "I(compound)",
+    "english": "of course",
     "contentId": "v3-housing-2209c940"
+  },
+  {
+    "german": "Navi",
+    "english": "Navigation",
+    "contentId": "v3-transportation-31d9ae6b"
+  },
+  {
+    "german": "neben",
+    "english": "beside",
+    "contentId": "v3-transportation-31d9ae6b"
   },
   {
     "german": "nehmen",
@@ -3936,6 +5695,12 @@
     "contentId": "v3-healthcare-ff8b4cbb"
   },
   {
+    "german": "nein",
+    "english": "no",
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
+  },
+  {
     "german": "nein,",
     "english": "no",
     "contentId": "v3-emergencies-d91c5e08"
@@ -3943,8 +5708,14 @@
   {
     "german": "nervös",
     "english": "nervous",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "neu",
+    "english": "new",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "neue",
@@ -3954,8 +5725,8 @@
   {
     "german": "neugierig",
     "english": "curious",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "neun",
@@ -3966,6 +5737,22 @@
     "german": "neunundfünfzig.",
     "english": "neunundfünfzig",
     "contentId": "v3-housing-2209c940"
+  },
+  {
+    "german": "neunundvierzig",
+    "english": "forty-nine",
+    "contentId": "v3-transportation-263b52e7"
+  },
+  {
+    "german": "neunzig",
+    "english": "ninety",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
+    "german": "nicht",
+    "english": "not",
+    "partOfSpeech": "adverb",
+    "contentId": "v2-culture-ae85a0b2"
   },
   {
     "german": "nicht!",
@@ -3988,6 +5775,16 @@
     "contentId": "v3-education-5817d5d9"
   },
   {
+    "german": "niemals",
+    "english": "never",
+    "contentId": "v3-education-a781706e"
+  },
+  {
+    "german": "niemand",
+    "english": "no one",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
     "german": "noch.",
     "english": "still",
     "contentId": "v3-education-5817d5d9"
@@ -3995,8 +5792,8 @@
   {
     "german": "normalerweise",
     "english": "normally",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "Notausgang",
@@ -4010,14 +5807,14 @@
   },
   {
     "german": "Notrufnummer",
-    "english": "he(compound)",
+    "english": "emergency number",
     "contentId": "v3-emergencies-2c580502"
   },
   {
     "german": "null",
     "english": "zero",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "null.",
@@ -4026,8 +5823,48 @@
   },
   {
     "german": "Nummer",
-    "english": "he(compound)",
+    "english": "number",
     "contentId": "v3-education-de4d4f3b"
+  },
+  {
+    "german": "nun",
+    "english": "now",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "nächste",
+    "english": "nearest",
+    "contentId": "v3-emergency-105da5de"
+  },
+  {
+    "german": "Nächstes",
+    "english": "Next",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "Nähe",
+    "english": "vicinity",
+    "contentId": "v3-housing-063a3e0c"
+  },
+  {
+    "german": "Nähe.",
+    "english": "nähe",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "Obst",
+    "english": "Fruit",
+    "contentId": "v3-shopping-c2b9fc63"
+  },
+  {
+    "german": "oft",
+    "english": "often",
+    "contentId": "v3-healthcare-ff8b4cbb"
+  },
+  {
+    "german": "ohne",
+    "english": "without",
+    "contentId": "v3-healthcare-ff8b4cbb"
   },
   {
     "german": "Okay,",
@@ -4040,10 +5877,15 @@
     "contentId": "v3-hobbies-b32c3389"
   },
   {
+    "german": "Operation",
+    "english": "Surgery",
+    "contentId": "v3-healthcare-3e152610"
+  },
+  {
     "german": "packen",
     "english": "to pack",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Parlament",
@@ -4071,9 +5913,19 @@
     "contentId": "v3-workplace-0bc82041"
   },
   {
+    "german": "perfekten",
+    "english": "Perfect",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
     "german": "persönlich",
-    "english": "I(compound)",
+    "english": "personal",
     "contentId": "v3-relationships-24b0a718"
+  },
+  {
+    "german": "Plan",
+    "english": "plan",
+    "contentId": "v3-finance-56a77886"
   },
   {
     "german": "Plastikblumen.",
@@ -4087,7 +5939,7 @@
   },
   {
     "german": "plötzlich",
-    "english": "I(compound)",
+    "english": "sudden",
     "contentId": "v3-emergencies-fd76ab07"
   },
   {
@@ -4111,9 +5963,19 @@
     "contentId": "v3-shopping-fc19dc45"
   },
   {
+    "german": "pro",
+    "english": "per",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
     "german": "produktiv.",
     "english": "produktiv",
     "contentId": "v3-relationships-24b0a718"
+  },
+  {
+    "german": "professionell",
+    "english": "professional",
+    "contentId": "v3-finance-b3946f59"
   },
   {
     "german": "Projekt",
@@ -4131,19 +5993,14 @@
     "contentId": "v3-education-03692793"
   },
   {
-    "german": "pünktlich",
-    "english": "I(compound)",
-    "contentId": "v3-relationships-853c8e26"
-  },
-  {
     "german": "putzen",
     "english": "to clean",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Putzplan",
-    "english": "at(compound)",
+    "english": "cleaning schedule",
     "contentId": "v3-housing-0ceca908"
   },
   {
@@ -4152,9 +6009,19 @@
     "contentId": "v3-education-6f042cd9"
   },
   {
+    "german": "pünktlich",
+    "english": "punctual",
+    "contentId": "v3-relationships-853c8e26"
+  },
+  {
     "german": "Quadratmeter.",
-    "english": "he(compound)",
+    "english": "square meter",
     "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "Qualität",
+    "english": "Quality",
+    "contentId": "v3-shopping-b530030e"
   },
   {
     "german": "Quantität.",
@@ -4162,20 +6029,25 @@
     "contentId": "v3-shopping-b530030e"
   },
   {
+    "german": "Quittung",
+    "english": "Receipt",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
     "german": "rasieren",
     "english": "to shave",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "rauchen",
     "english": "to smoke",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Rauchmelder",
-    "english": "he(compound)",
+    "english": "smoke detector",
     "contentId": "v3-emergencies-aa37661c"
   },
   {
@@ -4184,9 +6056,25 @@
     "contentId": "v3-relationships-853c8e26"
   },
   {
+    "german": "rechte",
+    "english": "right",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
+    "german": "reduziert",
+    "english": "reduced",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
     "german": "Regal!",
     "english": "regal",
     "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "Regen",
+    "english": "the rain",
+    "partOfSpeech": "noun",
+    "contentId": "easy-daily-ae9a8d2d"
   },
   {
     "german": "Regen.",
@@ -4194,21 +6082,41 @@
     "contentId": "v3-relationships-44114328"
   },
   {
+    "german": "reichen",
+    "english": "to reach",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
     "german": "reicher.",
-    "english": "he(compound)",
+    "english": "richer",
     "contentId": "v3-transportation-20e00a07"
+  },
+  {
+    "german": "reicht",
+    "english": "reaches",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "Reichtum",
+    "english": "Wealth",
+    "contentId": "v3-finance-4d9d5734"
   },
   {
     "german": "reif",
     "english": "ripe/mature",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Reise",
+    "english": "trip",
+    "contentId": "v3-transportation-20e00a07"
   },
   {
     "german": "reisen",
     "english": "to travel",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Reisenden.",
@@ -4221,21 +6129,42 @@
     "contentId": "v3-shopping-01f4faf4"
   },
   {
+    "german": "renne",
+    "english": "to run",
+    "contentId": "v3-transportation-d8ff3b38"
+  },
+  {
+    "german": "Rente",
+    "english": "pension",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
     "german": "reparieren",
     "english": "to repair",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "reservieren",
     "english": "to reserve",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Restaurant",
+    "english": "the restaurant",
+    "partOfSpeech": "noun",
+    "contentId": "v2-food-49b80189"
   },
   {
     "german": "retten.",
     "english": "retten",
     "contentId": "v3-emergencies-6bae5b6e"
+  },
+  {
+    "german": "rettest",
+    "english": "to save",
+    "contentId": "v3-finance-4c7eaee6"
   },
   {
     "german": "Rezept?",
@@ -4248,22 +6177,37 @@
     "contentId": "v3-shopping-01f4faf4"
   },
   {
+    "german": "rief",
+    "english": "called",
+    "contentId": "v3-workplace-44c662c5"
+  },
+  {
+    "german": "riesig",
+    "english": "huge",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
     "german": "roh",
     "english": "raw",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Romantik",
+    "english": "romance",
+    "contentId": "v3-relationships-853c8e26"
   },
   {
     "german": "rosa",
     "english": "pink",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "rot",
     "english": "red",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Rufen",
@@ -4281,15 +6225,25 @@
     "contentId": "v3-housing-063a3e0c"
   },
   {
+    "german": "ruht",
+    "english": "rests",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
     "german": "rund",
     "english": "round",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "runtergehen?",
-    "english": "to go(compound)",
+    "english": "to go down",
     "contentId": "v3-shopping-fc19dc45"
+  },
+  {
+    "german": "Rücksendekosten",
+    "english": "return costs",
+    "contentId": "v3-shopping-15b04fe8"
   },
   {
     "german": "Sagen",
@@ -4302,6 +6256,11 @@
     "contentId": "v3-emergencies-2363ad80"
   },
   {
+    "german": "sagte",
+    "english": "said",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
     "german": "Sale.",
     "english": "sale",
     "contentId": "v3-shopping-75e32bcd"
@@ -4309,8 +6268,8 @@
   {
     "german": "sammeln",
     "english": "to collect",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Sanierungen.",
@@ -4320,32 +6279,37 @@
   {
     "german": "satt",
     "english": "full (not hungry)",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "sauber",
     "english": "clean",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "sauer",
     "english": "sour/angry",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Schaden",
+    "english": "damage",
+    "contentId": "v3-emergencies-196cbf66"
   },
   {
     "german": "scharf",
     "english": "sharp/spicy",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "schenken",
     "english": "to give (gift)",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "schicke",
@@ -4353,20 +6317,41 @@
     "contentId": "v3-workplace-0bc82041"
   },
   {
+    "german": "schicken",
+    "english": "to send",
+    "contentId": "v3-healthcare-07641a4c"
+  },
+  {
+    "german": "Schienen",
+    "english": "tracks",
+    "contentId": "v3-transportation-84b8b8d5"
+  },
+  {
     "german": "Schirm.",
     "english": "schirm",
     "contentId": "v3-relationships-44114328"
   },
   {
-    "german": "schmutzig",
-    "english": "dirty",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "german": "schlecht",
+    "english": "bad",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
-    "german": "Schnäppchen.",
-    "english": "schnäppchen",
-    "contentId": "v3-shopping-fc19dc45"
+    "german": "Schlüsseldienst",
+    "english": "locksmith service",
+    "contentId": "v3-emergencies-d91c5e08"
+  },
+  {
+    "german": "Schmidt",
+    "english": "smith",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "schmutzig",
+    "english": "dirty",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Schnell",
@@ -4380,18 +6365,45 @@
   },
   {
     "german": "schneller?",
-    "english": "he(compound)",
+    "english": "Faster",
     "contentId": "v3-shopping-3244a4be"
   },
   {
-    "german": "schön",
-    "english": "you",
-    "contentId": "sample-daily-001"
+    "german": "Schnäppchen.",
+    "english": "schnäppchen",
+    "contentId": "v3-shopping-fc19dc45"
+  },
+  {
+    "german": "schon",
+    "english": "already",
+    "partOfSpeech": "adverb",
+    "contentId": "v2-daily-f72708c6"
+  },
+  {
+    "german": "Schrank",
+    "english": "cabinet",
+    "contentId": "v3-shopping-75e32bcd"
+  },
+  {
+    "german": "schreiben",
+    "english": "to write",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Schreibtisch",
+    "english": "desk",
+    "contentId": "v3-workplace-42f54338"
   },
   {
     "german": "schriftlicher",
-    "english": "he(compound)",
+    "english": "written",
     "contentId": "v3-housing-e8b4900c"
+  },
+  {
+    "german": "Schritt",
+    "english": "step",
+    "contentId": "v3-hobbies-502eb979"
   },
   {
     "german": "Schulformen.",
@@ -4404,15 +6416,27 @@
     "contentId": "v3-relations-0d1c51da"
   },
   {
+    "german": "schwach",
+    "english": "weak",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
     "german": "schwarz",
     "english": "black",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "schwer,",
-    "english": "he(compound)",
+    "english": "difficult",
     "contentId": "v3-transportation-4e1b3e5a"
+  },
+  {
+    "german": "schwierig",
+    "english": "difficult",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "schwimmen",
@@ -4420,15 +6444,35 @@
     "contentId": "v3-hobbies-16ae9623"
   },
   {
+    "german": "schön",
+    "english": "you",
+    "contentId": "sample-daily-001"
+  },
+  {
     "german": "sechs",
     "english": "six",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "sechshunderttausend",
+    "english": "six hundred thousand",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
+    "german": "sechzehn",
+    "english": "sixteen",
+    "contentId": "v3-hobbies-d120279a"
   },
   {
     "german": "sehr",
     "english": "very",
     "contentId": "sample-political-001"
+  },
+  {
+    "german": "Sei",
+    "english": "to be",
+    "contentId": "v3-relationships-9e28879a"
   },
   {
     "german": "sein!",
@@ -4439,6 +6483,16 @@
     "german": "sein.",
     "english": "his",
     "contentId": "v3-finance-9ccacc4d"
+  },
+  {
+    "german": "seine",
+    "english": "his",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "seinen",
+    "english": "his",
+    "contentId": "v3-relationships-0ca32635"
   },
   {
     "german": "seit",
@@ -4461,34 +6515,50 @@
     "contentId": "v3-finance-e0bb5121"
   },
   {
+    "german": "Setze",
+    "english": "to set",
+    "contentId": "v3-finance-9ccacc4d"
+  },
+  {
+    "german": "setzen",
+    "english": "to set/place",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "sich",
+    "english": "oneself",
+    "contentId": "v3-education-6f042cd9"
+  },
+  {
     "german": "sich ausruhen",
     "english": "to rest",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "sich beeilen",
     "english": "to hurry",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "sich entscheiden",
     "english": "to decide",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "sich erinnern",
     "english": "to remember",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "sich setzen",
     "english": "to sit down",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "sie!",
@@ -4498,14 +6568,14 @@
   {
     "german": "sieben",
     "english": "seven",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "singen",
     "english": "to sing",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "so.",
@@ -4516,6 +6586,23 @@
     "german": "sofort",
     "english": "immediately",
     "contentId": "v3-finance-1d52ad70"
+  },
+  {
+    "german": "sollen",
+    "english": "to should",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "sollte",
+    "english": "should",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "Sonne",
+    "english": "the sun",
+    "partOfSpeech": "noun",
+    "contentId": "easy-science-1fd20251"
   },
   {
     "german": "Sonne.",
@@ -4535,8 +6622,8 @@
   {
     "german": "sparen",
     "english": "to save (money)",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Sparkonto.",
@@ -4549,26 +6636,26 @@
     "contentId": "v3-finance-9ccacc4d"
   },
   {
-    "german": "später",
-    "english": "he(compound)",
-    "contentId": "v3-relationships-44114328"
-  },
-  {
     "german": "spazieren",
     "english": "to walk/stroll",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Spazierengehen.",
-    "english": "to go(compound)",
+    "english": "To walk",
     "contentId": "v3-healthcare-68eb4f9d"
   },
   {
     "german": "speichern",
     "english": "to save (data)",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Spiegel",
+    "english": "mirror",
+    "contentId": "v3-relationships-9d063fce"
   },
   {
     "german": "spiele",
@@ -4586,14 +6673,122 @@
     "contentId": "v3-hobbies-b32c3389"
   },
   {
+    "german": "spinnt",
+    "english": "spins",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "Sport",
+    "english": "sport/exercise",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
     "german": "sprechen",
     "english": "speak",
     "contentId": "sample-political-001"
   },
   {
+    "german": "springe",
+    "english": "to jump",
+    "contentId": "v3-transportation-d8ff3b38"
+  },
+  {
+    "german": "später",
+    "english": "later",
+    "contentId": "v3-relationships-44114328"
+  },
+  {
     "german": "Stadt.",
     "english": "stadt",
     "contentId": "v3-housing-c3793392"
+  },
+  {
+    "german": "stehe",
+    "english": "to stand",
+    "contentId": "v3-emergencies-a37ba09f"
+  },
+  {
+    "german": "stehen",
+    "english": "to stand",
+    "partOfSpeech": "verb",
+    "contentId": "v2-food-53fce2ad"
+  },
+  {
+    "german": "stehen?",
+    "english": "stehen",
+    "contentId": "v3-housing-e7ee298c"
+  },
+  {
+    "german": "stehenbleibt.",
+    "english": "stehenbleibt",
+    "contentId": "v3-education-a781706e"
+  },
+  {
+    "german": "steht",
+    "english": "stands",
+    "contentId": "v3-housing-0ceca908"
+  },
+  {
+    "german": "Steuerberater",
+    "english": "tax advisor",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "Steuererklärung",
+    "english": "tax return",
+    "contentId": "v3-finance-b3946f59"
+  },
+  {
+    "german": "still.",
+    "english": "still",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "Stille.",
+    "english": "stille",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "stimmt",
+    "english": "correct",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "Stockwerk.",
+    "english": "stockwerk",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "stolz",
+    "english": "proud",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "streiten",
+    "english": "to argue",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Studenten",
+    "english": "students",
+    "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "Stunde",
+    "english": "hour",
+    "contentId": "v3-education-03692793"
+  },
+  {
+    "german": "Stunden",
+    "english": "hours",
+    "contentId": "v3-transport-01386e3c"
+  },
+  {
+    "german": "Städte",
+    "english": "cities",
+    "contentId": "v3-transportation-84b8b8d5"
   },
   {
     "german": "Stärke.",
@@ -4607,66 +6802,14 @@
   },
   {
     "german": "stärker.",
-    "english": "he(compound)",
+    "english": "stronger",
     "contentId": "v3-healthcare-4f7b37d9"
-  },
-  {
-    "german": "stehen?",
-    "english": "stehen",
-    "contentId": "v3-housing-e7ee298c"
-  },
-  {
-    "german": "stehenbleibt.",
-    "english": "stehenbleibt",
-    "contentId": "v3-education-a781706e"
-  },
-  {
-    "german": "Steuerberater",
-    "english": "he(compound)",
-    "contentId": "v3-finance-315af3fc"
-  },
-  {
-    "german": "still.",
-    "english": "still",
-    "contentId": "v3-emergencies-fd76ab07"
-  },
-  {
-    "german": "Stille.",
-    "english": "stille",
-    "contentId": "v3-emergencies-196cbf66"
-  },
-  {
-    "german": "Stockwerk.",
-    "english": "stockwerk",
-    "contentId": "v3-workplace-6c974d93"
-  },
-  {
-    "german": "stolz",
-    "english": "proud",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
   },
   {
     "german": "stören",
     "english": "to disturb",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
-  },
-  {
-    "german": "streiten",
-    "english": "to argue",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
-  },
-  {
-    "german": "Stunde",
-    "english": "hour",
-    "contentId": "v3-education-03692793"
-  },
-  {
-    "german": "Stunden",
-    "english": "hours",
-    "contentId": "v3-transport-01386e3c"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "suche",
@@ -4674,10 +6817,16 @@
     "contentId": "v3-housing-063a3e0c"
   },
   {
+    "german": "suchen",
+    "english": "to search",
+    "partOfSpeech": "verb",
+    "contentId": "v2-philosophy-ebd9b19e"
+  },
+  {
     "german": "süß",
     "english": "sweet/cute",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Tablette",
@@ -4715,21 +6864,21 @@
     "contentId": "v3-transportation-a77c775f"
   },
   {
-    "german": "täglich",
-    "english": "daily",
-    "contentId": "v3-healthcare-17f7b04f"
-  },
-  {
     "german": "tanzen",
     "english": "to dance",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Tasten",
+    "english": "keys",
+    "contentId": "v3-hobbies-fbeb636a"
   },
   {
     "german": "tausend",
     "english": "thousand",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "Team.",
@@ -4739,8 +6888,8 @@
   {
     "german": "teilen",
     "english": "to share/divide",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "teilen.",
@@ -4750,8 +6899,8 @@
   {
     "german": "telefonieren",
     "english": "to make a phone call",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Termin",
@@ -4759,10 +6908,21 @@
     "contentId": "v3-healthcare-a5830f33"
   },
   {
+    "german": "TestDaF",
+    "english": "TestDaF (German exam)",
+    "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "teuer",
+    "english": "expensive",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
     "german": "tief",
     "english": "deep",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Tisch!",
@@ -4770,9 +6930,41 @@
     "contentId": "v3-emergencies-fd76ab07"
   },
   {
+    "german": "Tochter",
+    "english": "the daughter",
+    "partOfSpeech": "noun",
+    "contentId": "easy-daily-689f3e45"
+  },
+  {
     "german": "Tod.",
     "english": "tod",
     "contentId": "v3-education-6f042cd9"
+  },
+  {
+    "german": "Tomaten",
+    "english": "tomatoes",
+    "contentId": "v3-hobbies-b6e90399"
+  },
+  {
+    "german": "Ton",
+    "english": "clay",
+    "contentId": "v3-hobbies-fbeb636a"
+  },
+  {
+    "german": "total",
+    "english": "totally/completely",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
+    "german": "tragen",
+    "english": "to carry/wear",
+    "partOfSpeech": "verb",
+    "contentId": "easy-culture-ce48192f"
+  },
+  {
+    "german": "trainieren",
+    "english": "to train",
+    "contentId": "v3-hobbies-63b14077"
   },
   {
     "german": "Traum.",
@@ -4780,10 +6972,10 @@
     "contentId": "v3-transportation-84b8b8d5"
   },
   {
-    "german": "träumen",
-    "english": "to dream",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "german": "traurig",
+    "english": "sad",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "treffen.",
@@ -4791,21 +6983,63 @@
     "contentId": "v3-relationships-804d3fb1"
   },
   {
+    "german": "Treppen",
+    "english": "stairs",
+    "contentId": "v3-transportation-d8ff3b38"
+  },
+  {
     "german": "Tresor.",
     "english": "tresor",
     "contentId": "v3-housing-8ae149b9"
   },
   {
+    "german": "trinke",
+    "english": "to drink",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
+    "german": "trinken",
+    "english": "to drink",
+    "partOfSpeech": "verb",
+    "contentId": "easy-culture-53310395"
+  },
+  {
     "german": "trocken",
     "english": "dry",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "tropft",
+    "english": "drips",
+    "contentId": "v3-housing-062467bb"
   },
   {
     "german": "trotzdem",
     "english": "nevertheless",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "trägt",
+    "english": "wears",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "träumen",
+    "english": "to dream",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "tut",
+    "english": "to do",
+    "contentId": "v3-healthcare-a5830f33"
+  },
+  {
+    "german": "täglich",
+    "english": "daily",
+    "contentId": "v3-healthcare-17f7b04f"
   },
   {
     "german": "Tür.",
@@ -4813,48 +7047,9 @@
     "contentId": "v3-emergencies-aa37661c"
   },
   {
-    "german": "über",
-    "english": "about",
-    "contentId": "sample-political-001"
-  },
-  {
-    "german": "überall",
-    "english": "everywhere",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
-  },
-  {
-    "german": "überlebt.",
-    "english": "überlebt",
-    "contentId": "v3-hobbies-b6e90399"
-  },
-  {
-    "german": "übermorgen",
-    "english": "day after tomorrow",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
-  },
-  {
-    "german": "übernehmen.",
-    "english": "übernehmen",
-    "contentId": "v3-shopping-15b04fe8"
-  },
-  {
-    "german": "überrascht",
-    "english": "surprised",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
-  },
-  {
-    "german": "übersetzen",
-    "english": "to translate",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
-  },
-  {
-    "german": "Überweisung",
-    "english": "transfer",
-    "contentId": "v3-finance-15df88f3"
+    "german": "Türen",
+    "english": "doors",
+    "contentId": "v3-transportation-d8ff3b38"
   },
   {
     "german": "Uhr",
@@ -4869,8 +7064,8 @@
   {
     "german": "umsteigen",
     "english": "to transfer/change",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Umwelt",
@@ -4885,8 +7080,8 @@
   {
     "german": "umziehen",
     "english": "to move (house)",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "unabhängig.",
@@ -4896,8 +7091,8 @@
   {
     "german": "unbedingt",
     "english": "absolutely/necessarily",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "Unfall",
@@ -4907,14 +7102,19 @@
   {
     "german": "ungefähr",
     "english": "approximately",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "unhöflich",
     "english": "rude",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "uns",
+    "english": "us",
+    "contentId": "v3-education-a781706e"
   },
   {
     "german": "uns?",
@@ -4922,8 +7122,13 @@
     "contentId": "v3-workplace-54036bb6"
   },
   {
+    "german": "unsere",
+    "english": "Our",
+    "contentId": "v3-finance-4d9d5734"
+  },
+  {
     "german": "unter",
-    "english": "he(compound)",
+    "english": "under",
     "contentId": "v3-emergencies-2c580502"
   },
   {
@@ -4939,8 +7144,13 @@
   {
     "german": "unterschreiben",
     "english": "to sign",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "untersucht",
+    "english": "To examine",
+    "contentId": "v3-healthcare-a5830f33"
   },
   {
     "german": "Urlaubstage.",
@@ -4948,36 +7158,46 @@
     "contentId": "v3-workplace-c141d7d8"
   },
   {
+    "german": "variieren",
+    "english": "to vary",
+    "contentId": "v3-finance-3e8a1941"
+  },
+  {
     "german": "Vater",
-    "english": "he(compound)",
+    "english": "father",
     "contentId": "v3-healthcare-07641a4c"
   },
   {
     "german": "verabreden",
     "english": "to arrange to meet",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
-    "german": "verändert.",
-    "english": "verändert",
-    "contentId": "v3-hobbies-d120279a"
+    "german": "Verben",
+    "english": "verbs",
+    "contentId": "v3-education-6f042cd9"
   },
   {
     "german": "verbessern",
     "english": "to improve",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "verbrauchen",
+    "english": "to consume",
+    "contentId": "v3-housing-2b431bf2"
   },
   {
     "german": "verdienen",
     "english": "to earn",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Vereine.",
-    "english": "a(compound)",
+    "english": "Clubs",
     "contentId": "v3-hobbies-1b7d6cd4"
   },
   {
@@ -4998,14 +7218,19 @@
   {
     "german": "vergeben",
     "english": "to forgive",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Vergessen",
+    "english": "to forget",
+    "contentId": "v3-transportation-a77c775f"
   },
   {
     "german": "vergleichen",
     "english": "to compare",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "verheiratet.",
@@ -5013,8 +7238,14 @@
     "contentId": "v3-relationships-44114328"
   },
   {
+    "german": "verlieren",
+    "english": "to lose",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
     "german": "Vermieter",
-    "english": "he(compound)",
+    "english": "landlord",
     "contentId": "v3-housing-062467bb"
   },
   {
@@ -5023,15 +7254,10 @@
     "contentId": "v3-relationships-804d3fb1"
   },
   {
-    "german": "veröffentlicht.",
-    "english": "veröffentlicht",
-    "contentId": "v3-education-19b6fcc4"
-  },
-  {
     "german": "verrückt",
     "english": "crazy",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "verschieben",
@@ -5044,6 +7270,17 @@
     "contentId": "v3-healthcare-17f7b04f"
   },
   {
+    "german": "versprechen",
+    "english": "to promise",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Versprich",
+    "english": "promise",
+    "contentId": "v3-relationships-a69192f6"
+  },
+  {
     "german": "Verspätung",
     "english": "delay",
     "contentId": "v3-transport-01386e3c"
@@ -5054,21 +7291,52 @@
     "contentId": "v3-transportation-24184569"
   },
   {
-    "german": "versprechen",
-    "english": "to promise",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "german": "verstehe",
+    "english": "To understand",
+    "contentId": "v3-education-6f042cd9"
   },
   {
-    "german": "Versprich",
-    "english": "I(compound)",
-    "contentId": "v3-relationships-a69192f6"
+    "german": "verstehen",
+    "english": "to understand",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Verstehens",
+    "english": "understanding",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "versuche",
+    "english": "to attempt",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
+    "german": "versuchen",
+    "english": "to try",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "verändert.",
+    "english": "verändert",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "veröffentlicht.",
+    "english": "veröffentlicht",
+    "contentId": "v3-education-19b6fcc4"
   },
   {
     "german": "vier",
     "english": "four",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Vierhundert",
+    "english": "four hundred",
+    "contentId": "v3-finance-1d52ad70"
   },
   {
     "german": "vierzehn.",
@@ -5078,18 +7346,28 @@
   {
     "german": "vierzig",
     "english": "forty",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "voller",
-    "english": "he(compound)",
+    "english": "full",
     "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "vollständig",
+    "english": "complete",
+    "contentId": "v3-healthcare-3e152610"
   },
   {
     "german": "von",
     "english": "of",
     "contentId": "sample-political-001"
+  },
+  {
+    "german": "vor",
+    "english": "before",
+    "contentId": "v3-housing-493af6ca"
   },
   {
     "german": "vorbeizieht.",
@@ -5099,14 +7377,19 @@
   {
     "german": "vorbereiten",
     "english": "to prepare",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Vorfall",
+    "english": "incident",
+    "contentId": "v3-emergencies-947de8f6"
   },
   {
     "german": "vorgestern",
     "english": "day before yesterday",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "Vorsorgeuntersuchungen.",
@@ -5126,8 +7409,8 @@
   {
     "german": "wahrscheinlich",
     "english": "probably",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "wandern",
@@ -5138,6 +7421,22 @@
     "german": "Wann",
     "english": "When",
     "contentId": "v3-transport-01386e3c"
+  },
+  {
+    "german": "warm",
+    "english": "warm",
+    "partOfSpeech": "adjective",
+    "contentId": "v2-science-757e36cb"
+  },
+  {
+    "german": "warte",
+    "english": "To wait",
+    "contentId": "v3-housing-2209c940"
+  },
+  {
+    "german": "warten",
+    "english": "to wait",
+    "contentId": "v3-hobbies-fbeb636a"
   },
   {
     "german": "Warum",
@@ -5157,36 +7456,41 @@
   {
     "german": "waschen",
     "english": "to wash",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "Wasser",
-    "english": "he(compound)",
+    "english": "water",
     "contentId": "v3-emergencies-39bdedd4"
   },
   {
     "german": "Wasser.",
-    "english": "he(compound)",
+    "english": "water",
     "contentId": "v3-finance-4d9d5734"
+  },
+  {
+    "german": "weh",
+    "english": "hurt",
+    "contentId": "v3-healthcare-a5830f33"
   },
   {
     "german": "weich",
     "english": "soft",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "weinen",
     "english": "to cry",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "weiß",
     "english": "white",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Welt.",
@@ -5194,9 +7498,20 @@
     "contentId": "v3-education-a781706e"
   },
   {
+    "german": "wenn",
+    "english": "if/when",
+    "partOfSpeech": "conjunction",
+    "contentId": "dictionary"
+  },
+  {
     "german": "Wer",
     "english": "who",
     "contentId": "v3-education-6f042cd9"
+  },
+  {
+    "german": "Werbungskosten",
+    "english": "business expenses",
+    "contentId": "v3-finance-b3946f59"
   },
   {
     "german": "werden.",
@@ -5219,23 +7534,33 @@
     "contentId": "sample-political-001"
   },
   {
+    "german": "Wichtigste",
+    "english": "most important",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "Wickeln",
+    "english": "to wrap",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
     "german": "wie",
     "english": "how",
     "contentId": "v3-education-6f042cd9"
   },
   {
     "german": "wieder",
-    "english": "he(compound)",
+    "english": "again",
     "contentId": "v3-hobbies-b6e90399"
   },
   {
     "german": "wieder,",
-    "english": "he(compound)",
+    "english": "again",
     "contentId": "v3-relationships-a69192f6"
   },
   {
     "german": "wieder.",
-    "english": "he(compound)",
+    "english": "again",
     "contentId": "v3-workplace-6c974d93"
   },
   {
@@ -5246,18 +7571,45 @@
   {
     "german": "wieviel",
     "english": "how much",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
   },
   {
     "german": "Willkommen",
-    "english": "to come(compound)",
+    "english": "Welcome",
     "contentId": "v3-hobbies-e58691ef"
   },
   {
+    "german": "Wintermantel",
+    "english": "winter coat",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "wir",
+    "english": "we",
+    "partOfSpeech": "pronoun",
+    "contentId": "easy-culture-0a2587ba"
+  },
+  {
     "german": "wirklich",
-    "english": "I(compound)",
+    "english": "really",
     "contentId": "v3-relationships-804d3fb1"
+  },
+  {
+    "german": "wirst",
+    "english": "will be",
+    "contentId": "v3-finance-9ccacc4d"
+  },
+  {
+    "german": "Wo",
+    "english": "where",
+    "partOfSpeech": "adverb",
+    "contentId": "easy-travel-04a463a5"
+  },
+  {
+    "german": "Woche",
+    "english": "week",
+    "contentId": "v3-shopping-75e32bcd"
   },
   {
     "german": "Wochen.",
@@ -5271,14 +7623,19 @@
   },
   {
     "german": "Woher",
-    "english": "he(compound)",
+    "english": "Where from",
     "contentId": "v3-education-de4d4f3b"
   },
   {
     "german": "wohin",
     "english": "where to",
-    "contentId": "dictionary",
-    "partOfSpeech": "adverb"
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "wohl",
+    "english": "likely",
+    "contentId": "v3-emergencies-d91c5e08"
   },
   {
     "german": "Wohnung",
@@ -5291,21 +7648,52 @@
     "contentId": "sample-political-001"
   },
   {
+    "german": "Wort",
+    "english": "the word",
+    "partOfSpeech": "noun",
+    "contentId": "v2-culture-56dde9f1"
+  },
+  {
     "german": "Wunder.",
-    "english": "he(compound)",
+    "english": "miracle",
     "contentId": "v3-healthcare-646c32d5"
+  },
+  {
+    "german": "wurde",
+    "english": "was",
+    "contentId": "v3-emergencies-947de8f6"
+  },
+  {
+    "german": "wächst",
+    "english": "To grow",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "wählen",
+    "english": "to choose",
+    "contentId": "v3-emergencies-2363ad80"
+  },
+  {
+    "german": "Wände",
+    "english": "walls",
+    "contentId": "v3-housing-493af6ca"
+  },
+  {
+    "german": "Wärmeverlust",
+    "english": "heat loss",
+    "contentId": "v3-housing-2b431bf2"
   },
   {
     "german": "wünschen",
     "english": "to wish",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "wütend",
     "english": "furious",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Zahlen",
@@ -5318,11 +7706,6 @@
     "contentId": "v3-shopping-c2b9fc63"
   },
   {
-    "german": "zählt,",
-    "english": "zählt",
-    "contentId": "v3-hobbies-1e4a4d8d"
-  },
-  {
     "german": "Zahnarzt.",
     "english": "zahnarzt",
     "contentId": "v3-healthcare-5d95aa94"
@@ -5330,14 +7713,24 @@
   {
     "german": "zehn",
     "english": "ten",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "zehnmal",
+    "english": "ten times",
+    "contentId": "v3-healthcare-5d95aa94"
   },
   {
     "german": "zeichnen",
     "english": "to draw",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Zeit",
+    "english": "time",
+    "contentId": "v3-healthcare-4f7b37d9"
   },
   {
     "german": "Zeit.",
@@ -5350,8 +7743,13 @@
     "contentId": "v3-education-8c6d7cab"
   },
   {
+    "german": "Ziel",
+    "english": "goal",
+    "contentId": "v3-hobbies-502eb979"
+  },
+  {
     "german": "ziemlich",
-    "english": "I(compound)",
+    "english": "quite",
     "contentId": "v3-workplace-1ad3662f"
   },
   {
@@ -5365,15 +7763,26 @@
     "contentId": "v3-emergencies-fd76ab07"
   },
   {
+    "german": "zu",
+    "english": "to",
+    "partOfSpeech": "preposition",
+    "contentId": "easy-culture-c9c868a7"
+  },
+  {
     "german": "zu.",
     "english": "to",
     "contentId": "v3-transportation-24184569"
   },
   {
+    "german": "zuerst",
+    "english": "first",
+    "contentId": "v3-relationships-0ca32635"
+  },
+  {
     "german": "zufrieden",
     "english": "satisfied/content",
-    "contentId": "dictionary",
-    "partOfSpeech": "adjective"
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
   },
   {
     "german": "Zug",
@@ -5387,7 +7796,7 @@
   },
   {
     "german": "zugleich.",
-    "english": "I(compound)",
+    "english": "at the same time",
     "contentId": "v3-hobbies-fbeb636a"
   },
   {
@@ -5413,13 +7822,18 @@
   {
     "german": "zurückkommen",
     "english": "to come back",
-    "contentId": "dictionary",
-    "partOfSpeech": "verb"
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
   },
   {
     "german": "zusammen.",
     "english": "zusammen",
     "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "Zusammenarbeit",
+    "english": "cooperation",
+    "contentId": "v3-relationships-24b0a718"
   },
   {
     "german": "zusammenarbeiten",
@@ -5429,8 +7843,8 @@
   {
     "german": "zwanzig",
     "english": "twenty",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "zwei",
@@ -5445,18 +7859,123 @@
   {
     "german": "zweite",
     "english": "second",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "Zweizimmerwohnung",
+    "english": "two-room apartment",
+    "contentId": "v3-housing-c3793392"
+  },
+  {
+    "german": "zwischen",
+    "english": "between",
+    "contentId": "v3-finance-3e8a1941"
   },
   {
     "german": "zwölf",
     "english": "twelve",
-    "contentId": "dictionary",
-    "partOfSpeech": "number"
+    "partOfSpeech": "number",
+    "contentId": "dictionary"
   },
   {
     "german": "zwölf.",
     "english": "zwölf",
     "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "zählt,",
+    "english": "zählt",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "ärgern",
+    "english": "to annoy",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "ärztliche",
+    "english": "medical",
+    "contentId": "v3-emergencies-2c580502"
+  },
+  {
+    "german": "Äste",
+    "english": "branches",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "äußerst",
+    "english": "extremely",
+    "contentId": "v3-relationships-24b0a718"
+  },
+  {
+    "german": "öffnen",
+    "english": "to open",
+    "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "öffnet",
+    "english": "opens",
+    "contentId": "v3-education-a781706e"
+  },
+  {
+    "german": "über",
+    "english": "about",
+    "contentId": "sample-political-001"
+  },
+  {
+    "german": "überall",
+    "english": "everywhere",
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "überlebt.",
+    "english": "überlebt",
+    "contentId": "v3-hobbies-b6e90399"
+  },
+  {
+    "german": "übermorgen",
+    "english": "day after tomorrow",
+    "partOfSpeech": "adverb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "übernehmen.",
+    "english": "übernehmen",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "übernimmt",
+    "english": "To take over",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "überrascht",
+    "english": "surprised",
+    "partOfSpeech": "adjective",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "übersetzen",
+    "english": "to translate",
+    "partOfSpeech": "verb",
+    "contentId": "dictionary"
+  },
+  {
+    "german": "überstanden",
+    "english": "To overcome",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "Überstunden",
+    "english": "to work overtime",
+    "contentId": "v3-workplace-c141d7d8"
+  },
+  {
+    "german": "Überweisung",
+    "english": "transfer",
+    "contentId": "v3-finance-15df88f3"
   }
 ]

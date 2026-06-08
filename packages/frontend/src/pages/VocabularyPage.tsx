@@ -12,7 +12,7 @@ const MASTERY_LABELS = ['New', 'Seen', 'Familiar', 'Mastered'] as const;
 const MASTERY_DOTS = ['○○○', '●○○', '●●○', '●●●'];
 
 export default function VocabularyPage() {
-  const { vocabulary, updateWord } = useVocabularyBank();
+  const { vocabulary, loading, updateWord } = useVocabularyBank();
   const { speak } = useTTS();
   const { getDueWords } = useSpacedRepetition();
   const navigate = useNavigate();
@@ -56,14 +56,7 @@ export default function VocabularyPage() {
     setFlashcardIdx(i => i + 1);
   }, [practiceWords, flashcardIdx, updateWord]);
 
-  if (vocabulary.length === 0) {
-    return (
-      <div className="text-center py-16 text-gray-500 dark:text-gray-400">
-        <p className="text-xl mb-2">No vocabulary yet</p>
-        <p>Complete speaking sessions to accumulate words here.</p>
-      </div>
-    );
-  }
+  // Loading/empty states handled in main JSX below (cannot early-return before hooks)
 
   const practiceOptions = useMemo(() => {
     const c = practiceWords[flashcardIdx];
@@ -210,6 +203,9 @@ export default function VocabularyPage() {
       </div>
     );
   }
+
+  if (loading && vocabulary.length === 0) return <div className="text-center py-16 text-gray-500 dark:text-gray-400"><p className="text-xl mb-2">Loading vocabulary...</p></div>;
+  if (vocabulary.length === 0) return <div className="text-center py-16 text-gray-500 dark:text-gray-400"><p className="text-xl mb-2">No vocabulary yet</p><p>Complete speaking sessions to accumulate words here.</p></div>;
 
   return (
     <div>
