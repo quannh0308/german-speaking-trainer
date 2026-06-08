@@ -35,7 +35,7 @@ export default function VocabularyPage() {
   }, [vocabulary, tab]);
 
   const practiceWords = useMemo(() =>
-    vocabulary.filter(w => w.mastery < 3 && w.english && w.english.trim().toLowerCase() !== w.german.replace(/[.,;:!?]+$/, '').toLowerCase()).sort(() => Math.random() - 0.5),
+    vocabulary.filter(w => w.mastery < 3 && w.english && w.english.toLowerCase() !== w.german.toLowerCase().replace(/\.$/, '')).sort(() => Math.random() - 0.5),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [mode]
   );
@@ -183,9 +183,18 @@ export default function VocabularyPage() {
 
         {/* Answer feedback banner */}
         {selectedAnswer && (
-          <div className={`rounded-lg p-3 mb-2 text-center font-medium ${selectedAnswer.correct ? "bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300" : "bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300"}`}>
-            {selectedAnswer.correct ? "✅ Correct!" : `❌ Wrong — answer: ${current.english || current.german}`}
-          </div>
+          <>
+            <div className={`rounded-lg p-3 mb-2 text-center font-medium ${selectedAnswer.correct ? "bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300" : "bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300"}`}>
+              {selectedAnswer.correct ? "✅ Correct!" : `❌ Wrong — answer: ${current.english || current.german}`}
+            </div>
+            {current.context && (
+              <div className="rounded-lg p-3 mb-2 bg-blue-50 dark:bg-blue-900/30 border border-blue-200 dark:border-blue-700">
+                <p className="text-sm font-medium text-blue-800 dark:text-blue-200 mb-1">📖 Example:</p>
+                <p className="text-base text-blue-900 dark:text-blue-100 italic">{current.context}</p>
+                {current.contextTranslation && <p className="text-sm text-blue-600 dark:text-blue-300 mt-1">{current.contextTranslation}</p>}
+              </div>
+            )}
+          </>
         )}
         <div className="flex gap-4 justify-center mt-4">
           {selectedAnswer ? (

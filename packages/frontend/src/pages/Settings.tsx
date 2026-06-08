@@ -128,6 +128,20 @@ function Settings() {
           >
             Replay Onboarding
           </button>
+          <button
+            type="button"
+            onClick={() => { localStorage.removeItem('vocabulary_bank'); window.location.reload(); }}
+            className="rounded-md bg-blue-100 px-4 py-2 text-sm font-medium text-blue-800 hover:bg-blue-200 transition-colors"
+          >
+            Refresh Vocabulary from Server
+          </button>
+          <button
+            type="button"
+            onClick={() => { localStorage.clear(); window.location.href = '/'; }}
+            className="rounded-md bg-red-100 px-4 py-2 text-sm font-medium text-red-800 hover:bg-red-200 transition-colors"
+          >
+            Log Out
+          </button>
         </div>
         <p className="mt-2 text-xs text-gray-500">
           Re-displays the licensing disclaimer banner at the top of the app.

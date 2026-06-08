@@ -9,6 +9,10 @@ export interface VocabWord {
   timesReviewed: number;
   lastReviewed: string | null;
   mastery: 0 | 1 | 2 | 3;
+  context?: string;
+  contextTranslation?: string;
+  topic?: string;
+  level?: string;
 }
 
 const STORAGE_KEY = 'vocabulary_bank';
@@ -35,7 +39,7 @@ async function fetchSeedFallback(): Promise<VocabWord[]> {
     const res = await fetch('/data/vocabulary-seed.json');
     if (!res.ok) return [];
     const data = await res.json();
-    return data.filter((s: any) => s.english && !s.english.includes('(compound)') && s.english.trim().toLowerCase() !== s.german.replace(/[.,;:!?]+$/, '').toLowerCase()).map((s: any) => ({
+    return data.filter((s: any) => s.english).map((s: any) => ({
       german: s.german,
       english: s.english,
       contentId: s.contentId || '',
@@ -43,6 +47,10 @@ async function fetchSeedFallback(): Promise<VocabWord[]> {
       timesReviewed: 0,
       lastReviewed: null,
       mastery: 0 as const,
+      ...(s.context && { context: s.context }),
+      ...(s.contextTranslation && { contextTranslation: s.contextTranslation }),
+      ...(s.topic && { topic: s.topic }),
+      ...(s.level && { level: s.level }),
     }));
   } catch { return []; }
 }
@@ -85,12 +93,7 @@ export function useVocabularyBank() {
     setVocabulary(prev => {
       const existing = new Set(prev.map(w => w.german.toLowerCase()));
       const newWords: VocabWord[] = words
-        .filter(w => {
-          if (!w.english || w.english.includes('(compound)') || w.german.length <= 1) return false;
-          const cleanGerman = w.german.replace(/[.,;:!?]+$/, '');
-          if (w.english.trim().toLowerCase() === cleanGerman.toLowerCase()) return false;
-          return !existing.has(cleanGerman.toLowerCase());
-        })
+        .filter(w => w.english && !w.english.includes('(compound)') && w.german.length > 1 && !existing.has(w.german.toLowerCase()))
         .map(w => ({
           german: w.german.replace(/[.,;:!?]+$/, ''),
           english: w.english!,

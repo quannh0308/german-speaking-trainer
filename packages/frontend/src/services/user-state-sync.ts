@@ -7,7 +7,7 @@
 
 import { api } from './api';
 
-type StateType = 'vocabulary' | 'streak' | 'xp' | 'badges' | 'srs' | 'progress' | 'drillprogress';
+type StateType = 'vocabulary' | 'streak' | 'xp' | 'badges' | 'srs' | 'progress' | 'drillprogress' | 'dailywords';
 
 const SYNC_PREFIX = 'synced_';
 
