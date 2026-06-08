@@ -49,9 +49,12 @@ export default function VocabularyPage() {
   }, [vocabulary, tab, topicFilter, levelFilter]);
 
   const practiceWords = useMemo(() =>
-    vocabulary.filter(w => w.mastery < 3 && w.english && w.english.toLowerCase() !== w.german.toLowerCase().replace(/\.$/, '')).sort(() => Math.random() - 0.5),
+    vocabulary.filter(w => w.mastery < 3 && w.english && w.english.toLowerCase() !== w.german.toLowerCase().replace(/\.$/, '')
+      && (topicFilter === 'all' || w.topic === topicFilter)
+      && (levelFilter === 'all' || w.level === levelFilter)
+    ).sort(() => Math.random() - 0.5).slice(0, 10),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [mode]
+    [mode, topicFilter, levelFilter]
   );
 
   const handlePracticeAnswer = useCallback((correct: boolean) => {
