@@ -15,7 +15,18 @@ export interface VocabWord {
   level?: string;
 }
 
+/** Compact mastery record stored in DDB — only progress metadata, not full word data */
+interface MasteryRecord {
+  mastery: 0 | 1 | 2 | 3;
+  timesReviewed: number;
+  lastReviewed: string | null;
+}
+
+/** What we store in DDB: a map of german_word -> mastery state */
+type MasteryMap = Record<string, MasteryRecord>;
+
 const STORAGE_KEY = 'vocabulary_bank';
+const MASTERY_KEY = 'vocabulary_mastery';
 
 function loadCache(): VocabWord[] {
   try {
@@ -30,8 +41,50 @@ function saveCache(words: VocabWord[]) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(words));
 }
 
-function persistToCloud(words: VocabWord[]) {
-  api.put('/userstate/vocabulary', words).catch(() => {});
+/** Extract mastery state from words into a compact map for DDB storage */
+function extractMasteryMap(words: VocabWord[]): MasteryMap {
+  const map: MasteryMap = {};
+  for (const w of words) {
+    if (w.timesReviewed > 0 || w.mastery > 0) {
+      map[w.german.toLowerCase()] = {
+        mastery: w.mastery,
+        timesReviewed: w.timesReviewed,
+        lastReviewed: w.lastReviewed,
+      };
+    }
+  }
+  return map;
+}
+
+/** Merge mastery data from DDB into seed words */
+function mergeMasteryIntoWords(words: VocabWord[], mastery: MasteryMap): VocabWord[] {
+  return words.map(w => {
+    const m = mastery[w.german.toLowerCase()];
+    if (m) {
+      return { ...w, mastery: m.mastery, timesReviewed: m.timesReviewed, lastReviewed: m.lastReviewed };
+    }
+    return w;
+  });
+}
+
+/** Persist ONLY mastery deltas to DDB — compact, well under 400KB */
+function persistMasteryToCloud(words: VocabWord[]) {
+  const map = extractMasteryMap(words);
+  if (Object.keys(map).length === 0) return;
+  api.put('/userstate/vocabulary', map).catch(() => {});
+}
+
+/** Save mastery map to localStorage for fast reload */
+function saveMasteryCache(words: VocabWord[]) {
+  const map = extractMasteryMap(words);
+  localStorage.setItem(MASTERY_KEY, JSON.stringify(map));
+}
+
+function loadMasteryCache(): MasteryMap {
+  try {
+    const raw = localStorage.getItem(MASTERY_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch { return {}; }
 }
 
 async function fetchSeedFallback(): Promise<VocabWord[]> {
@@ -56,7 +109,15 @@ async function fetchSeedFallback(): Promise<VocabWord[]> {
 }
 
 export function useVocabularyBank() {
-  const [vocabulary, setVocabulary] = useState<VocabWord[]>(loadCache);
+  const [vocabulary, setVocabulary] = useState<VocabWord[]>(() => {
+    // Instant: merge cached mastery into cached words
+    const cached = loadCache();
+    if (cached.length > 0) {
+      const mastery = loadMasteryCache();
+      return Object.keys(mastery).length > 0 ? mergeMasteryIntoWords(cached, mastery) : cached;
+    }
+    return [];
+  });
   const [loading, setLoading] = useState(true);
   const hasFetchedRef = useRef(false);
 
@@ -65,26 +126,36 @@ export function useVocabularyBank() {
     hasFetchedRef.current = true;
 
     (async () => {
-      // Always fetch seed first (instant, reliable)
+      // 1. Fetch seed (instant, reliable, no auth needed)
       const seeded = await fetchSeedFallback();
 
-      // Try DDB with 3s timeout
-      let cloudData: VocabWord[] | null = null;
+      // 2. Try to fetch mastery map from DDB (3s timeout)
+      let cloudMastery: MasteryMap | null = null;
       try {
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 3000);
-        cloudData = await api.get<VocabWord[] | null>('/userstate/vocabulary');
+        const data = await api.get<MasteryMap | null>('/userstate/vocabulary');
         clearTimeout(timeout);
+        if (data && typeof data === 'object' && !Array.isArray(data)) {
+          cloudMastery = data;
+        }
       } catch {}
 
-      // Use DDB if it has more words, otherwise use seed
-      if (cloudData && Array.isArray(cloudData) && cloudData.length > seeded.length) {
-        setVocabulary(cloudData);
-        saveCache(cloudData);
-      } else if (seeded.length > 0) {
-        setVocabulary(seeded);
-        saveCache(seeded);
-      }
+      // 3. Determine best mastery source: cloud > localStorage cache
+      const localMastery = loadMasteryCache();
+      const mastery = cloudMastery && Object.keys(cloudMastery).length > 0
+        ? cloudMastery
+        : localMastery;
+
+      // 4. Merge mastery into seed words
+      const words = seeded.length > 0 ? seeded : loadCache();
+      const merged = Object.keys(mastery).length > 0
+        ? mergeMasteryIntoWords(words, mastery)
+        : words;
+
+      setVocabulary(merged);
+      saveCache(merged);
+      saveMasteryCache(merged);
       setLoading(false);
     })();
   }, []);
@@ -106,7 +177,8 @@ export function useVocabularyBank() {
       if (newWords.length === 0) return prev;
       const updated = [...prev, ...newWords];
       saveCache(updated);
-      persistToCloud(updated);
+      saveMasteryCache(updated);
+      persistMasteryToCloud(updated);
       return updated;
     });
   }, []);
@@ -119,7 +191,8 @@ export function useVocabularyBank() {
         w.german.toLowerCase() === german.toLowerCase() ? { ...w, ...updates } : w
       );
       saveCache(updated);
-      persistToCloud(updated);
+      saveMasteryCache(updated);
+      persistMasteryToCloud(updated);
       return updated;
     });
   }, []);

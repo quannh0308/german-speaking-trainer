@@ -18,6 +18,8 @@ export default function VocabularyPage() {
   const navigate = useNavigate();
   const [tab, setTab] = useState<Tab>('all');
   const [mode, setMode] = useState<Mode>('list');
+  const [topicFilter, setTopicFilter] = useState<string>('all');
+  const [levelFilter, setLevelFilter] = useState<string>('all');
   const [flashcardIdx, setFlashcardIdx] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<{opt: string; correct: boolean} | null>(null);
   const [revealed, setRevealed] = useState(false);
@@ -26,13 +28,25 @@ export default function VocabularyPage() {
 
   const dueCount = getDueWords().length;
 
+  const topics = useMemo(() => {
+    const set = new Set(vocabulary.map(w => w.topic).filter(Boolean));
+    return ['all', ...Array.from(set).sort()] as string[];
+  }, [vocabulary]);
+
+  const levels = useMemo(() => {
+    const set = new Set(vocabulary.map(w => w.level).filter(Boolean));
+    return ['all', ...Array.from(set).sort()] as string[];
+  }, [vocabulary]);
+
   const filtered = useMemo(() => {
     let list = vocabulary;
-    if (tab === 'new') list = vocabulary.filter(w => w.mastery === 0);
-    else if (tab === 'learning') list = vocabulary.filter(w => w.mastery === 1 || w.mastery === 2);
-    else if (tab === 'mastered') list = vocabulary.filter(w => w.mastery === 3);
+    if (tab === 'new') list = list.filter(w => w.mastery === 0);
+    else if (tab === 'learning') list = list.filter(w => w.mastery === 1 || w.mastery === 2);
+    else if (tab === 'mastered') list = list.filter(w => w.mastery === 3);
+    if (topicFilter !== 'all') list = list.filter(w => w.topic === topicFilter);
+    if (levelFilter !== 'all') list = list.filter(w => w.level === levelFilter);
     return [...list].sort((a, b) => a.mastery - b.mastery || a.german.localeCompare(b.german));
-  }, [vocabulary, tab]);
+  }, [vocabulary, tab, topicFilter, levelFilter]);
 
   const practiceWords = useMemo(() =>
     vocabulary.filter(w => w.mastery < 3 && w.english && w.english.toLowerCase() !== w.german.toLowerCase().replace(/\.$/, '')).sort(() => Math.random() - 0.5),
@@ -243,6 +257,18 @@ export default function VocabularyPage() {
             {t}
           </button>
         ))}
+      </div>
+
+      <div className="flex gap-3 mb-4 flex-wrap">
+        <select value={topicFilter} onChange={e => setTopicFilter(e.target.value)}
+          className="px-3 py-1.5 rounded-md border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white text-sm">
+          {topics.map(t => <option key={t} value={t}>{t === 'all' ? '📂 All Topics' : t}</option>)}
+        </select>
+        <select value={levelFilter} onChange={e => setLevelFilter(e.target.value)}
+          className="px-3 py-1.5 rounded-md border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white text-sm">
+          {levels.map(l => <option key={l} value={l}>{l === 'all' ? '📊 All Levels' : l}</option>)}
+        </select>
+        <span className="text-sm text-gray-500 dark:text-gray-400 self-center">{filtered.length} words</span>
       </div>
 
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow overflow-hidden">
