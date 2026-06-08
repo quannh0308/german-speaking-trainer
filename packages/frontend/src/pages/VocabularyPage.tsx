@@ -35,7 +35,7 @@ export default function VocabularyPage() {
   }, [vocabulary, tab]);
 
   const practiceWords = useMemo(() =>
-    vocabulary.filter(w => w.mastery < 3).sort(() => Math.random() - 0.5),
+    vocabulary.filter(w => w.mastery < 3 && w.english && w.english.trim().toLowerCase() !== w.german.replace(/[.,;:!?]+$/, '').toLowerCase()).sort(() => Math.random() - 0.5),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [mode]
   );

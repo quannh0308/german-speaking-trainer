@@ -33,19 +33,19 @@
         },
         {
           "german": "Uhr",
-          "english": "uhr",
+          "english": "o'clock",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "schlägt",
-          "english": "schlägt",
+          "english": "strikes",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "sechs",
-          "english": "sechs",
+          "english": "six",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -63,19 +63,19 @@
         },
         {
           "german": "Gedanken",
-          "english": "gedanken",
+          "english": "thoughts",
           "startTime": 3000,
           "endTime": 3500
         },
         {
           "german": "fliegen",
-          "english": "fliegen",
+          "english": "fly",
           "startTime": 3500,
           "endTime": 4000
         },
         {
           "german": "davon.",
-          "english": "davon",
+          "english": "away",
           "startTime": 4000,
           "endTime": 4500
         }
@@ -98,19 +98,19 @@
         },
         {
           "german": "Schreibtisch",
-          "english": "schreibtisch",
+          "english": "desk",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "ruht",
-          "english": "ruht",
+          "english": "rests",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "bis",
-          "english": "bis",
+          "english": "until",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -122,7 +122,7 @@
         },
         {
           "german": "still.",
-          "english": "still",
+          "english": "quiet",
           "startTime": 2500,
           "endTime": 3000
         }
@@ -139,13 +139,13 @@
       "words": [
         {
           "german": "Draußen",
-          "english": "draußen",
+          "english": "Outside",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "wartet",
-          "english": "wartet",
+          "english": "waits",
           "startTime": 500,
           "endTime": 1000
         },
@@ -157,7 +157,7 @@
         },
         {
           "german": "Leben",
-          "english": "leben",
+          "english": "life",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -169,13 +169,13 @@
         },
         {
           "german": "bunten",
-          "english": "bunten",
+          "english": "colorful",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "Farben.",
-          "english": "farben",
+          "english": "colors",
           "startTime": 3000,
           "endTime": 3500
         }

@@ -33,7 +33,7 @@
         },
         {
           "german": "Dativ",
-          "english": "dativ",
+          "english": "dative",
           "startTime": 500,
           "endTime": 1000
         },
@@ -45,13 +45,13 @@
         },
         {
           "german": "dem",
-          "english": "dem",
+          "english": "the",
           "startTime": 1500,
           "endTime": 2000
         },
         {
           "german": "Genitiv",
-          "english": "genitiv",
+          "english": "genitive",
           "startTime": 2000,
           "endTime": 2500
         },
@@ -63,7 +63,7 @@
         },
         {
           "german": "Tod.",
-          "english": "tod",
+          "english": "death",
           "startTime": 3000,
           "endTime": 3500
         }
@@ -92,31 +92,31 @@
         },
         {
           "german": "sich",
-          "english": "sich",
+          "english": "Oneself",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "den",
-          "english": "den",
+          "english": "the",
           "startTime": 1500,
           "endTime": 2000
         },
         {
           "german": "Konjunktiv",
-          "english": "konjunktiv",
+          "english": "subjunctive",
           "startTime": 2000,
           "endTime": 2500
         },
         {
           "german": "Zwei",
-          "english": "zwei",
+          "english": "Two",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "ausgedacht?",
-          "english": "ausgedacht",
+          "english": "invented",
           "startTime": 3000,
           "endTime": 3500
         }
@@ -133,13 +133,13 @@
       "words": [
         {
           "german": "Trennbare",
-          "english": "trennbare",
+          "english": "separable",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "Verben",
-          "english": "verben",
+          "english": "verbs",
           "startTime": 500,
           "endTime": 1000
         },
@@ -186,37 +186,37 @@
         },
         {
           "german": "verstehe",
-          "english": "verstehe",
+          "english": "Understand",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "es",
-          "english": "es",
+          "english": "It",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "erst",
-          "english": "erst",
+          "english": "first",
           "startTime": 1500,
           "endTime": 2000
         },
         {
           "german": "beim",
-          "english": "beim",
+          "english": "at the",
           "startTime": 2000,
           "endTime": 2500
         },
         {
           "german": "dritten",
-          "english": "dritten",
+          "english": "third",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "Mal.",
-          "english": "mal",
+          "english": "Time",
           "startTime": 3000,
           "endTime": 3500
         }

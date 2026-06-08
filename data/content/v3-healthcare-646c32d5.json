@@ -39,7 +39,7 @@
         },
         {
           "german": "heilt",
-          "english": "heilt",
+          "english": "heals",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -57,19 +57,19 @@
         },
         {
           "german": "Erde",
-          "english": "erde",
+          "english": "earth",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "im",
-          "english": "im",
+          "english": "in the",
           "startTime": 3000,
           "endTime": 3500
         },
         {
           "german": "Frühling.",
-          "english": "frühling",
+          "english": "spring",
           "startTime": 3500,
           "endTime": 4000
         }
@@ -86,13 +86,13 @@
       "words": [
         {
           "german": "Langsam",
-          "english": "langsam",
+          "english": "Slowly",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "kehrt",
-          "english": "kehrt",
+          "english": "returns",
           "startTime": 500,
           "endTime": 1000
         },
@@ -104,13 +104,13 @@
         },
         {
           "german": "Kraft",
-          "english": "kraft",
+          "english": "power",
           "startTime": 1500,
           "endTime": 2000
         },
         {
           "german": "zurück",
-          "english": "zurück",
+          "english": "back",
           "startTime": 2000,
           "endTime": 2500
         },
@@ -122,7 +122,7 @@
         },
         {
           "german": "Sonnenlicht.",
-          "english": "sonnenlicht",
+          "english": "sunlight",
           "startTime": 3000,
           "endTime": 3500
         }
@@ -145,7 +145,7 @@
         },
         {
           "german": "Atemzug",
-          "english": "atemzug",
+          "english": "breath",
           "startTime": 500,
           "endTime": 1000
         },
@@ -163,7 +163,7 @@
         },
         {
           "german": "kleines",
-          "english": "kleines",
+          "english": "small",
           "startTime": 2000,
           "endTime": 2500
         },

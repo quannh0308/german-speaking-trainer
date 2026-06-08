@@ -33,19 +33,19 @@
         },
         {
           "german": "war",
-          "english": "war",
+          "english": "was",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "sechzehn",
-          "english": "sechzehn",
+          "english": "sixteen",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "als",
-          "english": "als",
+          "english": "Than",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -63,19 +63,19 @@
         },
         {
           "german": "erstes",
-          "english": "erstes",
+          "english": "First",
           "startTime": 3000,
           "endTime": 3500
         },
         {
           "german": "Konzert",
-          "english": "konzert",
+          "english": "concert",
           "startTime": 3500,
           "endTime": 4000
         },
         {
           "german": "besuchte.",
-          "english": "besuchte",
+          "english": "visited",
           "startTime": 4000,
           "endTime": 4500
         }
@@ -98,19 +98,19 @@
         },
         {
           "german": "Halle",
-          "english": "halle",
+          "english": "hall",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "war",
-          "english": "war",
+          "english": "was",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "riesig",
-          "english": "riesig",
+          "english": "huge",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -128,7 +128,7 @@
         },
         {
           "german": "Menschen.",
-          "english": "menschen",
+          "english": "people",
           "startTime": 3000,
           "endTime": 3500
         }
@@ -145,7 +145,7 @@
       "words": [
         {
           "german": "Als",
-          "english": "als",
+          "english": "as",
           "startTime": 0,
           "endTime": 500
         },
@@ -163,13 +163,13 @@
         },
         {
           "german": "spielte",
-          "english": "spielte",
+          "english": "played",
           "startTime": 1500,
           "endTime": 2000
         },
         {
           "german": "vergaß",
-          "english": "vergaß",
+          "english": "forgot",
           "startTime": 2000,
           "endTime": 2500
         },
@@ -181,25 +181,25 @@
         },
         {
           "german": "alles",
-          "english": "alles",
+          "english": "everything",
           "startTime": 3000,
           "endTime": 3500
         },
         {
           "german": "um",
-          "english": "um",
+          "english": "around",
           "startTime": 3500,
           "endTime": 4000
         },
         {
           "german": "mich",
-          "english": "mich",
+          "english": "me",
           "startTime": 4000,
           "endTime": 4500
         },
         {
           "german": "herum.",
-          "english": "herum",
+          "english": "around",
           "startTime": 4500,
           "endTime": 5000
         }
@@ -216,13 +216,13 @@
       "words": [
         {
           "german": "Diese",
-          "english": "diese",
+          "english": "this",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "Nacht",
-          "english": "nacht",
+          "english": "night",
           "startTime": 500,
           "endTime": 1000
         },
@@ -240,13 +240,13 @@
         },
         {
           "german": "Leben",
-          "english": "leben",
+          "english": "life",
           "startTime": 2000,
           "endTime": 2500
         },
         {
           "german": "verändert.",
-          "english": "verändert",
+          "english": "changed",
           "startTime": 2500,
           "endTime": 3000
         }

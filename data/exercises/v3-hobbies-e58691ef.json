@@ -33,12 +33,12 @@
           "type": "vocabulary",
           "question": "What does \"Willkommen\" mean?",
           "options": [
-            "to come(compound)",
+            "the garden",
             "leben",
             "your",
             "can"
           ],
-          "correctAnswer": "to come(compound)"
+          "correctAnswer": "to learn"
         },
         {
           "id": "vocab-v3-hobbies-e58691ef-dauert",
@@ -46,7 +46,7 @@
           "question": "What does \"dauert\" mean?",
           "options": [
             "dauert",
-            "he(compound)",
+            "to travel",
             "zahnarzt",
             "budget"
           ],
@@ -117,9 +117,9 @@
             "weil",
             "retten",
             "masche",
-            "to come(compound)"
+            "possible"
           ],
-          "correctAnswer": "to come(compound)"
+          "correctAnswer": "expensive"
         },
         {
           "id": "vocab-v3-hobbies-e58691ef-ausstellungsstücke",

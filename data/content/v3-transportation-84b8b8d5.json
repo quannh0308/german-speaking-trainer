@@ -33,13 +33,13 @@
         },
         {
           "german": "Schienen",
-          "english": "schienen",
+          "english": "Tracks",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "singen",
-          "english": "singen",
+          "english": "Sing",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -51,13 +51,13 @@
         },
         {
           "german": "monotones",
-          "english": "monotones",
+          "english": "Monotonous",
           "startTime": 2000,
           "endTime": 2500
         },
         {
           "german": "Lied.",
-          "english": "lied",
+          "english": "Song",
           "startTime": 2500,
           "endTime": 3000
         }
@@ -74,19 +74,19 @@
       "words": [
         {
           "german": "Städte",
-          "english": "städte",
+          "english": "Cities",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "ziehen",
-          "english": "ziehen",
+          "english": "Move",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "vorbei",
-          "english": "vorbei",
+          "english": "Past",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -116,7 +116,7 @@
         },
         {
           "german": "Traum.",
-          "english": "traum",
+          "english": "Dream",
           "startTime": 3500,
           "endTime": 4000
         }
@@ -133,31 +133,31 @@
       "words": [
         {
           "german": "Jede",
-          "english": "jede",
+          "english": "Every",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "Reise",
-          "english": "reise",
+          "english": "journey",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "verändert",
-          "english": "verändert",
+          "english": "changed",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "den",
-          "english": "den",
+          "english": "the",
           "startTime": 1500,
           "endTime": 2000
         },
         {
           "german": "Reisenden.",
-          "english": "reisenden",
+          "english": "Travelers",
           "startTime": 2000,
           "endTime": 2500
         }

@@ -10,7 +10,7 @@
           "question": "What does \"kommt\" mean?",
           "options": [
             "have",
-            "to give(compound)",
+            "friendly",
             "zwölf",
             "kommt"
           ],
@@ -90,7 +90,7 @@
           "type": "vocabulary",
           "question": "What does \"klopft\" mean?",
           "options": [
-            "I(compound)",
+            "to remember",
             "erkältet",
             "hart",
             "klopft"
@@ -117,9 +117,9 @@
             "geteilt",
             "jahr",
             "neunzig",
-            "I(compound)"
+            "to remember"
           ],
-          "correctAnswer": "I(compound)"
+          "correctAnswer": "together"
         },
         {
           "id": "vocab-v3-housing-2209c940-tag",

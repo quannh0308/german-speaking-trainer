@@ -12,7 +12,7 @@
             "fünf",
             "what",
             "ruht",
-            "he(compound)"
+            "expensive"
           ],
           "correctAnswer": "what"
         },
@@ -21,7 +21,7 @@
           "type": "vocabulary",
           "question": "What does \"Ihren\" mean?",
           "options": [
-            "he(compound)",
+            "dangerous",
             "tomorrow",
             "verdient",
             "ihren"
@@ -36,7 +36,7 @@
             "appointment",
             "erzählen",
             "warten",
-            "he(compound)"
+            "to learn"
           ],
           "correctAnswer": "erzählen"
         },
@@ -46,11 +46,11 @@
           "question": "What does \"woher\" mean?",
           "options": [
             "meisten",
-            "he(compound)",
+            "to remember",
             "to/after",
             "punkt"
           ],
-          "correctAnswer": "he(compound)"
+          "correctAnswer": "necessary"
         },
         {
           "id": "fill-v3-relationships-0ca32635-s2-w0",
@@ -128,7 +128,7 @@
           "options": [
             "reichen",
             "formular",
-            "how(compound)",
+            "to understand",
             "zuerst"
           ],
           "correctAnswer": "zuerst"

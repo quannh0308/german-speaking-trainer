@@ -1,10 +1,5 @@
 [
   {
-    "german": "ab.",
-    "english": "ab",
-    "contentId": "v3-transportation-34e5af74"
-  },
-  {
     "german": "Abenteuer.",
     "english": "adventure",
     "contentId": "v3-education-2099a5bc"
@@ -38,11 +33,6 @@
     "english": "to lock/conclude",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "absetzen?",
-    "english": "absetzen",
-    "contentId": "v3-finance-b3946f59"
   },
   {
     "german": "Abwasch",
@@ -94,11 +84,6 @@
     "german": "alles",
     "english": "all",
     "contentId": "sample-daily-001"
-  },
-  {
-    "german": "alles.",
-    "english": "alles",
-    "contentId": "v3-shopping-75e32bcd"
   },
   {
     "german": "alt",
@@ -164,30 +149,10 @@
     "contentId": "v3-finance-315af3fc"
   },
   {
-    "german": "Anlagemöglichkeit.",
-    "english": "anlagemöglichkeit",
-    "contentId": "v3-finance-8a5f01b5"
-  },
-  {
-    "german": "anmelden.",
-    "english": "anmelden",
-    "contentId": "v3-healthcare-3e152610"
-  },
-  {
     "german": "anrufen",
     "english": "to call (phone)",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "anrufen.",
-    "english": "anrufen",
-    "contentId": "v3-housing-062467bb"
-  },
-  {
-    "german": "anrufst.",
-    "english": "anrufst",
-    "contentId": "v3-relationships-a69192f6"
   },
   {
     "german": "Anzeige",
@@ -223,11 +188,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "arbeiten?",
-    "english": "arbeiten",
-    "contentId": "v3-workplace-54036bb6"
-  },
-  {
     "german": "arbeitet",
     "english": "to work",
     "contentId": "v3-healthcare-4f7b37d9"
@@ -236,11 +196,6 @@
     "german": "Arbeitnehmer",
     "english": "employee",
     "contentId": "v3-workplace-c141d7d8"
-  },
-  {
-    "german": "Art.",
-    "english": "art",
-    "contentId": "v3-hobbies-1e4a4d8d"
   },
   {
     "german": "Artikel",
@@ -309,16 +264,6 @@
     "contentId": "v2-culture-ae85a0b2"
   },
   {
-    "german": "aus!",
-    "english": "aus",
-    "contentId": "v3-relationships-804d3fb1"
-  },
-  {
-    "german": "aus.",
-    "english": "aus",
-    "contentId": "v3-finance-8a5f01b5"
-  },
-  {
     "german": "Ausbildungssystem",
     "english": "training system",
     "contentId": "v3-education-ceced511"
@@ -335,11 +280,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "ausgedacht?",
-    "english": "ausgedacht",
-    "contentId": "v3-education-6f042cd9"
-  },
-  {
     "german": "ausgegeben.",
     "english": "To spend",
     "contentId": "v3-finance-1d52ad70"
@@ -354,11 +294,6 @@
     "english": "to try out",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "aussieht.",
-    "english": "aussieht",
-    "contentId": "v3-hobbies-1e4a4d8d"
   },
   {
     "german": "Ausstellungsstücke",
@@ -387,20 +322,10 @@
     "contentId": "v3-emergency-105da5de"
   },
   {
-    "german": "Autobahn.",
-    "english": "autobahn",
-    "contentId": "v3-transportation-31d9ae6b"
-  },
-  {
     "german": "außerdem",
     "english": "besides/moreover",
     "partOfSpeech": "adverb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Bahnhof?",
-    "english": "bahnhof",
-    "contentId": "v3-transportation-eb0ffa24"
   },
   {
     "german": "bald",
@@ -416,21 +341,6 @@
     "german": "Band",
     "english": "volume",
     "contentId": "v3-hobbies-d120279a"
-  },
-  {
-    "german": "Bank.",
-    "english": "bank",
-    "contentId": "v3-finance-3e8a1941"
-  },
-  {
-    "german": "beantragen.",
-    "english": "beantragen",
-    "contentId": "v3-transportation-24184569"
-  },
-  {
-    "german": "beginnen.",
-    "english": "beginnen",
-    "contentId": "v3-finance-8a5f01b5"
   },
   {
     "german": "beginnt",
@@ -458,11 +368,6 @@
     "contentId": "v3-healthcare-68eb4f9d"
   },
   {
-    "german": "bekam.",
-    "english": "bekam",
-    "contentId": "v3-finance-1d52ad70"
-  },
-  {
     "german": "beliebteste",
     "english": "most popular",
     "contentId": "v3-hobbies-1b7d6cd4"
@@ -483,11 +388,6 @@
     "english": "comfortable",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Beratung.",
-    "english": "beratung",
-    "contentId": "v3-healthcare-ff8b4cbb"
   },
   {
     "german": "Bereitschaftsdienst",
@@ -512,11 +412,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "beschützen.",
-    "english": "beschützen",
-    "contentId": "v3-housing-493af6ca"
-  },
-  {
     "german": "besonders",
     "english": "especially",
     "partOfSpeech": "adverb",
@@ -533,19 +428,9 @@
     "contentId": "v3-workplace-09edb253"
   },
   {
-    "german": "Bestanden!",
-    "english": "bestanden",
-    "contentId": "v3-education-19b6fcc4"
-  },
-  {
     "german": "beste",
     "english": "best",
     "contentId": "v3-healthcare-68eb4f9d"
-  },
-  {
-    "german": "bestehen.",
-    "english": "bestehen",
-    "contentId": "v3-education-8c6d7cab"
   },
   {
     "german": "besteht",
@@ -568,11 +453,6 @@
     "english": "to visit",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "besuchte.",
-    "english": "besuchte",
-    "contentId": "v3-hobbies-d120279a"
   },
   {
     "german": "beträgt",
@@ -606,11 +486,6 @@
     "contentId": "sample-daily-001"
   },
   {
-    "german": "bezahlen.",
-    "english": "bezahlen",
-    "contentId": "v3-transportation-a77c775f"
-  },
-  {
     "german": "Bezüglich",
     "english": "Regarding",
     "contentId": "v3-workplace-007ae60e"
@@ -635,11 +510,6 @@
     "german": "Bilder",
     "english": "pictures",
     "contentId": "v3-transportation-84b8b8d5"
-  },
-  {
-    "german": "Bildschirm.",
-    "english": "bildschirm",
-    "contentId": "v3-transportation-a77c775f"
   },
   {
     "german": "billig",
@@ -726,11 +596,6 @@
     "contentId": "v3-relationships-44114328"
   },
   {
-    "german": "brauchst.",
-    "english": "brauchst",
-    "contentId": "v3-shopping-b530030e"
-  },
-  {
     "german": "braun",
     "english": "brown",
     "partOfSpeech": "adjective",
@@ -741,11 +606,6 @@
     "english": "wide/broad",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
-  },
-  {
-    "german": "brennen.",
-    "english": "brennen",
-    "contentId": "v3-hobbies-502eb979"
   },
   {
     "german": "Bringen",
@@ -771,11 +631,6 @@
     "german": "Buch",
     "english": "book",
     "contentId": "v3-education-a3170519"
-  },
-  {
-    "german": "Budget.",
-    "english": "budget",
-    "contentId": "v3-finance-56a77886"
   },
   {
     "german": "Bundestag",
@@ -804,29 +659,9 @@
     "contentId": "v3-workplace-44c662c5"
   },
   {
-    "german": "charmant.",
-    "english": "charmant",
-    "contentId": "v3-relationships-853c8e26"
-  },
-  {
     "german": "Chef",
     "english": "boss",
     "contentId": "v3-workplace-44c662c5"
-  },
-  {
-    "german": "da.",
-    "english": "da",
-    "contentId": "v3-housing-0ceca908"
-  },
-  {
-    "german": "danach!",
-    "english": "danach",
-    "contentId": "v3-shopping-3244a4be"
-  },
-  {
-    "german": "danach.",
-    "english": "danach",
-    "contentId": "v3-workplace-1ad3662f"
   },
   {
     "german": "Dank",
@@ -1297,24 +1132,9 @@
     "contentId": "v3-relationships-853c8e26"
   },
   {
-    "german": "dauern.",
-    "english": "dauern",
-    "contentId": "v3-relationships-0c397059"
-  },
-  {
     "german": "dauert",
     "english": "takes",
     "contentId": "v3-finance-15df88f3"
-  },
-  {
-    "german": "davon.",
-    "english": "davon",
-    "contentId": "v3-workplace-42f54338"
-  },
-  {
-    "german": "Decke!",
-    "english": "decke",
-    "contentId": "v3-housing-062467bb"
   },
   {
     "german": "deine",
@@ -2128,11 +1948,6 @@
     "german": "Deutsch",
     "english": "German",
     "contentId": "v3-education-03692793"
-  },
-  {
-    "german": "Deutsch.",
-    "english": "deutsch",
-    "contentId": "v3-education-de4d4f3b"
   },
   {
     "german": "Deutschen",
@@ -3017,11 +2832,6 @@
     "contentId": "v3-workplace-c141d7d8"
   },
   {
-    "german": "Donnerstag.",
-    "english": "donnerstag",
-    "contentId": "v3-hobbies-63b14077"
-  },
-  {
     "german": "drei",
     "english": "three",
     "contentId": "v3-housing-063a3e0c"
@@ -3036,11 +2846,6 @@
     "english": "thirty",
     "partOfSpeech": "number",
     "contentId": "dictionary"
-  },
-  {
-    "german": "drin!",
-    "english": "drin",
-    "contentId": "v3-emergencies-d91c5e08"
   },
   {
     "german": "drucken",
@@ -3109,11 +2914,6 @@
     "contentId": "v3-workplace-0bc82041"
   },
   {
-    "german": "ebenfalls.",
-    "english": "ebenfalls",
-    "contentId": "v3-healthcare-3e152610"
-  },
-  {
     "german": "echtes",
     "english": "Genuine",
     "contentId": "v3-shopping-fc19dc45"
@@ -3123,11 +2923,6 @@
     "english": "angular/square",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
-  },
-  {
-    "german": "effizient.",
-    "english": "effizient",
-    "contentId": "v3-relationships-853c8e26"
   },
   {
     "german": "egal",
@@ -3178,24 +2973,9 @@
     "contentId": "sample-daily-001"
   },
   {
-    "german": "Eingang.",
-    "english": "eingang",
-    "contentId": "v3-shopping-c2b9fc63"
-  },
-  {
-    "german": "eingegangen.",
-    "english": "eingegangen",
-    "contentId": "v3-hobbies-b6e90399"
-  },
-  {
     "german": "eingetragene",
     "english": "Registered",
     "contentId": "v3-hobbies-1b7d6cd4"
-  },
-  {
-    "german": "eingezogen.",
-    "english": "eingezogen",
-    "contentId": "v3-housing-e7ee298c"
   },
   {
     "german": "Eingriff",
@@ -3252,20 +3032,10 @@
     "contentId": "v3-transportation-a77c775f"
   },
   {
-    "german": "Eis.",
-    "english": "eis",
-    "contentId": "v3-healthcare-5d95aa94"
-  },
-  {
     "german": "elf",
     "english": "eleven",
     "partOfSpeech": "number",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Email",
-    "english": "email",
-    "contentId": "v3-workplace-af570e25"
   },
   {
     "german": "empfehlen",
@@ -3292,11 +3062,6 @@
     "german": "energetische",
     "english": "energetic",
     "contentId": "v3-housing-2b431bf2"
-  },
-  {
-    "german": "Energie.",
-    "english": "energie",
-    "contentId": "v3-shopping-b530030e"
   },
   {
     "german": "Energieausweis",
@@ -3326,11 +3091,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Entschuldigung,",
-    "english": "entschuldigung",
-    "contentId": "v3-transportation-eb0ffa24"
-  },
-  {
     "german": "Entschädigung",
     "english": "compensation",
     "contentId": "v3-transportation-24184569"
@@ -3342,25 +3102,10 @@
     "contentId": "dictionary"
   },
   {
-    "german": "entwendet.",
-    "english": "entwendet",
-    "contentId": "v3-emergencies-947de8f6"
-  },
-  {
-    "german": "entwerten.",
-    "english": "entwerten",
-    "contentId": "v3-transportation-a77c775f"
-  },
-  {
     "german": "entwickeln",
     "english": "to develop",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Epochen?",
-    "english": "epochen",
-    "contentId": "v3-hobbies-e58691ef"
   },
   {
     "german": "Erde",
@@ -3373,24 +3118,9 @@
     "contentId": "v3-emergencies-947de8f6"
   },
   {
-    "german": "Ergebnis.",
-    "english": "ergebnis",
-    "contentId": "v3-hobbies-1e4a4d8d"
-  },
-  {
-    "german": "Ergebnisse.",
-    "english": "ergebnisse",
-    "contentId": "v3-workplace-e9996aad"
-  },
-  {
     "german": "Erinnerungen",
     "english": "memories",
     "contentId": "v3-housing-8ae149b9"
-  },
-  {
-    "german": "erkennst.",
-    "english": "erkennst",
-    "contentId": "v3-relationships-9d063fce"
   },
   {
     "german": "erklären",
@@ -3399,30 +3129,10 @@
     "contentId": "dictionary"
   },
   {
-    "german": "erkältet.",
-    "english": "erkältet",
-    "contentId": "v3-healthcare-f5e8ca2b"
-  },
-  {
-    "german": "erlaubt.",
-    "english": "erlaubt",
-    "contentId": "v3-housing-e8b4900c"
-  },
-  {
-    "german": "erreichbar.",
-    "english": "erreichbar",
-    "contentId": "v3-emergencies-2c580502"
-  },
-  {
     "german": "erreichen",
     "english": "to reach/achieve",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Ersatzschlüssel?",
-    "english": "ersatzschlüssel",
-    "contentId": "v3-emergencies-d91c5e08"
   },
   {
     "german": "Ersparnisse",
@@ -3433,16 +3143,6 @@
     "german": "erst",
     "english": "first",
     "contentId": "v3-education-6f042cd9"
-  },
-  {
-    "german": "erstatten.",
-    "english": "erstatten",
-    "contentId": "v3-emergencies-947de8f6"
-  },
-  {
-    "german": "Erstattung.",
-    "english": "erstattung",
-    "contentId": "v3-shopping-01f4faf4"
   },
   {
     "german": "erste",
@@ -3461,30 +3161,15 @@
     "contentId": "v3-finance-1d52ad70"
   },
   {
-    "german": "erwartet.",
-    "english": "erwartet",
-    "contentId": "v3-shopping-fe970728"
-  },
-  {
     "german": "eröffnen",
     "english": "open",
     "contentId": "v3-finance-15df88f3"
-  },
-  {
-    "german": "es.",
-    "english": "es",
-    "contentId": "v3-transportation-4e1b3e5a"
   },
   {
     "german": "essen",
     "english": "to eat",
     "partOfSpeech": "verb",
     "contentId": "easy-culture-53310395"
-  },
-  {
-    "german": "essen.",
-    "english": "essen",
-    "contentId": "v3-transportation-31d9ae6b"
   },
   {
     "german": "Euro",
@@ -3539,11 +3224,6 @@
     "contentId": "v3-housing-8ae149b9"
   },
   {
-    "german": "Farben.",
-    "english": "farben",
-    "contentId": "v3-workplace-42f54338"
-  },
-  {
     "german": "fast",
     "english": "almost",
     "partOfSpeech": "adverb",
@@ -3570,11 +3250,6 @@
     "german": "Fenster",
     "english": "window",
     "contentId": "v3-education-a781706e"
-  },
-  {
-    "german": "fern.",
-    "english": "fern",
-    "contentId": "v3-hobbies-502eb979"
   },
   {
     "german": "fernsehen",
@@ -3609,11 +3284,6 @@
     "contentId": "v3-shopping-fe970728"
   },
   {
-    "german": "Finger.",
-    "english": "finger",
-    "contentId": "v3-hobbies-fbeb636a"
-  },
-  {
     "german": "flach",
     "english": "flat",
     "partOfSpeech": "adjective",
@@ -3646,11 +3316,6 @@
     "english": "the airport",
     "partOfSpeech": "noun",
     "contentId": "v2-travel-daeadcf4"
-  },
-  {
-    "german": "folgen.",
-    "english": "folgen",
-    "contentId": "v3-healthcare-68eb4f9d"
   },
   {
     "german": "Folgendes",
@@ -3752,16 +3417,6 @@
     "contentId": "v3-finance-315af3fc"
   },
   {
-    "german": "Frühling.",
-    "english": "frühling",
-    "contentId": "v3-healthcare-646c32d5"
-  },
-  {
-    "german": "Frühstück.",
-    "english": "frühstück",
-    "contentId": "v3-emergencies-aa37661c"
-  },
-  {
     "german": "frühstücken",
     "english": "to have breakfast",
     "partOfSpeech": "verb",
@@ -3777,11 +3432,6 @@
     "german": "funktioniert",
     "english": "To work",
     "contentId": "v3-shopping-01f4faf4"
-  },
-  {
-    "german": "Fuß.",
-    "english": "fuß",
-    "contentId": "v3-transportation-eb0ffa24"
   },
   {
     "german": "Fußballverein?",
@@ -3865,24 +3515,9 @@
     "contentId": "v3-finance-3e8a1941"
   },
   {
-    "german": "Gedanken.",
-    "english": "gedanken",
-    "contentId": "v3-emergencies-196cbf66"
-  },
-  {
-    "german": "Geduld.",
-    "english": "geduld",
-    "contentId": "v3-healthcare-4f7b37d9"
-  },
-  {
     "german": "geehrte",
     "english": "honored",
     "contentId": "v3-workplace-007ae60e"
-  },
-  {
-    "german": "Gefahr.",
-    "english": "gefahr",
-    "contentId": "v3-housing-062467bb"
   },
   {
     "german": "gefährlich",
@@ -3893,16 +3528,6 @@
   {
     "german": "gegen",
     "english": "against",
-    "contentId": "v3-emergencies-947de8f6"
-  },
-  {
-    "german": "gegenseitig.",
-    "english": "gegenseitig",
-    "contentId": "v3-emergencies-39bdedd4"
-  },
-  {
-    "german": "Gegenstände.",
-    "english": "gegenstände",
     "contentId": "v3-emergencies-947de8f6"
   },
   {
@@ -3941,11 +3566,6 @@
     "contentId": "v3-emergencies-a37ba09f"
   },
   {
-    "german": "geklingelt.",
-    "english": "geklingelt",
-    "contentId": "v3-relationships-853c8e26"
-  },
-  {
     "german": "gelb",
     "english": "yellow",
     "partOfSpeech": "adjective",
@@ -3955,11 +3575,6 @@
     "german": "Geld",
     "english": "money",
     "contentId": "v3-finance-4d9d5734"
-  },
-  {
-    "german": "gelernt.",
-    "english": "gelernt",
-    "contentId": "v3-education-073b698c"
   },
   {
     "german": "Gemeinsam",
@@ -4004,11 +3619,6 @@
     "contentId": "v3-hobbies-b6e90399"
   },
   {
-    "german": "geplant.",
-    "english": "geplant",
-    "contentId": "v3-healthcare-3e152610"
-  },
-  {
     "german": "gern",
     "english": "gladly",
     "contentId": "v3-hobbies-16ae9623"
@@ -4017,26 +3627,6 @@
     "german": "gerne",
     "english": "like",
     "contentId": "v3-transport-01386e3c"
-  },
-  {
-    "german": "Geräusche.",
-    "english": "geräusche",
-    "contentId": "v3-emergencies-a37ba09f"
-  },
-  {
-    "german": "geschafft!",
-    "english": "geschafft",
-    "contentId": "v3-education-19b6fcc4"
-  },
-  {
-    "german": "Geschichte.",
-    "english": "geschichte",
-    "contentId": "v3-hobbies-e58691ef"
-  },
-  {
-    "german": "gesehen?",
-    "english": "gesehen",
-    "contentId": "v3-relationships-804d3fb1"
   },
   {
     "german": "Gesetze",
@@ -4065,46 +3655,16 @@
     "contentId": "v3-healthcare-07641a4c"
   },
   {
-    "german": "gesucht.",
-    "english": "gesucht",
-    "contentId": "v3-shopping-fe970728"
-  },
-  {
     "german": "gesund",
     "english": "healthy",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
   },
   {
-    "german": "Gesundheitscheck.",
-    "english": "gesundheitscheck",
-    "contentId": "v3-healthcare-4a170355"
-  },
-  {
-    "german": "geteilt.",
-    "english": "geteilt",
-    "contentId": "v3-relationships-853c8e26"
-  },
-  {
-    "german": "getrunken?",
-    "english": "getrunken",
-    "contentId": "v3-housing-0ceca908"
-  },
-  {
-    "german": "gewartet.",
-    "english": "gewartet",
-    "contentId": "v3-workplace-44c662c5"
-  },
-  {
     "german": "gewinnen",
     "english": "to win",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "geworden.",
-    "english": "geworden",
-    "contentId": "v3-workplace-af570e25"
   },
   {
     "german": "Gewährleistung",
@@ -4130,16 +3690,6 @@
     "german": "gleich",
     "english": "immediately",
     "contentId": "v3-relationships-804d3fb1"
-  },
-  {
-    "german": "gleichzeitig.",
-    "english": "gleichzeitig",
-    "contentId": "v3-shopping-3244a4be"
-  },
-  {
-    "german": "Gleis.",
-    "english": "gleis",
-    "contentId": "v3-transportation-d8ff3b38"
   },
   {
     "german": "Gläser",
@@ -4207,11 +3757,6 @@
     "contentId": "v3-healthcare-a5830f33"
   },
   {
-    "german": "Grüßen.",
-    "english": "grüßen",
-    "contentId": "v3-workplace-007ae60e"
-  },
-  {
     "german": "gut",
     "english": "good",
     "contentId": "v3-transportation-4e1b3e5a"
@@ -4250,11 +3795,6 @@
     "german": "halfen",
     "english": "helped",
     "contentId": "v3-emergencies-39bdedd4"
-  },
-  {
-    "german": "Hallo,",
-    "english": "hallo",
-    "contentId": "v3-housing-e7ee298c"
   },
   {
     "german": "Hals",
@@ -4320,11 +3860,6 @@
     "contentId": "v3-housing-e8b4900c"
   },
   {
-    "german": "Haustür.",
-    "english": "haustür",
-    "contentId": "v3-emergencies-39bdedd4"
-  },
-  {
     "german": "Heilung",
     "english": "Healing",
     "contentId": "v3-healthcare-4f7b37d9"
@@ -4336,20 +3871,10 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Heizungsreparatur!",
-    "english": "heizungsreparatur",
-    "contentId": "v3-finance-56a77886"
-  },
-  {
     "german": "helfen",
     "english": "to help",
     "partOfSpeech": "verb",
     "contentId": "easy-technology-81dc8845"
-  },
-  {
-    "german": "helfen.",
-    "english": "helfen",
-    "contentId": "v3-emergencies-6bae5b6e"
   },
   {
     "german": "hell",
@@ -4361,16 +3886,6 @@
     "german": "Herr",
     "english": "Mr.",
     "contentId": "v3-education-2099a5bc"
-  },
-  {
-    "german": "herum.",
-    "english": "herum",
-    "contentId": "v3-hobbies-d120279a"
-  },
-  {
-    "german": "heruntergeladen.",
-    "english": "heruntergeladen",
-    "contentId": "v3-hobbies-b32c3389"
   },
   {
     "german": "herunterladen",
@@ -4409,16 +3924,6 @@
     "contentId": "v3-housing-e7ee298c"
   },
   {
-    "german": "hilfsbereit.",
-    "english": "hilfsbereit",
-    "contentId": "v3-workplace-09edb253"
-  },
-  {
-    "german": "hin?",
-    "english": "hin",
-    "contentId": "v3-finance-e0bb5121"
-  },
-  {
     "german": "hinein!",
     "english": "Into",
     "contentId": "v3-transportation-d8ff3b38"
@@ -4444,11 +3949,6 @@
     "english": "to hope",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Honig.",
-    "english": "honig",
-    "contentId": "v3-healthcare-f5e8ca2b"
   },
   {
     "german": "Hund",
@@ -4479,11 +3979,6 @@
     "contentId": "v3-finance-4d9d5734"
   },
   {
-    "german": "Hände.",
-    "english": "hände",
-    "contentId": "v3-hobbies-b10c1dbc"
-  },
-  {
     "german": "Händler",
     "english": "dealer",
     "contentId": "v3-shopping-15b04fe8"
@@ -4506,11 +4001,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Hölle.",
-    "english": "hölle",
-    "contentId": "v3-healthcare-5d95aa94"
-  },
-  {
     "german": "hübsch",
     "english": "pretty",
     "partOfSpeech": "adjective",
@@ -4520,11 +4010,6 @@
     "german": "ich.",
     "english": "I",
     "contentId": "v3-relationships-a69192f6"
-  },
-  {
-    "german": "ideal.",
-    "english": "ideal",
-    "contentId": "v3-housing-c3793392"
   },
   {
     "german": "ihm",
@@ -4583,30 +4068,15 @@
     "contentId": "easy-culture-00f7f326"
   },
   {
-    "german": "inbegriffen.",
-    "english": "inbegriffen",
-    "contentId": "v3-transportation-263b52e7"
-  },
-  {
     "german": "interessant",
     "english": "interesting",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
   },
   {
-    "german": "Interessen.",
-    "english": "interessen",
-    "contentId": "v3-relationships-0ca32635"
-  },
-  {
     "german": "Internationale",
     "english": "International",
     "contentId": "v3-education-8c6d7cab"
-  },
-  {
-    "german": "Internet.",
-    "english": "internet",
-    "contentId": "v3-shopping-56191fe6"
   },
   {
     "german": "irgendwie",
@@ -4635,19 +4105,9 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Jahre.",
-    "english": "jahre",
-    "contentId": "v3-education-ceced511"
-  },
-  {
     "german": "Jahren",
     "english": "years",
     "contentId": "v3-hobbies-16ae9623"
-  },
-  {
-    "german": "Jahren.",
-    "english": "jahren",
-    "contentId": "v3-housing-8ae149b9"
   },
   {
     "german": "jede",
@@ -4673,11 +4133,6 @@
     "german": "Jetzt",
     "english": "now",
     "contentId": "v3-emergencies-a37ba09f"
-  },
-  {
-    "german": "Juli.",
-    "english": "juli",
-    "contentId": "v3-education-8c6d7cab"
   },
   {
     "german": "jung",
@@ -4706,16 +4161,6 @@
     "contentId": "sample-daily-001"
   },
   {
-    "german": "Kantine?",
-    "english": "kantine",
-    "contentId": "v3-workplace-1ad3662f"
-  },
-  {
-    "german": "Kapitel.",
-    "english": "kapitel",
-    "contentId": "v3-workplace-09edb253"
-  },
-  {
     "german": "Karte",
     "english": "card",
     "contentId": "sample-daily-001"
@@ -4729,11 +4174,6 @@
     "german": "Kauf",
     "english": "To buy",
     "contentId": "v3-shopping-01f4faf4"
-  },
-  {
-    "german": "Kaufdatum.",
-    "english": "kaufdatum",
-    "contentId": "v3-shopping-15b04fe8"
   },
   {
     "german": "kaufe",
@@ -4797,20 +4237,10 @@
     "contentId": "v3-relationships-0c397059"
   },
   {
-    "german": "Kinderbetreuung.",
-    "english": "kinderbetreuung",
-    "contentId": "v3-relationships-0c397059"
-  },
-  {
     "german": "Kirche",
     "english": "the church",
     "partOfSpeech": "noun",
     "contentId": "easy-travel-98c19404"
-  },
-  {
-    "german": "Klasse.",
-    "english": "klasse",
-    "contentId": "v3-education-2099a5bc"
   },
   {
     "german": "Klavier",
@@ -4892,11 +4322,6 @@
     "contentId": "v3-housing-2209c940"
   },
   {
-    "german": "kommt.",
-    "english": "kommt",
-    "contentId": "v3-housing-493af6ca"
-  },
-  {
     "german": "Konjunktiv",
     "english": "Subjunctive",
     "contentId": "v3-education-6f042cd9"
@@ -4922,19 +4347,9 @@
     "contentId": "v3-healthcare-17f7b04f"
   },
   {
-    "german": "Kopfschmerzen.",
-    "english": "kopfschmerzen",
-    "contentId": "v3-healthcare-ff8b4cbb"
-  },
-  {
     "german": "Kosten",
     "english": "Costs",
     "contentId": "v3-healthcare-4a170355"
-  },
-  {
-    "german": "kostenlos.",
-    "english": "kostenlos",
-    "contentId": "v3-shopping-56191fe6"
   },
   {
     "german": "kostet",
@@ -4961,16 +4376,6 @@
     "german": "Krankenwagen",
     "english": "ambulance",
     "contentId": "v3-emergency-105da5de"
-  },
-  {
-    "german": "Krankenwagen!",
-    "english": "krankenwagen",
-    "contentId": "v3-healthcare-07641a4c"
-  },
-  {
-    "german": "Krieg.",
-    "english": "krieg",
-    "contentId": "v3-housing-8ae149b9"
   },
   {
     "german": "Kräutern",
@@ -5024,11 +4429,6 @@
     "contentId": "v3-shopping-fe970728"
   },
   {
-    "german": "Lampe?",
-    "english": "lampe",
-    "contentId": "v3-shopping-fc19dc45"
-  },
-  {
     "german": "Land",
     "english": "the country/land",
     "partOfSpeech": "noun",
@@ -5040,11 +4440,6 @@
     "contentId": "v3-transportation-20e00a07"
   },
   {
-    "german": "Landstraße.",
-    "english": "landstraße",
-    "contentId": "v3-emergencies-a37ba09f"
-  },
-  {
     "german": "lange",
     "english": "long",
     "contentId": "v3-relationships-804d3fb1"
@@ -5053,11 +4448,6 @@
     "german": "langsam",
     "english": "Slowly",
     "contentId": "v3-education-19b6fcc4"
-  },
-  {
-    "german": "langsam.",
-    "english": "langsam",
-    "contentId": "v3-emergencies-2363ad80"
   },
   {
     "german": "langweilig",
@@ -5072,11 +4462,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "lassen.",
-    "english": "lassen",
-    "contentId": "v3-finance-b3946f59"
-  },
-  {
     "german": "laut",
     "english": "loud",
     "partOfSpeech": "adjective",
@@ -5089,16 +4474,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Leben.",
-    "english": "leben",
-    "contentId": "v3-education-2099a5bc"
-  },
-  {
-    "german": "Lebensgeschichte.",
-    "english": "lebensgeschichte",
-    "contentId": "v3-transportation-20e00a07"
-  },
-  {
     "german": "lecker",
     "english": "delicious",
     "partOfSpeech": "adjective",
@@ -5109,11 +4484,6 @@
     "english": "empty",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
-  },
-  {
-    "german": "leer.",
-    "english": "leer",
-    "contentId": "v3-education-073b698c"
   },
   {
     "german": "Legen",
@@ -5135,11 +4505,6 @@
     "german": "leichter.",
     "english": "easier",
     "contentId": "v3-relationships-9d063fce"
-  },
-  {
-    "german": "leihen?",
-    "english": "leihen",
-    "contentId": "v3-finance-4c7eaee6"
   },
   {
     "german": "leise",
@@ -5203,11 +4568,6 @@
     "contentId": "v3-healthcare-5d95aa94"
   },
   {
-    "german": "Lied.",
-    "english": "lied",
-    "contentId": "v3-transportation-84b8b8d5"
-  },
-  {
     "german": "liefen",
     "english": "ran",
     "contentId": "v3-relationships-44114328"
@@ -5223,35 +4583,15 @@
     "contentId": "v3-emergencies-196cbf66"
   },
   {
-    "german": "liegen!",
-    "english": "liegen",
-    "contentId": "v3-relationships-c88efc04"
-  },
-  {
-    "german": "liegen.",
-    "english": "liegen",
-    "contentId": "v3-housing-c3793392"
-  },
-  {
     "german": "lila",
     "english": "purple",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
   },
   {
-    "german": "links.",
-    "english": "links",
-    "contentId": "v3-shopping-c2b9fc63"
-  },
-  {
     "german": "Liste",
     "english": "List",
     "contentId": "v3-emergencies-947de8f6"
-  },
-  {
-    "german": "Luft.",
-    "english": "luft",
-    "contentId": "v3-shopping-f89e4e9e"
   },
   {
     "german": "Lust",
@@ -5287,11 +4627,6 @@
     "contentId": "sample-political-001"
   },
   {
-    "german": "mache.",
-    "english": "mache",
-    "contentId": "v3-emergencies-aa37661c"
-  },
-  {
     "german": "machen",
     "english": "make",
     "contentId": "sample-political-001"
@@ -5312,16 +4647,6 @@
     "contentId": "v3-emergencies-a37ba09f"
   },
   {
-    "german": "Mai.",
-    "english": "mai",
-    "contentId": "v3-shopping-01f4faf4"
-  },
-  {
-    "german": "Mal.",
-    "english": "mal",
-    "contentId": "v3-education-6f042cd9"
-  },
-  {
     "german": "malen",
     "english": "to paint",
     "partOfSpeech": "verb",
@@ -5333,24 +4658,9 @@
     "contentId": "v3-shopping-fe970728"
   },
   {
-    "german": "Mann,",
-    "english": "mann",
-    "contentId": "v3-healthcare-f5e8ca2b"
-  },
-  {
     "german": "Marktplatz",
     "english": "Marketplace",
     "contentId": "v3-shopping-fe970728"
-  },
-  {
-    "german": "Marktstand.",
-    "english": "marktstand",
-    "contentId": "v3-shopping-f89e4e9e"
-  },
-  {
-    "german": "Masche.",
-    "english": "masche",
-    "contentId": "v3-hobbies-b10c1dbc"
   },
   {
     "german": "Medikament",
@@ -5361,16 +4671,6 @@
     "german": "Medizin.",
     "english": "medicine",
     "contentId": "v3-healthcare-68eb4f9d"
-  },
-  {
-    "german": "Meetings",
-    "english": "meetings",
-    "contentId": "v3-workplace-af570e25"
-  },
-  {
-    "german": "mehr.",
-    "english": "mehr",
-    "contentId": "v3-emergencies-a37ba09f"
   },
   {
     "german": "meinen",
@@ -5393,24 +4693,9 @@
     "contentId": "v3-finance-8a5f01b5"
   },
   {
-    "german": "Menschen.",
-    "english": "menschen",
-    "contentId": "v3-hobbies-d120279a"
-  },
-  {
     "german": "mich",
     "english": "myself",
     "contentId": "v3-relations-0d1c51da"
-  },
-  {
-    "german": "mich,",
-    "english": "mich",
-    "contentId": "v3-housing-e7ee298c"
-  },
-  {
-    "german": "mich.",
-    "english": "mich",
-    "contentId": "v3-healthcare-4f7b37d9"
   },
   {
     "german": "Miete",
@@ -5434,21 +4719,6 @@
     "contentId": "sample-daily-001"
   },
   {
-    "german": "Minuten!",
-    "english": "minuten",
-    "contentId": "v3-transportation-d8ff3b38"
-  },
-  {
-    "german": "Minuten.",
-    "english": "minuten",
-    "contentId": "v3-hobbies-e58691ef"
-  },
-  {
-    "german": "mir.",
-    "english": "mir",
-    "contentId": "v3-education-a3170519"
-  },
-  {
     "german": "misst",
     "english": "measures",
     "contentId": "v3-finance-4d9d5734"
@@ -5469,19 +4739,9 @@
     "contentId": "v3-transportation-31d9ae6b"
   },
   {
-    "german": "mitteilen.",
-    "english": "mitteilen",
-    "contentId": "v3-workplace-007ae60e"
-  },
-  {
     "german": "Monat",
     "english": "month",
     "contentId": "v3-housing-063a3e0c"
-  },
-  {
-    "german": "Monat.",
-    "english": "monat",
-    "contentId": "v3-transportation-263b52e7"
   },
   {
     "german": "Monatelang",
@@ -5492,16 +4752,6 @@
     "german": "Monaten",
     "english": "Months",
     "contentId": "v3-education-de4d4f3b"
-  },
-  {
-    "german": "Monaten.",
-    "english": "monaten",
-    "contentId": "v3-housing-e8b4900c"
-  },
-  {
-    "german": "Monatsmieten.",
-    "english": "monatsmieten",
-    "contentId": "v3-housing-e8b4900c"
   },
   {
     "german": "monotones",
@@ -5517,11 +4767,6 @@
     "german": "Morgenlicht",
     "english": "Morning Light",
     "contentId": "v3-shopping-f89e4e9e"
-  },
-  {
-    "german": "Museum",
-    "english": "museum",
-    "contentId": "v3-hobbies-e58691ef"
   },
   {
     "german": "Musik",
@@ -5556,20 +4801,10 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Möglichkeiten.",
-    "english": "möglichkeiten",
-    "contentId": "v3-education-5817d5d9"
-  },
-  {
     "german": "müde",
     "english": "tired",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Müller,",
-    "english": "Müller",
-    "contentId": "v3-workplace-007ae60e"
   },
   {
     "german": "Mülltonnen",
@@ -5608,24 +4843,9 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Nachricht.",
-    "english": "nachricht",
-    "contentId": "v3-workplace-007ae60e"
-  },
-  {
     "german": "Nacht",
     "english": "Night",
     "contentId": "v3-education-073b698c"
-  },
-  {
-    "german": "Nacht.",
-    "english": "nacht",
-    "contentId": "v3-emergencies-39bdedd4"
-  },
-  {
-    "german": "Nadel.",
-    "english": "nadel",
-    "contentId": "v3-hobbies-b10c1dbc"
   },
   {
     "german": "Nadeln",
@@ -5636,11 +4856,6 @@
     "german": "nah",
     "english": "near",
     "contentId": "v3-hobbies-502eb979"
-  },
-  {
-    "german": "Nahverkehrsmitteln.",
-    "english": "nahverkehrsmitteln",
-    "contentId": "v3-transportation-263b52e7"
   },
   {
     "german": "Name",
@@ -5665,11 +4880,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "nass.",
-    "english": "nass",
-    "contentId": "v3-housing-062467bb"
-  },
-  {
     "german": "Natürlich",
     "english": "of course",
     "contentId": "v3-housing-2209c940"
@@ -5688,11 +4898,6 @@
     "german": "nehmen",
     "english": "take",
     "contentId": "v3-healthcare-17f7b04f"
-  },
-  {
-    "german": "nehmen?",
-    "english": "nehmen",
-    "contentId": "v3-healthcare-ff8b4cbb"
   },
   {
     "german": "nein",
@@ -5734,11 +4939,6 @@
     "contentId": "v3-workplace-0bc82041"
   },
   {
-    "german": "neunundfünfzig.",
-    "english": "neunundfünfzig",
-    "contentId": "v3-housing-2209c940"
-  },
-  {
     "german": "neunundvierzig",
     "english": "forty-nine",
     "contentId": "v3-transportation-263b52e7"
@@ -5763,11 +4963,6 @@
     "german": "nicht.",
     "english": "not",
     "contentId": "v3-finance-315af3fc"
-  },
-  {
-    "german": "nichts.",
-    "english": "nichts",
-    "contentId": "v3-education-073b698c"
   },
   {
     "german": "nie",
@@ -5817,11 +5012,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "null.",
-    "english": "null",
-    "contentId": "v3-emergencies-2c580502"
-  },
-  {
     "german": "Nummer",
     "english": "number",
     "contentId": "v3-education-de4d4f3b"
@@ -5847,11 +5037,6 @@
     "contentId": "v3-housing-063a3e0c"
   },
   {
-    "german": "Nähe.",
-    "english": "nähe",
-    "contentId": "v3-relationships-9d063fce"
-  },
-  {
     "german": "Obst",
     "english": "Fruit",
     "contentId": "v3-shopping-c2b9fc63"
@@ -5865,16 +5050,6 @@
     "german": "ohne",
     "english": "without",
     "contentId": "v3-healthcare-ff8b4cbb"
-  },
-  {
-    "german": "Okay,",
-    "english": "okay",
-    "contentId": "v3-relationships-c88efc04"
-  },
-  {
-    "german": "online?",
-    "english": "online",
-    "contentId": "v3-hobbies-b32c3389"
   },
   {
     "german": "Operation",
@@ -5898,16 +5073,6 @@
     "contentId": "sample-political-001"
   },
   {
-    "german": "Party.",
-    "english": "party",
-    "contentId": "v3-hobbies-b6e90399"
-  },
-  {
-    "german": "Pause.",
-    "english": "pause",
-    "contentId": "v3-workplace-e9996aad"
-  },
-  {
     "german": "per",
     "english": "by",
     "contentId": "v3-workplace-0bc82041"
@@ -5921,21 +5086,6 @@
     "german": "persönlich",
     "english": "personal",
     "contentId": "v3-relationships-24b0a718"
-  },
-  {
-    "german": "Plan",
-    "english": "plan",
-    "contentId": "v3-finance-56a77886"
-  },
-  {
-    "german": "Plastikblumen.",
-    "english": "plastikblumen",
-    "contentId": "v3-hobbies-b6e90399"
-  },
-  {
-    "german": "Platz.",
-    "english": "platz",
-    "contentId": "v3-housing-9eb1fd44"
   },
   {
     "german": "plötzlich",
@@ -5953,11 +5103,6 @@
     "contentId": "v3-emergencies-2c580502"
   },
   {
-    "german": "Praxis.",
-    "english": "praxis",
-    "contentId": "v3-education-ceced511"
-  },
-  {
     "german": "Preis",
     "english": "price",
     "contentId": "v3-shopping-fc19dc45"
@@ -5968,11 +5113,6 @@
     "contentId": "v3-housing-2b431bf2"
   },
   {
-    "german": "produktiv.",
-    "english": "produktiv",
-    "contentId": "v3-relationships-24b0a718"
-  },
-  {
     "german": "professionell",
     "english": "professional",
     "contentId": "v3-finance-b3946f59"
@@ -5981,11 +5121,6 @@
     "german": "Projekt",
     "english": "project",
     "contentId": "v3-workplace-e9996aad"
-  },
-  {
-    "german": "Prozent.",
-    "english": "prozent",
-    "contentId": "v3-housing-2b431bf2"
   },
   {
     "german": "Prüfung",
@@ -6004,11 +5139,6 @@
     "contentId": "v3-housing-0ceca908"
   },
   {
-    "german": "Puzzle.",
-    "english": "puzzle",
-    "contentId": "v3-education-6f042cd9"
-  },
-  {
     "german": "pünktlich",
     "english": "punctual",
     "contentId": "v3-relationships-853c8e26"
@@ -6021,11 +5151,6 @@
   {
     "german": "Qualität",
     "english": "Quality",
-    "contentId": "v3-shopping-b530030e"
-  },
-  {
-    "german": "Quantität.",
-    "english": "quantität",
     "contentId": "v3-shopping-b530030e"
   },
   {
@@ -6066,20 +5191,10 @@
     "contentId": "v3-housing-2b431bf2"
   },
   {
-    "german": "Regal!",
-    "english": "regal",
-    "contentId": "v3-emergencies-fd76ab07"
-  },
-  {
     "german": "Regen",
     "english": "the rain",
     "partOfSpeech": "noun",
     "contentId": "easy-daily-ae9a8d2d"
-  },
-  {
-    "german": "Regen.",
-    "english": "regen",
-    "contentId": "v3-relationships-44114328"
   },
   {
     "german": "reichen",
@@ -6119,16 +5234,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Reisenden.",
-    "english": "reisenden",
-    "contentId": "v3-transportation-84b8b8d5"
-  },
-  {
-    "german": "reklamieren.",
-    "english": "reklamieren",
-    "contentId": "v3-shopping-01f4faf4"
-  },
-  {
     "german": "renne",
     "english": "to run",
     "contentId": "v3-transportation-d8ff3b38"
@@ -6157,11 +5262,6 @@
     "contentId": "v2-food-49b80189"
   },
   {
-    "german": "retten.",
-    "english": "retten",
-    "contentId": "v3-emergencies-6bae5b6e"
-  },
-  {
     "german": "rettest",
     "english": "to save",
     "contentId": "v3-finance-4c7eaee6"
@@ -6170,11 +5270,6 @@
     "german": "Rezept?",
     "english": "prescription",
     "contentId": "v3-healthcare-ff8b4cbb"
-  },
-  {
-    "german": "richtig.",
-    "english": "richtig",
-    "contentId": "v3-shopping-01f4faf4"
   },
   {
     "german": "rief",
@@ -6251,30 +5346,15 @@
     "contentId": "v3-emergencies-2363ad80"
   },
   {
-    "german": "sagt.",
-    "english": "sagt",
-    "contentId": "v3-emergencies-2363ad80"
-  },
-  {
     "german": "sagte",
     "english": "said",
     "contentId": "v3-healthcare-68eb4f9d"
-  },
-  {
-    "german": "Sale.",
-    "english": "sale",
-    "contentId": "v3-shopping-75e32bcd"
   },
   {
     "german": "sammeln",
     "english": "to collect",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Sanierungen.",
-    "english": "sanierungen",
-    "contentId": "v3-housing-2b431bf2"
   },
   {
     "german": "satt",
@@ -6327,11 +5407,6 @@
     "contentId": "v3-transportation-84b8b8d5"
   },
   {
-    "german": "Schirm.",
-    "english": "schirm",
-    "contentId": "v3-relationships-44114328"
-  },
-  {
     "german": "schlecht",
     "english": "bad",
     "partOfSpeech": "adjective",
@@ -6369,11 +5444,6 @@
     "contentId": "v3-shopping-3244a4be"
   },
   {
-    "german": "Schnäppchen.",
-    "english": "schnäppchen",
-    "contentId": "v3-shopping-fc19dc45"
-  },
-  {
     "german": "schon",
     "english": "already",
     "partOfSpeech": "adverb",
@@ -6404,11 +5474,6 @@
     "german": "Schritt",
     "english": "step",
     "contentId": "v3-hobbies-502eb979"
-  },
-  {
-    "german": "Schulformen.",
-    "english": "schulformen",
-    "contentId": "v3-education-ceced511"
   },
   {
     "german": "Schulzeit",
@@ -6500,21 +5565,6 @@
     "contentId": "v3-healthcare-17f7b04f"
   },
   {
-    "german": "Seite.",
-    "english": "seite",
-    "contentId": "v3-education-19b6fcc4"
-  },
-  {
-    "german": "selbst.",
-    "english": "selbst",
-    "contentId": "v3-education-a781706e"
-  },
-  {
-    "german": "Senf.",
-    "english": "senf",
-    "contentId": "v3-finance-e0bb5121"
-  },
-  {
     "german": "Setze",
     "english": "to set",
     "contentId": "v3-finance-9ccacc4d"
@@ -6578,11 +5628,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "so.",
-    "english": "so",
-    "contentId": "v3-finance-56a77886"
-  },
-  {
     "german": "sofort",
     "english": "immediately",
     "contentId": "v3-finance-1d52ad70"
@@ -6605,35 +5650,10 @@
     "contentId": "easy-science-1fd20251"
   },
   {
-    "german": "Sonne.",
-    "english": "sonne",
-    "contentId": "v3-shopping-f89e4e9e"
-  },
-  {
-    "german": "Sonnenlicht.",
-    "english": "sonnenlicht",
-    "contentId": "v3-healthcare-646c32d5"
-  },
-  {
-    "german": "spare.",
-    "english": "spare",
-    "contentId": "v3-finance-315af3fc"
-  },
-  {
     "german": "sparen",
     "english": "to save (money)",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "Sparkonto.",
-    "english": "sparkonto",
-    "contentId": "v3-finance-3e8a1941"
-  },
-  {
-    "german": "Sparziel.",
-    "english": "sparziel",
-    "contentId": "v3-finance-9ccacc4d"
   },
   {
     "german": "spazieren",
@@ -6661,11 +5681,6 @@
     "german": "spiele",
     "english": "play",
     "contentId": "v3-hobbies-16ae9623"
-  },
-  {
-    "german": "Spiele.",
-    "english": "spiele",
-    "contentId": "v3-hobbies-63b14077"
   },
   {
     "german": "spielen!",
@@ -6698,11 +5713,6 @@
     "contentId": "v3-relationships-44114328"
   },
   {
-    "german": "Stadt.",
-    "english": "stadt",
-    "contentId": "v3-housing-c3793392"
-  },
-  {
     "german": "stehe",
     "english": "to stand",
     "contentId": "v3-emergencies-a37ba09f"
@@ -6712,16 +5722,6 @@
     "english": "to stand",
     "partOfSpeech": "verb",
     "contentId": "v2-food-53fce2ad"
-  },
-  {
-    "german": "stehen?",
-    "english": "stehen",
-    "contentId": "v3-housing-e7ee298c"
-  },
-  {
-    "german": "stehenbleibt.",
-    "english": "stehenbleibt",
-    "contentId": "v3-education-a781706e"
   },
   {
     "german": "steht",
@@ -6739,24 +5739,9 @@
     "contentId": "v3-finance-b3946f59"
   },
   {
-    "german": "still.",
-    "english": "still",
-    "contentId": "v3-emergencies-fd76ab07"
-  },
-  {
-    "german": "Stille.",
-    "english": "stille",
-    "contentId": "v3-emergencies-196cbf66"
-  },
-  {
     "german": "stimmt",
     "english": "correct",
     "contentId": "v3-relationships-c88efc04"
-  },
-  {
-    "german": "Stockwerk.",
-    "english": "stockwerk",
-    "contentId": "v3-workplace-6c974d93"
   },
   {
     "german": "stolz",
@@ -6789,16 +5774,6 @@
     "german": "Städte",
     "english": "cities",
     "contentId": "v3-transportation-84b8b8d5"
-  },
-  {
-    "german": "Stärke.",
-    "english": "stärke",
-    "contentId": "v3-emergencies-196cbf66"
-  },
-  {
-    "german": "Stärken?",
-    "english": "stärken",
-    "contentId": "v3-workplace-54036bb6"
   },
   {
     "german": "stärker.",
@@ -6844,26 +5819,6 @@
     "contentId": "sample-daily-001"
   },
   {
-    "german": "Tag!",
-    "english": "tag",
-    "contentId": "v3-finance-4c7eaee6"
-  },
-  {
-    "german": "Tag.",
-    "english": "tag",
-    "contentId": "v3-emergencies-6bae5b6e"
-  },
-  {
-    "german": "Tagen.",
-    "english": "tagen",
-    "contentId": "v3-healthcare-a5830f33"
-  },
-  {
-    "german": "Tageskarte.",
-    "english": "tageskarte",
-    "contentId": "v3-transportation-a77c775f"
-  },
-  {
     "german": "tanzen",
     "english": "to dance",
     "partOfSpeech": "verb",
@@ -6881,20 +5836,10 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Team.",
-    "english": "team",
-    "contentId": "v3-workplace-44c662c5"
-  },
-  {
     "german": "teilen",
     "english": "to share/divide",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "teilen.",
-    "english": "teilen",
-    "contentId": "v3-finance-4d9d5734"
   },
   {
     "german": "telefonieren",
@@ -6925,20 +5870,10 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Tisch!",
-    "english": "tisch",
-    "contentId": "v3-emergencies-fd76ab07"
-  },
-  {
     "german": "Tochter",
     "english": "the daughter",
     "partOfSpeech": "noun",
     "contentId": "easy-daily-689f3e45"
-  },
-  {
-    "german": "Tod.",
-    "english": "tod",
-    "contentId": "v3-education-6f042cd9"
   },
   {
     "german": "Tomaten",
@@ -6967,30 +5902,15 @@
     "contentId": "v3-hobbies-63b14077"
   },
   {
-    "german": "Traum.",
-    "english": "traum",
-    "contentId": "v3-transportation-84b8b8d5"
-  },
-  {
     "german": "traurig",
     "english": "sad",
     "partOfSpeech": "adjective",
     "contentId": "dictionary"
   },
   {
-    "german": "treffen.",
-    "english": "treffen",
-    "contentId": "v3-relationships-804d3fb1"
-  },
-  {
     "german": "Treppen",
     "english": "stairs",
     "contentId": "v3-transportation-d8ff3b38"
-  },
-  {
-    "german": "Tresor.",
-    "english": "tresor",
-    "contentId": "v3-housing-8ae149b9"
   },
   {
     "german": "trinke",
@@ -7057,11 +5977,6 @@
     "contentId": "v3-workplace-0bc82041"
   },
   {
-    "german": "Uhr.",
-    "english": "uhr",
-    "contentId": "v3-emergencies-947de8f6"
-  },
-  {
     "german": "umsteigen",
     "english": "to transfer/change",
     "partOfSpeech": "verb",
@@ -7073,20 +5988,10 @@
     "contentId": "sample-political-001"
   },
   {
-    "german": "Umwelt.",
-    "english": "umwelt",
-    "contentId": "v3-transportation-4e1b3e5a"
-  },
-  {
     "german": "umziehen",
     "english": "to move (house)",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "unabhängig.",
-    "english": "unabhängig",
-    "contentId": "v3-finance-1d52ad70"
   },
   {
     "german": "unbedingt",
@@ -7117,11 +6022,6 @@
     "contentId": "v3-education-a781706e"
   },
   {
-    "german": "uns?",
-    "english": "uns",
-    "contentId": "v3-workplace-54036bb6"
-  },
-  {
     "german": "unsere",
     "english": "Our",
     "contentId": "v3-finance-4d9d5734"
@@ -7137,11 +6037,6 @@
     "contentId": "v3-workplace-0bc82041"
   },
   {
-    "german": "Unterschied.",
-    "english": "unterschied",
-    "contentId": "v3-finance-9ccacc4d"
-  },
-  {
     "german": "unterschreiben",
     "english": "to sign",
     "partOfSpeech": "verb",
@@ -7151,11 +6046,6 @@
     "german": "untersucht",
     "english": "To examine",
     "contentId": "v3-healthcare-a5830f33"
-  },
-  {
-    "german": "Urlaubstage.",
-    "english": "urlaubstage",
-    "contentId": "v3-workplace-c141d7d8"
   },
   {
     "german": "variieren",
@@ -7201,21 +6091,6 @@
     "contentId": "v3-hobbies-1b7d6cd4"
   },
   {
-    "german": "Vereinskategorie.",
-    "english": "vereinskategorie",
-    "contentId": "v3-hobbies-1b7d6cd4"
-  },
-  {
-    "german": "Vereinsleben.",
-    "english": "vereinsleben",
-    "contentId": "v3-hobbies-1b7d6cd4"
-  },
-  {
-    "german": "Verfügung.",
-    "english": "verfügung",
-    "contentId": "v3-workplace-007ae60e"
-  },
-  {
     "german": "vergeben",
     "english": "to forgive",
     "partOfSpeech": "verb",
@@ -7233,11 +6108,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "verheiratet.",
-    "english": "verheiratet",
-    "contentId": "v3-relationships-44114328"
-  },
-  {
     "german": "verlieren",
     "english": "to lose",
     "partOfSpeech": "verb",
@@ -7247,11 +6117,6 @@
     "german": "Vermieter",
     "english": "landlord",
     "contentId": "v3-housing-062467bb"
-  },
-  {
-    "german": "vermisst.",
-    "english": "vermisst",
-    "contentId": "v3-relationships-804d3fb1"
   },
   {
     "german": "verrückt",
@@ -7318,16 +6183,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "verändert.",
-    "english": "verändert",
-    "contentId": "v3-hobbies-d120279a"
-  },
-  {
-    "german": "veröffentlicht.",
-    "english": "veröffentlicht",
-    "contentId": "v3-education-19b6fcc4"
-  },
-  {
     "german": "vier",
     "english": "four",
     "partOfSpeech": "number",
@@ -7337,11 +6192,6 @@
     "german": "Vierhundert",
     "english": "four hundred",
     "contentId": "v3-finance-1d52ad70"
-  },
-  {
-    "german": "vierzehn.",
-    "english": "vierzehn",
-    "contentId": "v3-healthcare-07641a4c"
   },
   {
     "german": "vierzig",
@@ -7370,11 +6220,6 @@
     "contentId": "v3-housing-493af6ca"
   },
   {
-    "german": "vorbeizieht.",
-    "english": "vorbeizieht",
-    "contentId": "v3-transportation-20e00a07"
-  },
-  {
     "german": "vorbereiten",
     "english": "to prepare",
     "partOfSpeech": "verb",
@@ -7392,19 +6237,9 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Vorsorgeuntersuchungen.",
-    "english": "vorsorgeuntersuchungen",
-    "contentId": "v3-healthcare-4a170355"
-  },
-  {
     "german": "vorstellen",
     "english": "introduce",
     "contentId": "v3-relations-0d1c51da"
-  },
-  {
-    "german": "Wahl.",
-    "english": "wahl",
-    "contentId": "v3-healthcare-5d95aa94"
   },
   {
     "german": "wahrscheinlich",
@@ -7421,12 +6256,6 @@
     "german": "Wann",
     "english": "When",
     "contentId": "v3-transport-01386e3c"
-  },
-  {
-    "german": "warm",
-    "english": "warm",
-    "partOfSpeech": "adjective",
-    "contentId": "v2-science-757e36cb"
   },
   {
     "german": "warte",
@@ -7493,11 +6322,6 @@
     "contentId": "dictionary"
   },
   {
-    "german": "Welt.",
-    "english": "welt",
-    "contentId": "v3-education-a781706e"
-  },
-  {
     "german": "wenn",
     "english": "if/when",
     "partOfSpeech": "conjunction",
@@ -7514,19 +6338,9 @@
     "contentId": "v3-finance-b3946f59"
   },
   {
-    "german": "werden.",
-    "english": "werden",
-    "contentId": "v3-workplace-c141d7d8"
-  },
-  {
     "german": "Werktage",
     "english": "business days",
     "contentId": "v3-finance-15df88f3"
-  },
-  {
-    "german": "Werkzeug.",
-    "english": "werkzeug",
-    "contentId": "v3-housing-2209c940"
   },
   {
     "german": "wichtig",
@@ -7610,11 +6424,6 @@
     "german": "Woche",
     "english": "week",
     "contentId": "v3-shopping-75e32bcd"
-  },
-  {
-    "german": "Wochen.",
-    "english": "wochen",
-    "contentId": "v3-workplace-c141d7d8"
   },
   {
     "german": "Wochenende",
@@ -7706,11 +6515,6 @@
     "contentId": "v3-shopping-c2b9fc63"
   },
   {
-    "german": "Zahnarzt.",
-    "english": "zahnarzt",
-    "contentId": "v3-healthcare-5d95aa94"
-  },
-  {
     "german": "zehn",
     "english": "ten",
     "partOfSpeech": "number",
@@ -7733,16 +6537,6 @@
     "contentId": "v3-healthcare-4f7b37d9"
   },
   {
-    "german": "Zeit.",
-    "english": "zeit",
-    "contentId": "v3-healthcare-f5e8ca2b"
-  },
-  {
-    "german": "Zeugnisse.",
-    "english": "zeugnisse",
-    "contentId": "v3-education-8c6d7cab"
-  },
-  {
     "german": "Ziel",
     "english": "goal",
     "contentId": "v3-hobbies-502eb979"
@@ -7756,11 +6550,6 @@
     "german": "Zimmer",
     "english": "rooms",
     "contentId": "v3-housing-063a3e0c"
-  },
-  {
-    "german": "zittern!",
-    "english": "zittern",
-    "contentId": "v3-emergencies-fd76ab07"
   },
   {
     "german": "zu",
@@ -7800,19 +6589,9 @@
     "contentId": "v3-hobbies-fbeb636a"
   },
   {
-    "german": "Zuhören.",
-    "english": "zuhören",
-    "contentId": "v3-workplace-af570e25"
-  },
-  {
     "german": "zum",
     "english": "for the",
     "contentId": "v3-relations-0d1c51da"
-  },
-  {
-    "german": "zurück.",
-    "english": "zurück",
-    "contentId": "v3-finance-4c7eaee6"
   },
   {
     "german": "zurückgeben",
@@ -7824,11 +6603,6 @@
     "english": "to come back",
     "partOfSpeech": "verb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "zusammen.",
-    "english": "zusammen",
-    "contentId": "v3-emergencies-39bdedd4"
   },
   {
     "german": "Zusammenarbeit",
@@ -7852,11 +6626,6 @@
     "contentId": "sample-daily-001"
   },
   {
-    "german": "zwei.",
-    "english": "zwei",
-    "contentId": "v3-education-de4d4f3b"
-  },
-  {
     "german": "zweite",
     "english": "second",
     "partOfSpeech": "number",
@@ -7877,16 +6646,6 @@
     "english": "twelve",
     "partOfSpeech": "number",
     "contentId": "dictionary"
-  },
-  {
-    "german": "zwölf.",
-    "english": "zwölf",
-    "contentId": "v3-education-a3170519"
-  },
-  {
-    "german": "zählt,",
-    "english": "zählt",
-    "contentId": "v3-hobbies-1e4a4d8d"
   },
   {
     "german": "ärgern",
@@ -7931,20 +6690,10 @@
     "contentId": "dictionary"
   },
   {
-    "german": "überlebt.",
-    "english": "überlebt",
-    "contentId": "v3-hobbies-b6e90399"
-  },
-  {
     "german": "übermorgen",
     "english": "day after tomorrow",
     "partOfSpeech": "adverb",
     "contentId": "dictionary"
-  },
-  {
-    "german": "übernehmen.",
-    "english": "übernehmen",
-    "contentId": "v3-shopping-15b04fe8"
   },
   {
     "german": "übernimmt",
@@ -7977,5 +6726,2385 @@
     "german": "Überweisung",
     "english": "transfer",
     "contentId": "v3-finance-15df88f3"
+  },
+  {
+    "german": "Sie",
+    "english": "you",
+    "contentId": "v3-emergency-22781bc2"
+  },
+  {
+    "german": "Es",
+    "english": "There",
+    "contentId": "v3-emergency-22781bc2"
+  },
+  {
+    "german": "ich",
+    "english": "I",
+    "contentId": "v3-relations-298a7c95"
+  },
+  {
+    "german": "Speisekarte",
+    "english": "menu",
+    "contentId": "v4-professions-3724880a"
+  },
+  {
+    "german": "sehen",
+    "english": "to see",
+    "contentId": "v4-professions-3724880a"
+  },
+  {
+    "german": "Heizungsreparatur",
+    "english": "Heating repair",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "Das",
+    "english": "the",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "war",
+    "english": "was",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "meinem",
+    "english": "my",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "muss",
+    "english": "must",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "Meine",
+    "english": "My",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "gerade",
+    "english": "just",
+    "contentId": "v3-finance-56a77886"
+  },
+  {
+    "german": "um",
+    "english": "around",
+    "contentId": "v3-healthcare-a5830f33"
+  },
+  {
+    "german": "Mein",
+    "english": "my",
+    "contentId": "v3-healthcare-a5830f33"
+  },
+  {
+    "german": "Tagen",
+    "english": "days",
+    "contentId": "v3-healthcare-a5830f33"
+  },
+  {
+    "german": "mal",
+    "english": "once",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "drucke",
+    "english": "print",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "einfach",
+    "english": "simply",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "im",
+    "english": "in the",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "Stockwerk",
+    "english": "floor",
+    "contentId": "v3-workplace-6c974d93"
+  },
+  {
+    "german": "hat",
+    "english": "has",
+    "contentId": "v3-housing-d974db0d"
+  },
+  {
+    "german": "und",
+    "english": "and",
+    "contentId": "v3-housing-d974db0d"
+  },
+  {
+    "german": "am",
+    "english": "on",
+    "contentId": "v3-education-7e7920e8"
+  },
+  {
+    "german": "Ihr",
+    "english": "your/her",
+    "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "Seite",
+    "english": "page",
+    "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "den",
+    "english": "the",
+    "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "Satz",
+    "english": "sentence",
+    "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "mir",
+    "english": "me",
+    "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "sind",
+    "english": "are",
+    "contentId": "v3-education-a3170519"
+  },
+  {
+    "german": "Haben",
+    "english": "Have",
+    "contentId": "sample-daily-001"
+  },
+  {
+    "german": "Du",
+    "english": "You",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "lässt",
+    "english": "leaves",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "Sachen",
+    "english": "things",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "doch",
+    "english": "indeed",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "gar",
+    "english": "at all",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "reden",
+    "english": "talk",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "Ruhe",
+    "english": "peace",
+    "contentId": "v3-relationships-c88efc04"
+  },
+  {
+    "german": "Frau",
+    "english": "Ms.",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "vielen",
+    "english": "many",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "Ihre",
+    "english": "Your",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "Nachricht",
+    "english": "message",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "Anfrage",
+    "english": "request",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "mitteilen",
+    "english": "inform",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "weitere",
+    "english": "further",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "zur",
+    "english": "at your",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "Verfügung",
+    "english": "disposal",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "Grüßen",
+    "english": "regards",
+    "contentId": "v3-workplace-007ae60e"
+  },
+  {
+    "german": "schlägt",
+    "english": "strikes",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
+    "german": "Gedanken",
+    "english": "thoughts",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
+    "german": "davon",
+    "english": "away",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
+    "german": "still",
+    "english": "quiet",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
+    "german": "Draußen",
+    "english": "Outside",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
+    "german": "wartet",
+    "english": "waits",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
+    "german": "Farben",
+    "english": "colors",
+    "contentId": "v3-workplace-42f54338"
+  },
+  {
+    "german": "Decke",
+    "english": "ceiling",
+    "contentId": "v3-housing-062467bb"
+  },
+  {
+    "german": "Gefahr",
+    "english": "danger",
+    "contentId": "v3-housing-062467bb"
+  },
+  {
+    "german": "Schwester",
+    "english": "sister",
+    "contentId": "v4-family-cc41a49d"
+  },
+  {
+    "german": "Kinder",
+    "english": "children",
+    "contentId": "v4-family-cc41a49d"
+  },
+  {
+    "german": "Großeltern",
+    "english": "grandparents",
+    "contentId": "v4-family-cc41a49d"
+  },
+  {
+    "german": "Sonntag",
+    "english": "Sunday",
+    "contentId": "v4-family-cc41a49d"
+  },
+  {
+    "german": "isst",
+    "english": "eats",
+    "contentId": "v4-family-cc41a49d"
+  },
+  {
+    "german": "zusammen",
+    "english": "together",
+    "contentId": "v4-family-cc41a49d"
+  },
+  {
+    "german": "Abend",
+    "english": "evening",
+    "contentId": "v4-family-cc41a49d"
+  },
+  {
+    "german": "an",
+    "english": "at",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "zittern",
+    "english": "tremble",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "fallen",
+    "english": "fall",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "vom",
+    "english": "from the",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "Regal",
+    "english": "shelf",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "Tisch",
+    "english": "table",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "Sekunden",
+    "english": "seconds",
+    "contentId": "v3-emergencies-fd76ab07"
+  },
+  {
+    "german": "einer",
+    "english": "another",
+    "contentId": "v3-shopping-389fcb11"
+  },
+  {
+    "german": "Noch",
+    "english": "still",
+    "contentId": "v3-finance-e0bb5121"
+  },
+  {
+    "german": "Tage",
+    "english": "days",
+    "contentId": "v3-finance-e0bb5121"
+  },
+  {
+    "german": "nur",
+    "english": "only",
+    "contentId": "v3-finance-e0bb5121"
+  },
+  {
+    "german": "Senf",
+    "english": "mustard",
+    "contentId": "v3-finance-e0bb5121"
+  },
+  {
+    "german": "hin",
+    "english": "to",
+    "contentId": "v3-finance-e0bb5121"
+  },
+  {
+    "german": "Treppenstufe",
+    "english": "stair step",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "Art",
+    "english": "way",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "Dachboden",
+    "english": "attic",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "Briefe",
+    "english": "letters",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "aus",
+    "english": "from",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "dem",
+    "english": "the",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "Krieg",
+    "english": "war",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "bewahrt",
+    "english": "preserves",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "Tresor",
+    "english": "safe",
+    "contentId": "v3-housing-8ae149b9"
+  },
+  {
+    "german": "Jahre",
+    "english": "years",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
+    "german": "tägliches",
+    "english": "daily",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
+    "german": "folgen",
+    "english": "follow",
+    "contentId": "v3-healthcare-68eb4f9d"
+  },
+  {
+    "german": "Kommst",
+    "english": "Are you coming",
+    "contentId": "v3-workplace-1ad3662f"
+  },
+  {
+    "german": "Kantine",
+    "english": "cafeteria",
+    "contentId": "v3-workplace-1ad3662f"
+  },
+  {
+    "german": "brauche",
+    "english": "need",
+    "contentId": "v3-workplace-1ad3662f"
+  },
+  {
+    "german": "dringend",
+    "english": "urgently",
+    "contentId": "v3-workplace-1ad3662f"
+  },
+  {
+    "german": "Kaffee",
+    "english": "coffee",
+    "contentId": "v3-workplace-1ad3662f"
+  },
+  {
+    "german": "danach",
+    "english": "after",
+    "contentId": "v3-workplace-1ad3662f"
+  },
+  {
+    "german": "Sturm",
+    "english": "storm",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "herrscht",
+    "english": "prevails",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "Stille",
+    "english": "Silence",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "Gebrochene",
+    "english": "Broken",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "vergessene",
+    "english": "Forgotten",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "Stärke",
+    "english": "Strength",
+    "contentId": "v3-emergencies-196cbf66"
+  },
+  {
+    "german": "wegen",
+    "english": "Due to",
+    "contentId": "v3-emergencies-947de8f6"
+  },
+  {
+    "german": "erstatten",
+    "english": "File",
+    "contentId": "v3-emergencies-947de8f6"
+  },
+  {
+    "german": "entwendet",
+    "english": "Stolen",
+    "contentId": "v3-emergencies-947de8f6"
+  },
+  {
+    "german": "Gegenstände",
+    "english": "Items",
+    "contentId": "v3-emergencies-947de8f6"
+  },
+  {
+    "german": "fliegst",
+    "english": "Fly",
+    "contentId": "v3-relationships-a69192f6"
+  },
+  {
+    "german": "weg",
+    "english": "Away",
+    "contentId": "v3-relationships-a69192f6"
+  },
+  {
+    "german": "werden",
+    "english": "Become",
+    "contentId": "v3-relationships-a69192f6"
+  },
+  {
+    "german": "dass",
+    "english": "That",
+    "contentId": "v3-relationships-a69192f6"
+  },
+  {
+    "german": "anrufst",
+    "english": "Call",
+    "contentId": "v3-relationships-a69192f6"
+  },
+  {
+    "german": "Minuten",
+    "english": "Minutes",
+    "contentId": "v3-transportation-d8ff3b38"
+  },
+  {
+    "german": "Gleis",
+    "english": "Track",
+    "contentId": "v3-transportation-d8ff3b38"
+  },
+  {
+    "german": "schließen",
+    "english": "Close",
+    "contentId": "v3-transportation-d8ff3b38"
+  },
+  {
+    "german": "letzten",
+    "english": "Final",
+    "contentId": "v3-transportation-d8ff3b38"
+  },
+  {
+    "german": "komische",
+    "english": "Weird",
+    "contentId": "v3-emergencies-a37ba09f"
+  },
+  {
+    "german": "Geräusche",
+    "english": "Sounds",
+    "contentId": "v3-emergencies-a37ba09f"
+  },
+  {
+    "german": "nichts",
+    "english": "Nothing",
+    "contentId": "v3-emergencies-a37ba09f"
+  },
+  {
+    "german": "mehr",
+    "english": "More",
+    "contentId": "v3-emergencies-a37ba09f"
+  },
+  {
+    "german": "Landstraße",
+    "english": "Country road",
+    "contentId": "v3-emergencies-a37ba09f"
+  },
+  {
+    "german": "Eingang",
+    "english": "Entrance",
+    "contentId": "v3-shopping-c2b9fc63"
+  },
+  {
+    "german": "finden",
+    "english": "Find",
+    "contentId": "v3-shopping-c2b9fc63"
+  },
+  {
+    "german": "links",
+    "english": "Left",
+    "contentId": "v3-shopping-c2b9fc63"
+  },
+  {
+    "german": "bar",
+    "english": "Cash",
+    "contentId": "v3-shopping-c2b9fc63"
+  },
+  {
+    "german": "oder",
+    "english": "or",
+    "contentId": "v3-shopping-c2b9fc63"
+  },
+  {
+    "german": "Formular",
+    "english": "Form",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "Teufel",
+    "english": "Devil",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "verdient",
+    "english": "Deserves",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "als",
+    "english": "Than",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "spare",
+    "english": "Save",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "Jahr",
+    "english": "Year",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "fange",
+    "english": "Catch",
+    "contentId": "v3-finance-315af3fc"
+  },
+  {
+    "german": "Stück",
+    "english": "Piece",
+    "contentId": "v3-shopping-3244a4be"
+  },
+  {
+    "german": "liegt",
+    "english": "Lies",
+    "contentId": "v3-shopping-3244a4be"
+  },
+  {
+    "german": "andere",
+    "english": "Other",
+    "contentId": "v3-shopping-3244a4be"
+  },
+  {
+    "german": "berühren",
+    "english": "Touch",
+    "contentId": "v3-shopping-3244a4be"
+  },
+  {
+    "german": "gleichzeitig",
+    "english": "Simultaneously",
+    "contentId": "v3-shopping-3244a4be"
+  },
+  {
+    "german": "erstes",
+    "english": "First",
+    "contentId": "v3-finance-1d52ad70"
+  },
+  {
+    "german": "bekam",
+    "english": "Got",
+    "contentId": "v3-finance-1d52ad70"
+  },
+  {
+    "german": "Wochen",
+    "english": "Weeks",
+    "contentId": "v3-finance-1d52ad70"
+  },
+  {
+    "german": "unabhängig",
+    "english": "Independent",
+    "contentId": "v3-finance-1d52ad70"
+  },
+  {
+    "german": "regnete",
+    "english": "Rained",
+    "contentId": "v3-relationships-44114328"
+  },
+  {
+    "german": "hatte",
+    "english": "Had",
+    "contentId": "v3-relationships-44114328"
+  },
+  {
+    "german": "keinen",
+    "english": "No",
+    "contentId": "v3-relationships-44114328"
+  },
+  {
+    "german": "Schirm",
+    "english": "Umbrella",
+    "contentId": "v3-relationships-44114328"
+  },
+  {
+    "german": "verheiratet",
+    "english": "Married",
+    "contentId": "v3-relationships-44114328"
+  },
+  {
+    "german": "lang",
+    "english": "Long",
+    "contentId": "v3-workplace-44c662c5"
+  },
+  {
+    "german": "gewartet",
+    "english": "Waited",
+    "contentId": "v3-workplace-44c662c5"
+  },
+  {
+    "german": "sein",
+    "english": "his",
+    "contentId": "v3-workplace-44c662c5"
+  },
+  {
+    "german": "Büro",
+    "english": "office",
+    "contentId": "v3-workplace-44c662c5"
+  },
+  {
+    "german": "Ab",
+    "english": "From",
+    "contentId": "v3-workplace-44c662c5"
+  },
+  {
+    "german": "nächsten",
+    "english": "Next",
+    "contentId": "v3-workplace-44c662c5"
+  },
+  {
+    "german": "Platz",
+    "english": "Place",
+    "contentId": "v3-housing-9eb1fd44"
+  },
+  {
+    "german": "Jedes",
+    "english": "Each",
+    "contentId": "v3-housing-9eb1fd44"
+  },
+  {
+    "german": "Möbelstück",
+    "english": "Furniture",
+    "contentId": "v3-housing-9eb1fd44"
+  },
+  {
+    "german": "erzählt",
+    "english": "Tells",
+    "contentId": "v3-housing-9eb1fd44"
+  },
+  {
+    "german": "Geschichte",
+    "english": "Story",
+    "contentId": "v3-housing-9eb1fd44"
+  },
+  {
+    "german": "gestalte",
+    "english": "Design",
+    "contentId": "v3-housing-9eb1fd44"
+  },
+  {
+    "german": "selbst",
+    "english": "Myself",
+    "contentId": "v3-housing-9eb1fd44"
+  },
+  {
+    "german": "Zahnarzt",
+    "english": "Dentist",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "Hölle",
+    "english": "Hell",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "Zahn",
+    "english": "Tooth",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "Wahl",
+    "english": "Choice",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "Wenigstens",
+    "english": "At least",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "Eis",
+    "english": "Ice",
+    "contentId": "v3-healthcare-5d95aa94"
+  },
+  {
+    "german": "sondern",
+    "english": "But",
+    "contentId": "v3-finance-4d9d5734"
+  },
+  {
+    "german": "heutige",
+    "english": "Today's",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "Führung",
+    "english": "Tour",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "etwa",
+    "english": "About",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "bestimmten",
+    "english": "Certain",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "Epochen",
+    "english": "epochs",
+    "contentId": "v3-hobbies-e58691ef"
+  },
+  {
+    "german": "Schlüssel",
+    "english": "Key",
+    "contentId": "v3-emergencies-d91c5e08"
+  },
+  {
+    "german": "drin",
+    "english": "Inside",
+    "contentId": "v3-emergencies-d91c5e08"
+  },
+  {
+    "german": "vielleicht",
+    "english": "Maybe",
+    "contentId": "v3-emergencies-d91c5e08"
+  },
+  {
+    "german": "Ersatzschlüssel",
+    "english": "Spare key",
+    "contentId": "v3-emergencies-d91c5e08"
+  },
+  {
+    "german": "Fährst",
+    "english": "Drive",
+    "contentId": "v3-transportation-34e5af74"
+  },
+  {
+    "german": "Spritkosten",
+    "english": "Fuel costs",
+    "contentId": "v3-transportation-34e5af74"
+  },
+  {
+    "german": "hole",
+    "english": "Get",
+    "contentId": "v3-transportation-34e5af74"
+  },
+  {
+    "german": "dich",
+    "english": "You",
+    "contentId": "v3-transportation-34e5af74"
+  },
+  {
+    "german": "Marktstand",
+    "english": "Market stall",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "Duft",
+    "english": "Scent",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "tanzt",
+    "english": "Dances",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "Luft",
+    "english": "Air",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "Wärme",
+    "english": "Warmth",
+    "contentId": "v3-shopping-f89e4e9e"
+  },
+  {
+    "german": "deutsche",
+    "english": "German",
+    "contentId": "v3-relationships-0c397059"
+  },
+  {
+    "german": "Elternzeit",
+    "english": "Parental leave",
+    "contentId": "v3-relationships-0c397059"
+  },
+  {
+    "german": "dauern",
+    "english": "Last",
+    "contentId": "v3-relationships-0c397059"
+  },
+  {
+    "german": "Elternteile",
+    "english": "Parents",
+    "contentId": "v3-relationships-0c397059"
+  },
+  {
+    "german": "zunehmend",
+    "english": "Increasing",
+    "contentId": "v3-relationships-0c397059"
+  },
+  {
+    "german": "Kinderbetreuung",
+    "english": "Childcare",
+    "contentId": "v3-relationships-0c397059"
+  },
+  {
+    "german": "gilt",
+    "english": "Applies",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "Widerrufsrecht",
+    "english": "Right of withdrawal",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "vierzehn",
+    "english": "Fourteen",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "Kaufdatum",
+    "english": "Purchase date",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "Bei",
+    "english": "For",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "Onlinekäufen",
+    "english": "Online purchases",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "übernehmen",
+    "english": "Cover",
+    "contentId": "v3-shopping-15b04fe8"
+  },
+  {
+    "german": "Zuhören",
+    "english": "Listen",
+    "contentId": "v3-workplace-af570e25"
+  },
+  {
+    "german": "geworden",
+    "english": "Become",
+    "contentId": "v3-workplace-af570e25"
+  },
+  {
+    "german": "Bildschirm",
+    "english": "Screen",
+    "contentId": "v3-transportation-a77c775f"
+  },
+  {
+    "german": "Tageskarte",
+    "english": "Day ticket",
+    "contentId": "v3-transportation-a77c775f"
+  },
+  {
+    "german": "entwerten",
+    "english": "Invalidate",
+    "contentId": "v3-transportation-a77c775f"
+  },
+  {
+    "german": "Klasse",
+    "english": "Class",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "Er",
+    "english": "He",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "machte",
+    "english": "Made",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "einem",
+    "english": "a",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "Lesen",
+    "english": "to read",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "verändern",
+    "english": "Change",
+    "contentId": "v3-education-2099a5bc"
+  },
+  {
+    "german": "scheint",
+    "english": "shines",
+    "contentId": "v4-weather-7502dda4"
+  },
+  {
+    "german": "ganzen",
+    "english": "whole",
+    "contentId": "v4-weather-7502dda4"
+  },
+  {
+    "german": "regnet",
+    "english": "rains",
+    "contentId": "v4-weather-7502dda4"
+  },
+  {
+    "german": "stark",
+    "english": "strong",
+    "contentId": "v4-weather-7502dda4"
+  },
+  {
+    "german": "gesehen",
+    "english": "seen",
+    "contentId": "v3-relationships-804d3fb1"
+  },
+  {
+    "german": "siehst",
+    "english": "see",
+    "contentId": "v3-relationships-804d3fb1"
+  },
+  {
+    "german": "genau",
+    "english": "exactly",
+    "contentId": "v3-relationships-804d3fb1"
+  },
+  {
+    "german": "Lass",
+    "english": "Let",
+    "contentId": "v3-relationships-804d3fb1"
+  },
+  {
+    "german": "treffen",
+    "english": "meet",
+    "contentId": "v3-relationships-804d3fb1"
+  },
+  {
+    "german": "vermisst",
+    "english": "missed",
+    "contentId": "v3-relationships-804d3fb1"
+  },
+  {
+    "german": "fertig",
+    "english": "ready",
+    "contentId": "v3-workplace-e9996aad"
+  },
+  {
+    "german": "Pause",
+    "english": "break",
+    "contentId": "v3-workplace-e9996aad"
+  },
+  {
+    "german": "erwartet",
+    "english": "expected",
+    "contentId": "v3-workplace-e9996aad"
+  },
+  {
+    "german": "perfekte",
+    "english": "perfect",
+    "contentId": "v3-workplace-e9996aad"
+  },
+  {
+    "german": "Ergebnisse",
+    "english": "results",
+    "contentId": "v3-workplace-e9996aad"
+  },
+  {
+    "german": "schaffen",
+    "english": "achieve",
+    "contentId": "v3-workplace-e9996aad"
+  },
+  {
+    "german": "Mensch",
+    "english": "human",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "kreativ",
+    "english": "creative",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "Fang",
+    "english": "catch",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "aussieht",
+    "english": "looks",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "Prozess",
+    "english": "process",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "zählt",
+    "english": "counts",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "Ergebnis",
+    "english": "result",
+    "contentId": "v3-hobbies-1e4a4d8d"
+  },
+  {
+    "german": "Schulpflicht",
+    "english": "compulsory schooling",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "Grundschule",
+    "english": "primary school",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "weiterführende",
+    "english": "secondary",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "Schulformen",
+    "english": "school types",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "Theorie",
+    "english": "theory",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "Praxis",
+    "english": "practice",
+    "contentId": "v3-education-ceced511"
+  },
+  {
+    "german": "Stadt",
+    "english": "city",
+    "contentId": "v3-housing-c3793392"
+  },
+  {
+    "german": "Einbauküche",
+    "english": "built-in kitchen",
+    "contentId": "v3-housing-c3793392"
+  },
+  {
+    "german": "wäre",
+    "english": "would be",
+    "contentId": "v3-housing-c3793392"
+  },
+  {
+    "german": "Entschuldigung",
+    "english": "sorry",
+    "contentId": "v3-transportation-eb0ffa24"
+  },
+  {
+    "german": "Bahnhof",
+    "english": "train station",
+    "contentId": "v3-transportation-eb0ffa24"
+  },
+  {
+    "german": "geradeaus",
+    "english": "straight ahead",
+    "contentId": "v3-transportation-eb0ffa24"
+  },
+  {
+    "german": "dann",
+    "english": "then",
+    "contentId": "v3-transportation-eb0ffa24"
+  },
+  {
+    "german": "Fuß",
+    "english": "foot",
+    "contentId": "v3-transportation-eb0ffa24"
+  },
+  {
+    "german": "läuft",
+    "english": "runs",
+    "contentId": "v3-housing-e8b4900c"
+  },
+  {
+    "german": "Kaution",
+    "english": "security deposit",
+    "contentId": "v3-housing-e8b4900c"
+  },
+  {
+    "german": "Monatsmieten",
+    "english": "monthly rents",
+    "contentId": "v3-housing-e8b4900c"
+  },
+  {
+    "german": "erlaubt",
+    "english": "allowed",
+    "contentId": "v3-housing-e8b4900c"
+  },
+  {
+    "german": "Wissen",
+    "english": "knowledge",
+    "contentId": "v3-education-a781706e"
+  },
+  {
+    "german": "Fluss",
+    "english": "river",
+    "contentId": "v3-education-a781706e"
+  },
+  {
+    "german": "stehenbleibt",
+    "english": "stops",
+    "contentId": "v3-education-a781706e"
+  },
+  {
+    "german": "Welt",
+    "english": "world",
+    "contentId": "v3-education-a781706e"
+  },
+  {
+    "german": "erreichbar",
+    "english": "accessible",
+    "contentId": "v3-emergencies-2c580502"
+  },
+  {
+    "german": "piept",
+    "english": "beeps",
+    "contentId": "v3-emergencies-aa37661c"
+  },
+  {
+    "german": "weil",
+    "english": "because",
+    "contentId": "v3-emergencies-aa37661c"
+  },
+  {
+    "german": "mache",
+    "english": "make",
+    "contentId": "v3-emergencies-aa37661c"
+  },
+  {
+    "german": "Tür",
+    "english": "door",
+    "contentId": "v3-emergencies-aa37661c"
+  },
+  {
+    "german": "Feuerwehr",
+    "english": "fire brigade",
+    "contentId": "v3-emergencies-aa37661c"
+  },
+  {
+    "german": "braucht",
+    "english": "needs",
+    "contentId": "v3-emergencies-aa37661c"
+  },
+  {
+    "german": "Frühstück",
+    "english": "breakfast",
+    "contentId": "v3-emergencies-aa37661c"
+  },
+  {
+    "german": "gesetzliche",
+    "english": "legal",
+    "contentId": "v3-workplace-c141d7d8"
+  },
+  {
+    "german": "Anspruch",
+    "english": "claim",
+    "contentId": "v3-workplace-c141d7d8"
+  },
+  {
+    "german": "mindestens",
+    "english": "at least",
+    "contentId": "v3-workplace-c141d7d8"
+  },
+  {
+    "german": "Urlaubstage",
+    "english": "vacation days",
+    "contentId": "v3-workplace-c141d7d8"
+  },
+  {
+    "german": "getrunken",
+    "english": "drunk",
+    "contentId": "v3-housing-0ceca908"
+  },
+  {
+    "german": "da",
+    "english": "there",
+    "contentId": "v3-housing-0ceca908"
+  },
+  {
+    "german": "empfiehlt",
+    "english": "recommends",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "Gesundheitscheck",
+    "english": "health check",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "Krankenkasse",
+    "english": "health insurance",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "Vorsorgeuntersuchungen",
+    "english": "preventive exams",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "Früherkennung",
+    "english": "early detection",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "retten",
+    "english": "save",
+    "contentId": "v3-healthcare-4a170355"
+  },
+  {
+    "german": "erkennst",
+    "english": "recognize",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "getragenes",
+    "english": "experienced",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "Leid",
+    "english": "suffering",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "wird",
+    "english": "becomes",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "des",
+    "english": "of the",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "tiefste",
+    "english": "deepest",
+    "contentId": "v3-relationships-9d063fce"
+  },
+  {
+    "german": "Zeugnisse",
+    "english": "transcripts",
+    "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "endet",
+    "english": "ends",
+    "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "Juli",
+    "english": "July",
+    "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "bestehen",
+    "english": "pass",
+    "contentId": "v3-education-8c6d7cab"
+  },
+  {
+    "german": "Konzert",
+    "english": "concert",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "besuchte",
+    "english": "visited",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "Halle",
+    "english": "hall",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "spielte",
+    "english": "played",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "vergaß",
+    "english": "forgot",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "herum",
+    "english": "around",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "verändert",
+    "english": "changed",
+    "contentId": "v3-hobbies-d120279a"
+  },
+  {
+    "german": "Mann",
+    "english": "man",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
+    "german": "erkältet",
+    "english": "caught a cold",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
+    "german": "heißen",
+    "english": "hot",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
+    "german": "Tee",
+    "english": "tea",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
+    "german": "Honig",
+    "english": "honey",
+    "contentId": "v3-healthcare-f5e8ca2b"
+  },
+  {
+    "german": "Fahrrad",
+    "english": "bicycle",
+    "contentId": "v3-transportation-4e1b3e5a"
+  },
+  {
+    "german": "Anfang",
+    "english": "beginning",
+    "contentId": "v3-transportation-4e1b3e5a"
+  },
+  {
+    "german": "Bist",
+    "english": "are",
+    "contentId": "v3-hobbies-b32c3389"
+  },
+  {
+    "german": "neues",
+    "english": "new",
+    "contentId": "v3-hobbies-b32c3389"
+  },
+  {
+    "german": "Spiel",
+    "english": "game",
+    "contentId": "v3-hobbies-b32c3389"
+  },
+  {
+    "german": "heruntergeladen",
+    "english": "downloaded",
+    "contentId": "v3-hobbies-b32c3389"
+  },
+  {
+    "german": "spielen",
+    "english": "to play",
+    "contentId": "v3-hobbies-b32c3389"
+  },
+  {
+    "german": "sagt",
+    "english": "says",
+    "contentId": "v3-transportation-31d9ae6b"
+  },
+  {
+    "german": "stieg",
+    "english": "got up",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "innerhalb",
+    "english": "within",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "Haustür",
+    "english": "front door",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "packten",
+    "english": "packed",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "Nachbarn",
+    "english": "neighbors",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "gegenseitig",
+    "english": "mutual",
+    "contentId": "v3-emergencies-39bdedd4"
+  },
+  {
+    "german": "dafür",
+    "english": "for that",
+    "contentId": "v3-shopping-75e32bcd"
+  },
+  {
+    "german": "musste",
+    "english": "had to",
+    "contentId": "v3-shopping-75e32bcd"
+  },
+  {
+    "german": "voll",
+    "english": "full",
+    "contentId": "v3-shopping-75e32bcd"
+  },
+  {
+    "german": "gesucht",
+    "english": "searched",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "kleinen",
+    "english": "small",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "fand",
+    "english": "found",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "passte",
+    "english": "fit",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "man",
+    "english": "one",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "Schätze",
+    "english": "treasures",
+    "contentId": "v3-shopping-fe970728"
+  },
+  {
+    "german": "erstellen",
+    "english": "create",
+    "contentId": "v3-finance-b3946f59"
+  },
+  {
+    "german": "Welche",
+    "english": "which",
+    "contentId": "v3-finance-b3946f59"
+  },
+  {
+    "german": "absetzen",
+    "english": "deduct",
+    "contentId": "v3-finance-b3946f59"
+  },
+  {
+    "german": "Frist",
+    "english": "deadline",
+    "contentId": "v3-finance-b3946f59"
+  },
+  {
+    "german": "Abgabe",
+    "english": "submission",
+    "contentId": "v3-finance-b3946f59"
+  },
+  {
+    "german": "reklamieren",
+    "english": "complain",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
+    "german": "Gerät",
+    "english": "device",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
+    "german": "richtig",
+    "english": "correct",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
+    "german": "dritten",
+    "english": "third",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
+    "german": "Mai",
+    "english": "May",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
+    "german": "Erstattung",
+    "english": "refund",
+    "contentId": "v3-shopping-01f4faf4"
+  },
+  {
+    "german": "meistens",
+    "english": "mostly",
+    "contentId": "v3-shopping-56191fe6"
+  },
+  {
+    "german": "Rücksendung",
+    "english": "return",
+    "contentId": "v3-shopping-56191fe6"
+  },
+  {
+    "german": "Glück",
+    "english": "luck",
+    "contentId": "v3-shopping-56191fe6"
+  },
+  {
+    "german": "kostenlos",
+    "english": "free",
+    "contentId": "v3-shopping-56191fe6"
+  },
+  {
+    "german": "Lampe",
+    "english": "lamp",
+    "contentId": "v3-shopping-fc19dc45"
+  },
+  {
+    "german": "nehme",
+    "english": "take",
+    "contentId": "v3-shopping-fc19dc45"
+  },
+  {
+    "german": "Schnäppchen",
+    "english": "bargain",
+    "contentId": "v3-shopping-fc19dc45"
+  },
+  {
+    "german": "beobachte",
+    "english": "observe",
+    "contentId": "v3-transportation-20e00a07"
+  },
+  {
+    "german": "vorbeizieht",
+    "english": "passes by",
+    "contentId": "v3-transportation-20e00a07"
+  },
+  {
+    "german": "Lebensgeschichte",
+    "english": "life story",
+    "contentId": "v3-transportation-20e00a07"
+  },
+  {
+    "german": "Kapitel",
+    "english": "chapter",
+    "contentId": "v3-workplace-09edb253"
+  },
+  {
+    "german": "hilfsbereit",
+    "english": "helpful",
+    "contentId": "v3-workplace-09edb253"
+  },
+  {
+    "german": "werde",
+    "english": "become",
+    "contentId": "v3-workplace-09edb253"
+  },
+  {
+    "german": "Beträge",
+    "english": "amounts",
+    "contentId": "v3-finance-9ccacc4d"
+  },
+  {
+    "german": "Unterschied",
+    "english": "difference",
+    "contentId": "v3-finance-9ccacc4d"
+  },
+  {
+    "german": "Sparziel",
+    "english": "savings goal",
+    "contentId": "v3-finance-9ccacc4d"
+  },
+  {
+    "german": "Worte",
+    "english": "words",
+    "contentId": "v3-hobbies-fbeb636a"
+  },
+  {
+    "german": "verliere",
+    "english": "lose",
+    "contentId": "v3-hobbies-fbeb636a"
+  },
+  {
+    "german": "Personalausweis",
+    "english": "ID card",
+    "contentId": "v3-finance-3e8a1941"
+  },
+  {
+    "german": "Meldebescheinigung",
+    "english": "registration certificate",
+    "contentId": "v3-finance-3e8a1941"
+  },
+  {
+    "german": "Sparkonto",
+    "english": "savings account",
+    "contentId": "v3-finance-3e8a1941"
+  },
+  {
+    "german": "monatlichen",
+    "english": "monthly",
+    "contentId": "v3-finance-3e8a1941"
+  },
+  {
+    "german": "je",
+    "english": "per",
+    "contentId": "v3-finance-3e8a1941"
+  },
+  {
+    "german": "Erzählen",
+    "english": "tell",
+    "contentId": "v3-relationships-0ca32635"
+  },
+  {
+    "german": "Interessen",
+    "english": "interests",
+    "contentId": "v3-relationships-0ca32635"
+  },
+  {
+    "german": "Kannst",
+    "english": "can",
+    "contentId": "v3-finance-4c7eaee6"
+  },
+  {
+    "german": "leihen",
+    "english": "borrow",
+    "contentId": "v3-finance-4c7eaee6"
+  },
+  {
+    "german": "zurück",
+    "english": "back",
+    "contentId": "v3-finance-4c7eaee6"
+  },
+  {
+    "german": "Zuhause",
+    "english": "home",
+    "contentId": "v3-housing-493af6ca"
+  },
+  {
+    "german": "beschützen",
+    "english": "protect",
+    "contentId": "v3-housing-493af6ca"
+  },
+  {
+    "german": "Geduld",
+    "english": "patience",
+    "contentId": "v3-healthcare-4f7b37d9"
+  },
+  {
+    "german": "passiert",
+    "english": "happens",
+    "contentId": "v3-emergencies-2363ad80"
+  },
+  {
+    "german": "ruhig",
+    "english": "calm",
+    "contentId": "v3-emergencies-2363ad80"
+  },
+  {
+    "german": "Leitstelle",
+    "english": "control center",
+    "contentId": "v3-emergencies-2363ad80"
+  },
+  {
+    "german": "brauchst",
+    "english": "need",
+    "contentId": "v3-shopping-b530030e"
+  },
+  {
+    "german": "Quantität",
+    "english": "quantity",
+    "contentId": "v3-shopping-b530030e"
+  },
+  {
+    "german": "Dein",
+    "english": "your",
+    "contentId": "v3-shopping-b530030e"
+  },
+  {
+    "german": "Energie",
+    "english": "energy",
+    "contentId": "v3-shopping-b530030e"
+  },
+  {
+    "german": "beantragen",
+    "english": "apply for",
+    "contentId": "v3-transportation-24184569"
+  },
+  {
+    "german": "Fahrgastrechten",
+    "english": "Passenger rights",
+    "contentId": "v3-transportation-24184569"
+  },
+  {
+    "german": "brennen",
+    "english": "Burn",
+    "contentId": "v3-hobbies-502eb979"
+  },
+  {
+    "german": "fern",
+    "english": "Far",
+    "contentId": "v3-hobbies-502eb979"
+  },
+  {
+    "german": "Spielst",
+    "english": "Play",
+    "contentId": "v3-hobbies-63b14077"
+  },
+  {
+    "german": "Donnerstag",
+    "english": "Thursday",
+    "contentId": "v3-hobbies-63b14077"
+  },
+  {
+    "german": "spät",
+    "english": "Late",
+    "contentId": "v3-education-5817d5d9"
+  },
+  {
+    "german": "etwas",
+    "english": "Something",
+    "contentId": "v3-education-5817d5d9"
+  },
+  {
+    "german": "Oma",
+    "english": "Grandma",
+    "contentId": "v3-education-5817d5d9"
+  },
+  {
+    "german": "studiert",
+    "english": "Studied",
+    "contentId": "v3-education-5817d5d9"
+  },
+  {
+    "german": "siebzig",
+    "english": "Seventy",
+    "contentId": "v3-education-5817d5d9"
+  },
+  {
+    "german": "Möglichkeiten",
+    "english": "Possibilities",
+    "contentId": "v3-education-5817d5d9"
+  },
+  {
+    "german": "fünfzehn",
+    "english": "Fifteen",
+    "contentId": "v3-housing-2209c940"
+  },
+  {
+    "german": "neunundfünfzig",
+    "english": "Fifty-nine",
+    "contentId": "v3-housing-2209c940"
+  },
+  {
+    "german": "fehlt",
+    "english": "Lacks",
+    "contentId": "v3-housing-2209c940"
+  },
+  {
+    "german": "Werkzeug",
+    "english": "Tool",
+    "contentId": "v3-housing-2209c940"
+  },
+  {
+    "german": "überlebt",
+    "english": "Survived",
+    "contentId": "v3-hobbies-b6e90399"
+  },
+  {
+    "german": "Schnecken",
+    "english": "Snails",
+    "contentId": "v3-hobbies-b6e90399"
+  },
+  {
+    "german": "Basilikum",
+    "english": "Basil",
+    "contentId": "v3-hobbies-b6e90399"
+  },
+  {
+    "german": "eingegangen",
+    "english": "Entered",
+    "contentId": "v3-hobbies-b6e90399"
+  },
+  {
+    "german": "Plastikblumen",
+    "english": "Plastic flowers",
+    "contentId": "v3-hobbies-b6e90399"
+  },
+  {
+    "german": "Lied",
+    "english": "Song",
+    "contentId": "v3-transportation-84b8b8d5"
+  },
+  {
+    "german": "ziehen",
+    "english": "Move",
+    "contentId": "v3-transportation-84b8b8d5"
+  },
+  {
+    "german": "vorbei",
+    "english": "Past",
+    "contentId": "v3-transportation-84b8b8d5"
+  },
+  {
+    "german": "Traum",
+    "english": "Dream",
+    "contentId": "v3-transportation-84b8b8d5"
+  },
+  {
+    "german": "Reisenden",
+    "english": "Travelers",
+    "contentId": "v3-transportation-84b8b8d5"
+  },
+  {
+    "german": "Stärken",
+    "english": "Strengths",
+    "contentId": "v3-workplace-54036bb6"
+  },
+  {
+    "german": "offen",
+    "english": "Open",
+    "contentId": "v3-relationships-9e28879a"
+  },
+  {
+    "german": "brauchen",
+    "english": "Need",
+    "contentId": "v3-relationships-9e28879a"
+  },
+  {
+    "german": "Rezept",
+    "english": "prescription",
+    "contentId": "v3-healthcare-ff8b4cbb"
+  },
+  {
+    "german": "soll",
+    "english": "should",
+    "contentId": "v3-healthcare-ff8b4cbb"
+  },
+  {
+    "german": "Beratung",
+    "english": "Consultation",
+    "contentId": "v3-healthcare-ff8b4cbb"
+  },
+  {
+    "german": "Vorsorge",
+    "english": "Precaution",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "möglichst",
+    "english": "As soon as possible",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "beginnen",
+    "english": "Start",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "ETF-Sparpläne",
+    "english": "ETF savings plans",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "kostengünstige",
+    "english": "Cost-effective",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "Anlagemöglichkeit",
+    "english": "Investment option",
+    "contentId": "v3-finance-8a5f01b5"
+  },
+  {
+    "german": "Vereinskategorie",
+    "english": "Club category",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
+    "german": "Ehrenamtliches",
+    "english": "Voluntary",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
+    "german": "prägt",
+    "english": "shapes",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
+    "german": "Vereinsleben",
+    "english": "club life",
+    "contentId": "v3-hobbies-1b7d6cd4"
+  },
+  {
+    "german": "Hallo",
+    "english": "Hello",
+    "contentId": "v3-housing-e7ee298c"
+  },
+  {
+    "german": "eingezogen",
+    "english": "moved in",
+    "contentId": "v3-housing-e7ee298c"
+  },
+  {
+    "german": "Hilfe",
+    "english": "help",
+    "contentId": "v3-housing-e7ee298c"
+  },
+  {
+    "german": "Dativ",
+    "english": "dative",
+    "contentId": "v3-education-6f042cd9"
+  },
+  {
+    "german": "Genitiv",
+    "english": "genitive",
+    "contentId": "v3-education-6f042cd9"
+  },
+  {
+    "german": "Tod",
+    "english": "death",
+    "contentId": "v3-education-6f042cd9"
+  },
+  {
+    "german": "ausgedacht",
+    "english": "invented",
+    "contentId": "v3-education-6f042cd9"
+  },
+  {
+    "german": "Trennbare",
+    "english": "separable",
+    "contentId": "v3-education-6f042cd9"
+  },
+  {
+    "german": "beim",
+    "english": "at the",
+    "contentId": "v3-education-6f042cd9"
+  },
+  {
+    "german": "Dreifachverglasung",
+    "english": "triple glazing",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "sechzig",
+    "english": "sixty",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "Prozent",
+    "english": "percent",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "Staatliche",
+    "english": "government",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "Förderungen",
+    "english": "subsidies",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "unterstützen",
+    "english": "support",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "Sanierungen",
+    "english": "renovations",
+    "contentId": "v3-housing-2b431bf2"
+  },
+  {
+    "german": "bundesweit",
+    "english": "nationwide",
+    "contentId": "v3-transportation-263b52e7"
+  },
+  {
+    "german": "Nahverkehrsmitteln",
+    "english": "public transport",
+    "contentId": "v3-transportation-263b52e7"
+  },
+  {
+    "german": "ICE",
+    "english": "high-speed train",
+    "contentId": "v3-transportation-263b52e7"
+  },
+  {
+    "german": "IC",
+    "english": "intercity",
+    "contentId": "v3-transportation-263b52e7"
+  },
+  {
+    "german": "inbegriffen",
+    "english": "included",
+    "contentId": "v3-transportation-263b52e7"
+  },
+  {
+    "german": "Punkt",
+    "english": "point",
+    "contentId": "v3-relationships-853c8e26"
+  },
+  {
+    "german": "geklingelt",
+    "english": "rang",
+    "contentId": "v3-relationships-853c8e26"
+  },
+  {
+    "german": "geteilt",
+    "english": "shared",
+    "contentId": "v3-relationships-853c8e26"
+  },
+  {
+    "german": "effizient",
+    "english": "efficient",
+    "contentId": "v3-relationships-853c8e26"
+  },
+  {
+    "german": "charmant",
+    "english": "charming",
+    "contentId": "v3-relationships-853c8e26"
+  },
+  {
+    "german": "heilt",
+    "english": "heals",
+    "contentId": "v3-healthcare-646c32d5"
+  },
+  {
+    "german": "Frühling",
+    "english": "spring",
+    "contentId": "v3-healthcare-646c32d5"
+  },
+  {
+    "german": "Sonnenlicht",
+    "english": "sunlight",
+    "contentId": "v3-healthcare-646c32d5"
+  },
+  {
+    "german": "gelernt",
+    "english": "learned",
+    "contentId": "v3-education-073b698c"
+  },
+  {
+    "german": "Kopf",
+    "english": "head",
+    "contentId": "v3-education-073b698c"
+  },
+  {
+    "german": "komplett",
+    "english": "complete",
+    "contentId": "v3-education-073b698c"
+  },
+  {
+    "german": "anmelden",
+    "english": "register",
+    "contentId": "v3-healthcare-3e152610"
+  },
+  {
+    "german": "füllen",
+    "english": "fill out",
+    "contentId": "v3-healthcare-3e152610"
+  },
+  {
+    "german": "Versicherungskarte",
+    "english": "insurance card",
+    "contentId": "v3-healthcare-3e152610"
+  },
+  {
+    "german": "ebenfalls",
+    "english": "also",
+    "contentId": "v3-healthcare-3e152610"
+  },
+  {
+    "german": "geplant",
+    "english": "planned",
+    "contentId": "v3-healthcare-3e152610"
+  },
+  {
+    "german": "produktiv",
+    "english": "productive",
+    "contentId": "v3-relationships-24b0a718"
+  },
+  {
+    "german": "Nadel",
+    "english": "Needle",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
+    "german": "Schlinge",
+    "english": "Loop",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
+    "german": "Masche",
+    "english": "Stitch",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
+    "german": "Reihe",
+    "english": "Row",
+    "contentId": "v3-hobbies-b10c1dbc"
+  },
+  {
+    "german": "Noten",
+    "english": "Notes",
+    "contentId": "v3-education-19b6fcc4"
+  },
+  {
+    "german": "veröffentlicht",
+    "english": "Published",
+    "contentId": "v3-education-19b6fcc4"
+  },
+  {
+    "german": "öffne",
+    "english": "Open",
+    "contentId": "v3-education-19b6fcc4"
+  },
+  {
+    "german": "Bestanden",
+    "english": "Passed",
+    "contentId": "v3-education-19b6fcc4"
+  },
+  {
+    "german": "geschafft",
+    "english": "Accomplished",
+    "contentId": "v3-education-19b6fcc4"
+  },
+  {
+    "german": "gründlich",
+    "english": "thorough",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "abzugeben",
+    "english": "to give up",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "darüber",
+    "english": "about it",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "Müller",
+    "english": "miller",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "Spazierengehen",
+    "english": "to go for a walk",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "Medizin",
+    "english": "medicine",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "hinein",
+    "english": "inside",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "schneller",
+    "english": "faster",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "ausgegeben",
+    "english": "spent",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "zugleich",
+    "english": "at the same time",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "hintereinander",
+    "english": "one after the other",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "Abenteuer",
+    "english": "adventure",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "leichter",
+    "english": "easier",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "schwer",
+    "english": "difficult",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "runtergehen",
+    "english": "to go down",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "reicher",
+    "english": "richer",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "stärker",
+    "english": "stronger",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "Fußballverein",
+    "english": "soccer club",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "Vereine",
+    "english": "associations",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "kennenzulernen",
+    "english": "to get to know",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "Quadratmeter",
+    "english": "square meter",
+    "contentId": "batch-translate"
+  },
+  {
+    "german": "Wunder",
+    "english": "miracle",
+    "contentId": "batch-translate"
   }
 ]

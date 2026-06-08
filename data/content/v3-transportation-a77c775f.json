@@ -27,7 +27,7 @@
       "words": [
         {
           "german": "Wählen",
-          "english": "wählen",
+          "english": "Dial",
           "startTime": 0,
           "endTime": 500
         },
@@ -45,7 +45,7 @@
         },
         {
           "german": "Ziel",
-          "english": "ziel",
+          "english": "Destination",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -57,13 +57,13 @@
         },
         {
           "german": "dem",
-          "english": "dem",
+          "english": "the",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "Bildschirm.",
-          "english": "bildschirm",
+          "english": "Screen",
           "startTime": 3000,
           "endTime": 3500
         }
@@ -80,7 +80,7 @@
       "words": [
         {
           "german": "Drücken",
-          "english": "drücken",
+          "english": "Press",
           "startTime": 0,
           "endTime": 500
         },
@@ -98,7 +98,7 @@
         },
         {
           "german": "Einzelfahrkarte",
-          "english": "einzelfahrkarte",
+          "english": "Single ticket",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -110,7 +110,7 @@
         },
         {
           "german": "Tageskarte.",
-          "english": "tageskarte",
+          "english": "Day ticket",
           "startTime": 2500,
           "endTime": 3000
         }
@@ -145,7 +145,7 @@
         },
         {
           "german": "Münzen",
-          "english": "münzen",
+          "english": "Coins",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -157,13 +157,13 @@
         },
         {
           "german": "Karte",
-          "english": "karte",
+          "english": "Card",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "bezahlen.",
-          "english": "bezahlen",
+          "english": "Pay",
           "startTime": 3000,
           "endTime": 3500
         }
@@ -180,7 +180,7 @@
       "words": [
         {
           "german": "Vergessen",
-          "english": "vergessen",
+          "english": "Forget",
           "startTime": 0,
           "endTime": 500
         },
@@ -216,7 +216,7 @@
         },
         {
           "german": "entwerten.",
-          "english": "entwerten",
+          "english": "Invalidate",
           "startTime": 3000,
           "endTime": 3500
         }

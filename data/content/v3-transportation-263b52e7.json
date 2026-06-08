@@ -33,37 +33,37 @@
         },
         {
           "german": "Deutschlandticket",
-          "english": "deutschlandticket",
+          "english": "Germany ticket",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "kostet",
-          "english": "kostet",
+          "english": "costs",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "neunundvierzig",
-          "english": "neunundvierzig",
+          "english": "forty-nine",
           "startTime": 1500,
           "endTime": 2000
         },
         {
           "german": "Euro",
-          "english": "euro",
+          "english": "Euro",
           "startTime": 2000,
           "endTime": 2500
         },
         {
           "german": "pro",
-          "english": "pro",
+          "english": "per",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "Monat.",
-          "english": "monat",
+          "english": "Month",
           "startTime": 3000,
           "endTime": 3500
         }
@@ -80,19 +80,19 @@
       "words": [
         {
           "german": "Es",
-          "english": "es",
+          "english": "It",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "gilt",
-          "english": "gilt",
+          "english": "Applies",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "bundesweit",
-          "english": "bundesweit",
+          "english": "nationwide",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -104,13 +104,13 @@
         },
         {
           "german": "allen",
-          "english": "allen",
+          "english": "all",
           "startTime": 2000,
           "endTime": 2500
         },
         {
           "german": "Nahverkehrsmitteln.",
-          "english": "nahverkehrsmitteln",
+          "english": "public transport",
           "startTime": 2500,
           "endTime": 3000
         }
@@ -127,7 +127,7 @@
       "words": [
         {
           "german": "Fernverkehrszüge",
-          "english": "fernverkehrszüge",
+          "english": "long-distance trains",
           "startTime": 0,
           "endTime": 500
         },
@@ -139,7 +139,7 @@
         },
         {
           "german": "ICE",
-          "english": "ice",
+          "english": "high-speed train",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -151,7 +151,7 @@
         },
         {
           "german": "IC",
-          "english": "ic",
+          "english": "intercity",
           "startTime": 2000,
           "endTime": 2500
         },
@@ -169,7 +169,7 @@
         },
         {
           "german": "inbegriffen.",
-          "english": "inbegriffen",
+          "english": "included",
           "startTime": 3500,
           "endTime": 4000
         }

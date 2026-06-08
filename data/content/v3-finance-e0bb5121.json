@@ -33,25 +33,25 @@
         },
         {
           "german": "fünf",
-          "english": "fünf",
+          "english": "five",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "Tage",
-          "english": "tage",
+          "english": "days",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "bis",
-          "english": "bis",
+          "english": "until",
           "startTime": 1500,
           "endTime": 2000
         },
         {
           "german": "zum",
-          "english": "zum",
+          "english": "to the",
           "startTime": 2000,
           "endTime": 2500
         },
@@ -74,13 +74,13 @@
       "words": [
         {
           "german": "Im",
-          "english": "im",
+          "english": "In the",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "Kühlschrank",
-          "english": "kühlschrank",
+          "english": "fridge",
           "startTime": 500,
           "endTime": 1000
         },
@@ -92,7 +92,7 @@
         },
         {
           "german": "nur",
-          "english": "nur",
+          "english": "only",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -104,7 +104,7 @@
         },
         {
           "german": "Senf.",
-          "english": "senf",
+          "english": "mustard",
           "startTime": 2500,
           "endTime": 3000
         }
@@ -139,7 +139,7 @@
         },
         {
           "german": "ganze",
-          "english": "ganze",
+          "english": "whole",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -151,7 +151,7 @@
         },
         {
           "german": "hin?",
-          "english": "hin",
+          "english": "to",
           "startTime": 2500,
           "endTime": 3000
         }

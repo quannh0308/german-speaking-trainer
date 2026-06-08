@@ -10,11 +10,11 @@
           "question": "What does \"Versprich\" mean?",
           "options": [
             "treppen",
-            "I(compound)",
+            "to work",
             "sport",
             "eingegangen"
           ],
-          "correctAnswer": "I(compound)"
+          "correctAnswer": "possible"
         },
         {
           "id": "vocab-v3-relationships-a69192f6-morgen",
@@ -48,9 +48,9 @@
             "einmal",
             "aus",
             "ereignete",
-            "he(compound)"
+            "slowly"
           ],
-          "correctAnswer": "he(compound)"
+          "correctAnswer": "expensive"
         },
         {
           "id": "fill-v3-relationships-a69192f6-s2-w0",
@@ -93,7 +93,7 @@
             "We",
             "niemals",
             "beim",
-            "he(compound)"
+            "terrible"
           ],
           "correctAnswer": "We"
         },
@@ -105,7 +105,7 @@
             "bleibe",
             "stärke",
             "never",
-            "he(compound)"
+            "the kitchen"
           ],
           "correctAnswer": "bleibe"
         },
@@ -127,8 +127,8 @@
           "question": "What does \"ich\" mean?",
           "options": [
             "ausgaben",
-            "he(compound)",
-            "he(compound)",
+            "to help",
+            "quickly",
             "I"
           ],
           "correctAnswer": "I"

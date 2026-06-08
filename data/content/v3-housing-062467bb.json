@@ -33,7 +33,7 @@
         },
         {
           "german": "tropft",
-          "english": "tropft",
+          "english": "drips",
           "startTime": 500,
           "endTime": 1000
         },
@@ -51,7 +51,7 @@
         },
         {
           "german": "Decke!",
-          "english": "decke",
+          "english": "ceiling",
           "startTime": 2000,
           "endTime": 2500
         }
@@ -74,13 +74,13 @@
         },
         {
           "german": "ganze",
-          "english": "ganze",
+          "english": "whole",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "Boden",
-          "english": "boden",
+          "english": "floor",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -92,7 +92,7 @@
         },
         {
           "german": "nass.",
-          "english": "nass",
+          "english": "wet",
           "startTime": 2000,
           "endTime": 2500
         }
@@ -127,7 +127,7 @@
         },
         {
           "german": "den",
-          "english": "den",
+          "english": "the",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -139,7 +139,7 @@
         },
         {
           "german": "anrufen.",
-          "english": "anrufen",
+          "english": "call",
           "startTime": 2500,
           "endTime": 3000
         }
@@ -156,13 +156,13 @@
       "words": [
         {
           "german": "Meine",
-          "english": "meine",
+          "english": "My",
           "startTime": 0,
           "endTime": 500
         },
         {
           "german": "Möbel",
-          "english": "möbel",
+          "english": "furniture",
           "startTime": 500,
           "endTime": 1000
         },
@@ -180,7 +180,7 @@
         },
         {
           "german": "Gefahr.",
-          "english": "gefahr",
+          "english": "danger",
           "startTime": 2000,
           "endTime": 2500
         }

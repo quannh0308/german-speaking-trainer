@@ -9,10 +9,10 @@
           "type": "vocabulary",
           "question": "What does \"habe\" mean?",
           "options": [
-            "he(compound)",
+            "expensive",
             "May",
             "have",
-            "how(compound)"
+            "necessary"
           ],
           "correctAnswer": "have"
         },
@@ -103,7 +103,7 @@
           "question": "What does \"gestern\" mean?",
           "options": [
             "yesterday",
-            "in(compound)",
+            "to understand",
             "fast/quick",
             "lebensgeschichte"
           ],
@@ -128,7 +128,7 @@
           "options": [
             "führung",
             "headache",
-            "he(compound)",
+            "to learn",
             "übernimmt"
           ],
           "correctAnswer": "headache"

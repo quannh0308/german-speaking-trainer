@@ -35,7 +35,7 @@
           "options": [
             "meine",
             "drei",
-            "he(compound)",
+            "the hospital",
             "überstunden"
           ],
           "correctAnswer": "meine"
@@ -102,12 +102,12 @@
           "type": "vocabulary",
           "question": "What does \"Großmutter\" mean?",
           "options": [
-            "he(compound)",
+            "together",
             "frau",
             "dieses",
             "entdeckte"
           ],
-          "correctAnswer": "he(compound)"
+          "correctAnswer": "the hospital"
         },
         {
           "id": "vocab-v3-healthcare-68eb4f9d-immer",

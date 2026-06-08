@@ -33,7 +33,7 @@
         },
         {
           "german": "europaweite",
-          "english": "europaweite",
+          "english": "Europe-wide",
           "startTime": 500,
           "endTime": 1000
         },
@@ -57,19 +57,19 @@
         },
         {
           "german": "eins",
-          "english": "eins",
+          "english": "one",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "eins",
-          "english": "eins",
+          "english": "one",
           "startTime": 3000,
           "endTime": 3500
         },
         {
           "german": "zwei.",
-          "english": "zwei",
+          "english": "Two",
           "startTime": 3500,
           "endTime": 4000
         }
@@ -104,7 +104,7 @@
         },
         {
           "german": "gilt",
-          "english": "gilt",
+          "english": "Applies",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -116,7 +116,7 @@
         },
         {
           "german": "Deutschland",
-          "english": "deutschland",
+          "english": "Germany",
           "startTime": 2500,
           "endTime": 3000
         },
@@ -128,19 +128,19 @@
         },
         {
           "german": "eins",
-          "english": "eins",
+          "english": "one",
           "startTime": 3500,
           "endTime": 4000
         },
         {
           "german": "eins",
-          "english": "eins",
+          "english": "one",
           "startTime": 4000,
           "endTime": 4500
         },
         {
           "german": "null.",
-          "english": "null",
+          "english": "zero",
           "startTime": 4500,
           "endTime": 5000
         }
@@ -163,13 +163,13 @@
         },
         {
           "german": "ärztliche",
-          "english": "ärztliche",
+          "english": "medical",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "Bereitschaftsdienst",
-          "english": "bereitschaftsdienst",
+          "english": "on-call service",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -187,43 +187,43 @@
         },
         {
           "german": "eins",
-          "english": "eins",
+          "english": "one",
           "startTime": 2500,
           "endTime": 3000
         },
         {
           "german": "eins",
-          "english": "eins",
+          "english": "one",
           "startTime": 3000,
           "endTime": 3500
         },
         {
           "german": "sechs",
-          "english": "sechs",
+          "english": "six",
           "startTime": 3500,
           "endTime": 4000
         },
         {
           "german": "eins",
-          "english": "eins",
+          "english": "one",
           "startTime": 4000,
           "endTime": 4500
         },
         {
           "german": "eins",
-          "english": "eins",
+          "english": "one",
           "startTime": 4500,
           "endTime": 5000
         },
         {
           "german": "sieben",
-          "english": "sieben",
+          "english": "seven",
           "startTime": 5000,
           "endTime": 5500
         },
         {
           "german": "erreichbar.",
-          "english": "erreichbar",
+          "english": "accessible",
           "startTime": 5500,
           "endTime": 6000
         }

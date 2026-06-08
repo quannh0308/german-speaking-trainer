@@ -39,13 +39,13 @@
         },
         {
           "german": "piept",
-          "english": "piept",
+          "english": "beeps",
           "startTime": 1000,
           "endTime": 1500
         },
         {
           "german": "weil",
-          "english": "weil",
+          "english": "because",
           "startTime": 1500,
           "endTime": 2000
         },
@@ -63,7 +63,7 @@
         },
         {
           "german": "mache.",
-          "english": "mache",
+          "english": "make",
           "startTime": 3000,
           "endTime": 3500
         }
@@ -92,7 +92,7 @@
         },
         {
           "german": "klopft",
-          "english": "klopft",
+          "english": "knocks",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -139,13 +139,13 @@
         },
         {
           "german": "Feuerwehr",
-          "english": "feuerwehr",
+          "english": "fire brigade",
           "startTime": 500,
           "endTime": 1000
         },
         {
           "german": "braucht",
-          "english": "braucht",
+          "english": "needs",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -180,7 +180,7 @@
       "words": [
         {
           "german": "Es",
-          "english": "es",
+          "english": "It",
           "startTime": 0,
           "endTime": 500
         },
@@ -192,7 +192,7 @@
         },
         {
           "german": "nur",
-          "english": "nur",
+          "english": "only",
           "startTime": 1000,
           "endTime": 1500
         },
@@ -204,7 +204,7 @@
         },
         {
           "german": "Frühstück.",
-          "english": "frühstück",
+          "english": "breakfast",
           "startTime": 2000,
           "endTime": 2500
         }

@@ -92,10 +92,10 @@
           "options": [
             "urlaubstage",
             "drücken",
-            "he(compound)",
+            "dangerous",
             "öffnen"
           ],
-          "correctAnswer": "he(compound)"
+          "correctAnswer": "necessary"
         },
         {
           "id": "vocab-v3-healthcare-646c32d5-frühling",
@@ -103,7 +103,7 @@
           "question": "What does \"Frühling.\" mean?",
           "options": [
             "alle",
-            "he(compound)",
+            "sometimes",
             "bar",
             "frühling"
           ],

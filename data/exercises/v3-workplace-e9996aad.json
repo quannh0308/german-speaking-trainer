@@ -12,7 +12,7 @@
             "vorfall",
             "schaffen",
             "eingegangen",
-            "how(compound)"
+            "always"
           ],
           "correctAnswer": "schaffen"
         },
@@ -90,10 +90,10 @@
           "type": "vocabulary",
           "question": "What does \"arbeiten\" mean?",
           "options": [
-            "he(compound)",
-            "he(compound)",
+            "to learn",
+            "to travel",
             "arbeiten",
-            "he(compound)"
+            "never"
           ],
           "correctAnswer": "arbeiten"
         },

@@ -35,7 +35,7 @@ async function fetchSeedFallback(): Promise<VocabWord[]> {
     const res = await fetch('/data/vocabulary-seed.json');
     if (!res.ok) return [];
     const data = await res.json();
-    return data.filter((s: any) => s.english).map((s: any) => ({
+    return data.filter((s: any) => s.english && !s.english.includes('(compound)') && s.english.trim().toLowerCase() !== s.german.replace(/[.,;:!?]+$/, '').toLowerCase()).map((s: any) => ({
       german: s.german,
       english: s.english,
       contentId: s.contentId || '',
@@ -85,7 +85,12 @@ export function useVocabularyBank() {
     setVocabulary(prev => {
       const existing = new Set(prev.map(w => w.german.toLowerCase()));
       const newWords: VocabWord[] = words
-        .filter(w => w.english && !w.english.includes('(compound)') && w.german.length > 1 && !existing.has(w.german.toLowerCase()))
+        .filter(w => {
+          if (!w.english || w.english.includes('(compound)') || w.german.length <= 1) return false;
+          const cleanGerman = w.german.replace(/[.,;:!?]+$/, '');
+          if (w.english.trim().toLowerCase() === cleanGerman.toLowerCase()) return false;
+          return !existing.has(cleanGerman.toLowerCase());
+        })
         .map(w => ({
           german: w.german.replace(/[.,;:!?]+$/, ''),
           english: w.english!,

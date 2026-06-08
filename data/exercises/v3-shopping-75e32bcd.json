@@ -11,7 +11,7 @@
           "options": [
             "bread",
             "verfügung",
-            "he(compound)",
+            "friendly",
             "spare"
           ],
           "correctAnswer": "spare"
@@ -93,9 +93,9 @@
             "no",
             "bewegt",
             "geteilt",
-            "he(compound)"
+            "always"
           ],
-          "correctAnswer": "he(compound)"
+          "correctAnswer": "wonderful"
         },
         {
           "id": "vocab-v3-shopping-75e32bcd-mein",
@@ -127,7 +127,7 @@
           "question": "What does \"war\" mean?",
           "options": [
             "früh",
-            "he(compound)",
+            "never",
             "war",
             "schaden"
           ],

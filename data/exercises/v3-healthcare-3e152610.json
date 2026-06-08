@@ -11,7 +11,7 @@
           "options": [
             "anmelden",
             "alle",
-            "he(compound)",
+            "never",
             "gebühren"
           ],
           "correctAnswer": "anmelden"
@@ -34,9 +34,9 @@
           "question": "What does \"für\" mean?",
           "options": [
             "for",
-            "to come(compound)",
+            "the hospital",
             "am looking for",
-            "he(compound)"
+            "possible"
           ],
           "correctAnswer": "for"
         },
@@ -129,7 +129,7 @@
             "tomorrow",
             "quittung",
             "fünfunddreißig",
-            "to give(compound)"
+            "to understand"
           ],
           "correctAnswer": "tomorrow"
         },

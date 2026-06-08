@@ -102,10 +102,10 @@
           "type": "vocabulary",
           "question": "What does \"bis\" mean?",
           "options": [
-            "where(compound)",
+            "beautiful",
             "bis",
             "richtig",
-            "he(compound)"
+            "comfortable"
           ],
           "correctAnswer": "bis"
         },
@@ -128,7 +128,7 @@
           "options": [
             "wählen",
             "kopfschmerzen",
-            "I(compound)",
+            "beautiful",
             "beginnen"
           ],
           "correctAnswer": "wählen"

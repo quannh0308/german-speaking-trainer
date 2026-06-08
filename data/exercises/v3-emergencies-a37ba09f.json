@@ -12,9 +12,9 @@
             "still",
             "noten",
             "finden",
-            "where(compound)"
+            "always"
           ],
-          "correctAnswer": "where(compound)"
+          "correctAnswer": "to travel"
         },
         {
           "id": "vocab-v3-emergencies-a37ba09f-der",
@@ -22,7 +22,7 @@
           "question": "What does \"der\" mean?",
           "options": [
             "beratung",
-            "a(compound)",
+            "dangerous",
             "trinke",
             "the"
           ],
@@ -46,7 +46,7 @@
           "question": "What does \"Auto\" mean?",
           "options": [
             "gladly",
-            "he(compound)",
+            "the station",
             "renne",
             "car"
           ],
@@ -90,7 +90,7 @@
           "type": "vocabulary",
           "question": "What does \"Landstraße.\" mean?",
           "options": [
-            "he(compound)",
+            "healthy",
             "landstraße",
             "freitag",
             "packten"

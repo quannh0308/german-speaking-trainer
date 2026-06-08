@@ -9,7 +9,7 @@
           "type": "vocabulary",
           "question": "What does \"das\" mean?",
           "options": [
-            "how(compound)",
+            "to work",
             "the",
             "hiking",
             "car"
@@ -24,7 +24,7 @@
             "geheimnis",
             "innerhalb",
             "werkzeug",
-            "he(compound)"
+            "dangerous"
           ],
           "correctAnswer": "innerhalb"
         },
@@ -35,10 +35,10 @@
           "options": [
             "selbst",
             "seine",
-            "he(compound)",
+            "healthy",
             "fünfzig"
           ],
-          "correctAnswer": "he(compound)"
+          "correctAnswer": "the kitchen"
         },
         {
           "id": "vocab-v3-emergencies-39bdedd4-stunde",
@@ -47,7 +47,7 @@
           "options": [
             "etwas",
             "stunde",
-            "he(compound)",
+            "always",
             "gesetzliches"
           ],
           "correctAnswer": "stunde"
@@ -93,9 +93,9 @@
             "aus",
             "haben",
             "we",
-            "he(compound)"
+            "to remember"
           ],
-          "correctAnswer": "he(compound)"
+          "correctAnswer": "to remember"
         },
         {
           "id": "vocab-v3-emergencies-39bdedd4-nachbarn",

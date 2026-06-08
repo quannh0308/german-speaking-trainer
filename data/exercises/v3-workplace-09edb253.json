@@ -21,7 +21,7 @@
           "type": "vocabulary",
           "question": "What does \"Heute\" mean?",
           "options": [
-            "he(compound)",
+            "to work",
             "today",
             "dokumentiert",
             "dritten"
@@ -34,7 +34,7 @@
           "question": "What does \"Alle\" mean?",
           "options": [
             "vierhundert",
-            "a(compound)",
+            "terrible",
             "frühling",
             "alle"
           ],
@@ -128,10 +128,10 @@
           "options": [
             "klasse",
             "spielte",
-            "he(compound)",
+            "always",
             "private"
           ],
-          "correctAnswer": "he(compound)"
+          "correctAnswer": "necessary"
         },
         {
           "id": "fill-v3-workplace-09edb253-s2-w1",
