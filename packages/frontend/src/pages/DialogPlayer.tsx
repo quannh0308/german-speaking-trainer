@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { saveActivityScore } from '../services/activity-scores';
+import { createSession, uploadRecording, analyzeRecording } from '../services/session-api';
+import type { WordScore } from '../services/session-api';
 
 interface DialogTurn {
   speaker: 'npc' | 'user';
@@ -24,6 +26,8 @@ interface TurnResult {
   turn: DialogTurn;
   userText?: string;
   score?: number;
+  wordScores?: WordScore[];
+  scoringMethod?: string;
 }
 
 const dialogFiles = import.meta.glob('/data/dialogs/*.json', { eager: true }) as Record<string, { default?: Dialog } & Dialog>;
@@ -36,20 +40,6 @@ function findDialog(dialogId: string): Dialog | null {
   return null;
 }
 
-function scoreUtterance(spoken: string, expected: string, alternatives: string[] = []): number {
-  const normalize = (s: string) => s.toLowerCase().replace(/[.,!?]/g, '').trim();
-  const spokenNorm = normalize(spoken);
-  const targets = [expected, ...alternatives].map(normalize);
-  for (const t of targets) {
-    if (spokenNorm === t) return 100;
-  }
-  // word overlap scoring
-  const spokenWords = spokenNorm.split(/\s+/);
-  const expectedWords = normalize(expected).split(/\s+/);
-  const matches = spokenWords.filter(w => expectedWords.includes(w)).length;
-  return Math.round((matches / Math.max(expectedWords.length, 1)) * 100);
-}
-
 export default function DialogPlayer() {
   const { dialogId } = useParams<{ dialogId: string }>();
   const navigate = useNavigate();
@@ -57,18 +47,25 @@ export default function DialogPlayer() {
   const [currentTurn, setCurrentTurn] = useState(0);
   const [results, setResults] = useState<TurnResult[]>([]);
   const [isRecording, setIsRecording] = useState(false);
+  const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [showExpected, setShowExpected] = useState(false);
-  const mediaRecorderRef = useRef<MediaRecorder | null>(null);
-  const recognitionRef = useRef<any>(null);
-  const [lastTranscript, setLastTranscript] = useState('');
   const [turnScore, setTurnScore] = useState<number | null>(null);
+  const [turnWordScores, setTurnWordScores] = useState<WordScore[]>([]);
+  const [showNextButton, setShowNextButton] = useState(false);
+  const mediaRecorderRef = useRef<MediaRecorder | null>(null);
+  const chunksRef = useRef<Blob[]>([]);
+  const sessionIdRef = useRef<string | null>(null);
+  const turnIndexRef = useRef(0);
   const synthRef = useRef(window.speechSynthesis);
   const dialogScoreSavedRef = useRef(false);
+  const streamRef = useRef<MediaStream | null>(null);
 
   useEffect(() => {
     if (dialogId) {
       const d = findDialog(dialogId);
       setDialog(d);
+      // Create a session for this dialog
+      createSession(dialogId).then(s => { sessionIdRef.current = s.id; }).catch(() => {});
     }
   }, [dialogId]);
 
@@ -77,7 +74,6 @@ export default function DialogPlayer() {
     const turn = dialog.turns[currentTurn];
     if (turn.speaker === 'npc') {
       speakNpc(turn.german);
-      // auto-advance after TTS
       const delay = Math.max(turn.german.length * 60, 2000);
       const timer = setTimeout(() => {
         setResults(prev => [...prev, { turn }]);
@@ -95,49 +91,76 @@ export default function DialogPlayer() {
     synthRef.current.speak(u);
   }
 
-  function startRecording() {
-    setIsRecording(true);
-    setLastTranscript('');
-    setTurnScore(null);
-    const SpeechRecognition = (window as any).webkitSpeechRecognition || (window as any).SpeechRecognition;
-    if (!SpeechRecognition) return;
-    const recognition = new (window as any).webkitSpeechRecognition();
-    recognition.lang = 'de-DE';
-    recognition.interimResults = false;
-    recognition.onresult = (event: any) => {
-      const transcript = event.results[0][0].transcript;
-      setLastTranscript(transcript);
-      finishUserTurn(transcript);
-    };
-    recognition.onerror = () => { setIsRecording(false); };
-    recognition.onend = () => { setIsRecording(false); };
-    recognition.start();
-    recognitionRef.current = recognition;
+  async function startRecording() {
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      streamRef.current = stream;
+      const mimeType = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
+        ? 'audio/webm;codecs=opus' : 'audio/webm';
+      const recorder = new MediaRecorder(stream, { mimeType });
+      chunksRef.current = [];
+      recorder.ondataavailable = (e) => { if (e.data.size > 0) chunksRef.current.push(e.data); };
+      recorder.onstop = () => handleRecordingComplete();
+      recorder.start();
+      mediaRecorderRef.current = recorder;
+      setIsRecording(true);
+    } catch {
+      // Mic permission denied
+    }
   }
 
   function stopRecording() {
-    recognitionRef.current?.stop();
     mediaRecorderRef.current?.stop();
+    streamRef.current?.getTracks().forEach(t => t.stop());
     setIsRecording(false);
   }
 
-  function finishUserTurn(transcript: string) {
-    if (!dialog) return;
+  async function handleRecordingComplete() {
+    if (!dialog || !sessionIdRef.current) return;
+    const blob = new Blob(chunksRef.current, { type: mediaRecorderRef.current?.mimeType || 'audio/webm' });
+    if (blob.size === 0) return;
+
+    setIsAnalyzing(true);
     const turn = dialog.turns[currentTurn];
-    const score = scoreUtterance(transcript, turn.expected || turn.german, turn.alternatives);
-    setTurnScore(score);
-    setResults(prev => [...prev, { turn, userText: transcript, score }]);
-    setTimeout(() => {
+    const expectedText = turn.expected || turn.german;
+    const segIdx = turnIndexRef.current++;
+
+    try {
+      await uploadRecording(sessionIdRef.current, segIdx, blob);
+      const result = await analyzeRecording(sessionIdRef.current, segIdx, expectedText);
+      const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
+      setTurnScore(pct);
+      setTurnWordScores(result.wordScores || []);
+      setResults(prev => [...prev, {
+        turn,
+        userText: result.wordScores?.map(w => w.spoken).join(' ') || '(analyzed)',
+        score: pct,
+        wordScores: result.wordScores,
+        scoringMethod: 'sagemaker',
+      }]);
+    } catch {
+      // Fallback: just mark as attempted with no score
       setTurnScore(null);
-      setLastTranscript('');
-      setCurrentTurn(prev => prev + 1);
-    }, 2000);
+      setResults(prev => [...prev, { turn, userText: '(analysis failed)', score: 0, scoringMethod: 'error' }]);
+    }
+    setIsAnalyzing(false);
+    setShowNextButton(true);
+  }
+
+  function advanceToNext() {
+    setTurnScore(null);
+    setTurnWordScores([]);
+    setShowNextButton(false);
+    setCurrentTurn(prev => prev + 1);
   }
 
   function skipTurn() {
     if (!dialog) return;
     const turn = dialog.turns[currentTurn];
     setResults(prev => [...prev, { turn, userText: '(skipped)', score: 0 }]);
+    setTurnScore(null);
+    setTurnWordScores([]);
+    setShowNextButton(false);
     setCurrentTurn(prev => prev + 1);
   }
 
@@ -154,6 +177,12 @@ export default function DialogPlayer() {
   if (isComplete && !dialogScoreSavedRef.current) {
     dialogScoreSavedRef.current = true;
     saveActivityScore('conversation', avgScore, 100, { dialogId, turnsCompleted: userResults.length });
+  }
+
+  function wordScoreColor(score: number) {
+    if (score >= 90) return 'text-green-600 dark:text-green-400';
+    if (score >= 75) return 'text-yellow-600 dark:text-yellow-400';
+    return 'text-red-600 dark:text-red-400';
   }
 
   return (
@@ -174,9 +203,17 @@ export default function DialogPlayer() {
                 ? 'bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-white'
                 : 'bg-indigo-600 text-white'
             }`}>
-              <p className="font-medium">{r.turn.speaker === 'user' && r.userText ? r.userText : r.turn.german}</p>
+              {r.turn.speaker === 'user' && r.wordScores && r.wordScores.length > 0 ? (
+                <p className="font-medium">
+                  {r.wordScores.map((ws, wi) => (
+                    <span key={wi} className={wordScoreColor(Math.round(ws.score * 100))}>{ws.spoken} </span>
+                  ))}
+                </p>
+              ) : (
+                <p className="font-medium">{r.turn.speaker === 'user' && r.userText ? r.userText : r.turn.german}</p>
+              )}
               <p className="text-xs opacity-70 mt-1">{r.turn.english}</p>
-              {r.score !== undefined && (
+              {r.score !== undefined && r.score > 0 && (
                 <p className={`text-xs mt-1 font-bold ${r.score >= 80 ? 'text-green-300' : r.score >= 50 ? 'text-yellow-300' : 'text-red-300'}`}>
                   Score: {r.score}%
                 </p>
@@ -198,30 +235,55 @@ export default function DialogPlayer() {
             </p>
           )}
 
-          {lastTranscript && (
-            <p className="text-sm text-indigo-600 mb-2">You said: "{lastTranscript}"</p>
+          {/* Per-word score feedback */}
+          {turnWordScores.length > 0 && (
+            <div className="mb-3 p-2 bg-gray-50 dark:bg-gray-750 rounded-lg">
+              <div className="flex flex-wrap gap-1">
+                {turnWordScores.map((ws, i) => (
+                  <span key={i} className={`px-1.5 py-0.5 rounded text-sm font-medium ${wordScoreColor(Math.round(ws.score * 100))}`}>
+                    {ws.spoken || ws.expected}
+                    <span className="text-xs ml-0.5 opacity-70">{Math.round(ws.score * 100)}%</span>
+                  </span>
+                ))}
+              </div>
+            </div>
           )}
+
           {turnScore !== null && (
-            <p className={`text-sm font-bold mb-2 ${turnScore >= 80 ? 'text-green-600' : turnScore >= 50 ? 'text-yellow-600' : 'text-red-600'}`}>
+            <p className={`text-lg font-bold mb-2 ${turnScore >= 80 ? 'text-green-600' : turnScore >= 50 ? 'text-yellow-600' : 'text-red-600'}`}>
               Score: {turnScore}%
             </p>
           )}
 
+          {isAnalyzing && (
+            <div className="flex items-center gap-2 mb-3 text-sm text-gray-500">
+              <div className="h-4 w-4 animate-spin rounded-full border-2 border-indigo-600 border-t-transparent" />
+              Analyzing pronunciation...
+            </div>
+          )}
+
           <div className="flex items-center gap-3">
-            <button
-              onClick={isRecording ? stopRecording : startRecording}
-              className={`px-4 py-2 rounded-lg font-medium text-white transition-colors ${
-                isRecording ? 'bg-red-500 hover:bg-red-600 animate-pulse' : 'bg-indigo-600 hover:bg-indigo-700'
-              }`}
-            >
-              {isRecording ? '⏹ Stop' : '🎤 Record'}
-            </button>
+            {showNextButton ? (
+              <button onClick={advanceToNext} className="px-4 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">
+                Next →
+              </button>
+            ) : (
+              <button
+                onClick={isRecording ? stopRecording : startRecording}
+                disabled={isAnalyzing}
+                className={`px-4 py-2 rounded-lg font-medium text-white transition-colors ${
+                  isRecording ? 'bg-red-500 hover:bg-red-600 animate-pulse' : isAnalyzing ? 'bg-gray-400 cursor-not-allowed' : 'bg-indigo-600 hover:bg-indigo-700'
+                }`}
+              >
+                {isRecording ? '⏹ Stop' : '🎤 Record'}
+              </button>
+            )}
             <button onClick={() => setShowExpected(!showExpected)} className="text-sm text-gray-500 hover:text-gray-700">
               {showExpected ? 'Hide hint' : 'Show hint'}
             </button>
-            <button onClick={skipTurn} className="text-sm text-gray-400 hover:text-gray-600">
-              Skip →
-            </button>
+            {!showNextButton && (
+              <button onClick={skipTurn} className="text-sm text-gray-400 hover:text-gray-600">Skip →</button>
+            )}
           </div>
         </div>
       )}
@@ -232,9 +294,9 @@ export default function DialogPlayer() {
           <p className="text-3xl mb-2">🎉</p>
           <h3 className="text-xl font-bold text-gray-900 dark:text-white">Dialog Complete!</h3>
           <p className="text-2xl font-bold mt-2 text-indigo-600">{avgScore}%</p>
-          <p className="text-sm text-gray-500 mt-1">Average pronunciation score</p>
+          <p className="text-sm text-gray-500 mt-1">Average pronunciation score (SageMaker)</p>
           <div className="flex gap-3 justify-center mt-4">
-            <button onClick={() => { setCurrentTurn(0); setResults([]); dialogScoreSavedRef.current = false; }} className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">
+            <button onClick={() => { setCurrentTurn(0); setResults([]); turnIndexRef.current = 0; dialogScoreSavedRef.current = false; createSession(dialogId!).then(s => { sessionIdRef.current = s.id; }).catch(() => {}); }} className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">
               Try Again
             </button>
             <button onClick={() => navigate('/conversations')} className="px-4 py-2 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200 rounded-lg hover:bg-gray-300">
@@ -246,4 +308,3 @@ export default function DialogPlayer() {
     </div>
   );
 }
-
