@@ -4,6 +4,7 @@ import { randomUUID } from "node:crypto";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
+import { getUserId } from "../utils/identity.js";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -27,11 +28,9 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       return response(400, { error: "contentId is required." });
     }
 
-    // Extract userId from authorizer claims or default
+    // Stable identity: prefers Cognito username, falls back to sub/body/default
     const userId =
-      event.requestContext?.authorizer?.claims?.sub ??
-      (body as { userId?: string }).userId ??
-      "default-user";
+      getUserId(event) || (body as { userId?: string }).userId || "default-user";
 
     const sessionId = randomUUID();
     const createdAt = new Date().toISOString();

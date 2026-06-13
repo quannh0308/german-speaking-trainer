@@ -2,6 +2,7 @@ import type { APIGatewayProxyHandler } from "aws-lambda";
 import { getPresignedPutUrl } from "../utils/s3.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
+import { getUserId } from "../utils/identity.js";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -9,7 +10,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const bucket = env.RECORDINGS_BUCKET_NAME;
 
     // Session ownership validation: verify authenticated user
-    const userId = event.requestContext?.authorizer?.claims?.sub;
+    const userId = getUserId(event);
     if (!userId) {
       return response(403, { error: "Unauthorized: session ownership could not be verified." });
     }

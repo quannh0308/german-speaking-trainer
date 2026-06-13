@@ -2,6 +2,7 @@ import type { APIGatewayProxyHandler } from "aws-lambda";
 import { GetCommand, PutCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { corsHeaders } from "../utils/cors.js";
+import { getUserId } from "../utils/identity.js";
 
 function res(statusCode: number, body: unknown) {
   return {
@@ -17,7 +18,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
   const tableName = process.env.SCORES_TABLE_NAME;
   if (!tableName) return res(500, { error: "SCORES_TABLE_NAME not configured" });
 
-  const userId = event.requestContext?.authorizer?.claims?.sub;
+  const userId = getUserId(event);
   if (!userId) return res(401, { error: "Unauthorized" });
 
   const stateType = event.pathParameters?.type;

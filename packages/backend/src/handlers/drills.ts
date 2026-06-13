@@ -3,6 +3,7 @@ import { GetCommand, PutCommand, QueryCommand } from "@aws-sdk/lib-dynamodb";
 import { InvokeModelCommand, BedrockRuntimeClient } from "@aws-sdk/client-bedrock-runtime";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
+import { getUserId } from "../utils/identity.js";
 
 const bedrock = new BedrockRuntimeClient({});
 
@@ -162,7 +163,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
   try {
     const path = event.path;
     const method = event.httpMethod;
-    const userId = event.requestContext?.authorizer?.claims?.sub ?? "";
+    const userId = getUserId(event);
 
     // POST /lessons/{contentId}/grammar-review
     if (method === "POST" && path.includes("/grammar-review")) {

@@ -3,6 +3,7 @@ import { PutCommand, QueryCommand, UpdateCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
+import { getUserId } from "../utils/identity.js";
 
 type ActivityType = "speaking" | "vocabulary" | "grammar" | "conversation" | "exam" | "writing";
 
@@ -18,7 +19,7 @@ function res(statusCode: number, body: unknown) {
 
 async function handlePost(event: any) {
   const env = getEnv();
-  const userId = event.requestContext?.authorizer?.claims?.sub;
+  const userId = getUserId(event);
   if (!userId) return res(401, { error: "Unauthorized" });
 
   const body = JSON.parse(event.body || "{}");
@@ -117,7 +118,7 @@ async function handlePost(event: any) {
 
 async function handleGet(event: any) {
   const env = getEnv();
-  const userId = event.requestContext?.authorizer?.claims?.sub;
+  const userId = getUserId(event);
   if (!userId) return res(401, { error: "Unauthorized" });
 
   const params = event.queryStringParameters || {};

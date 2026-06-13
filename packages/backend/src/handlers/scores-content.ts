@@ -3,6 +3,7 @@ import { QueryCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
+import { getUserId } from "../utils/identity.js";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -15,9 +16,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const env = getEnv();
     const tableName = env.SCORES_TABLE_NAME;
 
-    // Extract userId from authorizer claims or default
-    const userId =
-      event.requestContext?.authorizer?.claims?.sub ?? "default-user";
+    // Stable identity: prefers Cognito username, falls back to sub/default
+    const userId = getUserId(event);
 
     // Query all score records for this user + content combination
     const result = await docClient.send(

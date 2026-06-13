@@ -58,10 +58,12 @@ export class AuthStack extends cdk.Stack {
       },
     });
 
-    // Cognito-hosted domain for the login UI (globally unique)
+    // Cognito-hosted domain for the login UI (globally unique).
+    // Suffix with the account ID so the prefix is unique per account and
+    // never collides with a prior account that still owns the old prefix.
     this.userPoolDomain = this.userPool.addDomain("CognitoDomain", {
       cognitoDomain: {
-        domainPrefix: "germantrainer-097279",
+        domainPrefix: `germantrainer-${cdk.Aws.ACCOUNT_ID}`,
       },
     });
 

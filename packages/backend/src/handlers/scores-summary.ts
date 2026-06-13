@@ -2,12 +2,13 @@ import type { APIGatewayProxyHandler } from "aws-lambda";
 import { ScanCommand, BatchGetCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
+import { getUserId } from "../utils/identity.js";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
     const env = getEnv();
     const tableName = env.SCORES_TABLE_NAME;
-    const userId = event.requestContext?.authorizer?.claims?.sub ?? "";
+    const userId = getUserId(event);
 
     if (!userId) return response(401, { error: "Unauthorized" });
 
