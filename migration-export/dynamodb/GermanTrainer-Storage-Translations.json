@@ -1,0 +1,9230 @@
+[
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:16:28.335Z"
+    },
+    "exampleUsage": {
+      "S": "Es gibt viele verschiedene Arten von Vögeln in diesem Wald."
+    },
+    "ipa": {
+      "S": "ˈaʁtən"
+    },
+    "partOfSpeech": {
+      "S": "noun (plural)"
+    },
+    "pk": {
+      "S": "arten."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Arten."
+    },
+    "translation": {
+      "S": "types, kinds, species"
+    },
+    "ttl": {
+      "N": "1781644588"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:57:58.656Z"
+    },
+    "exampleUsage": {
+      "S": "Die Altstadt von Heidelberg ist sehr sehenswert."
+    },
+    "ipa": {
+      "S": "[ˈaltʃtat]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "altstadt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Altstadt"
+    },
+    "translation": {
+      "S": "old town"
+    },
+    "ttl": {
+      "N": "1781819878"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-23T07:02:29.710Z"
+    },
+    "exampleUsage": {
+      "S": "Die Regierung hat große Macht. (The government has great power.)"
+    },
+    "ipa": {
+      "S": "[maxt]"
+    },
+    "partOfSpeech": {
+      "S": "noun, verb"
+    },
+    "pk": {
+      "S": "macht"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "macht"
+    },
+    "translation": {
+      "S": "power, force, makes, made"
+    },
+    "ttl": {
+      "N": "1782111749"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:05:22.812Z"
+    },
+    "exampleUsage": {
+      "S": "Bitte, gib mir das Buch."
+    },
+    "partOfSpeech": {
+      "S": "interjection"
+    },
+    "pk": {
+      "S": "bitte"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "bitte"
+    },
+    "translation": {
+      "S": "please"
+    },
+    "ttl": {
+      "N": "1781550322"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:51:23.348Z"
+    },
+    "exampleUsage": {
+      "S": "Die neue Regierung hat viele Reformen geplant."
+    },
+    "ipa": {
+      "S": "[ʁeˈɡiːʁʊŋ]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "regierung"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Regierung"
+    },
+    "translation": {
+      "S": "government"
+    },
+    "ttl": {
+      "N": "1781815883"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:40:52.624Z"
+    },
+    "exampleUsage": {
+      "S": "Ich esse mein Mittagessen um 12 Uhr."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "mittagessen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Mittagessen"
+    },
+    "translation": {
+      "S": "lunch"
+    },
+    "ttl": {
+      "N": "1781548852"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T16:16:41.524Z"
+    },
+    "exampleUsage": {
+      "S": "Hast du diese Geschichte erfunden?"
+    },
+    "ipa": {
+      "S": "ɛɐ̯ˈfʊndən"
+    },
+    "partOfSpeech": {
+      "S": "verb (past participle, interrogative form)"
+    },
+    "pk": {
+      "S": "erfunden?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "erfunden?"
+    },
+    "translation": {
+      "S": "invented?"
+    },
+    "ttl": {
+      "N": "1783441001"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:39:51.177Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist ein Buch."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "ist"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "ist"
+    },
+    "translation": {
+      "S": "is"
+    },
+    "ttl": {
+      "N": "1781501991"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:03:27.355Z"
+    },
+    "exampleUsage": {
+      "S": "Mir gefällt besonders die rote Farbe."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "besonders?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "besonders?"
+    },
+    "translation": {
+      "S": "especially, particularly"
+    },
+    "ttl": {
+      "N": "1781550207"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:43:53.709Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe jeden Samstag zum Markt."
+    },
+    "ipa": {
+      "S": "maʁkt"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "markt."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Markt."
+    },
+    "translation": {
+      "S": "market"
+    },
+    "ttl": {
+      "N": "1781815433"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:50:30.289Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist eine wichtige Entscheidung."
+    },
+    "ipa": {
+      "S": "ˈvɪçtɪk"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "wichtig."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wichtig."
+    },
+    "translation": {
+      "S": "important"
+    },
+    "ttl": {
+      "N": "1781815830"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:22:01.767Z"
+    },
+    "exampleUsage": {
+      "S": "Mein Handy ist kaputt."
+    },
+    "ipa": {
+      "S": "ˈhɛndi"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "handy"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Handy"
+    },
+    "translation": {
+      "S": "mobile phone, cell phone"
+    },
+    "ttl": {
+      "N": "1781644921"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:09:07.541Z"
+    },
+    "exampleUsage": {
+      "S": "Er ruft seinen Freund an der Straße."
+    },
+    "ipa": {
+      "S": "[ˈruːfən]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "rufen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Rufen"
+    },
+    "translation": {
+      "S": "to call, to shout, to cry out"
+    },
+    "ttl": {
+      "N": "1783454947"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:39:19.908Z"
+    },
+    "exampleUsage": {
+      "S": "Ich möchte heute Abend tanzen gehen."
+    },
+    "ipa": {
+      "S": "[ˈtantsən]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "tanzen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "tanzen"
+    },
+    "translation": {
+      "S": "to dance"
+    },
+    "ttl": {
+      "N": "1781818759"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:47:58.928Z"
+    },
+    "exampleUsage": {
+      "S": "Du gibst mir ein Buch. (You give me a book.)"
+    },
+    "ipa": {
+      "S": "[mɪʁ]"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "mir"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "mir"
+    },
+    "translation": {
+      "S": "me (dative form)"
+    },
+    "ttl": {
+      "N": "1781646478"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:51:51.831Z"
+    },
+    "exampleUsage": {
+      "S": "Spielst du gerne Basketball?"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "basketball?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Basketball?"
+    },
+    "translation": {
+      "S": "basketball"
+    },
+    "ttl": {
+      "N": "1781549511"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:37:24.456Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe heute viele E-Mails bekommen."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "e-mails"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "E-Mails"
+    },
+    "translation": {
+      "S": "emails"
+    },
+    "ttl": {
+      "N": "1781548644"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-02T21:14:06.515Z"
+    },
+    "exampleUsage": {
+      "S": "Bitte öffnen Sie die Tür."
+    },
+    "ipa": {
+      "S": "[ˈœfnən]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "öffnen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "öffnen"
+    },
+    "translation": {
+      "S": "to open"
+    },
+    "ttl": {
+      "N": "1783026846"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:39:06.132Z"
+    },
+    "exampleUsage": {
+      "S": "Der Chef hat mir einen neuen Auftrag gegeben."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "chef."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Chef."
+    },
+    "translation": {
+      "S": "boss, chef, head"
+    },
+    "ttl": {
+      "N": "1781548746"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:42:31.459Z"
+    },
+    "exampleUsage": {
+      "S": "Die Firma muss ihre Mitarbeiterzahl abbauen."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "abbauen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "abbauen"
+    },
+    "translation": {
+      "S": "to reduce, to dismantle, to break down"
+    },
+    "ttl": {
+      "N": "1781628151"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:56:13.164Z"
+    },
+    "exampleUsage": {
+      "S": "Der Zug fährt um 14 Uhr ab."
+    },
+    "ipa": {
+      "S": "[tsuːk]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "zug"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Zug"
+    },
+    "translation": {
+      "S": "train"
+    },
+    "ttl": {
+      "N": "1781819773"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:44:22.842Z"
+    },
+    "exampleUsage": {
+      "S": "Charles ist ein bekannter Name in vielen europäischen Ländern."
+    },
+    "partOfSpeech": {
+      "S": "proper noun"
+    },
+    "pk": {
+      "S": "charles"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Charles"
+    },
+    "translation": {
+      "S": "Charles"
+    },
+    "ttl": {
+      "N": "1781520262"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:10:35.440Z"
+    },
+    "exampleUsage": {
+      "S": "Die Anwendungen dieser Software sind vielfältig."
+    },
+    "ipa": {
+      "S": "[ˈanvɛndʊŋən]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "anwendungen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Anwendungen"
+    },
+    "translation": {
+      "S": "applications"
+    },
+    "ttl": {
+      "N": "1781647835"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T15:51:44.307Z"
+    },
+    "exampleUsage": {
+      "S": "Ich stimme deinem Vorschlag zu."
+    },
+    "ipa": {
+      "S": "ˈtsuːˌʃtɪmən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "zustimmen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zustimmen."
+    },
+    "translation": {
+      "S": "to agree, to consent, to approve"
+    },
+    "ttl": {
+      "N": "1783439504"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:56:44.367Z"
+    },
+    "exampleUsage": {
+      "S": "Ich stelle die Vase auf den Tisch. (I put the vase on the table.)"
+    },
+    "partOfSpeech": {
+      "S": "noun; verb"
+    },
+    "pk": {
+      "S": "stelle"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "stelle"
+    },
+    "translation": {
+      "S": "place, position, put, set"
+    },
+    "ttl": {
+      "N": "1781549804"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:41:47.384Z"
+    },
+    "exampleUsage": {
+      "S": "Die Leute sind heute sehr freundlich."
+    },
+    "ipa": {
+      "S": "[ˈlɔɪ̯tə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "leute"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Leute"
+    },
+    "translation": {
+      "S": "people"
+    },
+    "ttl": {
+      "N": "1781818907"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:06:25.318Z"
+    },
+    "exampleUsage": {
+      "S": "Das Essen schmeckt sehr gut."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "essen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Essen"
+    },
+    "translation": {
+      "S": "food"
+    },
+    "ttl": {
+      "N": "1781550385"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:38:59.246Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe ein Buch."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "habe"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "habe"
+    },
+    "translation": {
+      "S": "have"
+    },
+    "ttl": {
+      "N": "1781548739"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T12:32:30.218Z"
+    },
+    "exampleUsage": {
+      "S": "Sie beschwerte sich über den schlechten Service."
+    },
+    "ipa": {
+      "S": "bəˈʃvɛʁən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "beschweren"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "beschweren"
+    },
+    "translation": {
+      "S": "to complain; to burden"
+    },
+    "ttl": {
+      "N": "1783427550"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:39:02.847Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe mit meinem Freund ins Kino."
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "mit"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "mit"
+    },
+    "translation": {
+      "S": "with"
+    },
+    "ttl": {
+      "N": "1781548742"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:43:36.591Z"
+    },
+    "exampleUsage": {
+      "S": "Tägliche Meditation hilft mir, mich zu entspannen."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "meditation"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Meditation"
+    },
+    "translation": {
+      "S": "meditation"
+    },
+    "ttl": {
+      "N": "1781628216"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:50:48.653Z"
+    },
+    "exampleUsage": {
+      "S": "Die neuen Arbeitsplätze wurden in der Fabrik geschaffen."
+    },
+    "ipa": {
+      "S": "ˈaʁbaɪtsplɛtsə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "arbeitsplätze."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Arbeitsplätze."
+    },
+    "translation": {
+      "S": "workplaces"
+    },
+    "ttl": {
+      "N": "1782856248"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T15:51:38.793Z"
+    },
+    "exampleUsage": {
+      "S": "Die Länder Europas haben unterschiedliche Kulturen."
+    },
+    "ipa": {
+      "S": "ˈlɛndɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "länder"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Länder"
+    },
+    "translation": {
+      "S": "countries"
+    },
+    "ttl": {
+      "N": "1783439498"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:02:51.285Z"
+    },
+    "exampleUsage": {
+      "S": "Ich nehme ein Glas Wasser."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "nehme"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "nehme"
+    },
+    "translation": {
+      "S": "take"
+    },
+    "ttl": {
+      "N": "1781550171"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:41:54.127Z"
+    },
+    "exampleUsage": {
+      "S": "Wir arbeiten an mehreren Projekten gleichzeitig."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "projekten"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Projekten"
+    },
+    "translation": {
+      "S": "projects"
+    },
+    "ttl": {
+      "N": "1781548914"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:00:38.200Z"
+    },
+    "exampleUsage": {
+      "S": "Wir gehen um den Park herum. / Ich lerne, um bessere Noten zu bekommen."
+    },
+    "partOfSpeech": {
+      "S": "preposition; conjunction"
+    },
+    "pk": {
+      "S": "um"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "um"
+    },
+    "translation": {
+      "S": "around; (in order) to"
+    },
+    "ttl": {
+      "N": "1781521238"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:05:18.785Z"
+    },
+    "exampleUsage": {
+      "S": "Das Essen war sehr lecker."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "sehr."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sehr."
+    },
+    "translation": {
+      "S": "very"
+    },
+    "ttl": {
+      "N": "1781550318"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T15:51:09.222Z"
+    },
+    "exampleUsage": {
+      "S": "Wir diskutiert das Projekt während des Meetings."
+    },
+    "ipa": {
+      "S": "dɪsˈkuːtɪɐt"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "diskutiert"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "diskutiert"
+    },
+    "translation": {
+      "S": "discussed"
+    },
+    "ttl": {
+      "N": "1783439469"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:03:05.738Z"
+    },
+    "exampleUsage": {
+      "S": "Mein Auto ist rot."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "auto"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Auto"
+    },
+    "translation": {
+      "S": "car"
+    },
+    "ttl": {
+      "N": "1781521385"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:36:49.394Z"
+    },
+    "exampleUsage": {
+      "S": "Ich möchte mehr Kaffee, bitte."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "mehr"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "mehr"
+    },
+    "translation": {
+      "S": "more"
+    },
+    "ttl": {
+      "N": "1781627809"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-15T19:41:52.982Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bin Student."
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "ich"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Ich"
+    },
+    "translation": {
+      "S": "I"
+    },
+    "ttl": {
+      "N": "1781466112"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T21:07:18.706Z"
+    },
+    "exampleUsage": {
+      "S": "Ich spiele gerne Fußball mit meinen Freunden."
+    },
+    "ipa": {
+      "S": "[ˈfʊsbal]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "fußball"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Fußball"
+    },
+    "translation": {
+      "S": "football (soccer)"
+    },
+    "ttl": {
+      "N": "1783285638"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:46:58.016Z"
+    },
+    "exampleUsage": {
+      "S": "Der Monat Januar hat einunddreißig Tage."
+    },
+    "ipa": {
+      "S": "[ˈmoːnat]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "monat"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Monat"
+    },
+    "translation": {
+      "S": "month"
+    },
+    "ttl": {
+      "N": "1782769618"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:03:07.528Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe nach Hause."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "hause."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Hause."
+    },
+    "translation": {
+      "S": "home (dative case of 'Haus')"
+    },
+    "ttl": {
+      "N": "1781521387"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:04:23.306Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe jeden Abend spazieren."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "abend"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Abend"
+    },
+    "translation": {
+      "S": "evening"
+    },
+    "ttl": {
+      "N": "1781521463"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:35:52.486Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bin fünfzehn Jahre alt."
+    },
+    "ipa": {
+      "S": "ˈfʏnfˌtseːn"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "fünfzehn"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "fünfzehn"
+    },
+    "translation": {
+      "S": "fifteen"
+    },
+    "ttl": {
+      "N": "1782768952"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:04:35.990Z"
+    },
+    "exampleUsage": {
+      "S": "Ich schaue aus dem Fenster."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "schaue"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "schaue"
+    },
+    "translation": {
+      "S": "look"
+    },
+    "ttl": {
+      "N": "1781521475"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-23T06:52:58.009Z"
+    },
+    "exampleUsage": {
+      "S": "Die Brücke verbindet die beiden Ufer des Flusses."
+    },
+    "ipa": {
+      "S": "fɛɐ̯ˈbɪndət"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "verbindet"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "verbindet"
+    },
+    "translation": {
+      "S": "connects"
+    },
+    "ttl": {
+      "N": "1782111178"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:18:09.840Z"
+    },
+    "ipa": {
+      "S": "fɔn"
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "von"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "von"
+    },
+    "translation": {
+      "S": "of, from, by"
+    },
+    "ttl": {
+      "N": "1781644689"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:50:43.667Z"
+    },
+    "exampleUsage": {
+      "S": "Das Tennisspiel war sehr spannend."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "tennisspiel"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Tennisspiel"
+    },
+    "translation": {
+      "S": "tennis match"
+    },
+    "ttl": {
+      "N": "1781549443"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:29:35.105Z"
+    },
+    "exampleUsage": {
+      "S": "Wir besuchen das Museum am Wochenende."
+    },
+    "ipa": {
+      "S": "muˈzeːʊm"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "museum"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Museum"
+    },
+    "translation": {
+      "S": "museum"
+    },
+    "ttl": {
+      "N": "1781814575"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:40:26.385Z"
+    },
+    "exampleUsage": {
+      "S": "Ich sehe Blumen überall im Garten."
+    },
+    "ipa": {
+      "S": "ˈʔyːbɐˌʔal"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "überall"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "überall"
+    },
+    "translation": {
+      "S": "everywhere"
+    },
+    "ttl": {
+      "N": "1781818826"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:47.565Z"
+    },
+    "exampleUsage": {
+      "S": "Nach dem Essen gehen wir ins Kino."
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "nach"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Nach"
+    },
+    "translation": {
+      "S": "after"
+    },
+    "ttl": {
+      "N": "1781521367"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:34:58.309Z"
+    },
+    "exampleUsage": {
+      "S": "Wir übernachten in einem schönen Hotel in der Innenstadt."
+    },
+    "ipa": {
+      "S": "hoˈtɛl"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "hotel."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Hotel."
+    },
+    "translation": {
+      "S": "hotel"
+    },
+    "ttl": {
+      "N": "1782768898"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T11:50:02.587Z"
+    },
+    "exampleUsage": {
+      "S": "Person A sneezes. Person B says: 'Gesundheit!' (Person A sneezes. Person B says: 'Bless you!')"
+    },
+    "ipa": {
+      "S": "[ɡəˈzʊnthaɪ̯t]"
+    },
+    "partOfSpeech": {
+      "S": "interjection; noun"
+    },
+    "pk": {
+      "S": "gesundheit."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Gesundheit."
+    },
+    "translation": {
+      "S": "Bless you; Health"
+    },
+    "ttl": {
+      "N": "1783425002"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:35:22.639Z"
+    },
+    "exampleUsage": {
+      "S": "Wir gehen jeden Sonntag in die Kirche."
+    },
+    "ipa": {
+      "S": "[ˈkɪʁçə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "kirche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Kirche"
+    },
+    "translation": {
+      "S": "church"
+    },
+    "ttl": {
+      "N": "1782768922"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T20:57:54.459Z"
+    },
+    "exampleUsage": {
+      "S": "Wir müssen die Daten sichern, bevor der Computer abstürzt."
+    },
+    "ipa": {
+      "S": "ˈzɪçɐn"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "sichern."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sichern."
+    },
+    "translation": {
+      "S": "to secure, to ensure, to safeguard"
+    },
+    "ttl": {
+      "N": "1783285074"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:11:10.403Z"
+    },
+    "exampleUsage": {
+      "S": "Meine Tochter ist zehn Jahre alt."
+    },
+    "ipa": {
+      "S": "ˈtɔxtɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "tochter"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Tochter"
+    },
+    "translation": {
+      "S": "daughter"
+    },
+    "ttl": {
+      "N": "1781647870"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:16:09.803Z"
+    },
+    "exampleUsage": {
+      "S": "Aus dieser Situation entsteht ein neues Problem."
+    },
+    "ipa": {
+      "S": "ɛntˈʃteːən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "entstehen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "entstehen"
+    },
+    "translation": {
+      "S": "to arise, to emerge, to come into being"
+    },
+    "ttl": {
+      "N": "1781644569"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:38:39.983Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist ein wichtiges Dokument."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "wichtiges"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wichtiges"
+    },
+    "translation": {
+      "S": "important"
+    },
+    "ttl": {
+      "N": "1781548719"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:37:07.850Z"
+    },
+    "exampleUsage": {
+      "S": "Im Dezember feiern wir Weihnachten."
+    },
+    "ipa": {
+      "S": "dɛˈtsɛmbɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "dezember"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Dezember"
+    },
+    "translation": {
+      "S": "December"
+    },
+    "ttl": {
+      "N": "1781818627"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:10:12.307Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe durch den Park."
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "durch"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "durch"
+    },
+    "translation": {
+      "S": "through"
+    },
+    "ttl": {
+      "N": "1781550612"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:00:22.776Z"
+    },
+    "exampleUsage": {
+      "S": "Die nächste Woche beginnt am Montag."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "woche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Woche"
+    },
+    "translation": {
+      "S": "week"
+    },
+    "ttl": {
+      "N": "1781550022"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:24:34.710Z"
+    },
+    "exampleUsage": {
+      "S": "Die Geschäfte in der Innenstadt sind sehr teuer."
+    },
+    "ipa": {
+      "S": "ˈɪnənʃtat"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "innenstadt."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Innenstadt."
+    },
+    "translation": {
+      "S": "city center"
+    },
+    "ttl": {
+      "N": "1781814274"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-04T20:43:08.602Z"
+    },
+    "exampleUsage": {
+      "S": "Das Rentenalter in Deutschland beträgt 67 Jahre."
+    },
+    "ipa": {
+      "S": "ˈʁɛntənˌʔaltɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "rentenalter."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Rentenalter."
+    },
+    "translation": {
+      "S": "retirement age"
+    },
+    "ttl": {
+      "N": "1783197788"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:42:00.413Z"
+    },
+    "exampleUsage": {
+      "S": "Unsere Familie pflegt viele alte Traditionen."
+    },
+    "ipa": {
+      "S": "tʁadiˈtsi̯oːnən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "traditionen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Traditionen."
+    },
+    "translation": {
+      "S": "traditions"
+    },
+    "ttl": {
+      "N": "1781818920"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:11:47.783Z"
+    },
+    "exampleUsage": {
+      "S": "Es gab einen schweren Unfall auf der Autobahn."
+    },
+    "ipa": {
+      "S": "ˈʊnfal"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "unfall"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Unfall"
+    },
+    "translation": {
+      "S": "accident"
+    },
+    "ttl": {
+      "N": "1783455107"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:37:09.833Z"
+    },
+    "exampleUsage": {
+      "S": "Überprüfe bitte die Zahlen in diesem Dokument."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "überprüfe"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "überprüfe"
+    },
+    "translation": {
+      "S": "check, verify, examine"
+    },
+    "ttl": {
+      "N": "1781548629"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T20:57:08.484Z"
+    },
+    "exampleUsage": {
+      "S": "Die Altersvorsorge ist ein wichtiges Thema für jeden Arbeitnehmer."
+    },
+    "ipa": {
+      "S": "ˈʔaltɐsˌfoɐ̯ˌzoɐ̯ɡə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "altersvorsorge."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Altersvorsorge."
+    },
+    "translation": {
+      "S": "retirement provision; old-age provision"
+    },
+    "ttl": {
+      "N": "1783285028"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:24:16.101Z"
+    },
+    "exampleUsage": {
+      "S": "Möchtest du ins Kino gehen?"
+    },
+    "ipa": {
+      "S": "[ˈɡeːən]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "gehen?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "gehen?"
+    },
+    "translation": {
+      "S": "to go"
+    },
+    "ttl": {
+      "N": "1783455856"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:04:36.848Z"
+    },
+    "exampleUsage": {
+      "S": "Ich sehe einen Hund im Park."
+    },
+    "partOfSpeech": {
+      "S": "article/pronoun"
+    },
+    "pk": {
+      "S": "einen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "einen"
+    },
+    "translation": {
+      "S": "a, an, one (accusative singular masculine article/pronoun)"
+    },
+    "ttl": {
+      "N": "1781521476"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:53:01.506Z"
+    },
+    "exampleUsage": {
+      "S": "Die Einkommensteuer wird jeden Monat von meinem Gehalt abgezogen."
+    },
+    "ipa": {
+      "S": "[ˈaɪ̯nˌkɔmənʃtɔɪ̯ɐ]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "einkommensteuer"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Einkommensteuer"
+    },
+    "translation": {
+      "S": "income tax"
+    },
+    "ttl": {
+      "N": "1782769981"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:55.172Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe viel Arbeit heute."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "arbeit"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Arbeit"
+    },
+    "translation": {
+      "S": "work"
+    },
+    "ttl": {
+      "N": "1781521375"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:04:22.934Z"
+    },
+    "exampleUsage": {
+      "S": "Am Montag gehe ich ins Kino."
+    },
+    "partOfSpeech": {
+      "S": "preposition + article"
+    },
+    "pk": {
+      "S": "am"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Am"
+    },
+    "translation": {
+      "S": "at the / on the / in the (contraction of 'an' + 'dem')"
+    },
+    "ttl": {
+      "N": "1781521462"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:41:53.224Z"
+    },
+    "exampleUsage": {
+      "S": "Nachmittags gehe ich gerne spazieren."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "nachmittags"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Nachmittags"
+    },
+    "translation": {
+      "S": "in the afternoon"
+    },
+    "ttl": {
+      "N": "1781548913"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:34:54.572Z"
+    },
+    "exampleUsage": {
+      "S": "Diese Aufgabe ist sehr wichtig für unser Projekt."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "wichtig"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wichtig"
+    },
+    "translation": {
+      "S": "important"
+    },
+    "ttl": {
+      "N": "1781627694"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:37:07.825Z"
+    },
+    "exampleUsage": {
+      "S": "Er gibt mir ein Buch."
+    },
+    "ipa": {
+      "S": "[ɡɪpt]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "gibt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "gibt"
+    },
+    "translation": {
+      "S": "gives"
+    },
+    "ttl": {
+      "N": "1781818627"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:40:17.538Z"
+    },
+    "exampleUsage": {
+      "S": "Ich wähle eine neue Farbe für mein Zimmer."
+    },
+    "ipa": {
+      "S": "/ˈvɛːlən/"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "wählen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wählen"
+    },
+    "translation": {
+      "S": "to choose; to elect; to dial"
+    },
+    "ttl": {
+      "N": "1782855617"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-02T21:13:42.850Z"
+    },
+    "exampleUsage": {
+      "S": "Die Weihnachtsmärkte in der Stadt sind sehr beliebt im Dezember."
+    },
+    "ipa": {
+      "S": "[ˈvaɪ̯naxtsˌmɛʁktə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "weihnachtsmärkte"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Weihnachtsmärkte"
+    },
+    "translation": {
+      "S": "Christmas markets"
+    },
+    "ttl": {
+      "N": "1783026822"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:17:08.525Z"
+    },
+    "exampleUsage": {
+      "S": "Es gibt Millionen von Menschen auf der Welt."
+    },
+    "ipa": {
+      "S": "mɪˈliːoːnən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "millionen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Millionen"
+    },
+    "translation": {
+      "S": "millions"
+    },
+    "ttl": {
+      "N": "1781644628"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T12:02:30.915Z"
+    },
+    "exampleUsage": {
+      "S": "Kannst du mir helfen, meine Hausaufgaben zu machen?"
+    },
+    "ipa": {
+      "S": "ˈhɛlfən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "helfen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "helfen"
+    },
+    "translation": {
+      "S": "to help"
+    },
+    "ttl": {
+      "N": "1783425750"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-15T19:41:29.807Z"
+    },
+    "exampleUsage": {
+      "S": "Morgen gehe ich ins Kino."
+    },
+    "partOfSpeech": {
+      "S": "noun; adverb"
+    },
+    "pk": {
+      "S": "morgen,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Morgen,"
+    },
+    "translation": {
+      "S": "tomorrow; morning"
+    },
+    "ttl": {
+      "N": "1781466089"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T21:02:11.491Z"
+    },
+    "exampleUsage": {
+      "S": "Ich lebe schon viele Jahre in dieser Stadt."
+    },
+    "ipa": {
+      "S": "ˈjaːʁə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "jahre."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Jahre."
+    },
+    "translation": {
+      "S": "years"
+    },
+    "ttl": {
+      "N": "1783285331"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:55:38.559Z"
+    },
+    "exampleUsage": {
+      "S": "Ich mag Äpfel und Bananen."
+    },
+    "partOfSpeech": {
+      "S": "conjunction"
+    },
+    "pk": {
+      "S": "und"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "und"
+    },
+    "translation": {
+      "S": "and"
+    },
+    "ttl": {
+      "N": "1781520938"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:55:40.219Z"
+    },
+    "exampleUsage": {
+      "S": "Zum Frühstück esse ich gerne ein Brötchen mit Butter und Marmelade."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "brötchen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Brötchen."
+    },
+    "translation": {
+      "S": "bread roll"
+    },
+    "ttl": {
+      "N": "1781520940"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:59:57.177Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch kostet fünfhundert Euro."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "fünfhundert"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "fünfhundert"
+    },
+    "translation": {
+      "S": "five hundred"
+    },
+    "ttl": {
+      "N": "1781549997"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-15T19:41:57.625Z"
+    },
+    "exampleUsage": {
+      "S": "Eine Katze sitzt auf dem Stuhl."
+    },
+    "partOfSpeech": {
+      "S": "article"
+    },
+    "pk": {
+      "S": "eine"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "eine"
+    },
+    "translation": {
+      "S": "a, an (feminine singular indefinite article)"
+    },
+    "ttl": {
+      "N": "1781466117"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:26:38.576Z"
+    },
+    "exampleUsage": {
+      "S": "Bitte? Ich habe dich nicht verstanden."
+    },
+    "ipa": {
+      "S": "ˈbɪtə"
+    },
+    "partOfSpeech": {
+      "S": "interjection"
+    },
+    "pk": {
+      "S": "bitte?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "bitte?"
+    },
+    "translation": {
+      "S": "please? / pardon? / excuse me?"
+    },
+    "ttl": {
+      "N": "1781814398"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:10:43.434Z"
+    },
+    "exampleUsage": {
+      "S": "Ich trinke täglich einen Kaffee."
+    },
+    "ipa": {
+      "S": "[ˈtɛːklɪç]"
+    },
+    "partOfSpeech": {
+      "S": "adjective/adverb"
+    },
+    "pk": {
+      "S": "täglich."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "täglich."
+    },
+    "translation": {
+      "S": "daily"
+    },
+    "ttl": {
+      "N": "1781647843"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:37:26.676Z"
+    },
+    "exampleUsage": {
+      "S": "Ich plane einen Urlaub für nächsten Monat."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "plane"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "plane"
+    },
+    "translation": {
+      "S": "to plan"
+    },
+    "ttl": {
+      "N": "1781548646"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:51:50.960Z"
+    },
+    "exampleUsage": {
+      "S": "Die Polizei kontrolliert den Verkehr auf der Autobahn."
+    },
+    "ipa": {
+      "S": "kɔnˈtʁoːlɪɐ̯t"
+    },
+    "partOfSpeech": {
+      "S": "adjective/past participle"
+    },
+    "pk": {
+      "S": "kontrolliert"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "kontrolliert"
+    },
+    "translation": {
+      "S": "controlled"
+    },
+    "ttl": {
+      "N": "1781815910"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:41:59.052Z"
+    },
+    "exampleUsage": {
+      "S": "Sie spricht deutsche Sprache fließend."
+    },
+    "ipa": {
+      "S": "[ˈdɔɪ̯tʃə]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "deutsche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "deutsche"
+    },
+    "translation": {
+      "S": "German"
+    },
+    "ttl": {
+      "N": "1781818919"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:35:46.024Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe eine Eintrittskarte für das Konzert gekauft."
+    },
+    "ipa": {
+      "S": "ˈʔaɪ̯ntʁɪtskartə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "eintrittskarte"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Eintrittskarte"
+    },
+    "translation": {
+      "S": "admission ticket"
+    },
+    "ttl": {
+      "N": "1782768946"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:36:42.315Z"
+    },
+    "exampleUsage": {
+      "S": "Die Mitgliedstaaten der Europäischen Union haben sich auf ein neues Abkommen geeinigt."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "mitgliedstaaten."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Mitgliedstaaten."
+    },
+    "translation": {
+      "S": "Member states"
+    },
+    "ttl": {
+      "N": "1781501802"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-02T20:49:42.764Z"
+    },
+    "exampleUsage": {
+      "S": "An Regentagen bleibe ich gerne zu Hause."
+    },
+    "ipa": {
+      "S": "ˈreːɡənˌtaːɡə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "regentage"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Regentage"
+    },
+    "translation": {
+      "S": "rainy days"
+    },
+    "ttl": {
+      "N": "1783025382"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:55:57.968Z"
+    },
+    "exampleUsage": {
+      "S": "Ich fahre jeden Tag mit meinem Fahrrad zur Arbeit."
+    },
+    "ipa": {
+      "S": "[ˈfaːɐ̯ʁat]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "fahrrad"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Fahrrad"
+    },
+    "translation": {
+      "S": "bicycle"
+    },
+    "ttl": {
+      "N": "1781816157"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:38:06.168Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe sieben Äpfel gekauft."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sieben"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sieben"
+    },
+    "translation": {
+      "S": "seven"
+    },
+    "ttl": {
+      "N": "1781501886"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T11:49:43.547Z"
+    },
+    "exampleUsage": {
+      "S": "Die Sonne scheint heute sehr hell."
+    },
+    "ipa": {
+      "S": "ˈzɔnə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sonne."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Sonne."
+    },
+    "translation": {
+      "S": "sun"
+    },
+    "ttl": {
+      "N": "1783424983"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:26:22.314Z"
+    },
+    "exampleUsage": {
+      "S": "Wir haben ein schönes Hotel in der Nähe des Strandes gebucht."
+    },
+    "ipa": {
+      "S": "hoˈtɛl"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "hotel"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Hotel"
+    },
+    "translation": {
+      "S": "hotel"
+    },
+    "ttl": {
+      "N": "1781814382"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:28:04.609Z"
+    },
+    "exampleUsage": {
+      "S": "Ich helfe dir gerne."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "gerne."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "gerne."
+    },
+    "translation": {
+      "S": "gladly, willingly, with pleasure"
+    },
+    "ttl": {
+      "N": "1781627284"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:11:57.867Z"
+    },
+    "exampleUsage": {
+      "S": "Die Bilder an der Wand sind sehr schön."
+    },
+    "ipa": {
+      "S": "ˈbɪldɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "bilder."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Bilder."
+    },
+    "translation": {
+      "S": "pictures"
+    },
+    "ttl": {
+      "N": "1781644317"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-02T20:49:49.355Z"
+    },
+    "exampleUsage": {
+      "S": "Die Pflanzen brauchen Wasser und Sonnenlicht zum Wachsen."
+    },
+    "ipa": {
+      "S": "[ˈp͡flant͡sən]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "pflanzen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Pflanzen."
+    },
+    "translation": {
+      "S": "plants"
+    },
+    "ttl": {
+      "N": "1783025389"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:10:09.692Z"
+    },
+    "exampleUsage": {
+      "S": "Das Zimmer ist sehr hell und freundlich."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "hell"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hell"
+    },
+    "translation": {
+      "S": "bright"
+    },
+    "ttl": {
+      "N": "1781550609"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:36:45.345Z"
+    },
+    "exampleUsage": {
+      "S": "Die Europäische Union hat 27 Mitgliedstaaten."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "europäische"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Europäische"
+    },
+    "translation": {
+      "S": "European"
+    },
+    "ttl": {
+      "N": "1781501805"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:29:12.368Z"
+    },
+    "exampleUsage": {
+      "S": "Früh! Wir müssen früh aufstehen."
+    },
+    "partOfSpeech": {
+      "S": "adverb/interjection"
+    },
+    "pk": {
+      "S": "früh!"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "früh!"
+    },
+    "translation": {
+      "S": "early!"
+    },
+    "ttl": {
+      "N": "1781627352"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-02T21:14:15.802Z"
+    },
+    "exampleUsage": {
+      "S": "Der Dezember ist der letzte Monat des Jahres."
+    },
+    "ipa": {
+      "S": "[deˈtsɛmbɐ]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "dezember."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Dezember."
+    },
+    "translation": {
+      "S": "December"
+    },
+    "ttl": {
+      "N": "1783026855"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:40:21.886Z"
+    },
+    "exampleUsage": {
+      "S": "Er wäscht sich die Hände."
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "sich"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sich"
+    },
+    "translation": {
+      "S": "oneself, himself, herself, itself, themselves, each other"
+    },
+    "ttl": {
+      "N": "1781502021"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:18:12.869Z"
+    },
+    "exampleUsage": {
+      "S": "Ab morgen arbeite ich in einem neuen Büro."
+    },
+    "ipa": {
+      "S": "ʔap"
+    },
+    "partOfSpeech": {
+      "S": "preposition, adverb"
+    },
+    "pk": {
+      "S": "ab."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "ab."
+    },
+    "translation": {
+      "S": "off; from; starting from"
+    },
+    "ttl": {
+      "N": "1781644692"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-02T20:46:11.559Z"
+    },
+    "exampleUsage": {
+      "S": "Der Vogel sitzt auf dem Baum."
+    },
+    "ipa": {
+      "S": "[ˈfoːɡəl]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "vogel"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Vogel"
+    },
+    "translation": {
+      "S": "bird"
+    },
+    "ttl": {
+      "N": "1783025171"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-23T06:55:27.208Z"
+    },
+    "exampleUsage": {
+      "S": "Ich surfe gerne im Internet."
+    },
+    "ipa": {
+      "S": "ˈɪntɐnɛt"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "internet"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Internet"
+    },
+    "translation": {
+      "S": "Internet"
+    },
+    "ttl": {
+      "N": "1782111327"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:04:38.371Z"
+    },
+    "exampleUsage": {
+      "S": "Ich schaue einen spannenden Film."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "film."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Film."
+    },
+    "translation": {
+      "S": "film"
+    },
+    "ttl": {
+      "N": "1781521478"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:02:27.937Z"
+    },
+    "exampleUsage": {
+      "S": "Zwei? Nein, ich möchte drei."
+    },
+    "partOfSpeech": {
+      "S": "noun/numeral"
+    },
+    "pk": {
+      "S": "zwei?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zwei?"
+    },
+    "translation": {
+      "S": "two?"
+    },
+    "ttl": {
+      "N": "1781550147"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:26:31.430Z"
+    },
+    "exampleUsage": {
+      "S": "Ich finde meine Schlüssel nicht."
+    },
+    "ipa": {
+      "S": "ˈfɪndə"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "finde"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "finde"
+    },
+    "translation": {
+      "S": "find"
+    },
+    "ttl": {
+      "N": "1781814391"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:29:37.836Z"
+    },
+    "exampleUsage": {
+      "S": "Ich treffe dich am Nachmittag."
+    },
+    "ipa": {
+      "S": "ˈnaːxmɪtaːk"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "nachmittag."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Nachmittag."
+    },
+    "translation": {
+      "S": "afternoon"
+    },
+    "ttl": {
+      "N": "1781814577"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:58:55.183Z"
+    },
+    "exampleUsage": {
+      "S": "Ich sehe einen Vogel im Baum."
+    },
+    "ipa": {
+      "S": "ˈzeːən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "sehen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sehen"
+    },
+    "translation": {
+      "S": "to see"
+    },
+    "ttl": {
+      "N": "1781819935"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:01:39.314Z"
+    },
+    "exampleUsage": {
+      "S": "Ich esse gerne ein Sandwich zum Mittagessen."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sandwich."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Sandwich."
+    },
+    "translation": {
+      "S": "sandwich"
+    },
+    "ttl": {
+      "N": "1781521299"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T21:01:02.685Z"
+    },
+    "exampleUsage": {
+      "S": "Die EU hat 27 Mitgliedstaaten."
+    },
+    "ipa": {
+      "S": "[ˌɛˈʔuː]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "eu"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "EU"
+    },
+    "translation": {
+      "S": "EU (European Union)"
+    },
+    "ttl": {
+      "N": "1783285262"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:12.548Z"
+    },
+    "exampleUsage": {
+      "S": "Ich brauche mehr Schlaf."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "schlaf"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Schlaf"
+    },
+    "translation": {
+      "S": "sleep"
+    },
+    "ttl": {
+      "N": "1781627892"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:37:07.826Z"
+    },
+    "exampleUsage": {
+      "S": "Zuerst müssen wir die Hausaufgaben machen."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "zuerst"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Zuerst"
+    },
+    "translation": {
+      "S": "first"
+    },
+    "ttl": {
+      "N": "1781548627"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:26:33.104Z"
+    },
+    "exampleUsage": {
+      "S": "Wo ist das Bahnhof?"
+    },
+    "ipa": {
+      "S": "voː"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "wo"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wo"
+    },
+    "translation": {
+      "S": "where"
+    },
+    "ttl": {
+      "N": "1781814393"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:52:46.794Z"
+    },
+    "exampleUsage": {
+      "S": "Alle Studenten müssen zur Vorlesung kommen."
+    },
+    "ipa": {
+      "S": "ˈalə"
+    },
+    "partOfSpeech": {
+      "S": "pronoun, article"
+    },
+    "pk": {
+      "S": "alle"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "alle"
+    },
+    "translation": {
+      "S": "all, everyone, everybody"
+    },
+    "ttl": {
+      "N": "1781815966"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:09:27.023Z"
+    },
+    "exampleUsage": {
+      "S": "Ich arbeite jeden Tag am Computer."
+    },
+    "ipa": {
+      "S": "kɔmˈpjuːtɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "computer"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Computer"
+    },
+    "translation": {
+      "S": "computer"
+    },
+    "ttl": {
+      "N": "1781647767"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T16:16:37.162Z"
+    },
+    "exampleUsage": {
+      "S": "Die deutsche Sprache ist sehr kompliziert."
+    },
+    "ipa": {
+      "S": "ˈʃpʁaːxə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sprache"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Sprache"
+    },
+    "translation": {
+      "S": "language"
+    },
+    "ttl": {
+      "N": "1783440997"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-02T20:46:05.499Z"
+    },
+    "exampleUsage": {
+      "S": "Der Wald ist sehr dunkel und geheimnisvoll."
+    },
+    "ipa": {
+      "S": "[valt]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wald."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wald."
+    },
+    "translation": {
+      "S": "forest"
+    },
+    "ttl": {
+      "N": "1783025165"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:37:17.436Z"
+    },
+    "exampleUsage": {
+      "S": "Die Weihnachtsmärkte in der Stadt sind sehr beliebt."
+    },
+    "ipa": {
+      "S": "[ˈvaɪ̯naxtsˌmɛʁktə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "weihnachtsmärkte."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Weihnachtsmärkte."
+    },
+    "translation": {
+      "S": "Christmas markets"
+    },
+    "ttl": {
+      "N": "1781818637"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:27:52.988Z"
+    },
+    "exampleUsage": {
+      "S": "Ich sehe einen Vogel im Baum."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "sehe"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sehe"
+    },
+    "translation": {
+      "S": "see"
+    },
+    "ttl": {
+      "N": "1781627272"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:53:41.471Z"
+    },
+    "exampleUsage": {
+      "S": "Ich erfülle meine Träume."
+    },
+    "ipa": {
+      "S": "ɛɐ̯ˈfʏlən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "erfüllen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "erfüllen."
+    },
+    "translation": {
+      "S": "to fulfill"
+    },
+    "ttl": {
+      "N": "1781816021"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-23T07:02:04.516Z"
+    },
+    "exampleUsage": {
+      "S": "Die Gesetze eines Landes regeln das Zusammenleben der Menschen."
+    },
+    "ipa": {
+      "S": "ɡəˈzɛtsə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "gesetze."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Gesetze."
+    },
+    "translation": {
+      "S": "laws"
+    },
+    "ttl": {
+      "N": "1782111724"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:50:36.988Z"
+    },
+    "exampleUsage": {
+      "S": "Welche Größe brauchst du? (What size do you need?)"
+    },
+    "ipa": {
+      "S": "ˈɡʁœsə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "größe?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Größe?"
+    },
+    "translation": {
+      "S": "size?"
+    },
+    "ttl": {
+      "N": "1783457436"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:36:51.077Z"
+    },
+    "exampleUsage": {
+      "S": "Morgens gehe ich immer joggen."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "morgens."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "morgens."
+    },
+    "translation": {
+      "S": "in the morning, mornings"
+    },
+    "ttl": {
+      "N": "1781548611"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:50:46.535Z"
+    },
+    "exampleUsage": {
+      "S": "Das Essen war sehr lecker."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "sehr"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sehr"
+    },
+    "translation": {
+      "S": "very"
+    },
+    "ttl": {
+      "N": "1781549446"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:40:08.911Z"
+    },
+    "exampleUsage": {
+      "S": "Der Bürger hat das Recht zu wählen."
+    },
+    "ipa": {
+      "S": "ˈbʏʁɡɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "bürger"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Bürger"
+    },
+    "translation": {
+      "S": "citizen"
+    },
+    "ttl": {
+      "N": "1782855608"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:44:33.599Z"
+    },
+    "exampleUsage": {
+      "S": "Das Essen schmeckt sehr gut."
+    },
+    "ipa": {
+      "S": "ʃmɛkt"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "schmeckt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "schmeckt"
+    },
+    "translation": {
+      "S": "tastes"
+    },
+    "ttl": {
+      "N": "1781815473"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:04:28.505Z"
+    },
+    "exampleUsage": {
+      "S": "Du kennst mich gut. (You know me well.)"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "mich"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "mich"
+    },
+    "translation": {
+      "S": "me"
+    },
+    "ttl": {
+      "N": "1781521468"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:21.320Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe den ganzen Tag gearbeitet."
+    },
+    "partOfSpeech": {
+      "S": "adjective (accusative singular masculine or nominative/accusative plural)"
+    },
+    "pk": {
+      "S": "ganzen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "ganzen"
+    },
+    "translation": {
+      "S": "whole, entire, all"
+    },
+    "ttl": {
+      "N": "1781627901"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:55:50.588Z"
+    },
+    "exampleUsage": {
+      "S": "Ich trinke jeden Morgen eine Tasse Kaffee."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "kaffee"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Kaffee"
+    },
+    "translation": {
+      "S": "coffee"
+    },
+    "ttl": {
+      "N": "1781520950"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:55:51.435Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe zum Markt."
+    },
+    "partOfSpeech": {
+      "S": "preposition + article contraction"
+    },
+    "pk": {
+      "S": "zum"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Zum"
+    },
+    "translation": {
+      "S": "to the / for the"
+    },
+    "ttl": {
+      "N": "1781520951"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:34:53.254Z"
+    },
+    "exampleUsage": {
+      "S": "Die Bewegung des Balles war sehr schnell."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "bewegung"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Bewegung"
+    },
+    "translation": {
+      "S": "movement"
+    },
+    "ttl": {
+      "N": "1781627693"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:25:33.910Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe ins Kino."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "gehe"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "gehe"
+    },
+    "translation": {
+      "S": "go"
+    },
+    "ttl": {
+      "N": "1781627133"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:55:41.024Z"
+    },
+    "exampleUsage": {
+      "S": "Ich esse jeden Tag um 12 Uhr zu Mittag."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "esse"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "esse"
+    },
+    "translation": {
+      "S": "eat"
+    },
+    "ttl": {
+      "N": "1781520941"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:07:15.119Z"
+    },
+    "exampleUsage": {
+      "S": "Er braucht ein neues Auto."
+    },
+    "ipa": {
+      "S": "bʁaʊ̯xt"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "braucht"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "braucht"
+    },
+    "translation": {
+      "S": "needs"
+    },
+    "ttl": {
+      "N": "1781647635"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:38:07.118Z"
+    },
+    "exampleUsage": {
+      "S": "Mach die Tür auf! (Open the door!)"
+    },
+    "partOfSpeech": {
+      "S": "adverb, adjective, or particle (depending on context)"
+    },
+    "pk": {
+      "S": "auf."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "auf."
+    },
+    "translation": {
+      "S": "up; open"
+    },
+    "ttl": {
+      "N": "1781501887"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:44:29.456Z"
+    },
+    "exampleUsage": {
+      "S": "Die neue Medizin ist sehr wirksam gegen die Krankheit."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "wirksam."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wirksam."
+    },
+    "translation": {
+      "S": "effective"
+    },
+    "ttl": {
+      "N": "1781628269"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:10:34.477Z"
+    },
+    "exampleUsage": {
+      "S": "Viele Menschen besuchen das Museum jeden Tag."
+    },
+    "ipa": {
+      "S": "ˈfiːlə"
+    },
+    "partOfSpeech": {
+      "S": "adjective/pronoun"
+    },
+    "pk": {
+      "S": "viele"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "viele"
+    },
+    "translation": {
+      "S": "many"
+    },
+    "ttl": {
+      "N": "1781647834"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:12:00.446Z"
+    },
+    "exampleUsage": {
+      "S": "Sie hat ein neue Auto gekauft."
+    },
+    "ipa": {
+      "S": "[ˈnɔɪ̯ə]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "neue"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "neue"
+    },
+    "translation": {
+      "S": "new"
+    },
+    "ttl": {
+      "N": "1781644320"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:40:36.998Z"
+    },
+    "exampleUsage": {
+      "S": "Die Straßen in der Stadt sind sehr belebt."
+    },
+    "ipa": {
+      "S": "ˈʃtʁaːsən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "straßen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Straßen."
+    },
+    "translation": {
+      "S": "streets"
+    },
+    "ttl": {
+      "N": "1781818836"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:18:43.591Z"
+    },
+    "exampleUsage": {
+      "S": "Die natürliche Schönheit der Landschaft ist beeindruckend."
+    },
+    "ipa": {
+      "S": "naˈtʏʁlɪçə"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "natürliche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Natürliche"
+    },
+    "translation": {
+      "S": "natural"
+    },
+    "ttl": {
+      "N": "1781644723"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:53:08.207Z"
+    },
+    "exampleUsage": {
+      "S": "Die Einkommensteuer ist eine wichtige Steuerart in Deutschland."
+    },
+    "ipa": {
+      "S": "[ˈʃtɔɪ̯ɐˌaːɐ̯t]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "steuerart."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Steuerart."
+    },
+    "translation": {
+      "S": "type of tax"
+    },
+    "ttl": {
+      "N": "1782769988"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:42:30.960Z"
+    },
+    "exampleUsage": {
+      "S": "Der Stress bei der Arbeit macht mich krank."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "stress"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Stress"
+    },
+    "translation": {
+      "S": "stress"
+    },
+    "ttl": {
+      "N": "1781628150"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T12:03:55.970Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist ein echtes Kunstwerk."
+    },
+    "ipa": {
+      "S": "[ˈɛçtə]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "echte"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Echte"
+    },
+    "translation": {
+      "S": "real, genuine, authentic"
+    },
+    "ttl": {
+      "N": "1783425835"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:00:38.384Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe neun Äpfel gekauft."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "neun"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "neun"
+    },
+    "translation": {
+      "S": "nine"
+    },
+    "ttl": {
+      "N": "1781521238"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:00:47.978Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gebe dem Kind ein Buch."
+    },
+    "partOfSpeech": {
+      "S": "article/pronoun (dative)"
+    },
+    "pk": {
+      "S": "dem"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "dem"
+    },
+    "translation": {
+      "S": "to the; to him; to it"
+    },
+    "ttl": {
+      "N": "1781521247"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T15:50:24.255Z"
+    },
+    "exampleUsage": {
+      "S": "Die Regeln des Spiels sind sehr wichtig."
+    },
+    "ipa": {
+      "S": "ˈʁeːɡəln"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "regeln."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Regeln."
+    },
+    "translation": {
+      "S": "rules"
+    },
+    "ttl": {
+      "N": "1783439424"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:43:25.482Z"
+    },
+    "exampleUsage": {
+      "S": "Die Bäckerin backt jeden Morgen frisches Brot."
+    },
+    "ipa": {
+      "S": "ˈbɛkərɪn"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "bäckerin"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Bäckerin"
+    },
+    "translation": {
+      "S": "female baker"
+    },
+    "ttl": {
+      "N": "1781815405"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-04T20:42:29.753Z"
+    },
+    "exampleUsage": {
+      "S": "Nach 40 Jahren Arbeit bezieht er endlich seine Rente."
+    },
+    "ipa": {
+      "S": "ˈʁɛntə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "rente"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Rente"
+    },
+    "translation": {
+      "S": "pension"
+    },
+    "ttl": {
+      "N": "1783197749"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:36:57.854Z"
+    },
+    "exampleUsage": {
+      "S": "Ich beginne meine Arbeit um neun Uhr."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "beginne"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "beginne"
+    },
+    "translation": {
+      "S": "begin"
+    },
+    "ttl": {
+      "N": "1781548617"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:17:05.748Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch liegt über dem Tisch."
+    },
+    "ipa": {
+      "S": "ˈʔyːbɐ"
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "über"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Über"
+    },
+    "translation": {
+      "S": "over, above, about, via"
+    },
+    "ttl": {
+      "N": "1781644625"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:41:52.299Z"
+    },
+    "exampleUsage": {
+      "S": "Wir feiern heute meinen Geburtstag."
+    },
+    "ipa": {
+      "S": "[ˈfaɪ̯ɐn]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "feiern"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "feiern"
+    },
+    "translation": {
+      "S": "to celebrate"
+    },
+    "ttl": {
+      "N": "1781818912"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:29:35.857Z"
+    },
+    "exampleUsage": {
+      "S": "Heute ist ein schöner Tag."
+    },
+    "ipa": {
+      "S": "[ˈhɔʏ̯tə]"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "heute"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "heute"
+    },
+    "translation": {
+      "S": "today"
+    },
+    "ttl": {
+      "N": "1781814575"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:35:25.676Z"
+    },
+    "exampleUsage": {
+      "S": "Wohnst du hier?"
+    },
+    "ipa": {
+      "S": "hiːɐ̯"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "hier?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hier?"
+    },
+    "translation": {
+      "S": "here?"
+    },
+    "ttl": {
+      "N": "1782768925"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T21:06:15.701Z"
+    },
+    "exampleUsage": {
+      "S": "Sie grüße ihre Freunde jeden Morgen."
+    },
+    "ipa": {
+      "S": "[ˈɡʁʏsə]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "grüße"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "grüße"
+    },
+    "translation": {
+      "S": "greets"
+    },
+    "ttl": {
+      "N": "1783285575"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:53:31.679Z"
+    },
+    "exampleUsage": {
+      "S": "Das gefällt uns sehr gut."
+    },
+    "ipa": {
+      "S": "ʊns"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "uns,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "uns,"
+    },
+    "translation": {
+      "S": "us"
+    },
+    "ttl": {
+      "N": "1781816011"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:02:19.967Z"
+    },
+    "exampleUsage": {
+      "S": "Der Tisch ist aus Holz."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "tisch."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Tisch."
+    },
+    "translation": {
+      "S": "table"
+    },
+    "ttl": {
+      "N": "1781550139"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:51:45.781Z"
+    },
+    "exampleUsage": {
+      "S": "Die deutsche Wirtschaft wächst dieses Jahr."
+    },
+    "ipa": {
+      "S": "ˈvɪʁtʃaft"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wirtschaft."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wirtschaft."
+    },
+    "translation": {
+      "S": "economy"
+    },
+    "ttl": {
+      "N": "1781815905"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:41:25.040Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe jeden Tag zur Schule."
+    },
+    "ipa": {
+      "S": "[ˈʃuːlə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "schule."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Schule."
+    },
+    "translation": {
+      "S": "school"
+    },
+    "ttl": {
+      "N": "1781815285"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:27.864Z"
+    },
+    "exampleUsage": {
+      "S": "Ich helfe dir gerne bei deinen Hausaufgaben."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "gerne"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "gerne"
+    },
+    "translation": {
+      "S": "gladly, willingly, with pleasure"
+    },
+    "ttl": {
+      "N": "1781521347"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:02:16.285Z"
+    },
+    "exampleUsage": {
+      "S": "Guten Tag! Wie geht es dir heute?"
+    },
+    "partOfSpeech": {
+      "S": "noun; interjection"
+    },
+    "pk": {
+      "S": "tag,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Tag,"
+    },
+    "translation": {
+      "S": "day; hello"
+    },
+    "ttl": {
+      "N": "1781550136"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:37:31.001Z"
+    },
+    "exampleUsage": {
+      "S": "Ich kann Deutsch sprechen."
+    },
+    "ipa": {
+      "S": "ˈkœnən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "können"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Können"
+    },
+    "translation": {
+      "S": "can, to be able to, may"
+    },
+    "ttl": {
+      "N": "1783456651"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:22:51.438Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe fünf Äpfel gekauft."
+    },
+    "ipa": {
+      "S": "fʏnf"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "fünf"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "fünf"
+    },
+    "translation": {
+      "S": "five"
+    },
+    "ttl": {
+      "N": "1783455771"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:51:09.973Z"
+    },
+    "exampleUsage": {
+      "S": "Ich muss das Buch morgen zurückgeben."
+    },
+    "ipa": {
+      "S": "ˈtsuːʁʏkˌɡeːbən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "zurückgeben."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zurückgeben."
+    },
+    "translation": {
+      "S": "to return, to give back"
+    },
+    "ttl": {
+      "N": "1783457469"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:33:40.479Z"
+    },
+    "exampleUsage": {
+      "S": "Ich möchte eine Zitrone für meinen Tee."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "zitrone."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Zitrone."
+    },
+    "translation": {
+      "S": "lemon"
+    },
+    "ttl": {
+      "N": "1781627620"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:52:37.781Z"
+    },
+    "exampleUsage": {
+      "S": "Sie arbeitet jeden Tag im Büro."
+    },
+    "ipa": {
+      "S": "ˈʔaɐ̯baɪ̯tət"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "arbeitet"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "arbeitet"
+    },
+    "translation": {
+      "S": "works"
+    },
+    "ttl": {
+      "N": "1782856357"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:52:25.420Z"
+    },
+    "exampleUsage": {
+      "S": "Die Fabrik schafft neue Arbeitsplätze für die Region."
+    },
+    "ipa": {
+      "S": "ˈʔaʁbaɪ̯tsˌplɛtsə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "arbeitsplätze"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Arbeitsplätze"
+    },
+    "translation": {
+      "S": "workplaces"
+    },
+    "ttl": {
+      "N": "1781815945"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:27.426Z"
+    },
+    "exampleUsage": {
+      "S": "Sie arbeitete konzentriert an ihrem Projekt."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "konzentriert"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "konzentriert"
+    },
+    "translation": {
+      "S": "concentrated"
+    },
+    "ttl": {
+      "N": "1781627907"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:34:55.319Z"
+    },
+    "exampleUsage": {
+      "S": "Das Zimmer ist sehr groß und hell."
+    },
+    "ipa": {
+      "S": "ˈtsɪmɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "zimmer"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Zimmer"
+    },
+    "translation": {
+      "S": "room"
+    },
+    "ttl": {
+      "N": "1782768895"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:39:28.809Z"
+    },
+    "exampleUsage": {
+      "S": "Die Veränderung in der Gesellschaft ist bemerkbar."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "veränderung."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Veränderung."
+    },
+    "translation": {
+      "S": "change"
+    },
+    "ttl": {
+      "N": "1781501968"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:09:56.264Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist ein schnelles Auto."
+    },
+    "ipa": {
+      "S": "ˈʃnɛləs"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "schnelles"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "schnelles"
+    },
+    "translation": {
+      "S": "fast, quick, rapid"
+    },
+    "ttl": {
+      "N": "1781647796"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:40:22.987Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bin an der Schule."
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "an"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "an"
+    },
+    "translation": {
+      "S": "at, on, to"
+    },
+    "ttl": {
+      "N": "1781502022"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:44:21.073Z"
+    },
+    "exampleUsage": {
+      "S": "Darwin war ein berühmter Naturforscher des 19. Jahrhunderts."
+    },
+    "partOfSpeech": {
+      "S": "noun (proper noun)"
+    },
+    "pk": {
+      "S": "darwin"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Darwin"
+    },
+    "translation": {
+      "S": "Darwin"
+    },
+    "ttl": {
+      "N": "1781520261"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:56:16.457Z"
+    },
+    "exampleUsage": {
+      "S": "Das Schlafzimmer ist sehr gemütlich und hell."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "schlafzimmer"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Schlafzimmer"
+    },
+    "translation": {
+      "S": "bedroom"
+    },
+    "ttl": {
+      "N": "1781549776"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:22:15.513Z"
+    },
+    "exampleUsage": {
+      "S": "Am Wochenende gehe ich gerne ins Kino."
+    },
+    "ipa": {
+      "S": "ˈvɔxənˌɛndə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wochenende"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wochenende"
+    },
+    "translation": {
+      "S": "weekend"
+    },
+    "ttl": {
+      "N": "1783455735"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T20:57:41.887Z"
+    },
+    "exampleUsage": {
+      "S": "Ich muss zur Arbeit gehen."
+    },
+    "ipa": {
+      "S": "[ˈmʏsən]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "müssen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "müssen"
+    },
+    "translation": {
+      "S": "must, have to, need to"
+    },
+    "ttl": {
+      "N": "1783285061"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:43:48.705Z"
+    },
+    "exampleUsage": {
+      "S": "Ich kaufe drei Äpfel auf dem Markt."
+    },
+    "ipa": {
+      "S": "[ˈɛpfəl]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "äpfel"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Äpfel"
+    },
+    "translation": {
+      "S": "apples"
+    },
+    "ttl": {
+      "N": "1781815428"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:36:42.745Z"
+    },
+    "exampleUsage": {
+      "S": "Sie sind sehr nett."
+    },
+    "ipa": {
+      "S": "[zɪnt]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "sind"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sind"
+    },
+    "translation": {
+      "S": "are"
+    },
+    "ttl": {
+      "N": "1781815002"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T10:56:52.576Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bin 27 Jahre alt."
+    },
+    "ipa": {
+      "S": "zɪebənʊntˈtsvantsɪk"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "27"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "27"
+    },
+    "translation": {
+      "S": "twenty-seven"
+    },
+    "ttl": {
+      "N": "1781780212"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:36:44.503Z"
+    },
+    "exampleUsage": {
+      "S": "Die Katze ist schwarz."
+    },
+    "partOfSpeech": {
+      "S": "article"
+    },
+    "pk": {
+      "S": "die"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Die"
+    },
+    "translation": {
+      "S": "the"
+    },
+    "ttl": {
+      "N": "1781501804"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-15T19:41:24.657Z"
+    },
+    "exampleUsage": {
+      "S": "Guten Morgen, wie geht es dir?"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "guten"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Guten"
+    },
+    "translation": {
+      "S": "good"
+    },
+    "ttl": {
+      "N": "1781466084"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-23T06:55:34.616Z"
+    },
+    "exampleUsage": {
+      "S": "Die Welt ist sehr groß."
+    },
+    "ipa": {
+      "S": "vɛlt"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "welt."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Welt."
+    },
+    "translation": {
+      "S": "world"
+    },
+    "ttl": {
+      "N": "1782111334"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:37:36.567Z"
+    },
+    "exampleUsage": {
+      "S": "Kannst du das bitte wiederholen?"
+    },
+    "ipa": {
+      "S": "ˈviːdɐˌhoːlən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "wiederholen?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wiederholen?"
+    },
+    "translation": {
+      "S": "to repeat?"
+    },
+    "ttl": {
+      "N": "1783456656"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:09:57.520Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch wird morgen gelesen. (The book will be read tomorrow.)"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "wird"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wird"
+    },
+    "translation": {
+      "S": "will (auxiliary verb indicating future tense or passive voice)"
+    },
+    "ttl": {
+      "N": "1781550597"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:56:40.299Z"
+    },
+    "exampleUsage": {
+      "S": "Wir sitzen im Wohnzimmer und schauen fern."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wohnzimmer"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wohnzimmer"
+    },
+    "translation": {
+      "S": "living room"
+    },
+    "ttl": {
+      "N": "1781549800"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:43:45.915Z"
+    },
+    "exampleUsage": {
+      "S": "Die Theorie besagt, dass Wasser bei 100 Grad Celsius kocht."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "theorie"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Theorie"
+    },
+    "translation": {
+      "S": "theory"
+    },
+    "ttl": {
+      "N": "1781520225"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T10:14:00.419Z"
+    },
+    "exampleUsage": {
+      "S": "Der große Baum steht im Garten."
+    },
+    "ipa": {
+      "S": "[baʊm]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "baum"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Baum"
+    },
+    "translation": {
+      "S": "tree"
+    },
+    "ttl": {
+      "N": "1783419240"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:23:34.541Z"
+    },
+    "exampleUsage": {
+      "S": "Ich kaufe ein neues Buch im Geschäft."
+    },
+    "ipa": {
+      "S": "ˈkaʊ̯fə"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "kaufe"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "kaufe"
+    },
+    "translation": {
+      "S": "buy"
+    },
+    "ttl": {
+      "N": "1781814214"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:31.081Z"
+    },
+    "exampleUsage": {
+      "S": "Ich esse gerne einen frischen Salat zum Mittagessen."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "salat"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Salat"
+    },
+    "translation": {
+      "S": "salad"
+    },
+    "ttl": {
+      "N": "1781521351"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T11:46:37.467Z"
+    },
+    "exampleUsage": {
+      "S": "Der Fuchs läuft durch den Wald."
+    },
+    "ipa": {
+      "S": "fʊks"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "fuchs"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Fuchs"
+    },
+    "translation": {
+      "S": "fox"
+    },
+    "ttl": {
+      "N": "1783424797"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:39:23.517Z"
+    },
+    "exampleUsage": {
+      "S": "Der Karneval in Köln ist berühmt auf der ganzen Welt."
+    },
+    "ipa": {
+      "S": "ˈkaɐ̯nəval"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "karneval"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Karneval"
+    },
+    "translation": {
+      "S": "carnival"
+    },
+    "ttl": {
+      "N": "1781818763"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-23T06:55:32.547Z"
+    },
+    "exampleUsage": {
+      "S": "Die ganze Familie kommt zum Abendessen."
+    },
+    "ipa": {
+      "S": "[ˈɡantsə]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "ganze"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "ganze"
+    },
+    "translation": {
+      "S": "whole, entire, all"
+    },
+    "ttl": {
+      "N": "1782111332"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:36:58.964Z"
+    },
+    "exampleUsage": {
+      "S": "Mein Arbeitstag beginnt um 8 Uhr morgens."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "arbeitstag"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Arbeitstag"
+    },
+    "translation": {
+      "S": "working day"
+    },
+    "ttl": {
+      "N": "1781548618"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:18:36.165Z"
+    },
+    "exampleUsage": {
+      "S": "Ich wohne hier in Berlin."
+    },
+    "ipa": {
+      "S": "hiːɐ̯"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "hier."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hier."
+    },
+    "translation": {
+      "S": "here"
+    },
+    "ttl": {
+      "N": "1781644716"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:37:13.628Z"
+    },
+    "exampleUsage": {
+      "S": "Es ist schön heute. (It is beautiful today.)"
+    },
+    "ipa": {
+      "S": "[ɛs]"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "es"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "es"
+    },
+    "translation": {
+      "S": "it"
+    },
+    "ttl": {
+      "N": "1781818633"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:23:31.050Z"
+    },
+    "exampleUsage": {
+      "S": "Bitte drücke den Schalter, um das Licht einzuschalten."
+    },
+    "ipa": {
+      "S": "ˈʃaltɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "schalter."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Schalter."
+    },
+    "translation": {
+      "S": "switch"
+    },
+    "ttl": {
+      "N": "1781814211"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:50:49.773Z"
+    },
+    "exampleUsage": {
+      "S": "Ich arbeite jeden Tag im Büro."
+    },
+    "ipa": {
+      "S": "/ˈaʁbaɪ̯tən/"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "arbeiten"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "arbeiten"
+    },
+    "translation": {
+      "S": "to work"
+    },
+    "ttl": {
+      "N": "1781815849"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:43:32.701Z"
+    },
+    "exampleUsage": {
+      "S": "Ich kaufe frisches Gemüse auf dem Markt."
+    },
+    "ipa": {
+      "S": "ˈfrɪʃəs"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "frisches"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "frisches"
+    },
+    "translation": {
+      "S": "fresh"
+    },
+    "ttl": {
+      "N": "1781815412"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:50:47.361Z"
+    },
+    "exampleUsage": {
+      "S": "Viele Menschen besuchen das Museum."
+    },
+    "ipa": {
+      "S": "ˈmɛnʃən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "menschen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Menschen"
+    },
+    "translation": {
+      "S": "people"
+    },
+    "ttl": {
+      "N": "1781815847"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T20:58:28.901Z"
+    },
+    "exampleUsage": {
+      "S": "Wir haben darüber gesprochen."
+    },
+    "ipa": {
+      "S": "daˈʁyːbɐ"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "darüber."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "darüber."
+    },
+    "translation": {
+      "S": "about it; over it; above it"
+    },
+    "ttl": {
+      "N": "1783285108"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:26:37.658Z"
+    },
+    "exampleUsage": {
+      "S": "Ich treffe dich am Bahnhof um 14 Uhr."
+    },
+    "ipa": {
+      "S": "ˈbaːnhoːf"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "bahnhof"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Bahnhof"
+    },
+    "translation": {
+      "S": "train station"
+    },
+    "ttl": {
+      "N": "1781814397"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:00:36.378Z"
+    },
+    "exampleUsage": {
+      "S": "Der Film beginnt um 20 Uhr."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "beginnt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "beginnt"
+    },
+    "translation": {
+      "S": "begins"
+    },
+    "ttl": {
+      "N": "1781521236"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:14.455Z"
+    },
+    "exampleUsage": {
+      "S": "Du gibst mir ein Buch."
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "mir,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "mir,"
+    },
+    "translation": {
+      "S": "me (to/for me)"
+    },
+    "ttl": {
+      "N": "1781627894"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:50:49.589Z"
+    },
+    "exampleUsage": {
+      "S": "Er verdient gutes Geld in seinem neuen Job."
+    },
+    "ipa": {
+      "S": "fɛɐ̯ˈdiːnən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "verdienen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "verdienen"
+    },
+    "translation": {
+      "S": "to earn; to deserve"
+    },
+    "ttl": {
+      "N": "1781815849"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:17:33.459Z"
+    },
+    "exampleUsage": {
+      "S": "Der Mensch ist ein soziales Wesen."
+    },
+    "ipa": {
+      "S": "[mɛnʃ]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "mensch"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Mensch"
+    },
+    "translation": {
+      "S": "human; person; man"
+    },
+    "ttl": {
+      "N": "1781644653"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T16:12:42.548Z"
+    },
+    "exampleUsage": {
+      "S": "Das Wort ist sehr wichtig im Deutschen."
+    },
+    "ipa": {
+      "S": "/vɔʁt/"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wort."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wort."
+    },
+    "translation": {
+      "S": "word"
+    },
+    "ttl": {
+      "N": "1783440762"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-15T19:41:55.085Z"
+    },
+    "exampleUsage": {
+      "S": "Ich trinke jeden Morgen Kaffee."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "trinke"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "trinke"
+    },
+    "translation": {
+      "S": "drink"
+    },
+    "ttl": {
+      "N": "1781466115"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T20:57:02.921Z"
+    },
+    "exampleUsage": {
+      "S": "Die Regierung plant eine umfassende Rentenreform zur Stabilisierung des Rentensystems."
+    },
+    "ipa": {
+      "S": "ˈʁɛntənʁəˌfɔʁm"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "rentenreform"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Rentenreform"
+    },
+    "translation": {
+      "S": "pension reform"
+    },
+    "ttl": {
+      "N": "1783285022"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:50:40.857Z"
+    },
+    "exampleUsage": {
+      "S": "Der Film war sehr spannend."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "spannend."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "spannend."
+    },
+    "translation": {
+      "S": "exciting, thrilling, suspenseful"
+    },
+    "ttl": {
+      "N": "1781549440"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:43:42.068Z"
+    },
+    "exampleUsage": {
+      "S": "Er hat eine neue Strategie entwickelt."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "entwickelt."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "entwickelt."
+    },
+    "translation": {
+      "S": "developed"
+    },
+    "ttl": {
+      "N": "1781520222"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:43:28.511Z"
+    },
+    "exampleUsage": {
+      "S": "Er hat sein Auto verkauft."
+    },
+    "ipa": {
+      "S": "fɛɐ̯ˈkaʊ̯ft"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "verkauft"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "verkauft"
+    },
+    "translation": {
+      "S": "sold"
+    },
+    "ttl": {
+      "N": "1781815408"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T20:57:46.742Z"
+    },
+    "exampleUsage": {
+      "S": "Die Zukunft sieht vielversprechend aus."
+    },
+    "ipa": {
+      "S": "ˈtsuːkʊnft"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "zukunft"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Zukunft"
+    },
+    "translation": {
+      "S": "future"
+    },
+    "ttl": {
+      "N": "1783285066"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:00:24.541Z"
+    },
+    "exampleUsage": {
+      "S": "Ich ziehe an dem Seil, um die Tür zu öffnen."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "ziehe"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "ziehe"
+    },
+    "translation": {
+      "S": "pull, draw, move"
+    },
+    "ttl": {
+      "N": "1781550024"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:43:22.508Z"
+    },
+    "exampleUsage": {
+      "S": "Ich koche heute Kartoffeln zum Abendessen."
+    },
+    "ipa": {
+      "S": "karˈtɔfl̩n"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "kartoffeln."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Kartoffeln."
+    },
+    "translation": {
+      "S": "potatoes"
+    },
+    "ttl": {
+      "N": "1781815402"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:22:00.871Z"
+    },
+    "exampleUsage": {
+      "S": "Er zeigt mir sein neues Auto."
+    },
+    "ipa": {
+      "S": "[tˈsaɪ̯kt]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "zeigt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zeigt"
+    },
+    "translation": {
+      "S": "shows"
+    },
+    "ttl": {
+      "N": "1781644920"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:36:34.954Z"
+    },
+    "exampleUsage": {
+      "S": "Der Arzt empfiehlt mir, mehr Wasser zu trinken."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "empfiehlt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "empfiehlt"
+    },
+    "translation": {
+      "S": "recommends"
+    },
+    "ttl": {
+      "N": "1781627794"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:40:24.259Z"
+    },
+    "exampleUsage": {
+      "S": "Das Kind spielt im Park."
+    },
+    "ipa": {
+      "S": "[ʃpiːlt]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "spielt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "spielt"
+    },
+    "translation": {
+      "S": "plays"
+    },
+    "ttl": {
+      "N": "1781818824"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:55:31.054Z"
+    },
+    "exampleUsage": {
+      "S": "Das Zimmer ist sehr hell und freundlich."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "hell."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hell."
+    },
+    "translation": {
+      "S": "bright"
+    },
+    "ttl": {
+      "N": "1781549731"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:57.864Z"
+    },
+    "exampleUsage": {
+      "S": "Ich fahre jeden Tag zur Arbeit."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "fahre"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "fahre"
+    },
+    "translation": {
+      "S": "drive"
+    },
+    "ttl": {
+      "N": "1781521377"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:40:21.107Z"
+    },
+    "exampleUsage": {
+      "S": "Der Schlüssel passt nicht in das Schloss."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "passen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "passen"
+    },
+    "translation": {
+      "S": "to fit; to suit; to match"
+    },
+    "ttl": {
+      "N": "1781502021"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:51:50.407Z"
+    },
+    "exampleUsage": {
+      "S": "Die Schulen in der Stadt sind sehr modern."
+    },
+    "ipa": {
+      "S": "ˈʃuːlən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "schulen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Schulen."
+    },
+    "translation": {
+      "S": "schools"
+    },
+    "ttl": {
+      "N": "1782769910"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:23:36.628Z"
+    },
+    "exampleUsage": {
+      "S": "Ich muss eine Fahrkarte für den Zug kaufen."
+    },
+    "ipa": {
+      "S": "ˈfaːɐ̯kartə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "fahrkarte"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Fahrkarte"
+    },
+    "translation": {
+      "S": "ticket"
+    },
+    "ttl": {
+      "N": "1781814216"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T21:00:45.182Z"
+    },
+    "exampleUsage": {
+      "S": "Mein Großvater ist siebenundzwanzig Jahre älter als ich."
+    },
+    "ipa": {
+      "S": "ˈziːbənʊntˈtsvantsiç"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "siebenundzwanzig"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "siebenundzwanzig"
+    },
+    "translation": {
+      "S": "twenty-seven"
+    },
+    "ttl": {
+      "N": "1783285245"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:52:43.553Z"
+    },
+    "exampleUsage": {
+      "S": "Wir arbeiten zusammen an diesem Projekt."
+    },
+    "ipa": {
+      "S": "tsaˈzamən"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "zusammen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zusammen"
+    },
+    "translation": {
+      "S": "together"
+    },
+    "ttl": {
+      "N": "1782856363"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:43:53.218Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch liegt auf dem Tisch."
+    },
+    "ipa": {
+      "S": "aʊf"
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "auf"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "auf"
+    },
+    "translation": {
+      "S": "on, onto, up, at"
+    },
+    "ttl": {
+      "N": "1781815433"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:16:50.975Z"
+    },
+    "exampleUsage": {
+      "S": "Ich lebe schon fünf Jahre in dieser Stadt."
+    },
+    "ipa": {
+      "S": "ˈjaːʁə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "jahre"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Jahre"
+    },
+    "translation": {
+      "S": "years"
+    },
+    "ttl": {
+      "N": "1781644610"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:50:46.040Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch ist interessant."
+    },
+    "partOfSpeech": {
+      "S": "article"
+    },
+    "pk": {
+      "S": "das"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Das"
+    },
+    "translation": {
+      "S": "the (neuter singular nominative/accusative)"
+    },
+    "ttl": {
+      "N": "1781549446"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:56:42.302Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bin im Haus. (I am in the house.)"
+    },
+    "partOfSpeech": {
+      "S": "preposition + article"
+    },
+    "pk": {
+      "S": "im"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Im"
+    },
+    "translation": {
+      "S": "in the (contraction of 'in' + 'dem')"
+    },
+    "ttl": {
+      "N": "1781549802"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:00:40.722Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bin in der Schule."
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "in"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "in"
+    },
+    "translation": {
+      "S": "in"
+    },
+    "ttl": {
+      "N": "1781521240"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:03:21.755Z"
+    },
+    "exampleUsage": {
+      "S": "Ich empfehle dir dieses Restaurant."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "empfehlen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "empfehlen"
+    },
+    "translation": {
+      "S": "to recommend"
+    },
+    "ttl": {
+      "N": "1781550201"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T11:46:41.754Z"
+    },
+    "exampleUsage": {
+      "S": "Sie lebt in Berlin."
+    },
+    "ipa": {
+      "S": "[ˈleːpt]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "lebt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "lebt"
+    },
+    "translation": {
+      "S": "lives"
+    },
+    "ttl": {
+      "N": "1783424801"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:56:54.749Z"
+    },
+    "exampleUsage": {
+      "S": "Ich sitze gerne auf meinem Sofa und lese ein Buch."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sofa"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Sofa"
+    },
+    "translation": {
+      "S": "sofa"
+    },
+    "ttl": {
+      "N": "1781549814"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:52:40.378Z"
+    },
+    "exampleUsage": {
+      "S": "Wir alle wünschen uns Frieden in der Welt."
+    },
+    "ipa": {
+      "S": "ˈfʁiːdn̩"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "frieden."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Frieden."
+    },
+    "translation": {
+      "S": "peace"
+    },
+    "ttl": {
+      "N": "1782856360"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:53:00.866Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch ist für dich."
+    },
+    "ipa": {
+      "S": "fʏʁ"
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "für"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "für"
+    },
+    "translation": {
+      "S": "for"
+    },
+    "ttl": {
+      "N": "1781815980"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:00:40.854Z"
+    },
+    "exampleUsage": {
+      "S": "Die Uhr an der Wand zeigt drei Uhr."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "uhr"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Uhr"
+    },
+    "translation": {
+      "S": "clock; watch"
+    },
+    "ttl": {
+      "N": "1781521240"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:18:08.069Z"
+    },
+    "exampleUsage": {
+      "S": "Er kommt morgen zu Besuch."
+    },
+    "ipa": {
+      "S": "kɔmt"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "kommt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "kommt"
+    },
+    "translation": {
+      "S": "comes"
+    },
+    "ttl": {
+      "N": "1781644688"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:53:04.421Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist eine wichtige Entscheidung."
+    },
+    "ipa": {
+      "S": "[ˈvɪçtɪɡə]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "wichtige"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wichtige"
+    },
+    "translation": {
+      "S": "important"
+    },
+    "ttl": {
+      "N": "1782769984"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:04:47.122Z"
+    },
+    "exampleUsage": {
+      "S": "Die Rechnung für das Restaurant betrug 45 Euro."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "rechnung"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Rechnung"
+    },
+    "translation": {
+      "S": "bill, invoice, calculation"
+    },
+    "ttl": {
+      "N": "1781550287"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:37:42.081Z"
+    },
+    "exampleUsage": {
+      "S": "Ich kaufe frisches Gemüse auf dem Markt."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "gemüse"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Gemüse"
+    },
+    "translation": {
+      "S": "vegetable"
+    },
+    "ttl": {
+      "N": "1781627862"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:04:24.171Z"
+    },
+    "exampleUsage": {
+      "S": "Entspanne dich nach einem langen Arbeitstag."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "entspanne"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "entspanne"
+    },
+    "translation": {
+      "S": "relax"
+    },
+    "ttl": {
+      "N": "1781521464"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:39:26.599Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe ihn beim Einkaufen gesehen."
+    },
+    "ipa": {
+      "S": "[baɪ̯m]"
+    },
+    "partOfSpeech": {
+      "S": "preposition + article contraction"
+    },
+    "pk": {
+      "S": "beim"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "beim"
+    },
+    "translation": {
+      "S": "at the, by the, during the"
+    },
+    "ttl": {
+      "N": "1781818766"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:44:22.461Z"
+    },
+    "exampleUsage": {
+      "S": "Er hat einen Hund."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "hat"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hat"
+    },
+    "translation": {
+      "S": "has"
+    },
+    "ttl": {
+      "N": "1781520262"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:56:12.804Z"
+    },
+    "exampleUsage": {
+      "S": "Der Athlet trainiert jeden Tag im Fitnessstudio."
+    },
+    "ipa": {
+      "S": "tʁaɪ̯ˈniːɐ̯t"
+    },
+    "partOfSpeech": {
+      "S": "verb (past participle)"
+    },
+    "pk": {
+      "S": "trainiert"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "trainiert"
+    },
+    "translation": {
+      "S": "trained"
+    },
+    "ttl": {
+      "N": "1781816172"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:10:31.577Z"
+    },
+    "exampleUsage": {
+      "S": "Er nutzt sein Fahrrad jeden Tag."
+    },
+    "ipa": {
+      "S": "[nʊtst]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "nutzt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "nutzt"
+    },
+    "translation": {
+      "S": "uses"
+    },
+    "ttl": {
+      "N": "1781647831"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:34:50.719Z"
+    },
+    "exampleUsage": {
+      "S": "Sie besucht regelmäßige Yoga-Kurse jeden Montag."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "regelmäßige"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Regelmäßige"
+    },
+    "translation": {
+      "S": "regular"
+    },
+    "ttl": {
+      "N": "1781627690"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:47:01.303Z"
+    },
+    "exampleUsage": {
+      "S": "Die Regierung erhöht die Steuern. (The government is raising taxes.) / Er steuert das Auto vorsichtig. (He steers the car carefully.)"
+    },
+    "ipa": {
+      "S": "[ˈʃtɔɪ̯ɐn]"
+    },
+    "partOfSpeech": {
+      "S": "noun/verb"
+    },
+    "pk": {
+      "S": "steuern."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Steuern."
+    },
+    "translation": {
+      "S": "taxes; to steer/control"
+    },
+    "ttl": {
+      "N": "1782769621"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:06:24.194Z"
+    },
+    "exampleUsage": {
+      "S": "Das Essen sieht lecker aus! (The food looks delicious!)"
+    },
+    "partOfSpeech": {
+      "S": "interjection, adjective"
+    },
+    "pk": {
+      "S": "lecker!"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "lecker!"
+    },
+    "translation": {
+      "S": "delicious! / yummy!"
+    },
+    "ttl": {
+      "N": "1781550384"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:48:39.282Z"
+    },
+    "exampleUsage": {
+      "S": "Die Affen im Zoo sind sehr verspielt."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "affen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Affen"
+    },
+    "translation": {
+      "S": "monkeys"
+    },
+    "ttl": {
+      "N": "1781520519"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:37:21.345Z"
+    },
+    "exampleUsage": {
+      "S": "Meine Katze ist sehr süß."
+    },
+    "partOfSpeech": {
+      "S": "possessive pronoun/article"
+    },
+    "pk": {
+      "S": "meine"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "meine"
+    },
+    "translation": {
+      "S": "my"
+    },
+    "ttl": {
+      "N": "1781548641"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:36:57.657Z"
+    },
+    "exampleUsage": {
+      "S": "Ich meine, dass wir eine gute Entscheidung treffen sollten."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "meinen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "meinen"
+    },
+    "translation": {
+      "S": "to mean; to think; to be of the opinion"
+    },
+    "ttl": {
+      "N": "1781548617"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:57:06.256Z"
+    },
+    "exampleUsage": {
+      "S": "Ich lese eine interessante Buche über Geschichte."
+    },
+    "ipa": {
+      "S": "ˈbuːxə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "buche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "buche"
+    },
+    "translation": {
+      "S": "book"
+    },
+    "ttl": {
+      "N": "1781819826"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T16:16:30.884Z"
+    },
+    "exampleUsage": {
+      "S": "Wer hat das gemacht?"
+    },
+    "ipa": {
+      "S": "veːɐ̯"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "wer"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wer"
+    },
+    "translation": {
+      "S": "who"
+    },
+    "ttl": {
+      "N": "1783440990"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:40:19.907Z"
+    },
+    "exampleUsage": {
+      "S": "Wir müssen die Umwelt schützen."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "umwelt."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Umwelt."
+    },
+    "translation": {
+      "S": "environment"
+    },
+    "ttl": {
+      "N": "1781502019"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:18:39.215Z"
+    },
+    "exampleUsage": {
+      "S": "Der Winzer produzierte eine exzellente Auslese aus seinen besten Trauben."
+    },
+    "ipa": {
+      "S": "[ˈaʊsˌleːzə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "auslese"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Auslese"
+    },
+    "translation": {
+      "S": "selection; late harvest (wine)"
+    },
+    "ttl": {
+      "N": "1781644719"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:09:45.156Z"
+    },
+    "exampleUsage": {
+      "S": "Das gefällt uns sehr gut."
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "uns"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "uns"
+    },
+    "translation": {
+      "S": "us"
+    },
+    "ttl": {
+      "N": "1781550585"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:36:44.159Z"
+    },
+    "exampleUsage": {
+      "S": "Die Stunde dauert sechzig Minuten."
+    },
+    "ipa": {
+      "S": "ˈʃtʊndə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "stunde"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Stunde"
+    },
+    "translation": {
+      "S": "hour"
+    },
+    "ttl": {
+      "N": "1783456604"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:22:47.604Z"
+    },
+    "exampleUsage": {
+      "S": "Ich lebe seit zehn Jahren in Berlin."
+    },
+    "ipa": {
+      "S": "[zaɪ̯t]"
+    },
+    "partOfSpeech": {
+      "S": "preposition; conjunction"
+    },
+    "pk": {
+      "S": "seit"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "seit"
+    },
+    "translation": {
+      "S": "since; for"
+    },
+    "ttl": {
+      "N": "1783455767"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:31.270Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe zu dir nach Hause."
+    },
+    "partOfSpeech": {
+      "S": "preposition, adverb, adjective"
+    },
+    "pk": {
+      "S": "zu"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zu"
+    },
+    "translation": {
+      "S": "to; at; too; closed"
+    },
+    "ttl": {
+      "N": "1781627911"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:28:00.780Z"
+    },
+    "exampleUsage": {
+      "S": "Die ferne Berge sind sehr schön."
+    },
+    "partOfSpeech": {
+      "S": "adjective/adverb"
+    },
+    "pk": {
+      "S": "fern"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "fern"
+    },
+    "translation": {
+      "S": "far, distant"
+    },
+    "ttl": {
+      "N": "1781627280"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:35:22.207Z"
+    },
+    "exampleUsage": {
+      "S": "Die Bank wird das Projekt finanzieren."
+    },
+    "ipa": {
+      "S": "fɪˈnantsɪʁən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "finanzieren"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "finanzieren"
+    },
+    "translation": {
+      "S": "to finance"
+    },
+    "ttl": {
+      "N": "1782855322"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T21:11:47.947Z"
+    },
+    "exampleUsage": {
+      "S": "Die Evolution der Arten wurde von Charles Darwin beschrieben."
+    },
+    "ipa": {
+      "S": "ɛvoˈluːtsioːn"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "evolution"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Evolution"
+    },
+    "translation": {
+      "S": "evolution"
+    },
+    "ttl": {
+      "N": "1781644307"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:35:22.500Z"
+    },
+    "exampleUsage": {
+      "S": "Die Regierung erhöht die Steuern. (The government is raising taxes.) / Er steuert das Auto. (He is steering the car.)"
+    },
+    "ipa": {
+      "S": "[ˈʃtɔɪ̯ɐn]"
+    },
+    "partOfSpeech": {
+      "S": "noun; verb"
+    },
+    "pk": {
+      "S": "steuern"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Steuern"
+    },
+    "translation": {
+      "S": "taxes; to steer/control"
+    },
+    "ttl": {
+      "N": "1782855322"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:00:20.523Z"
+    },
+    "exampleUsage": {
+      "S": "Die nächste Haltestelle ist in fünf Minuten."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "nächste"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Nächste"
+    },
+    "translation": {
+      "S": "next"
+    },
+    "ttl": {
+      "N": "1781550020"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:06.996Z"
+    },
+    "exampleUsage": {
+      "S": "Die Menge an Wasser ist ausreichend für den Tag."
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "ausreichend"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Ausreichend"
+    },
+    "translation": {
+      "S": "sufficient, adequate, enough"
+    },
+    "ttl": {
+      "N": "1781627886"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:38:08.823Z"
+    },
+    "exampleUsage": {
+      "S": "Der Berg ist sehr hoch."
+    },
+    "ipa": {
+      "S": "[hɔx]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "hoch."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hoch."
+    },
+    "translation": {
+      "S": "high"
+    },
+    "ttl": {
+      "N": "1782855488"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:29:32.035Z"
+    },
+    "exampleUsage": {
+      "S": "Ich besuche meine Großmutter jeden Sonntag."
+    },
+    "ipa": {
+      "S": "bəˈzuːxən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "besuchen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "besuchen"
+    },
+    "translation": {
+      "S": "to visit"
+    },
+    "ttl": {
+      "N": "1781814572"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:59:54.499Z"
+    },
+    "exampleUsage": {
+      "S": "Die Miete für meine Wohnung ist sehr hoch."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "miete"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Miete"
+    },
+    "translation": {
+      "S": "rent"
+    },
+    "ttl": {
+      "N": "1781549994"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:37:39.449Z"
+    },
+    "exampleUsage": {
+      "S": "Ich kaufe frisches Obst auf dem Markt."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "obst"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Obst"
+    },
+    "translation": {
+      "S": "fruit"
+    },
+    "ttl": {
+      "N": "1781627859"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:56:53.932Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist mein Buch."
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "mein"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "mein"
+    },
+    "translation": {
+      "S": "my"
+    },
+    "ttl": {
+      "N": "1781549813"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-30T21:46:53.402Z"
+    },
+    "exampleUsage": {
+      "S": "Ich zahle die Rechnung mit meiner Kreditkarte."
+    },
+    "ipa": {
+      "S": "ˈtsaːlə"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "zahle"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zahle"
+    },
+    "translation": {
+      "S": "pay"
+    },
+    "ttl": {
+      "N": "1782769613"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:38:06.147Z"
+    },
+    "exampleUsage": {
+      "S": "Morgen gehe ich ins Kino."
+    },
+    "partOfSpeech": {
+      "S": "noun/adverb"
+    },
+    "pk": {
+      "S": "morgen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Morgen"
+    },
+    "translation": {
+      "S": "tomorrow"
+    },
+    "ttl": {
+      "N": "1781501886"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:53:32.428Z"
+    },
+    "exampleUsage": {
+      "S": "Unsere Katze ist sehr süß."
+    },
+    "ipa": {
+      "S": "ˈʊnzəʁə"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "unsere"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "unsere"
+    },
+    "translation": {
+      "S": "our"
+    },
+    "ttl": {
+      "N": "1781816012"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:40:23.366Z"
+    },
+    "exampleUsage": {
+      "S": "Ich höre gerne Musik am Abend."
+    },
+    "ipa": {
+      "S": "[muˈziːk]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "musik"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Musik"
+    },
+    "translation": {
+      "S": "music"
+    },
+    "ttl": {
+      "N": "1781818823"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:43:49.887Z"
+    },
+    "exampleUsage": {
+      "S": "Ich möchte ein neues Buch kaufen."
+    },
+    "ipa": {
+      "S": "/ˈkaʊfən/"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "kaufen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "kaufen"
+    },
+    "translation": {
+      "S": "to buy"
+    },
+    "ttl": {
+      "N": "1781815429"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:53:22.521Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe meinen Schlüssel gefunden."
+    },
+    "partOfSpeech": {
+      "S": "verb (past participle)"
+    },
+    "pk": {
+      "S": "gefunden."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "gefunden."
+    },
+    "translation": {
+      "S": "found"
+    },
+    "ttl": {
+      "N": "1781549602"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T16:15:59.605Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe keine Zeit dazu."
+    },
+    "ipa": {
+      "S": "[ˈdaːtsuː]"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "dazu"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Dazu"
+    },
+    "translation": {
+      "S": "to that, for that, in addition to that"
+    },
+    "ttl": {
+      "N": "1783440959"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:30:01.885Z"
+    },
+    "exampleUsage": {
+      "S": "Ich warte bis Montag auf deine Antwort."
+    },
+    "partOfSpeech": {
+      "S": "preposition/conjunction"
+    },
+    "pk": {
+      "S": "bis"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "bis"
+    },
+    "translation": {
+      "S": "until"
+    },
+    "ttl": {
+      "N": "1781627401"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-31T21:49:23.163Z"
+    },
+    "exampleUsage": {
+      "S": "Die Entscheidungen des Managers waren sehr wichtig für das Unternehmen."
+    },
+    "ipa": {
+      "S": "ɛntˈʃaɪ̯dʊŋən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "entscheidungen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Entscheidungen."
+    },
+    "translation": {
+      "S": "decisions"
+    },
+    "ttl": {
+      "N": "1782856163"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:13:16.917Z"
+    },
+    "exampleUsage": {
+      "S": "Wo ist der Notausgang?"
+    },
+    "ipa": {
+      "S": "ˈnoːtˌʔaʊ̯sˌɡaŋ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "notausgang?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Notausgang?"
+    },
+    "translation": {
+      "S": "emergency exit"
+    },
+    "ttl": {
+      "N": "1783455196"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:40:20.156Z"
+    },
+    "exampleUsage": {
+      "S": "Alle Lebewesen auf der Erde benötigen Wasser zum Überleben."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "lebewesen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Lebewesen"
+    },
+    "translation": {
+      "S": "living being; organism; creature"
+    },
+    "ttl": {
+      "N": "1781502020"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:22:55.779Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe ihn seit vielen Jahren nicht gesehen."
+    },
+    "ipa": {
+      "S": "ˈjaːʁən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "jahren"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Jahren"
+    },
+    "translation": {
+      "S": "years"
+    },
+    "ttl": {
+      "N": "1783455775"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:53:37.985Z"
+    },
+    "exampleUsage": {
+      "S": "Die Bedürfnisse der Kinder sind wichtig für ihre Entwicklung."
+    },
+    "ipa": {
+      "S": "bəˈdʏʁfnɪsə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "bedürfnisse"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Bedürfnisse"
+    },
+    "translation": {
+      "S": "needs"
+    },
+    "ttl": {
+      "N": "1781816017"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:29:31.090Z"
+    },
+    "exampleUsage": {
+      "S": "Wir gehen ins Kino."
+    },
+    "ipa": {
+      "S": "vɪʁ"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "wir"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wir"
+    },
+    "translation": {
+      "S": "we"
+    },
+    "ttl": {
+      "N": "1781814571"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:56:09.440Z"
+    },
+    "exampleUsage": {
+      "S": "Die Mannschaft hat das Spiel gewonnen."
+    },
+    "ipa": {
+      "S": "ˈmanʃaft"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "mannschaft"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Mannschaft"
+    },
+    "translation": {
+      "S": "team"
+    },
+    "ttl": {
+      "N": "1781816169"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T21:02:56.321Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe kein Geld in meiner Tasche."
+    },
+    "ipa": {
+      "S": "[ɡɛlt]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "geld."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Geld."
+    },
+    "translation": {
+      "S": "money"
+    },
+    "ttl": {
+      "N": "1783285376"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T22:07:15.725Z"
+    },
+    "exampleUsage": {
+      "S": "Ich surfe gerne im Internet."
+    },
+    "ipa": {
+      "S": "ˈɪntɐnɛt"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "internet."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Internet."
+    },
+    "translation": {
+      "S": "Internet"
+    },
+    "ttl": {
+      "N": "1781647635"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:55:06.723Z"
+    },
+    "exampleUsage": {
+      "S": "Dieser Film ist sehr beliebt bei den Zuschauern."
+    },
+    "ipa": {
+      "S": "bəˈliːpt"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "beliebt."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "beliebt."
+    },
+    "translation": {
+      "S": "popular, well-liked, beloved"
+    },
+    "ttl": {
+      "N": "1781816106"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:50:30.981Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe andere Pläne für heute."
+    },
+    "ipa": {
+      "S": "ˈandəʁən"
+    },
+    "partOfSpeech": {
+      "S": "adjective/pronoun"
+    },
+    "pk": {
+      "S": "anderen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "anderen"
+    },
+    "translation": {
+      "S": "other"
+    },
+    "ttl": {
+      "N": "1783457430"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:34.279Z"
+    },
+    "exampleUsage": {
+      "S": "Möchtest du Kaffee oder Tee?"
+    },
+    "partOfSpeech": {
+      "S": "conjunction"
+    },
+    "pk": {
+      "S": "oder"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "oder"
+    },
+    "translation": {
+      "S": "or"
+    },
+    "ttl": {
+      "N": "1781521354"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-15T19:41:36.391Z"
+    },
+    "exampleUsage": {
+      "S": "Wie geht es dir?"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "wie"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wie"
+    },
+    "translation": {
+      "S": "how"
+    },
+    "ttl": {
+      "N": "1781466096"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T20:58:26.860Z"
+    },
+    "exampleUsage": {
+      "S": "Wir diskutieren über das neue Projekt."
+    },
+    "ipa": {
+      "S": "dɪskuˈtiːʁən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "diskutieren"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "diskutieren"
+    },
+    "translation": {
+      "S": "to discuss"
+    },
+    "ttl": {
+      "N": "1783285106"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:36.322Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe ein Buch gelesen."
+    },
+    "partOfSpeech": {
+      "S": "article, numeral"
+    },
+    "pk": {
+      "S": "ein"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "ein"
+    },
+    "translation": {
+      "S": "a, an, one"
+    },
+    "ttl": {
+      "N": "1781521356"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T11:49:39.990Z"
+    },
+    "exampleUsage": {
+      "S": "Ich brauche einen neuen Computer."
+    },
+    "ipa": {
+      "S": "[ˈbʁaʊ̯xən]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "brauchen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "brauchen"
+    },
+    "translation": {
+      "S": "to need"
+    },
+    "ttl": {
+      "N": "1783424979"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T20:24:03.186Z"
+    },
+    "exampleUsage": {
+      "S": "Du hast einen schönen Tag heute."
+    },
+    "ipa": {
+      "S": "[hast]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "hast"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Hast"
+    },
+    "translation": {
+      "S": "have (second person singular present)"
+    },
+    "ttl": {
+      "N": "1783455843"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-15T19:41:54.691Z"
+    },
+    "exampleUsage": {
+      "S": "Ich trinke eine Tasse Kaffee am Morgen."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "tasse"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Tasse"
+    },
+    "translation": {
+      "S": "cup"
+    },
+    "ttl": {
+      "N": "1781466114"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T18:50:42.472Z"
+    },
+    "exampleUsage": {
+      "S": "Das war ein schöner Tag."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "war"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "war"
+    },
+    "translation": {
+      "S": "was"
+    },
+    "ttl": {
+      "N": "1781549442"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:00:57.356Z"
+    },
+    "exampleUsage": {
+      "S": "Ich arbeite in einem großen Büro in der Stadtmitte."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "büro."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Büro."
+    },
+    "translation": {
+      "S": "office"
+    },
+    "ttl": {
+      "N": "1781521257"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:40:01.826Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bin in Köln geboren."
+    },
+    "ipa": {
+      "S": "/kœln/"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "köln."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Köln."
+    },
+    "translation": {
+      "S": "Cologne"
+    },
+    "ttl": {
+      "N": "1781818801"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T16:16:32.443Z"
+    },
+    "exampleUsage": {
+      "S": "Diese Bücher sind sehr interessant."
+    },
+    "ipa": {
+      "S": "ˈdiːzə"
+    },
+    "partOfSpeech": {
+      "S": "demonstrative pronoun/adjective"
+    },
+    "pk": {
+      "S": "diese"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "diese"
+    },
+    "translation": {
+      "S": "this, these"
+    },
+    "ttl": {
+      "N": "1783440992"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:50.460Z"
+    },
+    "exampleUsage": {
+      "S": "Der Mann ist groß."
+    },
+    "partOfSpeech": {
+      "S": "article"
+    },
+    "pk": {
+      "S": "der"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "der"
+    },
+    "translation": {
+      "S": "the"
+    },
+    "ttl": {
+      "N": "1781521370"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:56:16.131Z"
+    },
+    "exampleUsage": {
+      "S": "Sie fährt jeden Morgen zur Arbeit."
+    },
+    "ipa": {
+      "S": "[fɛːɐ̯t]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "fährt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "fährt"
+    },
+    "translation": {
+      "S": "drives/goes/travels"
+    },
+    "ttl": {
+      "N": "1781819776"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T11:48:44.412Z"
+    },
+    "exampleUsage": {
+      "S": "Die Bäume im Park sind sehr alt."
+    },
+    "ipa": {
+      "S": "[ˈbɔɪ̯mə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "bäume"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Bäume"
+    },
+    "translation": {
+      "S": "trees"
+    },
+    "ttl": {
+      "N": "1783424924"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-21T20:21:29.827Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe viele Sachen zu erledigen."
+    },
+    "ipa": {
+      "S": "ˈzaxən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sachen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Sachen."
+    },
+    "translation": {
+      "S": "things"
+    },
+    "ttl": {
+      "N": "1781986889"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-15T19:41:56.798Z"
+    },
+    "exampleUsage": {
+      "S": "Ich trinke jeden Morgen eine Tasse Kaffee."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "kaffee."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Kaffee."
+    },
+    "translation": {
+      "S": "coffee"
+    },
+    "ttl": {
+      "N": "1781466116"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:09:55.331Z"
+    },
+    "exampleUsage": {
+      "S": "Die Glühbirne im Wohnzimmer ist kaputt."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "glühbirne"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Glühbirne"
+    },
+    "translation": {
+      "S": "light bulb"
+    },
+    "ttl": {
+      "N": "1781550595"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:25:50.815Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe acht Äpfel gekauft."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "acht."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "acht."
+    },
+    "translation": {
+      "S": "eight"
+    },
+    "ttl": {
+      "N": "1781627150"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-04T20:42:48.999Z"
+    },
+    "exampleUsage": {
+      "S": "Mein Vater ist seit fünf Jahren Rentner und genießt seinen Ruhestand."
+    },
+    "ipa": {
+      "S": "ˈʁɛntnɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "rentner."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Rentner."
+    },
+    "translation": {
+      "S": "retiree; pensioner"
+    },
+    "ttl": {
+      "N": "1783197768"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:21:12.684Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe zur Schule."
+    },
+    "partOfSpeech": {
+      "S": "preposition with article"
+    },
+    "pk": {
+      "S": "zur"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zur"
+    },
+    "translation": {
+      "S": "to the / at the"
+    },
+    "ttl": {
+      "N": "1781626872"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T12:04:17.441Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist wirklich interessant."
+    },
+    "ipa": {
+      "S": "ˈvɪɐ̯klɪç"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "wirklich"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wirklich"
+    },
+    "translation": {
+      "S": "really"
+    },
+    "ttl": {
+      "N": "1783425857"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:57:18.879Z"
+    },
+    "exampleUsage": {
+      "S": "Die Nächte sind lang und kalt im Winter."
+    },
+    "ipa": {
+      "S": "ˈnɛçtə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "nächte."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Nächte."
+    },
+    "translation": {
+      "S": "nights"
+    },
+    "ttl": {
+      "N": "1781819838"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T15:52:30.548Z"
+    },
+    "exampleUsage": {
+      "S": "Der Film dauert zwei Stunden."
+    },
+    "ipa": {
+      "S": "[ˈdaʊ̯ɐt]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "dauert"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "dauert"
+    },
+    "translation": {
+      "S": "lasts, takes, endures"
+    },
+    "ttl": {
+      "N": "1783439550"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:24:31.697Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch liegt auf dem Tisch."
+    },
+    "ipa": {
+      "S": "[ˈliːkt]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "liegt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "liegt"
+    },
+    "translation": {
+      "S": "lies, is lying, is located"
+    },
+    "ttl": {
+      "N": "1781814271"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:26.054Z"
+    },
+    "exampleUsage": {
+      "S": "Heute ist ein schöner Tag."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "tag"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Tag"
+    },
+    "translation": {
+      "S": "day"
+    },
+    "ttl": {
+      "N": "1781627906"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:13.323Z"
+    },
+    "exampleUsage": {
+      "S": "Das Medikament hilft gegen die Kopfschmerzen."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "hilft"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hilft"
+    },
+    "translation": {
+      "S": "helps"
+    },
+    "ttl": {
+      "N": "1781627893"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T11:02:21.242Z"
+    },
+    "exampleUsage": {
+      "S": "Mittags gehe ich normalerweise nach Hause zum Essen."
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "mittags"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Mittags"
+    },
+    "translation": {
+      "S": "at noon; at midday; at lunchtime"
+    },
+    "ttl": {
+      "N": "1781521341"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-17T16:38:32.881Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bleibe hier."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "bleiben."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "bleiben."
+    },
+    "translation": {
+      "S": "to stay; to remain"
+    },
+    "ttl": {
+      "N": "1781627912"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:50:27.633Z"
+    },
+    "exampleUsage": {
+      "S": "Die Wirtschaft des Landes wächst jedes Jahr."
+    },
+    "ipa": {
+      "S": "ˈvɪʁtʃaft"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wirtschaft"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wirtschaft"
+    },
+    "translation": {
+      "S": "economy"
+    },
+    "ttl": {
+      "N": "1781815827"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T19:02:17.477Z"
+    },
+    "exampleUsage": {
+      "S": "Ich möchte einen Kaffee bitte."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "möchte"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "möchte"
+    },
+    "translation": {
+      "S": "would like"
+    },
+    "ttl": {
+      "N": "1781550137"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T12:02:33.641Z"
+    },
+    "exampleUsage": {
+      "S": "Wir haben gegenseitigen Respekt füreinander."
+    },
+    "ipa": {
+      "S": "[ˈɡeːɡənˌzaɪ̯tɪk]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "gegenseitig"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "gegenseitig"
+    },
+    "translation": {
+      "S": "mutual, reciprocal"
+    },
+    "ttl": {
+      "N": "1783425753"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:38:04.709Z"
+    },
+    "exampleUsage": {
+      "S": "Ich stehe hier und warte auf dich."
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "stehe"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "stehe"
+    },
+    "translation": {
+      "S": "stand"
+    },
+    "ttl": {
+      "N": "1781501884"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-05T20:57:05.085Z"
+    },
+    "exampleUsage": {
+      "S": "Das ändert die Situation komplett."
+    },
+    "ipa": {
+      "S": "ˈɛndɐt"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "ändert"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "ändert"
+    },
+    "translation": {
+      "S": "changes"
+    },
+    "ttl": {
+      "N": "1783285025"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T21:59:08.569Z"
+    },
+    "exampleUsage": {
+      "S": "Die Museen in Berlin sind sehr beeindruckend."
+    },
+    "ipa": {
+      "S": "muˈzeːən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "museen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Museen"
+    },
+    "translation": {
+      "S": "museums"
+    },
+    "ttl": {
+      "N": "1781819948"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-07T12:04:38.867Z"
+    },
+    "exampleUsage": {
+      "S": "Unsere Freundschaft dauert schon zehn Jahre."
+    },
+    "ipa": {
+      "S": "ˈfʁɔɪ̯ntʃaft"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "freundschaft"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Freundschaft"
+    },
+    "translation": {
+      "S": "friendship"
+    },
+    "ttl": {
+      "N": "1783425878"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T10:55:52.434Z"
+    },
+    "exampleUsage": {
+      "S": "Ich esse jeden Morgen ein gesundes Frühstück."
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "frühstück"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Frühstück"
+    },
+    "translation": {
+      "S": "breakfast"
+    },
+    "ttl": {
+      "N": "1781520952"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-16T05:38:05.447Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gehe jeden Tag ins Fitnessstudio."
+    },
+    "partOfSpeech": {
+      "S": "adjective, pronoun"
+    },
+    "pk": {
+      "S": "jeden"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "jeden"
+    },
+    "translation": {
+      "S": "every, each, any"
+    },
+    "ttl": {
+      "N": "1781501885"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-05-19T20:53:29.179Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe nicht genug Geld für ein neues Auto."
+    },
+    "ipa": {
+      "S": "[ɡɛlt]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "geld"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Geld"
+    },
+    "translation": {
+      "S": "money"
+    },
+    "ttl": {
+      "N": "1781816009"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-06-02T21:14:24.425Z"
+    },
+    "exampleUsage": {
+      "S": "Dieses Buch gehört mir."
+    },
+    "ipa": {
+      "S": "ɡəˈhøːʁən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "gehören"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "gehören"
+    },
+    "translation": {
+      "S": "to belong"
+    },
+    "ttl": {
+      "N": "1783026864"
+    }
+  }
+]
