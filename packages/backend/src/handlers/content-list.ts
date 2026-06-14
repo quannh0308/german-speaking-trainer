@@ -6,8 +6,8 @@ import { getEnv } from "../utils/env.js";
 
 const VALID_TOPICS = ["political", "science", "daily", "travel", "food", "sports", "culture", "technology"] as const;
 const VALID_DIFFICULTIES = ["beginner", "intermediate", "advanced"] as const;
-const DEFAULT_LIMIT = 500;
-const MAX_LIMIT = 500;
+const DEFAULT_PAGE_SIZE = 20;
+const MAX_PAGE_SIZE = 500;
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -15,7 +15,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const tableName = env.CONTENT_TABLE_NAME;
 
     const params = event.queryStringParameters ?? {};
-    const { topic, difficulty, limit: limitStr, nextToken } = params;
+    const { topic, difficulty, page: pageStr, pageSize: pageSizeStr } = params;
 
     if (topic && !VALID_TOPICS.includes(topic as (typeof VALID_TOPICS)[number])) {
       return response(400, { error: `Invalid topic. Must be one of: ${VALID_TOPICS.join(", ")}` });
@@ -25,22 +25,22 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       return response(400, { error: `Invalid difficulty. Must be one of: ${VALID_DIFFICULTIES.join(", ")}` });
     }
 
-    let limit = DEFAULT_LIMIT;
-    if (limitStr) {
-      const parsed = Number(limitStr);
-      if (!Number.isInteger(parsed) || parsed < 1 || parsed > MAX_LIMIT) {
-        return response(400, { error: `Invalid limit. Must be an integer between 1 and ${MAX_LIMIT}.` });
+    let pageSize = DEFAULT_PAGE_SIZE;
+    if (pageSizeStr) {
+      const parsed = Number(pageSizeStr);
+      if (!Number.isInteger(parsed) || parsed < 1 || parsed > MAX_PAGE_SIZE) {
+        return response(400, { error: `Invalid pageSize. Must be an integer between 1 and ${MAX_PAGE_SIZE}.` });
       }
-      limit = parsed;
+      pageSize = parsed;
     }
 
-    let exclusiveStartKey: Record<string, unknown> | undefined;
-    if (nextToken) {
-      try {
-        exclusiveStartKey = JSON.parse(Buffer.from(nextToken, "base64url").toString("utf-8"));
-      } catch {
-        return response(400, { error: "Invalid nextToken." });
+    let page = 1;
+    if (pageStr) {
+      const parsed = Number(pageStr);
+      if (!Number.isInteger(parsed) || parsed < 1) {
+        return response(400, { error: "Invalid page. Must be a positive integer." });
       }
+      page = parsed;
     }
 
     // Build filter
@@ -56,11 +56,15 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       expressionAttributeValues[":difficulty"] = difficulty;
     }
 
-    // Paginated scan: collect items until we have enough or table exhausted
-    const items: Record<string, unknown>[] = [];
-    let lastKey = exclusiveStartKey;
-
-    while (items.length < limit) {
+    // Scan the full (filtered) set. The frontend pages client-side-style via
+    // page/pageSize, and the dashboard needs an accurate total + totalPages, so
+    // we materialise the matching set then slice the requested page out of it.
+    // Content is a small, mostly-static catalogue (low thousands), so a full
+    // scan per request is acceptable and far simpler than maintaining cursors
+    // across stateless page jumps.
+    const all: Record<string, unknown>[] = [];
+    let lastKey: Record<string, unknown> | undefined;
+    do {
       const scanInput: ScanCommandInput = {
         TableName: tableName,
         FilterExpression: filterExpressions.join(" AND "),
@@ -69,28 +73,19 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       if (lastKey) scanInput.ExclusiveStartKey = lastKey;
 
       const result = await docClient.send(new ScanCommand(scanInput));
-      if (result.Items) items.push(...result.Items);
-      lastKey = result.LastEvaluatedKey;
-      if (!lastKey) break; // table exhausted
-    }
+      if (result.Items) all.push(...result.Items);
+      lastKey = result.LastEvaluatedKey as Record<string, unknown> | undefined;
+    } while (lastKey);
 
-    // Trim to limit and build pagination token
-    const trimmed = items.slice(0, limit);
-    let responseNextToken: string | undefined;
-    if (items.length > limit || lastKey) {
-      // Use the last returned item's keys as the pagination cursor
-      const lastItem = trimmed[trimmed.length - 1];
-      if (lastItem) {
-        responseNextToken = Buffer.from(
-          JSON.stringify({ pk: lastItem.pk, sk: lastItem.sk }),
-        ).toString("base64url");
-      }
-    }
+    // Stable ordering so page boundaries are deterministic across requests.
+    all.sort((a, b) => String(a.createdAt ?? "").localeCompare(String(b.createdAt ?? "")));
 
-    return response(200, {
-      items: trimmed,
-      ...(responseNextToken && { nextToken: responseNextToken }),
-    });
+    const total = all.length;
+    const totalPages = Math.max(1, Math.ceil(total / pageSize));
+    const start = (page - 1) * pageSize;
+    const items = all.slice(start, start + pageSize);
+
+    return response(200, { items, total, page, pageSize, totalPages });
   } catch (err) {
     console.error("Error listing content:", err);
     return response(500, { error: "Internal server error" });
