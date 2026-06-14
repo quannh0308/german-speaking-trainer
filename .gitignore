@@ -15,3 +15,7 @@ build/
 cdk.out/
 
 data/progress-backup.json
+
+# Python
+__pycache__/
+*.pyc
