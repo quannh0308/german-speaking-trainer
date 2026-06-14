@@ -297,6 +297,22 @@ export class APIStack extends cdk.Stack {
       new apigateway.LambdaIntegration(this.scoresFunction),
       authorizerOptions
     );
+    // Sub-paths (/scores/activity for activity summaries+history, /scores/...)
+    // all route to the same dispatcher Lambda, which switches on event.path.
+    // Without this proxy, GET /scores/activity has no matching resource and
+    // API Gateway returns 403 before the Lambda runs — which silently renders
+    // the Vocabulary/Grammar/Conversation cards as "No data yet".
+    const scoresProxy = scoresResource.addResource("{proxy+}");
+    scoresProxy.addMethod(
+      "GET",
+      new apigateway.LambdaIntegration(this.scoresFunction),
+      authorizerOptions
+    );
+    scoresProxy.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.scoresFunction),
+      authorizerOptions
+    );
 
     // /translate resource — POST
     const translateResource = this.api.root.addResource("translate");
@@ -350,8 +366,10 @@ export class APIStack extends cdk.Stack {
     storageStack.recordingsBucket.grantReadWrite(this.sessionsFunction);
     storageStack.contentTable.grantReadData(this.sessionsFunction);
 
-    // scoresFunction: read scoresTable + drillsTable for combined scores
-    storageStack.scoresTable.grantReadData(this.scoresFunction);
+    // scoresFunction: read drillsTable; read/write scoresTable.
+    // Write is required because POST /scores/activity routes through the same
+    // dispatcher Lambda and persists activity records + summary rows.
+    storageStack.scoresTable.grantReadWriteData(this.scoresFunction);
     storageStack.drillsTable.grantReadData(this.scoresFunction);
 
     // translateFunction: read/write translationsTable
