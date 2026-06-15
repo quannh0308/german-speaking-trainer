@@ -20,6 +20,7 @@ import JourneyPage from './pages/JourneyPage'
 import ProfilePage from './pages/ProfilePage'
 import ConversationsPage from './pages/ConversationsPage'
 import DialogPlayer from './pages/DialogPlayer'
+import ConversationPractice from './pages/ConversationPractice'
 import ExamsPage from './pages/ExamsPage'
 import ExamSession from './pages/ExamSession'
 import WritingPage from './pages/WritingPage'
@@ -45,6 +46,7 @@ function App() {
           <Route path="/journey" element={<JourneyPage />} />
           <Route path="/conversations" element={<ConversationsPage />} />
           <Route path="/conversations/:dialogId" element={<DialogPlayer />} />
+          <Route path="/conversations/:dialogId/practice" element={<ConversationPractice />} />
           <Route path="/writing" element={<WritingPage />} />
           <Route path="/writing/:type" element={<WritingExercise />} />
           <Route path="/exams" element={<ExamsPage />} />
