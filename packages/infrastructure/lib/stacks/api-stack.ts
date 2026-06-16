@@ -56,6 +56,9 @@ export class APIStack extends cdk.Stack {
   /** Lambda function for drills (grammar review + practice drills) API. */
   public readonly drillsFunction: NodejsFunction;
 
+  /** Lambda function for AI conversation practice helpers (Bedrock). */
+  public readonly conversationFunction: NodejsFunction;
+
   /** SQS Dead Letter Queue for failed sync messages. */
   public readonly syncDlq: sqs.Queue;
 
@@ -227,6 +230,16 @@ export class APIStack extends cdk.Stack {
       memorySize: 256,
     });
 
+    // Conversation AI Lambda (Bedrock distractors + open-ended NPC turns)
+    this.conversationFunction = new NodejsFunction(this, "ConversationFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-conversation`,
+      entry: path.join(handlersPath, "conversation-ai.ts"),
+      handler: "handler",
+      timeout: cdk.Duration.seconds(60),
+      memorySize: 256,
+    });
+
     // --- API Gateway Route Wiring ---
 
     const authorizerOptions = {
@@ -343,6 +356,14 @@ export class APIStack extends cdk.Stack {
       authorizerOptions
     );
 
+    // /conversation resource — POST (AI distractors + open-ended NPC turns)
+    const conversationResource = this.api.root.addResource("conversation");
+    conversationResource.addMethod(
+      "POST",
+      new apigateway.LambdaIntegration(this.conversationFunction),
+      authorizerOptions
+    );
+
     // /lessons/{contentId}/grammar-review — POST
     // /lessons/{contentId}/drills — POST
     // /lessons/{contentId}/drills/submit — POST
@@ -422,6 +443,14 @@ export class APIStack extends cdk.Stack {
 
     // Bedrock permissions for drillsFunction
     this.drillsFunction.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream", "bedrock:Converse"],
+        resources: ["*"],
+      })
+    );
+
+    // Bedrock permissions for conversationFunction (AI distractors + NPC turns)
+    this.conversationFunction.addToRolePolicy(
       new iam.PolicyStatement({
         actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream", "bedrock:Converse"],
         resources: ["*"],

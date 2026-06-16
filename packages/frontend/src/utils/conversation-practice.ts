@@ -12,9 +12,12 @@
 // the pool of *other* scenarios' user lines/words — plausible German that does
 // not fit the current moment.
 
-export type PracticeMode = 'pick' | 'build' | 'simulate';
+export type PracticeMode = 'pick' | 'build' | 'simulate' | 'freechat';
 
-export const PRACTICE_MODES: PracticeMode[] = ['pick', 'build', 'simulate'];
+export const PRACTICE_MODES: PracticeMode[] = ['pick', 'build', 'simulate', 'freechat'];
+
+/** Modes that walk the authored dialog turns (everything except open-ended Free Chat). */
+export const SCRIPTED_MODES: PracticeMode[] = ['pick', 'build', 'simulate'];
 
 export interface DialogTurn {
   speaker: 'npc' | 'user';
@@ -125,6 +128,36 @@ export function makePickOptions(turn: DialogTurn, pool: string[], count = 4): st
   return shuffle([correct, ...distractors]);
 }
 
+/**
+ * Build multiple-choice options from EXPLICIT distractors (e.g. AI-generated),
+ * topping up from the local pool if the AI returned fewer than needed. Always
+ * includes the correct reply, de-duplicated and shuffled.
+ */
+export function makePickOptionsFrom(
+  turn: DialogTurn,
+  aiDistractors: string[],
+  pool: string[],
+  count = 4,
+): string[] {
+  const correct = correctReply(turn);
+  const correctNorm = normalize(correct);
+  const altNorms = new Set((turn.alternatives ?? []).map(normalize));
+  const seen = new Set<string>([correctNorm]);
+  const distractors: string[] = [];
+
+  const consider = (s: string) => {
+    const n = normalize(s);
+    if (!s.trim() || n === correctNorm || altNorms.has(n) || seen.has(n)) return;
+    seen.add(n);
+    distractors.push(s.trim());
+  };
+
+  aiDistractors.forEach(consider);
+  if (distractors.length < count - 1) shuffle(pool).forEach(consider);
+
+  return shuffle([correct, ...distractors.slice(0, Math.max(0, count - 1))]);
+}
+
 export interface WordTilesSetup {
   /** The correct tokens in order, used to grade the assembled answer. */
   answer: string[];
@@ -160,8 +193,9 @@ export const RECOVERY_TURNS: { german: string; english: string }[] = [
   { german: 'Hmm, das passt hier nicht so gut. Versuchen Sie es nochmal.', english: "Hmm, that doesn't quite fit here. Try again." },
 ];
 
-export const MODE_META: Record<PracticeMode, { label: string; emoji: string; blurb: string }> = {
+export const MODE_META: Record<PracticeMode, { label: string; emoji: string; blurb: string; ai?: boolean }> = {
   pick: { label: 'Pick the Reply', emoji: '✅', blurb: 'Choose the right response from four options' },
   build: { label: 'Build the Sentence', emoji: '🧩', blurb: 'Assemble your reply from word tiles' },
   simulate: { label: 'Conversation Sim', emoji: '🎭', blurb: 'Branching chat — a wrong reply gets a "wie bitte?"' },
+  freechat: { label: 'Free Chat', emoji: '🗣️', blurb: 'Open-ended AI conversation — pick replies, no script', ai: true },
 };

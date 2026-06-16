@@ -50,6 +50,30 @@ function scoreColor(score: number): string {
   return 'text-red-600 dark:text-red-400';
 }
 
+// Labels for the silent Conversation Practice modes (details.mode on each score).
+const CONVERSATION_MODE_META: Record<string, { icon: string; label: string }> = {
+  pick: { icon: '✅', label: 'Pick the Reply' },
+  build: { icon: '🧩', label: 'Build the Sentence' },
+  simulate: { icon: '🎭', label: 'Conversation Sim' },
+  freechat: { icon: '🗣️', label: 'Free Chat' },
+  speak: { icon: '🎤', label: 'Spoken' },
+};
+
+/** Aggregate conversation history into a per-mode breakdown (count + average). */
+function conversationModeBreakdown(history: ActivityScore[]): Array<{ mode: string; count: number; avg: number }> {
+  const byMode: Record<string, { sum: number; count: number }> = {};
+  for (const h of history) {
+    const mode = (h.details?.mode as string) || 'speak';
+    const pct = h.maxScore > 0 ? Math.round((h.score / h.maxScore) * 100) : 0;
+    if (!byMode[mode]) byMode[mode] = { sum: 0, count: 0 };
+    byMode[mode].sum += pct;
+    byMode[mode].count += 1;
+  }
+  return Object.entries(byMode)
+    .map(([mode, { sum, count }]) => ({ mode, count, avg: Math.round(sum / count) }))
+    .sort((a, b) => b.count - a.count);
+}
+
 function ScoresDashboard() {
   const [summary, setSummary] = useState<ScoresSummary | null>(null);
   const [weeklyData, setWeeklyData] = useState<WeeklyScoreEntry[]>([]);
@@ -233,17 +257,43 @@ function ScoresDashboard() {
                   ) : historyData.length === 0 ? (
                     <p className="text-sm text-gray-400">No recent activity</p>
                   ) : (
-                    <div className="space-y-1">
-                      {historyData.map((h, i) => (
-                        <div key={i} className="flex justify-between text-sm">
-                          <span className="text-gray-600 dark:text-gray-300">
-                            {new Date(h.completedAt).toLocaleDateString()}
-                          </span>
-                          <span className={scoreColor(Math.round((h.score / h.maxScore) * 100))}>
-                            {Math.round((h.score / h.maxScore) * 100)}%
-                          </span>
+                    <div className="space-y-3">
+                      {/* Per-mode breakdown for conversations (Pick / Build / Sim / Free Chat) */}
+                      {type === 'conversation' && (
+                        <div className="space-y-1.5">
+                          <p className="text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wide">By mode</p>
+                          {conversationModeBreakdown(historyData).map(({ mode, count, avg }) => {
+                            const m = CONVERSATION_MODE_META[mode] ?? { icon: '💬', label: mode };
+                            return (
+                              <div key={mode} className="flex items-center justify-between text-sm">
+                                <span className="text-gray-600 dark:text-gray-300">
+                                  {m.icon} {m.label}
+                                  <span className="text-gray-400 dark:text-gray-500"> · {count}×</span>
+                                </span>
+                                <span className={scoreColor(avg)}>{avg}%</span>
+                              </div>
+                            );
+                          })}
+                          <div className="border-t border-gray-200 dark:border-gray-700 my-1" />
                         </div>
-                      ))}
+                      )}
+                      <div className="space-y-1">
+                        {historyData.map((h, i) => (
+                          <div key={i} className="flex justify-between text-sm">
+                            <span className="text-gray-600 dark:text-gray-300">
+                              {new Date(h.completedAt).toLocaleDateString()}
+                              {type === 'conversation' && Boolean(h.details?.mode) && (
+                                <span className="text-gray-400 dark:text-gray-500">
+                                  {' '}· {CONVERSATION_MODE_META[String(h.details?.mode)]?.icon ?? ''}
+                                </span>
+                              )}
+                            </span>
+                            <span className={scoreColor(Math.round((h.score / h.maxScore) * 100))}>
+                              {Math.round((h.score / h.maxScore) * 100)}%
+                            </span>
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   )}
                 </div>

@@ -6,6 +6,7 @@ import {
   correctReply,
   buildSentencePool,
   makePickOptions,
+  makePickOptionsFrom,
   makeWordTiles,
   isAssemblyCorrect,
   RECOVERY_TURNS,
@@ -16,6 +17,8 @@ import {
   type PracticeMode,
   type WordTilesSetup,
 } from '../utils/conversation-practice';
+import { fetchAiDistractors } from '../services/conversation-ai';
+import FreeChat from './FreeChat';
 
 interface ChatEntry {
   speaker: 'npc' | 'user';
@@ -32,14 +35,22 @@ interface ChatEntry {
  *   pick     → multiple-choice reply
  *   build    → assemble the reply from word tiles
  *   simulate → branching pick; a wrong choice inserts an NPC recovery turn and retries
+ *   freechat → open-ended AI conversation (delegated to <FreeChat/>)
+ *
+ * This top-level component only dispatches on mode so the Rules of Hooks stay
+ * clean — Free Chat has a very different shape from the scripted modes.
  */
 export default function ConversationPractice() {
-  const { dialogId } = useParams<{ dialogId: string }>();
   const [params] = useSearchParams();
-  const navigate = useNavigate();
-
   const mode = (params.get('mode') as PracticeMode) || 'pick';
   const validMode = PRACTICE_MODES.includes(mode) ? mode : 'pick';
+  if (validMode === 'freechat') return <FreeChat />;
+  return <ScriptedPractice validMode={validMode} />;
+}
+
+function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
+  const { dialogId } = useParams<{ dialogId: string }>();
+  const navigate = useNavigate();
 
   const dialog = useMemo<Dialog | null>(() => (dialogId ? findDialog(dialogId) : null), [dialogId]);
   const pool = useMemo(() => (dialog ? buildSentencePool(dialog) : []), [dialog]);
@@ -94,11 +105,33 @@ export default function ConversationPractice() {
       ? dialog.turns[turnIdx]
       : null;
 
-  // Per-user-turn derived data (options / tiles), recomputed only when the turn changes.
-  const options = useMemo(
-    () => (currentTurn && validMode !== 'build' ? makePickOptions(currentTurn, pool, 4) : []),
-    [currentTurn, pool, validMode],
-  );
+  // Multiple-choice options: AI-tailored distractors when available, else the
+  // local cross-scenario pool. Seeded synchronously so the UI never blocks,
+  // then upgraded in place when Bedrock responds.
+  const [options, setOptions] = useState<string[]>([]);
+  const [aiLoading, setAiLoading] = useState(false);
+  useEffect(() => {
+    if (!currentTurn || !dialog || validMode === 'build') {
+      setOptions([]);
+      return;
+    }
+    let cancelled = false;
+    // Immediate local options so the turn is instantly playable.
+    setOptions(makePickOptions(currentTurn, pool, 4));
+    setAiLoading(true);
+    fetchAiDistractors(dialog, currentTurn, 3)
+      .then((ai) => {
+        if (cancelled || ai.length === 0) return;
+        setOptions(makePickOptionsFrom(currentTurn, ai, pool, 4));
+      })
+      .finally(() => {
+        if (!cancelled) setAiLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [currentTurn, dialog, pool, validMode]);
+
   const tiles = useMemo<WordTilesSetup | null>(
     () => (currentTurn && validMode === 'build' ? makeWordTiles(currentTurn, pool) : null),
     [currentTurn, pool, validMode],
@@ -188,6 +221,7 @@ export default function ConversationPractice() {
       <div className="flex items-center justify-between mb-4">
         <p className="text-sm text-gray-500 dark:text-gray-400">
           {meta.emoji} {meta.label} · 🔇 no microphone needed
+          {aiLoading && <span className="ml-2 text-indigo-500">✨ tailoring options…</span>}
         </p>
         <button
           onClick={() => setMuted((m) => !m)}
