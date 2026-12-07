@@ -27,6 +27,7 @@ When the burner AWS account expires, follow these steps to migrate to a new one.
 - [ ] CDK bootstrapped on new account
 - [ ] Docker scoring image built and pushed to ECR
 - [ ] ALL 6 CDK stacks deployed (Storage, Auth, AI, API, Frontend, **Scoring**)
+- [ ] **Bedrock model answers on the new account** (Step 5b): one `invoke-model` call returns text
 - [ ] Cognito users recreated with permanent passwords
 - [ ] Data restored with `migrate-restore.py` (username remap + drill repair) — verifies 0 orphans
 - [ ] S3 recordings + audio-cache uploaded
@@ -102,6 +103,40 @@ AWS_REGION=us-east-1 npx cdk deploy --all --require-approval never
 
 > ⛔ **NEVER skip the Scoring stack.** Without it, pronunciation scoring falls back to
 > Transcribe (word-level only) and users get low scores. Deploy ALL 6 every time.
+
+## Step 5b: Check Bedrock Model Access (new account)
+
+A fresh burner account may not be allowed to call the pinned model
+`anthropic.claude-3-haiku-20240307-v1:0`. Anthropic models can need a one-time
+use-case form per account, and AWS can refuse a legacy model to an account that
+has not used it recently. The deploy succeeds either way, so test it:
+
+```bash
+cat > /tmp/bedrock-ping.json <<'EOF'
+{"anthropic_version":"bedrock-2023-05-31","max_tokens":20,
+ "messages":[{"role":"user","content":"Sag Hallo."}]}
+EOF
+aws bedrock-runtime invoke-model --region us-east-1 \
+  --model-id anthropic.claude-3-haiku-20240307-v1:0 \
+  --cli-binary-format raw-in-base64-out \
+  --body file:///tmp/bedrock-ping.json /tmp/bedrock-out.json \
+  && cat /tmp/bedrock-out.json
+```
+
+- **Pass:** the output JSON has a `content[0].text` reply.
+- **AccessDeniedException / ResourceNotFoundException:** open Bedrock console →
+  Model access and request the Anthropic model (fill in the use-case form). If the
+  model is refused as legacy, list what the account can call with
+  `aws bedrock list-foundation-models --by-provider anthropic --region us-east-1`,
+  set a newer on-demand id in `BEDROCK_MODEL_ID` (`packages/infrastructure/lib/stacks/api-stack.ts`),
+  redeploy `GermanTrainer-API`, and run this check again.
+
+Why it matters: the one model id serves translation, exercises, drills,
+conversation AI, content generation, and the Bedrock speech-scoring path
+(`session-analyze-status.ts` → `bedrock-scoring.ts`). That scoring path has no
+fallback, so a refused model fails the segment. It also scores **text only**
+(Transcribe output vs expected text, no audio), so it is lenient on
+pronunciation. The SageMaker Scoring stack stays the primary scorer.
 
 ## Step 6: Recreate Cognito Users (permanent passwords)
 
@@ -181,5 +216,7 @@ Update the **Last Migration** table at the top of this file with the new account
 | **CDK deploy targets wrong region** | Profile default region overrides | `AWS_REGION=us-east-1` on the CLI; `env` pinned in `bin/app.ts` |
 | **`aws s3 sync`/`cp` denied** | Restricted shell blocks S3 writes | Use boto3 (`upload-frontend.py`, and `migrate-restore.py` for data) |
 | **Bedrock AccessDenied / model not found** | Cross-account inference-profile ARN | Use portable on-demand id `anthropic.claude-3-haiku-20240307-v1:0` (already set) |
+| **Bedrock AccessDenied on a fresh account, correct model id** | Model access not granted (Anthropic use-case form) or legacy model refused | Step 5b: request access, or switch `BEDROCK_MODEL_ID` to a model the account can call |
+| **Scores look too generous when SageMaker is down** | Bedrock path compares Transcribe text only; Transcribe auto-corrects mispronounced words | Deploy the Scoring stack; treat `transcribe-*` scores as rough |
 | S3 bucket / Cognito domain "already exists" | Old account still owns the name | Bucket names + domain prefix include account ID suffix (already set) |
 | SageMaker stack fails | Docker image not in new ECR | Build & push first (Step 4) |
