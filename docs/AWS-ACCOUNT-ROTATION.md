@@ -8,18 +8,19 @@ When the burner AWS account expires, follow these steps to migrate to a new one.
 
 | Field | Value |
 |-------|-------|
-| Date | 2026-06-14 |
-| Old account | `097279985859` |
-| New account | `378356707899` |
-| Cognito pool | `us-east-1_b2KgMLpYO` |
-| App client | `hbt1m9rt02kot0mi35nusmls2` |
-| API Gateway | `https://g1hqsd9g71.execute-api.us-east-1.amazonaws.com/prod` |
-| CloudFront | `https://d2796dt5q05lha.cloudfront.net` |
-| Website bucket | `germantrainer-frontend-websitebucket75c24d94-p1rqnr4lph5g` |
-| Distribution ID | `E2MOO9A6PHFGBR` |
+| Date | 2026-12-07 |
+| Old account | `378356707899` (expired; never exported, restored from the 2026-06-13 export of `097279985859`) |
+| New account | `191370195218` (AWS profile `gst-191370195218`) |
+| Cognito pool | `us-east-1_9Z1miPIVi` |
+| App client | `1ardg9caltbe84racfcdhivjl8` |
+| API Gateway | `https://gzv2ycqzbk.execute-api.us-east-1.amazonaws.com/prod` |
+| CloudFront | `https://d2fsiurkgkci2p.cloudfront.net` |
+| Website bucket | `germantrainer-frontend-websitebucket75c24d94-zwibadxh6wml` |
+| Distribution ID | `E28QBIMZQKX8B0` |
+| Bedrock model | `us.anthropic.claude-haiku-4-5-20251001-v1:0` |
 | Region | `us-east-1` (pinned in `bin/app.ts`) |
 | Login | `papa` / `papa00` (also mama/nami/sumo) |
-| Data volume | Content 5839 · Scores 203 · Exercises 202 · Translations 333 · Drills 457 · 250 recordings · 202 audio-cache |
+| Data volume | Content 5839 · Scores 203 · Exercises 202 · Translations 333 · Drills 457 · 250 recordings · 202 audio-cache · 1060 media |
 
 ## Pre-flight Checklist (verify ALL before calling it "done")
 
@@ -107,7 +108,7 @@ AWS_REGION=us-east-1 npx cdk deploy --all --require-approval never
 ## Step 5b: Check Bedrock Model Access (new account)
 
 A fresh burner account may not be allowed to call the pinned model
-`anthropic.claude-3-haiku-20240307-v1:0`. Anthropic models can need a one-time
+`BEDROCK_MODEL_ID` (now `us.anthropic.claude-haiku-4-5-20251001-v1:0`). Anthropic models can need a one-time
 use-case form per account, and AWS can refuse a legacy model to an account that
 has not used it recently. The deploy succeeds either way, so test it:
 
@@ -117,7 +118,7 @@ cat > /tmp/bedrock-ping.json <<'EOF'
  "messages":[{"role":"user","content":"Sag Hallo."}]}
 EOF
 aws bedrock-runtime invoke-model --region us-east-1 \
-  --model-id anthropic.claude-3-haiku-20240307-v1:0 \
+  --model-id us.anthropic.claude-haiku-4-5-20251001-v1:0 \
   --cli-binary-format raw-in-base64-out \
   --body file:///tmp/bedrock-ping.json /tmp/bedrock-out.json \
   && cat /tmp/bedrock-out.json
@@ -158,6 +159,10 @@ This single script:
 2. Restores all 5 tables, rewriting identity (pk/sk/PK/SK + `userId`) to username.
 3. Repairs historically-orphaned `DRILL_SCORE#` rows to their owner.
 4. Uploads S3 recordings + audio-cache.
+
+> ⚠ It does NOT upload segment audio. Upload `data/s3-media/` (1060 files) to
+> `germantrainer-v2-media-<ACCOUNT>` with boto3, key = path under `data/s3-media/`.
+> Without it the speaking player has no audio.
 5. Verifies: per-table counts match the manifest AND zero rows reference a dead sub.
    Exits non-zero if either check fails.
 
@@ -215,7 +220,7 @@ Update the **Last Migration** table at the top of this file with the new account
 | **Progress missing after login** | Data keyed on rotating sub | Already fixed: username keying + `migrate-restore.py`. Never reintroduce sub-keying. |
 | **CDK deploy targets wrong region** | Profile default region overrides | `AWS_REGION=us-east-1` on the CLI; `env` pinned in `bin/app.ts` |
 | **`aws s3 sync`/`cp` denied** | Restricted shell blocks S3 writes | Use boto3 (`upload-frontend.py`, and `migrate-restore.py` for data) |
-| **Bedrock AccessDenied / model not found** | Cross-account inference-profile ARN | Use portable on-demand id `anthropic.claude-3-haiku-20240307-v1:0` (already set) |
+| **Bedrock AccessDenied / model not found** | Account-scoped inference-profile ARN | Use the system-defined `us.` profile id (already set). Claude 3 Haiku and 3.5 Haiku are end of life (seen 2026-12-07) |
 | **Bedrock AccessDenied on a fresh account, correct model id** | Model access not granted (Anthropic use-case form) or legacy model refused | Step 5b: request access, or switch `BEDROCK_MODEL_ID` to a model the account can call |
 | **Scores look too generous when SageMaker is down** | Bedrock path compares Transcribe text only; Transcribe auto-corrects mispronounced words | Deploy the Scoring stack; treat `transcribe-*` scores as rough |
 | S3 bucket / Cognito domain "already exists" | Old account still owns the name | Bucket names + domain prefix include account ID suffix (already set) |

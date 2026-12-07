@@ -145,10 +145,9 @@ export class APIStack extends cdk.Stack {
       SYNC_BUCKET_NAME: storageStack.syncBucket.bucketName,
       SYNC_QUEUE_URL: this.syncQueue.queueUrl,
       ALLOWED_ORIGIN: "*", // Override with CloudFront domain post-deploy for production
-      // On-demand model ID (no account-scoped inference-profile ARN) so it
-      // resolves in any account/region the app is deployed to. Cross-account
-      // inference-profile ARNs do not exist in a freshly bootstrapped account.
-      BEDROCK_MODEL_ID: "anthropic.claude-3-haiku-20240307-v1:0",
+      // System-defined "us." inference profile: exists in every account (unlike
+      // account-scoped profile ARNs). Claude 3 Haiku reached end of life (Dec 2026).
+      BEDROCK_MODEL_ID: "us.anthropic.claude-haiku-4-5-20251001-v1:0",
       SCORING_ENDPOINT_NAME: "GermanTrainer-Scoring-endpoint",
     };
 

@@ -18,7 +18,7 @@ import type { TranscriptionSegment } from "./transcription.js";
 
 // --- Constants ---
 
-const MODEL_ID = "anthropic.claude-3-haiku-20240307-v1:0";
+const MODEL_ID = "us.anthropic.claude-haiku-4-5-20251001-v1:0";
 
 /**
  * Maximum number of segments to send in a single Bedrock request.

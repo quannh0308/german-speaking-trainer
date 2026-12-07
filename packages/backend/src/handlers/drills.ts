@@ -17,7 +17,7 @@ function response(statusCode: number, body: unknown) {
 
 async function callBedrock(prompt: string): Promise<string> {
   const env = getEnv();
-  const modelId = (env as any).BEDROCK_MODEL_ID || "anthropic.claude-3-haiku-20240307-v1:0";
+  const modelId = (env as any).BEDROCK_MODEL_ID || "us.anthropic.claude-haiku-4-5-20251001-v1:0";
   const result = await bedrock.send(new InvokeModelCommand({
     modelId,
     contentType: "application/json",
