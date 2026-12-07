@@ -44,8 +44,10 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     }
 
     // Build filter
-    const filterExpressions: string[] = ["sk = :sk"];
-    const expressionAttributeValues: Record<string, unknown> = { ":sk": "META" };
+    // The table also holds VOCAB#, DIALOG#, EXAM# and GRAMMAR# META rows; the
+    // browser lists speaking content only.
+    const filterExpressions: string[] = ["sk = :sk", "begins_with(pk, :pk)"];
+    const expressionAttributeValues: Record<string, unknown> = { ":sk": "META", ":pk": "CONTENT#" };
 
     if (topic) {
       filterExpressions.push("topic = :topic");

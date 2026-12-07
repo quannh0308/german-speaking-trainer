@@ -10,3 +10,37 @@ body {
 #root {
   width: 100%;
 }
+
+/* Dark-mode fallback for light-only utilities. Each rule skips elements that
+   already set their own dark: variant for that property. */
+.dark body {
+  color: var(--color-gray-100);
+  background-color: var(--color-gray-900);
+}
+.dark :is([class~="text-gray-900"], [class~="text-gray-800"]):not([class*="dark:text-"]) {
+  color: var(--color-gray-100);
+}
+.dark [class~="text-gray-700"]:not([class*="dark:text-"]) {
+  color: var(--color-gray-200);
+}
+.dark [class~="text-gray-600"]:not([class*="dark:text-"]) {
+  color: var(--color-gray-300);
+}
+.dark [class~="text-gray-500"]:not([class*="dark:text-"]) {
+  color: var(--color-gray-400);
+}
+.dark [class~="bg-white"]:not([class*="dark:bg-"], [class*="text-indigo-"], [class*="text-blue-"], [class*="text-purple-"]) {
+  background-color: var(--color-gray-800);
+}
+.dark [class~="bg-gray-50"]:not([class*="dark:bg-"]) {
+  background-color: var(--color-gray-900);
+}
+.dark :is([class~="bg-gray-100"], [class~="bg-gray-200"]):not([class*="dark:bg-"]) {
+  background-color: var(--color-gray-700);
+}
+.dark :is([class~="border-gray-200"], [class~="border-gray-300"]):not([class*="dark:border-"]) {
+  border-color: var(--color-gray-700);
+}
+.dark :is([class~="hover:bg-gray-100"], [class~="hover:bg-gray-200"], [class~="hover:bg-indigo-50"]):not([class*="dark:hover:bg-"]):hover {
+  background-color: var(--color-gray-600);
+}
