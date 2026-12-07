@@ -162,7 +162,11 @@ This single script:
 
 > ⚠ It does NOT upload segment audio. Upload `data/s3-media/` (1060 files) to
 > `germantrainer-v2-media-<ACCOUNT>` with boto3, key = path under `data/s3-media/`.
-> Without it the speaking player has no audio.
+> Without it the speaking player has no audio. This also uploads the generated
+> covers (`covers/`) and loop videos (`video/`). Then run
+> `python3 scripts/generate-media.py --publish` to set `coverImageUrl` /
+> `videoUrl` on the content rows (the export may predate them). It never
+> regenerates files that are already in git.
 5. Verifies: per-table counts match the manifest AND zero rows reference a dead sub.
    Exits non-zero if either check fails.
 

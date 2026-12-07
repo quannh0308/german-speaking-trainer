@@ -46,6 +46,11 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     // Generate presigned GET URLs for media fields
     let presignedMediaUrl: string | undefined;
     let presignedCoverImageUrl: string | undefined;
+    let presignedVideoUrl: string | undefined;
+
+    if (metaRecord.videoUrl) {
+      presignedVideoUrl = await getPresignedGetUrl(mediaBucket, metaRecord.videoUrl as string);
+    }
 
     if (metaRecord.mediaUrl) {
       presignedMediaUrl = await getPresignedGetUrl(mediaBucket, metaRecord.mediaUrl as string);
@@ -68,6 +73,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       ...metaRecord,
       mediaUrl: presignedMediaUrl ?? metaRecord.mediaUrl,
       coverImageUrl: presignedCoverImageUrl ?? metaRecord.coverImageUrl,
+      videoUrl: presignedVideoUrl,
       segments: segmentsWithAudio,
     });
   } catch (err) {

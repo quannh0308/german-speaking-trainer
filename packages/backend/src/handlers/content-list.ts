@@ -3,6 +3,7 @@ import { ScanCommand } from "@aws-sdk/lib-dynamodb";
 import type { ScanCommandInput } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
+import { getPresignedGetUrl } from "../utils/s3.js";
 
 const VALID_TOPICS = ["political", "science", "daily", "travel", "food", "sports", "culture", "technology"] as const;
 const VALID_DIFFICULTIES = ["beginner", "intermediate", "advanced"] as const;
@@ -85,7 +86,14 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const total = all.length;
     const totalPages = Math.max(1, Math.ceil(total / pageSize));
     const start = (page - 1) * pageSize;
-    const items = all.slice(start, start + pageSize);
+    const mediaBucket = env.MEDIA_BUCKET_NAME;
+    const items = await Promise.all(
+      all.slice(start, start + pageSize).map(async (item) =>
+        item.coverImageUrl
+          ? { ...item, coverImageUrl: await getPresignedGetUrl(mediaBucket, item.coverImageUrl as string) }
+          : item,
+      ),
+    );
 
     return response(200, { items, total, page, pageSize, totalPages });
   } catch (err) {

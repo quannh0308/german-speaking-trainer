@@ -11,6 +11,7 @@ export interface ContentItem {
   mediaType: string;
   mediaUrl: string;
   coverImageUrl: string;
+  videoUrl?: string;
   license: string;
   sourceAttribution: string;
   monetizable: boolean;

@@ -482,6 +482,24 @@ export default function SpeakingPlayer() {
         <audio ref={audioRef} onEnded={handleAudioEnded} onError={playTTSFallback} className="hidden" />
         <audio ref={myAudioRef} className="hidden" />
 
+        {(content.videoUrl || content.coverImageUrl) && (
+          <div className="w-full max-h-56 aspect-video overflow-hidden rounded-lg bg-gray-900">
+            {content.videoUrl ? (
+              <video
+                src={content.videoUrl}
+                poster={content.coverImageUrl || undefined}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+              />
+            ) : (
+              <img src={content.coverImageUrl} alt="" className="w-full h-full object-cover" />
+            )}
+          </div>
+        )}
+
         {dictationMode ? (
           <DictationMode
             germanText={currentSegment.germanText}
