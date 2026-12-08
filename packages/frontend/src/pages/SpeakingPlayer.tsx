@@ -95,6 +95,18 @@ export default function SpeakingPlayer() {
   const currentSegment: ContentSegment | null = content?.segments[segIndex] ?? null;
   const maxPoints = DIFFICULTY_POINTS[content?.difficulty ?? 'beginner'] ?? 15;
 
+  // Warm the browser cache with the next sentence's audio and scene image, so Next is instant.
+  useEffect(() => {
+    const next = content?.segments[segIndex + 1] as (ContentSegment & { audioUrl?: string }) | undefined;
+    if (!next) return;
+    if (next.audioUrl) {
+      const audio = new Audio();
+      audio.preload = 'auto';
+      audio.src = next.audioUrl;
+    }
+    if (next.imageUrl) new Image().src = next.imageUrl;
+  }, [content, segIndex]);
+
   // Fallback: use browser TTS when audio file is unavailable
   const playTTSFallback = useCallback(() => {
     if (!currentSegment || !('speechSynthesis' in window)) return;

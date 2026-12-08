@@ -8,13 +8,14 @@ import subprocess
 import whisper
 
 WHISPER_MODEL_SIZE = os.environ.get("WHISPER_MODEL", "tiny")
+WHISPER_DOWNLOAD_ROOT = os.environ.get("WHISPER_DOWNLOAD_ROOT")
 _model = None
 
 
 def get_model():
     global _model
     if _model is None:
-        _model = whisper.load_model(WHISPER_MODEL_SIZE)
+        _model = whisper.load_model(WHISPER_MODEL_SIZE, download_root=WHISPER_DOWNLOAD_ROOT)
     return _model
 
 

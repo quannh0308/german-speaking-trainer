@@ -15,7 +15,8 @@ import {
 
 const DEFAULT_PAGE_SIZE = 20;
 const MAX_PAGE_SIZE = 500;
-const CACHE_TTL_MS = 60_000;
+const CACHE_TTL_MS = 5 * 60_000;
+const SCAN_SEGMENTS = 4;
 
 let cache: { at: number; items: ContentItem[] } | undefined;
 
@@ -25,15 +26,27 @@ export function resetContentCache(): void {
 
 // The table also holds VOCAB#, DIALOG#, EXAM# and GRAMMAR# META rows; the
 // browser lists speaking content only. The catalogue is small (hundreds of
-// rows) and mostly static, so one full scan cached for 60 s per Lambda
-// instance serves every filter combination and the facet counts.
+// rows) and mostly static, so one full scan, split into parallel segments and
+// cached for 5 minutes per Lambda instance, serves every filter combination
+// and the facet counts.
 async function scanCatalogue(tableName: string): Promise<ContentItem[]> {
   if (cache && Date.now() - cache.at < CACHE_TTL_MS) return cache.items;
+  const parts = await Promise.all(
+    Array.from({ length: SCAN_SEGMENTS }, (_, segment) => scanSegment(tableName, segment)),
+  );
+  const items = parts.flat();
+  cache = { at: Date.now(), items };
+  return items;
+}
+
+async function scanSegment(tableName: string, segment: number): Promise<ContentItem[]> {
   const items: ContentItem[] = [];
   let lastKey: Record<string, unknown> | undefined;
   do {
     const scanInput: ScanCommandInput = {
       TableName: tableName,
+      Segment: segment,
+      TotalSegments: SCAN_SEGMENTS,
       FilterExpression: "sk = :sk AND begins_with(pk, :pk)",
       ExpressionAttributeValues: { ":sk": META_SK, ":pk": CONTENT_PK_PREFIX },
     };
@@ -42,7 +55,6 @@ async function scanCatalogue(tableName: string): Promise<ContentItem[]> {
     if (result.Items) items.push(...(result.Items as ContentItem[]));
     lastKey = result.LastEvaluatedKey as Record<string, unknown> | undefined;
   } while (lastKey);
-  cache = { at: Date.now(), items };
   return items;
 }
 

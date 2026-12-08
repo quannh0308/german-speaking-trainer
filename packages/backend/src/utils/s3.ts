@@ -10,6 +10,12 @@ export const s3Client = client;
 /** Default expiration for presigned GET URLs: 1 hour (3600 seconds) */
 const DEFAULT_GET_EXPIRES_IN = 3600;
 
+/**
+ * GET links are signed at the start of a fixed window, so every request in the
+ * same window gets the identical URL and the browser can reuse its cached file.
+ */
+const SIGNING_WINDOW_SECONDS = 3600;
+
 /** Default expiration for presigned PUT URLs: 15 minutes (900 seconds) */
 const DEFAULT_PUT_EXPIRES_IN = 900;
 
@@ -21,8 +27,14 @@ export async function getPresignedGetUrl(
   key: string,
   expiresIn: number = DEFAULT_GET_EXPIRES_IN,
 ): Promise<string> {
-  const command = new GetObjectCommand({ Bucket: bucket, Key: key });
-  return getSignedUrl(client, command, { expiresIn });
+  const command = new GetObjectCommand({
+    Bucket: bucket,
+    Key: key,
+    ResponseCacheControl: `private, max-age=${SIGNING_WINDOW_SECONDS}`,
+  });
+  const windowMs = SIGNING_WINDOW_SECONDS * 1000;
+  const signingDate = new Date(Math.floor(Date.now() / windowMs) * windowMs);
+  return getSignedUrl(client, command, { expiresIn: expiresIn + SIGNING_WINDOW_SECONDS, signingDate });
 }
 
 /**

@@ -154,7 +154,8 @@ export class APIStack extends cdk.Stack {
     // Shared Lambda defaults
     const lambdaDefaults = {
       runtime: lambda.Runtime.NODEJS_20_X,
-      memorySize: 128,
+      memorySize: 1024,
+      architecture: lambda.Architecture.ARM_64,
       timeout: cdk.Duration.seconds(30),
       environment: sharedEnvironment,
       bundling: {
@@ -174,7 +175,6 @@ export class APIStack extends cdk.Stack {
       entry: path.join(handlersPath, "content.ts"),
       handler: "handler",
       timeout: cdk.Duration.seconds(120),
-      memorySize: 256,
     });
 
     // Sessions Lambda
@@ -184,7 +184,6 @@ export class APIStack extends cdk.Stack {
       entry: path.join(handlersPath, "sessions.ts"),
       handler: "handler",
       timeout: cdk.Duration.seconds(90),
-      memorySize: 256,
     });
 
     // Scores Lambda
@@ -226,7 +225,6 @@ export class APIStack extends cdk.Stack {
       entry: path.join(handlersPath, "drills.ts"),
       handler: "handler",
       timeout: cdk.Duration.seconds(60),
-      memorySize: 256,
     });
 
     // Conversation AI Lambda (Bedrock distractors + open-ended NPC turns)
@@ -236,7 +234,6 @@ export class APIStack extends cdk.Stack {
       entry: path.join(handlersPath, "conversation-ai.ts"),
       handler: "handler",
       timeout: cdk.Duration.seconds(60),
-      memorySize: 256,
     });
 
     // --- API Gateway Route Wiring ---

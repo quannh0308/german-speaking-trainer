@@ -10,7 +10,7 @@ export interface ScoringStackProps extends cdk.StackProps {
 }
 
 /**
- * ScoringStack — SageMaker Serverless Endpoint for phoneme-level pronunciation scoring.
+ * ScoringStack — SageMaker real-time endpoint (ml.c5.xlarge) for pronunciation scoring.
  * Uses Whisper + Montreal Forced Aligner in a Docker container.
  */
 export class ScoringStack extends cdk.Stack {
@@ -50,17 +50,17 @@ export class ScoringStack extends cdk.Stack {
       },
     });
 
-    // Serverless Endpoint Config (no instance quota needed, pay-per-invocation)
-    // Cold start ~30s first time, then warm for ~15min. Good for burner accounts.
-    const endpointConfig = new sagemaker.CfnEndpointConfig(this, "ScoringEndpointConfig", {
-      endpointConfigName: `${this.stackName}-serverless-config`,
+    // Real-time endpoint: always warm, no cold starts. ml.c5.xlarge = 4 vCPU (~$0.20/h list price).
+    // The config name carries the instance type because endpoint configs are immutable.
+    const instanceType = "ml.c5.xlarge";
+    const endpointConfig = new sagemaker.CfnEndpointConfig(this, "ScoringEndpointConfigRealtime", {
+      endpointConfigName: `${this.stackName}-${instanceType.replace(/\./g, "-")}-config`,
       productionVariants: [{
         modelName: model.modelName!,
         variantName: "default",
-        serverlessConfig: {
-          memorySizeInMb: 3072,
-          maxConcurrency: 5,
-        },
+        instanceType,
+        initialInstanceCount: 1,
+        initialVariantWeight: 1,
       }],
     });
     endpointConfig.addDependency(model);

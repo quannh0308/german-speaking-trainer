@@ -78,6 +78,9 @@ const catalogue = [
 
 async function call(query: Record<string, string> | null = null, items: unknown[] = catalogue) {
   mockSend.mockResolvedValueOnce({ Items: items, LastEvaluatedKey: undefined } as never);
+  for (let segment = 1; segment < 4; segment++) {
+    mockSend.mockResolvedValueOnce({ Items: [], LastEvaluatedKey: undefined } as never);
+  }
   const result = await handler(makeEvent({ queryStringParameters: query }), mockContext, mockCallback);
   return { status: result!.statusCode, body: JSON.parse(result!.body) };
 }
@@ -105,6 +108,13 @@ describe("content-list handler", () => {
     await call();
     const input = (mockSend.mock.calls[0][0] as { input: Record<string, unknown> }).input;
     expect(input.ExpressionAttributeValues).toEqual({ ":sk": META_SK, ":pk": "CONTENT#" });
+  });
+
+  it("scans the table in 4 parallel segments", async () => {
+    await call();
+    const segments = mockSend.mock.calls.map((c) => (c[0] as { input: { Segment: number; TotalSegments: number } }).input);
+    expect(segments.map((s) => s.Segment).sort()).toEqual([0, 1, 2, 3]);
+    expect(new Set(segments.map((s) => s.TotalSegments))).toEqual(new Set([4]));
   });
 
   it("filters by topic", async () => {
@@ -160,10 +170,10 @@ describe("content-list handler", () => {
     expect(body.page).toBe(2);
   });
 
-  it("caches the scan for 60 s", async () => {
+  it("caches the scan between requests", async () => {
     await call();
     await handler(makeEvent({ queryStringParameters: { topic: "food" } }), mockContext, mockCallback);
-    expect(mockSend).toHaveBeenCalledTimes(1);
+    expect(mockSend).toHaveBeenCalledTimes(4);
   });
 
   it.each([

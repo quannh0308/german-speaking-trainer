@@ -12,9 +12,10 @@ import tempfile
 from flask import Flask, request, jsonify
 import boto3
 
-from scoring import score_pronunciation
+from scoring import get_model, score_pronunciation
 
 app = Flask(__name__)
+get_model()
 
 s3_client = boto3.client("s3", region_name=os.environ.get("AWS_REGION", "us-east-1"))
 

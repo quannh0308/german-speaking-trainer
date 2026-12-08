@@ -16,8 +16,11 @@ RUN pip install --no-cache-dir torch==2.5.1+cpu torchaudio==2.5.1+cpu \
 # Install whisper and other deps
 RUN pip install --no-cache-dir openai-whisper flask==3.1.0 gunicorn==23.0.0 boto3==1.35.0
 
+ENV WHISPER_MODEL=tiny WHISPER_DOWNLOAD_ROOT=/opt/ml/whisper
+RUN python -c "import whisper; whisper.load_model('tiny', download_root='/opt/ml/whisper')"
+
 COPY serve.py .
 COPY scoring.py .
 
 EXPOSE 8080
-ENTRYPOINT ["gunicorn", "--bind", "0.0.0.0:8080", "--timeout", "120", "--workers", "1", "serve:app"]
+ENTRYPOINT ["gunicorn", "--bind", "0.0.0.0:8080", "--timeout", "120", "--workers", "1", "--preload", "serve:app"]
