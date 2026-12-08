@@ -64,6 +64,7 @@ whose files exist. `migrate-restore.py` runs it for every batch after the speech
 | Batch | Lessons |
 |---|---|
 | `b1-c2-2026-12` | 40: 4 B1, 15 B2, 15 C1, 6 C2 (work, housing, health, media, climate, money, culture, history, relationships, AI, travel problems, debate) |
+| `a2-b1-2026-12-b` | 50: 22 A2, 18 B1, 10 C2 (everyday life in Germany: doctor, pharmacy, Bürgeramt, bank, phone contract, flat, neighbours, Kita and school, Pfand, train, bike, weather, holidays, sports club, office, sick note, post, restaurant, tradesmen; C2: feuilleton, cabaret, legal, science, editorial, essay, debate, literary, economics, ironic interview) |
 
 ## External Content Import
 
