@@ -1075,6 +1075,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-08T00:17:47.632Z"
+    },
+    "exampleUsage": {
+      "S": "Sie ist immer hilfsbereit und unterstützt ihre Freunde."
+    },
+    "ipa": {
+      "S": "ˈhɪlfsbeˌʁaɪ̯t"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "hilfsbereit"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hilfsbereit"
+    },
+    "translation": {
+      "S": "helpful, willing to help"
+    },
+    "ttl": {
+      "N": "1799281067"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-17T16:36:49.394Z"
     },
     "exampleUsage": {
@@ -2455,6 +2484,35 @@
     },
     "ttl": {
       "N": "1781647843"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-08T12:07:11.243Z"
+    },
+    "exampleUsage": {
+      "S": "Die Hausaufgaben müssen bis morgen fertig sein."
+    },
+    "ipa": {
+      "S": "ˈhaʊ̯sˌʔaʊ̯fˌɡaːbən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "hausaufgaben"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Hausaufgaben"
+    },
+    "translation": {
+      "S": "homework"
+    },
+    "ttl": {
+      "N": "1799323631"
     }
   },
   {
@@ -6021,6 +6079,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-07T22:13:55.319Z"
+    },
+    "exampleUsage": {
+      "S": "Guten Morgen, wie geht es dir heute?"
+    },
+    "ipa": {
+      "S": "ˈɡuːtn̩ ˈmɔʁɡən"
+    },
+    "partOfSpeech": {
+      "S": "phrase"
+    },
+    "pk": {
+      "S": "guten morgen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Guten Morgen"
+    },
+    "translation": {
+      "S": "Good morning"
+    },
+    "ttl": {
+      "N": "1799273635"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-05T20:57:46.742Z"
     },
     "exampleUsage": {
@@ -8010,6 +8097,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-08T10:41:58.062Z"
+    },
+    "exampleUsage": {
+      "S": "Ich brauche einen Kaffee."
+    },
+    "ipa": {
+      "S": "[ˈbʁaʊ̯xə]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "brauche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "brauche"
+    },
+    "translation": {
+      "S": "need"
+    },
+    "ttl": {
+      "N": "1799318518"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-19T20:56:09.440Z"
     },
     "exampleUsage": {
@@ -8643,6 +8759,35 @@
     },
     "ttl": {
       "N": "1781627150"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-08T12:07:16.947Z"
+    },
+    "exampleUsage": {
+      "S": "Mein Deutschlehrer ist sehr streng, aber fair."
+    },
+    "ipa": {
+      "S": "ˈdɔɪ̯tʃˌleːʁɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "deutschlehrer"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Deutschlehrer"
+    },
+    "translation": {
+      "S": "German teacher"
+    },
+    "ttl": {
+      "N": "1799323636"
     }
   },
   {
