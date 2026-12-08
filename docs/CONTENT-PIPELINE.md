@@ -101,6 +101,21 @@ All speeches use `license: personal-use-only`, `monetizable: false`.
 | `merkel-corona-2020` | Angela Merkel, TV address 18.03.2020 | Bundesregierung video | Official subtitles |
 | `scholz-zeitenwende-2022` | Olaf Scholz, Bundestag 27.02.2022 | Bundestag Mediathek video 7534034 | Plenarprotokoll 20/19 (XML) |
 | `weizsaecker-8-mai-1985` | Richard von Weizsäcker, Bundestag 08.05.1985 | ARD Audiothek, Archivradio | Bundestag Textarchiv |
+| `merkel-neujahr-2021` | Angela Merkel, New Year address 31.12.2020 | Bundesregierung video | Official subtitles |
+| `scholz-neujahr-2022` | Olaf Scholz, New Year address 31.12.2021 | Bundesregierung video | Official subtitles |
+| `scholz-ukraine-2022` | Olaf Scholz, TV address 24.02.2022 | Bundesregierung video | Official subtitles |
+| `scholz-neujahr-2024` | Olaf Scholz, New Year address 31.12.2023 | Bundesregierung video | Official subtitles |
+| `scholz-magdeburg-2024` | Olaf Scholz, statement in Magdeburg 21.12.2024 | Bundesregierung video | Official subtitles |
+| `merz-neujahr-2026` | Friedrich Merz, New Year address 31.12.2025 | Bundesregierung video (DGS version) | Official subtitles |
+
+**Official subtitles (fast path, no Whisper).** Bundesregierung mediathek pages
+(`bundesregierung.de/breg-de/mediathek/...`) carry the video as
+`https://video.bundesregierung.de/.../<id>-master.mp4` and the subtitles as
+`<track src="https://www.bundesregierung.de/service/conversion/srt/<id>">` (WebVTT).
+`scripts/speech-subtitles.py <vtt> data/speeches/<slug>` writes `text.txt` (the
+cue texts joined with spaces) and `asr.json` (each word of a cue gets a share of
+the cue's time in proportion to its length + 1). `audio.mp3` is
+`ffmpeg -nostdin -i <mp4> -vn -ac 1 -ar 24000 -b:a 48k`.
 
 ## Licensing Model
 
