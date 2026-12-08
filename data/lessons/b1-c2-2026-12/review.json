@@ -1,0 +1,352 @@
+{
+  "gen-b1-erster-monat-job-a9ff1a": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The final sentence uses subjunctive II in a way that is grammatically correct but slightly advanced for B1; additionally, the overall sophistication and length of several sentences slightly exceeds typical B1 output.",
+      "fix": "Simplify 'Es wäre schön, wenn die nächsten Monate etwas entspannter würden' to 'Ich hoffe, dass die nächsten Monate entspannter werden' or 'Die nächsten Monate sollten entspannter sein.' Also consider shortening some complex sentences: break 'Ich musste so viel lernen, dass ich mich manchmal total überfordert fühlte' into two shorter sentences."
+    },
+    "retry": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary is accessible and topic-appropriate, sentence structures mix simple and complex clauses naturally, past tenses (Präteritum and Perfekt) are used correctly, and the content is concrete and personal without excessive abstraction.",
+      "fix": ""
+    }
+  },
+  "gen-b1-hausarzt-ruecken-b272de": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The language demonstrates appropriate B1 complexity with varied sentence structures, conditional clauses (obwohl, wenn, würde), past tenses, and contextually relevant medical vocabulary while remaining accessible and natural.",
+      "fix": null
+    }
+  },
+  "gen-b1-wohnungsbesichtigung-d484a8": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The language is overall solid B1, but sentence 5 ('Ich hätte gerne gewusst, ob das Maklerhonorar noch zusätzlich anfällt') uses pluperfect subjunctive (Plusquamperfekt Konjunktiv II), which exceeds B1 complexity and sounds slightly unnatural in this context.",
+      "fix": "Replace sentence 5 with: 'Muss ich auch noch ein Maklerhonorar zahlen?' or 'Fällt noch ein Maklerhonorar zusätzlich an?' – both more naturally B1 and contextually appropriate."
+    },
+    "retry": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary (Miete, Nebenkosten, Kaution, Maklerhonorar, einziehen) and sentence structures (subordinate clauses with weil, obwohl, wenn; conditional mood; questions) are appropriate for B1, with natural phrasing and varied verb tenses.",
+      "fix": ""
+    }
+  },
+  "gen-b1-zug-faellt-aus-10a5e2": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary, sentence structures, use of conditionals (Könnten Sie, würde), subordinate clauses, and practical complaint scenario are all appropriate for B1 level, with mostly natural and authentic language.",
+      "fix": ""
+    }
+  },
+  "gen-b2-bildschirmzeit-podcast-1b931b": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The text demonstrates secure B2 competence with sophisticated vocabulary (Wahnsinn, unverzichtbar, Peer-Group, psychische Belastungen), complex sentence structures with multiple clauses, appropriate use of conditionals and subjunctive mood, and abstract reasoning about a contemporary social issue.",
+      "fix": ""
+    }
+  },
+  "gen-b2-buergeramt-anmeldung-342419": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The language demonstrates secure command of B2 features: complex sentence structures with multiple subordinate clauses (Nachdem-clauses, falls-conditionals), formal register with specialized vocabulary (Wohnungsgeberbestätigung, Steuernummernbrief, Finanzamt), appropriate use of conditional mood (würde, könnte), and natural professional discourse patterns.",
+      "fix": null
+    }
+  },
+  "gen-b2-gehaltsverhandlung-74f5be": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The language demonstrates secure command of complex structures, sophisticated vocabulary (Vergütung, Leistungsbewertungen, Umsatzerlöse, Fortbildungsbudget), conditional constructions (Wäre es möglich, hätte ich gerne), and abstract reasoning appropriate for B2.",
+      "fix": null
+    }
+  },
+  "gen-b2-inflation-budget-c6508a": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The text demonstrates appropriate B2 complexity with varied sentence structures, subordinate clauses (Konjunktiv II, conditional sentences), abstract concepts (Kostentreiber, langfristig), and sophisticated vocabulary (Eigenmarken, konkurrierend) while remaining naturally coherent.",
+      "fix": null
+    }
+  },
+  "gen-b2-ki-kundenservice-f557cf": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The text consistently demonstrates B2-level competence with complex sentence structures, subordinate clauses, sophisticated vocabulary (Einsparungen, Fachwissen, Markenloyalität), appropriate use of conditional and subjunctive forms, and abstract reasoning about technological and social change.",
+      "fix": null
+    }
+  },
+  "gen-b2-klimaschutz-alltag-93e830": {
+    "first": {
+      "matches": false,
+      "level": "C1",
+      "reason": "The vocabulary (widersprüchlich, Einsparpotenziale, Wärmedämmung, Konsumentscheidungen, Strukturveränderungen), complex syntax with multiple subordinate clauses, abstract argumentation, and sophisticated rhetorical structure exceed B2 requirements.",
+      "fix": "Simplify sentence structures, reduce abstract nouns (use more concrete examples), replace advanced vocabulary with B2-level alternatives (e.g., 'widersprüchlich' → 'widersprechen sich', 'Einsparpotenziale' → 'Möglichkeiten zu sparen'), and limit the number of embedded clauses per sentence."
+    },
+    "retry": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The text demonstrates appropriate B2 complexity with varied sentence structures, subordinate clauses, conditional constructions, comparative forms, and sophisticated vocabulary (Verursacher, Energieverbrauch, CO₂-Bilanz) while remaining natural and contextually coherent.",
+      "fix": null
+    }
+  },
+  "gen-b2-mauerfall-erinnerung-7693fd": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The text demonstrates secure use of complex sentence structures, subordinate clauses, varied tenses (Präteritum, Plusquamperfekt, Präsens), and emotionally nuanced vocabulary appropriate for B2, while remaining naturally authentic and not overwrought.",
+      "fix": ""
+    }
+  },
+  "gen-b2-moderne-kunst-c8aef7": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The language demonstrates appropriate B2 complexity with sophisticated vocabulary (Unbehagen, Absicht, Interpretation), varied sentence structures including subordinate clauses, conditional constructions, and abstract reasoning about art appreciation, while maintaining natural spoken discourse markers.",
+      "fix": null
+    }
+  },
+  "gen-b2-schimmel-beschwerde-7cbc7c": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The language demonstrates secure command of complex sentence structures, subordinate clauses, formal register, and sophisticated vocabulary appropriate for B2, with natural discourse markers and appropriate use of conditional and subjunctive constructions in a formal complaint context.",
+      "fix": ""
+    }
+  },
+  "gen-b2-tempolimit-debatte-236c98": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The text demonstrates sophisticated vocabulary (exponentiell, nachvollziehbar, Wettbewerbsfähigkeit), complex sentence structures with multiple subordinate clauses, appropriate use of subjunctive mood (würde, hätte, sein könnte), and abstract argumentation typical of B2 level debate discourse.",
+      "fix": null
+    }
+  },
+  "gen-b2-verlorenes-gepaeck-de156f": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The language demonstrates secure command of complex structures (subordinate clauses with nachdem, ob, falls), sophisticated vocabulary (Fahrlässigkeit, Schadensersatzforderung, Vermögen), appropriate use of conditional mood (muss ich davon ausgehen), and abstract reasoning about procedural and hypothetical matters—all characteristic of B2.",
+      "fix": null
+    }
+  },
+  "gen-b2-videosprechstunde-cb654e": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The language demonstrates secure command of complex structures (multiple subordinate clauses, passive constructions, conditional sentences), sophisticated medical vocabulary (Palpation, Auskultation, Datenschutzbestimmungen), and appropriate register for a professional medical context, all characteristic of B2 level.",
+      "fix": null
+    }
+  },
+  "gen-b2-vier-tage-woche-8f2095": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The text demonstrates secure B2 competencies with complex sentence structures, subordinate clauses, conditional constructions (Konjunktiv II), passive voice, and abstract vocabulary appropriate for discussing workplace policy, while maintaining natural German discourse flow.",
+      "fix": null
+    }
+  },
+  "gen-b2-vorstellungsgespraech-aef8f8": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The language demonstrates secure command of complex structures (subordinate clauses with 'dass', 'indem', 'wobei'), sophisticated vocabulary (Perfektionismus, Spannungen, Vergütung), appropriate use of conditional mood ('würde ich sagen'), and abstract reasoning about professional competencies—all characteristic of B2.",
+      "fix": null
+    }
+  },
+  "gen-b2-wg-streit-1c65c3": {
+    "first": {
+      "matches": true,
+      "level": "B2",
+      "reason": "The language demonstrates secure command of complex structures (subordinate clauses with obwohl, damit, falls), formal registers (Ich schlage vor, Was...betrifft), appropriate vocabulary (aufgefallen, Spülbecken, Bescheid geben), and natural discourse markers suitable for B2 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-assessment-center-c15e92": {
+    "first": {
+      "matches": false,
+      "level": "C2",
+      "reason": "The language is consistently sophisticated with complex nominal structures, advanced conditionals, and formal register that exceeds C1 requirements and approaches C2 mastery.",
+      "fix": "Reduce complexity by simplifying some nominal compounds (e.g., 'Lagerverwaltungssystem' → 'Lagersystem'), use fewer subjunctive constructions, and vary between formal and slightly less formal registers to stay solidly at C1 rather than approaching C2."
+    },
+    "retry": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated vocabulary (Fallstudie, Effizienzgewinne, Digitalisierung, amortisieren), complex sentence structures with multiple subordinate clauses, appropriate use of conditional mood (könnten, ließe sich, wäre erforderlich, dürfte), formal register, and abstract reasoning typical of professional presentations at C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-desinformation-medien-e8046e": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The text demonstrates sophisticated command of complex structures (conditional subjunctives, subordinate clauses, passive constructions), abstract conceptual vocabulary (Desinformation, Polarisierung, Manipulationsversuche), nuanced argumentation, and appropriate register for academic/political discourse.",
+      "fix": null
+    }
+  },
+  "gen-c1-fachkraeftemangel-3cf61f": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The text demonstrates sophisticated academic discourse with complex conditional structures (Konjunktiv II), abstract economic terminology (struktureller Engpass, Deindustrialisierung, Erwerbsbeteiligung), multi-clause sentences, and nuanced argumentation typical of C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-fernbeziehung-31b8fa": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The text demonstrates sophisticated command of subjunctive moods (Konjunktiv II), complex subordinate clauses, abstract conceptualization, and advanced vocabulary (dermaßen, unüberwindbares Hindernis, räumliche Nähe) entirely appropriate for C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-gesellschaftsdienst-d89709": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated argumentation with complex subordinate clauses, conditional constructions (Konjunktiv II), abstract concepts, nuanced connectors, and advanced vocabulary (Gemeinschaftsgefühl, Lebensentwürfe, Gemeinwohlorientierung) appropriate for formal debate at C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-ki-ethik-839a6f": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated vocabulary (perpetuieren, verankert, Black-Box-Problem), complex nested subordinate clauses, advanced grammatical structures (conditional subjunctive II, passive constructions), abstract conceptual thinking, and natural, nuanced argumentation appropriate for C1 academic discourse on ethics.",
+      "fix": null
+    }
+  },
+  "gen-c1-lieferantenverhandlung-ecccb1": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated negotiation discourse with complex conditional structures, formal register, advanced vocabulary (Pönalen, Konventionalstrafe, paritätisch, Rückgabegarantie), multiple subordinate clauses, appropriate use of subjunctive mood, and abstract business concepts typical of C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-mieterhoehung-widerspruch-d2cbe6": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated formal register with complex syntax, legal terminology (Kappungsgrenze, Mietrecht, Mietspiegelm), advanced modal constructions (würde überschreiten, dürfte...sein), and appropriate use of subjunctive mood for formal disputes.",
+      "fix": null
+    }
+  },
+  "gen-c1-restaurantkritik-88c4c0": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The text demonstrates sophisticated vocabulary (Existenzialismus, Dekonstruktion, molekulare Avantgarde), complex sentence structures with multiple subordinate clauses, advanced grammatical constructions (subjunctive mood, conditional structures), abstract conceptual thinking, and natural, nuanced expression appropriate for C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-ruhrgebiet-industrialisierung-865fc8": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The text demonstrates sophisticated vocabulary (Transformationsprozess, Verwerfungen, Strukturwandel), complex sentence structures with multiple subordinate clauses, advanced tenses and moods (Konjunktiv II), and abstract conceptual thinking about regional transformation, all characteristic of C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-streik-gestrandet-65e4ae": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated formal register with complex subordinate clauses, conditional subjunctive constructions, abstract legal/administrative vocabulary (Unmut, Arbeitsniederlegung, einschlägige Passagierrechtsbestimmungen), and varied sentence structures appropriate for a formal complaint letter at C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-studien-lesen-326e52": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated vocabulary (Korrelation, Kausalität, Stichprobengröße, Validität), complex subordinate clause structures, appropriate use of subjunctive mood (könnte, ließe sich, wäre), and abstract conceptual discussion appropriate for C1 level.",
+      "fix": null
+    }
+  },
+  "gen-c1-theaterkritik-b74a0d": {
+    "first": {
+      "matches": false,
+      "level": "C2",
+      "reason": "The language consistently exceeds C1 requirements with sophisticated syntactic structures, rare vocabulary (Faustsche Problematik, Soundcollagen, dramaturgische Substanz), complex subordination, and abstract critical discourse that belongs to C2 level.",
+      "fix": "Simplify some constructions: replace 'Statt die Faustsche Problematik durch minimalistische Bühnenzauberei zu verdichten' with 'Statt die Faust-Thematik durch minimale Bühnenmittel zu konzentrieren'; avoid overly elaborate periods like 'Was Vennemann unter dem vorgeblich experimentellen Ansatz verstanden wissen wollte'; use 'daß' less frequently in favor of 'dass' and simpler clause structures."
+    },
+    "retry": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The text consistently demonstrates C1-level mastery with sophisticated vocabulary (minimalistische Bühnenaustattung, Dekontextualisierung, metaphysische Dimensionen), complex sentence structures with multiple subordinate clauses, advanced use of subjunctive mood (hätte vermocht, wäre entstanden), and abstract conceptual discussion of theatrical and literary themes.",
+      "fix": null
+    }
+  },
+  "gen-c1-verzicht-klima-podcast-3623e2": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated vocabulary (beschleicht, beklemmend, unversöhnlich, umtreibt, hinauswachsen), complex sentence structures with multiple subordinate clauses, appropriate use of conditional mood (würde), abstract argumentation, and natural register appropriate for a podcast discussion on a complex societal topic.",
+      "fix": null
+    }
+  },
+  "gen-c1-zweitmeinung-operation-a4bbd8": {
+    "first": {
+      "matches": true,
+      "level": "C1",
+      "reason": "The language demonstrates sophisticated medical vocabulary, complex sentence structures with multiple clauses, appropriate use of subjunctive mood for hypothetical situations, and abstract reasoning about medical evidence and risk assessment.",
+      "fix": null
+    }
+  },
+  "gen-c2-buerokratie-glosse-adefc8": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated vocabulary (kunstvolles Konstrukt, Nominalstil, Verschleierung), complex sentence structures with multiple subordinate clauses, abstract conceptualization, ironic tone, and mastery of formal register appropriate for a glosse/commentary genre at C2 level.",
+      "fix": ""
+    }
+  },
+  "gen-c2-erinnerungskultur-7f2df6": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated command of abstract argumentation, complex subordination, philosophical vocabulary (Dialektik, Kathartik, Naturalisierung), nuanced tense and mood usage (Konjunktiv II, Passiv), and sustained intellectual coherence appropriate for C2 academic discourse.",
+      "fix": null
+    }
+  },
+  "gen-c2-firmenjubilaeum-242ffa": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The language demonstrates sophisticated vocabulary (Zäsuren, Hingabe, Wagnis, Treuhänderschaft), complex nested clause structures, nuanced use of subjunctive mood, abstract conceptual thinking about institutional values and legacy, and the formal register of ceremonial discourse—all hallmarks of C2 mastery.",
+      "fix": null
+    }
+  },
+  "gen-c2-freiheit-verantwortung-3ff0e2": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated philosophical discourse with complex subordinate clauses, abstract conceptualization, advanced vocabulary (Deterministen, Libertäre, Anomie, dialektisches Verhältnis), nuanced use of subjunctive mood, and intellectual argumentation characteristic of C2 level.",
+      "fix": null
+    }
+  },
+  "gen-c2-geldpolitik-a1258f": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated command of complex structures, specialized economic vocabulary, nuanced argumentation with concessive clauses, conditional subjunctive forms, and abstract conceptualization appropriate for C2 level.",
+      "fix": ""
+    }
+  },
+  "gen-c2-sprache-feuilleton-d42af6": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated command of abstract argumentation, complex subordination, philosophical vocabulary (Palimpsest, Kontingenz, performative Kraft, semantische Vitalität), and nuanced rhetorical structures appropriate for a high-level feuilleton discussion.",
+      "fix": null
+    }
+  }
+}
