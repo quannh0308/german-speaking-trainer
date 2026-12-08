@@ -66,6 +66,7 @@ re-run never pays twice. Commit `data/` afterwards.
 | Separate prompts per sentence draw different people | Scenes do not look like one story | Claude writes one `cast` line per lesson; every scene prompt starts with it |
 | Abstract sentences | The picture fits loosely | Claude turns each into a concrete moment; regenerate one by deleting its file and re-running |
 | Raw PNGs are 1.3-3 MB | LFS fills fast | Saved as 1280 px JPEG, q82 (~100-250 KB) |
+| SD3.5 content filter (7 of 1,756 scenes) | `finish_reasons` "Filter reason: prompt" or "output image"; the file is skipped and the run continues | Rewrite the scene or `cast` line in plain words (ages of children, "waist-deep", "striking", "dramatically" tripped it), then re-run `--scenes <id>`; only missing files are made |
 | ImageMagick `montage` with a file list | The last file is taken as the output and overwritten | Always pass an explicit output path |
 
 Approximate list prices (verify on the Bedrock pricing page): SD3.5 Large

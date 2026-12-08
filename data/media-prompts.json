@@ -342,7 +342,7 @@
         "scenes": [
           "Stefan kicks a football across the grass while Klaus watches and Maria stretches nearby; Anna cycles past on the path behind them.",
           "All four friends stand at the park's edge pointing toward a building in the distance; Klaus checks his watch, indicating they're about to head to the gym together.",
-          "Maria stands waist-deep in a park fountain or pool, smiling with arms spread wide in joy; the others watch from the grass nearby.",
+          "Maria splashes happily at the edge of a park fountain in summer, laughing with arms spread wide, while the others cheer from the grass nearby.",
           "Early morning light: Klaus jogs, Maria does yoga on grass, Stefan does push-ups, Anna stretches—all in the same park spot, clearly exercising as a group routine.",
           "Stefan and Anna hold tennis rackets with a ball bouncing between them on a park court; Klaus and Maria sit on a bench watching intently.",
           "Klaus shoots an imaginary basketball toward an invisible hoop with an questioning expression; Stefan, Maria, and Anna stand around him with curious gestures."
@@ -2370,7 +2370,7 @@
       "scenes": {
         "cast": "Anna (blonde, German), Marco (dark-haired, Mediterranean), Lisa (red-haired, German) stand in a modern German schoolyard with a traditional brick school building behind them.",
         "scenes": [
-          "Anna, Marco, and Lisa sit at desks in a classroom, aged 6, progressing through nine years shown by three transparent overlays: same children at ages 9, 12, and 15 in the same classroom.",
+          "Anna, Marco and Lisa sit side by side at desks in a bright classroom, school bags at their feet, a teacher pointing at a map on the wall.",
           "The three teenagers stand at a crossroads in the schoolyard pointing toward three different school building entrances: a gymnasium, a realschule, and a hauptschule, each with distinct architectural styles.",
           "Marco works with machinery in a workshop while reading textbooks on a nearby table; Anna and Lisa observe him from the classroom visible through a window, showing theory and practice happening simultaneously."
         ]
@@ -2989,7 +2989,7 @@
         "cast": "Anna, a young woman with dark hair in a Vienna apartment with a grand piano, tall windows with afternoon light, sheet music on the stand, and a sleeping cat on an armchair.",
         "scenes": [
           "Anna's hands hover above the piano keys without touching them, her fingers curved and ready but still, while golden sunlight illuminates the untouched keyboard and sheet music.",
-          "Anna's eyes are closed as she plays with passion, her fingers striking keys while the cat lifts its head from the armchair, seemingly moved by the emerging music.",
+          "Anna plays the grand piano with her eyes closed and a calm smile, while the cat on the armchair raises its head to listen.",
           "Anna sits at the piano with an expression of peaceful concentration, simultaneously lost in the music yet fully present, her reflection visible in the polished piano surface."
         ]
       }
@@ -3120,9 +3120,9 @@
     "v3-housing-d974db0d": {
       "image": "A cheerful family of four painting a bright living room in a Munich apartment, with Hans on a ladder applying fresh yellow paint to the walls, Maria rolling paint below, their children Sophie and Felix arranging furniture, drop cloths covering the wooden floor, windows showing a balcony view.",
       "scenes": {
-        "cast": "Hans (middle-aged man, paint-stained shirt), Maria (woman with dark hair, holding roller), Sophie and Felix (two children, 8-12 years old) in a bright Munich living room with yellow walls, wooden floors, drop cloths, and a balcony visible through windows.",
+        "cast": "Hans (middle-aged man, paint-stained shirt), Maria (woman with dark hair, holding roller), Sophie and Felix (their daughter and son) in a bright Munich living room with yellow walls, wooden floors, drop cloths, and a balcony visible through windows.",
         "scenes": [
-          "Hans stands on ladder painting the third room's doorway yellow, while Maria, Sophie, and Felix are visible through doorways to other rooms and the open balcony door, showing the apartment's layout and multiple spaces.",
+          "Hans stands on a ladder painting a doorway yellow, while Maria rolls paint on a wall and Sophie and Felix carry a box across the bright apartment.",
           "Maria points at a written figure on a notepad while Hans descends the ladder; Sophie and Felix sit on drop cloth counting coins and bills together on the floor, visually representing the monthly cost.",
           "Maria stands at the apartment's window gazing out at the quiet street below with trees, while Hans and the children continue painting peacefully in the background, conveying a calm, residential neighborhood setting."
         ]
@@ -3282,7 +3282,7 @@
         "scenes": [
           "Maria sits in a car on a highway, holding a small receipt with a five-euro discount visible, her face showing determination and satisfaction as she drives past kilometer markers.",
           "Maria stands in the boutique holding three identical colorful dresses or jackets on hangers, her eyes wide with delight and slight disbelief at her own shopping success, surrounded by sale items.",
-          "Maria opens her bursting closet at home, clothes tumbling out chaotically, while she clutches another garment to her chest with a conflicted but happy expression, unable to resist.",
+          "Maria opens a very full wardrobe at home, colorful clothes spilling out, holding a new jacket and laughing at herself.",
           "Maria points at a calendar on the boutique wall showing next week circled, her finger tracing the date while she grins mischievously at her friend, already planning her return."
         ]
       }
@@ -5616,7 +5616,7 @@
         "cast": "Anna (woman, blonde, 30s), Klaus (man, dark hair, 30s), Sophie (girl, 5 years old, curly hair) in a sunny Berlin park with the Reichstag visible in the distance",
         "scenes": [
           "Anna, Klaus, and Sophie sit on a park bench squinting at the bright sky. The sun casts sharp, dark shadows beneath them. Klaus shades his eyes while Sophie points upward at the intense blue sky stretching endlessly above.",
-          "The same family huddles under a large tree. Rain pours heavily around them. Klaus holds Sophie's hand while Anna wrings out her wet hair. Water drips from the bench and tree leaves.",
+          "The same family stands together under a large tree during a heavy rain shower, Klaus holding Sophie's hand while Anna shakes rain from her hair.",
           "Anna's hair and clothes whip in the wind. Klaus holds onto his hat with both hands. Sophie's dress and scarf flutter dramatically. Papers and leaves swirl around them as they brace against the powerful gusts."
         ]
       }
@@ -5701,11 +5701,11 @@
     "v4-weather-d1eee3fd": {
       "image": "A family looks out a frosted window of a cozy Alpine cottage as heavy snow swirls outside. Hans points at the blizzard while Maria and little Sophie huddle nearby, warm blankets visible inside their traditional Bavarian home.",
       "scenes": {
-        "cast": "Hans (middle-aged man, pointing), Maria (woman, concerned expression), Sophie (young child, bundled up), inside a traditional Bavarian Alpine cottage with large frosted windows and wooden beams, warm interior visible.",
+        "cast": "Hans (middle-aged man, pointing), Maria (woman, concerned expression), Sophie (their daughter in a warm coat), inside a traditional Bavarian Alpine cottage with large frosted windows and wooden beams, warm interior visible.",
         "scenes": [
           "Hans, Maria, and Sophie stand inside by the window, sunlight streaming brightly through the glass, casting long shadows across the wooden floor, their faces illuminated and cheerful as golden daylight floods the cozy room.",
           "The same family looks out at heavy rain streaking down the frosted windowpanes, water droplets visible on the glass, their expressions thoughtful as they watch the downpour from the warm, dry interior.",
-          "Sophie's hair and Maria's shawl blow dramatically as wind gusts through a slightly open door, Hans steadies himself against the frame, loose items on a table nearby appear to be moving, the curtains billow inward forcefully."
+          "A strong breeze blows through a half-open door, curtains flutter, Sophie's hair and Maria's shawl wave, and Hans holds the door frame."
         ]
       }
     },
