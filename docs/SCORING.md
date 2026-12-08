@@ -10,7 +10,7 @@ The German Speaking Trainer uses a multi-tier scoring system with graceful fallb
 ┌─────────────────────────────────────────────────────────────┐
 │ 1. SageMaker Phoneme Scoring (best quality)                 │
 │    Whisper + Montreal Forced Aligner                        │
-│    Latency: 3-5s (warm) / 30-60s (cold start)              │
+│    Latency: ~2 s (real-time ml.c5.xlarge, always warm)              │
 │    Returns: per-phoneme scores + per-word scores            │
 └─────────────────────┬───────────────────────────────────────┘
                       │ if unavailable/cold
@@ -84,16 +84,31 @@ Uses Whisper word-level probability as pronunciation proxy:
 - High probability (>0.9) = clearly pronounced
 - Low probability (<0.5) = unclear/mispronounced
 
-## Cold Start Behavior
+## Endpoint and Latency (measured 2026-12-08)
 
-SageMaker Serverless Inference scales to 0 when idle:
-- **First call after idle**: 30-60s (container startup + model loading)
-- **Subsequent calls**: 3-5s (container warm)
-- **Idle timeout**: ~5 minutes before scaling to 0
+Real-time endpoint `GermanTrainer-Scoring-endpoint` on one `ml.c5.xlarge` (4 vCPU),
+always warm, Whisper `tiny` on CPU. Defined in `packages/infrastructure/lib/stacks/scoring-stack.ts`.
 
-### Mitigation
+| Setup | Typical | Slow (p90) | Worst |
+|---|---|---|---|
+| Before: Serverless 3 GB, model downloaded at start, temperature retries | 4.6 s | 10.2 s | 45 s |
+| Now: `ml.c5.xlarge`, model baked into the image, single-pass decode | 2.1 s | — | 4.5 s (first call) |
 
-The backend catches cold start timeouts and falls back to Transcribe scoring. Users see slightly slower results on first call but never a failure.
+Measured with `aws sagemaker-runtime invoke-endpoint` on a real recording (4 calls:
+4.5 s, 2.1 s, 2.1 s, 2.1 s). The app adds API Gateway + the sessions Lambda (~0.3 s).
+
+### Pitfalls (each one broke or slowed scoring once)
+
+| Pitfall | Effect | Rule |
+|---|---|---|
+| gunicorn `--preload` with PyTorch | The model loads in the master, the forked worker deadlocks on the first request: `WORKER TIMEOUT ... SIGKILL` every 2-4 min, the app spins forever | Never add `--preload`. The worker imports `serve.py`, which calls `get_model()` once at boot |
+| Whisper temperature fallback (default) | Unsure audio is decoded again at higher temperatures: the same clip took 7 s, 42 s, 32 s | `transcribe(..., temperature=0.0, condition_on_previous_text=False, fp16=False)` in `scoring.py` |
+| Model downloaded at container start | Every cold start fetched 75 MB from the internet | The Dockerfile bakes `tiny.pt` into `/opt/ml/whisper` (`WHISPER_DOWNLOAD_ROOT`) |
+| Pushing a new image under the same tag | SageMaker never re-pulls a tag, so the endpoint keeps the old code | `build-and-push.sh` tags the image with the git commit; deploy with `-c scoringImageTag=<commit>`, which creates a new model and config |
+| Serverless endpoint | Scales to zero, cold starts of 30-60 s | Keep the real-time instance while practising (~$0.20/h list price, estimate) |
+| Testing only `/ping` | A healthy ping does not prove scoring works (the `--preload` hang passed it) | After any image change, time a real `invoke-endpoint` call |
+
+If SageMaker fails or times out, the backend falls back to Transcribe (word-level only, slower).
 
 ## Local Testing
 
@@ -141,19 +156,16 @@ curl -X POST http://localhost:8080/invocations \
 ## Cost Optimization Notes
 
 ### Current: Real-time Endpoint (always warm)
-- Instance: ml.m5.large (~$0.07/hr, ~$50/month)
-- On burner accounts: FREE (account pays, gets deleted weekly)
-- Latency: always 3-5s ✅
+- Instance: `ml.c5.xlarge` (~$0.20/h list price, estimate; about $35 per one-week burner account)
+- Latency: about 2 s per score (see Endpoint and Latency above)
 
-### For Paid Accounts: Warm-up Ping Approach
-When moving to a personal paid AWS account, switch to serverless + warm-up ping:
-1. Change CDK back to `serverlessConfig` (scales to 0 when idle)
-2. Add a `/warm` API endpoint that pings SageMaker
-3. Frontend calls `/warm` when player page loads (background, non-blocking)
-4. By the time user finishes listening + recording (~30-60s), endpoint is warm
-5. Saves ~$50/month, 95% as reliable
+### For Paid Accounts: Serverless + Warm-up Ping
+Serverless scales to zero and saves money, but brings 30-60 s cold starts back. If you switch:
+change the endpoint config to `serverlessConfig`, add a `/warm` call when the player opens,
+and keep the pitfalls above (no `--preload`, baked model, single-pass decode).
 
 ### Instance Type Selection
-- `ml.m5.large` (2 vCPU, 8GB RAM): sufficient for Whisper tiny + scoring
+- `ml.c5.xlarge` (4 vCPU): current choice, about 2 s per score
+- `ml.m5.large` (2 vCPU, 8GB RAM): enough for Whisper tiny, slower
 - Whisper tiny model: 39M params, ~150MB RAM, ~2s inference on CPU
 - Could downgrade to `ml.t3.medium` for cheaper (~$0.03/hr) if latency acceptable

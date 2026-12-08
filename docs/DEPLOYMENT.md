@@ -53,7 +53,7 @@ This deploys 5 core stacks in dependency order:
 5. **FrontendStack** — CloudFront + S3 static hosting
 
 Plus 1 optional stack (requires Docker):
-6. **ScoringStack** — SageMaker endpoint for fast pronunciation scoring (~3-5s)
+6. **ScoringStack** — SageMaker real-time endpoint (ml.c5.xlarge) for pronunciation scoring (~2s). Deploy with `-c scoringImageTag=<commit>`; pitfalls in docs/SCORING.md
 
 > ⚠️ **Without the ScoringStack**, pronunciation scoring falls back to Transcribe batch (15-30s, poor UX). Deploy it for the fast "sagemaker" scoring path.
 
@@ -178,7 +178,7 @@ All stacks use:
 
 **Current account:** 179904150443 (Merlon burner, us-east-1)
 
-Without this stack, the app falls back to Transcribe batch scoring (15-30s delay, shows "transcribe-batch" badge). With it, scoring takes 3-5s and shows "sagemaker" badge.
+Without this stack, the app falls back to Transcribe batch scoring (15-30s delay, shows "transcribe-batch" badge). With it, scoring takes about 2s and shows "sagemaker" badge.
 
 ### Prerequisites
 - Docker installed and running

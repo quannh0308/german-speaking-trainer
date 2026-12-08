@@ -196,7 +196,7 @@ Achievements:
 │   AWS LAMBDA         │      │   AI/ML SERVICES             │
 │   (Node.js 20)       │      │                             │
 │                      │      │  ┌─────────────────────┐    │
-│  - session-analyze   │─────▶│  │ SageMaker Serverless│    │
+│  - session-analyze   │─────▶│  │ SageMaker c5.xlarge │    │
 │  - content           │      │  │ (Whisper + MFA)     │    │
 │  - scores            │      │  │ Phoneme-level score │    │
 │  - translate         │      │  └─────────────────────┘    │
@@ -312,7 +312,7 @@ Achievements:
 
 | Service | Purpose | When Used | Cost Model |
 |---------|---------|-----------|------------|
-| **SageMaker Serverless** | Phoneme-level pronunciation scoring (Whisper + Montreal Forced Aligner) | UC-1: after user records a segment | Pay per invocation, ~30s cold start |
+| **SageMaker real-time (ml.c5.xlarge)** | Phoneme-level pronunciation scoring (Whisper + Montreal Forced Aligner) | UC-1: after user records a segment | Pay per invocation, ~30s cold start |
 | **Amazon Bedrock (Claude Haiku)** | Word-match scoring fallback (compare transcription to expected text) | UC-1: when SageMaker unavailable or as comparison | Per-token pricing |
 | **Amazon Transcribe** | Speech-to-text (user recordings → text) | UC-1: before scoring, UC-5: dictation verification | Per-second of audio |
 | **Amazon Polly** | Text-to-speech (content → native audio) | Content generation, UC-4 grammar audio, UC-7 dialog NPC | Per-character |

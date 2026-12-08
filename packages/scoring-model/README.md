@@ -1,6 +1,6 @@
 # Scoring Model — Phoneme-Level Pronunciation Assessment
 
-Docker container for SageMaker Serverless Inference that provides phoneme-level pronunciation scoring using Whisper + Montreal Forced Aligner.
+Docker container for a SageMaker real-time endpoint (ml.c5.xlarge; see docs/SCORING.md for pitfalls) that provides phoneme-level pronunciation scoring using Whisper + Montreal Forced Aligner.
 
 ## Architecture
 

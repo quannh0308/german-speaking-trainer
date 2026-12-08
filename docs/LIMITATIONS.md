@@ -64,7 +64,7 @@
 
 | Former Limitation | Resolution | Remaining Tradeoff |
 |---|---|---|
-| No phoneme-level scoring | SageMaker + Whisper + MFA (Spec 17) | Cold start 30-60s on first call |
+| No phoneme-level scoring | SageMaker + Whisper + MFA (Spec 17) | Real-time endpoint costs ~$0.20/h while deployed (no cold starts) |
 | Scoring timeout (29s) | Browser Speech API for instant scoring | Only works on Chrome desktop |
 | Slow Transcribe batch | Added streaming + browser fallback | iOS still uses batch (15-25s) |
 

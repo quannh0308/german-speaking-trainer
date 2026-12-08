@@ -29,7 +29,7 @@ An EnglishCentral-like German speaking practice app. Users listen to German audi
 ┌────────────────────────────────▼────────────────────────────────────┐
 │ Scoring Pipeline                                                     │
 │ 1. Upload recording to S3                                            │
-│ 2. SageMaker (Whisper) — always warm, 3-5s                          │
+│ 2. SageMaker (Whisper) — always warm, ~2s                           │
 │ 3. Fallback: Transcribe Streaming → Transcribe Batch                │
 │ 4. Word alignment + confidence scoring                               │
 └─────────────────────────────────────────────────────────────────────┘
@@ -37,7 +37,7 @@ An EnglishCentral-like German speaking practice app. Users listen to German audi
 ┌────────────────────────────────▼────────────────────────────────────┐
 │ SageMaker Real-time Endpoint                                         │
 │ Docker: Python 3.10 + OpenAI Whisper (tiny) + Flask                 │
-│ Instance: ml.m5.large (always warm, 1 instance)                     │
+│ Instance: ml.c5.xlarge (always warm, 1 instance)                    │
 │ Scores: per-word probability from Whisper = pronunciation quality    │
 └─────────────────────────────────────────────────────────────────────┘
 
@@ -67,7 +67,7 @@ An EnglishCentral-like German speaking practice app. Users listen to German audi
 | Content browsing (topic/difficulty) | ✅ | 18 items, 5-12 words per segment |
 | Audio playback (per-segment Polly) | ✅ | Presigned S3 URLs |
 | Recording (MediaRecorder API) | ✅ | webm/opus format |
-| Pronunciation scoring (Whisper) | ✅ | SageMaker real-time, 3-5s |
+| Pronunciation scoring (Whisper) | ✅ | SageMaker real-time ml.c5.xlarge, ~2s (docs/SCORING.md) |
 | Per-word score display | ✅ | Color coded: green/yellow/red |
 | Voice comparison (correct vs mine) | ✅ | Sentence-level playback |
 | Word-click translation (Bedrock) | ✅ | Cached in DynamoDB |
@@ -81,7 +81,7 @@ An EnglishCentral-like German speaking practice app. Users listen to German audi
 
 ## Scoring Architecture
 
-**Primary:** SageMaker (Whisper tiny) — always warm, 3-5s response  
+**Primary:** SageMaker (Whisper tiny) — always warm, ~2s response  
 **Fallback 1:** Transcribe Streaming (2-3s, format-dependent)  
 **Fallback 2:** Transcribe Batch (15-25s)  
 **Last resort:** Mock scoring (random, shows "mock" badge)
@@ -118,7 +118,7 @@ An EnglishCentral-like German speaking practice app. Users listen to German audi
 
 | Resource | Monthly Cost (paid account) |
 |----------|---------------------------|
-| SageMaker ml.m5.large | ~$50 |
+| SageMaker ml.c5.xlarge | ~$150 (estimate, ~$0.20/h) |
 | Lambda (6 functions) | ~$1 |
 | DynamoDB (on-demand) | ~$1 |
 | S3 (4 buckets) | ~$1 |
