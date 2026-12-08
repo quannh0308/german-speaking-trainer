@@ -1,0 +1,5528 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#scholz-ukraine-2022-01",
+   "sk": "META",
+   "id": "scholz-ukraine-2022-01",
+   "title": "Scholz: Putin wird nicht gewinnen · Teil 1/7",
+   "englishTitle": "Olaf Scholz, Fernsehansprache, 24.02.2022",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Fernsehansprache des Bundeskanzlers zum russischen Angriff auf die Ukraine, 24.02.2022. Seite: https://www.bundesregierung.de/breg-de/mediathek/kanzler-scholz-ansprache-ukraine-2007834 · Video: https://video.bundesregierung.de/2022/02/24/bo2z8i-20220224-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 478,
+   "createdAt": "2026-12-08T11:34:0001.000Z",
+   "series": {
+    "id": "scholz-ukraine-2022",
+    "title": "Scholz: Putin wird nicht gewinnen",
+    "speaker": "Olaf Scholz",
+    "date": "24.02.2022",
+    "part": 1,
+    "parts": 7
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Liebe Mitbürgerinnen und Mitbürger!",
+    "englishTranslation": "Dear fellow citizens!",
+    "startTime": 0,
+    "endTime": 2032,
+    "words": [
+     {
+      "german": "Liebe",
+      "english": "",
+      "startTime": 200,
+      "endTime": 447
+     },
+     {
+      "german": "Mitbürgerinnen",
+      "english": "",
+      "startTime": 447,
+      "endTime": 1064
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1064,
+      "endTime": 1229
+     },
+     {
+      "german": "Mitbürger!",
+      "english": "",
+      "startTime": 1229,
+      "endTime": 1682
+     }
+    ],
+    "source": {
+     "start": 0.351,
+     "end": 2.383
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Heute ist ein furchtbarer Tag für die Ukraine.",
+    "englishTranslation": "Today is a terrible day for Ukraine.",
+    "startTime": 0,
+    "endTime": 3700,
+    "words": [
+     {
+      "german": "Heute",
+      "english": "",
+      "startTime": 200,
+      "endTime": 601
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 601,
+      "endTime": 870
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 870,
+      "endTime": 1138
+     },
+     {
+      "german": "furchtbarer",
+      "english": "",
+      "startTime": 1138,
+      "endTime": 1942
+     },
+     {
+      "german": "Tag",
+      "english": "",
+      "startTime": 1942,
+      "endTime": 2211
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 2211,
+      "endTime": 2479
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2479,
+      "endTime": 2748
+     },
+     {
+      "german": "Ukraine.",
+      "english": "",
+      "startTime": 2748,
+      "endTime": 3351
+     }
+    ],
+    "source": {
+     "start": 2.782,
+     "end": 6.483
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Und ein düsterer Tag für Europa.",
+    "englishTranslation": "And a dark day for Europe.",
+    "startTime": 0,
+    "endTime": 2850,
+    "words": [
+     {
+      "german": "Und",
+      "english": "",
+      "startTime": 200,
+      "endTime": 520
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 520,
+      "endTime": 841
+     },
+     {
+      "german": "düsterer",
+      "english": "",
+      "startTime": 841,
+      "endTime": 1565
+     },
+     {
+      "german": "Tag",
+      "english": "",
+      "startTime": 1565,
+      "endTime": 1886
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 1886,
+      "endTime": 2207
+     },
+     {
+      "german": "Europa.",
+      "english": "",
+      "startTime": 2207,
+      "endTime": 2850
+     }
+    ],
+    "source": {
+     "start": 6.732,
+     "end": 9.582
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Wir alle sorgen uns um den Frieden.",
+    "englishTranslation": "We are all concerned about peace.",
+    "startTime": 0,
+    "endTime": 2350,
+    "words": [
+     {
+      "german": "Wir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 221
+     },
+     {
+      "german": "alle",
+      "english": "",
+      "startTime": 221,
+      "endTime": 500
+     },
+     {
+      "german": "sorgen",
+      "english": "",
+      "startTime": 500,
+      "endTime": 888
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 888,
+      "endTime": 1112
+     },
+     {
+      "german": "um",
+      "english": "",
+      "startTime": 1112,
+      "endTime": 1277
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 1277,
+      "endTime": 1500
+     },
+     {
+      "german": "Frieden.",
+      "english": "",
+      "startTime": 1500,
+      "endTime": 2000
+     }
+    ],
+    "source": {
+     "start": 9.582,
+     "end": 11.933
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Ich kann mir gut vorstellen, welche Fragen Sie sich heute Abend stellen.",
+    "englishTranslation": "I can well imagine what questions you are asking yourselves this evening.",
+    "startTime": 0,
+    "endTime": 3699,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 199,
+      "endTime": 371
+     },
+     {
+      "german": "kann",
+      "english": "",
+      "startTime": 371,
+      "endTime": 587
+     },
+     {
+      "german": "mir",
+      "english": "",
+      "startTime": 587,
+      "endTime": 759
+     },
+     {
+      "german": "gut",
+      "english": "",
+      "startTime": 759,
+      "endTime": 931
+     },
+     {
+      "german": "vorstellen,",
+      "english": "",
+      "startTime": 931,
+      "endTime": 1448
+     },
+     {
+      "german": "welche",
+      "english": "",
+      "startTime": 1699,
+      "endTime": 2017
+     },
+     {
+      "german": "Fragen",
+      "english": "",
+      "startTime": 2017,
+      "endTime": 2336
+     },
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 2336,
+      "endTime": 2517
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 2517,
+      "endTime": 2744
+     },
+     {
+      "german": "heute",
+      "english": "",
+      "startTime": 2744,
+      "endTime": 3017
+     },
+     {
+      "german": "Abend",
+      "english": "",
+      "startTime": 3017,
+      "endTime": 3291
+     },
+     {
+      "german": "stellen.",
+      "english": "",
+      "startTime": 3291,
+      "endTime": 3699
+     }
+    ],
+    "source": {
+     "start": 12.733,
+     "end": 16.433
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Mir geht es da nicht anders.",
+    "englishTranslation": "I'm no different.",
+    "startTime": 0,
+    "endTime": 2260,
+    "words": [
+     {
+      "german": "Mir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 312
+     },
+     {
+      "german": "geht",
+      "english": "",
+      "startTime": 312,
+      "endTime": 702
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 702,
+      "endTime": 936
+     },
+     {
+      "german": "da",
+      "english": "",
+      "startTime": 936,
+      "endTime": 1169
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 1169,
+      "endTime": 1637
+     },
+     {
+      "german": "anders.",
+      "english": "",
+      "startTime": 1637,
+      "endTime": 2260
+     }
+    ],
+    "source": {
+     "start": 16.433,
+     "end": 18.694
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Die Lage ist sehr ernst.",
+    "englishTranslation": "The situation is very serious.",
+    "startTime": 0,
+    "endTime": 2653,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 368
+     },
+     {
+      "german": "Lage",
+      "english": "",
+      "startTime": 368,
+      "endTime": 829
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 829,
+      "endTime": 1198
+     },
+     {
+      "german": "sehr",
+      "english": "",
+      "startTime": 1198,
+      "endTime": 1658
+     },
+     {
+      "german": "ernst.",
+      "english": "",
+      "startTime": 1658,
+      "endTime": 2303
+     }
+    ],
+    "source": {
+     "start": 18.694,
+     "end": 21.347
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Gerade erleben wir den Beginn eines Krieges,",
+    "englishTranslation": "We are witnessing the beginning of a war",
+    "startTime": 0,
+    "endTime": 2704,
+    "words": [
+     {
+      "german": "Gerade",
+      "english": "",
+      "startTime": 199,
+      "endTime": 550
+     },
+     {
+      "german": "erleben",
+      "english": "",
+      "startTime": 550,
+      "endTime": 951
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 951,
+      "endTime": 1151
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 1151,
+      "endTime": 1352
+     },
+     {
+      "german": "Beginn",
+      "english": "",
+      "startTime": 1352,
+      "endTime": 1702
+     },
+     {
+      "german": "eines",
+      "english": "",
+      "startTime": 1702,
+      "endTime": 2003
+     },
+     {
+      "german": "Krieges,",
+      "english": "",
+      "startTime": 2003,
+      "endTime": 2454
+     }
+    ],
+    "source": {
+     "start": 21.877,
+     "end": 24.582
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "wie wir ihn in Europa so seit mehr als 75 Jahren nicht erlebt haben.",
+    "englishTranslation": "the likes of which Europe has not seen for more than 75 years.",
+    "startTime": 0,
+    "endTime": 4451,
+    "words": [
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 237
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 237,
+      "endTime": 474
+     },
+     {
+      "german": "ihn",
+      "english": "",
+      "startTime": 474,
+      "endTime": 713
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 713,
+      "endTime": 891
+     },
+     {
+      "german": "Europa",
+      "english": "",
+      "startTime": 891,
+      "endTime": 1307
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 1307,
+      "endTime": 1486
+     },
+     {
+      "german": "seit",
+      "english": "",
+      "startTime": 1486,
+      "endTime": 1782
+     },
+     {
+      "german": "mehr",
+      "english": "",
+      "startTime": 1782,
+      "endTime": 2079
+     },
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 2079,
+      "endTime": 2317
+     },
+     {
+      "german": "75",
+      "english": "",
+      "startTime": 2317,
+      "endTime": 2495
+     },
+     {
+      "german": "Jahren",
+      "english": "",
+      "startTime": 2495,
+      "endTime": 2911
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 2911,
+      "endTime": 3268
+     },
+     {
+      "german": "erlebt",
+      "english": "",
+      "startTime": 3268,
+      "endTime": 3684
+     },
+     {
+      "german": "haben.",
+      "english": "",
+      "startTime": 3684,
+      "endTime": 4100
+     }
+    ],
+    "source": {
+     "start": 24.582,
+     "end": 29.033
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Russlands Präsident Putin hat die Entscheidung getroffen, die Ukraine militärisch anzugreifen.",
+    "englishTranslation": "Russia's President Putin has made the decision to attack Ukraine militarily.",
+    "startTime": 0,
+    "endTime": 5933,
+    "words": [
+     {
+      "german": "Russlands",
+      "english": "",
+      "startTime": 199,
+      "endTime": 692
+     },
+     {
+      "german": "Präsident",
+      "english": "",
+      "startTime": 692,
+      "endTime": 1183
+     },
+     {
+      "german": "Putin",
+      "english": "",
+      "startTime": 1183,
+      "endTime": 1478
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 1478,
+      "endTime": 1675
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1675,
+      "endTime": 1872
+     },
+     {
+      "german": "Entscheidung",
+      "english": "",
+      "startTime": 1872,
+      "endTime": 2512
+     },
+     {
+      "german": "getroffen,",
+      "english": "",
+      "startTime": 2512,
+      "endTime": 3052
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 3052,
+      "endTime": 3363
+     },
+     {
+      "german": "Ukraine",
+      "english": "",
+      "startTime": 3363,
+      "endTime": 3987
+     },
+     {
+      "german": "militärisch",
+      "english": "",
+      "startTime": 3987,
+      "endTime": 4920
+     },
+     {
+      "german": "anzugreifen.",
+      "english": "",
+      "startTime": 4920,
+      "endTime": 5933
+     }
+    ],
+    "source": {
+     "start": 29.207,
+     "end": 35.14
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#scholz-ukraine-2022-02",
+   "sk": "META",
+   "id": "scholz-ukraine-2022-02",
+   "title": "Scholz: Putin wird nicht gewinnen · Teil 2/7",
+   "englishTitle": "Olaf Scholz, Fernsehansprache, 24.02.2022",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Fernsehansprache des Bundeskanzlers zum russischen Angriff auf die Ukraine, 24.02.2022. Seite: https://www.bundesregierung.de/breg-de/mediathek/kanzler-scholz-ansprache-ukraine-2007834 · Video: https://video.bundesregierung.de/2022/02/24/bo2z8i-20220224-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 784,
+   "createdAt": "2026-12-08T11:34:0002.000Z",
+   "series": {
+    "id": "scholz-ukraine-2022",
+    "title": "Scholz: Putin wird nicht gewinnen",
+    "speaker": "Olaf Scholz",
+    "date": "24.02.2022",
+    "part": 2,
+    "parts": 7
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Das ist ein Überfall auf ein unabhängiges, souveränes Land.",
+    "englishTranslation": "This is an assault on an independent, sovereign nation.",
+    "startTime": 0,
+    "endTime": 3768,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 0,
+      "endTime": 250
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 250,
+      "endTime": 502
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 502,
+      "endTime": 753
+     },
+     {
+      "german": "Überfall",
+      "english": "",
+      "startTime": 753,
+      "endTime": 1319
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 1319,
+      "endTime": 1570
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 1570,
+      "endTime": 1820
+     },
+     {
+      "german": "unabhängiges,",
+      "english": "",
+      "startTime": 1820,
+      "endTime": 2700
+     },
+     {
+      "german": "souveränes",
+      "english": "",
+      "startTime": 2700,
+      "endTime": 3390
+     },
+     {
+      "german": "Land.",
+      "english": "",
+      "startTime": 3390,
+      "endTime": 3768
+     }
+    ],
+    "source": {
+     "start": 35.14,
+     "end": 38.908
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Er ist durch nichts und durch niemanden zu rechtfertigen.",
+    "englishTranslation": "It cannot be justified by anything or anyone.",
+    "startTime": 0,
+    "endTime": 3719,
+    "words": [
+     {
+      "german": "Er",
+      "english": "",
+      "startTime": 0,
+      "endTime": 192
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 192,
+      "endTime": 448
+     },
+     {
+      "german": "durch",
+      "english": "",
+      "startTime": 448,
+      "endTime": 833
+     },
+     {
+      "german": "nichts",
+      "english": "",
+      "startTime": 833,
+      "endTime": 1283
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1283,
+      "endTime": 1539
+     },
+     {
+      "german": "durch",
+      "english": "",
+      "startTime": 1539,
+      "endTime": 1923
+     },
+     {
+      "german": "niemanden",
+      "english": "",
+      "startTime": 1923,
+      "endTime": 2565
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2565,
+      "endTime": 2757
+     },
+     {
+      "german": "rechtfertigen.",
+      "english": "",
+      "startTime": 2757,
+      "endTime": 3719
+     }
+    ],
+    "source": {
+     "start": 38.908,
+     "end": 42.628
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Es ist der Versuch, Grenzen innerhalb Europas gewaltsam zu verschieben,",
+    "englishTranslation": "It is an attempt to violently redraw borders within Europe,",
+    "startTime": 0,
+    "endTime": 4273,
+    "words": [
+     {
+      "german": "Es",
+      "english": "",
+      "startTime": 0,
+      "endTime": 209
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 209,
+      "endTime": 487
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 487,
+      "endTime": 765
+     },
+     {
+      "german": "Versuch,",
+      "english": "",
+      "startTime": 765,
+      "endTime": 1392
+     },
+     {
+      "german": "Grenzen",
+      "english": "",
+      "startTime": 1392,
+      "endTime": 1835
+     },
+     {
+      "german": "innerhalb",
+      "english": "",
+      "startTime": 1835,
+      "endTime": 2389
+     },
+     {
+      "german": "Europas",
+      "english": "",
+      "startTime": 2389,
+      "endTime": 2832
+     },
+     {
+      "german": "gewaltsam",
+      "english": "",
+      "startTime": 2832,
+      "endTime": 3387
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 3387,
+      "endTime": 3552
+     },
+     {
+      "german": "verschieben,",
+      "english": "",
+      "startTime": 3552,
+      "endTime": 4273
+     }
+    ],
+    "source": {
+     "start": 42.628,
+     "end": 46.901
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "ja vielleicht, ein ganzes Land von der Weltkarte zu tilgen.",
+    "englishTranslation": "indeed, perhaps to erase an entire country from the map.",
+    "startTime": 0,
+    "endTime": 4070,
+    "words": [
+     {
+      "german": "ja",
+      "english": "",
+      "startTime": 0,
+      "endTime": 185
+     },
+     {
+      "german": "vielleicht,",
+      "english": "",
+      "startTime": 185,
+      "endTime": 929
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 929,
+      "endTime": 1177
+     },
+     {
+      "german": "ganzes",
+      "english": "",
+      "startTime": 1177,
+      "endTime": 1611
+     },
+     {
+      "german": "Land",
+      "english": "",
+      "startTime": 1611,
+      "endTime": 1921
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 1921,
+      "endTime": 2169
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2169,
+      "endTime": 2417
+     },
+     {
+      "german": "Weltkarte",
+      "english": "",
+      "startTime": 2417,
+      "endTime": 3037
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 3037,
+      "endTime": 3223
+     },
+     {
+      "german": "tilgen.",
+      "english": "",
+      "startTime": 3223,
+      "endTime": 3719
+     }
+    ],
+    "source": {
+     "start": 46.901,
+     "end": 50.971
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Voller Absicht bricht Präsident Putin mit den Grund-Prinzipien der Charta der Vereinten Nationen und mit der europäischen Friedensordnung.",
+    "englishTranslation": "Deliberately, President Putin is breaking with the fundamental principles of the United Nations Charter and the European peace order.",
+    "startTime": 0,
+    "endTime": 8668,
+    "words": [
+     {
+      "german": "Voller",
+      "english": "",
+      "startTime": 200,
+      "endTime": 629
+     },
+     {
+      "german": "Absicht",
+      "english": "",
+      "startTime": 629,
+      "endTime": 1119
+     },
+     {
+      "german": "bricht",
+      "english": "",
+      "startTime": 1119,
+      "endTime": 1548
+     },
+     {
+      "german": "Präsident",
+      "english": "",
+      "startTime": 1548,
+      "endTime": 2161
+     },
+     {
+      "german": "Putin",
+      "english": "",
+      "startTime": 2161,
+      "endTime": 2528
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 2528,
+      "endTime": 2773
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 2773,
+      "endTime": 3018
+     },
+     {
+      "german": "Grund-Prinzipien",
+      "english": "",
+      "startTime": 3018,
+      "endTime": 4060
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 4060,
+      "endTime": 4286
+     },
+     {
+      "german": "Charta",
+      "english": "",
+      "startTime": 4286,
+      "endTime": 4682
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 4682,
+      "endTime": 4908
+     },
+     {
+      "german": "Vereinten",
+      "english": "",
+      "startTime": 4908,
+      "endTime": 5473
+     },
+     {
+      "german": "Nationen",
+      "english": "",
+      "startTime": 5473,
+      "endTime": 5982
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 5982,
+      "endTime": 6209
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 6209,
+      "endTime": 6435
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 6435,
+      "endTime": 6661
+     },
+     {
+      "german": "europäischen",
+      "english": "",
+      "startTime": 6661,
+      "endTime": 7396
+     },
+     {
+      "german": "Friedensordnung.",
+      "english": "",
+      "startTime": 7396,
+      "endTime": 8357
+     }
+    ],
+    "source": {
+     "start": 51.289,
+     "end": 59.957
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Er gefährdet das Leben unzähliger Bürgerinnen und Bürger der Ukraine – dem Brudervolk Russlands.",
+    "englishTranslation": "He is endangering the lives of countless citizens of Ukraine – Russia's brother nation.",
+    "startTime": 0,
+    "endTime": 6600,
+    "words": [
+     {
+      "german": "Er",
+      "english": "",
+      "startTime": 0,
+      "endTime": 174
+     },
+     {
+      "german": "gefährdet",
+      "english": "",
+      "startTime": 174,
+      "endTime": 759
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 759,
+      "endTime": 993
+     },
+     {
+      "german": "Leben",
+      "english": "",
+      "startTime": 993,
+      "endTime": 1344
+     },
+     {
+      "german": "unzähliger",
+      "english": "",
+      "startTime": 1344,
+      "endTime": 1987
+     },
+     {
+      "german": "Bürgerinnen",
+      "english": "",
+      "startTime": 1987,
+      "endTime": 2689
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2689,
+      "endTime": 2921
+     },
+     {
+      "german": "Bürger",
+      "english": "",
+      "startTime": 2921,
+      "endTime": 3332
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 3332,
+      "endTime": 3564
+     },
+     {
+      "german": "Ukraine",
+      "english": "",
+      "startTime": 3564,
+      "endTime": 4033
+     },
+     {
+      "german": "–",
+      "english": "",
+      "startTime": 4033,
+      "endTime": 4216
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 4216,
+      "endTime": 4583
+     },
+     {
+      "german": "Brudervolk",
+      "english": "",
+      "startTime": 4583,
+      "endTime": 5592
+     },
+     {
+      "german": "Russlands.",
+      "english": "",
+      "startTime": 5592,
+      "endTime": 6600
+     }
+    ],
+    "source": {
+     "start": 59.957,
+     "end": 66.557
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "All das geschieht nicht weit weg von uns, sondern hier, in Europa.",
+    "englishTranslation": "All of this is not happening far away from us, but here, in Europe.",
+    "startTime": 0,
+    "endTime": 4608,
+    "words": [
+     {
+      "german": "All",
+      "english": "",
+      "startTime": 0,
+      "endTime": 219
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 219,
+      "endTime": 438
+     },
+     {
+      "german": "geschieht",
+      "english": "",
+      "startTime": 438,
+      "endTime": 987
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 987,
+      "endTime": 1316
+     },
+     {
+      "german": "weit",
+      "english": "",
+      "startTime": 1316,
+      "endTime": 1591
+     },
+     {
+      "german": "weg",
+      "english": "",
+      "startTime": 1591,
+      "endTime": 1810
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 1810,
+      "endTime": 2030
+     },
+     {
+      "german": "uns,",
+      "english": "",
+      "startTime": 2030,
+      "endTime": 2304
+     },
+     {
+      "german": "sondern",
+      "english": "",
+      "startTime": 2304,
+      "endTime": 2956
+     },
+     {
+      "german": "hier,",
+      "english": "",
+      "startTime": 2956,
+      "endTime": 3447
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3447,
+      "endTime": 3691
+     },
+     {
+      "german": "Europa.",
+      "english": "",
+      "startTime": 3691,
+      "endTime": 4343
+     }
+    ],
+    "source": {
+     "start": 66.557,
+     "end": 71.166
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Gerade zwei Flugstunden von Berlin entfernt sitzen im Moment Familien in Luftschutzkellern.",
+    "englishTranslation": "Just two flight hours from Berlin, families are huddled in air raid shelters right now.",
+    "startTime": 0,
+    "endTime": 5496,
+    "words": [
+     {
+      "german": "Gerade",
+      "english": "",
+      "startTime": 0,
+      "endTime": 415
+     },
+     {
+      "german": "zwei",
+      "english": "",
+      "startTime": 415,
+      "endTime": 713
+     },
+     {
+      "german": "Flugstunden",
+      "english": "",
+      "startTime": 713,
+      "endTime": 1427
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 1427,
+      "endTime": 1665
+     },
+     {
+      "german": "Berlin",
+      "english": "",
+      "startTime": 1665,
+      "endTime": 2081
+     },
+     {
+      "german": "entfernt",
+      "english": "",
+      "startTime": 2081,
+      "endTime": 2615
+     },
+     {
+      "german": "sitzen",
+      "english": "",
+      "startTime": 2880,
+      "endTime": 3216
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 3216,
+      "endTime": 3359
+     },
+     {
+      "german": "Moment",
+      "english": "",
+      "startTime": 3359,
+      "endTime": 3695
+     },
+     {
+      "german": "Familien",
+      "english": "",
+      "startTime": 3695,
+      "endTime": 4128
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 4128,
+      "endTime": 4272
+     },
+     {
+      "german": "Luftschutzkellern.",
+      "english": "",
+      "startTime": 4272,
+      "endTime": 5183
+     }
+    ],
+    "source": {
+     "start": 71.166,
+     "end": 76.662
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Frauen, Männer und Kinder bangen um ihre Leben.",
+    "englishTranslation": "Women, men, and children are fearing for their lives.",
+    "startTime": 0,
+    "endTime": 3143,
+    "words": [
+     {
+      "german": "Frauen,",
+      "english": "",
+      "startTime": 0,
+      "endTime": 524
+     },
+     {
+      "german": "Männer",
+      "english": "",
+      "startTime": 524,
+      "endTime": 981
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 981,
+      "endTime": 1243
+     },
+     {
+      "german": "Kinder",
+      "english": "",
+      "startTime": 1243,
+      "endTime": 1701
+     },
+     {
+      "german": "bangen",
+      "english": "",
+      "startTime": 1701,
+      "endTime": 2160
+     },
+     {
+      "german": "um",
+      "english": "",
+      "startTime": 2160,
+      "endTime": 2356
+     },
+     {
+      "german": "ihre",
+      "english": "",
+      "startTime": 2356,
+      "endTime": 2684
+     },
+     {
+      "german": "Leben.",
+      "english": "",
+      "startTime": 2684,
+      "endTime": 3143
+     }
+    ],
+    "source": {
+     "start": 76.662,
+     "end": 79.805
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Ukrainerinnen und Ukrainer, bewaffnen sich, um ihre Heimat gegen eine Invasionsarmee zu verteidigen.",
+    "englishTranslation": "Ukrainians are arming themselves to defend their homeland against an invading army.",
+    "startTime": 0,
+    "endTime": 6998,
+    "words": [
+     {
+      "german": "Ukrainerinnen",
+      "english": "",
+      "startTime": 0,
+      "endTime": 832
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 832,
+      "endTime": 1070
+     },
+     {
+      "german": "Ukrainer,",
+      "english": "",
+      "startTime": 1070,
+      "endTime": 1664
+     },
+     {
+      "german": "bewaffnen",
+      "english": "",
+      "startTime": 1664,
+      "endTime": 2259
+     },
+     {
+      "german": "sich,",
+      "english": "",
+      "startTime": 2259,
+      "endTime": 2616
+     },
+     {
+      "german": "um",
+      "english": "",
+      "startTime": 2879,
+      "endTime": 3077
+     },
+     {
+      "german": "ihre",
+      "english": "",
+      "startTime": 3077,
+      "endTime": 3408
+     },
+     {
+      "german": "Heimat",
+      "english": "",
+      "startTime": 3408,
+      "endTime": 3872
+     },
+     {
+      "german": "gegen",
+      "english": "",
+      "startTime": 3872,
+      "endTime": 4268
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 4268,
+      "endTime": 4598
+     },
+     {
+      "german": "Invasionsarmee",
+      "english": "",
+      "startTime": 4598,
+      "endTime": 5590
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 5590,
+      "endTime": 5788
+     },
+     {
+      "german": "verteidigen.",
+      "english": "",
+      "startTime": 5788,
+      "endTime": 6648
+     }
+    ],
+    "source": {
+     "start": 79.805,
+     "end": 86.804
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#scholz-ukraine-2022-03",
+   "sk": "META",
+   "id": "scholz-ukraine-2022-03",
+   "title": "Scholz: Putin wird nicht gewinnen · Teil 3/7",
+   "englishTitle": "Olaf Scholz, Fernsehansprache, 24.02.2022",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Fernsehansprache des Bundeskanzlers zum russischen Angriff auf die Ukraine, 24.02.2022. Seite: https://www.bundesregierung.de/breg-de/mediathek/kanzler-scholz-ansprache-ukraine-2007834 · Video: https://video.bundesregierung.de/2022/02/24/bo2z8i-20220224-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 11,
+   "maxScore": 812,
+   "createdAt": "2026-12-08T11:34:0003.000Z",
+   "series": {
+    "id": "scholz-ukraine-2022",
+    "title": "Scholz: Putin wird nicht gewinnen",
+    "speaker": "Olaf Scholz",
+    "date": "24.02.2022",
+    "part": 3,
+    "parts": 7
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "In diesen schweren Stunden sind unsere Gedanken bei den tapferen Bürgerinnen und Bürgern der Ukraine.",
+    "englishTranslation": "In these difficult hours, our thoughts are with the brave people of Ukraine.",
+    "startTime": 0,
+    "endTime": 5337,
+    "words": [
+     {
+      "german": "In",
+      "english": "",
+      "startTime": 200,
+      "endTime": 325
+     },
+     {
+      "german": "diesen",
+      "english": "",
+      "startTime": 325,
+      "endTime": 614
+     },
+     {
+      "german": "schweren",
+      "english": "",
+      "startTime": 614,
+      "endTime": 989
+     },
+     {
+      "german": "Stunden",
+      "english": "",
+      "startTime": 989,
+      "endTime": 1322
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 1322,
+      "endTime": 1528
+     },
+     {
+      "german": "unsere",
+      "english": "",
+      "startTime": 1528,
+      "endTime": 1819
+     },
+     {
+      "german": "Gedanken",
+      "english": "",
+      "startTime": 1819,
+      "endTime": 2194
+     },
+     {
+      "german": "bei",
+      "english": "",
+      "startTime": 2194,
+      "endTime": 2426
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 2426,
+      "endTime": 2659
+     },
+     {
+      "german": "tapferen",
+      "english": "",
+      "startTime": 2659,
+      "endTime": 3183
+     },
+     {
+      "german": "Bürgerinnen",
+      "english": "",
+      "startTime": 3183,
+      "endTime": 3882
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3882,
+      "endTime": 4114
+     },
+     {
+      "german": "Bürgern",
+      "english": "",
+      "startTime": 4114,
+      "endTime": 4581
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 4581,
+      "endTime": 4813
+     },
+     {
+      "german": "Ukraine.",
+      "english": "",
+      "startTime": 4813,
+      "endTime": 5337
+     }
+    ],
+    "source": {
+     "start": 87.789,
+     "end": 93.127
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Ich habe Präsident Selenskyj heute Morgen in einem Telefonat gesagt:",
+    "englishTranslation": "I told President Zelenskyy this morning in a phone call:",
+    "startTime": 0,
+    "endTime": 4031,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 0,
+      "endTime": 218
+     },
+     {
+      "german": "habe",
+      "english": "",
+      "startTime": 218,
+      "endTime": 490
+     },
+     {
+      "german": "Präsident",
+      "english": "",
+      "startTime": 490,
+      "endTime": 1038
+     },
+     {
+      "german": "Selenskyj",
+      "english": "",
+      "startTime": 1038,
+      "endTime": 1584
+     },
+     {
+      "german": "heute",
+      "english": "",
+      "startTime": 1584,
+      "endTime": 1911
+     },
+     {
+      "german": "Morgen",
+      "english": "",
+      "startTime": 1911,
+      "endTime": 2294
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2294,
+      "endTime": 2457
+     },
+     {
+      "german": "einem",
+      "english": "",
+      "startTime": 2457,
+      "endTime": 2785
+     },
+     {
+      "german": "Telefonat",
+      "english": "",
+      "startTime": 2785,
+      "endTime": 3331
+     },
+     {
+      "german": "gesagt:",
+      "english": "",
+      "startTime": 3331,
+      "endTime": 3768
+     }
+    ],
+    "source": {
+     "start": 93.127,
+     "end": 97.158
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Das ukrainische Volk und seine frei gewählte Regierung haben unsere volle Solidarität.",
+    "englishTranslation": "The Ukrainian people and their freely elected government have our full solidarity.",
+    "startTime": 0,
+    "endTime": 5845,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 0,
+      "endTime": 231
+     },
+     {
+      "german": "ukrainische",
+      "english": "",
+      "startTime": 231,
+      "endTime": 929
+     },
+     {
+      "german": "Volk",
+      "english": "",
+      "startTime": 929,
+      "endTime": 1218
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1218,
+      "endTime": 1450
+     },
+     {
+      "german": "seine",
+      "english": "",
+      "startTime": 1450,
+      "endTime": 1798
+     },
+     {
+      "german": "frei",
+      "english": "",
+      "startTime": 1798,
+      "endTime": 2088
+     },
+     {
+      "german": "gewählte",
+      "english": "",
+      "startTime": 2088,
+      "endTime": 2611
+     },
+     {
+      "german": "Regierung",
+      "english": "",
+      "startTime": 2611,
+      "endTime": 3191
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 3191,
+      "endTime": 3623
+     },
+     {
+      "german": "unsere",
+      "english": "",
+      "startTime": 3623,
+      "endTime": 4128
+     },
+     {
+      "german": "volle",
+      "english": "",
+      "startTime": 4128,
+      "endTime": 4560
+     },
+     {
+      "german": "Solidarität.",
+      "english": "",
+      "startTime": 4560,
+      "endTime": 5495
+     }
+    ],
+    "source": {
+     "start": 97.158,
+     "end": 103.004
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Diese Verletzung der Souveränität der Ukraine durch Russland werden wir nicht hinnehmen.",
+    "englishTranslation": "We will not accept this violation of Ukraine's sovereignty by Russia.",
+    "startTime": 0,
+    "endTime": 5349,
+    "words": [
+     {
+      "german": "Diese",
+      "english": "",
+      "startTime": 200,
+      "endTime": 501
+     },
+     {
+      "german": "Verletzung",
+      "english": "",
+      "startTime": 501,
+      "endTime": 1055
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1055,
+      "endTime": 1256
+     },
+     {
+      "german": "Souveränität",
+      "english": "",
+      "startTime": 1256,
+      "endTime": 1911
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1911,
+      "endTime": 2112
+     },
+     {
+      "german": "Ukraine",
+      "english": "",
+      "startTime": 2112,
+      "endTime": 2515
+     },
+     {
+      "german": "durch",
+      "english": "",
+      "startTime": 2515,
+      "endTime": 2817
+     },
+     {
+      "german": "Russland",
+      "english": "",
+      "startTime": 2817,
+      "endTime": 3271
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 3584,
+      "endTime": 3938
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 3938,
+      "endTime": 4140
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 4140,
+      "endTime": 4444
+     },
+     {
+      "german": "hinnehmen.",
+      "english": "",
+      "startTime": 4444,
+      "endTime": 5000
+     }
+    ],
+    "source": {
+     "start": 103.459,
+     "end": 108.809
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Mit dem Angriff auf die Ukraine will Präsident Putin die Zeit zurückdrehen.",
+    "englishTranslation": "With the attack on Ukraine, President Putin wants to turn back the clock.",
+    "startTime": 0,
+    "endTime": 5733,
+    "words": [
+     {
+      "german": "Mit",
+      "english": "",
+      "startTime": 200,
+      "endTime": 472
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 472,
+      "endTime": 746
+     },
+     {
+      "german": "Angriff",
+      "english": "",
+      "startTime": 746,
+      "endTime": 1291
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 1291,
+      "endTime": 1564
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1564,
+      "endTime": 1837
+     },
+     {
+      "german": "Ukraine",
+      "english": "",
+      "startTime": 1837,
+      "endTime": 2382
+     },
+     {
+      "german": "will",
+      "english": "",
+      "startTime": 2382,
+      "endTime": 2722
+     },
+     {
+      "german": "Präsident",
+      "english": "",
+      "startTime": 2722,
+      "endTime": 3405
+     },
+     {
+      "german": "Putin",
+      "english": "",
+      "startTime": 3405,
+      "endTime": 3814
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 3814,
+      "endTime": 4087
+     },
+     {
+      "german": "Zeit",
+      "english": "",
+      "startTime": 4087,
+      "endTime": 4427
+     },
+     {
+      "german": "zurückdrehen.",
+      "english": "",
+      "startTime": 4427,
+      "endTime": 5383
+     }
+    ],
+    "source": {
+     "start": 108.886,
+     "end": 114.619
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Aber es gibt kein Zurück in die Zeit des 19. Jahrhunderts,",
+    "englishTranslation": "But there is no going back to the 19th century,",
+    "startTime": 0,
+    "endTime": 3053,
+    "words": [
+     {
+      "german": "Aber",
+      "english": "",
+      "startTime": 200,
+      "endTime": 442
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 442,
+      "endTime": 587
+     },
+     {
+      "german": "gibt",
+      "english": "",
+      "startTime": 587,
+      "endTime": 829
+     },
+     {
+      "german": "kein",
+      "english": "",
+      "startTime": 829,
+      "endTime": 1070
+     },
+     {
+      "german": "Zurück",
+      "english": "",
+      "startTime": 1070,
+      "endTime": 1409
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1409,
+      "endTime": 1554
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1554,
+      "endTime": 1747
+     },
+     {
+      "german": "Zeit",
+      "english": "",
+      "startTime": 1747,
+      "endTime": 1989
+     },
+     {
+      "german": "des",
+      "english": "",
+      "startTime": 1989,
+      "endTime": 2183
+     },
+     {
+      "german": "19.",
+      "english": "",
+      "startTime": 2183,
+      "endTime": 2376
+     },
+     {
+      "german": "Jahrhunderts,",
+      "english": "",
+      "startTime": 2376,
+      "endTime": 3053
+     }
+    ],
+    "source": {
+     "start": 114.936,
+     "end": 117.989
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "als Großmächte über die Köpfe kleinerer Staaten hinweg entschieden.",
+    "englishTranslation": "when great powers decided over the heads of smaller nations.",
+    "startTime": 0,
+    "endTime": 4031,
+    "words": [
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 0,
+      "endTime": 236
+     },
+     {
+      "german": "Großmächte",
+      "english": "",
+      "startTime": 236,
+      "endTime": 888
+     },
+     {
+      "german": "über",
+      "english": "",
+      "startTime": 888,
+      "endTime": 1185
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1185,
+      "endTime": 1423
+     },
+     {
+      "german": "Köpfe",
+      "english": "",
+      "startTime": 1423,
+      "endTime": 1778
+     },
+     {
+      "german": "kleinerer",
+      "english": "",
+      "startTime": 1778,
+      "endTime": 2372
+     },
+     {
+      "german": "Staaten",
+      "english": "",
+      "startTime": 2372,
+      "endTime": 2845
+     },
+     {
+      "german": "hinweg",
+      "english": "",
+      "startTime": 2845,
+      "endTime": 3260
+     },
+     {
+      "german": "entschieden.",
+      "english": "",
+      "startTime": 3260,
+      "endTime": 4031
+     }
+    ],
+    "source": {
+     "start": 117.989,
+     "end": 122.021
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Es gibt kein Zurück in die Zeit des Kalten Krieges,",
+    "englishTranslation": "There is no going back to the time of the Cold War,",
+    "startTime": 0,
+    "endTime": 3191,
+    "words": [
+     {
+      "german": "Es",
+      "english": "",
+      "startTime": 0,
+      "endTime": 183
+     },
+     {
+      "german": "gibt",
+      "english": "",
+      "startTime": 183,
+      "endTime": 490
+     },
+     {
+      "german": "kein",
+      "english": "",
+      "startTime": 490,
+      "endTime": 798
+     },
+     {
+      "german": "Zurück",
+      "english": "",
+      "startTime": 798,
+      "endTime": 1227
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1227,
+      "endTime": 1411
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1411,
+      "endTime": 1656
+     },
+     {
+      "german": "Zeit",
+      "english": "",
+      "startTime": 1656,
+      "endTime": 1963
+     },
+     {
+      "german": "des",
+      "english": "",
+      "startTime": 1963,
+      "endTime": 2209
+     },
+     {
+      "german": "Kalten",
+      "english": "",
+      "startTime": 2209,
+      "endTime": 2638
+     },
+     {
+      "german": "Krieges,",
+      "english": "",
+      "startTime": 2638,
+      "endTime": 3191
+     }
+    ],
+    "source": {
+     "start": 122.021,
+     "end": 125.212
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "als Supermächte die Welt unter sich aufteilten in Einflusszonen.",
+    "englishTranslation": "when superpowers divided the world among themselves into spheres of influence.",
+    "startTime": 0,
+    "endTime": 4222,
+    "words": [
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 0,
+      "endTime": 259
+     },
+     {
+      "german": "Supermächte",
+      "english": "",
+      "startTime": 259,
+      "endTime": 1039
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1039,
+      "endTime": 1298
+     },
+     {
+      "german": "Welt",
+      "english": "",
+      "startTime": 1298,
+      "endTime": 1623
+     },
+     {
+      "german": "unter",
+      "english": "",
+      "startTime": 1623,
+      "endTime": 2013
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 2013,
+      "endTime": 2338
+     },
+     {
+      "german": "aufteilten",
+      "english": "",
+      "startTime": 2338,
+      "endTime": 3053
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3053,
+      "endTime": 3248
+     },
+     {
+      "german": "Einflusszonen.",
+      "english": "",
+      "startTime": 3248,
+      "endTime": 4222
+     }
+    ],
+    "source": {
+     "start": 125.212,
+     "end": 129.435
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Und es gibt auch kein Zurück in die Zeit vor 1989. Damals erkämpften",
+    "englishTranslation": "And there is no going back to the time before 1989. Back then,",
+    "startTime": 0,
+    "endTime": 5001,
+    "words": [
+     {
+      "german": "Und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 316
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 316,
+      "endTime": 552
+     },
+     {
+      "german": "gibt",
+      "english": "",
+      "startTime": 552,
+      "endTime": 948
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 948,
+      "endTime": 1343
+     },
+     {
+      "german": "kein",
+      "english": "",
+      "startTime": 1343,
+      "endTime": 1739
+     },
+     {
+      "german": "Zurück",
+      "english": "",
+      "startTime": 1739,
+      "endTime": 2293
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2293,
+      "endTime": 2530
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2530,
+      "endTime": 2846
+     },
+     {
+      "german": "Zeit",
+      "english": "",
+      "startTime": 2846,
+      "endTime": 3240
+     },
+     {
+      "german": "vor",
+      "english": "",
+      "startTime": 3240,
+      "endTime": 3557
+     },
+     {
+      "german": "1989.",
+      "english": "",
+      "startTime": 3557,
+      "endTime": 4032
+     },
+     {
+      "german": "Damals",
+      "english": "",
+      "startTime": 4032,
+      "endTime": 4408
+     },
+     {
+      "german": "erkämpften",
+      "english": "",
+      "startTime": 4408,
+      "endTime": 5001
+     }
+    ],
+    "source": {
+     "start": 129.435,
+     "end": 134.436
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "die Bürgerinnen und Bürger in Mittel- und Osteuropa sich ihre Freiheit und Demokratie.",
+    "englishTranslation": "the people of Central and Eastern Europe fought for their freedom and democracy.",
+    "startTime": 0,
+    "endTime": 4790,
+    "words": [
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 215
+     },
+     {
+      "german": "Bürgerinnen",
+      "english": "",
+      "startTime": 215,
+      "endTime": 860
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 860,
+      "endTime": 1075
+     },
+     {
+      "german": "Bürger",
+      "english": "",
+      "startTime": 1075,
+      "endTime": 1453
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1453,
+      "endTime": 1614
+     },
+     {
+      "german": "Mittel-",
+      "english": "",
+      "startTime": 1614,
+      "endTime": 2044
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2044,
+      "endTime": 2260
+     },
+     {
+      "german": "Osteuropa",
+      "english": "",
+      "startTime": 2260,
+      "endTime": 2799
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 2799,
+      "endTime": 3084
+     },
+     {
+      "german": "ihre",
+      "english": "",
+      "startTime": 3084,
+      "endTime": 3367
+     },
+     {
+      "german": "Freiheit",
+      "english": "",
+      "startTime": 3367,
+      "endTime": 3879
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3879,
+      "endTime": 4108
+     },
+     {
+      "german": "Demokratie.",
+      "english": "",
+      "startTime": 4108,
+      "endTime": 4790
+     }
+    ],
+    "source": {
+     "start": 134.436,
+     "end": 139.227
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#scholz-ukraine-2022-04",
+   "sk": "META",
+   "id": "scholz-ukraine-2022-04",
+   "title": "Scholz: Putin wird nicht gewinnen · Teil 4/7",
+   "englishTitle": "Olaf Scholz, Fernsehansprache, 24.02.2022",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Fernsehansprache des Bundeskanzlers zum russischen Angriff auf die Ukraine, 24.02.2022. Seite: https://www.bundesregierung.de/breg-de/mediathek/kanzler-scholz-ansprache-ukraine-2007834 · Video: https://video.bundesregierung.de/2022/02/24/bo2z8i-20220224-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 638,
+   "createdAt": "2026-12-08T11:34:0004.000Z",
+   "series": {
+    "id": "scholz-ukraine-2022",
+    "title": "Scholz: Putin wird nicht gewinnen",
+    "speaker": "Olaf Scholz",
+    "date": "24.02.2022",
+    "part": 4,
+    "parts": 7
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Auch in unserem Land.",
+    "englishTranslation": "In our country as well.",
+    "startTime": 0,
+    "endTime": 1728,
+    "words": [
+     {
+      "german": "Auch",
+      "english": "",
+      "startTime": 0,
+      "endTime": 393
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 393,
+      "endTime": 627
+     },
+     {
+      "german": "unserem",
+      "english": "",
+      "startTime": 627,
+      "endTime": 1257
+     },
+     {
+      "german": "Land.",
+      "english": "",
+      "startTime": 1257,
+      "endTime": 1728
+     }
+    ],
+    "source": {
+     "start": 139.227,
+     "end": 140.955
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Und in der Ukraine.",
+    "englishTranslation": "And in Ukraine.",
+    "startTime": 0,
+    "endTime": 1727,
+    "words": [
+     {
+      "german": "Und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 292
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 292,
+      "endTime": 512
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 512,
+      "endTime": 805
+     },
+     {
+      "german": "Ukraine.",
+      "english": "",
+      "startTime": 805,
+      "endTime": 1464
+     }
+    ],
+    "source": {
+     "start": 140.955,
+     "end": 142.683
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Deshalb haben wir Präsident Putin wieder und wieder vor einem Krieg gegen die Ukraine gewarnt.",
+    "englishTranslation": "That is why we have warned President Putin again and again against a war against Ukraine.",
+    "startTime": 0,
+    "endTime": 5687,
+    "words": [
+     {
+      "german": "Deshalb",
+      "english": "",
+      "startTime": 0,
+      "endTime": 473
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 473,
+      "endTime": 826
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 826,
+      "endTime": 1063
+     },
+     {
+      "german": "Präsident",
+      "english": "",
+      "startTime": 1063,
+      "endTime": 1653
+     },
+     {
+      "german": "Putin",
+      "english": "",
+      "startTime": 1653,
+      "endTime": 2009
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 2009,
+      "endTime": 2421
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2421,
+      "endTime": 2658
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 2658,
+      "endTime": 3072
+     },
+     {
+      "german": "vor",
+      "english": "",
+      "startTime": 3072,
+      "endTime": 3314
+     },
+     {
+      "german": "einem",
+      "english": "",
+      "startTime": 3314,
+      "endTime": 3680
+     },
+     {
+      "german": "Krieg",
+      "english": "",
+      "startTime": 3680,
+      "endTime": 4045
+     },
+     {
+      "german": "gegen",
+      "english": "",
+      "startTime": 4045,
+      "endTime": 4409
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 4409,
+      "endTime": 4653
+     },
+     {
+      "german": "Ukraine",
+      "english": "",
+      "startTime": 4653,
+      "endTime": 5140
+     },
+     {
+      "german": "gewarnt.",
+      "english": "",
+      "startTime": 5140,
+      "endTime": 5687
+     }
+    ],
+    "source": {
+     "start": 142.683,
+     "end": 148.37
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Noch vor einer Woche habe ich persönlich mehrere Stunden mit ihm im Kreml diskutiert und ihm klar gesagt:",
+    "englishTranslation": "Just a week ago, I personally spent several hours with him in the Kremlin and told him clearly:",
+    "startTime": 0,
+    "endTime": 6263,
+    "words": [
+     {
+      "german": "Noch",
+      "english": "",
+      "startTime": 0,
+      "endTime": 319
+     },
+     {
+      "german": "vor",
+      "english": "",
+      "startTime": 319,
+      "endTime": 575
+     },
+     {
+      "german": "einer",
+      "english": "",
+      "startTime": 575,
+      "endTime": 960
+     },
+     {
+      "german": "Woche",
+      "english": "",
+      "startTime": 960,
+      "endTime": 1343
+     },
+     {
+      "german": "habe",
+      "english": "",
+      "startTime": 1343,
+      "endTime": 1663
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 1663,
+      "endTime": 1918
+     },
+     {
+      "german": "persönlich",
+      "english": "",
+      "startTime": 1918,
+      "endTime": 2622
+     },
+     {
+      "german": "mehrere",
+      "english": "",
+      "startTime": 2622,
+      "endTime": 3134
+     },
+     {
+      "german": "Stunden",
+      "english": "",
+      "startTime": 3134,
+      "endTime": 3646
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 3646,
+      "endTime": 3860
+     },
+     {
+      "german": "ihm",
+      "english": "",
+      "startTime": 3860,
+      "endTime": 4073
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 4073,
+      "endTime": 4234
+     },
+     {
+      "german": "Kreml",
+      "english": "",
+      "startTime": 4234,
+      "endTime": 4555
+     },
+     {
+      "german": "diskutiert",
+      "english": "",
+      "startTime": 4555,
+      "endTime": 5141
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 5141,
+      "endTime": 5355
+     },
+     {
+      "german": "ihm",
+      "english": "",
+      "startTime": 5355,
+      "endTime": 5569
+     },
+     {
+      "german": "klar",
+      "english": "",
+      "startTime": 5569,
+      "endTime": 5836
+     },
+     {
+      "german": "gesagt:",
+      "english": "",
+      "startTime": 5836,
+      "endTime": 6263
+     }
+    ],
+    "source": {
+     "start": 148.37,
+     "end": 154.634
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Dieser Krieg wäre ein schwerer Fehler.",
+    "englishTranslation": "This war would be a grave mistake.",
+    "startTime": 0,
+    "endTime": 2567,
+    "words": [
+     {
+      "german": "Dieser",
+      "english": "",
+      "startTime": 0,
+      "endTime": 461
+     },
+     {
+      "german": "Krieg",
+      "english": "",
+      "startTime": 461,
+      "endTime": 856
+     },
+     {
+      "german": "wäre",
+      "english": "",
+      "startTime": 856,
+      "endTime": 1185
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 1185,
+      "endTime": 1448
+     },
+     {
+      "german": "schwerer",
+      "english": "",
+      "startTime": 1448,
+      "endTime": 2040
+     },
+     {
+      "german": "Fehler.",
+      "english": "",
+      "startTime": 2040,
+      "endTime": 2567
+     }
+    ],
+    "source": {
+     "start": 154.634,
+     "end": 157.201
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Er würde damit auch dem russischen Volk und der Zukunft seines eigenen Landes schweren Schaden zufügen.",
+    "englishTranslation": "It would cause severe harm to the Russian people as well and to the future of his own country.",
+    "startTime": 0,
+    "endTime": 6336,
+    "words": [
+     {
+      "german": "Er",
+      "english": "",
+      "startTime": 0,
+      "endTime": 195
+     },
+     {
+      "german": "würde",
+      "english": "",
+      "startTime": 195,
+      "endTime": 588
+     },
+     {
+      "german": "damit",
+      "english": "",
+      "startTime": 588,
+      "endTime": 980
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 980,
+      "endTime": 1307
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 1307,
+      "endTime": 1569
+     },
+     {
+      "german": "russischen",
+      "english": "",
+      "startTime": 1569,
+      "endTime": 2290
+     },
+     {
+      "german": "Volk",
+      "english": "",
+      "startTime": 2290,
+      "endTime": 2617
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2617,
+      "endTime": 2849
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2849,
+      "endTime": 3081
+     },
+     {
+      "german": "Zukunft",
+      "english": "",
+      "startTime": 3081,
+      "endTime": 3546
+     },
+     {
+      "german": "seines",
+      "english": "",
+      "startTime": 3546,
+      "endTime": 3954
+     },
+     {
+      "german": "eigenen",
+      "english": "",
+      "startTime": 3954,
+      "endTime": 4418
+     },
+     {
+      "german": "Landes",
+      "english": "",
+      "startTime": 4418,
+      "endTime": 4825
+     },
+     {
+      "german": "schweren",
+      "english": "",
+      "startTime": 4825,
+      "endTime": 5348
+     },
+     {
+      "german": "Schaden",
+      "english": "",
+      "startTime": 5348,
+      "endTime": 5813
+     },
+     {
+      "german": "zufügen.",
+      "english": "",
+      "startTime": 5813,
+      "endTime": 6336
+     }
+    ],
+    "source": {
+     "start": 157.201,
+     "end": 163.537
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Präsident Putin hat all die Warnungen und Bemühungen um einen diplomatischen Ausweg in den Wind geschlagen.",
+    "englishTranslation": "President Putin has dismissed all the warnings and diplomatic efforts.",
+    "startTime": 0,
+    "endTime": 6998,
+    "words": [
+     {
+      "german": "Präsident",
+      "english": "",
+      "startTime": 0,
+      "endTime": 710
+     },
+     {
+      "german": "Putin",
+      "english": "",
+      "startTime": 710,
+      "endTime": 1138
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 1138,
+      "endTime": 1421
+     },
+     {
+      "german": "all",
+      "english": "",
+      "startTime": 1421,
+      "endTime": 1705
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1705,
+      "endTime": 1990
+     },
+     {
+      "german": "Warnungen",
+      "english": "",
+      "startTime": 1990,
+      "endTime": 2701
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2701,
+      "endTime": 2985
+     },
+     {
+      "german": "Bemühungen",
+      "english": "",
+      "startTime": 2985,
+      "endTime": 3768
+     },
+     {
+      "german": "um",
+      "english": "",
+      "startTime": 3768,
+      "endTime": 3924
+     },
+     {
+      "german": "einen",
+      "english": "",
+      "startTime": 3924,
+      "endTime": 4239
+     },
+     {
+      "german": "diplomatischen",
+      "english": "",
+      "startTime": 4239,
+      "endTime": 5025
+     },
+     {
+      "german": "Ausweg",
+      "english": "",
+      "startTime": 5025,
+      "endTime": 5391
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 5391,
+      "endTime": 5549
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 5549,
+      "endTime": 5758
+     },
+     {
+      "german": "Wind",
+      "english": "",
+      "startTime": 5758,
+      "endTime": 6019
+     },
+     {
+      "german": "geschlagen.",
+      "english": "",
+      "startTime": 6019,
+      "endTime": 6649
+     }
+    ],
+    "source": {
+     "start": 163.537,
+     "end": 170.536
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Er allein, nicht das russische Volk, hat sich für diesen Krieg entschieden.",
+    "englishTranslation": "He alone, not the Russian people, has chosen this war.",
+    "startTime": 0,
+    "endTime": 5646,
+    "words": [
+     {
+      "german": "Er",
+      "english": "",
+      "startTime": 199,
+      "endTime": 414
+     },
+     {
+      "german": "allein,",
+      "english": "",
+      "startTime": 414,
+      "endTime": 987
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 987,
+      "endTime": 1418
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 1418,
+      "endTime": 1704
+     },
+     {
+      "german": "russische",
+      "english": "",
+      "startTime": 1704,
+      "endTime": 2421
+     },
+     {
+      "german": "Volk,",
+      "english": "",
+      "startTime": 2421,
+      "endTime": 2852
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 2852,
+      "endTime": 3138
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 3138,
+      "endTime": 3496
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 3496,
+      "endTime": 3783
+     },
+     {
+      "german": "diesen",
+      "english": "",
+      "startTime": 3783,
+      "endTime": 4284
+     },
+     {
+      "german": "Krieg",
+      "english": "",
+      "startTime": 4284,
+      "endTime": 4715
+     },
+     {
+      "german": "entschieden.",
+      "english": "",
+      "startTime": 4715,
+      "endTime": 5646
+     }
+    ],
+    "source": {
+     "start": 170.614,
+     "end": 176.261
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Er allein trägt dafür die volle Verantwortung.",
+    "englishTranslation": "He alone bears full responsibility for it.",
+    "startTime": 0,
+    "endTime": 3456,
+    "words": [
+     {
+      "german": "Er",
+      "english": "",
+      "startTime": 0,
+      "endTime": 204
+     },
+     {
+      "german": "allein",
+      "english": "",
+      "startTime": 204,
+      "endTime": 679
+     },
+     {
+      "german": "trägt",
+      "english": "",
+      "startTime": 679,
+      "endTime": 1087
+     },
+     {
+      "german": "dafür",
+      "english": "",
+      "startTime": 1087,
+      "endTime": 1495
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1495,
+      "endTime": 1765
+     },
+     {
+      "german": "volle",
+      "english": "",
+      "startTime": 1765,
+      "endTime": 2174
+     },
+     {
+      "german": "Verantwortung.",
+      "english": "",
+      "startTime": 2174,
+      "endTime": 3193
+     }
+    ],
+    "source": {
+     "start": 176.261,
+     "end": 179.718
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Dieser Krieg ist Putins Krieg.",
+    "englishTranslation": "This war is Putin's war.",
+    "startTime": 0,
+    "endTime": 3230,
+    "words": [
+     {
+      "german": "Dieser",
+      "english": "",
+      "startTime": 0,
+      "endTime": 650
+     },
+     {
+      "german": "Krieg",
+      "english": "",
+      "startTime": 650,
+      "endTime": 1207
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 1207,
+      "endTime": 1579
+     },
+     {
+      "german": "Putins",
+      "english": "",
+      "startTime": 1579,
+      "endTime": 2230
+     },
+     {
+      "german": "Krieg.",
+      "english": "",
+      "startTime": 2230,
+      "endTime": 2880
+     }
+    ],
+    "source": {
+     "start": 179.718,
+     "end": 182.948
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#scholz-ukraine-2022-05",
+   "sk": "META",
+   "id": "scholz-ukraine-2022-05",
+   "title": "Scholz: Putin wird nicht gewinnen · Teil 5/7",
+   "englishTitle": "Olaf Scholz, Fernsehansprache, 24.02.2022",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Fernsehansprache des Bundeskanzlers zum russischen Angriff auf die Ukraine, 24.02.2022. Seite: https://www.bundesregierung.de/breg-de/mediathek/kanzler-scholz-ansprache-ukraine-2007834 · Video: https://video.bundesregierung.de/2022/02/24/bo2z8i-20220224-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 859,
+   "createdAt": "2026-12-08T11:34:0005.000Z",
+   "series": {
+    "id": "scholz-ukraine-2022",
+    "title": "Scholz: Putin wird nicht gewinnen",
+    "speaker": "Olaf Scholz",
+    "date": "24.02.2022",
+    "part": 5,
+    "parts": 7
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Abermals appelliere ich mit allem Nachdruck an Präsident Putin: Stellen Sie die Kampfhandlungen unverzüglich ein!",
+    "englishTranslation": "Once again, I urge President Putin in the strongest terms: cease military operations immediately!",
+    "startTime": 0,
+    "endTime": 7203,
+    "words": [
+     {
+      "german": "Abermals",
+      "english": "",
+      "startTime": 199,
+      "endTime": 742
+     },
+     {
+      "german": "appelliere",
+      "english": "",
+      "startTime": 742,
+      "endTime": 1405
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 1405,
+      "endTime": 1647
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 1647,
+      "endTime": 1888
+     },
+     {
+      "german": "allem",
+      "english": "",
+      "startTime": 1888,
+      "endTime": 2251
+     },
+     {
+      "german": "Nachdruck",
+      "english": "",
+      "startTime": 2251,
+      "endTime": 2853
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 2853,
+      "endTime": 3034
+     },
+     {
+      "german": "Präsident",
+      "english": "",
+      "startTime": 3034,
+      "endTime": 3637
+     },
+     {
+      "german": "Putin:",
+      "english": "",
+      "startTime": 3637,
+      "endTime": 4060
+     },
+     {
+      "german": "Stellen",
+      "english": "",
+      "startTime": 4323,
+      "endTime": 4784
+     },
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 4784,
+      "endTime": 5014
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 5014,
+      "endTime": 5245
+     },
+     {
+      "german": "Kampfhandlungen",
+      "english": "",
+      "startTime": 5245,
+      "endTime": 6167
+     },
+     {
+      "german": "unverzüglich",
+      "english": "",
+      "startTime": 6167,
+      "endTime": 6915
+     },
+     {
+      "german": "ein!",
+      "english": "",
+      "startTime": 6915,
+      "endTime": 7203
+     }
+    ],
+    "source": {
+     "start": 183.746,
+     "end": 190.95
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Ziehen Sie die russischen Truppen aus der Ukraine zurück!",
+    "englishTranslation": "Withdraw Russian troops from Ukraine!",
+    "startTime": 0,
+    "endTime": 2880,
+    "words": [
+     {
+      "german": "Ziehen",
+      "english": "",
+      "startTime": 0,
+      "endTime": 348
+     },
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 348,
+      "endTime": 546
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 546,
+      "endTime": 745
+     },
+     {
+      "german": "russischen",
+      "english": "",
+      "startTime": 745,
+      "endTime": 1291
+     },
+     {
+      "german": "Truppen",
+      "english": "",
+      "startTime": 1291,
+      "endTime": 1688
+     },
+     {
+      "german": "aus",
+      "english": "",
+      "startTime": 1688,
+      "endTime": 1887
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1887,
+      "endTime": 2086
+     },
+     {
+      "german": "Ukraine",
+      "english": "",
+      "startTime": 2086,
+      "endTime": 2483
+     },
+     {
+      "german": "zurück!",
+      "english": "",
+      "startTime": 2483,
+      "endTime": 2880
+     }
+    ],
+    "source": {
+     "start": 190.95,
+     "end": 193.83
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Widerrufen Sie die völkerrechtswidrige Anerkennung der Gebiete Donezk und Luhansk!",
+    "englishTranslation": "Revoke the illegal recognition under international law of the Donetzk and Luhansk regions!",
+    "startTime": 0,
+    "endTime": 5758,
+    "words": [
+     {
+      "german": "Widerrufen",
+      "english": "",
+      "startTime": 0,
+      "endTime": 620
+     },
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 620,
+      "endTime": 846
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 846,
+      "endTime": 1072
+     },
+     {
+      "german": "völkerrechtswidrige",
+      "english": "",
+      "startTime": 1072,
+      "endTime": 2201
+     },
+     {
+      "german": "Anerkennung",
+      "english": "",
+      "startTime": 2201,
+      "endTime": 2879
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2879,
+      "endTime": 3239
+     },
+     {
+      "german": "Gebiete",
+      "english": "",
+      "startTime": 3239,
+      "endTime": 3959
+     },
+     {
+      "german": "Donezk",
+      "english": "",
+      "startTime": 3959,
+      "endTime": 4588
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4588,
+      "endTime": 4948
+     },
+     {
+      "german": "Luhansk!",
+      "english": "",
+      "startTime": 4948,
+      "endTime": 5758
+     }
+    ],
+    "source": {
+     "start": 193.83,
+     "end": 199.589
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Bis zuletzt haben wir in der internationalen Gemeinschaft auf Dialog gesetzt und das Gespräch mit Moskau gesucht.",
+    "englishTranslation": "Until the very end, we have relied on dialogue within the international community and sought talks with Moscow.",
+    "startTime": 0,
+    "endTime": 6646,
+    "words": [
+     {
+      "german": "Bis",
+      "english": "",
+      "startTime": 0,
+      "endTime": 199
+     },
+     {
+      "german": "zuletzt",
+      "english": "",
+      "startTime": 199,
+      "endTime": 596
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 596,
+      "endTime": 894
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 894,
+      "endTime": 1092
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1092,
+      "endTime": 1241
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1241,
+      "endTime": 1439
+     },
+     {
+      "german": "internationalen",
+      "english": "",
+      "startTime": 1439,
+      "endTime": 2234
+     },
+     {
+      "german": "Gemeinschaft",
+      "english": "",
+      "startTime": 2234,
+      "endTime": 2879
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 3192,
+      "endTime": 3438
+     },
+     {
+      "german": "Dialog",
+      "english": "",
+      "startTime": 3438,
+      "endTime": 3871
+     },
+     {
+      "german": "gesetzt",
+      "english": "",
+      "startTime": 3871,
+      "endTime": 4364
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4364,
+      "endTime": 4610
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 4610,
+      "endTime": 4858
+     },
+     {
+      "german": "Gespräch",
+      "english": "",
+      "startTime": 4858,
+      "endTime": 5413
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 5413,
+      "endTime": 5659
+     },
+     {
+      "german": "Moskau",
+      "english": "",
+      "startTime": 5659,
+      "endTime": 6092
+     },
+     {
+      "german": "gesucht.",
+      "english": "",
+      "startTime": 6092,
+      "endTime": 6646
+     }
+    ],
+    "source": {
+     "start": 199.589,
+     "end": 206.236
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Wir hatten Hoffnungen, aber wir waren nicht naiv.",
+    "englishTranslation": "We had hopes, but we were not naive.",
+    "startTime": 0,
+    "endTime": 3959,
+    "words": [
+     {
+      "german": "Wir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 317
+     },
+     {
+      "german": "hatten",
+      "english": "",
+      "startTime": 317,
+      "endTime": 871
+     },
+     {
+      "german": "Hoffnungen,",
+      "english": "",
+      "startTime": 871,
+      "endTime": 1820
+     },
+     {
+      "german": "aber",
+      "english": "",
+      "startTime": 1820,
+      "endTime": 2217
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 2217,
+      "endTime": 2534
+     },
+     {
+      "german": "waren",
+      "english": "",
+      "startTime": 2534,
+      "endTime": 3009
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 3009,
+      "endTime": 3484
+     },
+     {
+      "german": "naiv.",
+      "english": "",
+      "startTime": 3484,
+      "endTime": 3959
+     }
+    ],
+    "source": {
+     "start": 206.236,
+     "end": 210.195
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Deshalb haben wir uns parallel auf diesen Ernstfall vorbereitet.",
+    "englishTranslation": "That is why we prepared ourselves in parallel for this serious contingency.",
+    "startTime": 0,
+    "endTime": 5400,
+    "words": [
+     {
+      "german": "Deshalb",
+      "english": "",
+      "startTime": 0,
+      "endTime": 632
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 632,
+      "endTime": 1105
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 1105,
+      "endTime": 1421
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 1421,
+      "endTime": 1737
+     },
+     {
+      "german": "parallel",
+      "english": "",
+      "startTime": 1737,
+      "endTime": 2449
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 2449,
+      "endTime": 2766
+     },
+     {
+      "german": "diesen",
+      "english": "",
+      "startTime": 2766,
+      "endTime": 3319
+     },
+     {
+      "german": "Ernstfall",
+      "english": "",
+      "startTime": 3319,
+      "endTime": 4109
+     },
+     {
+      "german": "vorbereitet.",
+      "english": "",
+      "startTime": 4109,
+      "endTime": 5135
+     }
+    ],
+    "source": {
+     "start": 210.195,
+     "end": 215.595
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Mit unseren Verbündeten und Partnern in der Europäischen Union,",
+    "englishTranslation": "With our allies and partners in the European Union,",
+    "startTime": 0,
+    "endTime": 2879,
+    "words": [
+     {
+      "german": "Mit",
+      "english": "",
+      "startTime": 0,
+      "endTime": 180
+     },
+     {
+      "german": "unseren",
+      "english": "",
+      "startTime": 180,
+      "endTime": 539
+     },
+     {
+      "german": "Verbündeten",
+      "english": "",
+      "startTime": 539,
+      "endTime": 1080
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1080,
+      "endTime": 1259
+     },
+     {
+      "german": "Partnern",
+      "english": "",
+      "startTime": 1259,
+      "endTime": 1664
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1664,
+      "endTime": 1800
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1800,
+      "endTime": 1979
+     },
+     {
+      "german": "Europäischen",
+      "english": "",
+      "startTime": 1979,
+      "endTime": 2564
+     },
+     {
+      "german": "Union,",
+      "english": "",
+      "startTime": 2564,
+      "endTime": 2879
+     }
+    ],
+    "source": {
+     "start": 215.595,
+     "end": 218.475
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "in der NATO und in der G7 haben wir uns auf ein ganzes Paket von Wirtschafts-Sanktionen verständigt.",
+    "englishTranslation": "in NATO and in the G7, we have agreed on a comprehensive package of economic sanctions.",
+    "startTime": 0,
+    "endTime": 6070,
+    "words": [
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 0,
+      "endTime": 235
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 235,
+      "endTime": 549
+     },
+     {
+      "german": "NATO",
+      "english": "",
+      "startTime": 549,
+      "endTime": 941
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 941,
+      "endTime": 1254
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1254,
+      "endTime": 1490
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1490,
+      "endTime": 1804
+     },
+     {
+      "german": "G7",
+      "english": "",
+      "startTime": 1804,
+      "endTime": 2039
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 2304,
+      "endTime": 2605
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 2605,
+      "endTime": 2806
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 2806,
+      "endTime": 3007
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 3007,
+      "endTime": 3207
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 3207,
+      "endTime": 3408
+     },
+     {
+      "german": "ganzes",
+      "english": "",
+      "startTime": 3408,
+      "endTime": 3760
+     },
+     {
+      "german": "Paket",
+      "english": "",
+      "startTime": 3760,
+      "endTime": 4062
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 4062,
+      "endTime": 4263
+     },
+     {
+      "german": "Wirtschafts-Sanktionen",
+      "english": "",
+      "startTime": 4263,
+      "endTime": 5418
+     },
+     {
+      "german": "verständigt.",
+      "english": "",
+      "startTime": 5418,
+      "endTime": 6070
+     }
+    ],
+    "source": {
+     "start": 218.475,
+     "end": 224.546
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Unser Ziel: der russischen Führung klar zu machen – für diese Aggression wird sie einen hohen Preis zahlen.",
+    "englishTranslation": "Our goal: to make clear to Russia's leadership that it will pay a high price for this aggression.",
+    "startTime": 0,
+    "endTime": 6950,
+    "words": [
+     {
+      "german": "Unser",
+      "english": "",
+      "startTime": 0,
+      "endTime": 377
+     },
+     {
+      "german": "Ziel:",
+      "english": "",
+      "startTime": 377,
+      "endTime": 754
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 754,
+      "endTime": 1006
+     },
+     {
+      "german": "russischen",
+      "english": "",
+      "startTime": 1006,
+      "endTime": 1698
+     },
+     {
+      "german": "Führung",
+      "english": "",
+      "startTime": 1698,
+      "endTime": 2201
+     },
+     {
+      "german": "klar",
+      "english": "",
+      "startTime": 2201,
+      "endTime": 2516
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2516,
+      "endTime": 2705
+     },
+     {
+      "german": "machen",
+      "english": "",
+      "startTime": 2705,
+      "endTime": 3145
+     },
+     {
+      "german": "–",
+      "english": "",
+      "startTime": 3145,
+      "endTime": 3264
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 3264,
+      "endTime": 3503
+     },
+     {
+      "german": "diese",
+      "english": "",
+      "startTime": 3503,
+      "endTime": 3860
+     },
+     {
+      "german": "Aggression",
+      "english": "",
+      "startTime": 3860,
+      "endTime": 4515
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 4515,
+      "endTime": 4813
+     },
+     {
+      "german": "sie",
+      "english": "",
+      "startTime": 4813,
+      "endTime": 5052
+     },
+     {
+      "german": "einen",
+      "english": "",
+      "startTime": 5052,
+      "endTime": 5409
+     },
+     {
+      "german": "hohen",
+      "english": "",
+      "startTime": 5409,
+      "endTime": 5766
+     },
+     {
+      "german": "Preis",
+      "english": "",
+      "startTime": 5766,
+      "endTime": 6123
+     },
+     {
+      "german": "zahlen.",
+      "english": "",
+      "startTime": 6123,
+      "endTime": 6600
+     }
+    ],
+    "source": {
+     "start": 224.546,
+     "end": 231.497
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Bereits nach der Anerkennung der Gebiete Donezk und Luhansk durch Russland haben wir erste Sanktionen erlassen.",
+    "englishTranslation": "Already following Russia's recognition of the Donetzk and Luhansk regions, we imposed initial sanctions.",
+    "startTime": 0,
+    "endTime": 6364,
+    "words": [
+     {
+      "german": "Bereits",
+      "english": "",
+      "startTime": 199,
+      "endTime": 596
+     },
+     {
+      "german": "nach",
+      "english": "",
+      "startTime": 596,
+      "endTime": 843
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 843,
+      "endTime": 1042
+     },
+     {
+      "german": "Anerkennung",
+      "english": "",
+      "startTime": 1042,
+      "endTime": 1637
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1637,
+      "endTime": 1835
+     },
+     {
+      "german": "Gebiete",
+      "english": "",
+      "startTime": 1835,
+      "endTime": 2231
+     },
+     {
+      "german": "Donezk",
+      "english": "",
+      "startTime": 2231,
+      "endTime": 2578
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2578,
+      "endTime": 2776
+     },
+     {
+      "german": "Luhansk",
+      "english": "",
+      "startTime": 2776,
+      "endTime": 3173
+     },
+     {
+      "german": "durch",
+      "english": "",
+      "startTime": 3173,
+      "endTime": 3540
+     },
+     {
+      "german": "Russland",
+      "english": "",
+      "startTime": 3540,
+      "endTime": 4092
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 4092,
+      "endTime": 4461
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 4461,
+      "endTime": 4706
+     },
+     {
+      "german": "erste",
+      "english": "",
+      "startTime": 4706,
+      "endTime": 5074
+     },
+     {
+      "german": "Sanktionen",
+      "english": "",
+      "startTime": 5074,
+      "endTime": 5750
+     },
+     {
+      "german": "erlassen.",
+      "english": "",
+      "startTime": 5750,
+      "endTime": 6364
+     }
+    ],
+    "source": {
+     "start": 232.125,
+     "end": 238.489
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#scholz-ukraine-2022-06",
+   "sk": "META",
+   "id": "scholz-ukraine-2022-06",
+   "title": "Scholz: Putin wird nicht gewinnen · Teil 6/7",
+   "englishTitle": "Olaf Scholz, Fernsehansprache, 24.02.2022",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Fernsehansprache des Bundeskanzlers zum russischen Angriff auf die Ukraine, 24.02.2022. Seite: https://www.bundesregierung.de/breg-de/mediathek/kanzler-scholz-ansprache-ukraine-2007834 · Video: https://video.bundesregierung.de/2022/02/24/bo2z8i-20220224-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 712,
+   "createdAt": "2026-12-08T11:34:0006.000Z",
+   "series": {
+    "id": "scholz-ukraine-2022",
+    "title": "Scholz: Putin wird nicht gewinnen",
+    "speaker": "Olaf Scholz",
+    "date": "24.02.2022",
+    "part": 6,
+    "parts": 7
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Und wir haben die Zertifizierung der Gas-Pipeline Nord Stream 2 ausgesetzt.",
+    "englishTranslation": "And we suspended the certification of the Nord Stream 2 gas pipeline.",
+    "startTime": 0,
+    "endTime": 4609,
+    "words": [
+     {
+      "german": "Und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 171
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 171,
+      "endTime": 342
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 342,
+      "endTime": 600
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 600,
+      "endTime": 771
+     },
+     {
+      "german": "Zertifizierung",
+      "english": "",
+      "startTime": 771,
+      "endTime": 1415
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1415,
+      "endTime": 1683
+     },
+     {
+      "german": "Gas-Pipeline",
+      "english": "",
+      "startTime": 1683,
+      "endTime": 2555
+     },
+     {
+      "german": "Nord",
+      "english": "",
+      "startTime": 2555,
+      "endTime": 2889
+     },
+     {
+      "german": "Stream",
+      "english": "",
+      "startTime": 2889,
+      "endTime": 3359
+     },
+     {
+      "german": "2",
+      "english": "",
+      "startTime": 3359,
+      "endTime": 3492
+     },
+     {
+      "german": "ausgesetzt.",
+      "english": "",
+      "startTime": 3492,
+      "endTime": 4296
+     }
+    ],
+    "source": {
+     "start": 238.489,
+     "end": 243.098
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Angesichts des heutigen Überfalls auf die Ukraine verhängen wir weitere tiefgreifende Sanktionen.",
+    "englishTranslation": "In light of today's attack on Ukraine, we are imposing further far-reaching sanctions.",
+    "startTime": 0,
+    "endTime": 6022,
+    "words": [
+     {
+      "german": "Angesichts",
+      "english": "",
+      "startTime": 0,
+      "endTime": 632
+     },
+     {
+      "german": "des",
+      "english": "",
+      "startTime": 632,
+      "endTime": 863
+     },
+     {
+      "german": "heutigen",
+      "english": "",
+      "startTime": 863,
+      "endTime": 1381
+     },
+     {
+      "german": "Überfalls",
+      "english": "",
+      "startTime": 1381,
+      "endTime": 1957
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 1957,
+      "endTime": 2187
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2187,
+      "endTime": 2417
+     },
+     {
+      "german": "Ukraine",
+      "english": "",
+      "startTime": 2417,
+      "endTime": 2878
+     },
+     {
+      "german": "verhängen",
+      "english": "",
+      "startTime": 3143,
+      "endTime": 3742
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 3742,
+      "endTime": 3982
+     },
+     {
+      "german": "weitere",
+      "english": "",
+      "startTime": 3982,
+      "endTime": 4462
+     },
+     {
+      "german": "tiefgreifende",
+      "english": "",
+      "startTime": 4462,
+      "endTime": 5302
+     },
+     {
+      "german": "Sanktionen.",
+      "english": "",
+      "startTime": 5302,
+      "endTime": 6022
+     }
+    ],
+    "source": {
+     "start": 243.098,
+     "end": 249.121
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Sie werden die russische Wirtschaft hart treffen.",
+    "englishTranslation": "They will hit the Russian economy hard.",
+    "startTime": 0,
+    "endTime": 3455,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 275
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 275,
+      "endTime": 759
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 759,
+      "endTime": 1036
+     },
+     {
+      "german": "russische",
+      "english": "",
+      "startTime": 1036,
+      "endTime": 1727
+     },
+     {
+      "german": "Wirtschaft",
+      "english": "",
+      "startTime": 1727,
+      "endTime": 2487
+     },
+     {
+      "german": "hart",
+      "english": "",
+      "startTime": 2487,
+      "endTime": 2834
+     },
+     {
+      "german": "treffen.",
+      "english": "",
+      "startTime": 2834,
+      "endTime": 3455
+     }
+    ],
+    "source": {
+     "start": 249.121,
+     "end": 252.577
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Gleichzeitig müssen wir dafür sorgen, dass dieser Konflikt nicht auf weitere Länder Europas übergreift.",
+    "englishTranslation": "At the same time, we must ensure that this conflict does not spread to other European countries.",
+    "startTime": 0,
+    "endTime": 6649,
+    "words": [
+     {
+      "german": "Gleichzeitig",
+      "english": "",
+      "startTime": 0,
+      "endTime": 895
+     },
+     {
+      "german": "müssen",
+      "english": "",
+      "startTime": 895,
+      "endTime": 1377
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 1377,
+      "endTime": 1652
+     },
+     {
+      "german": "dafür",
+      "english": "",
+      "startTime": 1652,
+      "endTime": 2066
+     },
+     {
+      "german": "sorgen,",
+      "english": "",
+      "startTime": 2066,
+      "endTime": 2616
+     },
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 2616,
+      "endTime": 2899
+     },
+     {
+      "german": "dieser",
+      "english": "",
+      "startTime": 2899,
+      "endTime": 3293
+     },
+     {
+      "german": "Konflikt",
+      "english": "",
+      "startTime": 3293,
+      "endTime": 3800
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 3800,
+      "endTime": 4139
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 4139,
+      "endTime": 4363
+     },
+     {
+      "german": "weitere",
+      "english": "",
+      "startTime": 4363,
+      "endTime": 4814
+     },
+     {
+      "german": "Länder",
+      "english": "",
+      "startTime": 4814,
+      "endTime": 5209
+     },
+     {
+      "german": "Europas",
+      "english": "",
+      "startTime": 5209,
+      "endTime": 5661
+     },
+     {
+      "german": "übergreift.",
+      "english": "",
+      "startTime": 5661,
+      "endTime": 6336
+     }
+    ],
+    "source": {
+     "start": 252.577,
+     "end": 259.226
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Ich bin mir mit dem amerikanischen Präsidenten und unseren europäischen Freunden einig,",
+    "englishTranslation": "I am in agreement with the American President and our European friends",
+    "startTime": 0,
+    "endTime": 5639,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 0,
+      "endTime": 268
+     },
+     {
+      "german": "bin",
+      "english": "",
+      "startTime": 268,
+      "endTime": 535
+     },
+     {
+      "german": "mir",
+      "english": "",
+      "startTime": 535,
+      "endTime": 802
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 802,
+      "endTime": 1069
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 1069,
+      "endTime": 1338
+     },
+     {
+      "german": "amerikanischen",
+      "english": "",
+      "startTime": 1338,
+      "endTime": 2341
+     },
+     {
+      "german": "Präsidenten",
+      "english": "",
+      "startTime": 2341,
+      "endTime": 3144
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3144,
+      "endTime": 3387
+     },
+     {
+      "german": "unseren",
+      "english": "",
+      "startTime": 3387,
+      "endTime": 3875
+     },
+     {
+      "german": "europäischen",
+      "english": "",
+      "startTime": 3875,
+      "endTime": 4665
+     },
+     {
+      "german": "Freunden",
+      "english": "",
+      "startTime": 4665,
+      "endTime": 5213
+     },
+     {
+      "german": "einig,",
+      "english": "",
+      "startTime": 5213,
+      "endTime": 5639
+     }
+    ],
+    "source": {
+     "start": 259.226,
+     "end": 264.866
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "dies mit allen uns zur Verfügung stehenden Mitteln zu verhindern.",
+    "englishTranslation": "to prevent this by all means at our disposal.",
+    "startTime": 0,
+    "endTime": 4382,
+    "words": [
+     {
+      "german": "dies",
+      "english": "",
+      "startTime": 0,
+      "endTime": 305
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 305,
+      "endTime": 550
+     },
+     {
+      "german": "allen",
+      "english": "",
+      "startTime": 550,
+      "endTime": 915
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 915,
+      "endTime": 1161
+     },
+     {
+      "german": "zur",
+      "english": "",
+      "startTime": 1161,
+      "endTime": 1405
+     },
+     {
+      "german": "Verfügung",
+      "english": "",
+      "startTime": 1405,
+      "endTime": 2016
+     },
+     {
+      "german": "stehenden",
+      "english": "",
+      "startTime": 2016,
+      "endTime": 2627
+     },
+     {
+      "german": "Mitteln",
+      "english": "",
+      "startTime": 2627,
+      "endTime": 3116
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 3116,
+      "endTime": 3299
+     },
+     {
+      "german": "verhindern.",
+      "english": "",
+      "startTime": 3299,
+      "endTime": 4032
+     }
+    ],
+    "source": {
+     "start": 264.866,
+     "end": 269.248
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Putin sollte die Entschlossenheit der NATO nicht unterschätzen, alle ihre Mitglieder zu verteidigen.",
+    "englishTranslation": "Putin should not underestimate NATO's determination to defend all of its members.",
+    "startTime": 0,
+    "endTime": 5947,
+    "words": [
+     {
+      "german": "Putin",
+      "english": "",
+      "startTime": 199,
+      "endTime": 490
+     },
+     {
+      "german": "sollte",
+      "english": "",
+      "startTime": 490,
+      "endTime": 827
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 827,
+      "endTime": 1021
+     },
+     {
+      "german": "Entschlossenheit",
+      "english": "",
+      "startTime": 1021,
+      "endTime": 1843
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1843,
+      "endTime": 2036
+     },
+     {
+      "german": "NATO",
+      "english": "",
+      "startTime": 2036,
+      "endTime": 2276
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 2276,
+      "endTime": 2567
+     },
+     {
+      "german": "unterschätzen,",
+      "english": "",
+      "startTime": 2567,
+      "endTime": 3291
+     },
+     {
+      "german": "alle",
+      "english": "",
+      "startTime": 3291,
+      "endTime": 3603
+     },
+     {
+      "german": "ihre",
+      "english": "",
+      "startTime": 3603,
+      "endTime": 3915
+     },
+     {
+      "german": "Mitglieder",
+      "english": "",
+      "startTime": 3915,
+      "endTime": 4600
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 4600,
+      "endTime": 4786
+     },
+     {
+      "german": "verteidigen.",
+      "english": "",
+      "startTime": 4786,
+      "endTime": 5596
+     }
+    ],
+    "source": {
+     "start": 269.637,
+     "end": 275.584
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Das gilt ausdrücklich für unsere NATO-Partner im Baltikum,",
+    "englishTranslation": "This applies explicitly to our NATO partners in the Baltic states,",
+    "startTime": 0,
+    "endTime": 3383,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 199,
+      "endTime": 415
+     },
+     {
+      "german": "gilt",
+      "english": "",
+      "startTime": 415,
+      "endTime": 685
+     },
+     {
+      "german": "ausdrücklich",
+      "english": "",
+      "startTime": 685,
+      "endTime": 1386
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 1386,
+      "endTime": 1602
+     },
+     {
+      "german": "unsere",
+      "english": "",
+      "startTime": 1602,
+      "endTime": 1980
+     },
+     {
+      "german": "NATO-Partner",
+      "english": "",
+      "startTime": 1980,
+      "endTime": 2681
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 2681,
+      "endTime": 2843
+     },
+     {
+      "german": "Baltikum,",
+      "english": "",
+      "startTime": 2843,
+      "endTime": 3383
+     }
+    ],
+    "source": {
+     "start": 276.013,
+     "end": 279.397
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "in Polen und in Rumänien, in Bulgarien und in der Slowakei.",
+    "englishTranslation": "in Poland and Romania, in Bulgaria and Slovakia.",
+    "startTime": 0,
+    "endTime": 3711,
+    "words": [
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 0,
+      "endTime": 186
+     },
+     {
+      "german": "Polen",
+      "english": "",
+      "startTime": 186,
+      "endTime": 557
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 557,
+      "endTime": 804
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 804,
+      "endTime": 990
+     },
+     {
+      "german": "Rumänien,",
+      "english": "",
+      "startTime": 990,
+      "endTime": 1608
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1608,
+      "endTime": 1793
+     },
+     {
+      "german": "Bulgarien",
+      "english": "",
+      "startTime": 1793,
+      "endTime": 2413
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2413,
+      "endTime": 2660
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2660,
+      "endTime": 2846
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2846,
+      "endTime": 3093
+     },
+     {
+      "german": "Slowakei.",
+      "english": "",
+      "startTime": 3093,
+      "endTime": 3711
+     }
+    ],
+    "source": {
+     "start": 279.397,
+     "end": 283.109
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-06",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Ohne Wenn und Aber.",
+    "englishTranslation": "Without ifs or buts.",
+    "startTime": 0,
+    "endTime": 2304,
+    "words": [
+     {
+      "german": "Ohne",
+      "english": "",
+      "startTime": 0,
+      "endTime": 510
+     },
+     {
+      "german": "Wenn",
+      "english": "",
+      "startTime": 510,
+      "endTime": 1019
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1019,
+      "endTime": 1427
+     },
+     {
+      "german": "Aber.",
+      "english": "",
+      "startTime": 1427,
+      "endTime": 2039
+     }
+    ],
+    "source": {
+     "start": 283.109,
+     "end": 285.413
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#scholz-ukraine-2022-07",
+   "sk": "META",
+   "id": "scholz-ukraine-2022-07",
+   "title": "Scholz: Putin wird nicht gewinnen · Teil 7/7",
+   "englishTitle": "Olaf Scholz, Fernsehansprache, 24.02.2022",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Fernsehansprache des Bundeskanzlers zum russischen Angriff auf die Ukraine, 24.02.2022. Seite: https://www.bundesregierung.de/breg-de/mediathek/kanzler-scholz-ansprache-ukraine-2007834 · Video: https://video.bundesregierung.de/2022/02/24/bo2z8i-20220224-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 7,
+   "maxScore": 424,
+   "createdAt": "2026-12-08T11:34:0007.000Z",
+   "series": {
+    "id": "scholz-ukraine-2022",
+    "title": "Scholz: Putin wird nicht gewinnen",
+    "speaker": "Olaf Scholz",
+    "date": "24.02.2022",
+    "part": 7,
+    "parts": 7
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-07",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Deutschland und seine Verbündeten wissen sich zu schützen.",
+    "englishTranslation": "Germany and its allies know how to defend themselves.",
+    "startTime": 0,
+    "endTime": 3540,
+    "words": [
+     {
+      "german": "Deutschland",
+      "english": "",
+      "startTime": 0,
+      "endTime": 649
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 649,
+      "endTime": 865
+     },
+     {
+      "german": "seine",
+      "english": "",
+      "startTime": 865,
+      "endTime": 1189
+     },
+     {
+      "german": "Verbündeten",
+      "english": "",
+      "startTime": 1189,
+      "endTime": 1838
+     },
+     {
+      "german": "wissen",
+      "english": "",
+      "startTime": 1838,
+      "endTime": 2216
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 2216,
+      "endTime": 2487
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2487,
+      "endTime": 2649
+     },
+     {
+      "german": "schützen.",
+      "english": "",
+      "startTime": 2649,
+      "endTime": 3190
+     }
+    ],
+    "source": {
+     "start": 285.413,
+     "end": 288.954
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-07",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Liebe Mitbürgerinnen und Mitbürger, wir sind entschlossen und handeln geschlossen.",
+    "englishTranslation": "Dear fellow citizens, we are resolved and acting in unity.",
+    "startTime": 0,
+    "endTime": 5668,
+    "words": [
+     {
+      "german": "Liebe",
+      "english": "",
+      "startTime": 199,
+      "endTime": 534
+     },
+     {
+      "german": "Mitbürgerinnen",
+      "english": "",
+      "startTime": 534,
+      "endTime": 1374
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1374,
+      "endTime": 1596
+     },
+     {
+      "german": "Mitbürger,",
+      "english": "",
+      "startTime": 1596,
+      "endTime": 2211
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 2211,
+      "endTime": 2505
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 2505,
+      "endTime": 2874
+     },
+     {
+      "german": "entschlossen",
+      "english": "",
+      "startTime": 2874,
+      "endTime": 3829
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3829,
+      "endTime": 4124
+     },
+     {
+      "german": "handeln",
+      "english": "",
+      "startTime": 4124,
+      "endTime": 4711
+     },
+     {
+      "german": "geschlossen.",
+      "english": "",
+      "startTime": 4711,
+      "endTime": 5668
+     }
+    ],
+    "source": {
+     "start": 290.608,
+     "end": 296.276
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-07",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Darin liegt unsere Stärke als freie Demokratien.",
+    "englishTranslation": "Therein lies our strength as free democracies.",
+    "startTime": 0,
+    "endTime": 4024,
+    "words": [
+     {
+      "german": "Darin",
+      "english": "",
+      "startTime": 0,
+      "endTime": 492
+     },
+     {
+      "german": "liegt",
+      "english": "",
+      "startTime": 492,
+      "endTime": 985
+     },
+     {
+      "german": "unsere",
+      "english": "",
+      "startTime": 985,
+      "endTime": 1560
+     },
+     {
+      "german": "Stärke",
+      "english": "",
+      "startTime": 1560,
+      "endTime": 2134
+     },
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 2134,
+      "endTime": 2463
+     },
+     {
+      "german": "freie",
+      "english": "",
+      "startTime": 2463,
+      "endTime": 2956
+     },
+     {
+      "german": "Demokratien.",
+      "english": "",
+      "startTime": 2956,
+      "endTime": 4024
+     }
+    ],
+    "source": {
+     "start": 296.276,
+     "end": 300.3
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-07",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Putin wird nicht gewinnen.",
+    "englishTranslation": "Putin will not win.",
+    "startTime": 0,
+    "endTime": 2878,
+    "words": [
+     {
+      "german": "Putin",
+      "english": "",
+      "startTime": 0,
+      "endTime": 570
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 570,
+      "endTime": 1045
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 1045,
+      "endTime": 1616
+     },
+     {
+      "german": "gewinnen.",
+      "english": "",
+      "startTime": 1616,
+      "endTime": 2567
+     }
+    ],
+    "source": {
+     "start": 300.3,
+     "end": 303.179
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-07",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Die Bürgerinnen und Bürger in der Ukraine wollen Demokratie und Freiheit.",
+    "englishTranslation": "The citizens of Ukraine want democracy and freedom.",
+    "startTime": 0,
+    "endTime": 4032,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 165
+     },
+     {
+      "german": "Bürgerinnen",
+      "english": "",
+      "startTime": 165,
+      "endTime": 658
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 658,
+      "endTime": 823
+     },
+     {
+      "german": "Bürger",
+      "english": "",
+      "startTime": 823,
+      "endTime": 1111
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1111,
+      "endTime": 1234
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1234,
+      "endTime": 1399
+     },
+     {
+      "german": "Ukraine",
+      "english": "",
+      "startTime": 1399,
+      "endTime": 1728
+     },
+     {
+      "german": "wollen",
+      "english": "",
+      "startTime": 1992,
+      "endTime": 2438
+     },
+     {
+      "german": "Demokratie",
+      "english": "",
+      "startTime": 2438,
+      "endTime": 3140
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3140,
+      "endTime": 3395
+     },
+     {
+      "german": "Freiheit.",
+      "english": "",
+      "startTime": 3395,
+      "endTime": 4032
+     }
+    ],
+    "source": {
+     "start": 303.179,
+     "end": 307.211
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-07",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Und Europas Zukunft wird eine Zukunft in Frieden und Freiheit sein.",
+    "englishTranslation": "And Europe's future will be a future of peace and freedom.",
+    "startTime": 0,
+    "endTime": 5899,
+    "words": [
+     {
+      "german": "Und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 325
+     },
+     {
+      "german": "Europas",
+      "english": "",
+      "startTime": 325,
+      "endTime": 978
+     },
+     {
+      "german": "Zukunft",
+      "english": "",
+      "startTime": 978,
+      "endTime": 1632
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 1632,
+      "endTime": 2039
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 2039,
+      "endTime": 2447
+     },
+     {
+      "german": "Zukunft",
+      "english": "",
+      "startTime": 2447,
+      "endTime": 3100
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3100,
+      "endTime": 3346
+     },
+     {
+      "german": "Frieden",
+      "english": "",
+      "startTime": 3346,
+      "endTime": 3998
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3998,
+      "endTime": 4324
+     },
+     {
+      "german": "Freiheit",
+      "english": "",
+      "startTime": 4324,
+      "endTime": 5058
+     },
+     {
+      "german": "sein.",
+      "english": "",
+      "startTime": 5058,
+      "endTime": 5548
+     }
+    ],
+    "source": {
+     "start": 307.211,
+     "end": 313.11
+    }
+   },
+   {
+    "pk": "CONTENT#scholz-ukraine-2022-07",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Dafür werden wir sorgen - gemeinsam mit unseren Freunden und Partnern.",
+    "englishTranslation": "We will ensure this—together with our friends and partners.",
+    "startTime": 0,
+    "endTime": 5486,
+    "words": [
+     {
+      "german": "Dafür",
+      "english": "",
+      "startTime": 199,
+      "endTime": 478
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 478,
+      "endTime": 805
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 805,
+      "endTime": 990
+     },
+     {
+      "german": "sorgen",
+      "english": "",
+      "startTime": 990,
+      "endTime": 1316
+     },
+     {
+      "german": "-",
+      "english": "",
+      "startTime": 1316,
+      "endTime": 1478
+     },
+     {
+      "german": "gemeinsam",
+      "english": "",
+      "startTime": 1478,
+      "endTime": 2290
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 2290,
+      "endTime": 2615
+     },
+     {
+      "german": "unseren",
+      "english": "",
+      "startTime": 2615,
+      "endTime": 3266
+     },
+     {
+      "german": "Freunden",
+      "english": "",
+      "startTime": 3266,
+      "endTime": 3997
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3997,
+      "endTime": 4322
+     },
+     {
+      "german": "Partnern.",
+      "english": "",
+      "startTime": 4322,
+      "endTime": 5136
+     }
+    ],
+    "source": {
+     "start": 313.392,
+     "end": 318.878
+    }
+   }
+  ]
+ }
+]
