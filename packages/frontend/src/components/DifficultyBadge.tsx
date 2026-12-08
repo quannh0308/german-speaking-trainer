@@ -5,9 +5,9 @@ interface DifficultyBadgeProps {
 }
 
 const colorMap: Record<Difficulty, string> = {
-  beginner: 'bg-green-100 text-green-800',
-  intermediate: 'bg-yellow-100 text-yellow-800',
-  advanced: 'bg-red-100 text-red-800',
+  beginner: 'bg-success-soft text-success-strong',
+  intermediate: 'bg-warning-soft text-warning-strong',
+  advanced: 'bg-danger-soft text-danger-strong',
 };
 
 function DifficultyBadge({ difficulty }: DifficultyBadgeProps) {

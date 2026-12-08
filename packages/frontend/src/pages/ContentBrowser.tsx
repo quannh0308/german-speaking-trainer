@@ -112,15 +112,15 @@ function ContentBrowser() {
   }, [items, progress]);
 
   const statusBadge = (status: PracticeStatus) => {
-    if (status === 'new') return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-green-100 text-green-800 z-10">New</span>;
-    if (status === 'in-progress') return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-yellow-100 text-yellow-800 z-10">In Progress</span>;
-    return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-blue-100 text-blue-800 z-10">Completed</span>;
+    if (status === 'new') return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-success-soft text-success-strong z-10">New</span>;
+    if (status === 'in-progress') return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-warning-soft text-warning-strong z-10">In Progress</span>;
+    return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-info-soft text-info-strong z-10">Completed</span>;
   };
 
   return (
     <div>
-      <h2 className="text-2xl font-bold text-gray-900">Content Browser ({total})</h2>
-      <p className="mt-2 text-gray-600">
+      <h2 className="text-2xl font-bold text-fg">Content Browser ({total})</h2>
+      <p className="mt-2 text-fg-muted">
         Browse German speaking content by topic and difficulty. Select an item to
         start a speaking practice session.
       </p>
@@ -144,8 +144,8 @@ function ContentBrowser() {
               onClick={() => { setSearchParams(p => { const n = new URLSearchParams(p); if (d.value) n.set("difficulty", d.value); else n.delete("difficulty"); n.set("page", "1"); return n; }); }}
               className={`px-3 py-1.5 text-xs font-medium rounded-full transition-colors ${
                 isActive
-                  ? 'bg-indigo-600 text-white'
-                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                  ? 'bg-accent text-accent-fg'
+                  : 'bg-surface-2 text-fg-muted hover:bg-surface-3'
               }`}
             >
               {d.label}
@@ -157,14 +157,14 @@ function ContentBrowser() {
       {/* Loading state */}
       {loading && (
         <div className="flex items-center justify-center py-16">
-          <div className="h-8 w-8 animate-spin rounded-full border-4 border-indigo-600 border-t-transparent" />
-          <span className="ml-3 text-gray-600">Loading content...</span>
+          <div className="h-8 w-8 animate-spin rounded-full border-4 border-accent border-t-transparent" />
+          <span className="ml-3 text-fg-muted">Loading content...</span>
         </div>
       )}
 
       {/* Error state */}
       {!loading && error && (
-        <div className="rounded-md bg-red-50 p-4 text-sm text-red-700">
+        <div className="rounded-md bg-danger-soft p-4 text-sm text-danger-strong">
           <p className="font-medium">Error loading content</p>
           <p className="mt-1">{error}</p>
         </div>
@@ -172,7 +172,7 @@ function ContentBrowser() {
 
       {/* Empty state */}
       {!loading && !error && items.length === 0 && (
-        <div className="text-center py-16 text-gray-500">
+        <div className="text-center py-16 text-fg-subtle">
           <p className="text-lg font-medium">No content found</p>
           <p className="mt-1 text-sm">
             Try adjusting your topic or difficulty filters.
@@ -197,17 +197,17 @@ function ContentBrowser() {
             <button
               onClick={() => setPage(p => Math.max(1, p - 1))}
               disabled={page <= 1}
-              className="px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-700 disabled:opacity-40 hover:bg-gray-200 dark:hover:bg-gray-600 font-medium"
+              className="px-4 py-2 rounded-lg bg-surface-2  disabled:opacity-40 hover:bg-surface-3  font-medium"
             >
               ← Previous
             </button>
-            <span className="text-sm text-gray-600 dark:text-gray-400">
+            <span className="text-sm text-fg-muted ">
               Page {page} of {totalPages}
             </span>
             <button
               onClick={() => setPage(p => Math.min(totalPages, p + 1))}
               disabled={page >= totalPages}
-              className="px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-700 disabled:opacity-40 hover:bg-gray-200 dark:hover:bg-gray-600 font-medium"
+              className="px-4 py-2 rounded-lg bg-surface-2  disabled:opacity-40 hover:bg-surface-3  font-medium"
             >
               Next →
             </button>

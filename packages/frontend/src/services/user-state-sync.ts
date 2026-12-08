@@ -7,6 +7,7 @@
 
 import type { UserStateType } from '@german-trainer/shared';
 import { api } from './api';
+import { syncThemeFromCloud } from '../theme/theme';
 
 const SYNC_PREFIX = 'synced_';
 
@@ -38,5 +39,5 @@ export async function syncAllUserState(): Promise<void> {
     ['drillprogress', 'grammar_drill_progress'],
   ];
   
-  await Promise.allSettled(pairs.map(([type, key]) => syncFromCloud(type, key)));
+  await Promise.allSettled([...pairs.map(([type, key]) => syncFromCloud(type, key)), syncThemeFromCloud()]);
 }

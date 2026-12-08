@@ -59,15 +59,15 @@ export default function MicLevelIndicator({ stream, showWarnings = true }: MicLe
     <div className="w-full space-y-1">
       <div className="w-full h-2 bg-white/20 rounded-full overflow-hidden" aria-label="Microphone level">
         <div
-          className={`h-full rounded-full transition-all duration-75 ${level > 0.1 ? 'bg-green-400' : 'bg-yellow-400'}`}
+          className={`h-full rounded-full transition-all duration-75 ${level > 0.1 ? 'bg-success' : 'bg-warning'}`}
           style={{ width: `${Math.min(level * 100, 100)}%` }}
         />
       </div>
       {showWarnings && lowWarning && level < 0.1 && (
-        <p className="text-yellow-300 text-xs" role="alert">⚠️ Mic level too low — speak louder or move closer</p>
+        <p className="text-warning-soft text-xs" role="alert">⚠️ Mic level too low — speak louder or move closer</p>
       )}
       {showWarnings && noInputError && level < 0.01 && (
-        <p className="text-red-300 text-xs" role="alert">❌ No audio input detected — check your microphone</p>
+        <p className="text-danger-soft text-xs" role="alert">❌ No audio input detected — check your microphone</p>
       )}
     </div>
   );

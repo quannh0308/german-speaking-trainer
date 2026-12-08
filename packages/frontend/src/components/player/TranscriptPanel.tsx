@@ -70,11 +70,11 @@ export default function TranscriptPanel({
 
   return (
     <div
-      className="mt-4 max-h-64 overflow-y-auto rounded-lg border border-gray-200 bg-white shadow-sm"
+      className="mt-4 max-h-64 overflow-y-auto rounded-lg border border-border bg-surface shadow-sm"
       role="region"
       aria-label="Transcript"
     >
-      <ul className="divide-y divide-gray-100">
+      <ul className="divide-y divide-border">
         {segments.map((segment, segmentIndex) => {
           const isActive = segmentIndex === currentSegmentIndex;
           return (
@@ -83,12 +83,12 @@ export default function TranscriptPanel({
               ref={(el) => { segmentRefs.current[segmentIndex] = el; }}
               className={`px-4 py-3 text-sm leading-relaxed transition-colors duration-150 ${
                 isActive
-                  ? 'border-l-4 border-l-blue-500 bg-blue-100 font-medium text-gray-900'
-                  : 'border-l-4 border-l-transparent text-gray-700'
+                  ? 'border-l-4 border-l-blue-500 bg-info-soft font-medium text-fg'
+                  : 'border-l-4 border-l-transparent text-fg-muted'
               }`}
               aria-current={isActive ? 'true' : undefined}
             >
-              <span className="mb-1 block text-xs text-gray-400">
+              <span className="mb-1 block text-xs text-fg-subtle">
                 <span className="mr-2 font-medium">{segmentIndex + 1}</span>
                 <span>{formatTimestamp(segment.startTime)} – {formatTimestamp(segment.endTime)}</span>
               </span>
@@ -104,8 +104,8 @@ export default function TranscriptPanel({
                       role="button"
                       tabIndex={0}
                       className={`inline-block mx-0.5 px-1 rounded cursor-pointer transition-colors duration-150
-                        hover:bg-blue-200
-                        ${isActiveWord ? 'bg-blue-300 underline font-semibold' : ''}
+                        hover:bg-info-soft
+                        ${isActiveWord ? 'bg-info-soft underline font-semibold' : ''}
                         ${selectionClass}`}
                       onClick={() => onWordClick?.(word, wordIndex, segmentIndex)}
                       onKeyDown={(e) => {

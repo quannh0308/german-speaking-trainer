@@ -47,9 +47,9 @@ function relativeTime(iso: string): string {
 }
 
 function scoreColor(score: number): string {
-  if (score > 80) return 'text-green-600 dark:text-green-400';
-  if (score > 50) return 'text-yellow-600 dark:text-yellow-400';
-  return 'text-red-600 dark:text-red-400';
+  if (score > 80) return 'text-success ';
+  if (score > 50) return 'text-warning ';
+  return 'text-danger ';
 }
 
 // Labels for the silent Conversation Practice modes (details.mode on each score).
@@ -148,8 +148,8 @@ function ScoresDashboard() {
   if (loading) {
     return (
       <div className="flex items-center justify-center py-16">
-        <div className="h-8 w-8 animate-spin rounded-full border-4 border-indigo-600 border-t-transparent" />
-        <span className="ml-3 text-gray-600 dark:text-gray-300">Loading scores...</span>
+        <div className="h-8 w-8 animate-spin rounded-full border-4 border-accent border-t-transparent" />
+        <span className="ml-3 text-fg-muted ">Loading scores...</span>
       </div>
     );
   }
@@ -186,27 +186,27 @@ function ScoresDashboard() {
 
   return (
     <div>
-      <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">Scores Dashboard</h2>
-      <p className="mt-2 text-gray-600 dark:text-gray-400">
+      <h2 className="text-2xl font-bold text-fg ">Scores Dashboard</h2>
+      <p className="mt-2 text-fg-muted ">
         Track your progress across all learning activities.
       </p>
 
       {/* Overall Score */}
-      <div className="mt-8 rounded-lg bg-white dark:bg-gray-800 p-6 shadow">
-        <h3 className="text-lg font-semibold text-gray-900 dark:text-gray-100">Overall Score</h3>
+      <div className="mt-8 rounded-lg bg-surface  p-6 shadow">
+        <h3 className="text-lg font-semibold text-fg ">Overall Score</h3>
         <div className="mt-4 flex items-center gap-6">
           <div className="relative flex-shrink-0">
             <svg width="128" height="128" viewBox="0 0 128 128" className="transform -rotate-90" aria-hidden="true">
-              <circle cx="64" cy="64" r={radius} fill="none" stroke="currentColor" strokeWidth={strokeWidth} className="text-gray-200 dark:text-gray-700" />
+              <circle cx="64" cy="64" r={radius} fill="none" stroke="currentColor" strokeWidth={strokeWidth} className="text-fg-subtle " />
               <circle cx="64" cy="64" r={radius} fill="none" stroke="#4f46e5" strokeWidth={strokeWidth} strokeLinecap="round" strokeDasharray={circumference} strokeDashoffset={strokeDashoffset} className="transition-all duration-500" />
             </svg>
             <div className="absolute inset-0 flex items-center justify-center">
-              <span className="text-2xl font-bold text-indigo-600 dark:text-indigo-400">{overallScore}%</span>
+              <span className="text-2xl font-bold text-accent ">{overallScore}%</span>
             </div>
           </div>
           <div>
-            <p className="text-sm text-gray-500 dark:text-gray-400">Weighted average across all activities</p>
-            <p className="mt-1 text-xs text-gray-400 dark:text-gray-500">
+            <p className="text-sm text-fg-subtle ">Weighted average across all activities</p>
+            <p className="mt-1 text-xs text-fg-subtle ">
               Speaking 30% · Vocabulary 20% · Grammar 20% · Conversations 15% · Exams 10% · Writing 5%
             </p>
           </div>
@@ -225,27 +225,27 @@ function ScoresDashboard() {
           const isExpanded = expandedType === type;
 
           return (
-            <div key={type} className="rounded-lg bg-white dark:bg-gray-800 shadow overflow-hidden">
+            <div key={type} className="rounded-lg bg-surface  shadow overflow-hidden">
               <button
                 onClick={() => type !== 'speaking' && toggleHistory(type)}
-                className="w-full p-4 text-left hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors"
+                className="w-full p-4 text-left hover:bg-surface-2  transition-colors"
               >
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
                     <span className="text-2xl">{meta.icon}</span>
                     <div>
-                      <p className="font-semibold text-gray-900 dark:text-gray-100">{meta.label}</p>
+                      <p className="font-semibold text-fg ">{meta.label}</p>
                       {hasData ? (
-                        <p className="text-xs text-gray-500 dark:text-gray-400">
+                        <p className="text-xs text-fg-subtle ">
                           {actSummary.totalSessions} sessions · Best: {actSummary.bestScore}%
                           {actSummary.lastActivityAt && ` · ${relativeTime(actSummary.lastActivityAt)}`}
                         </p>
                       ) : (
-                        <p className="text-xs text-gray-400 dark:text-gray-500">-- No data yet</p>
+                        <p className="text-xs text-fg-subtle ">-- No data yet</p>
                       )}
                     </div>
                   </div>
-                  <span className={`text-2xl font-bold ${hasData ? scoreColor(avg) : 'text-gray-300 dark:text-gray-600'}`}>
+                  <span className={`text-2xl font-bold ${hasData ? scoreColor(avg) : 'text-fg-subtle '}`}>
                     {hasData ? `${avg}%` : '--'}
                   </span>
                 </div>
@@ -253,39 +253,39 @@ function ScoresDashboard() {
 
               {/* Expanded history */}
               {isExpanded && type !== 'speaking' && (
-                <div className="border-t border-gray-100 dark:border-gray-700 px-4 py-3 bg-gray-50 dark:bg-gray-850">
+                <div className="border-t border-border  px-4 py-3 bg-surface-2 ">
                   {historyLoading ? (
-                    <p className="text-sm text-gray-500">Loading history...</p>
+                    <p className="text-sm text-fg-subtle">Loading history...</p>
                   ) : historyData.length === 0 ? (
-                    <p className="text-sm text-gray-400">No recent activity</p>
+                    <p className="text-sm text-fg-subtle">No recent activity</p>
                   ) : (
                     <div className="space-y-3">
                       {/* Per-mode breakdown for conversations (Pick / Build / Sim / Free Chat) */}
                       {type === 'conversation' && (
                         <div className="space-y-1.5">
-                          <p className="text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wide">By mode</p>
+                          <p className="text-xs font-medium text-fg-subtle  uppercase tracking-wide">By mode</p>
                           {conversationModeBreakdown(historyData).map(({ mode, count, avg }) => {
                             const m = CONVERSATION_MODE_META[mode] ?? { icon: '💬', label: mode };
                             return (
                               <div key={mode} className="flex items-center justify-between text-sm">
-                                <span className="text-gray-600 dark:text-gray-300">
+                                <span className="text-fg-muted ">
                                   {m.icon} {m.label}
-                                  <span className="text-gray-400 dark:text-gray-500"> · {count}×</span>
+                                  <span className="text-fg-subtle "> · {count}×</span>
                                 </span>
                                 <span className={scoreColor(avg)}>{avg}%</span>
                               </div>
                             );
                           })}
-                          <div className="border-t border-gray-200 dark:border-gray-700 my-1" />
+                          <div className="border-t border-border  my-1" />
                         </div>
                       )}
                       <div className="space-y-1">
                         {historyData.map((h, i) => (
                           <div key={i} className="flex justify-between text-sm">
-                            <span className="text-gray-600 dark:text-gray-300">
+                            <span className="text-fg-muted ">
                               {new Date(h.completedAt).toLocaleDateString()}
                               {type === 'conversation' && Boolean(h.details?.mode) && (
-                                <span className="text-gray-400 dark:text-gray-500">
+                                <span className="text-fg-subtle ">
                                   {' '}· {CONVERSATION_MODE_META[String(h.details?.mode)]?.icon ?? ''}
                                 </span>
                               )}
@@ -309,7 +309,7 @@ function ScoresDashboard() {
       <div className="mt-6">
         <button
           onClick={() => setSpeakingOpen(!speakingOpen)}
-          className="flex items-center gap-2 text-sm font-medium text-indigo-600 dark:text-indigo-400 hover:text-indigo-800"
+          className="flex items-center gap-2 text-sm font-medium text-accent  hover:text-accent-strong"
         >
           <span className={`transition-transform ${speakingOpen ? 'rotate-90' : ''}`}>▶</span>
           Speaking Details
@@ -319,20 +319,20 @@ function ScoresDashboard() {
           <div className="mt-4 space-y-6">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <CumulativeScore data={summary.cumulative} />
-              <div className="rounded-lg bg-white dark:bg-gray-800 p-6 shadow">
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-gray-100">This Week</h3>
+              <div className="rounded-lg bg-surface  p-6 shadow">
+                <h3 className="text-lg font-semibold text-fg ">This Week</h3>
                 <div className="mt-4 grid grid-cols-3 gap-4">
                   <div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">Score</p>
-                    <p className="text-2xl font-bold text-indigo-600 dark:text-indigo-400">{summary.weekly.weeklyScore}</p>
+                    <p className="text-sm text-fg-subtle ">Score</p>
+                    <p className="text-2xl font-bold text-accent ">{summary.weekly.weeklyScore}</p>
                   </div>
                   <div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">Sessions</p>
-                    <p className="text-2xl font-bold text-gray-900 dark:text-gray-100">{summary.weekly.sessionsCompleted}</p>
+                    <p className="text-sm text-fg-subtle ">Sessions</p>
+                    <p className="text-2xl font-bold text-fg ">{summary.weekly.sessionsCompleted}</p>
                   </div>
                   <div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">Streak</p>
-                    <p className="text-2xl font-bold text-orange-500">{calculateStreak(weeklyData)} weeks</p>
+                    <p className="text-sm text-fg-subtle ">Streak</p>
+                    <p className="text-2xl font-bold text-warning">{calculateStreak(weeklyData)} weeks</p>
                   </div>
                 </div>
               </div>

@@ -113,9 +113,9 @@ export default function VocabularyPage() {
       }
       return (
         <div className="text-center py-16">
-          <p className="text-xl mb-4 dark:text-white">Practice complete! 🎉</p>
+          <p className="text-xl mb-4 ">Practice complete! 🎉</p>
           <button onClick={() => { if (selectedAnswer) return; setMode('list'); setFlashcardIdx(0); setCorrectCount(0); scoreSavedRef.current = false; }}
-            className="px-4 py-2 bg-indigo-600 text-white rounded-md">
+            className="px-4 py-2 bg-accent text-accent-fg rounded-md">
             Back to List
           </button>
         </div>
@@ -127,16 +127,16 @@ export default function VocabularyPage() {
 
     return (
       <div className="max-w-md mx-auto py-8 text-center">
-        <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
+        <p className="text-sm text-fg-subtle  mb-4">
           {flashcardIdx + 1} / {practiceWords.length}
         </p>
 
         {/* Game Type 0: Multiple Choice - "What does X mean?" */}
         {gameType === 0 && (
-          <div className="bg-white dark:bg-gray-800 rounded-xl shadow p-6 mb-4">
-            <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">What does this word mean?</p>
-            <p className="text-3xl font-bold mb-6 dark:text-white">{current.german}</p>
-            <button onClick={() => speak(current.german)} className="text-indigo-600 text-sm mb-6 hover:underline block mx-auto">🔊 Listen</button>
+          <div className="bg-surface  rounded-xl shadow p-6 mb-4">
+            <p className="text-sm text-fg-subtle  mb-2">What does this word mean?</p>
+            <p className="text-3xl font-bold mb-6 ">{current.german}</p>
+            <button onClick={() => speak(current.german)} className="text-accent text-sm mb-6 hover:underline block mx-auto">🔊 Listen</button>
             <div className="grid grid-cols-1 gap-3">
               {practiceOptions.map((opt, i) => (
                 <button key={i} onClick={() => {
@@ -144,7 +144,7 @@ export default function VocabularyPage() {
                   const correct = opt === (current.english || current.german);
                   setSelectedAnswer({ opt, correct });
                   
-                }} className={`w-full px-4 py-3 rounded-lg border text-left dark:text-white transition ${selectedAnswer?.opt === opt ? (selectedAnswer.correct ? 'bg-green-100 border-green-500 dark:bg-green-900/40' : 'bg-red-100 border-red-500 dark:bg-red-900/40') : selectedAnswer && opt === (current.english || current.german) ? 'bg-green-100 border-green-500 dark:bg-green-900/40' : 'border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'}`}>
+                }} className={`w-full px-4 py-3 rounded-lg border text-left  transition ${selectedAnswer?.opt === opt ? (selectedAnswer.correct ? 'bg-success-soft border-success ' : 'bg-danger-soft border-danger ') : selectedAnswer && opt === (current.english || current.german) ? 'bg-success-soft border-success ' : 'border-border  hover:bg-accent-soft '}`}>
                   {opt}
                 </button>
               ))}
@@ -154,10 +154,10 @@ export default function VocabularyPage() {
 
         {/* Game Type 1: Type the translation */}
         {gameType === 1 && (
-          <div className="bg-white dark:bg-gray-800 rounded-xl shadow p-6 mb-4">
-            <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">Type the English translation:</p>
-            <p className="text-3xl font-bold mb-6 dark:text-white">{current.german}</p>
-            <button onClick={() => speak(current.german)} className="text-indigo-600 text-sm mb-4 hover:underline block mx-auto">🔊 Listen</button>
+          <div className="bg-surface  rounded-xl shadow p-6 mb-4">
+            <p className="text-sm text-fg-subtle  mb-2">Type the English translation:</p>
+            <p className="text-3xl font-bold mb-6 ">{current.german}</p>
+            <button onClick={() => speak(current.german)} className="text-accent text-sm mb-4 hover:underline block mx-auto">🔊 Listen</button>
             {!revealed ? (
               <form onSubmit={e => {
                 e.preventDefault();
@@ -166,13 +166,13 @@ export default function VocabularyPage() {
                 setSelectedAnswer({ opt: input, correct });
                 setRevealed(true);
               }} className="flex gap-2">
-                <input type="text" id="vocab-answer" autoFocus className="flex-1 px-3 py-2 border rounded-lg dark:bg-gray-700 dark:border-gray-600 dark:text-white" placeholder="Type translation..." />
-                <button type="submit" className="px-4 py-2 bg-indigo-600 text-white rounded-lg">Check</button>
+                <input type="text" id="vocab-answer" autoFocus className="flex-1 px-3 py-2 border rounded-lg   " placeholder="Type translation..." />
+                <button type="submit" className="px-4 py-2 bg-accent text-accent-fg rounded-lg">Check</button>
               </form>
             ) : (
               <div>
-                <p className="text-sm text-gray-500 mb-1">Your answer: <span className="font-medium dark:text-white">{selectedAnswer?.opt || ""}</span></p>
-                <p className="text-sm text-gray-500 mb-1">Correct answer: <span className="font-bold text-green-700 dark:text-green-400">{current.english || "(unknown)"}</span></p>
+                <p className="text-sm text-fg-subtle mb-1">Your answer: <span className="font-medium ">{selectedAnswer?.opt || ""}</span></p>
+                <p className="text-sm text-fg-subtle mb-1">Correct answer: <span className="font-bold text-success-strong ">{current.english || "(unknown)"}</span></p>
               </div>
             )}
           </div>
@@ -180,8 +180,8 @@ export default function VocabularyPage() {
 
         {/* Game Type 2: Listen and pick the word */}
         {gameType === 2 && (
-          <div className="bg-white dark:bg-gray-800 rounded-xl shadow p-6 mb-4">
-            <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">Listen and pick the correct word:</p>
+          <div className="bg-surface  rounded-xl shadow p-6 mb-4">
+            <p className="text-sm text-fg-subtle  mb-2">Listen and pick the correct word:</p>
             <button onClick={() => speak(current.german)} className="text-4xl mb-6 block mx-auto hover:scale-110 transition">🔊</button>
             <div className="grid grid-cols-2 gap-3">
               {listenOptions.map((word, i) => (
@@ -190,7 +190,7 @@ export default function VocabularyPage() {
                   const correct = word === current.german;
                   setSelectedAnswer({ opt: word, correct });
                   
-                }} className={`px-4 py-3 rounded-lg border dark:text-white font-medium transition ${selectedAnswer?.opt === word ? (selectedAnswer.correct ? 'bg-green-100 border-green-500' : 'bg-red-100 border-red-500') : selectedAnswer && word === current.german ? 'bg-green-100 border-green-500' : 'border-gray-200 dark:border-gray-600 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'}`}>
+                }} className={`px-4 py-3 rounded-lg border  font-medium transition ${selectedAnswer?.opt === word ? (selectedAnswer.correct ? 'bg-success-soft border-success' : 'bg-danger-soft border-danger') : selectedAnswer && word === current.german ? 'bg-success-soft border-success' : 'border-border  hover:bg-accent-soft '}`}>
                   {word}
                 </button>
               ))}
@@ -201,14 +201,14 @@ export default function VocabularyPage() {
         {/* Answer feedback banner */}
         {selectedAnswer && (
           <>
-            <div className={`rounded-lg p-3 mb-2 text-center font-medium ${selectedAnswer.correct ? "bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300" : "bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300"}`}>
+            <div className={`rounded-lg p-3 mb-2 text-center font-medium ${selectedAnswer.correct ? "bg-success-soft text-success-strong  " : "bg-danger-soft text-danger-strong  "}`}>
               {selectedAnswer.correct ? "✅ Correct!" : `❌ Wrong — answer: ${current.english || current.german}`}
             </div>
             {current.context && (
-              <div className="rounded-lg p-3 mb-2 bg-blue-50 dark:bg-blue-900/30 border border-blue-200 dark:border-blue-700">
-                <p className="text-sm font-medium text-blue-800 dark:text-blue-200 mb-1">📖 Example:</p>
-                <p className="text-base text-blue-900 dark:text-blue-100 italic">{current.context}</p>
-                {current.contextTranslation && <p className="text-sm text-blue-600 dark:text-blue-300 mt-1">{current.contextTranslation}</p>}
+              <div className="rounded-lg p-3 mb-2 bg-info-soft  border border-info ">
+                <p className="text-sm font-medium text-info-strong  mb-1">📖 Example:</p>
+                <p className="text-base text-info-strong  italic">{current.context}</p>
+                {current.contextTranslation && <p className="text-sm text-info  mt-1">{current.contextTranslation}</p>}
               </div>
             )}
           </>
@@ -216,13 +216,13 @@ export default function VocabularyPage() {
         <div className="flex gap-4 justify-center mt-4">
           {selectedAnswer ? (
             <button onClick={() => { handlePracticeAnswer(selectedAnswer.correct); setSelectedAnswer(null); setRevealed(false); }}
-              className="px-6 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">Next →</button>
+              className="px-6 py-2 bg-accent text-accent-fg rounded-lg font-medium hover:bg-accent-strong">Next →</button>
           ) : (
             <>
               <button onClick={() => { setSelectedAnswer(null); setRevealed(false); setFlashcardIdx(i => i + 1); }}
-                className="text-sm text-indigo-500 hover:underline">Skip</button>
+                className="text-sm text-accent hover:underline">Skip</button>
               <button onClick={() => { setMode('list'); setFlashcardIdx(0); }}
-                className="text-sm text-gray-500 hover:underline">Cancel</button>
+                className="text-sm text-fg-subtle hover:underline">Cancel</button>
             </>
           )}
         </div>
@@ -230,22 +230,22 @@ export default function VocabularyPage() {
     );
   }
 
-  if (loading && vocabulary.length === 0) return <div className="text-center py-16 text-gray-500 dark:text-gray-400"><p className="text-xl mb-2">Loading vocabulary...</p></div>;
-  if (vocabulary.length === 0) return <div className="text-center py-16 text-gray-500 dark:text-gray-400"><p className="text-xl mb-2">No vocabulary yet</p><p>Complete speaking sessions to accumulate words here.</p></div>;
+  if (loading && vocabulary.length === 0) return <div className="text-center py-16 text-fg-subtle "><p className="text-xl mb-2">Loading vocabulary...</p></div>;
+  if (vocabulary.length === 0) return <div className="text-center py-16 text-fg-subtle "><p className="text-xl mb-2">No vocabulary yet</p><p>Complete speaking sessions to accumulate words here.</p></div>;
 
   return (
     <div>
       {dueCount > 0 && (
         <button onClick={() => navigate('/review')}
-          className="w-full mb-4 px-4 py-3 bg-indigo-50 dark:bg-indigo-900/30 border border-indigo-200 dark:border-indigo-700 rounded-lg text-indigo-700 dark:text-indigo-300 font-medium text-sm hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition">
+          className="w-full mb-4 px-4 py-3 bg-accent-soft  border border-accent  rounded-lg text-accent-strong  font-medium text-sm hover:bg-accent-soft  transition">
           📝 {dueCount} word{dueCount !== 1 ? 's' : ''} due for review → Start Review
         </button>
       )}
 
       <div className="flex items-center justify-between mb-6">
-        <h2 className="text-2xl font-bold dark:text-white">Vocabulary ({vocabulary.length})</h2>
+        <h2 className="text-2xl font-bold ">Vocabulary ({vocabulary.length})</h2>
         <button onClick={() => { if (selectedAnswer) return; setMode('practice'); setFlashcardIdx(0); setRevealed(false); }}
-          className="px-4 py-2 bg-indigo-600 text-white rounded-md text-sm font-medium hover:bg-indigo-700"
+          className="px-4 py-2 bg-accent text-accent-fg rounded-md text-sm font-medium hover:bg-accent-strong"
           disabled={vocabulary.filter(w => w.mastery < 3).length === 0}>
           Practice
         </button>
@@ -255,7 +255,7 @@ export default function VocabularyPage() {
         {(['all', 'new', 'learning', 'mastered'] as Tab[]).map(t => (
           <button key={t} onClick={() => setTab(t)}
             className={`px-3 py-1.5 rounded-md text-sm font-medium capitalize ${
-              tab === t ? 'bg-indigo-600 text-white' : 'bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300'
+              tab === t ? 'bg-accent text-accent-fg' : 'bg-surface-3  text-fg-muted '
             }`}>
             {t}
           </button>
@@ -264,42 +264,42 @@ export default function VocabularyPage() {
 
       <div className="flex gap-3 mb-4 flex-wrap">
         <select value={topicFilter} onChange={e => setTopicFilter(e.target.value)}
-          className="px-3 py-1.5 rounded-md border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white text-sm">
+          className="px-3 py-1.5 rounded-md border border-border-strong    text-sm">
           {topics.map(t => <option key={t} value={t}>{t === 'all' ? '📂 All Topics' : t}</option>)}
         </select>
         <select value={levelFilter} onChange={e => setLevelFilter(e.target.value)}
-          className="px-3 py-1.5 rounded-md border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white text-sm">
+          className="px-3 py-1.5 rounded-md border border-border-strong    text-sm">
           {levels.map(l => <option key={l} value={l}>{l === 'all' ? '📊 All Levels' : l}</option>)}
         </select>
-        <span className="text-sm text-gray-500 dark:text-gray-400 self-center">{filtered.length} words</span>
+        <span className="text-sm text-fg-subtle  self-center">{filtered.length} words</span>
       </div>
 
-      <div className="bg-white dark:bg-gray-800 rounded-lg shadow overflow-hidden">
+      <div className="bg-surface  rounded-lg shadow overflow-hidden">
         <table className="w-full text-sm">
-          <thead className="bg-gray-50 dark:bg-gray-700">
+          <thead className="bg-surface-2 ">
             <tr>
-              <th className="px-4 py-2 text-left dark:text-gray-200">German</th>
-              <th className="px-4 py-2 text-left dark:text-gray-200">English</th>
-              <th className="px-4 py-2 text-left dark:text-gray-200">Mastery</th>
-              <th className="px-4 py-2 text-right dark:text-gray-200">Reviewed</th>
+              <th className="px-4 py-2 text-left ">German</th>
+              <th className="px-4 py-2 text-left ">English</th>
+              <th className="px-4 py-2 text-left ">Mastery</th>
+              <th className="px-4 py-2 text-right ">Reviewed</th>
             </tr>
           </thead>
           <tbody>
             {filtered.map((w, i) => (
               <tr key={i} onClick={() => speak(w.german)}
-                className="border-t border-gray-100 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-750 cursor-pointer">
-                <td className="px-4 py-2 font-medium dark:text-white">{w.german}</td>
-                <td className="px-4 py-2 text-gray-600 dark:text-gray-400">{w.english || '?'}</td>
+                className="border-t border-border  hover:bg-surface-2  cursor-pointer">
+                <td className="px-4 py-2 font-medium ">{w.german}</td>
+                <td className="px-4 py-2 text-fg-muted ">{w.english || '?'}</td>
                 <td className="px-4 py-2">
                   <span className="text-xs" title={MASTERY_LABELS[w.mastery]}>{MASTERY_DOTS[w.mastery]}</span>
                 </td>
-                <td className="px-4 py-2 text-right text-gray-500">{w.timesReviewed}</td>
+                <td className="px-4 py-2 text-right text-fg-subtle">{w.timesReviewed}</td>
               </tr>
             ))}
           </tbody>
         </table>
         {filtered.length === 0 && (
-          <p className="text-center py-6 text-gray-400">No words in this category.</p>
+          <p className="text-center py-6 text-fg-subtle">No words in this category.</p>
         )}
       </div>
     </div>

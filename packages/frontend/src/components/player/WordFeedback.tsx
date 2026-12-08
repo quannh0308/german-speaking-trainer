@@ -13,12 +13,12 @@ export interface WordFeedbackListProps {
  */
 function getWordColor(score: number): { text: string; bg: string } {
   if (score >= 1.0) {
-    return { text: 'text-green-300', bg: 'bg-green-400/20' };
+    return { text: 'text-success-soft', bg: 'bg-success/20' };
   }
   if (score >= 0.5) {
-    return { text: 'text-yellow-300', bg: 'bg-yellow-400/20' };
+    return { text: 'text-warning-soft', bg: 'bg-warning/20' };
   }
-  return { text: 'text-red-300', bg: 'bg-red-400/20' };
+  return { text: 'text-danger-soft', bg: 'bg-danger/20' };
 }
 
 /**

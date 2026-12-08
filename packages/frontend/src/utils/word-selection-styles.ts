@@ -42,7 +42,7 @@ export function getWordSelectionClass(
   selection: SelectionRange | null
 ): string {
   if (isWordSelected(wordIndex, segmentIndex, selection)) {
-    return 'bg-indigo-500/30 ring-1 ring-indigo-400/50 rounded';
+    return 'bg-accent/30 ring-1 ring-accent/50 rounded';
   }
   return '';
 }
@@ -57,7 +57,7 @@ export function getWordSelectionClassOverlay(
   selection: SelectionRange | null
 ): string {
   if (isWordSelected(wordIndex, segmentIndex, selection)) {
-    return 'bg-indigo-400/40 ring-1 ring-indigo-300/60 rounded';
+    return 'bg-accent/40 ring-1 ring-accent/60 rounded';
   }
   return '';
 }

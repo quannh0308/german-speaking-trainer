@@ -1,17 +1,14 @@
 import { resetOnboarding } from '../components/Onboarding'
 import { useState } from 'react'
+import { AUTO_THEME_ID, NACHT, PAPIER, THEMES } from '@german-trainer/shared'
+import { chooseTheme, readSavedThemeId } from '../theme/theme'
 
 function Settings() {
-  const [darkMode, setDarkMode] = useState(() => {
-    const saved = localStorage.getItem('dark_mode');
-    if (saved !== null) return saved === 'true';
-    return window.matchMedia('(prefers-color-scheme: dark)').matches;
-  });
+  const [themeId, setThemeId] = useState(readSavedThemeId);
 
-  const toggleDarkMode = (enabled: boolean) => {
-    setDarkMode(enabled);
-    localStorage.setItem('dark_mode', String(enabled));
-    document.documentElement.classList.toggle('dark', enabled);
+  const selectTheme = (id: string) => {
+    setThemeId(id);
+    chooseTheme(id);
   };
 
   const handleShowBanner = () => {
@@ -27,84 +24,102 @@ function Settings() {
   return (
     <div className="space-y-8">
       <div>
-        <h2 className="text-2xl font-bold text-gray-900">Settings</h2>
-        <p className="mt-2 text-gray-600">
+        <h2 className="text-2xl font-bold text-fg">Settings</h2>
+        <p className="mt-2 text-fg-muted">
           Manage your app preferences and view content licensing information.
         </p>
       </div>
 
       <section>
-        <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100">Appearance</h3>
-        <div className="mt-4 flex items-center gap-3">
-          <label className="text-sm text-gray-700 dark:text-gray-300">Dark Mode</label>
-          <button
-            type="button"
-            onClick={() => toggleDarkMode(!darkMode)}
-            className={`relative w-11 h-6 rounded-full transition-colors ${darkMode ? 'bg-indigo-600' : 'bg-gray-300'}`}
-            role="switch"
-            aria-checked={darkMode}
-            aria-label="Toggle dark mode"
-          >
-            <span className={`absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full transition-transform ${darkMode ? 'translate-x-5' : ''}`} />
-          </button>
+        <h3 className="text-xl font-semibold text-fg ">Appearance</h3>
+        <p className="mt-1 text-sm text-fg-muted">Choose a colour theme. Auto follows your system's light or dark setting.</p>
+        <div className="mt-4 grid grid-cols-2 sm:grid-cols-5 gap-3" role="radiogroup" aria-label="Colour theme">
+          {[{ id: AUTO_THEME_ID, name: 'Auto', swatch: [PAPIER, NACHT] }, ...THEMES.map((th) => ({ id: th.id, name: th.name, swatch: [th] }))].map((option) => {
+            const selected = themeId === option.id;
+            return (
+              <button
+                key={option.id}
+                type="button"
+                role="radio"
+                aria-checked={selected}
+                onClick={() => selectTheme(option.id)}
+                className={`rounded-xl border-2 p-2 text-left transition-colors ${selected ? 'border-accent' : 'border-border hover:border-border-strong'}`}
+              >
+                <div className="flex h-14 overflow-hidden rounded-lg">
+                  {option.swatch.map((th) => (
+                    <div key={th.id} className="flex-1 p-1.5" style={{ background: th.tokens.bg }}>
+                      <div className="h-2 rounded" style={{ background: th.tokens['nav-bg'] }} />
+                      <div className="mt-1.5 h-5 rounded" style={{ background: th.tokens.surface, border: `1px solid ${th.tokens.border}` }} />
+                      <div className="mt-1 flex gap-0.5">
+                        {(['level-a1', 'level-b1', 'level-c1', 'accent'] as const).map((tk) => (
+                          <span key={tk} className="h-1.5 flex-1 rounded-full" style={{ background: th.tokens[tk] }} />
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                <div className="mt-2 text-sm font-medium text-fg">{option.name}</div>
+              </button>
+            );
+          })}
         </div>
       </section>
 
       <section>
-        <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100">
+        <h3 className="text-xl font-semibold text-fg ">
           Content Licensing
         </h3>
-        <p className="mt-2 text-gray-600">
+        <p className="mt-2 text-fg-muted">
           This application uses content from multiple sources, each with
           different licensing terms. Below is a summary of what you can and
           cannot do with each type of content.
         </p>
 
         <div className="mt-4 space-y-4">
-          <div className="rounded-lg border border-green-200 bg-green-50 p-4">
-            <h4 className="font-medium text-green-900">
+          <div className="rounded-lg border border-success bg-success-soft p-4">
+            <h4 className="font-medium text-success-strong">
               AI-Generated Content (Text, Audio, Images)
             </h4>
-            <p className="mt-1 text-sm text-green-800">
+            <p className="mt-1 text-sm text-success-strong">
               Fully owned by you and monetizable. This includes all text
               generated by Bedrock, audio generated by Polly, and images
               generated by AI models.
             </p>
           </div>
 
-          <div className="rounded-lg border border-red-200 bg-red-50 p-4">
-            <h4 className="font-medium text-red-900">
+          <div className="rounded-lg border border-danger bg-danger-soft p-4">
+            <h4 className="font-medium text-danger-strong">
               Imported YouTube Content
             </h4>
-            <p className="mt-1 text-sm text-red-800">
+            <p className="mt-1 text-sm text-danger-strong">
               Personal educational use only. NOT redistributable or monetizable.
               If you plan to monetize, replace with licensed content.
             </p>
           </div>
 
-          <div className="rounded-lg border border-amber-200 bg-amber-50 p-4">
-            <h4 className="font-medium text-amber-900">
+          <div className="rounded-lg border border-warning bg-warning-soft p-4">
+            <h4 className="font-medium text-warning-strong">
               Deutsche Welle Content
             </h4>
-            <p className="mt-1 text-sm text-amber-800">
+            <p className="mt-1 text-sm text-warning-strong">
               May be CC-licensed for educational use. Check the specific terms
               of each piece of content before redistribution.
             </p>
           </div>
 
-          <div className="rounded-lg border border-green-200 bg-green-50 p-4">
-            <h4 className="font-medium text-green-900">
+          <div className="rounded-lg border border-success bg-success-soft p-4">
+            <h4 className="font-medium text-success-strong">
               Bundestag Proceedings
             </h4>
-            <p className="mt-1 text-sm text-green-800">
+            <p className="mt-1 text-sm text-success-strong">
               Public domain. German parliamentary records are freely usable and
               monetizable.
             </p>
           </div>
 
-          <div className="rounded-lg border border-gray-200 bg-gray-50 p-4">
-            <h4 className="font-medium text-gray-900">Per-Item Metadata</h4>
-            <p className="mt-1 text-sm text-gray-700">
+          <div className="rounded-lg border border-border bg-surface-2 p-4">
+            <h4 className="font-medium text-fg">Per-Item Metadata</h4>
+            <p className="mt-1 text-sm text-fg-muted">
               Each content item stores a <code>license</code> field (owned,
               cc-educational, public-domain, or personal-use-only) and a{' '}
               <code>monetizable</code> flag. Use the content browser filter to
@@ -117,33 +132,33 @@ function Settings() {
           <button
             type="button"
             onClick={handleShowBanner}
-            className="rounded-md bg-amber-100 px-4 py-2 text-sm font-medium text-amber-800 hover:bg-amber-200 transition-colors"
+            className="rounded-md bg-warning-soft px-4 py-2 text-sm font-medium text-warning-strong hover:bg-warning-soft transition-colors"
           >
             Show Disclaimer Banner
           </button>
           <button
             type="button"
             onClick={handleReplayOnboarding}
-            className="rounded-md bg-indigo-100 px-4 py-2 text-sm font-medium text-indigo-800 hover:bg-indigo-200 transition-colors"
+            className="rounded-md bg-accent-soft px-4 py-2 text-sm font-medium text-accent-strong hover:bg-accent-soft transition-colors"
           >
             Replay Onboarding
           </button>
           <button
             type="button"
             onClick={() => { localStorage.removeItem('vocabulary_bank'); window.location.reload(); }}
-            className="rounded-md bg-blue-100 px-4 py-2 text-sm font-medium text-blue-800 hover:bg-blue-200 transition-colors"
+            className="rounded-md bg-info-soft px-4 py-2 text-sm font-medium text-info-strong hover:bg-info-soft transition-colors"
           >
             Refresh Vocabulary from Server
           </button>
           <button
             type="button"
             onClick={() => { localStorage.clear(); window.location.href = '/'; }}
-            className="rounded-md bg-red-100 px-4 py-2 text-sm font-medium text-red-800 hover:bg-red-200 transition-colors"
+            className="rounded-md bg-danger-soft px-4 py-2 text-sm font-medium text-danger-strong hover:bg-danger-soft transition-colors"
           >
             Log Out
           </button>
         </div>
-        <p className="mt-2 text-xs text-gray-500">
+        <p className="mt-2 text-xs text-fg-subtle">
           Re-displays the licensing disclaimer banner at the top of the app.
         </p>
       </section>

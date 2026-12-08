@@ -27,36 +27,44 @@ body {
   .scene-image { animation: scene-fade 0.6s ease-out; }
 }
 
-/* Dark-mode fallback for light-only utilities. Each rule skips elements that
-   already set their own dark: variant for that property. */
-.dark body {
-  color: var(--color-gray-100);
-  background-color: var(--color-gray-900);
+@theme inline {
+  --color-bg: var(--gt-bg);
+  --color-surface: var(--gt-surface);
+  --color-surface-2: var(--gt-surface-2);
+  --color-surface-3: var(--gt-surface-3);
+  --color-border: var(--gt-border);
+  --color-border-strong: var(--gt-border-strong);
+  --color-fg: var(--gt-fg);
+  --color-fg-muted: var(--gt-fg-muted);
+  --color-fg-subtle: var(--gt-fg-subtle);
+  --color-accent: var(--gt-accent);
+  --color-accent-strong: var(--gt-accent-strong);
+  --color-accent-soft: var(--gt-accent-soft);
+  --color-accent-fg: var(--gt-accent-fg);
+  --color-nav-bg: var(--gt-nav-bg);
+  --color-nav-fg: var(--gt-nav-fg);
+  --color-success: var(--gt-success);
+  --color-success-strong: var(--gt-success-strong);
+  --color-success-soft: var(--gt-success-soft);
+  --color-warning: var(--gt-warning);
+  --color-warning-strong: var(--gt-warning-strong);
+  --color-warning-soft: var(--gt-warning-soft);
+  --color-danger: var(--gt-danger);
+  --color-danger-strong: var(--gt-danger-strong);
+  --color-danger-soft: var(--gt-danger-soft);
+  --color-info: var(--gt-info);
+  --color-info-strong: var(--gt-info-strong);
+  --color-info-soft: var(--gt-info-soft);
+  --color-level-a1: var(--gt-level-a1);
+  --color-level-a2: var(--gt-level-a2);
+  --color-level-b1: var(--gt-level-b1);
+  --color-level-b2: var(--gt-level-b2);
+  --color-level-c1: var(--gt-level-c1);
+  --color-level-c2: var(--gt-level-c2);
+  --color-level-fg: var(--gt-level-fg);
 }
-.dark :is([class~="text-gray-900"], [class~="text-gray-800"]):not([class*="dark:text-"]) {
-  color: var(--color-gray-100);
-}
-.dark [class~="text-gray-700"]:not([class*="dark:text-"]) {
-  color: var(--color-gray-200);
-}
-.dark [class~="text-gray-600"]:not([class*="dark:text-"]) {
-  color: var(--color-gray-300);
-}
-.dark [class~="text-gray-500"]:not([class*="dark:text-"]) {
-  color: var(--color-gray-400);
-}
-.dark [class~="bg-white"]:not([class*="dark:bg-"], [class*="text-indigo-"], [class*="text-blue-"], [class*="text-purple-"]) {
-  background-color: var(--color-gray-800);
-}
-.dark [class~="bg-gray-50"]:not([class*="dark:bg-"]) {
-  background-color: var(--color-gray-900);
-}
-.dark :is([class~="bg-gray-100"], [class~="bg-gray-200"]):not([class*="dark:bg-"]) {
-  background-color: var(--color-gray-700);
-}
-.dark :is([class~="border-gray-200"], [class~="border-gray-300"]):not([class*="dark:border-"]) {
-  border-color: var(--color-gray-700);
-}
-.dark :is([class~="hover:bg-gray-100"], [class~="hover:bg-gray-200"], [class~="hover:bg-indigo-50"]):not([class*="dark:hover:bg-"]):hover {
-  background-color: var(--color-gray-600);
+
+body {
+  background-color: var(--gt-bg);
+  color: var(--gt-fg);
 }

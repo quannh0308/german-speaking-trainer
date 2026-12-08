@@ -48,20 +48,20 @@ export default function TranslationPopover({
     <div
       role="tooltip"
       aria-label={`Translation for: ${germanText}`}
-      className="absolute z-50 w-64 rounded-lg bg-gray-900 text-white shadow-xl border border-gray-700 p-3 text-sm"
+      className="absolute z-50 w-64 rounded-lg bg-gray-900 text-white shadow-xl border border-border-strong p-3 text-sm"
       style={positionStyle}
     >
       {/* Arrow indicator — points down when popover is above, points up when below */}
       {(!position || position.placement === 'above') && (
-        <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-3 h-3 bg-gray-900 border-r border-b border-gray-700 rotate-45" />
+        <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-3 h-3 bg-gray-900 border-r border-b border-border-strong rotate-45" />
       )}
       {position?.placement === 'below' && (
-        <div className="absolute -top-2 left-1/2 -translate-x-1/2 w-3 h-3 bg-gray-900 border-l border-t border-gray-700 rotate-45" />
+        <div className="absolute -top-2 left-1/2 -translate-x-1/2 w-3 h-3 bg-gray-900 border-l border-t border-border-strong rotate-45" />
       )}
 
       {/* German word header */}
       <div className="flex items-center justify-between mb-2">
-        <span className="font-semibold text-indigo-300 text-base">
+        <span className="font-semibold text-nav-fg text-base">
           {germanText}
         </span>
         <button
@@ -69,7 +69,7 @@ export default function TranslationPopover({
           onClick={onPlayTTS}
           disabled={ttsLoading}
           aria-label={`Play pronunciation of ${germanText}`}
-          className="flex items-center justify-center w-8 h-8 rounded-full bg-indigo-600 hover:bg-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+          className="flex items-center justify-center w-8 h-8 rounded-full bg-accent hover:bg-accent disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
         >
           {ttsLoading ? (
             <LoadingSpinner />
@@ -81,21 +81,21 @@ export default function TranslationPopover({
 
       {/* Content area */}
       {loading && (
-        <div className="flex items-center gap-2 text-gray-400">
+        <div className="flex items-center gap-2 text-fg-subtle">
           <LoadingSpinner />
           <span>Translating…</span>
         </div>
       )}
 
       {error && (
-        <p className="text-red-400 text-xs">{error}</p>
+        <p className="text-danger text-xs">{error}</p>
       )}
 
       {translation && (
         <div className="space-y-1">
           {/* Part of speech */}
           {translation.partOfSpeech && (
-            <span className="inline-block px-2 py-0.5 text-xs font-medium rounded bg-gray-700 text-gray-300">
+            <span className="inline-block px-2 py-0.5 text-xs font-medium rounded bg-gray-700 text-fg-subtle">
               {translation.partOfSpeech}
             </span>
           )}
@@ -107,7 +107,7 @@ export default function TranslationPopover({
 
           {/* Example usage */}
           {translation.exampleUsage && (
-            <p className="text-gray-400 text-xs italic mt-1">
+            <p className="text-fg-subtle text-xs italic mt-1">
               {translation.exampleUsage}
             </p>
           )}

@@ -38,46 +38,46 @@ function ContentScoreList({ scores }: ContentScoreListProps) {
   const navigate = useNavigate();
 
   return (
-    <div className="rounded-lg bg-white p-6 shadow">
-      <h3 className="text-lg font-semibold text-gray-900">Content Scores</h3>
+    <div className="rounded-lg bg-surface p-6 shadow">
+      <h3 className="text-lg font-semibold text-fg">Content Scores</h3>
 
       {aggregated.length === 0 ? (
-        <p className="mt-4 text-center text-sm text-gray-500">
+        <p className="mt-4 text-center text-sm text-fg-subtle">
           No scores recorded yet. Complete a speaking session to see your
           progress!
         </p>
       ) : (
-        <ul className="mt-4 divide-y divide-gray-100">
+        <ul className="mt-4 divide-y divide-border">
           {aggregated.map((item) => (
             <li
               key={item.contentId}
-              className="py-4 first:pt-0 last:pb-0 cursor-pointer hover:bg-gray-50 -mx-2 px-2 rounded-lg transition-colors"
+              className="py-4 first:pt-0 last:pb-0 cursor-pointer hover:bg-surface-2 -mx-2 px-2 rounded-lg transition-colors"
               onClick={() => navigate(`/player/${item.contentId}`)}
             >
               <div className="flex items-center justify-between">
-                <span className="text-sm font-medium text-gray-900 truncate max-w-[200px]">
+                <span className="text-sm font-medium text-fg truncate max-w-[200px]">
                   {item.title || contentTitleMap[item.contentId] || item.contentId}
                 </span>
-                <span className="ml-2 text-sm text-gray-600">
+                <span className="ml-2 text-sm text-fg-muted">
                   {Math.round(item.totalScore)} / {item.maxScore}
                 </span>
               </div>
 
               {/* Progress bar */}
               <div className="mt-2 flex items-center gap-3">
-                <div className="flex-1 h-2 rounded-full bg-gray-200 overflow-hidden">
+                <div className="flex-1 h-2 rounded-full bg-surface-3 overflow-hidden">
                   <div
-                    className="h-full rounded-full bg-indigo-500 transition-all duration-300"
+                    className="h-full rounded-full bg-accent transition-all duration-300"
                     style={{ width: `${item.percentage}%` }}
                   />
                 </div>
-                <span className="text-xs font-medium text-indigo-600 w-10 text-right">
+                <span className="text-xs font-medium text-accent w-10 text-right">
                   {item.percentage}%
                 </span>
               </div>
 
               {/* Last practiced date */}
-              <p className="mt-1 text-xs text-gray-400">
+              <p className="mt-1 text-xs text-fg-subtle">
                 Last practiced: {formatDate(item.lastPracticed)}
               </p>
             </li>

@@ -5,8 +5,8 @@ interface LicenseBadgeProps {
 function LicenseBadge({ monetizable }: LicenseBadgeProps) {
   const label = monetizable ? 'Monetizable' : 'Personal Use';
   const colors = monetizable
-    ? 'bg-green-100 text-green-800'
-    : 'bg-yellow-100 text-yellow-800';
+    ? 'bg-success-soft text-success-strong'
+    : 'bg-warning-soft text-warning-strong';
 
   return (
     <span

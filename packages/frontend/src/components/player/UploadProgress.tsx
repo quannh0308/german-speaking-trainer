@@ -27,7 +27,7 @@ export default function UploadProgress({ step, uploadPercent }: UploadProgressPr
         <span className="text-white/80 text-sm font-medium">Uploading…</span>
         <div className="w-full h-2 rounded-full bg-white/20 overflow-hidden">
           <div
-            className="h-full rounded-full bg-blue-400 transition-all duration-200 ease-out"
+            className="h-full rounded-full bg-info transition-all duration-200 ease-out"
             style={{ width: `${Math.min(Math.max(uploadPercent, 0), 100)}%` }}
           />
         </div>

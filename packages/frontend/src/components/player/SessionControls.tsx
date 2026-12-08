@@ -68,7 +68,7 @@ export default function SessionControls({
           aria-label="Session progress"
         >
           <div
-            className="h-full bg-blue-500 rounded-full transition-all duration-300 ease-out"
+            className="h-full bg-info rounded-full transition-all duration-300 ease-out"
             style={{ width: `${progressPercent}%` }}
           />
         </div>
@@ -99,7 +99,7 @@ export default function SessionControls({
           type="button"
           onClick={onNextSegment}
           disabled={isLastSegment}
-          className="rounded-lg bg-blue-600 px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-400 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-blue-600"
+          className="rounded-lg bg-info px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-info focus:outline-none focus:ring-2 focus:ring-info disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-info"
           aria-label="Next segment"
         >
           Next Segment
@@ -115,7 +115,7 @@ export default function SessionControls({
               key={s}
               type="button"
               onClick={() => onSpeedChange(s)}
-              className={`px-2 py-0.5 text-xs rounded ${s === playbackSpeed ? 'bg-blue-500 text-white font-bold' : 'text-white/60 hover:text-white'}`}
+              className={`px-2 py-0.5 text-xs rounded ${s === playbackSpeed ? 'bg-info text-white font-bold' : 'text-white/60 hover:text-white'}`}
               aria-label={`${s}x speed`}
               aria-pressed={s === playbackSpeed}
             >

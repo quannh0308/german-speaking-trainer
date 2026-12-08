@@ -21,8 +21,8 @@ export default function ConversationsPage() {
   return (
     <div>
       <div className="mb-6">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white">Conversations</h2>
-        <p className="text-gray-600 dark:text-gray-400 mt-1">
+        <h2 className="text-2xl font-bold text-fg ">Conversations</h2>
+        <p className="text-fg-muted  mt-1">
           Practice real-life dialogues — <span className="font-medium">speak</span> your reply, or practice
           silently with <span className="font-medium">no microphone</span> 🔇.
         </p>
@@ -35,21 +35,21 @@ export default function ConversationsPage() {
           return (
             <div
               key={dialog.id}
-              className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-sm border border-gray-200 dark:border-gray-700 hover:border-indigo-400 hover:shadow-md transition-all"
+              className="bg-surface  rounded-xl p-6 shadow-sm border border-border  hover:border-accent hover:shadow-md transition-all"
             >
               <div className="text-4xl mb-3">{dialog.scenarioEmoji}</div>
-              <h3 className="font-semibold text-gray-900 dark:text-white text-lg">{dialog.scenario}</h3>
+              <h3 className="font-semibold text-fg  text-lg">{dialog.scenario}</h3>
               <div className="flex items-center gap-2 mt-2 mb-4">
-                <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">
+                <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-success-soft text-success-strong  ">
                   {dialog.level}
                 </span>
-                <span className="text-sm text-gray-500 dark:text-gray-400">{userTurns} turns</span>
+                <span className="text-sm text-fg-subtle ">{userTurns} turns</span>
               </div>
 
               {!isOpen ? (
                 <button
                   onClick={() => setOpenId(dialog.id)}
-                  className="w-full px-3 py-2 rounded-lg bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700 transition-colors"
+                  className="w-full px-3 py-2 rounded-lg bg-accent text-accent-fg text-sm font-medium hover:bg-accent-strong transition-colors"
                 >
                   Practice →
                 </button>
@@ -59,24 +59,24 @@ export default function ConversationsPage() {
                     <button
                       key={m}
                       onClick={() => navigate(`/conversations/${dialog.id}/practice?mode=${m}`)}
-                      className="w-full text-left px-3 py-2 rounded-lg border border-gray-200 dark:border-gray-600 hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 transition-colors"
+                      className="w-full text-left px-3 py-2 rounded-lg border border-border  hover:border-accent hover:bg-accent-soft  transition-colors"
                     >
-                      <span className="text-sm font-medium text-gray-900 dark:text-white">
+                      <span className="text-sm font-medium text-fg ">
                         {MODE_META[m].emoji} {MODE_META[m].label}
                       </span>
-                      <span className="block text-xs text-gray-500 dark:text-gray-400">{MODE_META[m].blurb}</span>
+                      <span className="block text-xs text-fg-subtle ">{MODE_META[m].blurb}</span>
                     </button>
                   ))}
                   <button
                     onClick={() => navigate(`/conversations/${dialog.id}`)}
-                    className="w-full text-left px-3 py-2 rounded-lg border border-gray-200 dark:border-gray-600 hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 transition-colors"
+                    className="w-full text-left px-3 py-2 rounded-lg border border-border  hover:border-accent hover:bg-accent-soft  transition-colors"
                   >
-                    <span className="text-sm font-medium text-gray-900 dark:text-white">🎤 Speak it</span>
-                    <span className="block text-xs text-gray-500 dark:text-gray-400">Record your reply, scored for pronunciation</span>
+                    <span className="text-sm font-medium text-fg ">🎤 Speak it</span>
+                    <span className="block text-xs text-fg-subtle ">Record your reply, scored for pronunciation</span>
                   </button>
                   <button
                     onClick={() => setOpenId(null)}
-                    className="w-full px-3 py-1.5 text-xs text-gray-400 hover:text-gray-600 dark:hover:text-gray-300"
+                    className="w-full px-3 py-1.5 text-xs text-fg-subtle hover:text-fg-muted "
                   >
                     Close
                   </button>
@@ -88,7 +88,7 @@ export default function ConversationsPage() {
       </div>
 
       {dialogs.length === 0 && (
-        <p className="text-center text-gray-500 dark:text-gray-400 mt-8">No dialog scenarios found.</p>
+        <p className="text-center text-fg-subtle  mt-8">No dialog scenarios found.</p>
       )}
     </div>
   );

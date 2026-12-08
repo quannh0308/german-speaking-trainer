@@ -22,11 +22,11 @@ function DisclaimerBanner() {
   return (
     <div
       role="alert"
-      className="bg-amber-50 border-l-4 border-amber-400 p-4 shadow-sm"
+      className="bg-warning-soft border-l-4 border-warning p-4 shadow-sm"
     >
       <div className="max-w-7xl mx-auto flex items-start gap-3">
         <svg
-          className="h-5 w-5 text-amber-500 mt-0.5 flex-shrink-0"
+          className="h-5 w-5 text-warning mt-0.5 flex-shrink-0"
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 20 20"
           fill="currentColor"
@@ -38,7 +38,7 @@ function DisclaimerBanner() {
             clipRule="evenodd"
           />
         </svg>
-        <p className="text-sm text-amber-800 flex-1">
+        <p className="text-sm text-warning-strong flex-1">
           This application contains imported third-party content used for
           personal educational purposes only. Such content is NOT licensed for
           commercial redistribution. AI-generated content is fully owned and
@@ -47,7 +47,7 @@ function DisclaimerBanner() {
         <button
           type="button"
           onClick={handleDismiss}
-          className="flex-shrink-0 text-amber-600 hover:text-amber-800 transition-colors"
+          className="flex-shrink-0 text-warning hover:text-warning-strong transition-colors"
           aria-label="Dismiss disclaimer"
         >
           <svg

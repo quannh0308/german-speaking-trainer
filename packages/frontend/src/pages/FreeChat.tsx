@@ -133,8 +133,8 @@ export default function FreeChat() {
   if (!dialog) {
     return (
       <div className="text-center py-16">
-        <p className="text-gray-500 dark:text-gray-400 mb-4">Scenario not found.</p>
-        <button onClick={() => navigate('/conversations')} className="px-4 py-2 bg-indigo-600 text-white rounded-lg">
+        <p className="text-fg-subtle  mb-4">Scenario not found.</p>
+        <button onClick={() => navigate('/conversations')} className="px-4 py-2 bg-accent text-accent-fg rounded-lg">
           Back to Conversations
         </button>
       </div>
@@ -145,20 +145,20 @@ export default function FreeChat() {
     <div className="max-w-2xl mx-auto">
       {/* Header */}
       <div className="flex items-center gap-3 mb-1">
-        <button onClick={() => navigate('/conversations')} className="text-indigo-600 hover:text-indigo-800">
+        <button onClick={() => navigate('/conversations')} className="text-accent hover:text-accent-strong">
           ← Back
         </button>
         <span className="text-3xl">{dialog.scenarioEmoji}</span>
-        <h2 className="text-xl font-bold text-gray-900 dark:text-white">{dialog.scenario}</h2>
-        <span className="px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">
+        <h2 className="text-xl font-bold text-fg ">{dialog.scenario}</h2>
+        <span className="px-2 py-0.5 rounded text-xs font-medium bg-success-soft text-success-strong  ">
           {dialog.level}
         </span>
       </div>
       <div className="flex items-center justify-between mb-4">
-        <p className="text-sm text-gray-500 dark:text-gray-400">🗣️ Free Chat · ✨ AI-driven · 🔇 no microphone needed</p>
+        <p className="text-sm text-fg-subtle ">🗣️ Free Chat · ✨ AI-driven · 🔇 no microphone needed</p>
         <button
           onClick={() => setMuted((m) => !m)}
-          className="text-xs text-gray-500 dark:text-gray-400 hover:text-indigo-600"
+          className="text-xs text-fg-subtle  hover:text-accent"
           title="Toggle the NPC voice"
         >
           {muted ? '🔇 Voice off' : '🔊 Voice on'}
@@ -172,10 +172,10 @@ export default function FreeChat() {
             <div
               className={`max-w-[80%] rounded-xl px-4 py-2 ${
                 c.speaker === 'npc'
-                  ? 'bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-white'
+                  ? 'bg-surface-3  text-fg '
                   : c.good
-                    ? 'bg-indigo-600 text-white'
-                    : 'bg-amber-500/90 text-white'
+                    ? 'bg-accent text-accent-fg'
+                    : 'bg-warning/90 text-white'
               }`}
             >
               <p className="font-medium">{c.german}</p>
@@ -185,9 +185,9 @@ export default function FreeChat() {
         ))}
         {loading && (
           <div className="flex justify-start">
-            <div className="rounded-xl px-4 py-2 bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-400 text-sm">
+            <div className="rounded-xl px-4 py-2 bg-surface-3  text-fg-subtle  text-sm">
               <span className="inline-flex items-center gap-2">
-                <span className="h-3 w-3 animate-spin rounded-full border-2 border-indigo-500 border-t-transparent" />
+                <span className="h-3 w-3 animate-spin rounded-full border-2 border-accent border-t-transparent" />
                 denkt nach…
               </span>
             </div>
@@ -198,17 +198,17 @@ export default function FreeChat() {
 
       {/* Error state */}
       {error && (
-        <div className="bg-amber-50 dark:bg-amber-900/30 border border-amber-300 dark:border-amber-700 rounded-xl p-4 text-center">
-          <p className="text-amber-800 dark:text-amber-200 mb-3">
+        <div className="bg-warning-soft  border border-warning  rounded-xl p-4 text-center">
+          <p className="text-warning-strong  mb-3">
             The AI conversation partner isn't reachable right now. Try a scripted mode instead — it works fully offline.
           </p>
           <div className="flex gap-3 justify-center">
-            <button onClick={restart} className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">
+            <button onClick={restart} className="px-4 py-2 bg-accent text-accent-fg rounded-lg hover:bg-accent-strong">
               Retry
             </button>
             <button
               onClick={() => navigate(`/conversations/${dialogId}/practice?mode=pick`)}
-              className="px-4 py-2 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200 rounded-lg"
+              className="px-4 py-2 bg-surface-3  text-fg-muted  rounded-lg"
             >
               Switch to Pick the Reply
             </button>
@@ -218,18 +218,18 @@ export default function FreeChat() {
 
       {/* Reply options */}
       {!isComplete && !error && options.length > 0 && (
-        <div className="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-200 dark:border-gray-700 shadow-sm">
-          <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">Your reply:</p>
+        <div className="bg-surface  rounded-xl p-4 border border-border  shadow-sm">
+          <p className="text-sm text-fg-muted  mb-3">Your reply:</p>
           <div className="grid grid-cols-1 gap-2">
             {options.map((opt, i) => (
               <button
                 key={i}
                 onClick={() => choose(opt)}
                 disabled={loading}
-                className="w-full text-left rounded-lg border px-4 py-3 text-sm transition-colors dark:text-white border-gray-200 dark:border-gray-600 hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 disabled:opacity-50"
+                className="w-full text-left rounded-lg border px-4 py-3 text-sm transition-colors  border-border  hover:border-accent hover:bg-accent-soft  disabled:opacity-50"
               >
                 {opt.german}
-                <span className="block text-xs text-gray-400 dark:text-gray-500">{opt.english}</span>
+                <span className="block text-xs text-fg-subtle ">{opt.english}</span>
               </button>
             ))}
           </div>
@@ -238,22 +238,22 @@ export default function FreeChat() {
 
       {/* Completion */}
       {isComplete && !error && (
-        <div className="bg-white dark:bg-gray-800 rounded-xl p-6 border border-gray-200 dark:border-gray-700 text-center">
+        <div className="bg-surface  rounded-xl p-6 border border-border  text-center">
           <p className="text-3xl mb-2">🎉</p>
-          <h3 className="text-xl font-bold text-gray-900 dark:text-white">Nice conversation!</h3>
-          <p className="text-2xl font-bold mt-2 text-indigo-600">
+          <h3 className="text-xl font-bold text-fg ">Nice conversation!</h3>
+          <p className="text-2xl font-bold mt-2 text-accent">
             {picks > 0 ? Math.round((goodPicks / picks) * 100) : 0}%
           </p>
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+          <p className="text-sm text-fg-subtle  mt-1">
             {goodPicks} / {picks} natural replies
           </p>
           <div className="flex gap-3 justify-center mt-4 flex-wrap">
-            <button onClick={restart} className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">
+            <button onClick={restart} className="px-4 py-2 bg-accent text-accent-fg rounded-lg hover:bg-accent-strong">
               Chat Again
             </button>
             <button
               onClick={() => navigate('/conversations')}
-              className="px-4 py-2 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200 rounded-lg hover:bg-gray-300"
+              className="px-4 py-2 bg-surface-3  text-fg-muted  rounded-lg hover:bg-border-strong"
             >
               Back to List
             </button>

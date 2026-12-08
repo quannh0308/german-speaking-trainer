@@ -56,7 +56,7 @@ export default function DictationMode({ germanText, audioUrl, onScore }: Dictati
       <div className="flex gap-2 justify-center">
         <button
           onClick={() => playAudio(1)}
-          className="px-4 py-2 bg-indigo-100 text-indigo-700 rounded-lg text-sm hover:bg-indigo-200"
+          className="px-4 py-2 bg-accent-soft text-accent-strong rounded-lg text-sm hover:bg-accent-soft"
         >
           🔊 Replay
         </button>
@@ -74,13 +74,13 @@ export default function DictationMode({ germanText, audioUrl, onScore }: Dictati
             value={userInput}
             onChange={e => setUserInput(e.target.value)}
             placeholder="Type what you hear..."
-            className="w-full h-24 p-3 border border-gray-300 rounded-lg resize-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 text-lg"
+            className="w-full h-24 p-3 border border-border-strong rounded-lg resize-none focus:ring-2 focus:ring-accent focus:border-accent text-lg"
             autoFocus
           />
           <button
             onClick={handleSubmit}
             disabled={!userInput.trim()}
-            className="px-5 py-2.5 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700 disabled:opacity-40 disabled:cursor-not-allowed"
+            className="px-5 py-2.5 bg-accent text-accent-fg rounded-lg font-medium hover:bg-accent-strong disabled:opacity-40 disabled:cursor-not-allowed"
           >
             Submit
           </button>
@@ -89,20 +89,20 @@ export default function DictationMode({ germanText, audioUrl, onScore }: Dictati
         <>
           {/* Score */}
           <div className="text-center">
-            <span className="text-3xl font-bold text-indigo-600">{score}%</span>
-            <span className="text-gray-500 ml-2">character accuracy</span>
+            <span className="text-3xl font-bold text-accent">{score}%</span>
+            <span className="text-fg-subtle ml-2">character accuracy</span>
           </div>
 
           {/* Diff display */}
-          <div className="bg-gray-50 rounded-lg p-4 font-mono text-lg leading-relaxed flex flex-wrap">
+          <div className="bg-surface-2 rounded-lg p-4 font-mono text-lg leading-relaxed flex flex-wrap">
             {diff.map((d, i) => (
               <span
                 key={i}
                 className={
-                  d.status === 'correct' ? 'text-green-700 bg-green-100' :
-                  d.status === 'extra' ? 'text-orange-700 bg-orange-100 line-through' :
-                  d.status === 'missing' ? 'text-red-700 bg-red-100 border-b-2 border-red-400' :
-                  'text-red-700 bg-red-100'
+                  d.status === 'correct' ? 'text-success-strong bg-success-soft' :
+                  d.status === 'extra' ? 'text-warning-strong bg-warning-soft line-through' :
+                  d.status === 'missing' ? 'text-danger-strong bg-danger-soft border-b-2 border-danger' :
+                  'text-danger-strong bg-danger-soft'
                 }
                 title={
                   d.status === 'missing' ? `Missing: "${d.char}"` :
@@ -116,23 +116,23 @@ export default function DictationMode({ germanText, audioUrl, onScore }: Dictati
           </div>
 
           {/* Legend */}
-          <div className="flex gap-4 text-xs text-gray-500 justify-center">
-            <span><span className="text-green-700 bg-green-100 px-1">abc</span> correct</span>
-            <span><span className="text-red-700 bg-red-100 border-b-2 border-red-400 px-1">abc</span> missing</span>
-            <span><span className="text-orange-700 bg-orange-100 line-through px-1">abc</span> extra</span>
+          <div className="flex gap-4 text-xs text-fg-subtle justify-center">
+            <span><span className="text-success-strong bg-success-soft px-1">abc</span> correct</span>
+            <span><span className="text-danger-strong bg-danger-soft border-b-2 border-danger px-1">abc</span> missing</span>
+            <span><span className="text-warning-strong bg-warning-soft line-through px-1">abc</span> extra</span>
           </div>
 
           {/* Expected text reveal */}
-          <div className="bg-blue-50 rounded-lg p-3 text-center">
-            <span className="text-xs uppercase text-blue-400 block mb-1">Correct text</span>
-            <span className="text-blue-900 font-medium">{germanText}</span>
+          <div className="bg-info-soft rounded-lg p-3 text-center">
+            <span className="text-xs uppercase text-info block mb-1">Correct text</span>
+            <span className="text-info-strong font-medium">{germanText}</span>
           </div>
 
           {/* Actions */}
           <div className="flex gap-3 justify-center">
             <button
               onClick={handleTryAgain}
-              className="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200"
+              className="px-4 py-2 bg-surface-2 text-fg-muted rounded-lg text-sm hover:bg-surface-3"
             >
               🔄 Try Again
             </button>

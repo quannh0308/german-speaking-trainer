@@ -28,27 +28,27 @@ export default function VocabularyExercise({
     // When feedback is shown and user has answered
     if (showFeedback && selectedAnswer) {
       if (option === exercise.correctAnswer) {
-        return `${base} border-green-500 bg-green-600/20 text-green-200`;
+        return `${base} border-success bg-success/20 text-success-soft`;
       }
       if (option === selectedAnswer && option !== exercise.correctAnswer) {
-        return `${base} border-red-500 bg-red-600/20 text-red-200`;
+        return `${base} border-danger bg-danger/20 text-danger-soft`;
       }
-      return `${base} border-gray-700 bg-gray-900 text-gray-500`;
+      return `${base} border-border-strong bg-gray-900 text-fg-subtle`;
     }
 
     // Normal selection state (no feedback)
     if (selectedAnswer === option) {
-      return `${base} border-indigo-500 bg-indigo-600/20 text-white`;
+      return `${base} border-accent bg-accent/20 text-accent-fg`;
     }
 
-    return `${base} border-gray-600 bg-gray-900 text-gray-300 hover:border-gray-500 hover:bg-gray-800`;
+    return `${base} border-border-strong bg-gray-900 text-fg-subtle hover:border-border-strong hover:bg-gray-800`;
   }
 
   return (
-    <div className="rounded-lg bg-gray-800 border border-gray-700 p-6">
+    <div className="rounded-lg bg-gray-800 border border-border-strong p-6">
       {/* Exercise type badge */}
       <div className="flex items-center gap-2 mb-4">
-        <span className="text-xs font-medium text-indigo-400 bg-indigo-400/10 px-2 py-0.5 rounded">
+        <span className="text-xs font-medium text-accent bg-accent/10 px-2 py-0.5 rounded">
           Vocabulary
         </span>
       </div>
@@ -77,8 +77,8 @@ export default function VocabularyExercise({
         <p
           className={`mt-4 text-sm font-medium ${
             selectedAnswer === exercise.correctAnswer
-              ? 'text-green-400'
-              : 'text-red-400'
+              ? 'text-success'
+              : 'text-danger'
           }`}
         >
           {selectedAnswer === exercise.correctAnswer

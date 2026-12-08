@@ -40,16 +40,16 @@ export default function ListeningExercise({
 
   function getInputClasses(): string {
     const base =
-      'w-full rounded-lg border px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 transition-colors';
+      'w-full rounded-lg border px-4 py-3 text-sm text-white placeholder-fg-subtle focus:outline-none focus:ring-1 transition-colors';
 
     if (showFeedback && hasAnswered) {
       if (isCorrect) {
-        return `${base} border-green-500 bg-green-600/10 focus:border-green-500 focus:ring-green-500`;
+        return `${base} border-success bg-success/10 focus:border-success focus:ring-success`;
       }
-      return `${base} border-red-500 bg-red-600/10 focus:border-red-500 focus:ring-red-500`;
+      return `${base} border-danger bg-danger/10 focus:border-danger focus:ring-danger`;
     }
 
-    return `${base} border-gray-600 bg-gray-900 focus:border-indigo-500 focus:ring-indigo-500`;
+    return `${base} border-border-strong bg-gray-900 focus:border-accent focus:ring-accent`;
   }
 
   function getPlayButtonClasses(): string {
@@ -57,19 +57,19 @@ export default function ListeningExercise({
       'flex items-center gap-2 rounded-lg px-4 py-2 text-sm transition-colors';
 
     if (playing) {
-      return `${base} bg-indigo-600 text-white`;
+      return `${base} bg-accent text-accent-fg`;
     }
     if (loading) {
-      return `${base} bg-gray-700 text-gray-400 cursor-wait`;
+      return `${base} bg-gray-700 text-fg-subtle cursor-wait`;
     }
-    return `${base} bg-gray-700 text-gray-300 hover:bg-gray-600`;
+    return `${base} bg-gray-700 text-fg-subtle hover:bg-border-strong`;
   }
 
   return (
-    <div className="rounded-lg bg-gray-800 border border-gray-700 p-6">
+    <div className="rounded-lg bg-gray-800 border border-border-strong p-6">
       {/* Exercise type badge */}
       <div className="flex items-center gap-2 mb-4">
-        <span className="text-xs font-medium text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded">
+        <span className="text-xs font-medium text-warning bg-warning/10 px-2 py-0.5 rounded">
           Listening
         </span>
       </div>
@@ -96,7 +96,7 @@ export default function ListeningExercise({
             type="button"
             onClick={handleReplay}
             aria-label="Replay audio"
-            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm text-gray-400 hover:text-gray-200 hover:bg-gray-700 transition-colors"
+            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm text-fg-subtle hover:text-fg-subtle hover:bg-gray-700 transition-colors"
           >
             <ReplayIcon />
             <span>Replay</span>
@@ -106,7 +106,7 @@ export default function ListeningExercise({
 
       {/* TTS error message */}
       {error && (
-        <p className="text-red-400 text-xs mb-3">{error}</p>
+        <p className="text-danger text-xs mb-3">{error}</p>
       )}
 
       {/* Text input for the user's answer */}
@@ -130,7 +130,7 @@ export default function ListeningExercise({
         <button
           type="button"
           onClick={onConfirm}
-          className="mt-3 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500 transition-colors"
+          className="mt-3 rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-accent-fg hover:bg-accent transition-colors"
         >
           Check
         </button>
@@ -140,7 +140,7 @@ export default function ListeningExercise({
       {showFeedback && hasAnswered && (
         <p
           className={`mt-4 text-sm font-medium ${
-            isCorrect ? 'text-green-400' : 'text-red-400'
+            isCorrect ? 'text-success' : 'text-danger'
           }`}
         >
           {isCorrect

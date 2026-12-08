@@ -42,10 +42,10 @@ export default function ExercisePrompt({
       />
 
       {/* Modal content */}
-      <div className="relative z-10 w-full max-w-md mx-4 rounded-xl bg-gray-900 border border-gray-700 shadow-2xl p-6">
+      <div className="relative z-10 w-full max-w-md mx-4 rounded-xl bg-gray-900 border border-border-strong shadow-2xl p-6">
         {/* Icon */}
         <div className="flex justify-center mb-4">
-          <div className="w-14 h-14 rounded-full bg-indigo-600/20 flex items-center justify-center">
+          <div className="w-14 h-14 rounded-full bg-accent/20 flex items-center justify-center">
             <ExerciseIcon />
           </div>
         </div>
@@ -59,7 +59,7 @@ export default function ExercisePrompt({
         </h2>
 
         {/* Description */}
-        <p className="text-gray-400 text-sm text-center mb-6">
+        <p className="text-fg-subtle text-sm text-center mb-6">
           Reinforce what you just practiced with vocabulary matching,
           fill-in-the-blank, and listening comprehension exercises.
         </p>
@@ -70,7 +70,7 @@ export default function ExercisePrompt({
             type="button"
             onClick={onStartExercises}
             disabled={loading}
-            className="w-full rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-400 disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+            className="w-full rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-fg transition-colors hover:bg-accent focus:outline-none focus:ring-2 focus:ring-accent disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2"
             aria-label="Start follow-up exercises"
           >
             {loading ? (
@@ -87,7 +87,7 @@ export default function ExercisePrompt({
             type="button"
             onClick={onSkip}
             disabled={loading}
-            className="w-full rounded-lg border border-gray-600 px-5 py-3 text-sm font-medium text-gray-300 transition-colors hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-500 disabled:opacity-40 disabled:cursor-not-allowed"
+            className="w-full rounded-lg border border-border-strong px-5 py-3 text-sm font-medium text-fg-subtle transition-colors hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-border-strong disabled:opacity-40 disabled:cursor-not-allowed"
             aria-label="Skip exercises and return to content browser"
           >
             Skip
@@ -132,7 +132,7 @@ function ExerciseIcon() {
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
       fill="currentColor"
-      className="w-7 h-7 text-indigo-400"
+      className="w-7 h-7 text-accent"
       aria-hidden="true"
     >
       <path d="M11.25 4.533A9.707 9.707 0 006 3a9.735 9.735 0 00-3.25.555.75.75 0 00-.5.707v14.25a.75.75 0 001 .707A8.237 8.237 0 016 18.75c1.995 0 3.823.707 5.25 1.886V4.533zM12.75 20.636A8.214 8.214 0 0118 18.75c.966 0 1.89.166 2.75.47a.75.75 0 001-.708V4.262a.75.75 0 00-.5-.707A9.735 9.735 0 0018 3a9.707 9.707 0 00-5.25 1.533v16.103z" />

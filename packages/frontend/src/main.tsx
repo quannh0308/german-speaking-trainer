@@ -5,6 +5,7 @@ import { configureAuth } from './services/auth'
 import { AuthProvider } from './hooks/useAuth'
 import App from './App'
 import './index.css'
+import { applyTheme, readSavedThemeId, watchSystemMode } from './theme/theme'
 
 class ErrorBoundary extends Component<{children: ReactNode}, {error: Error | null}> {
   state = { error: null as Error | null };
@@ -22,6 +23,8 @@ class ErrorBoundary extends Component<{children: ReactNode}, {error: Error | nul
 }
 
 configureAuth()
+applyTheme(readSavedThemeId())
+watchSystemMode()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

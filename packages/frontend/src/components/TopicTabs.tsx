@@ -23,7 +23,7 @@ interface TopicTabsProps {
 
 function TopicTabs({ selectedTopic, onTopicChange }: TopicTabsProps) {
   return (
-    <div className="flex gap-1 overflow-x-auto border-b border-gray-200 mb-6 pb-px -mb-px">
+    <div className="flex gap-1 overflow-x-auto border-b border-border mb-6 pb-px -mb-px">
       {TOPICS.map((tab) => {
         const isActive = selectedTopic === tab.value;
         return (
@@ -33,8 +33,8 @@ function TopicTabs({ selectedTopic, onTopicChange }: TopicTabsProps) {
             onClick={() => onTopicChange(tab.value)}
             className={`px-4 py-2 text-sm font-medium rounded-t-md transition-colors ${
               isActive
-                ? 'bg-indigo-600 text-white border-b-2 border-indigo-600'
-                : 'text-gray-600 hover:text-indigo-600 hover:bg-indigo-50'
+                ? 'bg-accent text-accent-fg border-b-2 border-accent'
+                : 'text-fg-muted hover:text-accent hover:bg-accent-soft'
             }`}
           >
             {tab.label}

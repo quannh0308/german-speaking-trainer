@@ -118,9 +118,9 @@ export default function RecordingOverlay({
   };
 
   const stateColor: Record<RecordingState, string> = {
-    ready: 'text-blue-300',
-    recording: 'text-red-400',
-    stopped: 'text-green-400',
+    ready: 'text-info-soft',
+    recording: 'text-danger',
+    stopped: 'text-success',
   };
 
   return (
@@ -139,7 +139,7 @@ export default function RecordingOverlay({
       )}
 
       {/* State indicator */}
-      <div className={`text-xs font-semibold uppercase tracking-wide ${isCountingDown ? 'text-yellow-300' : stateColor[recordingState]}`}>
+      <div className={`text-xs font-semibold uppercase tracking-wide ${isCountingDown ? 'text-warning-soft' : stateColor[recordingState]}`}>
         {isCountingDown ? 'Get ready…' : stateLabel[recordingState]}
       </div>
 
@@ -182,7 +182,7 @@ export default function RecordingOverlay({
           <button
             type="button"
             onClick={handleRecordClick}
-            className="flex items-center gap-2 px-5 py-2 rounded-full bg-red-500 hover:bg-red-600 text-white font-medium transition-colors"
+            className="flex items-center gap-2 px-5 py-2 rounded-full bg-danger hover:bg-danger text-white font-medium transition-colors"
             aria-label="Start recording"
           >
             <RecordIcon />
@@ -194,7 +194,7 @@ export default function RecordingOverlay({
           <button
             type="button"
             disabled
-            className="flex items-center gap-2 px-5 py-2 rounded-full bg-red-500/50 text-white/60 font-medium cursor-not-allowed"
+            className="flex items-center gap-2 px-5 py-2 rounded-full bg-danger/50 text-white/60 font-medium cursor-not-allowed"
             aria-label="Recording starting soon"
           >
             <RecordIcon />

@@ -11,8 +11,8 @@ function ExamsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white">Mock Exams</h2>
-        <p className="text-gray-600 dark:text-gray-400 mt-1">Practice with real Goethe-Institut exam format</p>
+        <h2 className="text-2xl font-bold text-fg ">Mock Exams</h2>
+        <p className="text-fg-muted  mt-1">Practice with real Goethe-Institut exam format</p>
       </div>
 
       <div className="grid gap-4">
@@ -22,16 +22,16 @@ function ExamsPage() {
           const passed = best !== null && best >= 60;
 
           return (
-            <div key={exam.id} className="bg-white dark:bg-gray-800 rounded-lg shadow p-6 flex items-center justify-between">
+            <div key={exam.id} className="bg-surface  rounded-lg shadow p-6 flex items-center justify-between">
               <div className="flex-1">
                 <div className="flex items-center gap-3">
-                  <h3 className="text-lg font-semibold text-gray-900 dark:text-white">{exam.title}</h3>
-                  <span className="px-2 py-0.5 text-xs font-medium bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-300 rounded">
+                  <h3 className="text-lg font-semibold text-fg ">{exam.title}</h3>
+                  <span className="px-2 py-0.5 text-xs font-medium bg-accent-soft  text-accent-strong  rounded">
                     {exam.level}
                   </span>
-                  {passed && <span className="text-green-600 dark:text-green-400 text-sm font-medium">✅ Passed</span>}
+                  {passed && <span className="text-success  text-sm font-medium">✅ Passed</span>}
                 </div>
-                <div className="flex items-center gap-4 mt-2 text-sm text-gray-500 dark:text-gray-400">
+                <div className="flex items-center gap-4 mt-2 text-sm text-fg-subtle ">
                   <span>⏱ {exam.timeLimit} min</span>
                   <span>📝 {exam.sections.reduce((t: number, s: any) => t + s.questions.length, 0)} questions</span>
                   {best !== null && <span>🏆 Best: {best}%</span>}
@@ -40,7 +40,7 @@ function ExamsPage() {
               </div>
               <button
                 onClick={() => navigate(`/exams/${exam.id}`)}
-                className="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium transition-colors"
+                className="px-4 py-2 bg-accent hover:bg-accent-strong text-accent-fg rounded-lg font-medium transition-colors"
               >
                 {count > 0 ? 'Retry' : 'Start'}
               </button>

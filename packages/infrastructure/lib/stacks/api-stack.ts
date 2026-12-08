@@ -375,6 +375,18 @@ export class APIStack extends cdk.Stack {
     const drillsSubmitResource = drillsApiResource.addResource("submit");
     drillsSubmitResource.addMethod("POST", new apigateway.LambdaIntegration(this.drillsFunction), authorizerOptions);
 
+    // User state (theme, vocabulary, streak...) synced from the browser: GET/PUT /userstate/{type}
+    const userStateFunction = new NodejsFunction(this, "UserStateFunction", {
+      ...lambdaDefaults,
+      functionName: `${this.stackName}-userstate`,
+      entry: path.join(handlersPath, "userstate.ts"),
+      handler: "handler",
+    });
+    storageStack.scoresTable.grantReadWriteData(userStateFunction);
+    const userStateTypeResource = this.api.root.addResource("userstate").addResource("{type}");
+    userStateTypeResource.addMethod("GET", new apigateway.LambdaIntegration(userStateFunction), authorizerOptions);
+    userStateTypeResource.addMethod("PUT", new apigateway.LambdaIntegration(userStateFunction), authorizerOptions);
+
     // --- Lambda Execution Role Permissions (Least Privilege) ---
 
     // contentFunction: read/write contentTable, read mediaBucket

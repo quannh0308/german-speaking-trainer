@@ -21,8 +21,8 @@ function CumulativeScore({ data }: CumulativeScoreProps) {
   const strokeDashoffset = circumference - (percentage / 100) * circumference;
 
   return (
-    <div className="rounded-lg bg-white p-6 shadow">
-      <h3 className="text-lg font-semibold text-gray-900">Cumulative Score</h3>
+    <div className="rounded-lg bg-surface p-6 shadow">
+      <h3 className="text-lg font-semibold text-fg">Cumulative Score</h3>
 
       <div className="mt-4 flex items-center gap-6">
         {/* Circular progress indicator */}
@@ -59,7 +59,7 @@ function CumulativeScore({ data }: CumulativeScoreProps) {
           </svg>
           {/* Percentage text in center */}
           <div className="absolute inset-0 flex items-center justify-center">
-            <span className="text-2xl font-bold text-indigo-600">
+            <span className="text-2xl font-bold text-accent">
               {percentage}%
             </span>
           </div>
@@ -67,14 +67,14 @@ function CumulativeScore({ data }: CumulativeScoreProps) {
 
         {/* Score details */}
         <div className="flex flex-col">
-          <p className="text-4xl font-bold text-gray-900">{Math.round(totalScore)}</p>
-          <p className="text-sm text-gray-500">
+          <p className="text-4xl font-bold text-fg">{Math.round(totalScore)}</p>
+          <p className="text-sm text-fg-subtle">
             of {totalMaxScore} possible points
           </p>
-          <div className="mt-3 flex items-center gap-2 text-sm text-gray-600">
+          <div className="mt-3 flex items-center gap-2 text-sm text-fg-muted">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              className="h-4 w-4 text-indigo-500"
+              className="h-4 w-4 text-accent"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"

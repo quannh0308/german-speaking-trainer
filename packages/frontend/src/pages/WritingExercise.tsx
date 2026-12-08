@@ -72,7 +72,7 @@ export default function WritingExercise() {
     setIsCorrect(false);
   }, [idx, ex?.id]);
 
-  if (!exercises.length) return <div className="text-center py-16 text-gray-500 dark:text-gray-400">No exercises found for type "{type}"</div>;
+  if (!exercises.length) return <div className="text-center py-16 text-fg-subtle ">No exercises found for type "{type}"</div>;
 
   function checkArrange() {
     const built = selected.join(' ');
@@ -115,10 +115,10 @@ export default function WritingExercise() {
     return (
       <div className="text-center py-16">
         <div className="text-5xl mb-4">{pct >= 80 ? '🎉' : pct >= 50 ? '👍' : '💪'}</div>
-        <h2 className="text-2xl font-bold dark:text-white mb-2">Session Complete!</h2>
-        <p className="text-lg text-gray-600 dark:text-gray-400 mb-4">{score}/{exercises.length} correct ({pct}%)</p>
-        <p className="text-sm text-indigo-600 dark:text-indigo-400 mb-6">+{XP_VALUES.grammar} XP earned</p>
-        <button onClick={() => navigate('/writing')} className="px-6 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">Back to Writing</button>
+        <h2 className="text-2xl font-bold  mb-2">Session Complete!</h2>
+        <p className="text-lg text-fg-muted  mb-4">{score}/{exercises.length} correct ({pct}%)</p>
+        <p className="text-sm text-accent  mb-6">+{XP_VALUES.grammar} XP earned</p>
+        <button onClick={() => navigate('/writing')} className="px-6 py-2 bg-accent text-accent-fg rounded-lg hover:bg-accent-strong">Back to Writing</button>
       </div>
     );
   }
@@ -127,42 +127,42 @@ export default function WritingExercise() {
     <div className="max-w-2xl mx-auto">
       {/* Progress bar */}
       <div className="mb-6">
-        <div className="flex justify-between text-sm text-gray-500 dark:text-gray-400 mb-1">
+        <div className="flex justify-between text-sm text-fg-subtle  mb-1">
           <span>{idx + 1}/{exercises.length}</span>
           <span>{score} correct</span>
         </div>
-        <div className="w-full h-2 bg-gray-200 dark:bg-gray-700 rounded-full">
-          <div className="h-full bg-indigo-600 rounded-full transition-all" style={{ width: `${((idx + 1) / exercises.length) * 100}%` }} />
+        <div className="w-full h-2 bg-surface-3  rounded-full">
+          <div className="h-full bg-accent rounded-full transition-all" style={{ width: `${((idx + 1) / exercises.length) * 100}%` }} />
         </div>
       </div>
 
-      <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
+      <div className="bg-surface  rounded-lg shadow p-6">
         {/* Arrange */}
         {ex.type === 'arrange' && (
           <>
-            <h3 className="text-lg font-semibold dark:text-white mb-4">Arrange the words into a correct sentence:</h3>
-            <div className="min-h-[48px] p-3 mb-4 border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-lg flex flex-wrap gap-2">
+            <h3 className="text-lg font-semibold  mb-4">Arrange the words into a correct sentence:</h3>
+            <div className="min-h-[48px] p-3 mb-4 border-2 border-dashed border-border-strong  rounded-lg flex flex-wrap gap-2">
               {selected.map((w, i) => (
                 <button key={i} onClick={() => { if (!submitted) { setSelected(s => s.filter((_, j) => j !== i)); setShuffled(sh => [...sh, w]); }}}
-                  className="px-3 py-1.5 bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-md text-sm font-medium">{w}</button>
+                  className="px-3 py-1.5 bg-accent-soft  text-accent-strong  rounded-md text-sm font-medium">{w}</button>
               ))}
-              {!selected.length && <span className="text-gray-400 text-sm">Tap words below to build sentence...</span>}
+              {!selected.length && <span className="text-fg-subtle text-sm">Tap words below to build sentence...</span>}
             </div>
             <div className="flex flex-wrap gap-2 mb-4">
               {shuffled.map((w, i) => (
                 <button key={i} onClick={() => { if (!submitted) { setShuffled(sh => sh.filter((_, j) => j !== i)); setSelected(s => [...s, w]); }}}
-                  className="px-3 py-1.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-md text-sm font-medium hover:bg-indigo-50 dark:hover:bg-indigo-900">{w}</button>
+                  className="px-3 py-1.5 bg-surface-2  text-fg-muted  rounded-md text-sm font-medium hover:bg-accent-soft ">{w}</button>
               ))}
             </div>
             {submitted && (
-              <div className={`p-3 rounded-lg text-sm mb-3 ${isCorrect ? 'bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-300' : 'bg-red-50 dark:bg-red-900/30 text-red-700 dark:text-red-300'}`}>
+              <div className={`p-3 rounded-lg text-sm mb-3 ${isCorrect ? 'bg-success-soft  text-success-strong ' : 'bg-danger-soft  text-danger-strong '}`}>
                 {isCorrect ? '✓ Correct!' : `✗ Correct answer: ${(ex as ArrangeEx).answer[0]}`}
               </div>
             )}
             {!submitted ? (
-              <button onClick={checkArrange} disabled={!selected.length} className="px-5 py-2 bg-indigo-600 text-white rounded-lg disabled:opacity-50">Check</button>
+              <button onClick={checkArrange} disabled={!selected.length} className="px-5 py-2 bg-accent text-accent-fg rounded-lg disabled:opacity-50">Check</button>
             ) : (
-              <button onClick={next} className="px-5 py-2 bg-indigo-600 text-white rounded-lg">Next →</button>
+              <button onClick={next} className="px-5 py-2 bg-accent text-accent-fg rounded-lg">Next →</button>
             )}
           </>
         )}
@@ -170,26 +170,26 @@ export default function WritingExercise() {
         {/* Gap Fill */}
         {ex.type === 'gap-fill' && (
           <>
-            <h3 className="text-lg font-semibold dark:text-white mb-4">Fill in the blank:</h3>
-            <p className="text-xl mb-4 dark:text-gray-200 font-mono">{(ex as GapEx).sentence}</p>
+            <h3 className="text-lg font-semibold  mb-4">Fill in the blank:</h3>
+            <p className="text-xl mb-4  font-mono">{(ex as GapEx).sentence}</p>
             <div className="flex gap-2 mb-4">
               <input value={input} onChange={e => setInput(e.target.value)} disabled={submitted}
                 onKeyDown={e => { if (e.key === 'Enter' && input.trim() && !submitted) checkGap(); }}
-                className="flex-1 px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg dark:bg-gray-700 dark:text-white" placeholder="Type the missing word..." autoFocus />
+                className="flex-1 px-4 py-2 border border-border-strong  rounded-lg  " placeholder="Type the missing word..." autoFocus />
               {!showHint && !submitted && (
-                <button onClick={() => setShowHint(true)} className="px-3 py-2 text-sm text-indigo-600 dark:text-indigo-400 border border-indigo-300 dark:border-indigo-700 rounded-lg">Hint</button>
+                <button onClick={() => setShowHint(true)} className="px-3 py-2 text-sm text-accent  border border-accent  rounded-lg">Hint</button>
               )}
             </div>
-            {showHint && !submitted && <p className="text-sm text-indigo-500 mb-3">Hint: starts with "{(ex as GapEx).hint}..."</p>}
+            {showHint && !submitted && <p className="text-sm text-accent mb-3">Hint: starts with "{(ex as GapEx).hint}..."</p>}
             {submitted && (
-              <div className={`p-3 rounded-lg text-sm mb-3 ${isCorrect ? 'bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-300' : 'bg-red-50 dark:bg-red-900/30 text-red-700 dark:text-red-300'}`}>
+              <div className={`p-3 rounded-lg text-sm mb-3 ${isCorrect ? 'bg-success-soft  text-success-strong ' : 'bg-danger-soft  text-danger-strong '}`}>
                 {isCorrect ? '✓ Correct!' : `✗ Answer: "${(ex as GapEx).answer}" — ${(ex as GapEx).full}`}
               </div>
             )}
             {!submitted ? (
-              <button onClick={checkGap} disabled={!input.trim()} className="px-5 py-2 bg-indigo-600 text-white rounded-lg disabled:opacity-50">Check</button>
+              <button onClick={checkGap} disabled={!input.trim()} className="px-5 py-2 bg-accent text-accent-fg rounded-lg disabled:opacity-50">Check</button>
             ) : (
-              <button onClick={next} className="px-5 py-2 bg-indigo-600 text-white rounded-lg">Next →</button>
+              <button onClick={next} className="px-5 py-2 bg-accent text-accent-fg rounded-lg">Next →</button>
             )}
           </>
         )}
@@ -197,12 +197,12 @@ export default function WritingExercise() {
         {/* Translate */}
         {ex.type === 'translate' && (
           <>
-            <h3 className="text-lg font-semibold dark:text-white mb-2">Translate into German:</h3>
-            <p className="text-xl mb-4 text-indigo-700 dark:text-indigo-300 font-medium">"{(ex as TransEx).english}"</p>
+            <h3 className="text-lg font-semibold  mb-2">Translate into German:</h3>
+            <p className="text-xl mb-4 text-accent-strong  font-medium">"{(ex as TransEx).english}"</p>
             <textarea value={input} onChange={e => setInput(e.target.value)} disabled={submitted} rows={2}
-              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg dark:bg-gray-700 dark:text-white mb-4 resize-none" placeholder="Type German translation..." />
+              className="w-full px-4 py-2 border border-border-strong  rounded-lg   mb-4 resize-none" placeholder="Type German translation..." />
             {submitted && (
-              <div className={`p-3 rounded-lg text-sm mb-3 ${isCorrect ? 'bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-300' : 'bg-red-50 dark:bg-red-900/30 text-red-700 dark:text-red-300'}`}>
+              <div className={`p-3 rounded-lg text-sm mb-3 ${isCorrect ? 'bg-success-soft  text-success-strong ' : 'bg-danger-soft  text-danger-strong '}`}>
                 {isCorrect ? '✓ Good translation!' : `Model answer: "${(ex as TransEx).answer}"`}
                 {(ex as TransEx).alternatives.length > 0 && !isCorrect && (
                   <p className="mt-1 text-xs opacity-75">Also accepted: {(ex as TransEx).alternatives.join(', ')}</p>
@@ -210,9 +210,9 @@ export default function WritingExercise() {
               </div>
             )}
             {!submitted ? (
-              <button onClick={checkTranslate} disabled={!input.trim()} className="px-5 py-2 bg-indigo-600 text-white rounded-lg disabled:opacity-50">Check</button>
+              <button onClick={checkTranslate} disabled={!input.trim()} className="px-5 py-2 bg-accent text-accent-fg rounded-lg disabled:opacity-50">Check</button>
             ) : (
-              <button onClick={next} className="px-5 py-2 bg-indigo-600 text-white rounded-lg">Next →</button>
+              <button onClick={next} className="px-5 py-2 bg-accent text-accent-fg rounded-lg">Next →</button>
             )}
           </>
         )}

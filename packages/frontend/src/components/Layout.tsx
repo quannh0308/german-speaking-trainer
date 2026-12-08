@@ -1,31 +1,26 @@
 import { NavLink, Outlet } from 'react-router-dom'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import DisclaimerBanner from './DisclaimerBanner'
 import Onboarding from './Onboarding'
 import StreakBanner from './StreakBanner'
 
 function Layout() {
   const [menuOpen, setMenuOpen] = useState(false);
-  useEffect(() => {
-    const saved = localStorage.getItem('dark_mode');
-    const isDark = saved !== null ? saved === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches;
-    document.documentElement.classList.toggle('dark', isDark);
-  }, []);
 
   const linkClasses = ({ isActive }: { isActive: boolean }) =>
     `px-3 py-2 rounded-md text-sm font-medium transition-colors ${
       isActive
-        ? 'bg-indigo-700 text-white'
-        : 'text-indigo-100 hover:bg-indigo-500 hover:text-white'
+        ? 'bg-accent text-accent-fg'
+        : 'text-nav-fg/80 hover:bg-white/10 hover:text-nav-fg'
     }`
 
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50 dark:bg-gray-900">
+    <div className="min-h-screen flex flex-col bg-bg">
       <Onboarding />
-      <nav className="bg-indigo-600 dark:bg-indigo-900 shadow-md">
+      <nav className="bg-nav-bg shadow-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-14">
-            <h1 className="text-white text-lg font-bold tracking-tight">
+            <h1 className="text-nav-fg text-lg font-bold tracking-tight">
               German Trainer
             </h1>
             {/* Desktop nav */}
@@ -41,7 +36,7 @@ function Layout() {
               <NavLink to="/profile" className={linkClasses}>Profile</NavLink>
             </div>
             {/* Mobile hamburger */}
-            <button onClick={() => setMenuOpen(!menuOpen)} className="md:hidden text-white text-2xl p-2">
+            <button onClick={() => setMenuOpen(!menuOpen)} className="md:hidden text-nav-fg text-2xl p-2">
               {menuOpen ? '✕' : '☰'}
             </button>
           </div>

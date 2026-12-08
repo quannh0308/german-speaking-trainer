@@ -12,9 +12,9 @@ interface WeeklyChartProps {
 function WeeklyChart({ data }: WeeklyChartProps) {
   if (data.length === 0) {
     return (
-      <div className="rounded-lg bg-white p-6 shadow">
-        <h3 className="text-lg font-semibold text-gray-900">Weekly Progress</h3>
-        <p className="mt-4 text-center text-sm text-gray-500">
+      <div className="rounded-lg bg-surface p-6 shadow">
+        <h3 className="text-lg font-semibold text-fg">Weekly Progress</h3>
+        <p className="mt-4 text-center text-sm text-fg-subtle">
           No weekly data yet. Complete some sessions to see your progress!
         </p>
       </div>
@@ -44,8 +44,8 @@ function WeeklyChart({ data }: WeeklyChartProps) {
   const yTicks = getYTicks(maxScore);
 
   return (
-    <div className="rounded-lg bg-white p-6 shadow">
-      <h3 className="text-lg font-semibold text-gray-900">Weekly Progress</h3>
+    <div className="rounded-lg bg-surface p-6 shadow">
+      <h3 className="text-lg font-semibold text-fg">Weekly Progress</h3>
       <div className="mt-4 overflow-x-auto">
         <svg
           viewBox={`0 0 ${chartWidth} ${chartHeight}`}
@@ -71,7 +71,7 @@ function WeeklyChart({ data }: WeeklyChartProps) {
                   x={paddingLeft - 8}
                   y={y + 4}
                   textAnchor="end"
-                  className="fill-gray-500"
+                  className="fill-fg-subtle"
                   fontSize={11}
                 >
                   {tick}
@@ -106,7 +106,7 @@ function WeeklyChart({ data }: WeeklyChartProps) {
                   width={barWidth}
                   height={barHeight}
                   rx={2}
-                  className="fill-indigo-500 hover:fill-indigo-600"
+                  className="fill-accent hover:fill-accent"
                 />
                 {/* Score value above bar */}
                 {barHeight > 0 && (
@@ -114,7 +114,7 @@ function WeeklyChart({ data }: WeeklyChartProps) {
                     x={x + barWidth / 2}
                     y={y - 4}
                     textAnchor="middle"
-                    className="fill-gray-700"
+                    className="fill-fg-muted"
                     fontSize={10}
                   >
                     {entry.weeklyScore}
@@ -125,7 +125,7 @@ function WeeklyChart({ data }: WeeklyChartProps) {
                   x={x + barWidth / 2}
                   y={paddingTop + plotHeight + 16}
                   textAnchor="middle"
-                  className="fill-gray-500"
+                  className="fill-fg-subtle"
                   fontSize={10}
                 >
                   {label}
@@ -136,7 +136,7 @@ function WeeklyChart({ data }: WeeklyChartProps) {
         </svg>
       </div>
       {/* Legend */}
-      <p className="mt-2 text-center text-xs text-gray-400">
+      <p className="mt-2 text-center text-xs text-fg-subtle">
         Scores per week ({data.length} week{data.length !== 1 ? 's' : ''})
       </p>
     </div>

@@ -18,12 +18,12 @@ function getScoreColor(percentage: number): {
   bg: string;
 } {
   if (percentage > 80) {
-    return { text: 'text-green-400', ring: 'stroke-green-400', bg: 'bg-green-400/10' };
+    return { text: 'text-success', ring: 'stroke-success', bg: 'bg-success/10' };
   }
   if (percentage >= 50) {
-    return { text: 'text-yellow-400', ring: 'stroke-yellow-400', bg: 'bg-yellow-400/10' };
+    return { text: 'text-warning', ring: 'stroke-warning', bg: 'bg-warning/10' };
   }
-  return { text: 'text-red-400', ring: 'stroke-red-400', bg: 'bg-red-400/10' };
+  return { text: 'text-danger', ring: 'stroke-danger', bg: 'bg-danger/10' };
 }
 
 /**
@@ -129,7 +129,7 @@ export default function SessionComplete({
         <button
           type="button"
           onClick={onGenerateExercises}
-          className="w-full rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          className="w-full rounded-lg bg-info px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-info focus:outline-none focus:ring-2 focus:ring-info"
           aria-label="Generate follow-up exercises"
         >
           Generate Exercises

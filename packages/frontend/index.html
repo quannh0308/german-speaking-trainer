@@ -5,6 +5,19 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>German Speaking Trainer</title>
+    <script>
+      (function () {
+        var bg = { papier: '#f7f4ee', nacht: '#0f1320', ostsee: '#eef6f8', schwarzwald: '#101a14' };
+        var id = localStorage.getItem('theme_id');
+        if (!id || !bg[id]) {
+          var legacy = localStorage.getItem('dark_mode');
+          var dark = legacy ? legacy === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          id = dark ? 'nacht' : 'papier';
+        }
+        document.documentElement.style.backgroundColor = bg[id];
+        if (id === 'nacht' || id === 'schwarzwald') document.documentElement.classList.add('dark');
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

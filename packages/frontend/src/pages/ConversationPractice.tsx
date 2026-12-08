@@ -193,8 +193,8 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
   if (!dialog) {
     return (
       <div className="text-center py-16">
-        <p className="text-gray-500 dark:text-gray-400 mb-4">Scenario not found.</p>
-        <button onClick={() => navigate('/conversations')} className="px-4 py-2 bg-indigo-600 text-white rounded-lg">
+        <p className="text-fg-subtle  mb-4">Scenario not found.</p>
+        <button onClick={() => navigate('/conversations')} className="px-4 py-2 bg-accent text-accent-fg rounded-lg">
           Back to Conversations
         </button>
       </div>
@@ -208,23 +208,23 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
     <div className="max-w-2xl mx-auto">
       {/* Header */}
       <div className="flex items-center gap-3 mb-1">
-        <button onClick={() => navigate('/conversations')} className="text-indigo-600 hover:text-indigo-800">
+        <button onClick={() => navigate('/conversations')} className="text-accent hover:text-accent-strong">
           ← Back
         </button>
         <span className="text-3xl">{dialog.scenarioEmoji}</span>
-        <h2 className="text-xl font-bold text-gray-900 dark:text-white">{dialog.scenario}</h2>
-        <span className="px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">
+        <h2 className="text-xl font-bold text-fg ">{dialog.scenario}</h2>
+        <span className="px-2 py-0.5 rounded text-xs font-medium bg-success-soft text-success-strong  ">
           {dialog.level}
         </span>
       </div>
       <div className="flex items-center justify-between mb-4">
-        <p className="text-sm text-gray-500 dark:text-gray-400">
+        <p className="text-sm text-fg-subtle ">
           {meta.emoji} {meta.label} · 🔇 no microphone needed
-          {aiLoading && <span className="ml-2 text-indigo-500">✨ tailoring options…</span>}
+          {aiLoading && <span className="ml-2 text-accent">✨ tailoring options…</span>}
         </p>
         <button
           onClick={() => setMuted((m) => !m)}
-          className="text-xs text-gray-500 dark:text-gray-400 hover:text-indigo-600"
+          className="text-xs text-fg-subtle  hover:text-accent"
           title="Toggle the NPC voice"
         >
           {muted ? '🔇 Voice off' : '🔊 Voice on'}
@@ -233,9 +233,9 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
 
       {/* Progress */}
       {userTurnTotal > 0 && !isComplete && (
-        <div className="h-1.5 w-full bg-gray-200 dark:bg-gray-700 rounded-full mb-4 overflow-hidden">
+        <div className="h-1.5 w-full bg-surface-3  rounded-full mb-4 overflow-hidden">
           <div
-            className="h-full bg-indigo-600 transition-all"
+            className="h-full bg-accent transition-all"
             style={{ width: `${Math.round((answeredTurns / userTurnTotal) * 100)}%` }}
           />
         </div>
@@ -249,11 +249,11 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
               className={`max-w-[80%] rounded-xl px-4 py-2 ${
                 c.speaker === 'npc'
                   ? c.isRecovery
-                    ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-700'
-                    : 'bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-white'
+                    ? 'bg-warning-soft  text-warning-strong  border border-warning '
+                    : 'bg-surface-3  text-fg '
                   : c.correct
-                    ? 'bg-indigo-600 text-white'
-                    : 'bg-red-500/90 text-white'
+                    ? 'bg-accent text-accent-fg'
+                    : 'bg-danger/90 text-white'
               }`}
             >
               <p className="font-medium">
@@ -269,9 +269,9 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
 
       {/* Active user turn */}
       {currentTurn && (
-        <div className="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-200 dark:border-gray-700 shadow-sm">
-          <p className="text-sm text-gray-600 dark:text-gray-400 mb-1">Your turn:</p>
-          <p className="font-medium text-gray-900 dark:text-white mb-3">
+        <div className="bg-surface  rounded-xl p-4 border border-border  shadow-sm">
+          <p className="text-sm text-fg-muted  mb-1">Your turn:</p>
+          <p className="font-medium text-fg  mb-3">
             {currentTurn.prompt || 'Choose your reply'}
           </p>
 
@@ -299,14 +299,14 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
                       if (!muted) speak(opt);
                     }}
                     disabled={!!answered}
-                    className={`w-full text-left rounded-lg border px-4 py-3 text-sm transition-colors dark:text-white ${
+                    className={`w-full text-left rounded-lg border px-4 py-3 text-sm transition-colors  ${
                       isChoice
                         ? answered!.correct
-                          ? 'border-green-500 bg-green-100 dark:bg-green-900/40'
-                          : 'border-red-500 bg-red-100 dark:bg-red-900/40'
+                          ? 'border-success bg-success-soft '
+                          : 'border-danger bg-danger-soft '
                         : showAsCorrect
-                          ? 'border-green-500 bg-green-100 dark:bg-green-900/40'
-                          : 'border-gray-200 dark:border-gray-600 hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30'
+                          ? 'border-success bg-success-soft '
+                          : 'border-border  hover:border-accent hover:bg-accent-soft '
                     }`}
                   >
                     {opt}
@@ -322,8 +322,8 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
               <div
                 className={`rounded-lg p-3 mb-3 text-center font-medium ${
                   answered.correct
-                    ? 'bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300'
-                    : 'bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300'
+                    ? 'bg-success-soft text-success-strong  '
+                    : 'bg-danger-soft text-danger-strong  '
                 }`}
               >
                 {answered.correct
@@ -334,7 +334,7 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
               </div>
               <button
                 onClick={() => advance(answered.correct, answered.choice)}
-                className="px-6 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700"
+                className="px-6 py-2 bg-accent text-accent-fg rounded-lg font-medium hover:bg-accent-strong"
               >
                 {validMode === 'simulate' && !answered.correct ? 'Try again →' : 'Next →'}
               </button>
@@ -345,22 +345,22 @@ function ScriptedPractice({ validMode }: { validMode: PracticeMode }) {
 
       {/* Completion */}
       {isComplete && (
-        <div className="bg-white dark:bg-gray-800 rounded-xl p-6 border border-gray-200 dark:border-gray-700 text-center">
+        <div className="bg-surface  rounded-xl p-6 border border-border  text-center">
           <p className="text-3xl mb-2">🎉</p>
-          <h3 className="text-xl font-bold text-gray-900 dark:text-white">Conversation complete!</h3>
-          <p className="text-2xl font-bold mt-2 text-indigo-600">
+          <h3 className="text-xl font-bold text-fg ">Conversation complete!</h3>
+          <p className="text-2xl font-bold mt-2 text-accent">
             {Math.round((correctCount / Math.max(1, userTurnTotal)) * 100)}%
           </p>
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+          <p className="text-sm text-fg-subtle  mt-1">
             {correctCount} / {userTurnTotal} replies correct · {attempts} taps
           </p>
           <div className="flex gap-3 justify-center mt-4 flex-wrap">
-            <button onClick={restart} className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">
+            <button onClick={restart} className="px-4 py-2 bg-accent text-accent-fg rounded-lg hover:bg-accent-strong">
               Try Again
             </button>
             <button
               onClick={() => navigate('/conversations')}
-              className="px-4 py-2 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200 rounded-lg hover:bg-gray-300"
+              className="px-4 py-2 bg-surface-3  text-fg-muted  rounded-lg hover:bg-border-strong"
             >
               Back to List
             </button>
@@ -408,10 +408,10 @@ function BuildTiles({
   return (
     <div>
       {/* Assembly area */}
-      <div className="min-h-[3rem] rounded-lg border border-dashed border-gray-300 dark:border-gray-600 p-2 mb-3 flex flex-wrap gap-2 items-center">
-        {picked.length === 0 && <span className="text-sm text-gray-400 px-2">Tap words to build your reply…</span>}
+      <div className="min-h-[3rem] rounded-lg border border-dashed border-border-strong  p-2 mb-3 flex flex-wrap gap-2 items-center">
+        {picked.length === 0 && <span className="text-sm text-fg-subtle px-2">Tap words to build your reply…</span>}
         {picked.map((p, i) => (
-          <span key={i} className="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-sm font-medium">
+          <span key={i} className="px-3 py-1.5 rounded-lg bg-accent text-accent-fg text-sm font-medium">
             {p.word}
           </span>
         ))}
@@ -424,7 +424,7 @@ function BuildTiles({
             key={`${w}-${i}`}
             onClick={() => pick(w, i)}
             disabled={locked}
-            className="px-3 py-1.5 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 dark:text-white text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 disabled:opacity-50"
+            className="px-3 py-1.5 rounded-lg border border-border-strong  bg-surface-2   text-sm font-medium hover:border-accent hover:bg-accent-soft  disabled:opacity-50"
           >
             {w}
           </button>
@@ -436,14 +436,14 @@ function BuildTiles({
           <button
             onClick={submit}
             disabled={picked.length === 0}
-            className="px-5 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700 disabled:opacity-50"
+            className="px-5 py-2 bg-accent text-accent-fg rounded-lg font-medium hover:bg-accent-strong disabled:opacity-50"
           >
             Check
           </button>
           <button
             onClick={undo}
             disabled={picked.length === 0}
-            className="px-4 py-2 text-sm text-gray-500 hover:text-gray-700 disabled:opacity-30"
+            className="px-4 py-2 text-sm text-fg-subtle hover:text-fg-muted disabled:opacity-30"
           >
             ⌫ Undo
           </button>

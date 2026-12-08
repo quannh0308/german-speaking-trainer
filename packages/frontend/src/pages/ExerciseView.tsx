@@ -99,7 +99,7 @@ export default function ExerciseView() {
       <div className="flex items-center justify-center min-h-[60vh]">
         <div className="flex flex-col items-center gap-3">
           <LoadingSpinner />
-          <p className="text-gray-400 text-sm">Loading exercises…</p>
+          <p className="text-fg-subtle text-sm">Loading exercises…</p>
         </div>
       </div>
     );
@@ -109,12 +109,12 @@ export default function ExerciseView() {
   if (error) {
     return (
       <div className="p-6 max-w-2xl mx-auto">
-        <div className="rounded-lg bg-red-900/30 border border-red-700 p-4">
-          <p className="text-red-300 text-sm">{error}</p>
+        <div className="rounded-lg bg-danger-strong/30 border border-danger p-4">
+          <p className="text-danger-soft text-sm">{error}</p>
           <button
             type="button"
             onClick={() => navigate('/')}
-            className="mt-3 text-sm text-indigo-400 hover:text-indigo-300 underline"
+            className="mt-3 text-sm text-accent hover:text-nav-fg underline"
           >
             Back to Content Browser
           </button>
@@ -139,11 +139,11 @@ export default function ExerciseView() {
   if (!exerciseSet || totalQuestions === 0) {
     return (
       <div className="p-6 max-w-2xl mx-auto text-center">
-        <p className="text-gray-400">No exercises found.</p>
+        <p className="text-fg-subtle">No exercises found.</p>
         <button
           type="button"
           onClick={() => navigate('/')}
-          className="mt-3 text-sm text-indigo-400 hover:text-indigo-300 underline"
+          className="mt-3 text-sm text-accent hover:text-nav-fg underline"
         >
           Back to Content Browser
         </button>
@@ -156,7 +156,7 @@ export default function ExerciseView() {
       {/* Header with progress */}
       <div className="flex items-center justify-between mb-6">
         <h1 className="text-xl font-bold text-white">Exercises</h1>
-        <span className="text-sm text-gray-400">
+        <span className="text-sm text-fg-subtle">
           Question {currentIndex + 1} of {totalQuestions}
         </span>
       </div>
@@ -164,7 +164,7 @@ export default function ExerciseView() {
       {/* Progress bar */}
       <div className="w-full h-2 bg-gray-700 rounded-full mb-8">
         <div
-          className="h-2 bg-indigo-500 rounded-full transition-all duration-300"
+          className="h-2 bg-accent rounded-full transition-all duration-300"
           style={{ width: `${((currentIndex + 1) / totalQuestions) * 100}%` }}
         />
       </div>
@@ -186,7 +186,7 @@ export default function ExerciseView() {
           type="button"
           onClick={handlePrevious}
           disabled={currentIndex === 0}
-          className="rounded-lg border border-gray-600 px-4 py-2 text-sm text-gray-300 hover:bg-gray-800 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+          className="rounded-lg border border-border-strong px-4 py-2 text-sm text-fg-subtle hover:bg-gray-800 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
         >
           Previous
         </button>
@@ -196,7 +196,7 @@ export default function ExerciseView() {
             <button
               type="button"
               onClick={handleNext}
-              className="rounded-lg bg-indigo-600 px-5 py-2 text-sm font-semibold text-white hover:bg-indigo-500 transition-colors"
+              className="rounded-lg bg-accent px-5 py-2 text-sm font-semibold text-accent-fg hover:bg-accent transition-colors"
             >
               Next
             </button>
@@ -205,7 +205,7 @@ export default function ExerciseView() {
               type="button"
               onClick={handleSubmit}
               disabled={!allAnswered || submitting}
-              className="rounded-lg bg-green-600 px-5 py-2 text-sm font-semibold text-white hover:bg-green-500 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+              className="rounded-lg bg-success px-5 py-2 text-sm font-semibold text-white hover:bg-success disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
             >
               {submitting ? 'Submitting…' : 'Submit All'}
             </button>
@@ -215,8 +215,8 @@ export default function ExerciseView() {
 
       {/* Submission error */}
       {submitError && (
-        <div className="mt-4 rounded-lg bg-red-900/30 border border-red-700 p-3">
-          <p className="text-red-300 text-sm">{submitError}</p>
+        <div className="mt-4 rounded-lg bg-danger-strong/30 border border-danger p-3">
+          <p className="text-danger-soft text-sm">{submitError}</p>
         </div>
       )}
 
@@ -230,10 +230,10 @@ export default function ExerciseView() {
             aria-label={`Go to question ${idx + 1}`}
             className={`w-2.5 h-2.5 rounded-full transition-colors ${
               idx === currentIndex
-                ? 'bg-indigo-400'
+                ? 'bg-accent'
                 : answers[ex.id]
-                  ? 'bg-green-500'
-                  : 'bg-gray-600'
+                  ? 'bg-success'
+                  : 'bg-border-strong'
             }`}
           />
         ))}
@@ -285,8 +285,8 @@ function ExerciseCard({ exercise, selectedAnswer, onAnswer, showFeedback, onConf
       );
     default:
       return (
-        <div className="rounded-lg bg-gray-800 border border-gray-700 p-6">
-          <p className="text-gray-400">Unknown exercise type</p>
+        <div className="rounded-lg bg-gray-800 border border-border-strong p-6">
+          <p className="text-fg-subtle">Unknown exercise type</p>
         </div>
       );
   }
@@ -297,7 +297,7 @@ function ExerciseCard({ exercise, selectedAnswer, onAnswer, showFeedback, onConf
 function LoadingSpinner() {
   return (
     <svg
-      className="animate-spin h-6 w-6 text-indigo-400"
+      className="animate-spin h-6 w-6 text-accent"
       xmlns="http://www.w3.org/2000/svg"
       fill="none"
       viewBox="0 0 24 24"

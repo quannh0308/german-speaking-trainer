@@ -338,8 +338,8 @@ export default function SpeakingPlayer() {
     return (
       <div className="flex items-center justify-center h-full p-8">
         <div className="text-center">
-          <p className="text-red-500 text-lg">{error}</p>
-          <button onClick={() => navigate('/')} className="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg">Back to Library</button>
+          <p className="text-danger text-lg">{error}</p>
+          <button onClick={() => navigate('/')} className="mt-4 px-4 py-2 bg-accent text-accent-fg rounded-lg">Back to Library</button>
         </div>
       </div>
     );
@@ -348,7 +348,7 @@ export default function SpeakingPlayer() {
   if (phase === 'loading' || !content || !currentSegment) {
     return (
       <div className="flex items-center justify-center h-full">
-        <div className="animate-spin w-8 h-8 border-4 border-indigo-600 border-t-transparent rounded-full" />
+        <div className="animate-spin w-8 h-8 border-4 border-accent border-t-transparent rounded-full" />
       </div>
     );
   }
@@ -373,22 +373,22 @@ export default function SpeakingPlayer() {
 
     return (
       <div className="max-w-lg mx-auto p-6 text-center">
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">🎉 Lesson Complete!</h2>
-        <p className="text-gray-600 dark:text-gray-400 mb-4">{content.title}</p>
+        <h2 className="text-2xl font-bold text-fg  mb-2">🎉 Lesson Complete!</h2>
+        <p className="text-fg-muted  mb-4">{content.title}</p>
 
         {/* Speaking Score */}
         <div className="mb-4">
-          <p className="text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide">🎤 Speaking</p>
-          <div className="text-3xl font-bold text-indigo-600">{totalPoints} / {maxTotalPoints} pts</div>
-          <p className="text-gray-500 text-sm">({totalPct}% accuracy)</p>
+          <p className="text-sm text-fg-subtle  uppercase tracking-wide">🎤 Speaking</p>
+          <div className="text-3xl font-bold text-accent">{totalPoints} / {maxTotalPoints} pts</div>
+          <p className="text-fg-subtle text-sm">({totalPct}% accuracy)</p>
         </div>
 
         {/* Drill Score */}
         {drillScore && drillScore.max > 0 && (
           <div className="mb-6">
-            <p className="text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide">🏋️ Drills</p>
-            <div className="text-3xl font-bold text-green-600">{drillScore.total} / {drillScore.max} pts</div>
-            <p className="text-gray-500 text-sm">({Math.round((drillScore.total / drillScore.max) * 100)}%)</p>
+            <p className="text-sm text-fg-subtle  uppercase tracking-wide">🏋️ Drills</p>
+            <div className="text-3xl font-bold text-success">{drillScore.total} / {drillScore.max} pts</div>
+            <p className="text-fg-subtle text-sm">({Math.round((drillScore.total / drillScore.max) * 100)}%)</p>
           </div>
         )}
 
@@ -397,16 +397,16 @@ export default function SpeakingPlayer() {
             const pts = Math.round(maxPoints * ((pct ?? 0) / 100));
             return (
               <div key={i} className="flex items-center gap-3">
-                <span className="text-sm text-gray-500 w-20">Phrase {i + 1}</span>
-                <div className="flex-1 h-3 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
-                  <div className="h-full bg-indigo-600 rounded-full" style={{ width: `${pct ?? 0}%` }} />
+                <span className="text-sm text-fg-subtle w-20">Phrase {i + 1}</span>
+                <div className="flex-1 h-3 bg-surface-3  rounded-full overflow-hidden">
+                  <div className="h-full bg-accent rounded-full" style={{ width: `${pct ?? 0}%` }} />
                 </div>
-                <span className="text-sm font-medium w-20 text-gray-700 dark:text-gray-300">{pts}/{maxPoints}</span>
+                <span className="text-sm font-medium w-20 text-fg-muted ">{pts}/{maxPoints}</span>
               </div>
             );
           })}
         </div>
-        <button onClick={() => navigate('/')} className="px-6 py-3 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">Back to Library</button>
+        <button onClick={() => navigate('/')} className="px-6 py-3 bg-accent text-accent-fg rounded-lg font-medium hover:bg-accent-strong">Back to Library</button>
       </div>
     );
   }
@@ -416,17 +416,17 @@ export default function SpeakingPlayer() {
     const words = text.split(/\s+/);
     return words.map((word, i) => {
       const ws = scores?.[i];
-      let colorClass = 'bg-gray-100 hover:bg-gray-200 text-gray-900';
+      let colorClass = 'bg-surface-2 hover:bg-surface-3 text-fg';
       if (ws) {
-        colorClass = ws.score >= 90 ? 'bg-green-100 text-green-800 hover:bg-green-200'
-          : ws.score >= 75 ? 'bg-yellow-100 text-yellow-800 hover:bg-yellow-200'
-          : 'bg-red-100 text-red-800 hover:bg-red-200';
+        colorClass = ws.score >= 90 ? 'bg-success-soft text-success-strong hover:bg-success-soft'
+          : ws.score >= 75 ? 'bg-warning-soft text-warning-strong hover:bg-warning-soft'
+          : 'bg-danger-soft text-danger-strong hover:bg-danger-soft';
       }
       return (
         <button
           key={i}
           onClick={() => handleWordClick(word, i)}
-          className={`px-1.5 py-0.5 rounded text-base font-medium transition-colors ${colorClass} ${selectedWord?.index === i ? 'ring-2 ring-indigo-500' : ''}`}
+          className={`px-1.5 py-0.5 rounded text-base font-medium transition-colors ${colorClass} ${selectedWord?.index === i ? 'ring-2 ring-accent' : ''}`}
         >
           {word}
           {ws && <span className="text-xs ml-0.5 opacity-60">{ws.score}%</span>}
@@ -443,21 +443,21 @@ export default function SpeakingPlayer() {
     <div className="max-w-2xl mx-auto p-4 flex flex-col gap-4">
       {/* Header */}
       <div className="flex items-center justify-between">
-        <button onClick={() => navigate('/')} className="text-gray-500 hover:text-gray-700 text-sm">← Back</button>
-        <span className="text-sm text-gray-500">Segment {segIndex + 1} / {content.segments.length}</span>
-        {segPoints != null && <span className="text-sm font-medium text-indigo-600">{segPoints}/{maxPoints} pts</span>}
+        <button onClick={() => navigate('/')} className="text-fg-subtle hover:text-fg-muted text-sm">← Back</button>
+        <span className="text-sm text-fg-subtle">Segment {segIndex + 1} / {content.segments.length}</span>
+        {segPoints != null && <span className="text-sm font-medium text-accent">{segPoints}/{maxPoints} pts</span>}
       </div>
 
       {/* Title + Segment Nav + Progress */}
-      <h1 className="text-xl font-bold text-gray-900">{content.title}</h1>
+      <h1 className="text-xl font-bold text-fg">{content.title}</h1>
 
       {/* Dictation Mode Toggle */}
       <label className="flex items-center gap-2 cursor-pointer self-start">
-        <span className="text-sm text-gray-600">✍️ Dictation Mode</span>
+        <span className="text-sm text-fg-muted">✍️ Dictation Mode</span>
         <div className="relative">
           <input type="checkbox" checked={dictationMode} onChange={e => setDictationMode(e.target.checked)} className="sr-only" />
-          <div className={`w-10 h-5 rounded-full transition-colors ${dictationMode ? 'bg-indigo-600' : 'bg-gray-300'}`} />
-          <div className={`absolute top-0.5 left-0.5 w-4 h-4 bg-white rounded-full transition-transform ${dictationMode ? 'translate-x-5' : ''}`} />
+          <div className={`w-10 h-5 rounded-full transition-colors ${dictationMode ? 'bg-accent' : 'bg-border-strong'}`} />
+          <div className={`absolute top-0.5 left-0.5 w-4 h-4 bg-surface rounded-full transition-transform ${dictationMode ? 'translate-x-5' : ''}`} />
         </div>
       </label>
 
@@ -465,20 +465,20 @@ export default function SpeakingPlayer() {
         <button
           onClick={() => { setSegIndex(i => i - 1); setWordScores([]); setSelectedWord(null); setWordTranslation(null); setRecordingUrl(null); setInstantScore(null); setScoreError(null); setPhase('listen'); }}
           disabled={segIndex === 0}
-          className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100 dark:hover:bg-gray-700"
+          className="px-3 py-1.5 text-sm rounded-lg border border-border-strong  text-fg-muted  disabled:opacity-30 disabled:cursor-not-allowed hover:bg-surface-2 "
         >← Prev</button>
-        <div className="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
-          <div className="h-full bg-indigo-600 rounded-full transition-all" style={{ width: `${((segIndex + (phase === 'score' ? 1 : 0)) / content.segments.length) * 100}%` }} />
+        <div className="flex-1 h-2 bg-surface-3 rounded-full overflow-hidden">
+          <div className="h-full bg-accent rounded-full transition-all" style={{ width: `${((segIndex + (phase === 'score' ? 1 : 0)) / content.segments.length) * 100}%` }} />
         </div>
         <button
           onClick={nextSegment}
           disabled={segIndex >= content.segments.length - 1}
-          className="px-3 py-1.5 text-sm rounded-lg border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-100 dark:hover:bg-gray-700"
+          className="px-3 py-1.5 text-sm rounded-lg border border-border-strong  text-fg-muted  disabled:opacity-30 disabled:cursor-not-allowed hover:bg-surface-2 "
         >Next →</button>
       </div>
 
       {/* Main card */}
-      <div className="bg-white rounded-xl shadow-lg p-6 min-h-[280px] flex flex-col items-center justify-center gap-4">
+      <div className="bg-surface rounded-xl shadow-lg p-6 min-h-[280px] flex flex-col items-center justify-center gap-4">
         <audio ref={audioRef} onEnded={handleAudioEnded} onError={playTTSFallback} className="hidden" />
         <audio ref={myAudioRef} className="hidden" />
 
@@ -520,18 +520,18 @@ export default function SpeakingPlayer() {
         {/* LISTEN */}
         {phase === 'listen' && (
           <>
-            <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">🎧 Listen</p>
+            <p className="text-xs uppercase tracking-wide text-accent font-semibold">🎧 Listen</p>
             <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText)}</div>
             {autoplayBlocked && (
-              <button onClick={playSegmentAudio} className="mt-3 px-5 py-3 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700 animate-pulse">
+              <button onClick={playSegmentAudio} className="mt-3 px-5 py-3 bg-accent text-accent-fg rounded-lg font-medium hover:bg-accent-strong animate-pulse">
                 ▶️ Tap to Play
               </button>
             )}
             <div className="flex gap-3 mt-3">
-              <button onClick={playSegmentAudio} className="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200">
+              <button onClick={playSegmentAudio} className="px-4 py-2 bg-surface-2 text-fg-muted rounded-lg text-sm hover:bg-surface-3">
                 🔊 Listen Again
               </button>
-              <button onClick={() => setPhase('speak')} className="px-4 py-2 bg-green-50 text-green-700 rounded-lg text-sm hover:bg-green-100 border border-green-200">
+              <button onClick={() => setPhase('speak')} className="px-4 py-2 bg-success-soft text-success-strong rounded-lg text-sm hover:bg-success-soft border border-success">
                 ⏭️ Skip to Speak
               </button>
             </div>
@@ -541,11 +541,11 @@ export default function SpeakingPlayer() {
         {/* SPEAK */}
         {phase === 'speak' && (
           <>
-            <p className="text-xs uppercase tracking-wide text-green-600 font-semibold">🎤 Your Turn</p>
+            <p className="text-xs uppercase tracking-wide text-success font-semibold">🎤 Your Turn</p>
             <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText)}</div>
             <div className="flex gap-3 mt-3">
               {!isRecording ? (
-                <button onClick={startRecording} className="px-5 py-2.5 bg-red-500 text-white rounded-full font-medium hover:bg-red-600 animate-pulse">
+                <button onClick={startRecording} className="px-5 py-2.5 bg-danger text-white rounded-full font-medium hover:bg-danger animate-pulse">
                   🎙️ Record
                 </button>
               ) : (
@@ -553,7 +553,7 @@ export default function SpeakingPlayer() {
                   ⏹️ Stop
                 </button>
               )}
-              <button onClick={playSegmentAudio} className="px-3 py-2.5 text-gray-500 text-sm hover:text-gray-700">🔊 Listen Again</button>
+              <button onClick={playSegmentAudio} className="px-3 py-2.5 text-fg-subtle text-sm hover:text-fg-muted">🔊 Listen Again</button>
             </div>
           </>
         )}
@@ -561,8 +561,8 @@ export default function SpeakingPlayer() {
         {/* SCORING */}
         {phase === 'scoring' && (
           <div className="text-center">
-            <div className="animate-spin w-8 h-8 border-4 border-indigo-600 border-t-transparent rounded-full mx-auto mb-3" />
-            <p className="text-gray-500">Analyzing pronunciation...</p>
+            <div className="animate-spin w-8 h-8 border-4 border-accent border-t-transparent rounded-full mx-auto mb-3" />
+            <p className="text-fg-subtle">Analyzing pronunciation...</p>
           </div>
         )}
 
@@ -570,16 +570,16 @@ export default function SpeakingPlayer() {
         {phase === 'score' && (
           <>
             <div className="flex items-center gap-2">
-              <p className="text-xs uppercase tracking-wide text-indigo-600 font-semibold">📊 Score</p>
+              <p className="text-xs uppercase tracking-wide text-accent font-semibold">📊 Score</p>
               {scoringMethod && <span className={`text-xs px-2 py-0.5 rounded ${
-                (scoringMethod === 'error' || scoringMethod === 'mic blocked' || scoringMethod === 'no session') ? 'bg-red-100 text-red-700' :
-                scoringMethod === 'browser' ? 'bg-blue-100 text-blue-700' :
-                'bg-green-100 text-green-700'
+                (scoringMethod === 'error' || scoringMethod === 'mic blocked' || scoringMethod === 'no session') ? 'bg-danger-soft text-danger-strong' :
+                scoringMethod === 'browser' ? 'bg-info-soft text-info-strong' :
+                'bg-success-soft text-success-strong'
               }`}>{scoringMethod}</span>}
             </div>
             <div className="flex flex-wrap gap-1 justify-center">{renderWords(currentSegment.germanText, wordScores)}</div>
             {selectedWord && (
-              <div className="bg-gray-50 rounded-lg p-3 text-sm text-center space-y-2">
+              <div className="bg-surface-2 rounded-lg p-3 text-sm text-center space-y-2">
                 <div>
                   <span className="font-bold text-base">{selectedWord.word}</span>
                   {(() => {
@@ -587,8 +587,8 @@ export default function SpeakingPlayer() {
                     if (!ws) return null;
                     return (
                       <>
-                        {ws.spoken && ws.spoken !== ws.word && <span className="text-red-600 ml-2">You said: "{ws.spoken}"</span>}
-                        {ws.feedback && <span className="text-gray-500 ml-2">— {ws.feedback}</span>}
+                        {ws.spoken && ws.spoken !== ws.word && <span className="text-danger ml-2">You said: "{ws.spoken}"</span>}
+                        {ws.feedback && <span className="text-fg-subtle ml-2">— {ws.feedback}</span>}
                       </>
                     );
                   })()}
@@ -598,12 +598,12 @@ export default function SpeakingPlayer() {
                   const ws = wordScores.find((_, i) => i === selectedWord.index);
                   if (!ws?.phonemes?.length) return null;
                   return (
-                    <div className="flex flex-wrap gap-1 justify-center pt-1 border-t border-gray-200">
+                    <div className="flex flex-wrap gap-1 justify-center pt-1 border-t border-border">
                       {ws.phonemes.map((p, pi) => (
                         <span key={pi} className={`px-1.5 py-0.5 rounded text-xs font-mono ${
-                          p.score >= 80 ? 'bg-green-100 text-green-800' :
-                          p.score >= 50 ? 'bg-yellow-100 text-yellow-800' :
-                          'bg-red-100 text-red-800'
+                          p.score >= 80 ? 'bg-success-soft text-success-strong' :
+                          p.score >= 50 ? 'bg-warning-soft text-warning-strong' :
+                          'bg-danger-soft text-danger-strong'
                         }`}>
                           /{p.phoneme}/ {p.score}%
                         </span>
@@ -613,16 +613,16 @@ export default function SpeakingPlayer() {
                 })()}
                 <button
                   onClick={() => { if ('speechSynthesis' in window) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(selectedWord.word); u.lang = 'de-DE'; u.rate = 0.7; speechSynthesis.speak(u); }}}
-                  className="px-3 py-1 bg-green-50 text-green-700 rounded text-xs hover:bg-green-100 border border-green-200"
+                  className="px-3 py-1 bg-success-soft text-success-strong rounded text-xs hover:bg-success-soft border border-success"
                 >
                   🔊 Hear correct pronunciation
                 </button>
               </div>
             )}
             {scoreError ? (
-              <div className="mt-2 px-4 py-3 bg-red-50 border border-red-200 rounded-lg text-center">
-                <p className="text-red-700 font-medium">⚠️ No score recorded</p>
-                <p className="text-red-600 text-sm mt-1">{scoreError}</p>
+              <div className="mt-2 px-4 py-3 bg-danger-soft border border-danger rounded-lg text-center">
+                <p className="text-danger-strong font-medium">⚠️ No score recorded</p>
+                <p className="text-danger text-sm mt-1">{scoreError}</p>
               </div>
             ) : (() => {
               const best = segmentScores[segIndex] ?? null;
@@ -634,35 +634,35 @@ export default function SpeakingPlayer() {
                 <div className="flex flex-col items-center gap-1 mt-2">
                   {/* This attempt — the instant/current score */}
                   <div className="flex items-baseline gap-2">
-                    <span className="text-xs uppercase tracking-wide text-gray-400">This attempt</span>
-                    <span className="text-3xl font-bold text-indigo-600">{instantPts}/{maxPoints} pts</span>
-                    <span className="text-gray-500">({instant}%)</span>
+                    <span className="text-xs uppercase tracking-wide text-fg-subtle">This attempt</span>
+                    <span className="text-3xl font-bold text-accent">{instantPts}/{maxPoints} pts</span>
+                    <span className="text-fg-subtle">({instant}%)</span>
                   </div>
                   {/* Recorded best — always shown alongside */}
                   <div className="flex items-baseline gap-2 text-sm">
-                    <span className="uppercase tracking-wide text-gray-400">Best</span>
-                    <span className="font-semibold text-gray-700 dark:text-gray-300">{bestPts}/{maxPoints} pts</span>
-                    <span className="text-gray-400">({best ?? 0}%)</span>
-                    {isNewBest && <span className="text-green-600 font-medium">🎉 new best!</span>}
+                    <span className="uppercase tracking-wide text-fg-subtle">Best</span>
+                    <span className="font-semibold text-fg-muted ">{bestPts}/{maxPoints} pts</span>
+                    <span className="text-fg-subtle">({best ?? 0}%)</span>
+                    {isNewBest && <span className="text-success font-medium">🎉 new best!</span>}
                   </div>
                 </div>
               );
             })()}
             <div className="flex gap-3 mt-3">
-              <button onClick={playSegmentAudio} className="px-3 py-2 bg-green-50 text-green-700 rounded-lg text-sm hover:bg-green-100 border border-green-200">
+              <button onClick={playSegmentAudio} className="px-3 py-2 bg-success-soft text-success-strong rounded-lg text-sm hover:bg-success-soft border border-success">
                 🔊 Correct Sentence
               </button>
               {recordingUrl && (
-                <button onClick={() => myAudioRef.current && (myAudioRef.current.src = recordingUrl, myAudioRef.current.play())} className="px-3 py-2 bg-orange-50 text-orange-700 rounded-lg text-sm hover:bg-orange-100 border border-orange-200">
+                <button onClick={() => myAudioRef.current && (myAudioRef.current.src = recordingUrl, myAudioRef.current.play())} className="px-3 py-2 bg-warning-soft text-warning-strong rounded-lg text-sm hover:bg-warning-soft border border-warning">
                   🎧 My Sentence
                 </button>
               )}
             </div>
             <div className="flex gap-3 mt-2">
-              <button onClick={tryAgain} className="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm hover:bg-gray-200">
+              <button onClick={tryAgain} className="px-4 py-2 bg-surface-2 text-fg-muted rounded-lg text-sm hover:bg-surface-3">
                 🔄 Try Again
               </button>
-              <button onClick={nextSegment} className="px-5 py-2.5 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700">
+              <button onClick={nextSegment} className="px-5 py-2.5 bg-accent text-accent-fg rounded-lg font-medium hover:bg-accent-strong">
                 {segIndex >= content.segments.length - 1 ? '🏆 Finish' : 'Next →'}
               </button>
             </div>
@@ -674,19 +674,19 @@ export default function SpeakingPlayer() {
 
       {/* Word translation popover */}
       {selectedWord && (
-        <div className="bg-blue-50 border-2 border-blue-200 rounded-lg p-4 text-center">
-          <span className="font-bold text-blue-900 text-xl">{selectedWord.word}</span>
+        <div className="bg-info-soft border-2 border-info rounded-lg p-4 text-center">
+          <span className="font-bold text-info-strong text-xl">{selectedWord.word}</span>
           {wordTranslation ? (
-            <span className="text-blue-700 text-lg ml-3">→ {wordTranslation}</span>
+            <span className="text-info-strong text-lg ml-3">→ {wordTranslation}</span>
           ) : (
-            <span className="text-blue-400 ml-3 animate-pulse">loading translation...</span>
+            <span className="text-info ml-3 animate-pulse">loading translation...</span>
           )}
         </div>
       )}
 
       {/* Full segment translation (always visible) */}
-      <div className="bg-gray-50 rounded-lg p-3 text-center text-sm text-gray-600 border border-gray-200">
-        <span className="text-xs uppercase text-gray-400 block mb-1">📝 Segment Translation</span>
+      <div className="bg-surface-2 rounded-lg p-3 text-center text-sm text-fg-muted border border-border">
+        <span className="text-xs uppercase text-fg-subtle block mb-1">📝 Segment Translation</span>
         {currentSegment.englishTranslation || '(no translation available)'}
       </div>
     </div>

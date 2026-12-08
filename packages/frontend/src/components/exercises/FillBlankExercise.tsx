@@ -42,11 +42,11 @@ export default function FillBlankExercise({
       <p className="text-white text-lg mb-5 leading-relaxed">
         {parts[0]}
         <span
-          className="inline-block mx-1 px-2 py-0.5 rounded bg-indigo-500/20 border border-indigo-500/50 text-indigo-300 font-mono min-w-[4rem] text-center"
+          className="inline-block mx-1 px-2 py-0.5 rounded bg-accent/20 border border-accent/50 text-nav-fg font-mono min-w-[4rem] text-center"
           aria-label="blank"
         >
           {showFeedback && hasAnswered ? (
-            <span className={isCorrect ? 'text-green-300' : 'text-red-300'}>
+            <span className={isCorrect ? 'text-success-soft' : 'text-danger-soft'}>
               {selectedAnswer}
             </span>
           ) : selectedAnswer ? (
@@ -62,23 +62,23 @@ export default function FillBlankExercise({
 
   function getInputClasses(): string {
     const base =
-      'w-full rounded-lg border px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 transition-colors';
+      'w-full rounded-lg border px-4 py-3 text-sm text-white placeholder-fg-subtle focus:outline-none focus:ring-1 transition-colors';
 
     if (showFeedback && hasAnswered) {
       if (isCorrect) {
-        return `${base} border-green-500 bg-green-600/10 focus:border-green-500 focus:ring-green-500`;
+        return `${base} border-success bg-success/10 focus:border-success focus:ring-success`;
       }
-      return `${base} border-red-500 bg-red-600/10 focus:border-red-500 focus:ring-red-500`;
+      return `${base} border-danger bg-danger/10 focus:border-danger focus:ring-danger`;
     }
 
-    return `${base} border-gray-600 bg-gray-900 focus:border-indigo-500 focus:ring-indigo-500`;
+    return `${base} border-border-strong bg-gray-900 focus:border-accent focus:ring-accent`;
   }
 
   return (
-    <div className="rounded-lg bg-gray-800 border border-gray-700 p-6">
+    <div className="rounded-lg bg-gray-800 border border-border-strong p-6">
       {/* Exercise type badge */}
       <div className="flex items-center gap-2 mb-4">
-        <span className="text-xs font-medium text-emerald-400 bg-emerald-400/10 px-2 py-0.5 rounded">
+        <span className="text-xs font-medium text-success bg-success/10 px-2 py-0.5 rounded">
           Fill in the Blank
         </span>
       </div>
@@ -107,7 +107,7 @@ export default function FillBlankExercise({
         <button
           type="button"
           onClick={onConfirm}
-          className="mt-3 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500 transition-colors"
+          className="mt-3 rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-accent-fg hover:bg-accent transition-colors"
         >
           Check
         </button>
@@ -117,7 +117,7 @@ export default function FillBlankExercise({
       {showFeedback && hasAnswered && (
         <p
           className={`mt-4 text-sm font-medium ${
-            isCorrect ? 'text-green-400' : 'text-red-400'
+            isCorrect ? 'text-success' : 'text-danger'
           }`}
         >
           {isCorrect
