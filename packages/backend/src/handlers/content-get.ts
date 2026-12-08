@@ -65,7 +65,10 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       segments.map(async (seg, i) => {
         const audioKey = `content/${contentId}/seg-${i}.mp3`;
         const audioUrl = await getPresignedGetUrl(mediaBucket, audioKey);
-        return { ...seg, audioUrl };
+        const imageUrl = seg.imageUrl
+          ? await getPresignedGetUrl(mediaBucket, seg.imageUrl as string)
+          : undefined;
+        return { ...seg, audioUrl, imageUrl };
       })
     );
 

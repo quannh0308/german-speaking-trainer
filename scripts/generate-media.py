@@ -6,6 +6,8 @@ git, and publish them to the app.
   python3 scripts/generate-media.py            # generate missing files + publish
   python3 scripts/generate-media.py --all      # also write cover prompts for every lesson
   python3 scripts/generate-media.py --publish  # only upload existing files + set DDB
+  python3 scripts/generate-media.py --scenes [ID ...]  # one image per sentence
+  python3 scripts/generate-media.py --scenes --publish # re-link scene images after a restore
 
 Prompts live in data/media-prompts.json. Outputs:
   data/s3-media/covers/<contentId>.jpg   (Stability SD3.5 Large, us-west-2)
@@ -39,8 +41,8 @@ def account_id():
     return boto3.client("sts").get_caller_identity()["Account"]
 
 
-def generate_image(rt, content_id, prompt, style):
-    out = MEDIA / "covers" / f"{content_id}.jpg"
+def generate_image(rt, content_id, prompt, style, out=None):
+    out = out or MEDIA / "covers" / f"{content_id}.jpg"
     if out.exists():
         return out
     body = {"prompt": f"{prompt}. {style}", "aspect_ratio": "16:9", "output_format": "png"}
@@ -109,6 +111,79 @@ def fill_prompts(cfg):
         cfg["items"][cid] = {"image": prompts[cid]}
     PROMPTS.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")
     print(f"  prompts {len(prompts)} new, {len(cfg['items'])} total")
+
+
+SCENE_INSTRUCTIONS = (
+    "A German speaking lesson shows one illustration per sentence. Plan them so the same "
+    "people and place appear in every picture.\n"
+    "Return JSON only: {{\"cast\": \"<one fixed line naming each person's look and the "
+    "setting, 20-35 words>\", \"scenes\": [\"<one concrete moment for sentence 1, 15-30 "
+    "words>\", ...]}} with exactly {n} scenes, in order. Each scene must make the sentence's "
+    "meaning visible; turn abstract sentences into a concrete moment. No text, letters or "
+    "signs in any picture.\n\nLesson: {title}\nCover idea: {cover}\nSentences:\n{sentences}"
+)
+
+
+def plan_scenes(text_rt, cid, meta, sentences, cover):
+    msg = SCENE_INSTRUCTIONS.format(
+        n=len(sentences), title=meta.get("title", ""), cover=cover,
+        sentences="\n".join(f"{i + 1}. {s}" for i, s in enumerate(sentences)))
+    body = {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 900,
+            "messages": [{"role": "user", "content": msg}]}
+    resp = text_rt.invoke_model(modelId=PROMPT_MODEL, body=json.dumps(body))
+    text = json.loads(resp["body"].read())["content"][0]["text"]
+    plan = json.loads(text[text.index("{"):text.rindex("}") + 1])
+    if len(plan["scenes"]) != len(sentences):
+        raise RuntimeError(f"{cid}: {len(plan['scenes'])} scenes for {len(sentences)} sentences")
+    return plan
+
+
+def generate_scenes(cfg, ids):
+    """One image per sentence, sharing a per-lesson cast line for consistency."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    lessons = lesson_rows()
+    text_rt = boto3.client("bedrock-runtime", region_name=APP_REGION)
+    for cid in ids:
+        item = cfg["items"][cid]
+        if "scenes" not in item:
+            item["scenes"] = plan_scenes(text_rt, cid, *lessons[cid], item["image"])
+            PROMPTS.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")
+    rt = boto3.client("bedrock-runtime", region_name=GEN_REGION)
+    jobs = [(cid, i, f"{cfg['items'][cid]['scenes']['cast']} {scene}")
+            for cid in ids for i, scene in enumerate(cfg["items"][cid]["scenes"]["scenes"])]
+
+    def one(job):
+        cid, i, prompt = job
+        out = MEDIA / "scenes" / cid / f"seg-{i}.jpg"
+        for attempt in range(8):
+            try:
+                return generate_image(rt, f"{cid}/seg-{i}", prompt, cfg["style"], out)
+            except rt.exceptions.ThrottlingException:
+                time.sleep(15 * (attempt + 1))
+            except Exception as e:
+                print(f"  scene  FAILED {cid} seg-{i}: {e}")
+                return None
+
+    with ThreadPoolExecutor(3) as pool:
+        list(pool.map(one, jobs))
+
+
+def publish_scenes(ids):
+    acct = account_id()
+    s3 = boto3.client("s3", region_name=APP_REGION)
+    table = boto3.resource("dynamodb", region_name=APP_REGION).Table(CONTENT_TABLE)
+    for cid in ids:
+        for f in sorted((MEDIA / "scenes" / cid).glob("seg-*.jpg")):
+            i = int(f.stem.split("-")[1])
+            key = f"scenes/{cid}/{f.name}"
+            s3.upload_file(str(f), f"germantrainer-v2-media-{acct}", key,
+                           ExtraArgs={"ContentType": "image/jpeg"})
+            table.update_item(Key={"pk": f"CONTENT#{cid}", "sk": f"SEG#{i}"},
+                              UpdateExpression="SET imageUrl = :u",
+                              ExpressionAttributeValues={":u": key},
+                              ConditionExpression="attribute_exists(pk)")
+        print(f"  publish scenes {cid}")
 
 
 def generate_images(rt, items, style, workers=3):
@@ -214,8 +289,17 @@ def main():
     ap.add_argument("--no-video", action="store_true")
     ap.add_argument("--all", action="store_true",
                     help="write missing cover prompts (Claude) for every live lesson first")
+    ap.add_argument("--scenes", nargs="*", metavar="CONTENT_ID",
+                    help="per-sentence scene images; no ids = the lessons that have a video")
     args = ap.parse_args()
     cfg = json.loads(PROMPTS.read_text())
+    if args.scenes is not None:
+        ids = args.scenes or [c for c, p in cfg["items"].items() if "video" in p]
+        if not args.publish:
+            print("Scenes:")
+            generate_scenes(cfg, ids)
+        publish_scenes(ids)
+        return
     if args.all and not args.publish:
         print("Prompts:")
         fill_prompts(cfg)

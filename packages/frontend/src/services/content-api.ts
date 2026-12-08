@@ -33,6 +33,7 @@ export interface ContentSegment {
   startTime: number;
   endTime: number;
   words: ContentWord[];
+  imageUrl?: string;
 }
 
 export interface ContentDetail extends ContentItem {
