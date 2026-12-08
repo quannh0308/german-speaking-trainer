@@ -5,6 +5,7 @@ git, and publish them to the app.
 
   python3 scripts/generate-media.py            # generate missing files + publish
   python3 scripts/generate-media.py --all      # also write cover prompts for every lesson
+  python3 scripts/generate-media.py --covers ID ...  # covers for only these lessons
   python3 scripts/generate-media.py --publish  # only set the DDB keys of files in git
   python3 scripts/generate-media.py --scenes [ID ...|all]  # one image per sentence
   python3 scripts/generate-media.py --scenes --publish # re-link scene images after a restore
@@ -101,11 +102,12 @@ def write_prompt(text_rt, meta, sentences):
     return json.loads(resp["body"].read())["content"][0]["text"].strip().strip('"')
 
 
-def fill_prompts(cfg):
+def fill_prompts(cfg, only=None):
     from concurrent.futures import ThreadPoolExecutor
 
     text_rt = boto3.client("bedrock-runtime", region_name=APP_REGION)
-    todo = {c: v for c, v in lesson_rows().items() if c not in cfg["items"]}
+    todo = {c: v for c, v in lesson_rows().items()
+            if c not in cfg["items"] and (only is None or c in only)}
     with ThreadPoolExecutor(8) as pool:
         prompts = dict(zip(todo, pool.map(lambda v: write_prompt(text_rt, *v), todo.values())))
     for cid in sorted(prompts):
@@ -303,8 +305,21 @@ def main():
                     help="write missing cover prompts (Claude) for every live lesson first")
     ap.add_argument("--scenes", nargs="*", metavar="CONTENT_ID",
                     help="per-sentence scene images; no ids = the lessons that have a video")
+    ap.add_argument("--covers", nargs="+", metavar="CONTENT_ID",
+                    help="write prompts, draw and link covers for only these lessons")
     args = ap.parse_args()
     cfg = json.loads(PROMPTS.read_text())
+    if args.covers:
+        ids = set(args.covers)
+        if not args.publish:
+            print("Prompts:")
+            fill_prompts(cfg, only=ids)
+            print("Images:")
+            rt = boto3.client("bedrock-runtime", region_name=GEN_REGION)
+            generate_images(rt, {c: p for c, p in cfg["items"].items() if c in ids}, cfg["style"])
+        print("Publish:")
+        publish({c: p for c, p in cfg["items"].items() if c in ids})
+        return
     if args.scenes is not None:
         if args.scenes == ["all"]:
             ids = list(cfg["items"])
