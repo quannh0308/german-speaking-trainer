@@ -1,4 +1,5 @@
 export * from './model/content';
+export * from './model/content-query';
 export * from './model/media';
 export * from './model/score';
 export * from './model/session';

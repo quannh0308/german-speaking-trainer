@@ -1,41 +1,38 @@
 import { useEffect, useMemo, useState, useCallback } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import TopicTabs from '../components/TopicTabs';
+import { filtersFromQuery, filtersToQuery } from '@german-trainer/shared';
+import type { ContentFacets, ContentFilters, ContentItem, ContentProgress } from '@german-trainer/shared';
 import ContentCard from '../components/ContentCard';
+import SeriesCard from '../components/SeriesCard';
+import FilterPanel from '../components/FilterPanel';
+import { practiceStatus, type PracticeStatus } from '../components/lesson-status';
 import { listContent } from '../services/api-provider';
-import type { ContentItem, ContentProgress } from '@german-trainer/shared';
 
 type ProgressMap = Record<string, ContentProgress>;
 
-const DIFFICULTIES = [
-  { label: 'All', value: null },
-  { label: 'Beginner', value: 'beginner' },
-  { label: 'Intermediate', value: 'intermediate' },
-  { label: 'Advanced', value: 'advanced' },
-] as const;
+const PAGE_SIZE = 20;
 
 function ContentBrowser() {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
-  const selectedTopic = searchParams.get("topic") || null;
-  const selectedDifficulty = searchParams.get("difficulty") || null;
-  const page = parseInt(searchParams.get("page") || "1");
-  const setPage = useCallback((p: number | ((prev: number) => number)) => {
-    setSearchParams(prev => {
-      const next = new URLSearchParams(prev);
-      const val = typeof p === "function" ? p(parseInt(next.get("page") || "1")) : p;
-      next.set("page", String(val));
-      return next;
-    });
-  }, [setSearchParams]);
+  const queryKey = searchParams.toString();
+  const filters = useMemo(() => filtersFromQuery(new URLSearchParams(queryKey)), [queryKey]);
+  const page = Number.isInteger(filters.page) && filters.page! > 0 ? filters.page! : 1;
+
+  const setFilters = useCallback(
+    (next: ContentFilters) => setSearchParams(filtersToQuery({ ...next, groupSeries: undefined, pageSize: undefined })),
+    [setSearchParams],
+  );
+  const setPage = (p: number) => setFilters({ ...filters, page: p });
+
   const [items, setItems] = useState<ContentItem[]>([]);
+  const [facets, setFacets] = useState<ContentFacets | undefined>();
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [progress, setProgress] = useState<ProgressMap>({});
   const [totalPages, setTotalPages] = useState(1);
   const [total, setTotal] = useState(0);
 
-  // Fetch user progress
   useEffect(() => {
     (async () => {
       try {
@@ -48,113 +45,42 @@ function ContentBrowser() {
 
   useEffect(() => {
     let cancelled = false;
-
-    async function fetchContent() {
-      setLoading(true);
-      setError(null);
-
-      try {
-        const filters: Record<string, string> = {};
-        if (selectedTopic) {
-          filters.topic = selectedTopic;
-        }
-        if (selectedDifficulty) {
-          filters.difficulty = selectedDifficulty;
-        }
-        filters.page = String(page);
-        filters.pageSize = '20';
-
-        const response = await listContent(filters);
-
-        if (!cancelled) {
-          setItems(response.items);
-          setTotal(response.total ?? response.items.length);
-          setTotalPages(response.totalPages ?? 1);
-        }
-      } catch (err) {
-        if (!cancelled) {
-          setError(
-            err instanceof Error ? err.message : 'Failed to load content'
-          );
-        }
-      } finally {
-        if (!cancelled) {
-          setLoading(false);
-        }
-      }
-    }
-
-    fetchContent();
-
+    setLoading(true);
+    setError(null);
+    listContent({ ...filters, groupSeries: true, page, pageSize: PAGE_SIZE })
+      .then((response) => {
+        if (cancelled) return;
+        setItems(response.items);
+        setFacets(response.facets);
+        setTotal(response.total ?? response.items.length);
+        setTotalPages(response.totalPages ?? 1);
+      })
+      .catch((err) => {
+        if (!cancelled) setError(err instanceof Error ? err.message : 'Failed to load content');
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
     return () => {
       cancelled = true;
     };
-  }, [selectedTopic, selectedDifficulty, page]);
-
-  type PracticeStatus = 'new' | 'in-progress' | 'completed';
-
-  const getStatus = (item: ContentItem): PracticeStatus => {
-    const p = progress[item.id];
-    if (!p || p.segmentsCompleted === 0) return 'new';
-    if (p.segmentsCompleted >= item.totalSegments) return 'completed';
-    return 'in-progress';
-  };
+  }, [filters, page]);
 
   const sortedItems = useMemo(() => {
-    const statusOrder: Record<PracticeStatus, number> = { 'new': 0, 'in-progress': 1, 'completed': 2 };
-    const status = (item: ContentItem): PracticeStatus => {
-      const p = progress[item.id];
-      if (!p || p.segmentsCompleted === 0) return 'new';
-      if (p.segmentsCompleted >= item.totalSegments) return 'completed';
-      return 'in-progress';
-    };
-    return [...items].sort((a, b) => statusOrder[status(a)] - statusOrder[status(b)]);
+    const order: Record<PracticeStatus, number> = { new: 0, 'in-progress': 1, completed: 2 };
+    return [...items].sort((a, b) => order[practiceStatus(a, progress[a.id])] - order[practiceStatus(b, progress[b.id])]);
   }, [items, progress]);
-
-  const statusBadge = (status: PracticeStatus) => {
-    if (status === 'new') return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-success-soft text-success-strong z-10">New</span>;
-    if (status === 'in-progress') return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-warning-soft text-warning-strong z-10">In Progress</span>;
-    return <span className="absolute top-2 right-2 px-2 py-0.5 text-xs font-semibold rounded-full bg-info-soft text-info-strong z-10">Completed</span>;
-  };
 
   return (
     <div>
       <h2 className="text-2xl font-bold text-fg">Content Browser ({total})</h2>
       <p className="mt-2 text-fg-muted">
-        Browse German speaking content by topic and difficulty. Select an item to
+        Browse German speaking content by level, topic and rights. Select an item to
         start a speaking practice session.
       </p>
 
-      {/* Topic filter tabs */}
-      <div className="mt-6">
-        <TopicTabs
-          selectedTopic={selectedTopic}
-          onTopicChange={(t: string | null) => { setSearchParams(p => { const n = new URLSearchParams(p); if (t) n.set("topic", t); else n.delete("topic"); n.set("page", "1"); return n; }); }}
-        />
-      </div>
+      <FilterPanel filters={filters} facets={facets} total={total} onChange={setFilters} />
 
-      {/* Difficulty filter */}
-      <div className="flex gap-2 mb-6">
-        {DIFFICULTIES.map((d) => {
-          const isActive = selectedDifficulty === d.value;
-          return (
-            <button
-              key={d.label}
-              type="button"
-              onClick={() => { setSearchParams(p => { const n = new URLSearchParams(p); if (d.value) n.set("difficulty", d.value); else n.delete("difficulty"); n.set("page", "1"); return n; }); }}
-              className={`px-3 py-1.5 text-xs font-medium rounded-full transition-colors ${
-                isActive
-                  ? 'bg-accent text-accent-fg'
-                  : 'bg-surface-2 text-fg-muted hover:bg-surface-3'
-              }`}
-            >
-              {d.label}
-            </button>
-          );
-        })}
-      </div>
-
-      {/* Loading state */}
       {loading && (
         <div className="flex items-center justify-center py-16">
           <div className="h-8 w-8 animate-spin rounded-full border-4 border-accent border-t-transparent" />
@@ -162,7 +88,6 @@ function ContentBrowser() {
         </div>
       )}
 
-      {/* Error state */}
       {!loading && error && (
         <div className="rounded-md bg-danger-soft p-4 text-sm text-danger-strong">
           <p className="font-medium">Error loading content</p>
@@ -170,44 +95,40 @@ function ContentBrowser() {
         </div>
       )}
 
-      {/* Empty state */}
       {!loading && !error && items.length === 0 && (
         <div className="text-center py-16 text-fg-subtle">
           <p className="text-lg font-medium">No content found</p>
-          <p className="mt-1 text-sm">
-            Try adjusting your topic or difficulty filters.
-          </p>
+          <p className="mt-1 text-sm">Try adjusting your level, topic or rights filters.</p>
         </div>
       )}
 
-      {/* Content grid */}
       {!loading && !error && items.length > 0 && (<>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {sortedItems.map((item) => (
-            <div key={item.id} className="relative">
-              {statusBadge(getStatus(item))}
-              <ContentCard item={item} currentScore={progress[item.id]?.totalScore} onClick={() => navigate(`/player/${item.id}`)} />
-            </div>
-          ))}
+          {sortedItems.map((item) =>
+            item.series ? (
+              <SeriesCard key={item.id} item={item} onClick={() => navigate(`/series/${encodeURIComponent(item.series!.id)}`)} />
+            ) : (
+              <ContentCard key={item.id} item={item} progress={progress[item.id]} onClick={() => navigate(`/player/${item.id}`)} />
+            ),
+          )}
         </div>
 
-        {/* Pagination */}
         {totalPages > 1 && (
           <div className="flex items-center justify-center gap-4 mt-6">
             <button
-              onClick={() => setPage(p => Math.max(1, p - 1))}
+              onClick={() => setPage(Math.max(1, page - 1))}
               disabled={page <= 1}
-              className="px-4 py-2 rounded-lg bg-surface-2  disabled:opacity-40 hover:bg-surface-3  font-medium"
+              className="px-4 py-2 rounded-lg bg-surface-2 disabled:opacity-40 hover:bg-surface-3 font-medium"
             >
               ← Previous
             </button>
-            <span className="text-sm text-fg-muted ">
+            <span className="text-sm text-fg-muted">
               Page {page} of {totalPages}
             </span>
             <button
-              onClick={() => setPage(p => Math.min(totalPages, p + 1))}
+              onClick={() => setPage(Math.min(totalPages, page + 1))}
               disabled={page >= totalPages}
-              className="px-4 py-2 rounded-lg bg-surface-2  disabled:opacity-40 hover:bg-surface-3  font-medium"
+              className="px-4 py-2 rounded-lg bg-surface-2 disabled:opacity-40 hover:bg-surface-3 font-medium"
             >
               Next →
             </button>

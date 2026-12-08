@@ -1,4 +1,4 @@
-import { contentIdFromPk, type ContentDetail, type ContentItem, type LicenseType, type MediaType, type Word } from '@german-trainer/shared';
+import { applyContentQuery, contentIdFromPk, type ContentDetail, type ContentItem, type LicenseType, type MediaType, type Word } from '@german-trainer/shared';
 import type { ContentFilters, ContentListResponse } from './content-api';
 
 interface RawContentJson {
@@ -19,6 +19,9 @@ interface RawContentJson {
     totalSegments: number;
     maxScore: number;
     createdAt: string;
+    cefr?: ContentItem['cefr'];
+    durationSec?: number;
+    series?: ContentItem['series'];
   };
   segments: Array<{
     PK?: string; pk?: string;
@@ -51,6 +54,9 @@ function parseItem(raw: RawContentJson): ContentItem {
     totalSegments: c.totalSegments,
     maxScore: c.maxScore,
     createdAt: c.createdAt,
+    cefr: c.cefr,
+    durationSec: c.durationSec,
+    series: c.series,
   };
 }
 
@@ -75,24 +81,18 @@ function getAllRaw(): RawContentJson[] {
  * List all local content items with optional filtering.
  */
 export function listContent(filters?: ContentFilters): ContentListResponse {
-  let items = getAllRaw().map(parseItem);
-
-  if (filters?.topic) {
-    items = items.filter((i) => i.topic === filters.topic);
-  }
-  if (filters?.difficulty) {
-    items = items.filter((i) => i.difficulty === filters.difficulty);
-  }
-
+  const { items, total, facets } = applyContentQuery(getAllRaw().map(parseItem), filters ?? {});
   const page = filters?.page ?? 1;
   const pageSize = filters?.pageSize ?? 9999;
   const start = (page - 1) * pageSize;
 
   return {
     items: items.slice(start, start + pageSize),
-    total: items.length,
+    total,
     page,
     pageSize,
+    totalPages: Math.max(1, Math.ceil(total / pageSize)),
+    facets,
   };
 }
 

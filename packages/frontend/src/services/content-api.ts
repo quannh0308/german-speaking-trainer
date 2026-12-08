@@ -1,14 +1,8 @@
-import type { ContentDetail, ContentItem } from '@german-trainer/shared';
+import { filtersToQuery } from '@german-trainer/shared';
+import type { ContentDetail, ContentFacets, ContentFilters, ContentItem } from '@german-trainer/shared';
 import { api } from './api';
 
-// --- Interfaces ---
-
-export interface ContentFilters {
-  topic?: string;
-  difficulty?: string;
-  page?: number;
-  pageSize?: number;
-}
+export type { ContentFilters } from '@german-trainer/shared';
 
 export interface ContentListResponse {
   items: ContentItem[];
@@ -16,33 +10,15 @@ export interface ContentListResponse {
   page: number;
   pageSize: number;
   totalPages?: number;
+  facets?: ContentFacets;
 }
 
-// --- API Methods ---
-
 /**
- * List content items with optional filtering by topic, difficulty, and pagination.
+ * List content items with optional faceted filters (topic, cefr, rights, series) and pagination.
  */
 export async function listContent(filters?: ContentFilters): Promise<ContentListResponse> {
-  const params = new URLSearchParams();
-
-  if (filters?.topic) {
-    params.set('topic', filters.topic);
-  }
-  if (filters?.difficulty) {
-    params.set('difficulty', filters.difficulty);
-  }
-  if (filters?.page !== undefined) {
-    params.set('page', String(filters.page));
-  }
-  if (filters?.pageSize !== undefined) {
-    params.set('pageSize', String(filters.pageSize));
-  }
-
-  const query = params.toString();
-  const path = query ? `/content?${query}` : '/content';
-
-  return api.get<ContentListResponse>(path);
+  const query = filtersToQuery(filters ?? {}).toString();
+  return api.get<ContentListResponse>(query ? `/content?${query}` : '/content');
 }
 
 /**

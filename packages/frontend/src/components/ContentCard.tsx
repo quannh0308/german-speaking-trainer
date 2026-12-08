@@ -1,90 +1,56 @@
-import type { ContentItem } from '@german-trainer/shared';
+import { topicLabel, type ContentItem, type ContentProgress } from '@german-trainer/shared';
+import CefrChip from './CefrChip';
+import { CoverImage, formatMinutes, LockIcon, practiceStatus, StatusBadge } from './lesson-status';
 
 interface ContentCardProps {
   item: ContentItem;
-  currentScore?: number;
+  progress?: ContentProgress;
   onClick?: () => void;
 }
 
-function ContentCard({ item, currentScore, onClick }: ContentCardProps) {
-  const progressPercent =
-    item.maxScore > 0 && currentScore !== undefined
-      ? Math.min(Math.round((currentScore / item.maxScore) * 100), 100)
-      : null;
+function ContentCard({ item, progress, onClick }: ContentCardProps) {
+  const status = practiceStatus(item, progress);
+  const started = status !== 'new';
+  const score = progress?.totalScore ?? 0;
+  const percent = item.maxScore > 0 ? Math.min(Math.round((score / item.maxScore) * 100), 100) : 0;
+  const minutes = formatMinutes(item.durationSec);
 
   return (
     <button
       type="button"
       onClick={onClick}
-      className="flex flex-col rounded-lg shadow-md bg-surface  overflow-hidden hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 text-left w-full"
+      className="group flex flex-col rounded-xl bg-surface border border-border overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 text-left w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
     >
-      {/* Thumbnail */}
-      <div className="relative w-full h-40 bg-surface-3">
-        {item.coverImageUrl ? (
-          <img
-            src={item.coverImageUrl}
-            alt={item.title}
-            className="w-full h-full object-cover"
-            onError={(e) => { (e.target as HTMLImageElement).src = '/placeholder-lesson.svg?v=2'; }}
-          />
-        ) : (
-          <img src="/placeholder-lesson.svg?v=2" alt="German lesson" className="w-full h-full object-cover" />
+      <div className="relative w-full aspect-video bg-surface-3">
+        <CoverImage item={item} />
+        <CefrChip level={item.cefr} className="absolute top-2 left-2" />
+        <StatusBadge status={status} className="absolute top-2 right-2" />
+        <span className="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-black/60 text-white text-xs font-medium">
+          {item.totalSegments} sentences{minutes ? ` · ${minutes}` : ''}
+        </span>
+        {started && (
+          <div className="absolute inset-x-0 bottom-0 h-1 bg-black/30" aria-hidden="true">
+            <div className="h-full bg-accent" style={{ width: `${percent}%` }} />
+          </div>
         )}
       </div>
 
-      {/* Card body */}
-      <div className="flex flex-col gap-2 p-4 flex-1">
-        {/* Title */}
-        <h3 className="text-sm font-semibold text-fg  line-clamp-2">
-          {item.title}
-        </h3>
-        {item.englishTitle && (
-          <p className="text-xs text-fg-subtle  line-clamp-1">
-            {item.englishTitle}
-          </p>
-        )}
-
-        {/* Difficulty badge (inline placeholder — replaced by DifficultyBadge in 5.3) */}
-        <span
-          className={`inline-block self-start px-2 py-0.5 text-xs font-medium rounded-full ${
-            item.difficulty === 'beginner'
-              ? 'bg-success-soft text-success-strong'
-              : item.difficulty === 'intermediate'
-                ? 'bg-warning-soft text-warning-strong'
-                : 'bg-danger-soft text-danger-strong'
-          }`}
-        >
-          {item.difficulty}
-        </span>
-
-        {/* Progress bar */}
-        {progressPercent !== null && (
-          <div className="w-full">
-            <div className="flex justify-between text-xs text-fg-subtle mb-1">
-              <span>Progress</span>
-              <span>
-                {currentScore}/{item.maxScore}
-              </span>
-            </div>
-            <div className="w-full h-2 bg-surface-3 rounded-full overflow-hidden">
-              <div
-                className="h-full bg-accent rounded-full transition-all"
-                style={{ width: `${progressPercent}%` }}
-              />
-            </div>
-          </div>
-        )}
-
-        {/* License badge (inline placeholder — replaced by LicenseBadge in 5.4) */}
-        <span
-          className={`inline-block self-start px-2 py-0.5 text-xs font-medium rounded-full mt-auto ${
-            item.monetizable
-              ? 'bg-success-soft text-success-strong'
-              : 'bg-warning-soft text-warning-strong'
-          }`}
-        >
-          {item.monetizable ? 'Monetizable' : 'Personal Use'}
-        </span>
+      <div className="flex flex-col gap-1 p-4 flex-1">
+        <h3 className="text-sm font-semibold text-fg line-clamp-2 group-hover:text-accent transition-colors">{item.title}</h3>
+        {item.englishTitle && <p className="text-xs text-fg-subtle line-clamp-1">{item.englishTitle}</p>}
+        <p className="mt-1 text-xs text-fg-muted">
+          {topicLabel(item.topic)} · <span className="capitalize">{item.difficulty}</span>
+        </p>
+        <div className="mt-auto pt-2 flex items-center justify-between gap-2 text-xs">
+          {started ? (
+            <span className="text-fg-subtle">Progress <span className="font-medium text-fg-muted">{score}/{item.maxScore}</span></span>
+          ) : <span />}
+          {!item.monetizable && (
+            <span className="inline-flex items-center gap-1 text-fg-subtle" title="Third-party content, personal use only">
+              <LockIcon /> Personal use
+            </span>
+          )}
+        </div>
       </div>
     </button>
   );

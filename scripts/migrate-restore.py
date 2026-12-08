@@ -183,6 +183,13 @@ def restore_speeches():
                         folder.parent.name, "--publish"], check=True)
 
 
+def restore_cefr():
+    """grade-cefr.py --publish writes cefr + durationSec from data/cefr.json (no Bedrock)."""
+    import subprocess
+
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "grade-cefr.py"), "--publish"], check=True)
+
+
 def restore_media():
     """Upload data/s3-media/ (audio, covers, videos, scenes) with sync-media.py, then
     link covers, videos and scene images to their rows with generate-media.py
@@ -247,6 +254,8 @@ def main():
         sys.exit(1)
     print("\nRestoring real-speech lessons from git (data/speeches)...")
     restore_speeches()
+    print("\nRestoring CEFR levels and durations from git (data/cefr.json)...")
+    restore_cefr()
     print("\nRestoring media from git (data/s3-media)...")
     restore_media()
 
