@@ -173,6 +173,28 @@ def restore_s3(manifest):
         print(f"  s3://{bucket}/: {count} objects")
 
 
+def restore_media():
+    """Segment audio comes from data/s3-media/content/. Covers, videos and scene
+    images are uploaded and linked to their content rows by generate-media.py
+    (--publish never calls Bedrock), so the app needs no regeneration."""
+    import subprocess
+
+    s3 = boto3.client("s3", region_name=REGION)
+    acct = boto3.client("sts", region_name=REGION).get_caller_identity()["Account"]
+    bucket = f"germantrainer-v2-media-{acct}"
+    count = 0
+    for f in (ROOT / "data" / "s3-media" / "content").rglob("*.mp3"):
+        key = str(f.relative_to(ROOT / "data" / "s3-media"))
+        s3.upload_file(str(f), bucket, key, ExtraArgs={"ContentType": "audio/mpeg"})
+        count += 1
+    print(f"  s3://{bucket}/content/: {count} audio files")
+    gen = str(ROOT / "scripts" / "generate-media.py")
+    subprocess.run([sys.executable, gen, "--publish"], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, gen, "--scenes", "all", "--publish"], check=True,
+                   stdout=subprocess.DEVNULL)
+    print("  covers, videos and scene images uploaded and linked")
+
+
 def verify(sub2user, manifest):
     """Re-scan new tables; assert counts match and no old sub remains in a key."""
     ddb = boto3.client("dynamodb", region_name=REGION)
@@ -218,6 +240,8 @@ def main():
     restore_dynamodb(sub2user)
     print("\nRestoring S3...")
     restore_s3(manifest)
+    print("\nRestoring media from git (data/s3-media)...")
+    restore_media()
     if not verify(sub2user, manifest):
         sys.exit(1)
 

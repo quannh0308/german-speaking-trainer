@@ -25,6 +25,8 @@ export interface ContentSegment {
   startTime: number; // ms
   endTime: number; // ms
   words: Word[];
+  /** S3 key scenes/<contentId>/seg-<n>.jpg; the API returns a presigned URL. */
+  imageUrl?: string;
 }
 
 /** A single piece of learning content with metadata, licensing, and segments. */
@@ -36,6 +38,8 @@ export interface ContentItem {
   mediaType: 'video' | 'audio-with-image';
   mediaUrl: string;
   coverImageUrl: string;
+  /** S3 key video/<contentId>.mp4; the API returns a presigned URL. */
+  videoUrl?: string;
   license: LicenseType;
   sourceAttribution: string;
   monetizable: boolean;

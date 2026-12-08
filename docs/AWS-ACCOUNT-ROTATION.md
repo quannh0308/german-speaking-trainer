@@ -158,15 +158,11 @@ This single script:
 1. Builds a sub → username map from all backups + the live pool + orphan overrides.
 2. Restores all 5 tables, rewriting identity (pk/sk/PK/SK + `userId`) to username.
 3. Repairs historically-orphaned `DRILL_SCORE#` rows to their owner.
-4. Uploads S3 recordings + audio-cache.
+4. Uploads S3 recordings + audio-cache, then media from `data/s3-media/`.
 
-> ⚠ It does NOT upload segment audio. Upload `data/s3-media/` (1060 files) to
-> `germantrainer-v2-media-<ACCOUNT>` with boto3, key = path under `data/s3-media/`.
-> Without it the speaking player has no audio. This also uploads the generated
-> covers (`covers/`) and loop videos (`video/`). Then run
-> `python3 scripts/generate-media.py --publish` to set `coverImageUrl` /
-> `videoUrl` on the content rows (the export may predate them). It never
-> regenerates files that are already in git.
+> It also restores all media from git (`data/s3-media/`): segment audio,
+> covers, loop videos and per-sentence scene images, and links them to the
+> content rows. No Bedrock calls. Details: [MEDIA.md](MEDIA.md).
 5. Verifies: per-table counts match the manifest AND zero rows reference a dead sub.
    Exits non-zero if either check fails.
 

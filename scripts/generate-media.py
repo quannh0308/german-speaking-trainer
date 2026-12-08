@@ -6,7 +6,7 @@ git, and publish them to the app.
   python3 scripts/generate-media.py            # generate missing files + publish
   python3 scripts/generate-media.py --all      # also write cover prompts for every lesson
   python3 scripts/generate-media.py --publish  # only upload existing files + set DDB
-  python3 scripts/generate-media.py --scenes [ID ...]  # one image per sentence
+  python3 scripts/generate-media.py --scenes [ID ...|all]  # one image per sentence
   python3 scripts/generate-media.py --scenes --publish # re-link scene images after a restore
 
 Prompts live in data/media-prompts.json. Outputs:
@@ -142,13 +142,30 @@ def generate_scenes(cfg, ids):
     """One image per sentence, sharing a per-lesson cast line for consistency."""
     from concurrent.futures import ThreadPoolExecutor
 
+    import threading
+
     lessons = lesson_rows()
     text_rt = boto3.client("bedrock-runtime", region_name=APP_REGION)
-    for cid in ids:
+    lock = threading.Lock()
+
+    def plan(cid):
         item = cfg["items"][cid]
-        if "scenes" not in item:
-            item["scenes"] = plan_scenes(text_rt, cid, *lessons[cid], item["image"])
+        for attempt in range(3):
+            try:
+                result = plan_scenes(text_rt, cid, *lessons[cid], item["image"])
+                break
+            except Exception as e:  # bad JSON or wrong scene count: ask again
+                print(f"  plan   retry {cid}: {e}")
+        else:
+            print(f"  plan   FAILED {cid}")
+            return
+        with lock:
+            item["scenes"] = result
             PROMPTS.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")
+
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(plan, [c for c in ids if "scenes" not in cfg["items"][c]]))
+    ids = [c for c in ids if "scenes" in cfg["items"][c]]
     rt = boto3.client("bedrock-runtime", region_name=GEN_REGION)
     jobs = [(cid, i, f"{cfg['items'][cid]['scenes']['cast']} {scene}")
             for cid in ids for i, scene in enumerate(cfg["items"][cid]["scenes"]["scenes"])]
@@ -294,7 +311,10 @@ def main():
     args = ap.parse_args()
     cfg = json.loads(PROMPTS.read_text())
     if args.scenes is not None:
-        ids = args.scenes or [c for c, p in cfg["items"].items() if "video" in p]
+        if args.scenes == ["all"]:
+            ids = list(cfg["items"])
+        else:
+            ids = args.scenes or [c for c, p in cfg["items"].items() if "video" in p]
         if not args.publish:
             print("Scenes:")
             generate_scenes(cfg, ids)

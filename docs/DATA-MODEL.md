@@ -5,7 +5,8 @@ _Last updated: 2026-06-07_
 ## Principles
 
 1. **ALL data persisted in AWS** (DynamoDB/S3) — single source of truth
-2. **S3 only for binary audio** — never for structured data
+2. **S3 only for binary media** (audio, images, video) — never for structured data
+6. **Generated media lives in git** (`data/s3-media/`, Git LFS). DynamoDB holds only the S3 key; the API presigns it. See [MEDIA.md](MEDIA.md)
 3. **Bucket names never hardcoded** — resolved from CDK stack outputs
 4. **localStorage is CACHE only** — for offline/performance, never primary
 5. **Audio is regeneratable** — Polly is deterministic (same text + voice = same output)
@@ -18,8 +19,8 @@ _Last updated: 2026-06-07_
 
 | PK | SK | What |
 |----|-----|------|
-| `CONTENT#{id}` | `META` | Content item metadata (title, englishTitle, topic, difficulty, voice, tone, totalSegments, maxScore) |
-| `CONTENT#{id}` | `SEG#{n}` | Segment (germanText, englishTranslation, words[{german, english, startTime, endTime}]) |
+| `CONTENT#{id}` | `META` | Content item metadata (title, englishTitle, topic, difficulty, voice, tone, totalSegments, maxScore, `coverImageUrl`, `videoUrl`) |
+| `CONTENT#{id}` | `SEG#{n}` | Segment (germanText, englishTranslation, words[{german, english, startTime, endTime}], `imageUrl`) |
 | `GRAMMAR#{id}` | `META` | Grammar drill metadata (title, englishTitle, level, topic, description) |
 | `GRAMMAR#{id}` | `DRILL#{n}` | Individual question (type, prompt, options, answer, explanation) |
 | `DIALOG#{id}` | `META` | Dialog metadata (scenario, scenarioEmoji, level, characters[{name, voice}]) |

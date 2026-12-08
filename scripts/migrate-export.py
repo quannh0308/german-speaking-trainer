@@ -32,8 +32,9 @@ TABLES = [
     "GermanTrainer-Storage-Drills",
 ]
 
+# The media bucket is not exported: its source of truth is data/s3-media/ in
+# Git LFS (audio, covers, videos, scenes). migrate-restore.py uploads it.
 BUCKET_PREFIXES = [
-    "germantrainer-v2-media",
     "germantrainer-v2-recordings",
     "germantrainer-v2-audio-cache",
     "germantrainer-v2-sync",
