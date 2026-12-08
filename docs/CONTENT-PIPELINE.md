@@ -33,6 +33,38 @@ POST /content/generate
 - Used in Content Browser grid and as visual during audio-only playback
 - Stored as JPEG in S3
 
+### Planned lesson batches (`scripts/generate-lessons.py`)
+
+New AI lessons that fill gaps in the catalogue (for example B2-C2) are made in batches.
+Each batch lives in `data/lessons/<batch>/` (kept in git):
+
+- `plan.json`: one entry per lesson: `id` (`gen-<cefr>-<slug>-<6hex>`), `title`,
+  `englishTitle`, `topic` (an existing topic value), `cefr`, `difficulty`, `tone`,
+  `voiceId` (Vicki, Daniel or Hannah) and a one-line `brief`.
+- `lessons.json`: every META and SEG row the script wrote to DynamoDB.
+- `review.json`: the CEFR self-review verdicts.
+
+1. **Lessons:** `python3 scripts/generate-lessons.py <batch>`. Claude Haiku 4.5 writes
+   6-10 sentences at exactly the plan's level, a second call proofreads them, and a
+   third glosses every word in English. Polly speaks each sentence into
+   `data/s3-media/content/<id>/seg-<n>.mp3`: Vicki and Daniel with the generative engine
+   (no word speech marks, so word times are 0), Hannah (de-AT) with neural and word speech
+   marks. META: `license: owned`, `monetizable: true`, `sourceAttribution: AI-generated`,
+   `cefr`, `durationSec`, `maxScore` = sum of `germanText` lengths. Lessons already in
+   `lessons.json` are skipped.
+2. **Self-review:** `--review`. Claude checks each lesson against its CEFR level;
+   a flagged lesson is regenerated once with the examiner's fix.
+3. **Media:** `generate-media.py --all`, then `--scenes <ids>`.
+4. **Levels:** `grade-cefr.py`, then `--publish`.
+5. **Upload:** `scripts/sync-media.py` (run by a person).
+
+`--publish` rewrites DynamoDB from `lessons.json` only, and links covers and scenes
+whose files exist. `migrate-restore.py` runs it for every batch after the speeches.
+
+| Batch | Lessons |
+|---|---|
+| `b1-c2-2026-12` | 40: 4 B1, 15 B2, 15 C1, 6 C2 (work, housing, health, media, climate, money, culture, history, relationships, AI, travel problems, debate) |
+
 ## External Content Import
 
 ### CLI Tool
