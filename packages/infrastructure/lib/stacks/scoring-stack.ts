@@ -37,12 +37,16 @@ export class ScoringStack extends cdk.Stack {
     // Grant S3 read access to recordings bucket
     storageStack.recordingsBucket.grantRead(sagemakerRole);
 
+    // The image tag (git commit from build-and-push.sh) is part of the model and config
+    // names, so a new image always rolls out as a new model: SageMaker never re-pulls a tag.
+    const imageTag: string = this.node.tryGetContext("scoringImageTag") ?? "latest";
+
     // SageMaker Model
     const model = new sagemaker.CfnModel(this, "ScoringModel", {
-      modelName: `${this.stackName}-model`,
+      modelName: `${this.stackName}-model-${imageTag}`,
       executionRoleArn: sagemakerRole.roleArn,
       primaryContainer: {
-        image: repository.repositoryUriForTag("latest"),
+        image: repository.repositoryUriForTag(imageTag),
         environment: {
           WHISPER_MODEL: "tiny",
           AWS_REGION: this.region,
@@ -54,7 +58,7 @@ export class ScoringStack extends cdk.Stack {
     // The config name carries the instance type because endpoint configs are immutable.
     const instanceType = "ml.c5.xlarge";
     const endpointConfig = new sagemaker.CfnEndpointConfig(this, "ScoringEndpointConfigRealtime", {
-      endpointConfigName: `${this.stackName}-${instanceType.replace(/\./g, "-")}-config`,
+      endpointConfigName: `${this.stackName}-${instanceType.replace(/\./g, "-")}-${imageTag}`,
       productionVariants: [{
         modelName: model.modelName!,
         variantName: "default",

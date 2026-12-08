@@ -89,14 +89,14 @@ AWS_REGION=us-east-1 npx cdk bootstrap aws://<NEW_ACCOUNT_ID>/us-east-1
 
 ```bash
 cd packages/scoring-model
-bash build-and-push.sh <NEW_ACCOUNT_ID> us-east-1   # ~770MB Whisper+MFA image, 5-10 min
+bash build-and-push.sh <NEW_ACCOUNT_ID> us-east-1   # Whisper image, 5-10 min; prints the git tag to deploy
 ```
 
 ## Step 5: Deploy ALL 6 Stacks (NO EXCEPTIONS)
 
 ```bash
 cd packages/infrastructure
-AWS_REGION=us-east-1 npx cdk deploy --all --require-approval never
+AWS_REGION=us-east-1 npx cdk deploy --all -c scoringImageTag=<GIT_TAG from Step 4> --require-approval never
 # Or one at a time (dashboard parser prefers single clean commands):
 #   AWS_REGION=us-east-1 npx cdk deploy GermanTrainer-Storage --require-approval never
 #   ... Auth, AI, API, Frontend, Scoring (Scoring endpoint takes ~10 min)
@@ -225,3 +225,4 @@ Update the **Last Migration** table at the top of this file with the new account
 | **Scores look too generous when SageMaker is down** | Bedrock path compares Transcribe text only; Transcribe auto-corrects mispronounced words | Deploy the Scoring stack; treat `transcribe-*` scores as rough |
 | S3 bucket / Cognito domain "already exists" | Old account still owns the name | Bucket names + domain prefix include account ID suffix (already set) |
 | SageMaker stack fails | Docker image not in new ECR | Build & push first (Step 4) |
+| Scoring spins forever after an image change | SageMaker never re-pulls a tag; or gunicorn `--preload` deadlocks torch after fork | Deploy with `-c scoringImageTag=<git tag>` (new model name); never add `--preload` |

@@ -5,7 +5,10 @@ Uses Whisper's built-in word_timestamps for alignment (no MFA/CTranslate2 needed
 
 import os
 import subprocess
+import torch
 import whisper
+
+torch.set_num_threads(os.cpu_count() or 4)
 
 WHISPER_MODEL_SIZE = os.environ.get("WHISPER_MODEL", "tiny")
 WHISPER_DOWNLOAD_ROOT = os.environ.get("WHISPER_DOWNLOAD_ROOT")
@@ -36,7 +39,14 @@ def score_pronunciation(audio_path: str, expected_text: str, language: str = "de
 
     # Transcribe with word timestamps
     model = get_model()
-    result = model.transcribe(wav_path, language=language, word_timestamps=True)
+    result = model.transcribe(
+        wav_path,
+        language=language,
+        word_timestamps=True,
+        temperature=0.0,
+        condition_on_previous_text=False,
+        fp16=False,
+    )
 
     transcribed_text = result.get("text", "").strip()
     expected_words = expected_text.split()
