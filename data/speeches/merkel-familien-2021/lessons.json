@@ -1,0 +1,4880 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-familien-2021-01",
+   "sk": "META",
+   "id": "merkel-familien-2021-01",
+   "title": "Merkel: Familien in der Pandemie · Teil 1/6",
+   "englishTitle": "Angela Merkel, Video-Podcast der Bundeskanzlerin, 30.01.2021",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Video-Podcast der Bundeskanzlerin zur Lage der Familien in der Pandemie, 30.01.2021. Seite: https://www.bundesregierung.de/breg-de/mediathek/30-01-2021-podcast-dgs-1846846 · Video: https://video.bundesregierung.de/2021/01/29/uxqfo8-20210129-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 578,
+   "createdAt": "2026-12-08T13:25:0001.000Z",
+   "series": {
+    "id": "merkel-familien-2021",
+    "title": "Merkel: Familien in der Pandemie",
+    "speaker": "Angela Merkel",
+    "date": "30.01.2021",
+    "part": 1,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Vor fast genau einem Jahr wurde der erste Corona-Fall in Deutschland bekannt.",
+    "englishTranslation": "Almost exactly one year ago, the first confirmed case of Corona in Germany became known.",
+    "startTime": 0,
+    "endTime": 4485,
+    "words": [
+     {
+      "german": "Vor",
+      "english": "",
+      "startTime": 69,
+      "endTime": 257
+     },
+     {
+      "german": "fast",
+      "english": "",
+      "startTime": 257,
+      "endTime": 493
+     },
+     {
+      "german": "genau",
+      "english": "",
+      "startTime": 493,
+      "endTime": 776
+     },
+     {
+      "german": "einem",
+      "english": "",
+      "startTime": 776,
+      "endTime": 1058
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 1058,
+      "endTime": 1294
+     },
+     {
+      "german": "wurde",
+      "english": "",
+      "startTime": 1558,
+      "endTime": 1865
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1865,
+      "endTime": 2070
+     },
+     {
+      "german": "erste",
+      "english": "",
+      "startTime": 2070,
+      "endTime": 2377
+     },
+     {
+      "german": "Corona-Fall",
+      "english": "",
+      "startTime": 2377,
+      "endTime": 2992
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2992,
+      "endTime": 3146
+     },
+     {
+      "german": "Deutschland",
+      "english": "",
+      "startTime": 3146,
+      "endTime": 3760
+     },
+     {
+      "german": "bekannt.",
+      "english": "",
+      "startTime": 3760,
+      "endTime": 4221
+     }
+    ],
+    "source": {
+     "start": 0.0,
+     "end": 4.485
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Seitdem haben wir uns an Einschränkungen in unserem Leben gewöhnen müssen,",
+    "englishTranslation": "Since then, we have had to adapt to restrictions in our lives",
+    "startTime": 0,
+    "endTime": 4249,
+    "words": [
+     {
+      "german": "Seitdem",
+      "english": "",
+      "startTime": 0,
+      "endTime": 416
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 416,
+      "endTime": 729
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 729,
+      "endTime": 937
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 937,
+      "endTime": 1146
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 1146,
+      "endTime": 1303
+     },
+     {
+      "german": "Einschränkungen",
+      "english": "",
+      "startTime": 1303,
+      "endTime": 2136
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2136,
+      "endTime": 2300
+     },
+     {
+      "german": "unserem",
+      "english": "",
+      "startTime": 2300,
+      "endTime": 2734
+     },
+     {
+      "german": "Leben",
+      "english": "",
+      "startTime": 2734,
+      "endTime": 3059
+     },
+     {
+      "german": "gewöhnen",
+      "english": "",
+      "startTime": 3059,
+      "endTime": 3549
+     },
+     {
+      "german": "müssen,",
+      "english": "",
+      "startTime": 3549,
+      "endTime": 3983
+     }
+    ],
+    "source": {
+     "start": 4.485,
+     "end": 8.734
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "wie wir sie uns vorher nicht hätten vorstellen können.",
+    "englishTranslation": "that we could never have imagined beforehand.",
+    "startTime": 0,
+    "endTime": 2663,
+    "words": [
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 194
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 194,
+      "endTime": 387
+     },
+     {
+      "german": "sie",
+      "english": "",
+      "startTime": 387,
+      "endTime": 580
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 580,
+      "endTime": 775
+     },
+     {
+      "german": "vorher",
+      "english": "",
+      "startTime": 775,
+      "endTime": 1114
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 1114,
+      "endTime": 1404
+     },
+     {
+      "german": "hätten",
+      "english": "",
+      "startTime": 1404,
+      "endTime": 1743
+     },
+     {
+      "german": "vorstellen",
+      "english": "",
+      "startTime": 1743,
+      "endTime": 2276
+     },
+     {
+      "german": "können.",
+      "english": "",
+      "startTime": 2276,
+      "endTime": 2663
+     }
+    ],
+    "source": {
+     "start": 8.734,
+     "end": 11.397
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Sie werden nicht für immer sein.",
+    "englishTranslation": "They will not be forever.",
+    "startTime": 0,
+    "endTime": 2401,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 291
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 291,
+      "endTime": 801
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 801,
+      "endTime": 1237
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 1237,
+      "endTime": 1529
+     },
+     {
+      "german": "immer",
+      "english": "",
+      "startTime": 1529,
+      "endTime": 1964
+     },
+     {
+      "german": "sein.",
+      "english": "",
+      "startTime": 1964,
+      "endTime": 2401
+     }
+    ],
+    "source": {
+     "start": 11.397,
+     "end": 13.799
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Dieses Jahr wird uns große Erleichterungen bringen, da bin ich sicher.",
+    "englishTranslation": "This year will bring us great relief, I am sure of that.",
+    "startTime": 0,
+    "endTime": 3983,
+    "words": [
+     {
+      "german": "Dieses",
+      "english": "",
+      "startTime": 0,
+      "endTime": 358
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 358,
+      "endTime": 614
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 614,
+      "endTime": 870
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 870,
+      "endTime": 1075
+     },
+     {
+      "german": "große",
+      "english": "",
+      "startTime": 1075,
+      "endTime": 1381
+     },
+     {
+      "german": "Erleichterungen",
+      "english": "",
+      "startTime": 1381,
+      "endTime": 2201
+     },
+     {
+      "german": "bringen,",
+      "english": "",
+      "startTime": 2201,
+      "endTime": 2661
+     },
+     {
+      "german": "da",
+      "english": "",
+      "startTime": 2926,
+      "endTime": 3093
+     },
+     {
+      "german": "bin",
+      "english": "",
+      "startTime": 3093,
+      "endTime": 3315
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 3315,
+      "endTime": 3538
+     },
+     {
+      "german": "sicher.",
+      "english": "",
+      "startTime": 3538,
+      "endTime": 3983
+     }
+    ],
+    "source": {
+     "start": 13.799,
+     "end": 17.782
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Aber das macht es jetzt kaum leichter.",
+    "englishTranslation": "But that hardly makes it easier now.",
+    "startTime": 0,
+    "endTime": 2928,
+    "words": [
+     {
+      "german": "Aber",
+      "english": "",
+      "startTime": 0,
+      "endTime": 375
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 375,
+      "endTime": 675
+     },
+     {
+      "german": "macht",
+      "english": "",
+      "startTime": 675,
+      "endTime": 1126
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 1126,
+      "endTime": 1350
+     },
+     {
+      "german": "jetzt",
+      "english": "",
+      "startTime": 1350,
+      "endTime": 1801
+     },
+     {
+      "german": "kaum",
+      "english": "",
+      "startTime": 1801,
+      "endTime": 2176
+     },
+     {
+      "german": "leichter.",
+      "english": "",
+      "startTime": 2176,
+      "endTime": 2928
+     }
+    ],
+    "source": {
+     "start": 17.782,
+     "end": 20.71
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Vielleicht am schwersten fällt uns allen das, was uns gegen das Virus am meisten hilft.",
+    "englishTranslation": "Perhaps what weighs on all of us most heavily is what helps us most against the virus.",
+    "startTime": 0,
+    "endTime": 5567,
+    "words": [
+     {
+      "german": "Vielleicht",
+      "english": "",
+      "startTime": 0,
+      "endTime": 637
+     },
+     {
+      "german": "am",
+      "english": "",
+      "startTime": 637,
+      "endTime": 811
+     },
+     {
+      "german": "schwersten",
+      "english": "",
+      "startTime": 811,
+      "endTime": 1448
+     },
+     {
+      "german": "fällt",
+      "english": "",
+      "startTime": 1448,
+      "endTime": 1794
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 1794,
+      "endTime": 2026
+     },
+     {
+      "german": "allen",
+      "english": "",
+      "startTime": 2026,
+      "endTime": 2373
+     },
+     {
+      "german": "das,",
+      "english": "",
+      "startTime": 2373,
+      "endTime": 2663
+     },
+     {
+      "german": "was",
+      "english": "",
+      "startTime": 2926,
+      "endTime": 3178
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 3178,
+      "endTime": 3429
+     },
+     {
+      "german": "gegen",
+      "english": "",
+      "startTime": 3429,
+      "endTime": 3806
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 3806,
+      "endTime": 4058
+     },
+     {
+      "german": "Virus",
+      "english": "",
+      "startTime": 4058,
+      "endTime": 4436
+     },
+     {
+      "german": "am",
+      "english": "",
+      "startTime": 4436,
+      "endTime": 4623
+     },
+     {
+      "german": "meisten",
+      "english": "",
+      "startTime": 4623,
+      "endTime": 5126
+     },
+     {
+      "german": "hilft.",
+      "english": "",
+      "startTime": 5126,
+      "endTime": 5567
+     }
+    ],
+    "source": {
+     "start": 20.71,
+     "end": 26.277
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Kontakte vermeiden, Abstand statt Nähe zu anderen Menschen.",
+    "englishTranslation": "Avoiding contact, maintaining distance instead of closeness with other people.",
+    "startTime": 0,
+    "endTime": 4273,
+    "words": [
+     {
+      "german": "Kontakte",
+      "english": "",
+      "startTime": 0,
+      "endTime": 600
+     },
+     {
+      "german": "vermeiden,",
+      "english": "",
+      "startTime": 600,
+      "endTime": 1335
+     },
+     {
+      "german": "Abstand",
+      "english": "",
+      "startTime": 1335,
+      "endTime": 1870
+     },
+     {
+      "german": "statt",
+      "english": "",
+      "startTime": 1870,
+      "endTime": 2271
+     },
+     {
+      "german": "Nähe",
+      "english": "",
+      "startTime": 2271,
+      "endTime": 2605
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2605,
+      "endTime": 2805
+     },
+     {
+      "german": "anderen",
+      "english": "",
+      "startTime": 2805,
+      "endTime": 3340
+     },
+     {
+      "german": "Menschen.",
+      "english": "",
+      "startTime": 3340,
+      "endTime": 4009
+     }
+    ],
+    "source": {
+     "start": 26.277,
+     "end": 30.55
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Das ändert alles in unserem privaten Leben und bei der Arbeit.",
+    "englishTranslation": "That changes everything in our private lives and at work.",
+    "startTime": 0,
+    "endTime": 3983,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 0,
+      "endTime": 236
+     },
+     {
+      "german": "ändert",
+      "english": "",
+      "startTime": 236,
+      "endTime": 649
+     },
+     {
+      "german": "alles",
+      "english": "",
+      "startTime": 649,
+      "endTime": 1003
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1003,
+      "endTime": 1181
+     },
+     {
+      "german": "unserem",
+      "english": "",
+      "startTime": 1181,
+      "endTime": 1653
+     },
+     {
+      "german": "privaten",
+      "english": "",
+      "startTime": 1653,
+      "endTime": 2184
+     },
+     {
+      "german": "Leben",
+      "english": "",
+      "startTime": 2184,
+      "endTime": 2538
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2538,
+      "endTime": 2775
+     },
+     {
+      "german": "bei",
+      "english": "",
+      "startTime": 2775,
+      "endTime": 3010
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 3010,
+      "endTime": 3248
+     },
+     {
+      "german": "Arbeit.",
+      "english": "",
+      "startTime": 3248,
+      "endTime": 3720
+     }
+    ],
+    "source": {
+     "start": 30.55,
+     "end": 34.533
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Da geht es mir wie Ihnen.",
+    "englishTranslation": "I feel the same way you do.",
+    "startTime": 0,
+    "endTime": 2462,
+    "words": [
+     {
+      "german": "Da",
+      "english": "",
+      "startTime": 0,
+      "endTime": 243
+     },
+     {
+      "german": "geht",
+      "english": "",
+      "startTime": 243,
+      "endTime": 649
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 649,
+      "endTime": 893
+     },
+     {
+      "german": "mir",
+      "english": "",
+      "startTime": 893,
+      "endTime": 1217
+     },
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 1217,
+      "endTime": 1542
+     },
+     {
+      "german": "Ihnen.",
+      "english": "",
+      "startTime": 1542,
+      "endTime": 2112
+     }
+    ],
+    "source": {
+     "start": 34.533,
+     "end": 36.995
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-familien-2021-02",
+   "sk": "META",
+   "id": "merkel-familien-2021-02",
+   "title": "Merkel: Familien in der Pandemie · Teil 2/6",
+   "englishTitle": "Angela Merkel, Video-Podcast der Bundeskanzlerin, 30.01.2021",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Video-Podcast der Bundeskanzlerin zur Lage der Familien in der Pandemie, 30.01.2021. Seite: https://www.bundesregierung.de/breg-de/mediathek/30-01-2021-podcast-dgs-1846846 · Video: https://video.bundesregierung.de/2021/01/29/uxqfo8-20210129-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 742,
+   "createdAt": "2026-12-08T13:25:0002.000Z",
+   "series": {
+    "id": "merkel-familien-2021",
+    "title": "Merkel: Familien in der Pandemie",
+    "speaker": "Angela Merkel",
+    "date": "30.01.2021",
+    "part": 2,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Als Bundeskanzlerin ist es mir sehr wichtig, von Ihnen,",
+    "englishTranslation": "As Federal Chancellor, it is very important to me to learn from you,",
+    "startTime": 0,
+    "endTime": 3390,
+    "words": [
+     {
+      "german": "Als",
+      "english": "",
+      "startTime": 200,
+      "endTime": 405
+     },
+     {
+      "german": "Bundeskanzlerin",
+      "english": "",
+      "startTime": 405,
+      "endTime": 1228
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 1228,
+      "endTime": 1433
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 1433,
+      "endTime": 1588
+     },
+     {
+      "german": "mir",
+      "english": "",
+      "startTime": 1588,
+      "endTime": 1793
+     },
+     {
+      "german": "sehr",
+      "english": "",
+      "startTime": 1793,
+      "endTime": 2051
+     },
+     {
+      "german": "wichtig,",
+      "english": "",
+      "startTime": 2051,
+      "endTime": 2514
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 2514,
+      "endTime": 2719
+     },
+     {
+      "german": "Ihnen,",
+      "english": "",
+      "startTime": 2719,
+      "endTime": 3079
+     }
+    ],
+    "source": {
+     "start": 37.0,
+     "end": 40.39
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "den Bürgerinnen und Bürgern, aus erster Hand zu erfahren, was Sie bewegt.",
+    "englishTranslation": "from the citizens, firsthand what concerns you.",
+    "startTime": 0,
+    "endTime": 4774,
+    "words": [
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 0,
+      "endTime": 182
+     },
+     {
+      "german": "Bürgerinnen",
+      "english": "",
+      "startTime": 182,
+      "endTime": 728
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 728,
+      "endTime": 909
+     },
+     {
+      "german": "Bürgern,",
+      "english": "",
+      "startTime": 909,
+      "endTime": 1320
+     },
+     {
+      "german": "aus",
+      "english": "",
+      "startTime": 1320,
+      "endTime": 1627
+     },
+     {
+      "german": "erster",
+      "english": "",
+      "startTime": 1627,
+      "endTime": 2164
+     },
+     {
+      "german": "Hand",
+      "english": "",
+      "startTime": 2164,
+      "endTime": 2548
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2548,
+      "endTime": 2778
+     },
+     {
+      "german": "erfahren,",
+      "english": "",
+      "startTime": 2778,
+      "endTime": 3546
+     },
+     {
+      "german": "was",
+      "english": "",
+      "startTime": 3546,
+      "endTime": 3853
+     },
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 3853,
+      "endTime": 4161
+     },
+     {
+      "german": "bewegt.",
+      "english": "",
+      "startTime": 4161,
+      "endTime": 4774
+     }
+    ],
+    "source": {
+     "start": 40.39,
+     "end": 45.165
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Mit ihnen ins Gespräch zu kommen.",
+    "englishTranslation": "To engage in conversation with them.",
+    "startTime": 0,
+    "endTime": 1849,
+    "words": [
+     {
+      "german": "Mit",
+      "english": "",
+      "startTime": 0,
+      "endTime": 218
+     },
+     {
+      "german": "ihnen",
+      "english": "",
+      "startTime": 218,
+      "endTime": 544
+     },
+     {
+      "german": "ins",
+      "english": "",
+      "startTime": 544,
+      "endTime": 761
+     },
+     {
+      "german": "Gespräch",
+      "english": "",
+      "startTime": 761,
+      "endTime": 1250
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 1250,
+      "endTime": 1414
+     },
+     {
+      "german": "kommen.",
+      "english": "",
+      "startTime": 1414,
+      "endTime": 1849
+     }
+    ],
+    "source": {
+     "start": 45.165,
+     "end": 47.014
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "In meinem Amt hat man dazu normalerweise viele Gelegenheiten.",
+    "englishTranslation": "In my office, there are normally many opportunities to do so.",
+    "startTime": 0,
+    "endTime": 4006,
+    "words": [
+     {
+      "german": "In",
+      "english": "",
+      "startTime": 0,
+      "endTime": 180
+     },
+     {
+      "german": "meinem",
+      "english": "",
+      "startTime": 180,
+      "endTime": 603
+     },
+     {
+      "german": "Amt",
+      "english": "",
+      "startTime": 603,
+      "endTime": 844
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 844,
+      "endTime": 1086
+     },
+     {
+      "german": "man",
+      "english": "",
+      "startTime": 1086,
+      "endTime": 1327
+     },
+     {
+      "german": "dazu",
+      "english": "",
+      "startTime": 1327,
+      "endTime": 1629
+     },
+     {
+      "german": "normalerweise",
+      "english": "",
+      "startTime": 1629,
+      "endTime": 2474
+     },
+     {
+      "german": "viele",
+      "english": "",
+      "startTime": 2474,
+      "endTime": 2836
+     },
+     {
+      "german": "Gelegenheiten.",
+      "english": "",
+      "startTime": 2836,
+      "endTime": 3742
+     }
+    ],
+    "source": {
+     "start": 47.014,
+     "end": 51.021
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Besonders habe ich mich in den letzten Jahren immer auf die Bürgerdialoge gefreut,",
+    "englishTranslation": "In recent years, I have always looked forward especially to the citizen dialogues",
+    "startTime": 0,
+    "endTime": 4249,
+    "words": [
+     {
+      "german": "Besonders",
+      "english": "",
+      "startTime": 0,
+      "endTime": 458
+     },
+     {
+      "german": "habe",
+      "english": "",
+      "startTime": 458,
+      "endTime": 689
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 689,
+      "endTime": 871
+     },
+     {
+      "german": "mich",
+      "english": "",
+      "startTime": 871,
+      "endTime": 1101
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1101,
+      "endTime": 1240
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 1240,
+      "endTime": 1423
+     },
+     {
+      "german": "letzten",
+      "english": "",
+      "startTime": 1423,
+      "endTime": 1790
+     },
+     {
+      "german": "Jahren",
+      "english": "",
+      "startTime": 1790,
+      "endTime": 2112
+     },
+     {
+      "german": "immer",
+      "english": "",
+      "startTime": 2112,
+      "endTime": 2458
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 2458,
+      "endTime": 2689
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2689,
+      "endTime": 2920
+     },
+     {
+      "german": "Bürgerdialoge",
+      "english": "",
+      "startTime": 2920,
+      "endTime": 3728
+     },
+     {
+      "german": "gefreut,",
+      "english": "",
+      "startTime": 3728,
+      "endTime": 4249
+     }
+    ],
+    "source": {
+     "start": 51.021,
+     "end": 55.27
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "die mich durchs ganze Land geführt haben.",
+    "englishTranslation": "that have taken me across the entire country.",
+    "startTime": 0,
+    "endTime": 2111,
+    "words": [
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 200
+     },
+     {
+      "german": "mich",
+      "english": "",
+      "startTime": 200,
+      "endTime": 452
+     },
+     {
+      "german": "durchs",
+      "english": "",
+      "startTime": 452,
+      "endTime": 804
+     },
+     {
+      "german": "ganze",
+      "english": "",
+      "startTime": 804,
+      "endTime": 1105
+     },
+     {
+      "german": "Land",
+      "english": "",
+      "startTime": 1105,
+      "endTime": 1357
+     },
+     {
+      "german": "geführt",
+      "english": "",
+      "startTime": 1357,
+      "endTime": 1759
+     },
+     {
+      "german": "haben.",
+      "english": "",
+      "startTime": 1759,
+      "endTime": 2111
+     }
+    ],
+    "source": {
+     "start": 55.27,
+     "end": 57.382
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Jetzt in der Pandemie sind diese persönlichen Begegnungen mit Menschen auf engem Raum nicht möglich.",
+    "englishTranslation": "Now in the pandemic, these personal encounters with people in confined spaces are not possible.",
+    "startTime": 0,
+    "endTime": 6119,
+    "words": [
+     {
+      "german": "Jetzt",
+      "english": "",
+      "startTime": 0,
+      "endTime": 356
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 356,
+      "endTime": 536
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 536,
+      "endTime": 774
+     },
+     {
+      "german": "Pandemie",
+      "english": "",
+      "startTime": 774,
+      "endTime": 1311
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 1311,
+      "endTime": 1608
+     },
+     {
+      "german": "diese",
+      "english": "",
+      "startTime": 1608,
+      "endTime": 1966
+     },
+     {
+      "german": "persönlichen",
+      "english": "",
+      "startTime": 1966,
+      "endTime": 2740
+     },
+     {
+      "german": "Begegnungen",
+      "english": "",
+      "startTime": 2740,
+      "endTime": 3455
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 3744,
+      "endTime": 3940
+     },
+     {
+      "german": "Menschen",
+      "english": "",
+      "startTime": 3940,
+      "endTime": 4382
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 4382,
+      "endTime": 4579
+     },
+     {
+      "german": "engem",
+      "english": "",
+      "startTime": 4579,
+      "endTime": 4873
+     },
+     {
+      "german": "Raum",
+      "english": "",
+      "startTime": 4873,
+      "endTime": 5119
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 5119,
+      "endTime": 5413
+     },
+     {
+      "german": "möglich.",
+      "english": "",
+      "startTime": 5413,
+      "endTime": 5855
+     }
+    ],
+    "source": {
+     "start": 57.382,
+     "end": 63.501
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Aber, glücklicherweise, können wir uns virtuell treffen und eigentlich fast genauso gut miteinander sprechen.",
+    "englishTranslation": "But, fortunately, we can meet virtually and actually communicate with each other almost just as well.",
+    "startTime": 0,
+    "endTime": 6648,
+    "words": [
+     {
+      "german": "Aber,",
+      "english": "",
+      "startTime": 0,
+      "endTime": 314
+     },
+     {
+      "german": "glücklicherweise,",
+      "english": "",
+      "startTime": 314,
+      "endTime": 1255
+     },
+     {
+      "german": "können",
+      "english": "",
+      "startTime": 1255,
+      "endTime": 1621
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 1621,
+      "endTime": 1830
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 1830,
+      "endTime": 2039
+     },
+     {
+      "german": "virtuell",
+      "english": "",
+      "startTime": 2039,
+      "endTime": 2511
+     },
+     {
+      "german": "treffen",
+      "english": "",
+      "startTime": 2511,
+      "endTime": 2929
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2929,
+      "endTime": 3204
+     },
+     {
+      "german": "eigentlich",
+      "english": "",
+      "startTime": 3204,
+      "endTime": 3961
+     },
+     {
+      "german": "fast",
+      "english": "",
+      "startTime": 3961,
+      "endTime": 4306
+     },
+     {
+      "german": "genauso",
+      "english": "",
+      "startTime": 4306,
+      "endTime": 4857
+     },
+     {
+      "german": "gut",
+      "english": "",
+      "startTime": 4857,
+      "endTime": 5133
+     },
+     {
+      "german": "miteinander",
+      "english": "",
+      "startTime": 5133,
+      "endTime": 5958
+     },
+     {
+      "german": "sprechen.",
+      "english": "",
+      "startTime": 5958,
+      "endTime": 6648
+     }
+    ],
+    "source": {
+     "start": 63.501,
+     "end": 70.149
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Deswegen freue ich mich, dass wir jetzt im neuen Jahr die digitalen Bürgerdialoge fortsetzen.",
+    "englishTranslation": "That is why I am pleased that we will continue the digital citizen dialogues in the new year.",
+    "startTime": 0,
+    "endTime": 6469,
+    "words": [
+     {
+      "german": "Deswegen",
+      "english": "",
+      "startTime": 0,
+      "endTime": 673
+     },
+     {
+      "german": "freue",
+      "english": "",
+      "startTime": 673,
+      "endTime": 1123
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 1123,
+      "endTime": 1423
+     },
+     {
+      "german": "mich,",
+      "english": "",
+      "startTime": 1423,
+      "endTime": 1873
+     },
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 1873,
+      "endTime": 2180
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 2180,
+      "endTime": 2426
+     },
+     {
+      "german": "jetzt",
+      "english": "",
+      "startTime": 2426,
+      "endTime": 2795
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 2795,
+      "endTime": 2980
+     },
+     {
+      "german": "neuen",
+      "english": "",
+      "startTime": 2980,
+      "endTime": 3349
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 3349,
+      "endTime": 3658
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 3658,
+      "endTime": 3903
+     },
+     {
+      "german": "digitalen",
+      "english": "",
+      "startTime": 3903,
+      "endTime": 4519
+     },
+     {
+      "german": "Bürgerdialoge",
+      "english": "",
+      "startTime": 4519,
+      "endTime": 5381
+     },
+     {
+      "german": "fortsetzen.",
+      "english": "",
+      "startTime": 5381,
+      "endTime": 6120
+     }
+    ],
+    "source": {
+     "start": 70.149,
+     "end": 76.619
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Am kommenden Donnerstag werde ich so Mütter und Väter, darunter auch Alleinerziehende, treffen.",
+    "englishTranslation": "Next Thursday, I will meet with mothers and fathers, including single parents.",
+    "startTime": 0,
+    "endTime": 6388,
+    "words": [
+     {
+      "german": "Am",
+      "english": "",
+      "startTime": 200,
+      "endTime": 392
+     },
+     {
+      "german": "kommenden",
+      "english": "",
+      "startTime": 392,
+      "endTime": 1033
+     },
+     {
+      "german": "Donnerstag",
+      "english": "",
+      "startTime": 1033,
+      "endTime": 1737
+     },
+     {
+      "german": "werde",
+      "english": "",
+      "startTime": 1737,
+      "endTime": 2122
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 2122,
+      "endTime": 2378
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 2378,
+      "endTime": 2570
+     },
+     {
+      "german": "Mütter",
+      "english": "",
+      "startTime": 2570,
+      "endTime": 3019
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3019,
+      "endTime": 3275
+     },
+     {
+      "german": "Väter,",
+      "english": "",
+      "startTime": 3275,
+      "endTime": 3724
+     },
+     {
+      "german": "darunter",
+      "english": "",
+      "startTime": 3724,
+      "endTime": 4251
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 4251,
+      "endTime": 4544
+     },
+     {
+      "german": "Alleinerziehende,",
+      "english": "",
+      "startTime": 4544,
+      "endTime": 5597
+     },
+     {
+      "german": "treffen.",
+      "english": "",
+      "startTime": 5597,
+      "endTime": 6125
+     }
+    ],
+    "source": {
+     "start": 76.63,
+     "end": 83.018
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-familien-2021-03",
+   "sk": "META",
+   "id": "merkel-familien-2021-03",
+   "title": "Merkel: Familien in der Pandemie · Teil 3/6",
+   "englishTitle": "Angela Merkel, Video-Podcast der Bundeskanzlerin, 30.01.2021",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Video-Podcast der Bundeskanzlerin zur Lage der Familien in der Pandemie, 30.01.2021. Seite: https://www.bundesregierung.de/breg-de/mediathek/30-01-2021-podcast-dgs-1846846 · Video: https://video.bundesregierung.de/2021/01/29/uxqfo8-20210129-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 692,
+   "createdAt": "2026-12-08T13:25:0003.000Z",
+   "series": {
+    "id": "merkel-familien-2021",
+    "title": "Merkel: Familien in der Pandemie",
+    "speaker": "Angela Merkel",
+    "date": "30.01.2021",
+    "part": 3,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Für viele von ihnen war das ein besonders hartes Jahr.",
+    "englishTranslation": "For many of them, this has been a particularly difficult year.",
+    "startTime": 0,
+    "endTime": 3191,
+    "words": [
+     {
+      "german": "Für",
+      "english": "",
+      "startTime": 0,
+      "endTime": 231
+     },
+     {
+      "german": "viele",
+      "english": "",
+      "startTime": 231,
+      "endTime": 579
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 579,
+      "endTime": 813
+     },
+     {
+      "german": "ihnen",
+      "english": "",
+      "startTime": 813,
+      "endTime": 1161
+     },
+     {
+      "german": "war",
+      "english": "",
+      "startTime": 1161,
+      "endTime": 1393
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 1393,
+      "endTime": 1625
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 1625,
+      "endTime": 1856
+     },
+     {
+      "german": "besonders",
+      "english": "",
+      "startTime": 1856,
+      "endTime": 2438
+     },
+     {
+      "german": "hartes",
+      "english": "",
+      "startTime": 2438,
+      "endTime": 2843
+     },
+     {
+      "german": "Jahr.",
+      "english": "",
+      "startTime": 2843,
+      "endTime": 3191
+     }
+    ],
+    "source": {
+     "start": 83.018,
+     "end": 86.21
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Kita- und Grundschulkinder zu Hause zu betreuen und zu unterrichten",
+    "englishTranslation": "Looking after and teaching preschool and primary school children at home",
+    "startTime": 0,
+    "endTime": 4511,
+    "words": [
+     {
+      "german": "Kita-",
+      "english": "",
+      "startTime": 0,
+      "endTime": 375
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 375,
+      "endTime": 625
+     },
+     {
+      "german": "Grundschulkinder",
+      "english": "",
+      "startTime": 625,
+      "endTime": 1686
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 1686,
+      "endTime": 1874
+     },
+     {
+      "german": "Hause",
+      "english": "",
+      "startTime": 1874,
+      "endTime": 2248
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2248,
+      "endTime": 2436
+     },
+     {
+      "german": "betreuen",
+      "english": "",
+      "startTime": 2436,
+      "endTime": 2998
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2998,
+      "endTime": 3248
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 3248,
+      "endTime": 3435
+     },
+     {
+      "german": "unterrichten",
+      "english": "",
+      "startTime": 3435,
+      "endTime": 4247
+     }
+    ],
+    "source": {
+     "start": 86.21,
+     "end": 90.721
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "und bei älteren Kindern das digitale Lernen zu begleiten, ist ein gewaltiger Kraftakt.",
+    "englishTranslation": "and supporting older children's digital learning is an enormous undertaking.",
+    "startTime": 0,
+    "endTime": 5591,
+    "words": [
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 219
+     },
+     {
+      "german": "bei",
+      "english": "",
+      "startTime": 219,
+      "endTime": 439
+     },
+     {
+      "german": "älteren",
+      "english": "",
+      "startTime": 439,
+      "endTime": 881
+     },
+     {
+      "german": "Kindern",
+      "english": "",
+      "startTime": 881,
+      "endTime": 1320
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 1320,
+      "endTime": 1540
+     },
+     {
+      "german": "digitale",
+      "english": "",
+      "startTime": 1540,
+      "endTime": 2036
+     },
+     {
+      "german": "Lernen",
+      "english": "",
+      "startTime": 2036,
+      "endTime": 2421
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2421,
+      "endTime": 2587
+     },
+     {
+      "german": "begleiten,",
+      "english": "",
+      "startTime": 2587,
+      "endTime": 3192
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 3192,
+      "endTime": 3524
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 3524,
+      "endTime": 3854
+     },
+     {
+      "german": "gewaltiger",
+      "english": "",
+      "startTime": 3854,
+      "endTime": 4765
+     },
+     {
+      "german": "Kraftakt.",
+      "english": "",
+      "startTime": 4765,
+      "endTime": 5591
+     }
+    ],
+    "source": {
+     "start": 90.721,
+     "end": 96.313
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Dazu kommen noch die eigenen beruflichen Verpflichtungen und Sorgen.",
+    "englishTranslation": "On top of that, there are their own professional responsibilities and worries.",
+    "startTime": 0,
+    "endTime": 4445,
+    "words": [
+     {
+      "german": "Dazu",
+      "english": "",
+      "startTime": 0,
+      "endTime": 319
+     },
+     {
+      "german": "kommen",
+      "english": "",
+      "startTime": 319,
+      "endTime": 765
+     },
+     {
+      "german": "noch",
+      "english": "",
+      "startTime": 765,
+      "endTime": 1084
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1084,
+      "endTime": 1338
+     },
+     {
+      "german": "eigenen",
+      "english": "",
+      "startTime": 1338,
+      "endTime": 1849
+     },
+     {
+      "german": "beruflichen",
+      "english": "",
+      "startTime": 1849,
+      "endTime": 2628
+     },
+     {
+      "german": "Verpflichtungen",
+      "english": "",
+      "startTime": 2628,
+      "endTime": 3667
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3667,
+      "endTime": 3926
+     },
+     {
+      "german": "Sorgen.",
+      "english": "",
+      "startTime": 3926,
+      "endTime": 4445
+     }
+    ],
+    "source": {
+     "start": 96.313,
+     "end": 100.759
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Wohnungen werden zu Spielplatz, Klassenraum und Arbeitsplatz in einem.",
+    "englishTranslation": "Homes become playgrounds, classrooms, and workplaces all in one.",
+    "startTime": 0,
+    "endTime": 4775,
+    "words": [
+     {
+      "german": "Wohnungen",
+      "english": "",
+      "startTime": 0,
+      "endTime": 750
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 750,
+      "endTime": 1275
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 1275,
+      "endTime": 1500
+     },
+     {
+      "german": "Spielplatz,",
+      "english": "",
+      "startTime": 1500,
+      "endTime": 2400
+     },
+     {
+      "german": "Klassenraum",
+      "english": "",
+      "startTime": 2662,
+      "endTime": 3313
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3313,
+      "endTime": 3528
+     },
+     {
+      "german": "Arbeitsplatz",
+      "english": "",
+      "startTime": 3528,
+      "endTime": 4233
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 4233,
+      "endTime": 4396
+     },
+     {
+      "german": "einem.",
+      "english": "",
+      "startTime": 4396,
+      "endTime": 4775
+     }
+    ],
+    "source": {
+     "start": 100.759,
+     "end": 105.534
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Da braucht man gute Nerven.",
+    "englishTranslation": "That requires strong nerves.",
+    "startTime": 0,
+    "endTime": 2044,
+    "words": [
+     {
+      "german": "Da",
+      "english": "",
+      "startTime": 0,
+      "endTime": 190
+     },
+     {
+      "german": "braucht",
+      "english": "",
+      "startTime": 190,
+      "endTime": 698
+     },
+     {
+      "german": "man",
+      "english": "",
+      "startTime": 698,
+      "endTime": 953
+     },
+     {
+      "german": "gute",
+      "english": "",
+      "startTime": 953,
+      "endTime": 1271
+     },
+     {
+      "german": "Nerven.",
+      "english": "",
+      "startTime": 1271,
+      "endTime": 1779
+     }
+    ],
+    "source": {
+     "start": 105.534,
+     "end": 107.579
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Bitter ist es auch, dass Kinder und Jugendliche im Moment auf vieles verzichten müssen,",
+    "englishTranslation": "It is also hard that children and young people must currently forgo so much",
+    "startTime": 0,
+    "endTime": 4535,
+    "words": [
+     {
+      "german": "Bitter",
+      "english": "",
+      "startTime": 0,
+      "endTime": 350
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 350,
+      "endTime": 550
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 550,
+      "endTime": 700
+     },
+     {
+      "german": "auch,",
+      "english": "",
+      "startTime": 700,
+      "endTime": 1000
+     },
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 1000,
+      "endTime": 1249
+     },
+     {
+      "german": "Kinder",
+      "english": "",
+      "startTime": 1249,
+      "endTime": 1599
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1599,
+      "endTime": 1799
+     },
+     {
+      "german": "Jugendliche",
+      "english": "",
+      "startTime": 1799,
+      "endTime": 2399
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 2663,
+      "endTime": 2803
+     },
+     {
+      "german": "Moment",
+      "english": "",
+      "startTime": 2803,
+      "endTime": 3131
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 3131,
+      "endTime": 3318
+     },
+     {
+      "german": "vieles",
+      "english": "",
+      "startTime": 3318,
+      "endTime": 3646
+     },
+     {
+      "german": "verzichten",
+      "english": "",
+      "startTime": 3646,
+      "endTime": 4161
+     },
+     {
+      "german": "müssen,",
+      "english": "",
+      "startTime": 4161,
+      "endTime": 4535
+     }
+    ],
+    "source": {
+     "start": 107.579,
+     "end": 112.114
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "was in dieser Lebensphase so wichtig ist und Freude macht: Freunde treffen,",
+    "englishTranslation": "that is so important and brings joy in this stage of life: meeting friends,",
+    "startTime": 0,
+    "endTime": 5542,
+    "words": [
+     {
+      "german": "was",
+      "english": "",
+      "startTime": 0,
+      "endTime": 287
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 287,
+      "endTime": 503
+     },
+     {
+      "german": "dieser",
+      "english": "",
+      "startTime": 503,
+      "endTime": 1007
+     },
+     {
+      "german": "Lebensphase",
+      "english": "",
+      "startTime": 1007,
+      "endTime": 1872
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 1872,
+      "endTime": 2087
+     },
+     {
+      "german": "wichtig",
+      "english": "",
+      "startTime": 2087,
+      "endTime": 2664
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 2664,
+      "endTime": 2951
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2951,
+      "endTime": 3239
+     },
+     {
+      "german": "Freude",
+      "english": "",
+      "startTime": 3239,
+      "endTime": 3744
+     },
+     {
+      "german": "macht:",
+      "english": "",
+      "startTime": 3744,
+      "endTime": 4247
+     },
+     {
+      "german": "Freunde",
+      "english": "",
+      "startTime": 4247,
+      "endTime": 4856
+     },
+     {
+      "german": "treffen,",
+      "english": "",
+      "startTime": 4856,
+      "endTime": 5542
+     }
+    ],
+    "source": {
+     "start": 112.114,
+     "end": 117.656
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Hobbys nachgehen, feiern oder einfach nur unbeschwert in den Tag hineinleben.",
+    "englishTranslation": "pursuing hobbies, celebrating, or simply living carefree day to day.",
+    "startTime": 0,
+    "endTime": 5704,
+    "words": [
+     {
+      "german": "Hobbys",
+      "english": "",
+      "startTime": 0,
+      "endTime": 532
+     },
+     {
+      "german": "nachgehen,",
+      "english": "",
+      "startTime": 532,
+      "endTime": 1370
+     },
+     {
+      "german": "feiern",
+      "english": "",
+      "startTime": 1370,
+      "endTime": 1835
+     },
+     {
+      "german": "oder",
+      "english": "",
+      "startTime": 1835,
+      "endTime": 2167
+     },
+     {
+      "german": "einfach",
+      "english": "",
+      "startTime": 2167,
+      "endTime": 2698
+     },
+     {
+      "german": "nur",
+      "english": "",
+      "startTime": 2698,
+      "endTime": 2964
+     },
+     {
+      "german": "unbeschwert",
+      "english": "",
+      "startTime": 2964,
+      "endTime": 3760
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3760,
+      "endTime": 3960
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 3960,
+      "endTime": 4225
+     },
+     {
+      "german": "Tag",
+      "english": "",
+      "startTime": 4225,
+      "endTime": 4491
+     },
+     {
+      "german": "hineinleben.",
+      "english": "",
+      "startTime": 4491,
+      "endTime": 5354
+     }
+    ],
+    "source": {
+     "start": 117.656,
+     "end": 123.361
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Umso dringender ist es, Familien in dieser Pandemie nach Kräften zu unterstützen.",
+    "englishTranslation": "All the more urgent is the need to support families in this pandemic as much as we can.",
+    "startTime": 0,
+    "endTime": 5407,
+    "words": [
+     {
+      "german": "Umso",
+      "english": "",
+      "startTime": 200,
+      "endTime": 509
+     },
+     {
+      "german": "dringender",
+      "english": "",
+      "startTime": 509,
+      "endTime": 1192
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 1192,
+      "endTime": 1441
+     },
+     {
+      "german": "es,",
+      "english": "",
+      "startTime": 1441,
+      "endTime": 1688
+     },
+     {
+      "german": "Familien",
+      "english": "",
+      "startTime": 1688,
+      "endTime": 2224
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2224,
+      "endTime": 2403
+     },
+     {
+      "german": "dieser",
+      "english": "",
+      "startTime": 2403,
+      "endTime": 2820
+     },
+     {
+      "german": "Pandemie",
+      "english": "",
+      "startTime": 2820,
+      "endTime": 3356
+     },
+     {
+      "german": "nach",
+      "english": "",
+      "startTime": 3356,
+      "endTime": 3655
+     },
+     {
+      "german": "Kräften",
+      "english": "",
+      "startTime": 3655,
+      "endTime": 4132
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 4132,
+      "endTime": 4311
+     },
+     {
+      "german": "unterstützen.",
+      "english": "",
+      "startTime": 4311,
+      "endTime": 5145
+     }
+    ],
+    "source": {
+     "start": 124.084,
+     "end": 129.492
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-familien-2021-04",
+   "sk": "META",
+   "id": "merkel-familien-2021-04",
+   "title": "Merkel: Familien in der Pandemie · Teil 4/6",
+   "englishTitle": "Angela Merkel, Video-Podcast der Bundeskanzlerin, 30.01.2021",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Video-Podcast der Bundeskanzlerin zur Lage der Familien in der Pandemie, 30.01.2021. Seite: https://www.bundesregierung.de/breg-de/mediathek/30-01-2021-podcast-dgs-1846846 · Video: https://video.bundesregierung.de/2021/01/29/uxqfo8-20210129-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 753,
+   "createdAt": "2026-12-08T13:25:0004.000Z",
+   "series": {
+    "id": "merkel-familien-2021",
+    "title": "Merkel: Familien in der Pandemie",
+    "speaker": "Angela Merkel",
+    "date": "30.01.2021",
+    "part": 4,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Die Bundesregierung hat dafür eine ganze Reihe von Maßnahmen auf den Weg gebracht.",
+    "englishTranslation": "The federal government has launched a whole range of measures to this end.",
+    "startTime": 0,
+    "endTime": 4469,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 204
+     },
+     {
+      "german": "Bundesregierung",
+      "english": "",
+      "startTime": 204,
+      "endTime": 1022
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 1022,
+      "endTime": 1225
+     },
+     {
+      "german": "dafür",
+      "english": "",
+      "startTime": 1225,
+      "endTime": 1533
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 1533,
+      "endTime": 1788
+     },
+     {
+      "german": "ganze",
+      "english": "",
+      "startTime": 1788,
+      "endTime": 2094
+     },
+     {
+      "german": "Reihe",
+      "english": "",
+      "startTime": 2094,
+      "endTime": 2401
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 2401,
+      "endTime": 2631
+     },
+     {
+      "german": "Maßnahmen",
+      "english": "",
+      "startTime": 2631,
+      "endTime": 3206
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 3206,
+      "endTime": 3436
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 3436,
+      "endTime": 3665
+     },
+     {
+      "german": "Weg",
+      "english": "",
+      "startTime": 3665,
+      "endTime": 3895
+     },
+     {
+      "german": "gebracht.",
+      "english": "",
+      "startTime": 3895,
+      "endTime": 4469
+     }
+    ],
+    "source": {
+     "start": 129.492,
+     "end": 133.962
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Dazu gehört unser Konjunkturpaket mit dem Kinderbonus,",
+    "englishTranslation": "This includes our stimulus package with the child bonus,",
+    "startTime": 0,
+    "endTime": 3455,
+    "words": [
+     {
+      "german": "Dazu",
+      "english": "",
+      "startTime": 0,
+      "endTime": 314
+     },
+     {
+      "german": "gehört",
+      "english": "",
+      "startTime": 314,
+      "endTime": 754
+     },
+     {
+      "german": "unser",
+      "english": "",
+      "startTime": 754,
+      "endTime": 1131
+     },
+     {
+      "german": "Konjunkturpaket",
+      "english": "",
+      "startTime": 1131,
+      "endTime": 2136
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 2136,
+      "endTime": 2387
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 2387,
+      "endTime": 2638
+     },
+     {
+      "german": "Kinderbonus,",
+      "english": "",
+      "startTime": 2638,
+      "endTime": 3455
+     }
+    ],
+    "source": {
+     "start": 133.962,
+     "end": 137.417
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "aber auch die schon zweite Kindergelderhöhung in dieser Legislaturperiode, die in diesem Jahr kommt.",
+    "englishTranslation": "as well as the already second increase in child benefits in this legislative period, which comes this year.",
+    "startTime": 0,
+    "endTime": 6247,
+    "words": [
+     {
+      "german": "aber",
+      "english": "",
+      "startTime": 0,
+      "endTime": 282
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 282,
+      "endTime": 563
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 563,
+      "endTime": 789
+     },
+     {
+      "german": "schon",
+      "english": "",
+      "startTime": 789,
+      "endTime": 1128
+     },
+     {
+      "german": "zweite",
+      "english": "",
+      "startTime": 1128,
+      "endTime": 1524
+     },
+     {
+      "german": "Kindergelderhöhung",
+      "english": "",
+      "startTime": 1524,
+      "endTime": 2596
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2596,
+      "endTime": 2780
+     },
+     {
+      "german": "dieser",
+      "english": "",
+      "startTime": 2780,
+      "endTime": 3207
+     },
+     {
+      "german": "Legislaturperiode,",
+      "english": "",
+      "startTime": 3207,
+      "endTime": 4370
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 4370,
+      "endTime": 4615
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 4615,
+      "endTime": 4799
+     },
+     {
+      "german": "diesem",
+      "english": "",
+      "startTime": 4799,
+      "endTime": 5227
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 5227,
+      "endTime": 5532
+     },
+     {
+      "german": "kommt.",
+      "english": "",
+      "startTime": 5532,
+      "endTime": 5960
+     }
+    ],
+    "source": {
+     "start": 137.417,
+     "end": 143.665
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Wer seine Kinder zu Hause betreuen muss,",
+    "englishTranslation": "Those who must care for their children at home",
+    "startTime": 0,
+    "endTime": 2377,
+    "words": [
+     {
+      "german": "Wer",
+      "english": "",
+      "startTime": 0,
+      "endTime": 231
+     },
+     {
+      "german": "seine",
+      "english": "",
+      "startTime": 231,
+      "endTime": 580
+     },
+     {
+      "german": "Kinder",
+      "english": "",
+      "startTime": 580,
+      "endTime": 986
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 986,
+      "endTime": 1159
+     },
+     {
+      "german": "Hause",
+      "english": "",
+      "startTime": 1159,
+      "endTime": 1507
+     },
+     {
+      "german": "betreuen",
+      "english": "",
+      "startTime": 1507,
+      "endTime": 2028
+     },
+     {
+      "german": "muss,",
+      "english": "",
+      "startTime": 2028,
+      "endTime": 2377
+     }
+    ],
+    "source": {
+     "start": 143.665,
+     "end": 146.042
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "weil Schule oder Kita geschlossen sind und deshalb einen Verdienstausfall erleidet, erhält eine Entschädigung.",
+    "englishTranslation": "because school or childcare is closed and therefore suffer a loss of income receive compensation.",
+    "startTime": 0,
+    "endTime": 6647,
+    "words": [
+     {
+      "german": "weil",
+      "english": "",
+      "startTime": 0,
+      "endTime": 274
+     },
+     {
+      "german": "Schule",
+      "english": "",
+      "startTime": 274,
+      "endTime": 657
+     },
+     {
+      "german": "oder",
+      "english": "",
+      "startTime": 657,
+      "endTime": 931
+     },
+     {
+      "german": "Kita",
+      "english": "",
+      "startTime": 931,
+      "endTime": 1204
+     },
+     {
+      "german": "geschlossen",
+      "english": "",
+      "startTime": 1204,
+      "endTime": 1860
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 1860,
+      "endTime": 2134
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2134,
+      "endTime": 2347
+     },
+     {
+      "german": "deshalb",
+      "english": "",
+      "startTime": 2347,
+      "endTime": 2775
+     },
+     {
+      "german": "einen",
+      "english": "",
+      "startTime": 2775,
+      "endTime": 3094
+     },
+     {
+      "german": "Verdienstausfall",
+      "english": "",
+      "startTime": 3094,
+      "endTime": 4002
+     },
+     {
+      "german": "erleidet,",
+      "english": "",
+      "startTime": 4002,
+      "endTime": 4536
+     },
+     {
+      "german": "erhält",
+      "english": "",
+      "startTime": 4536,
+      "endTime": 5014
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 5014,
+      "endTime": 5356
+     },
+     {
+      "german": "Entschädigung.",
+      "english": "",
+      "startTime": 5356,
+      "endTime": 6383
+     }
+    ],
+    "source": {
+     "start": 146.042,
+     "end": 152.69
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Vor kurzem haben wir außerdem für das gesamte Jahr 2021 die Zahl der Kinderkrankentage erweitert.",
+    "englishTranslation": "Recently, we have also expanded the number of sick days for children for the entire year 2021.",
+    "startTime": 0,
+    "endTime": 6912,
+    "words": [
+     {
+      "german": "Vor",
+      "english": "",
+      "startTime": 0,
+      "endTime": 284
+     },
+     {
+      "german": "kurzem",
+      "english": "",
+      "startTime": 284,
+      "endTime": 782
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 782,
+      "endTime": 1209
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 1209,
+      "endTime": 1493
+     },
+     {
+      "german": "außerdem",
+      "english": "",
+      "startTime": 1493,
+      "endTime": 2134
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 2134,
+      "endTime": 2418
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 2418,
+      "endTime": 2703
+     },
+     {
+      "german": "gesamte",
+      "english": "",
+      "startTime": 2703,
+      "endTime": 3271
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 3271,
+      "endTime": 3627
+     },
+     {
+      "german": "2021",
+      "english": "",
+      "startTime": 3627,
+      "endTime": 3983
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 3983,
+      "endTime": 4262
+     },
+     {
+      "german": "Zahl",
+      "english": "",
+      "startTime": 4262,
+      "endTime": 4610
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 4610,
+      "endTime": 4890
+     },
+     {
+      "german": "Kinderkrankentage",
+      "english": "",
+      "startTime": 4890,
+      "endTime": 6145
+     },
+     {
+      "german": "erweitert.",
+      "english": "",
+      "startTime": 6145,
+      "endTime": 6912
+     }
+    ],
+    "source": {
+     "start": 152.69,
+     "end": 159.602
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Sie werden von 10 auf 20 Tage pro Elternteil für jedes Kind verdoppelt,",
+    "englishTranslation": "They are doubled from 10 to 20 days per parent per child,",
+    "startTime": 0,
+    "endTime": 5062,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 283
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 283,
+      "endTime": 780
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 780,
+      "endTime": 1063
+     },
+     {
+      "german": "10",
+      "english": "",
+      "startTime": 1063,
+      "endTime": 1276
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 1276,
+      "endTime": 1561
+     },
+     {
+      "german": "20",
+      "english": "",
+      "startTime": 1561,
+      "endTime": 1772
+     },
+     {
+      "german": "Tage",
+      "english": "",
+      "startTime": 1772,
+      "endTime": 2127
+     },
+     {
+      "german": "pro",
+      "english": "",
+      "startTime": 2127,
+      "endTime": 2412
+     },
+     {
+      "german": "Elternteil",
+      "english": "",
+      "startTime": 2412,
+      "endTime": 3192
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 3455,
+      "endTime": 3693
+     },
+     {
+      "german": "jedes",
+      "english": "",
+      "startTime": 3693,
+      "endTime": 4050
+     },
+     {
+      "german": "Kind",
+      "english": "",
+      "startTime": 4050,
+      "endTime": 4348
+     },
+     {
+      "german": "verdoppelt,",
+      "english": "",
+      "startTime": 4348,
+      "endTime": 5062
+     }
+    ],
+    "source": {
+     "start": 159.602,
+     "end": 164.665
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "für Alleinerziehende sind es nun 40 Tage pro Kind.",
+    "englishTranslation": "and for single parents, it is now 40 days per child.",
+    "startTime": 0,
+    "endTime": 3457,
+    "words": [
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 0,
+      "endTime": 271
+     },
+     {
+      "german": "Alleinerziehende",
+      "english": "",
+      "startTime": 271,
+      "endTime": 1423
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 1423,
+      "endTime": 1762
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 1762,
+      "endTime": 1966
+     },
+     {
+      "german": "nun",
+      "english": "",
+      "startTime": 1966,
+      "endTime": 2236
+     },
+     {
+      "german": "40",
+      "english": "",
+      "startTime": 2236,
+      "endTime": 2439
+     },
+     {
+      "german": "Tage",
+      "english": "",
+      "startTime": 2439,
+      "endTime": 2778
+     },
+     {
+      "german": "pro",
+      "english": "",
+      "startTime": 2778,
+      "endTime": 3050
+     },
+     {
+      "german": "Kind.",
+      "english": "",
+      "startTime": 3050,
+      "endTime": 3457
+     }
+    ],
+    "source": {
+     "start": 164.665,
+     "end": 168.122
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Der Anspruch gilt auch in den Fällen, in denen das Kind nicht krank ist,",
+    "englishTranslation": "The entitlement also applies in cases where the child is not sick,",
+    "startTime": 0,
+    "endTime": 5303,
+    "words": [
+     {
+      "german": "Der",
+      "english": "",
+      "startTime": 0,
+      "endTime": 305
+     },
+     {
+      "german": "Anspruch",
+      "english": "",
+      "startTime": 305,
+      "endTime": 992
+     },
+     {
+      "german": "gilt",
+      "english": "",
+      "startTime": 992,
+      "endTime": 1375
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 1375,
+      "endTime": 1757
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1757,
+      "endTime": 1986
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 1986,
+      "endTime": 2292
+     },
+     {
+      "german": "Fällen,",
+      "english": "",
+      "startTime": 2292,
+      "endTime": 2903
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2903,
+      "endTime": 3086
+     },
+     {
+      "german": "denen",
+      "english": "",
+      "startTime": 3086,
+      "endTime": 3452
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 3452,
+      "endTime": 3696
+     },
+     {
+      "german": "Kind",
+      "english": "",
+      "startTime": 3696,
+      "endTime": 4002
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 4002,
+      "endTime": 4369
+     },
+     {
+      "german": "krank",
+      "english": "",
+      "startTime": 4369,
+      "endTime": 4734
+     },
+     {
+      "german": "ist,",
+      "english": "",
+      "startTime": 4734,
+      "endTime": 5039
+     }
+    ],
+    "source": {
+     "start": 168.122,
+     "end": 173.426
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "sondern zu Hause betreut werden muss, weil Schule oder Kita geschlossen sind.",
+    "englishTranslation": "but must be cared for at home because school or childcare is closed.",
+    "startTime": 0,
+    "endTime": 4511,
+    "words": [
+     {
+      "german": "sondern",
+      "english": "",
+      "startTime": 0,
+      "endTime": 394
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 394,
+      "endTime": 542
+     },
+     {
+      "german": "Hause",
+      "english": "",
+      "startTime": 542,
+      "endTime": 837
+     },
+     {
+      "german": "betreut",
+      "english": "",
+      "startTime": 837,
+      "endTime": 1231
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 1231,
+      "endTime": 1576
+     },
+     {
+      "german": "muss,",
+      "english": "",
+      "startTime": 1576,
+      "endTime": 1872
+     },
+     {
+      "german": "weil",
+      "english": "",
+      "startTime": 1872,
+      "endTime": 2201
+     },
+     {
+      "german": "Schule",
+      "english": "",
+      "startTime": 2201,
+      "endTime": 2664
+     },
+     {
+      "german": "oder",
+      "english": "",
+      "startTime": 2664,
+      "endTime": 2994
+     },
+     {
+      "german": "Kita",
+      "english": "",
+      "startTime": 2994,
+      "endTime": 3323
+     },
+     {
+      "german": "geschlossen",
+      "english": "",
+      "startTime": 3323,
+      "endTime": 4115
+     },
+     {
+      "german": "sind.",
+      "english": "",
+      "startTime": 4115,
+      "endTime": 4511
+     }
+    ],
+    "source": {
+     "start": 173.426,
+     "end": 177.937
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-familien-2021-05",
+   "sk": "META",
+   "id": "merkel-familien-2021-05",
+   "title": "Merkel: Familien in der Pandemie · Teil 5/6",
+   "englishTitle": "Angela Merkel, Video-Podcast der Bundeskanzlerin, 30.01.2021",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Video-Podcast der Bundeskanzlerin zur Lage der Familien in der Pandemie, 30.01.2021. Seite: https://www.bundesregierung.de/breg-de/mediathek/30-01-2021-podcast-dgs-1846846 · Video: https://video.bundesregierung.de/2021/01/29/uxqfo8-20210129-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 795,
+   "createdAt": "2026-12-08T13:25:0005.000Z",
+   "series": {
+    "id": "merkel-familien-2021",
+    "title": "Merkel: Familien in der Pandemie",
+    "speaker": "Angela Merkel",
+    "date": "30.01.2021",
+    "part": 5,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Dazu kommen finanzielle Entlastungen wie der höhere Kinderzuschlag für Familien mit kleinen Einkommen",
+    "englishTranslation": "In addition, there are financial relief measures such as the increased child allowance for families with low incomes",
+    "startTime": 0,
+    "endTime": 6316,
+    "words": [
+     {
+      "german": "Dazu",
+      "english": "",
+      "startTime": 0,
+      "endTime": 359
+     },
+     {
+      "german": "kommen",
+      "english": "",
+      "startTime": 359,
+      "endTime": 863
+     },
+     {
+      "german": "finanzielle",
+      "english": "",
+      "startTime": 863,
+      "endTime": 1727
+     },
+     {
+      "german": "Entlastungen",
+      "english": "",
+      "startTime": 1727,
+      "endTime": 2663
+     },
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 2663,
+      "endTime": 2871
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2871,
+      "endTime": 3080
+     },
+     {
+      "german": "höhere",
+      "english": "",
+      "startTime": 3080,
+      "endTime": 3445
+     },
+     {
+      "german": "Kinderzuschlag",
+      "english": "",
+      "startTime": 3445,
+      "endTime": 4227
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 4227,
+      "endTime": 4435
+     },
+     {
+      "german": "Familien",
+      "english": "",
+      "startTime": 4435,
+      "endTime": 4905
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 4905,
+      "endTime": 5113
+     },
+     {
+      "german": "kleinen",
+      "english": "",
+      "startTime": 5113,
+      "endTime": 5530
+     },
+     {
+      "german": "Einkommen",
+      "english": "",
+      "startTime": 5530,
+      "endTime": 6051
+     }
+    ],
+    "source": {
+     "start": 177.937,
+     "end": 184.254
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "und Alleinerziehende werden jetzt bei der Einkommenssteuer bessergestellt.",
+    "englishTranslation": "and single parents are now being treated more favorably in income tax.",
+    "startTime": 0,
+    "endTime": 4332,
+    "words": [
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 212
+     },
+     {
+      "german": "Alleinerziehende",
+      "english": "",
+      "startTime": 212,
+      "endTime": 1115
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 1115,
+      "endTime": 1487
+     },
+     {
+      "german": "jetzt",
+      "english": "",
+      "startTime": 1487,
+      "endTime": 1806
+     },
+     {
+      "german": "bei",
+      "english": "",
+      "startTime": 1806,
+      "endTime": 2018
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2018,
+      "endTime": 2230
+     },
+     {
+      "german": "Einkommenssteuer",
+      "english": "",
+      "startTime": 2230,
+      "endTime": 3133
+     },
+     {
+      "german": "bessergestellt.",
+      "english": "",
+      "startTime": 3133,
+      "endTime": 3983
+     }
+    ],
+    "source": {
+     "start": 184.254,
+     "end": 188.587
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Aber ich weiß: Solche materiellen Hilfen beantworten nicht die eine Frage, die alle Eltern beschäftigt.",
+    "englishTranslation": "But I know: such material aid does not answer the one question that concerns all parents.",
+    "startTime": 0,
+    "endTime": 6607,
+    "words": [
+     {
+      "german": "Aber",
+      "english": "",
+      "startTime": 199,
+      "endTime": 581
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 581,
+      "endTime": 887
+     },
+     {
+      "german": "weiß:",
+      "english": "",
+      "startTime": 887,
+      "endTime": 1346
+     },
+     {
+      "german": "Solche",
+      "english": "",
+      "startTime": 1611,
+      "endTime": 2006
+     },
+     {
+      "german": "materiellen",
+      "english": "",
+      "startTime": 2006,
+      "endTime": 2684
+     },
+     {
+      "german": "Hilfen",
+      "english": "",
+      "startTime": 2684,
+      "endTime": 3079
+     },
+     {
+      "german": "beantworten",
+      "english": "",
+      "startTime": 3079,
+      "endTime": 3757
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 3757,
+      "endTime": 4096
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 4096,
+      "endTime": 4321
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 4321,
+      "endTime": 4604
+     },
+     {
+      "german": "Frage,",
+      "english": "",
+      "startTime": 4604,
+      "endTime": 4999
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 4999,
+      "endTime": 5221
+     },
+     {
+      "german": "alle",
+      "english": "",
+      "startTime": 5221,
+      "endTime": 5498
+     },
+     {
+      "german": "Eltern",
+      "english": "",
+      "startTime": 5498,
+      "endTime": 5886
+     },
+     {
+      "german": "beschäftigt.",
+      "english": "",
+      "startTime": 5886,
+      "endTime": 6607
+     }
+    ],
+    "source": {
+     "start": 188.886,
+     "end": 195.494
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Wann kann mein Kind endlich wieder in die Kita oder die Schule?",
+    "englishTranslation": "When can my child finally go back to daycare or school?",
+    "startTime": 0,
+    "endTime": 4248,
+    "words": [
+     {
+      "german": "Wann",
+      "english": "",
+      "startTime": 0,
+      "endTime": 311
+     },
+     {
+      "german": "kann",
+      "english": "",
+      "startTime": 311,
+      "endTime": 622
+     },
+     {
+      "german": "mein",
+      "english": "",
+      "startTime": 622,
+      "endTime": 933
+     },
+     {
+      "german": "Kind",
+      "english": "",
+      "startTime": 933,
+      "endTime": 1245
+     },
+     {
+      "german": "endlich",
+      "english": "",
+      "startTime": 1245,
+      "endTime": 1742
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 1742,
+      "endTime": 2179
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2179,
+      "endTime": 2366
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2366,
+      "endTime": 2615
+     },
+     {
+      "german": "Kita",
+      "english": "",
+      "startTime": 2615,
+      "endTime": 2925
+     },
+     {
+      "german": "oder",
+      "english": "",
+      "startTime": 2925,
+      "endTime": 3237
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 3237,
+      "endTime": 3486
+     },
+     {
+      "german": "Schule?",
+      "english": "",
+      "startTime": 3486,
+      "endTime": 3985
+     }
+    ],
+    "source": {
+     "start": 195.494,
+     "end": 199.743
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Wir setzen alles daran, Kitas und Schulen als erstes wieder öffnen zu können,",
+    "englishTranslation": "We are doing everything we can to reopen daycare centers and schools as a priority,",
+    "startTime": 0,
+    "endTime": 5169,
+    "words": [
+     {
+      "german": "Wir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 253
+     },
+     {
+      "german": "setzen",
+      "english": "",
+      "startTime": 253,
+      "endTime": 694
+     },
+     {
+      "german": "alles",
+      "english": "",
+      "startTime": 694,
+      "endTime": 1074
+     },
+     {
+      "german": "daran,",
+      "english": "",
+      "startTime": 1074,
+      "endTime": 1515
+     },
+     {
+      "german": "Kitas",
+      "english": "",
+      "startTime": 1780,
+      "endTime": 2127
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2127,
+      "endTime": 2359
+     },
+     {
+      "german": "Schulen",
+      "english": "",
+      "startTime": 2359,
+      "endTime": 2822
+     },
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 2822,
+      "endTime": 3052
+     },
+     {
+      "german": "erstes",
+      "english": "",
+      "startTime": 3052,
+      "endTime": 3457
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 3457,
+      "endTime": 3862
+     },
+     {
+      "german": "öffnen",
+      "english": "",
+      "startTime": 3862,
+      "endTime": 4268
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 4268,
+      "endTime": 4442
+     },
+     {
+      "german": "können,",
+      "english": "",
+      "startTime": 4442,
+      "endTime": 4905
+     }
+    ],
+    "source": {
+     "start": 199.743,
+     "end": 204.912
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "um den Kindern und Familien ein Stück ihres gewohnten Alltags wiederzugeben.",
+    "englishTranslation": "to give children and families back a piece of their normal everyday life.",
+    "startTime": 0,
+    "endTime": 4596,
+    "words": [
+     {
+      "german": "um",
+      "english": "",
+      "startTime": 0,
+      "endTime": 171
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 171,
+      "endTime": 401
+     },
+     {
+      "german": "Kindern",
+      "english": "",
+      "startTime": 401,
+      "endTime": 861
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 861,
+      "endTime": 1091
+     },
+     {
+      "german": "Familien",
+      "english": "",
+      "startTime": 1091,
+      "endTime": 1608
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 1608,
+      "endTime": 1823
+     },
+     {
+      "german": "Stück",
+      "english": "",
+      "startTime": 1823,
+      "endTime": 2146
+     },
+     {
+      "german": "ihres",
+      "english": "",
+      "startTime": 2146,
+      "endTime": 2469
+     },
+     {
+      "german": "gewohnten",
+      "english": "",
+      "startTime": 2469,
+      "endTime": 3008
+     },
+     {
+      "german": "Alltags",
+      "english": "",
+      "startTime": 3008,
+      "endTime": 3438
+     },
+     {
+      "german": "wiederzugeben.",
+      "english": "",
+      "startTime": 3438,
+      "endTime": 4246
+     }
+    ],
+    "source": {
+     "start": 204.912,
+     "end": 209.509
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Dank unserer gemeinsamen Anstrengungen gehen die Infektionszahlen seit einiger Zeit wieder zurück.",
+    "englishTranslation": "Thanks to our joint efforts, infection numbers have been declining for some time now.",
+    "startTime": 0,
+    "endTime": 5819,
+    "words": [
+     {
+      "german": "Dank",
+      "english": "",
+      "startTime": 199,
+      "endTime": 450
+     },
+     {
+      "german": "unserer",
+      "english": "",
+      "startTime": 450,
+      "endTime": 852
+     },
+     {
+      "german": "gemeinsamen",
+      "english": "",
+      "startTime": 852,
+      "endTime": 1455
+     },
+     {
+      "german": "Anstrengungen",
+      "english": "",
+      "startTime": 1455,
+      "endTime": 2159
+     },
+     {
+      "german": "gehen",
+      "english": "",
+      "startTime": 2430,
+      "endTime": 2769
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2769,
+      "endTime": 2995
+     },
+     {
+      "german": "Infektionszahlen",
+      "english": "",
+      "startTime": 2995,
+      "endTime": 3955
+     },
+     {
+      "german": "seit",
+      "english": "",
+      "startTime": 3955,
+      "endTime": 4237
+     },
+     {
+      "german": "einiger",
+      "english": "",
+      "startTime": 4237,
+      "endTime": 4689
+     },
+     {
+      "german": "Zeit",
+      "english": "",
+      "startTime": 4689,
+      "endTime": 4972
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 4972,
+      "endTime": 5367
+     },
+     {
+      "german": "zurück.",
+      "english": "",
+      "startTime": 5367,
+      "endTime": 5819
+     }
+    ],
+    "source": {
+     "start": 209.92,
+     "end": 215.74
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Die Richtung stimmt.",
+    "englishTranslation": "The trend is in the right direction.",
+    "startTime": 0,
+    "endTime": 1847,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 352
+     },
+     {
+      "german": "Richtung",
+      "english": "",
+      "startTime": 352,
+      "endTime": 1143
+     },
+     {
+      "german": "stimmt.",
+      "english": "",
+      "startTime": 1143,
+      "endTime": 1847
+     }
+    ],
+    "source": {
+     "start": 215.74,
+     "end": 217.588
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Aber gleichzeitig ist da die sehr reale Gefahr durch die hochansteckenden Virusmutationen.",
+    "englishTranslation": "But at the same time, there is the very real danger posed by highly contagious virus mutations.",
+    "startTime": 0,
+    "endTime": 5855,
+    "words": [
+     {
+      "german": "Aber",
+      "english": "",
+      "startTime": 0,
+      "endTime": 338
+     },
+     {
+      "german": "gleichzeitig",
+      "english": "",
+      "startTime": 338,
+      "endTime": 1222
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 1222,
+      "endTime": 1493
+     },
+     {
+      "german": "da",
+      "english": "",
+      "startTime": 1493,
+      "endTime": 1697
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1697,
+      "endTime": 1968
+     },
+     {
+      "german": "sehr",
+      "english": "",
+      "startTime": 1968,
+      "endTime": 2307
+     },
+     {
+      "german": "reale",
+      "english": "",
+      "startTime": 2307,
+      "endTime": 2716
+     },
+     {
+      "german": "Gefahr",
+      "english": "",
+      "startTime": 2716,
+      "endTime": 3191
+     },
+     {
+      "german": "durch",
+      "english": "",
+      "startTime": 3456,
+      "endTime": 3783
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 3783,
+      "endTime": 4001
+     },
+     {
+      "german": "hochansteckenden",
+      "english": "",
+      "startTime": 4001,
+      "endTime": 4927
+     },
+     {
+      "german": "Virusmutationen.",
+      "english": "",
+      "startTime": 4927,
+      "endTime": 5855
+     }
+    ],
+    "source": {
+     "start": 217.588,
+     "end": 223.443
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Deshalb müssen wir auf unserem Weg durch die nächsten Wochen vorsichtig und behutsam handeln.",
+    "englishTranslation": "That is why we must act carefully and cautiously on our way through the coming weeks.",
+    "startTime": 0,
+    "endTime": 5304,
+    "words": [
+     {
+      "german": "Deshalb",
+      "english": "",
+      "startTime": 0,
+      "endTime": 421
+     },
+     {
+      "german": "müssen",
+      "english": "",
+      "startTime": 421,
+      "endTime": 792
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 792,
+      "endTime": 1002
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 1002,
+      "endTime": 1213
+     },
+     {
+      "german": "unserem",
+      "english": "",
+      "startTime": 1213,
+      "endTime": 1637
+     },
+     {
+      "german": "Weg",
+      "english": "",
+      "startTime": 1637,
+      "endTime": 1847
+     },
+     {
+      "german": "durch",
+      "english": "",
+      "startTime": 2137,
+      "endTime": 2458
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2458,
+      "endTime": 2673
+     },
+     {
+      "german": "nächsten",
+      "english": "",
+      "startTime": 2673,
+      "endTime": 3156
+     },
+     {
+      "german": "Wochen",
+      "english": "",
+      "startTime": 3156,
+      "endTime": 3532
+     },
+     {
+      "german": "vorsichtig",
+      "english": "",
+      "startTime": 3532,
+      "endTime": 4123
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4123,
+      "endTime": 4337
+     },
+     {
+      "german": "behutsam",
+      "english": "",
+      "startTime": 4337,
+      "endTime": 4821
+     },
+     {
+      "german": "handeln.",
+      "english": "",
+      "startTime": 4821,
+      "endTime": 5304
+     }
+    ],
+    "source": {
+     "start": 223.443,
+     "end": 228.748
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-familien-2021-06",
+   "sk": "META",
+   "id": "merkel-familien-2021-06",
+   "title": "Merkel: Familien in der Pandemie · Teil 6/6",
+   "englishTitle": "Angela Merkel, Video-Podcast der Bundeskanzlerin, 30.01.2021",
+   "topic": "speeches",
+   "difficulty": "intermediate",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Video-Podcast der Bundeskanzlerin zur Lage der Familien in der Pandemie, 30.01.2021. Seite: https://www.bundesregierung.de/breg-de/mediathek/30-01-2021-podcast-dgs-1846846 · Video: https://video.bundesregierung.de/2021/01/29/uxqfo8-20210129-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 8,
+   "maxScore": 590,
+   "createdAt": "2026-12-08T13:25:0006.000Z",
+   "series": {
+    "id": "merkel-familien-2021",
+    "title": "Merkel: Familien in der Pandemie",
+    "speaker": "Angela Merkel",
+    "date": "30.01.2021",
+    "part": 6,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-familien-2021-06",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Noch sind wir nicht so weit, Kitas und Schulen wieder öffnen zu können.",
+    "englishTranslation": "We are not yet in a position to reopen daycare centers and schools.",
+    "startTime": 0,
+    "endTime": 4817,
+    "words": [
+     {
+      "german": "Noch",
+      "english": "",
+      "startTime": 0,
+      "endTime": 368
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 368,
+      "endTime": 736
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 736,
+      "endTime": 1031
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 1031,
+      "endTime": 1472
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 1472,
+      "endTime": 1693
+     },
+     {
+      "german": "weit,",
+      "english": "",
+      "startTime": 1693,
+      "endTime": 2135
+     },
+     {
+      "german": "Kitas",
+      "english": "",
+      "startTime": 2399,
+      "endTime": 2688
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2688,
+      "endTime": 2879
+     },
+     {
+      "german": "Schulen",
+      "english": "",
+      "startTime": 2879,
+      "endTime": 3265
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 3265,
+      "endTime": 3600
+     },
+     {
+      "german": "öffnen",
+      "english": "",
+      "startTime": 3600,
+      "endTime": 3938
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 3938,
+      "endTime": 4082
+     },
+     {
+      "german": "können.",
+      "english": "",
+      "startTime": 4082,
+      "endTime": 4467
+     }
+    ],
+    "source": {
+     "start": 228.748,
+     "end": 233.565
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-06",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Je konsequenter wir uns jetzt verhalten, auf Kontakte verzichten und da wo sie unumgänglich sind,",
+    "englishTranslation": "The more consistently we behave now, avoid contact and, where it is unavoidable,",
+    "startTime": 0,
+    "endTime": 5935,
+    "words": [
+     {
+      "german": "Je",
+      "english": "",
+      "startTime": 199,
+      "endTime": 359
+     },
+     {
+      "german": "konsequenter",
+      "english": "",
+      "startTime": 359,
+      "endTime": 1049
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 1049,
+      "endTime": 1263
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 1263,
+      "endTime": 1475
+     },
+     {
+      "german": "jetzt",
+      "english": "",
+      "startTime": 1475,
+      "endTime": 1793
+     },
+     {
+      "german": "verhalten,",
+      "english": "",
+      "startTime": 1793,
+      "endTime": 2378
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 2378,
+      "endTime": 2643
+     },
+     {
+      "german": "Kontakte",
+      "english": "",
+      "startTime": 2643,
+      "endTime": 3236
+     },
+     {
+      "german": "verzichten",
+      "english": "",
+      "startTime": 3236,
+      "endTime": 3962
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3962,
+      "endTime": 4201
+     },
+     {
+      "german": "da",
+      "english": "",
+      "startTime": 4201,
+      "endTime": 4381
+     },
+     {
+      "german": "wo",
+      "english": "",
+      "startTime": 4381,
+      "endTime": 4561
+     },
+     {
+      "german": "sie",
+      "english": "",
+      "startTime": 4561,
+      "endTime": 4799
+     },
+     {
+      "german": "unumgänglich",
+      "english": "",
+      "startTime": 4799,
+      "endTime": 5575
+     },
+     {
+      "german": "sind,",
+      "english": "",
+      "startTime": 5575,
+      "endTime": 5935
+     }
+    ],
+    "source": {
+     "start": 233.84,
+     "end": 239.775
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-06",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Abstand halten, Hygieneregeln beachten und Masken tragen, desto schneller wird das wieder möglich sein.",
+    "englishTranslation": "maintain distance, observe hygiene rules and wear masks, the sooner it will become possible again.",
+    "startTime": 0,
+    "endTime": 6609,
+    "words": [
+     {
+      "german": "Abstand",
+      "english": "",
+      "startTime": 0,
+      "endTime": 477
+     },
+     {
+      "german": "halten,",
+      "english": "",
+      "startTime": 477,
+      "endTime": 955
+     },
+     {
+      "german": "Hygieneregeln",
+      "english": "",
+      "startTime": 955,
+      "endTime": 1843
+     },
+     {
+      "german": "beachten",
+      "english": "",
+      "startTime": 1843,
+      "endTime": 2414
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2414,
+      "endTime": 2668
+     },
+     {
+      "german": "Masken",
+      "english": "",
+      "startTime": 2668,
+      "endTime": 3112
+     },
+     {
+      "german": "tragen,",
+      "english": "",
+      "startTime": 3112,
+      "endTime": 3620
+     },
+     {
+      "german": "desto",
+      "english": "",
+      "startTime": 3620,
+      "endTime": 3963
+     },
+     {
+      "german": "schneller",
+      "english": "",
+      "startTime": 3963,
+      "endTime": 4537
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 4537,
+      "endTime": 4824
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 4824,
+      "endTime": 5055
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 5055,
+      "endTime": 5456
+     },
+     {
+      "german": "möglich",
+      "english": "",
+      "startTime": 5456,
+      "endTime": 5915
+     },
+     {
+      "german": "sein.",
+      "english": "",
+      "startTime": 5915,
+      "endTime": 6259
+     }
+    ],
+    "source": {
+     "start": 239.775,
+     "end": 246.385
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-06",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Ich versichere Ihnen: In der Bundesregierung sind wir uns sehr bewusst,",
+    "englishTranslation": "I assure you: in the Federal Government, we are very aware",
+    "startTime": 0,
+    "endTime": 4492,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 199,
+      "endTime": 495
+     },
+     {
+      "german": "versichere",
+      "english": "",
+      "startTime": 495,
+      "endTime": 1310
+     },
+     {
+      "german": "Ihnen:",
+      "english": "",
+      "startTime": 1310,
+      "endTime": 1828
+     },
+     {
+      "german": "In",
+      "english": "",
+      "startTime": 1828,
+      "endTime": 1988
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1988,
+      "endTime": 2201
+     },
+     {
+      "german": "Bundesregierung",
+      "english": "",
+      "startTime": 2201,
+      "endTime": 3053
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 3053,
+      "endTime": 3320
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 3320,
+      "endTime": 3533
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 3533,
+      "endTime": 3746
+     },
+     {
+      "german": "sehr",
+      "english": "",
+      "startTime": 3746,
+      "endTime": 4012
+     },
+     {
+      "german": "bewusst,",
+      "english": "",
+      "startTime": 4012,
+      "endTime": 4492
+     }
+    ],
+    "source": {
+     "start": 246.683,
+     "end": 251.176
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-06",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "wie hart der Alltag für viele Eltern und Kinder zurzeit ist.",
+    "englishTranslation": "of how difficult everyday life is for many parents and children right now.",
+    "startTime": 0,
+    "endTime": 3719,
+    "words": [
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 243
+     },
+     {
+      "german": "hart",
+      "english": "",
+      "startTime": 243,
+      "endTime": 549
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 549,
+      "endTime": 793
+     },
+     {
+      "german": "Alltag",
+      "english": "",
+      "startTime": 793,
+      "endTime": 1219
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 1219,
+      "endTime": 1463
+     },
+     {
+      "german": "viele",
+      "english": "",
+      "startTime": 1463,
+      "endTime": 1829
+     },
+     {
+      "german": "Eltern",
+      "english": "",
+      "startTime": 1829,
+      "endTime": 2256
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2256,
+      "endTime": 2500
+     },
+     {
+      "german": "Kinder",
+      "english": "",
+      "startTime": 2500,
+      "endTime": 2926
+     },
+     {
+      "german": "zurzeit",
+      "english": "",
+      "startTime": 2926,
+      "endTime": 3414
+     },
+     {
+      "german": "ist.",
+      "english": "",
+      "startTime": 3414,
+      "endTime": 3719
+     }
+    ],
+    "source": {
+     "start": 251.176,
+     "end": 254.895
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-06",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Das unterschätzt niemand von uns.",
+    "englishTranslation": "None of us underestimate that.",
+    "startTime": 0,
+    "endTime": 2376,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 0,
+      "endTime": 280
+     },
+     {
+      "german": "unterschätzt",
+      "english": "",
+      "startTime": 280,
+      "endTime": 1188
+     },
+     {
+      "german": "niemand",
+      "english": "",
+      "startTime": 1188,
+      "endTime": 1747
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 1747,
+      "endTime": 2027
+     },
+     {
+      "german": "uns.",
+      "english": "",
+      "startTime": 2027,
+      "endTime": 2376
+     }
+    ],
+    "source": {
+     "start": 254.895,
+     "end": 257.272
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-06",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Deswegen ist es mir wichtig, Danke zu sagen.",
+    "englishTranslation": "That is why it is important to me to say thank you.",
+    "startTime": 0,
+    "endTime": 3720,
+    "words": [
+     {
+      "german": "Deswegen",
+      "english": "",
+      "startTime": 0,
+      "endTime": 691
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 691,
+      "endTime": 997
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 997,
+      "endTime": 1228
+     },
+     {
+      "german": "mir",
+      "english": "",
+      "startTime": 1228,
+      "endTime": 1536
+     },
+     {
+      "german": "wichtig,",
+      "english": "",
+      "startTime": 1536,
+      "endTime": 2227
+     },
+     {
+      "german": "Danke",
+      "english": "",
+      "startTime": 2227,
+      "endTime": 2687
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2687,
+      "endTime": 2918
+     },
+     {
+      "german": "sagen.",
+      "english": "",
+      "startTime": 2918,
+      "endTime": 3456
+     }
+    ],
+    "source": {
+     "start": 257.272,
+     "end": 260.992
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-familien-2021-06",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Danke an alle, die diese Zeit der Herausforderungen und Zumutungen mit großem Einsatz und viel Geduld meistern.",
+    "englishTranslation": "Thank you to everyone who is mastering this time of challenges and demands with great dedication and much patience.",
+    "startTime": 0,
+    "endTime": 8351,
+    "words": [
+     {
+      "german": "Danke",
+      "english": "",
+      "startTime": 0,
+      "endTime": 367
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 367,
+      "endTime": 551
+     },
+     {
+      "german": "alle,",
+      "english": "",
+      "startTime": 551,
+      "endTime": 920
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 920,
+      "endTime": 1165
+     },
+     {
+      "german": "diese",
+      "english": "",
+      "startTime": 1165,
+      "endTime": 1534
+     },
+     {
+      "german": "Zeit",
+      "english": "",
+      "startTime": 1534,
+      "endTime": 1841
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1841,
+      "endTime": 2086
+     },
+     {
+      "german": "Herausforderungen",
+      "english": "",
+      "startTime": 2086,
+      "endTime": 3192
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3192,
+      "endTime": 3463
+     },
+     {
+      "german": "Zumutungen",
+      "english": "",
+      "startTime": 3463,
+      "endTime": 4210
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 4210,
+      "endTime": 4481
+     },
+     {
+      "german": "großem",
+      "english": "",
+      "startTime": 4481,
+      "endTime": 4957
+     },
+     {
+      "german": "Einsatz",
+      "english": "",
+      "startTime": 4957,
+      "endTime": 5500
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 5500,
+      "endTime": 5885
+     },
+     {
+      "german": "viel",
+      "english": "",
+      "startTime": 5885,
+      "endTime": 6365
+     },
+     {
+      "german": "Geduld",
+      "english": "",
+      "startTime": 6365,
+      "endTime": 7038
+     },
+     {
+      "german": "meistern.",
+      "english": "",
+      "startTime": 7038,
+      "endTime": 8000
+     }
+    ],
+    "source": {
+     "start": 260.992,
+     "end": 269.343
+    }
+   }
+  ]
+ }
+]

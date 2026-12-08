@@ -140,6 +140,18 @@ All speeches use `license: personal-use-only`, `monetizable: false`.
 | `scholz-neujahr-2024` | Olaf Scholz, New Year address 31.12.2023 | Bundesregierung video | Official subtitles |
 | `scholz-magdeburg-2024` | Olaf Scholz, statement in Magdeburg 21.12.2024 | Bundesregierung video | Official subtitles |
 | `merz-neujahr-2026` | Friedrich Merz, New Year address 31.12.2025 | Bundesregierung video (DGS version) | Official subtitles |
+| `merkel-weihnachten-2020` | Angela Merkel, video podcast before Christmas 19.12.2020 | Bundesregierung video | Official subtitles |
+| `merkel-gewalt-frauen-2020` | Angela Merkel, video podcast on violence against women 21.11.2020 | Bundesregierung video | Official subtitles |
+| `merz-kabinettsklausur-2026` | Friedrich Merz, statement at the cabinet retreat 25.08.2026 | Bundesregierung video | Official subtitles |
+| `merkel-weltbevoelkerung-2020` | Angela Merkel, video podcast on World Population Day 11.07.2020 | Bundesregierung video | Official subtitles |
+| `merkel-familien-2021` | Angela Merkel, video podcast on families in the pandemic 30.01.2021 | Bundesregierung video (DGS page) | Official subtitles |
+| `scholz-nie-wieder-2024` | Olaf Scholz, Kanzler kompakt 27.01.2024 | Bundesregierung video | Official subtitles |
+| `merkel-neujahr-2020` | Angela Merkel, New Year address 31.12.2019 | Bundesregierung video (archive) | Official subtitles |
+| `scholz-syrien-2024` | Olaf Scholz, Kanzler kompakt 13.12.2024 | Bundesregierung video | Official subtitles |
+| `scholz-7-oktober-2024` | Olaf Scholz, Kanzler kompakt 05.10.2024 | Bundesregierung video | Official subtitles |
+| `scholz-wie-geht-es-weiter-2024` | Olaf Scholz, Kanzler kompakt 15.11.2024 | Bundesregierung video | Official subtitles |
+| `scholz-wiederaufbau-ukraine-2022` | Olaf Scholz, Kanzler kompakt 20.10.2022 | Bundesregierung video (DGS page) | Official subtitles |
+| `merkel-nachhaltigkeit-2020` | Angela Merkel, video podcast on the UN at 75 26.09.2020 | Bundesregierung video | Official subtitles |
 
 **Official subtitles (fast path, no Whisper).** Bundesregierung mediathek pages
 (`bundesregierung.de/breg-de/mediathek/...`) carry the video as
@@ -149,6 +161,14 @@ All speeches use `license: personal-use-only`, `monetizable: false`.
 cue texts joined with spaces) and `asr.json` (each word of a cue gets a share of
 the cue's time in proportion to its length + 1). `audio.mp3` is
 `ffmpeg -nostdin -i <mp4> -vn -ac 1 -ar 24000 -b:a 48k`.
+
+Finding pages: a numeric id redirects to its page, so
+`https://www.bundesregierung.de/breg-de/mediathek/x-<id>` works for any id.
+The subtitle id is the `<n>` in a `resource/blob/.../<n>/...-untertitel-data.txt`
+search hit; the video page id is usually a few numbers away (for example
+subtitles 1704094, page 1704090). Older Merkel podcasts (2020-2021) and
+Scholz's "Kanzler kompakt" (2022-2024) all carry subtitles and are 2-5 minutes
+long. Some `-n-master.mp4` videos are the English version: check the first cue.
 
 ## Licensing Model
 
