@@ -5,7 +5,7 @@ git, and publish them to the app.
 
   python3 scripts/generate-media.py            # generate missing files + publish
   python3 scripts/generate-media.py --all      # also write cover prompts for every lesson
-  python3 scripts/generate-media.py --publish  # only upload existing files + set DDB
+  python3 scripts/generate-media.py --publish  # only set the DDB keys of files in git
   python3 scripts/generate-media.py --scenes [ID ...|all]  # one image per sentence
   python3 scripts/generate-media.py --scenes --publish # re-link scene images after a restore
 
@@ -14,7 +14,7 @@ Prompts live in data/media-prompts.json. Outputs:
   data/s3-media/video/<contentId>.mp4    (Luma Ray2 5s 540p loop, us-west-2, async)
 
 Existing files are never regenerated, so re-runs cost nothing. After a migration
-the restore uploads data/s3-media/ and this script's --publish sets the fields.
+scripts/sync-media.py uploads data/s3-media/ and this script's --publish sets the fields.
 """
 
 import argparse
@@ -63,7 +63,8 @@ PROMPT_MODEL = "us.anthropic.claude-haiku-4-5-20251001-v1:0"
 PROMPT_INSTRUCTIONS = (
     "Write one English image prompt (25-45 words) for the cover illustration of a German "
     "speaking lesson. Show a concrete, friendly scene that matches the lesson, set in Germany "
-    "or a German-speaking place where it fits. Name people, setting and objects. No text, "
+    "or a German-speaking place where it fits. Name people, setting and objects. Never show a real, "
+    "identifiable person (politicians, celebrities): use anonymous people, places and symbols. No text, "
     "letters, signs or logos in the picture. Reply with the prompt only.\n\n"
     "Lesson title: {title}\nEnglish title: {english}\nTopic: {topic}\nSentences:\n{sentences}"
 )
@@ -119,7 +120,9 @@ SCENE_INSTRUCTIONS = (
     "Return JSON only: {{\"cast\": \"<one fixed line naming each person's look and the "
     "setting, 20-35 words>\", \"scenes\": [\"<one concrete moment for sentence 1, 15-30 "
     "words>\", ...]}} with exactly {n} scenes, in order. Each scene must make the sentence's "
-    "meaning visible; turn abstract sentences into a concrete moment. No text, letters or "
+    "meaning visible; turn abstract sentences into a concrete moment. Never show a real, identifiable "
+    "person (politicians, celebrities) or violence: use anonymous people, places and peaceful symbols. "
+    "No text, letters or "
     "signs in any picture.\n\nLesson: {title}\nCover idea: {cover}\nSentences:\n{sentences}"
 )
 
@@ -187,15 +190,11 @@ def generate_scenes(cfg, ids):
 
 
 def publish_scenes(ids):
-    acct = account_id()
-    s3 = boto3.client("s3", region_name=APP_REGION)
     table = boto3.resource("dynamodb", region_name=APP_REGION).Table(CONTENT_TABLE)
     for cid in ids:
         for f in sorted((MEDIA / "scenes" / cid).glob("seg-*.jpg")):
             i = int(f.stem.split("-")[1])
             key = f"scenes/{cid}/{f.name}"
-            s3.upload_file(str(f), f"germantrainer-v2-media-{acct}", key,
-                           ExtraArgs={"ContentType": "image/jpeg"})
             table.update_item(Key={"pk": f"CONTENT#{cid}", "sk": f"SEG#{i}"},
                               UpdateExpression="SET imageUrl = :u",
                               ExpressionAttributeValues={":u": key},
@@ -279,18 +278,14 @@ def generate_videos(rt, s3w, bucket, items, style):
 
 
 def publish(items):
-    acct = account_id()
-    bucket = f"germantrainer-v2-media-{acct}"
-    s3 = boto3.client("s3", region_name=APP_REGION)
     table = boto3.resource("dynamodb", region_name=APP_REGION).Table(CONTENT_TABLE)
     for cid in items:
         fields = {}
-        for kind, attr, ctype in (("covers", "coverImageUrl", "image/jpeg"), ("video", "videoUrl", "video/mp4")):
+        for kind, attr in (("covers", "coverImageUrl"), ("video", "videoUrl")):
             ext = "jpg" if kind == "covers" else "mp4"
             f = MEDIA / kind / f"{cid}.{ext}"
             if f.exists():
                 key = f"{kind}/{cid}.{ext}"
-                s3.upload_file(str(f), bucket, key, ExtraArgs={"ContentType": ctype})
                 fields[attr] = key
         if fields:
             expr = "SET " + ", ".join(f"{k} = :{k}" for k in fields)

@@ -219,7 +219,7 @@ Update the **Last Migration** table at the top of this file with the new account
 | **Low pronunciation scores** | Scoring stack not deployed → Transcribe fallback | Deploy Scoring stack. NEVER skip it. |
 | **Progress missing after login** | Data keyed on rotating sub | Already fixed: username keying + `migrate-restore.py`. Never reintroduce sub-keying. |
 | **CDK deploy targets wrong region** | Profile default region overrides | `AWS_REGION=us-east-1` on the CLI; `env` pinned in `bin/app.ts` |
-| **`aws s3 sync`/`cp` denied** | Restricted shell blocks S3 writes | Use boto3 (`upload-frontend.py`, and `migrate-restore.py` for data) |
+| **`aws s3 sync`/`cp` denied** | Restricted shell blocks S3 writes | Run the boto3 scripts yourself (`upload-frontend.py`, `sync-media.py`, `migrate-restore.py`); an agent session is not allowed to upload local files |
 | **Bedrock AccessDenied / model not found** | Account-scoped inference-profile ARN | Use the system-defined `us.` profile id (already set). Claude 3 Haiku and 3.5 Haiku are end of life (seen 2026-12-07) |
 | **Bedrock AccessDenied on a fresh account, correct model id** | Model access not granted (Anthropic use-case form) or legacy model refused | Step 5b: request access, or switch `BEDROCK_MODEL_ID` to a model the account can call |
 | **Scores look too generous when SageMaker is down** | Bedrock path compares Transcribe text only; Transcribe auto-corrects mispronounced words | Deploy the Scoring stack; treat `transcribe-*` scores as rough |

@@ -13,6 +13,7 @@ const TOPICS: TopicTab[] = [
   { label: 'Technology', value: 'technology' },
   { label: 'Political', value: 'political' },
   { label: 'Science', value: 'science' },
+  { label: 'Echte Reden', value: 'speeches' },
 ];
 
 interface TopicTabsProps {

@@ -1,4 +1,4 @@
-export const TOPICS = ['political', 'science', 'daily', 'travel', 'food', 'sports', 'culture', 'technology'] as const;
+export const TOPICS = ['political', 'science', 'daily', 'travel', 'food', 'sports', 'culture', 'technology', 'speeches'] as const;
 export type Topic = (typeof TOPICS)[number];
 
 export const DIFFICULTY_LEVELS = ['beginner', 'intermediate', 'advanced'] as const;
@@ -37,6 +37,8 @@ export interface ContentItem {
   mediaUrl: string;
   coverImageUrl: string;
   videoUrl?: string;
+  /** Set on lessons cut from one real recording; part/parts give the chapter order. */
+  series?: { id: string; title: string; speaker: string; date: string; part: number; parts: number };
   license: LicenseType;
   sourceAttribution: string;
   monetizable: boolean;

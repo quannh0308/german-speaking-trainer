@@ -173,26 +173,29 @@ def restore_s3(manifest):
         print(f"  s3://{bucket}/: {count} objects")
 
 
+def restore_speeches():
+    """Speech lessons may be newer than migration-export/; lessons.json holds every
+    row, and import-speech.py --publish writes them (no Bedrock, no Whisper)."""
+    import subprocess
+
+    for folder in sorted((ROOT / "data" / "speeches").glob("*/lessons.json")):
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "import-speech.py"),
+                        folder.parent.name, "--publish"], check=True)
+
+
 def restore_media():
-    """Segment audio comes from data/s3-media/content/. Covers, videos and scene
-    images are uploaded and linked to their content rows by generate-media.py
+    """Upload data/s3-media/ (audio, covers, videos, scenes) with sync-media.py, then
+    link covers, videos and scene images to their rows with generate-media.py
     (--publish never calls Bedrock), so the app needs no regeneration."""
     import subprocess
 
-    s3 = boto3.client("s3", region_name=REGION)
-    acct = boto3.client("sts", region_name=REGION).get_caller_identity()["Account"]
-    bucket = f"germantrainer-v2-media-{acct}"
-    count = 0
-    for f in (ROOT / "data" / "s3-media" / "content").rglob("*.mp3"):
-        key = str(f.relative_to(ROOT / "data" / "s3-media"))
-        s3.upload_file(str(f), bucket, key, ExtraArgs={"ContentType": "audio/mpeg"})
-        count += 1
-    print(f"  s3://{bucket}/content/: {count} audio files")
-    gen = str(ROOT / "scripts" / "generate-media.py")
+    scripts = ROOT / "scripts"
+    subprocess.run([sys.executable, str(scripts / "sync-media.py")], check=True)
+    gen = str(scripts / "generate-media.py")
     subprocess.run([sys.executable, gen, "--publish"], check=True, stdout=subprocess.DEVNULL)
     subprocess.run([sys.executable, gen, "--scenes", "all", "--publish"], check=True,
                    stdout=subprocess.DEVNULL)
-    print("  covers, videos and scene images uploaded and linked")
+    print("  covers, videos and scene images linked")
 
 
 def verify(sub2user, manifest):
@@ -240,10 +243,12 @@ def main():
     restore_dynamodb(sub2user)
     print("\nRestoring S3...")
     restore_s3(manifest)
-    print("\nRestoring media from git (data/s3-media)...")
-    restore_media()
     if not verify(sub2user, manifest):
         sys.exit(1)
+    print("\nRestoring real-speech lessons from git (data/speeches)...")
+    restore_speeches()
+    print("\nRestoring media from git (data/s3-media)...")
+    restore_media()
 
 
 if __name__ == "__main__":

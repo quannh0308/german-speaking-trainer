@@ -72,6 +72,36 @@ CLI: Download media (video/audio)
 - Audio track separately extracted for speech analysis pipeline
 - Thumbnail auto-extracted from video frame (or AI-generated)
 
+## Real Speeches ("Echte Reden")
+
+Real recordings of famous Germans, cut into practice lessons. Each speech lives in
+`data/speeches/<slug>/` (kept in git): `speech.json` (metadata, license,
+chapter size), `text.txt` (official text), `audio.mp3` (the recording) and
+`asr.json` (word timings).
+
+1. **Word timings:** run Whisper (`small`, German, word timestamps) locally in the
+   scoring image, so no audio leaves the machine for transcription:
+   `docker run --rm --entrypoint python -v <dir>:/work german-trainer-scoring:latest /work/speech-asr.py <name>`.
+2. **Lessons:** `python3 scripts/import-speech.py <slug>` splits the official text
+   into sentences (long ones at commas and conjunctions, 5-18 words), translates
+   them with Claude, aligns the official words to the Whisper words, drops
+   segments that were not said as written, cuts each segment from the recording
+   into `data/s3-media/content/<id>/seg-<n>.mp3`, and writes one lesson per
+   chapter of about 10 segments (`<slug>-01`, `-02`, ...; topic `speeches`, with a
+   `series` field holding part and parts). `lessons.json` keeps every row, and
+   `--publish` rewrites DynamoDB from it.
+3. **Media:** `generate-media.py --all` writes covers, then `--scenes <ids>`
+   writes one image per segment. Prompts never show a real, identifiable person.
+4. **Upload:** `scripts/sync-media.py` (run by a person).
+
+All speeches use `license: personal-use-only`, `monetizable: false`.
+
+| Slug | Speaker | Source | Text |
+|---|---|---|---|
+| `merkel-corona-2020` | Angela Merkel, TV address 18.03.2020 | Bundesregierung video | Official subtitles |
+| `scholz-zeitenwende-2022` | Olaf Scholz, Bundestag 27.02.2022 | Bundestag Mediathek video 7534034 | Plenarprotokoll 20/19 (XML) |
+| `weizsaecker-8-mai-1985` | Richard von Weizsäcker, Bundestag 08.05.1985 | ARD Audiothek, Archivradio | Bundestag Textarchiv |
+
 ## Licensing Model
 
 Defined in `data/config/licensing.json`:

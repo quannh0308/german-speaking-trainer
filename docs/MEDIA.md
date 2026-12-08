@@ -23,12 +23,14 @@ show it. Bedrock is only used to make **new** media.
 
 ## Rebuild into a new AWS account (no Bedrock calls)
 
-Nothing extra to run: `scripts/migrate-restore.py` (runbook Step 7) uploads the
-segment audio and then calls `generate-media.py --publish` and
-`generate-media.py --scenes all --publish`. Those two only upload files that are
-already in git and set the DynamoDB keys. To re-link by hand:
+Nothing extra to run: `scripts/migrate-restore.py` (runbook Step 7) calls
+`scripts/sync-media.py`, which uploads every file in `data/s3-media/` the bucket
+does not have yet, and then `generate-media.py --publish` and
+`generate-media.py --scenes all --publish`, which only set the DynamoDB keys. To
+do it by hand:
 
 ```bash
+AWS_PROFILE=<profile> python3 scripts/sync-media.py
 AWS_PROFILE=<profile> python3 scripts/generate-media.py --publish
 AWS_PROFILE=<profile> python3 scripts/generate-media.py --scenes all --publish
 ```
@@ -67,6 +69,7 @@ re-run never pays twice. Commit `data/` afterwards.
 | Abstract sentences | The picture fits loosely | Claude turns each into a concrete moment; regenerate one by deleting its file and re-running |
 | Raw PNGs are 1.3-3 MB | LFS fills fast | Saved as 1280 px JPEG, q82 (~100-250 KB) |
 | SD3.5 content filter (7 of 1,756 scenes) | `finish_reasons` "Filter reason: prompt" or "output image"; the file is skipped and the run continues | Rewrite the scene or `cast` line in plain words (ages of children, "waist-deep", "striking", "dramatically" tripped it), then re-run `--scenes <id>`; only missing files are made |
+| Agent sessions may not upload local files to S3 (Kiro Crew policy, 2026-12-08) | Generated files stay local until a person uploads them | The agent writes files and DynamoDB keys; you run `scripts/sync-media.py` |
 | ImageMagick `montage` with a file list | The last file is taken as the output and overwritten | Always pass an explicit output path |
 
 Approximate list prices (verify on the Bedrock pricing page): SD3.5 Large
