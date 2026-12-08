@@ -1,0 +1,7385 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-neujahr-2021-01",
+   "sk": "META",
+   "id": "merkel-neujahr-2021-01",
+   "title": "Merkel: Was für ein Jahr · Teil 1/8",
+   "englishTitle": "Angela Merkel, Neujahrsansprache, 31.12.2020",
+   "topic": "speeches",
+   "difficulty": "advanced",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Neujahrsansprache der Bundeskanzlerin zum Jahreswechsel 2020/21, 31.12.2020. Seite: https://www.bundesregierung.de/breg-de/suche/merkel-neujahrsansprache-2020-1833774 · Video: https://video.bundesregierung.de/2021/12/31/xh88mj-20201231-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 812,
+   "createdAt": "2026-12-08T11:32:0001.000Z",
+   "series": {
+    "id": "merkel-neujahr-2021",
+    "title": "Merkel: Was für ein Jahr",
+    "speaker": "Angela Merkel",
+    "date": "31.12.2020",
+    "part": 1,
+    "parts": 8
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Liebe Mitbürgerinnen und liebe Mitbürger, was für ein Jahr liegt hinter uns! 2020 ist etwas über uns gekommen,",
+    "englishTranslation": "Dear fellow citizens, what a year lies behind us! 2020 brought something upon us",
+    "startTime": 0,
+    "endTime": 8142,
+    "words": [
+     {
+      "german": "Liebe",
+      "english": "",
+      "startTime": 200,
+      "endTime": 520
+     },
+     {
+      "german": "Mitbürgerinnen",
+      "english": "",
+      "startTime": 520,
+      "endTime": 1322
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1322,
+      "endTime": 1536
+     },
+     {
+      "german": "liebe",
+      "english": "",
+      "startTime": 1536,
+      "endTime": 1856
+     },
+     {
+      "german": "Mitbürger,",
+      "english": "",
+      "startTime": 1856,
+      "endTime": 2444
+     },
+     {
+      "german": "was",
+      "english": "",
+      "startTime": 2861,
+      "endTime": 3139
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 3139,
+      "endTime": 3419
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 3419,
+      "endTime": 3697
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 3697,
+      "endTime": 4045
+     },
+     {
+      "german": "liegt",
+      "english": "",
+      "startTime": 4045,
+      "endTime": 4462
+     },
+     {
+      "german": "hinter",
+      "english": "",
+      "startTime": 4462,
+      "endTime": 4949
+     },
+     {
+      "german": "uns!",
+      "english": "",
+      "startTime": 4949,
+      "endTime": 5297
+     },
+     {
+      "german": "2020",
+      "english": "",
+      "startTime": 5297,
+      "endTime": 5716
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 5716,
+      "endTime": 6050
+     },
+     {
+      "german": "etwas",
+      "english": "",
+      "startTime": 6050,
+      "endTime": 6553
+     },
+     {
+      "german": "über",
+      "english": "",
+      "startTime": 6553,
+      "endTime": 6971
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 6971,
+      "endTime": 7306
+     },
+     {
+      "german": "gekommen,",
+      "english": "",
+      "startTime": 7306,
+      "endTime": 8142
+     }
+    ],
+    "source": {
+     "start": 0.047,
+     "end": 8.19
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "womit die Welt nicht gerechnet hatte.",
+    "englishTranslation": "that the world had not reckoned with.",
+    "startTime": 0,
+    "endTime": 2534,
+    "words": [
+     {
+      "german": "womit",
+      "english": "",
+      "startTime": 0,
+      "endTime": 400
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 400,
+      "endTime": 666
+     },
+     {
+      "german": "Welt",
+      "english": "",
+      "startTime": 666,
+      "endTime": 1000
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 1000,
+      "endTime": 1400
+     },
+     {
+      "german": "gerechnet",
+      "english": "",
+      "startTime": 1400,
+      "endTime": 2067
+     },
+     {
+      "german": "hatte.",
+      "english": "",
+      "startTime": 2067,
+      "endTime": 2534
+     }
+    ],
+    "source": {
+     "start": 8.19,
+     "end": 10.724
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Ein bis dahin unbekanntes Virus dringt in unsere Körper und unsere Leben ein.",
+    "englishTranslation": "A previously unknown virus penetrates our bodies and our lives.",
+    "startTime": 0,
+    "endTime": 5957,
+    "words": [
+     {
+      "german": "Ein",
+      "english": "",
+      "startTime": 0,
+      "endTime": 320
+     },
+     {
+      "german": "bis",
+      "english": "",
+      "startTime": 320,
+      "endTime": 640
+     },
+     {
+      "german": "dahin",
+      "english": "",
+      "startTime": 640,
+      "endTime": 1119
+     },
+     {
+      "german": "unbekanntes",
+      "english": "",
+      "startTime": 1119,
+      "endTime": 2080
+     },
+     {
+      "german": "Virus",
+      "english": "",
+      "startTime": 2080,
+      "endTime": 2560
+     },
+     {
+      "german": "dringt",
+      "english": "",
+      "startTime": 2847,
+      "endTime": 3276
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3276,
+      "endTime": 3461
+     },
+     {
+      "german": "unsere",
+      "english": "",
+      "startTime": 3461,
+      "endTime": 3891
+     },
+     {
+      "german": "Körper",
+      "english": "",
+      "startTime": 3891,
+      "endTime": 4320
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4320,
+      "endTime": 4564
+     },
+     {
+      "german": "unsere",
+      "english": "",
+      "startTime": 4564,
+      "endTime": 4994
+     },
+     {
+      "german": "Leben",
+      "english": "",
+      "startTime": 4994,
+      "endTime": 5361
+     },
+     {
+      "german": "ein.",
+      "english": "",
+      "startTime": 5361,
+      "endTime": 5669
+     }
+    ],
+    "source": {
+     "start": 10.724,
+     "end": 16.681
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Es trifft uns da, wo wir am allermenschlichsten sind:",
+    "englishTranslation": "It strikes us where we are most human:",
+    "startTime": 0,
+    "endTime": 3945,
+    "words": [
+     {
+      "german": "Es",
+      "english": "",
+      "startTime": 0,
+      "endTime": 218
+     },
+     {
+      "german": "trifft",
+      "english": "",
+      "startTime": 218,
+      "endTime": 730
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 730,
+      "endTime": 1022
+     },
+     {
+      "german": "da,",
+      "english": "",
+      "startTime": 1022,
+      "endTime": 1314
+     },
+     {
+      "german": "wo",
+      "english": "",
+      "startTime": 1314,
+      "endTime": 1533
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 1533,
+      "endTime": 1826
+     },
+     {
+      "german": "am",
+      "english": "",
+      "startTime": 1826,
+      "endTime": 2045
+     },
+     {
+      "german": "allermenschlichsten",
+      "english": "",
+      "startTime": 2045,
+      "endTime": 3506
+     },
+     {
+      "german": "sind:",
+      "english": "",
+      "startTime": 3506,
+      "endTime": 3945
+     }
+    ],
+    "source": {
+     "start": 16.681,
+     "end": 20.626
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "im engen Kontakt, in der Umarmung, im Gespräch, beim Feiern.",
+    "englishTranslation": "in close contact, in embraces, in conversation, in celebration.",
+    "startTime": 0,
+    "endTime": 5041,
+    "words": [
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 0,
+      "endTime": 233
+     },
+     {
+      "german": "engen",
+      "english": "",
+      "startTime": 233,
+      "endTime": 701
+     },
+     {
+      "german": "Kontakt,",
+      "english": "",
+      "startTime": 701,
+      "endTime": 1402
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1402,
+      "endTime": 1637
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1637,
+      "endTime": 1948
+     },
+     {
+      "german": "Umarmung,",
+      "english": "",
+      "startTime": 1948,
+      "endTime": 2727
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 2727,
+      "endTime": 2961
+     },
+     {
+      "german": "Gespräch,",
+      "english": "",
+      "startTime": 2961,
+      "endTime": 3740
+     },
+     {
+      "german": "beim",
+      "english": "",
+      "startTime": 3740,
+      "endTime": 4131
+     },
+     {
+      "german": "Feiern.",
+      "english": "",
+      "startTime": 4131,
+      "endTime": 4753
+     }
+    ],
+    "source": {
+     "start": 20.626,
+     "end": 25.667
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Das Virus macht normales Verhalten zu einem Risiko - und ganz ungewohnte Schutzmaßnahmen normal. 2020,",
+    "englishTranslation": "The virus makes normal behavior into a risk - and quite unfamiliar protective measures become normal. 2020,",
+    "startTime": 0,
+    "endTime": 8134,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 0,
+      "endTime": 265
+     },
+     {
+      "german": "Virus",
+      "english": "",
+      "startTime": 265,
+      "endTime": 665
+     },
+     {
+      "german": "macht",
+      "english": "",
+      "startTime": 665,
+      "endTime": 1064
+     },
+     {
+      "german": "normales",
+      "english": "",
+      "startTime": 1064,
+      "endTime": 1664
+     },
+     {
+      "german": "Verhalten",
+      "english": "",
+      "startTime": 1664,
+      "endTime": 2330
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2330,
+      "endTime": 2529
+     },
+     {
+      "german": "einem",
+      "english": "",
+      "startTime": 2529,
+      "endTime": 2929
+     },
+     {
+      "german": "Risiko",
+      "english": "",
+      "startTime": 2929,
+      "endTime": 3395
+     },
+     {
+      "german": "-",
+      "english": "",
+      "startTime": 3681,
+      "endTime": 3817
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3817,
+      "endTime": 4087
+     },
+     {
+      "german": "ganz",
+      "english": "",
+      "startTime": 4087,
+      "endTime": 4424
+     },
+     {
+      "german": "ungewohnte",
+      "english": "",
+      "startTime": 4424,
+      "endTime": 5168
+     },
+     {
+      "german": "Schutzmaßnahmen",
+      "english": "",
+      "startTime": 5168,
+      "endTime": 6250
+     },
+     {
+      "german": "normal.",
+      "english": "",
+      "startTime": 6250,
+      "endTime": 6790
+     },
+     {
+      "german": "2020,",
+      "english": "",
+      "startTime": 7673,
+      "endTime": 8134
+     }
+    ],
+    "source": {
+     "start": 25.667,
+     "end": 33.801
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "dieses Jahr der Pandemie, war ein Jahr des Lernens.",
+    "englishTranslation": "this year of pandemic, was a year of learning.",
+    "startTime": 0,
+    "endTime": 4272,
+    "words": [
+     {
+      "german": "dieses",
+      "english": "",
+      "startTime": 0,
+      "endTime": 536
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 536,
+      "endTime": 918
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 918,
+      "endTime": 1225
+     },
+     {
+      "german": "Pandemie,",
+      "english": "",
+      "startTime": 1225,
+      "endTime": 1991
+     },
+     {
+      "german": "war",
+      "english": "",
+      "startTime": 1991,
+      "endTime": 2298
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 2298,
+      "endTime": 2605
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 2605,
+      "endTime": 2988
+     },
+     {
+      "german": "des",
+      "english": "",
+      "startTime": 2988,
+      "endTime": 3294
+     },
+     {
+      "german": "Lernens.",
+      "english": "",
+      "startTime": 3294,
+      "endTime": 3984
+     }
+    ],
+    "source": {
+     "start": 33.801,
+     "end": 38.074
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Wir mussten im Frühjahr auf ein Virus reagieren, über das es kaum gesichertes Wissen und Informationen gab.",
+    "englishTranslation": "In spring we had to respond to a virus about which there was hardly any reliable knowledge and information.",
+    "startTime": 0,
+    "endTime": 6216,
+    "words": [
+     {
+      "german": "Wir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 207
+     },
+     {
+      "german": "mussten",
+      "english": "",
+      "startTime": 207,
+      "endTime": 621
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 621,
+      "endTime": 776
+     },
+     {
+      "german": "Frühjahr",
+      "english": "",
+      "startTime": 776,
+      "endTime": 1240
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 1240,
+      "endTime": 1448
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 1448,
+      "endTime": 1655
+     },
+     {
+      "german": "Virus",
+      "english": "",
+      "startTime": 1655,
+      "endTime": 1965
+     },
+     {
+      "german": "reagieren,",
+      "english": "",
+      "startTime": 1965,
+      "endTime": 2533
+     },
+     {
+      "german": "über",
+      "english": "",
+      "startTime": 2821,
+      "endTime": 3109
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 3109,
+      "endTime": 3338
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 3338,
+      "endTime": 3512
+     },
+     {
+      "german": "kaum",
+      "english": "",
+      "startTime": 3512,
+      "endTime": 3800
+     },
+     {
+      "german": "gesichertes",
+      "english": "",
+      "startTime": 3800,
+      "endTime": 4490
+     },
+     {
+      "german": "Wissen",
+      "english": "",
+      "startTime": 4490,
+      "endTime": 4893
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4893,
+      "endTime": 5123
+     },
+     {
+      "german": "Informationen",
+      "english": "",
+      "startTime": 5123,
+      "endTime": 5929
+     },
+     {
+      "german": "gab.",
+      "english": "",
+      "startTime": 5929,
+      "endTime": 6216
+     }
+    ],
+    "source": {
+     "start": 38.074,
+     "end": 44.291
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Wir mussten Entscheidungen treffen, von denen wir zunächst nur hoffen konnten, dass sie sich als richtig erweisen würden.",
+    "englishTranslation": "We had to make decisions of which we could only hope at first that they would prove to be right.",
+    "startTime": 0,
+    "endTime": 7428,
+    "words": [
+     {
+      "german": "Wir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 220
+     },
+     {
+      "german": "mussten",
+      "english": "",
+      "startTime": 220,
+      "endTime": 661
+     },
+     {
+      "german": "Entscheidungen",
+      "english": "",
+      "startTime": 661,
+      "endTime": 1488
+     },
+     {
+      "german": "treffen,",
+      "english": "",
+      "startTime": 1488,
+      "endTime": 1984
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 2272,
+      "endTime": 2508
+     },
+     {
+      "german": "denen",
+      "english": "",
+      "startTime": 2508,
+      "endTime": 2861
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 2861,
+      "endTime": 3097
+     },
+     {
+      "german": "zunächst",
+      "english": "",
+      "startTime": 3097,
+      "endTime": 3627
+     },
+     {
+      "german": "nur",
+      "english": "",
+      "startTime": 3627,
+      "endTime": 3862
+     },
+     {
+      "german": "hoffen",
+      "english": "",
+      "startTime": 3862,
+      "endTime": 4275
+     },
+     {
+      "german": "konnten,",
+      "english": "",
+      "startTime": 4275,
+      "endTime": 4805
+     },
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 4805,
+      "endTime": 5069
+     },
+     {
+      "german": "sie",
+      "english": "",
+      "startTime": 5069,
+      "endTime": 5281
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 5281,
+      "endTime": 5545
+     },
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 5545,
+      "endTime": 5756
+     },
+     {
+      "german": "richtig",
+      "english": "",
+      "startTime": 5756,
+      "endTime": 6179
+     },
+     {
+      "german": "erweisen",
+      "english": "",
+      "startTime": 6179,
+      "endTime": 6655
+     },
+     {
+      "german": "würden.",
+      "english": "",
+      "startTime": 6655,
+      "endTime": 7078
+     }
+    ],
+    "source": {
+     "start": 44.291,
+     "end": 51.719
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Die Coronavirus-Pandemie war und ist eine politische, soziale, ökonomische Jahrhundertaufgabe.",
+    "englishTranslation": "The coronavirus pandemic was and is a political, social, economic challenge of the century.",
+    "startTime": 0,
+    "endTime": 7810,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 200,
+      "endTime": 448
+     },
+     {
+      "german": "Coronavirus-Pandemie",
+      "english": "",
+      "startTime": 448,
+      "endTime": 1752
+     },
+     {
+      "german": "war",
+      "english": "",
+      "startTime": 1752,
+      "endTime": 2000
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2000,
+      "endTime": 2248
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 2248,
+      "endTime": 2497
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 2497,
+      "endTime": 2807
+     },
+     {
+      "german": "politische,",
+      "english": "",
+      "startTime": 2807,
+      "endTime": 3552
+     },
+     {
+      "german": "soziale,",
+      "english": "",
+      "startTime": 3552,
+      "endTime": 4487
+     },
+     {
+      "german": "ökonomische",
+      "english": "",
+      "startTime": 4487,
+      "endTime": 5733
+     },
+     {
+      "german": "Jahrhundertaufgabe.",
+      "english": "",
+      "startTime": 5733,
+      "endTime": 7810
+     }
+    ],
+    "source": {
+     "start": 52.337,
+     "end": 60.147
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-neujahr-2021-02",
+   "sk": "META",
+   "id": "merkel-neujahr-2021-02",
+   "title": "Merkel: Was für ein Jahr · Teil 2/8",
+   "englishTitle": "Angela Merkel, Neujahrsansprache, 31.12.2020",
+   "topic": "speeches",
+   "difficulty": "advanced",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Neujahrsansprache der Bundeskanzlerin zum Jahreswechsel 2020/21, 31.12.2020. Seite: https://www.bundesregierung.de/breg-de/suche/merkel-neujahrsansprache-2020-1833774 · Video: https://video.bundesregierung.de/2021/12/31/xh88mj-20201231-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 12,
+   "maxScore": 833,
+   "createdAt": "2026-12-08T11:32:0002.000Z",
+   "series": {
+    "id": "merkel-neujahr-2021",
+    "title": "Merkel: Was für ein Jahr",
+    "speaker": "Angela Merkel",
+    "date": "31.12.2020",
+    "part": 2,
+    "parts": 8
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Sie ist eine historische Krise, die allen viel und manchen zu viel auferlegt hat.",
+    "englishTranslation": "It is a historical crisis that has demanded much of everyone and too much of some.",
+    "startTime": 0,
+    "endTime": 7079,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 317
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 317,
+      "endTime": 633
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 633,
+      "endTime": 1029
+     },
+     {
+      "german": "historische",
+      "english": "",
+      "startTime": 1029,
+      "endTime": 1980
+     },
+     {
+      "german": "Krise,",
+      "english": "",
+      "startTime": 1980,
+      "endTime": 2533
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2533,
+      "endTime": 2898
+     },
+     {
+      "german": "allen",
+      "english": "",
+      "startTime": 2898,
+      "endTime": 3443
+     },
+     {
+      "german": "viel",
+      "english": "",
+      "startTime": 3443,
+      "endTime": 3896
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3896,
+      "endTime": 4261
+     },
+     {
+      "german": "manchen",
+      "english": "",
+      "startTime": 4261,
+      "endTime": 4988
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 4988,
+      "endTime": 5261
+     },
+     {
+      "german": "viel",
+      "english": "",
+      "startTime": 5261,
+      "endTime": 5714
+     },
+     {
+      "german": "auferlegt",
+      "english": "",
+      "startTime": 5714,
+      "endTime": 6625
+     },
+     {
+      "german": "hat.",
+      "english": "",
+      "startTime": 6625,
+      "endTime": 7079
+     }
+    ],
+    "source": {
+     "start": 60.147,
+     "end": 67.226
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Ich weiß, dass es ungeheures Vertrauen und Geduld von Ihnen verlangt hat und weiter verlangt,",
+    "englishTranslation": "I know that it has demanded and continues to demand tremendous trust and patience from you",
+    "startTime": 0,
+    "endTime": 5641,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 0,
+      "endTime": 289
+     },
+     {
+      "german": "weiß,",
+      "english": "",
+      "startTime": 289,
+      "endTime": 724
+     },
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 724,
+      "endTime": 1085
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 1085,
+      "endTime": 1302
+     },
+     {
+      "german": "ungeheures",
+      "english": "",
+      "startTime": 1302,
+      "endTime": 2097
+     },
+     {
+      "german": "Vertrauen",
+      "english": "",
+      "startTime": 2097,
+      "endTime": 2822
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2822,
+      "endTime": 3007
+     },
+     {
+      "german": "Geduld",
+      "english": "",
+      "startTime": 3007,
+      "endTime": 3334
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 3334,
+      "endTime": 3519
+     },
+     {
+      "german": "Ihnen",
+      "english": "",
+      "startTime": 3519,
+      "endTime": 3799
+     },
+     {
+      "german": "verlangt",
+      "english": "",
+      "startTime": 3799,
+      "endTime": 4218
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 4218,
+      "endTime": 4403
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4403,
+      "endTime": 4590
+     },
+     {
+      "german": "weiter",
+      "english": "",
+      "startTime": 4590,
+      "endTime": 4915
+     },
+     {
+      "german": "verlangt,",
+      "english": "",
+      "startTime": 4915,
+      "endTime": 5381
+     }
+    ],
+    "source": {
+     "start": 67.226,
+     "end": 72.868
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "sich auf diesen historischen Kraftakt einzulassen.",
+    "englishTranslation": "to engage in this historic feat of strength.",
+    "startTime": 0,
+    "endTime": 3683,
+    "words": [
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 0,
+      "endTime": 361
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 361,
+      "endTime": 650
+     },
+     {
+      "german": "diesen",
+      "english": "",
+      "startTime": 650,
+      "endTime": 1155
+     },
+     {
+      "german": "historischen",
+      "english": "",
+      "startTime": 1155,
+      "endTime": 2094
+     },
+     {
+      "german": "Kraftakt",
+      "english": "",
+      "startTime": 2094,
+      "endTime": 2744
+     },
+     {
+      "german": "einzulassen.",
+      "english": "",
+      "startTime": 2744,
+      "endTime": 3683
+     }
+    ],
+    "source": {
+     "start": 72.868,
+     "end": 76.551
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Dafür danke ich Ihnen von ganzem Herzen.",
+    "englishTranslation": "For that I thank you from the bottom of my heart.",
+    "startTime": 0,
+    "endTime": 3745,
+    "words": [
+     {
+      "german": "Dafür",
+      "english": "",
+      "startTime": 0,
+      "endTime": 496
+     },
+     {
+      "german": "danke",
+      "english": "",
+      "startTime": 496,
+      "endTime": 993
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 993,
+      "endTime": 1325
+     },
+     {
+      "german": "Ihnen",
+      "english": "",
+      "startTime": 1325,
+      "endTime": 1822
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 1822,
+      "endTime": 2153
+     },
+     {
+      "german": "ganzem",
+      "english": "",
+      "startTime": 2153,
+      "endTime": 2733
+     },
+     {
+      "german": "Herzen.",
+      "english": "",
+      "startTime": 2733,
+      "endTime": 3396
+     }
+    ],
+    "source": {
+     "start": 76.551,
+     "end": 80.297
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Am Ende dieses atemlosen Jahres heißt es auch, einmal innezuhalten - und zu trauern.",
+    "englishTranslation": "At the end of this breathless year, it is also necessary to pause - and to grieve.",
+    "startTime": 0,
+    "endTime": 6963,
+    "words": [
+     {
+      "german": "Am",
+      "english": "",
+      "startTime": 200,
+      "endTime": 433
+     },
+     {
+      "german": "Ende",
+      "english": "",
+      "startTime": 433,
+      "endTime": 822
+     },
+     {
+      "german": "dieses",
+      "english": "",
+      "startTime": 822,
+      "endTime": 1367
+     },
+     {
+      "german": "atemlosen",
+      "english": "",
+      "startTime": 1367,
+      "endTime": 2145
+     },
+     {
+      "german": "Jahres",
+      "english": "",
+      "startTime": 2145,
+      "endTime": 2689
+     },
+     {
+      "german": "heißt",
+      "english": "",
+      "startTime": 2689,
+      "endTime": 3156
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 3156,
+      "endTime": 3389
+     },
+     {
+      "german": "auch,",
+      "english": "",
+      "startTime": 3389,
+      "endTime": 3856
+     },
+     {
+      "german": "einmal",
+      "english": "",
+      "startTime": 3856,
+      "endTime": 4429
+     },
+     {
+      "german": "innezuhalten",
+      "english": "",
+      "startTime": 4429,
+      "endTime": 5492
+     },
+     {
+      "german": "-",
+      "english": "",
+      "startTime": 5492,
+      "endTime": 5655
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 5655,
+      "endTime": 5983
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 5983,
+      "endTime": 6228
+     },
+     {
+      "german": "trauern.",
+      "english": "",
+      "startTime": 6228,
+      "endTime": 6963
+     }
+    ],
+    "source": {
+     "start": 80.368,
+     "end": 87.332
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Wir dürfen als Gesellschaft nicht vergessen, wie viele einen geliebten Menschen verloren haben,",
+    "englishTranslation": "As a society we must not forget how many have lost a loved one",
+    "startTime": 0,
+    "endTime": 5957,
+    "words": [
+     {
+      "german": "Wir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 228
+     },
+     {
+      "german": "dürfen",
+      "english": "",
+      "startTime": 228,
+      "endTime": 626
+     },
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 626,
+      "endTime": 854
+     },
+     {
+      "german": "Gesellschaft",
+      "english": "",
+      "startTime": 854,
+      "endTime": 1594
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 1594,
+      "endTime": 1935
+     },
+     {
+      "german": "vergessen,",
+      "english": "",
+      "startTime": 1935,
+      "endTime": 2561
+     },
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 2847,
+      "endTime": 3091
+     },
+     {
+      "german": "viele",
+      "english": "",
+      "startTime": 3091,
+      "endTime": 3457
+     },
+     {
+      "german": "einen",
+      "english": "",
+      "startTime": 3457,
+      "endTime": 3823
+     },
+     {
+      "german": "geliebten",
+      "english": "",
+      "startTime": 3823,
+      "endTime": 4432
+     },
+     {
+      "german": "Menschen",
+      "english": "",
+      "startTime": 4432,
+      "endTime": 4981
+     },
+     {
+      "german": "verloren",
+      "english": "",
+      "startTime": 4981,
+      "endTime": 5530
+     },
+     {
+      "german": "haben,",
+      "english": "",
+      "startTime": 5530,
+      "endTime": 5957
+     }
+    ],
+    "source": {
+     "start": 87.332,
+     "end": 93.289
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "ohne ihm in den letzten Stunden nah sein zu können.",
+    "englishTranslation": "without being able to be close to them in their final hours.",
+    "startTime": 0,
+    "endTime": 3682,
+    "words": [
+     {
+      "german": "ohne",
+      "english": "",
+      "startTime": 0,
+      "endTime": 353
+     },
+     {
+      "german": "ihm",
+      "english": "",
+      "startTime": 353,
+      "endTime": 637
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 637,
+      "endTime": 849
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 849,
+      "endTime": 1132
+     },
+     {
+      "german": "letzten",
+      "english": "",
+      "startTime": 1132,
+      "endTime": 1700
+     },
+     {
+      "german": "Stunden",
+      "english": "",
+      "startTime": 1700,
+      "endTime": 2266
+     },
+     {
+      "german": "nah",
+      "english": "",
+      "startTime": 2266,
+      "endTime": 2549
+     },
+     {
+      "german": "sein",
+      "english": "",
+      "startTime": 2549,
+      "endTime": 2903
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2903,
+      "endTime": 3115
+     },
+     {
+      "german": "können.",
+      "english": "",
+      "startTime": 3115,
+      "endTime": 3682
+     }
+    ],
+    "source": {
+     "start": 93.289,
+     "end": 96.972
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Ich kann ihren Schmerz nicht lindern.",
+    "englishTranslation": "I cannot ease their pain.",
+    "startTime": 0,
+    "endTime": 2821,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 0,
+      "endTime": 297
+     },
+     {
+      "german": "kann",
+      "english": "",
+      "startTime": 297,
+      "endTime": 668
+     },
+     {
+      "german": "ihren",
+      "english": "",
+      "startTime": 668,
+      "endTime": 1114
+     },
+     {
+      "german": "Schmerz",
+      "english": "",
+      "startTime": 1114,
+      "endTime": 1707
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 1707,
+      "endTime": 2153
+     },
+     {
+      "german": "lindern.",
+      "english": "",
+      "startTime": 2153,
+      "endTime": 2821
+     }
+    ],
+    "source": {
+     "start": 96.972,
+     "end": 99.793
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Aber ich denke an sie, gerade auch heute Abend.",
+    "englishTranslation": "But I think of them, especially tonight.",
+    "startTime": 0,
+    "endTime": 4320,
+    "words": [
+     {
+      "german": "Aber",
+      "english": "",
+      "startTime": 0,
+      "endTime": 413
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 413,
+      "endTime": 744
+     },
+     {
+      "german": "denke",
+      "english": "",
+      "startTime": 744,
+      "endTime": 1240
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 1240,
+      "endTime": 1488
+     },
+     {
+      "german": "sie,",
+      "english": "",
+      "startTime": 1488,
+      "endTime": 1902
+     },
+     {
+      "german": "gerade",
+      "english": "",
+      "startTime": 1902,
+      "endTime": 2481
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 2481,
+      "endTime": 2895
+     },
+     {
+      "german": "heute",
+      "english": "",
+      "startTime": 2895,
+      "endTime": 3391
+     },
+     {
+      "german": "Abend.",
+      "english": "",
+      "startTime": 3391,
+      "endTime": 3970
+     }
+    ],
+    "source": {
+     "start": 99.793,
+     "end": 104.114
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Ich kann nur ahnen, wie bitter es sich anfühlen muss für die,",
+    "englishTranslation": "I can only imagine how bitter it must feel for those",
+    "startTime": 0,
+    "endTime": 3855,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 200,
+      "endTime": 435
+     },
+     {
+      "german": "kann",
+      "english": "",
+      "startTime": 435,
+      "endTime": 730
+     },
+     {
+      "german": "nur",
+      "english": "",
+      "startTime": 730,
+      "endTime": 965
+     },
+     {
+      "german": "ahnen,",
+      "english": "",
+      "startTime": 965,
+      "endTime": 1379
+     },
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 1379,
+      "endTime": 1614
+     },
+     {
+      "german": "bitter",
+      "english": "",
+      "startTime": 1614,
+      "endTime": 2027
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 2027,
+      "endTime": 2203
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 2203,
+      "endTime": 2498
+     },
+     {
+      "german": "anfühlen",
+      "english": "",
+      "startTime": 2498,
+      "endTime": 3030
+     },
+     {
+      "german": "muss",
+      "english": "",
+      "startTime": 3030,
+      "endTime": 3323
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 3323,
+      "endTime": 3560
+     },
+     {
+      "german": "die,",
+      "english": "",
+      "startTime": 3560,
+      "endTime": 3855
+     }
+    ],
+    "source": {
+     "start": 104.399,
+     "end": 108.254
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "die wegen Corona um einen geliebten Menschen trauern oder mit den Nachwirkungen einer Erkrankung sehr zu kämpfen haben,",
+    "englishTranslation": "who are grieving a loved one because of Corona or struggling greatly with the aftereffects of illness,",
+    "startTime": 0,
+    "endTime": 7655,
+    "words": [
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 256
+     },
+     {
+      "german": "wegen",
+      "english": "",
+      "startTime": 256,
+      "endTime": 640
+     },
+     {
+      "german": "Corona",
+      "english": "",
+      "startTime": 640,
+      "endTime": 1089
+     },
+     {
+      "german": "um",
+      "english": "",
+      "startTime": 1089,
+      "endTime": 1281
+     },
+     {
+      "german": "einen",
+      "english": "",
+      "startTime": 1281,
+      "endTime": 1665
+     },
+     {
+      "german": "geliebten",
+      "english": "",
+      "startTime": 1665,
+      "endTime": 2307
+     },
+     {
+      "german": "Menschen",
+      "english": "",
+      "startTime": 2307,
+      "endTime": 2884
+     },
+     {
+      "german": "trauern",
+      "english": "",
+      "startTime": 2884,
+      "endTime": 3396
+     },
+     {
+      "german": "oder",
+      "english": "",
+      "startTime": 3396,
+      "endTime": 3714
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 3714,
+      "endTime": 3968
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 3968,
+      "endTime": 4222
+     },
+     {
+      "german": "Nachwirkungen",
+      "english": "",
+      "startTime": 4222,
+      "endTime": 5113
+     },
+     {
+      "german": "einer",
+      "english": "",
+      "startTime": 5113,
+      "endTime": 5494
+     },
+     {
+      "german": "Erkrankung",
+      "english": "",
+      "startTime": 5494,
+      "endTime": 6192
+     },
+     {
+      "german": "sehr",
+      "english": "",
+      "startTime": 6192,
+      "endTime": 6510
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 6510,
+      "endTime": 6701
+     },
+     {
+      "german": "kämpfen",
+      "english": "",
+      "startTime": 6701,
+      "endTime": 7209
+     },
+     {
+      "german": "haben,",
+      "english": "",
+      "startTime": 7209,
+      "endTime": 7655
+     }
+    ],
+    "source": {
+     "start": 108.254,
+     "end": 115.909
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-02",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "wenn von einigen Unverbesserlichen das Virus bestritten und geleugnet wird.",
+    "englishTranslation": "when some incorrigible individuals deny and dispute the virus.",
+    "startTime": 0,
+    "endTime": 4673,
+    "words": [
+     {
+      "german": "wenn",
+      "english": "",
+      "startTime": 0,
+      "endTime": 346
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 346,
+      "endTime": 625
+     },
+     {
+      "german": "einigen",
+      "english": "",
+      "startTime": 625,
+      "endTime": 1179
+     },
+     {
+      "german": "Unverbesserlichen",
+      "english": "",
+      "startTime": 1179,
+      "endTime": 2428
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 2428,
+      "endTime": 2647
+     },
+     {
+      "german": "Virus",
+      "english": "",
+      "startTime": 2647,
+      "endTime": 2976
+     },
+     {
+      "german": "bestritten",
+      "english": "",
+      "startTime": 2976,
+      "endTime": 3578
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3578,
+      "endTime": 3797
+     },
+     {
+      "german": "geleugnet",
+      "english": "",
+      "startTime": 3797,
+      "endTime": 4344
+     },
+     {
+      "german": "wird.",
+      "english": "",
+      "startTime": 4344,
+      "endTime": 4673
+     }
+    ],
+    "source": {
+     "start": 115.909,
+     "end": 120.583
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-neujahr-2021-03",
+   "sk": "META",
+   "id": "merkel-neujahr-2021-03",
+   "title": "Merkel: Was für ein Jahr · Teil 3/8",
+   "englishTitle": "Angela Merkel, Neujahrsansprache, 31.12.2020",
+   "topic": "speeches",
+   "difficulty": "advanced",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Neujahrsansprache der Bundeskanzlerin zum Jahreswechsel 2020/21, 31.12.2020. Seite: https://www.bundesregierung.de/breg-de/suche/merkel-neujahrsansprache-2020-1833774 · Video: https://video.bundesregierung.de/2021/12/31/xh88mj-20201231-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 12,
+   "maxScore": 895,
+   "createdAt": "2026-12-08T11:32:0003.000Z",
+   "series": {
+    "id": "merkel-neujahr-2021",
+    "title": "Merkel: Was für ein Jahr",
+    "speaker": "Angela Merkel",
+    "date": "31.12.2020",
+    "part": 3,
+    "parts": 8
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Verschwörungstheorien sind nicht nur unwahr und gefährlich,",
+    "englishTranslation": "Conspiracy theories are not only false and dangerous,",
+    "startTime": 0,
+    "endTime": 4259,
+    "words": [
+     {
+      "german": "Verschwörungstheorien",
+      "english": "",
+      "startTime": 0,
+      "endTime": 1561
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 1561,
+      "endTime": 1917
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 1917,
+      "endTime": 2341
+     },
+     {
+      "german": "nur",
+      "english": "",
+      "startTime": 2341,
+      "endTime": 2626
+     },
+     {
+      "german": "unwahr",
+      "english": "",
+      "startTime": 2626,
+      "endTime": 3123
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3123,
+      "endTime": 3406
+     },
+     {
+      "german": "gefährlich,",
+      "english": "",
+      "startTime": 3406,
+      "endTime": 4259
+     }
+    ],
+    "source": {
+     "start": 120.583,
+     "end": 124.842
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "sie sind auch zynisch und grausam diesen Menschen gegenüber. 2020 war bestimmt von Sorge und Ungewissheit.",
+    "englishTranslation": "they are also cynical and cruel to these people. 2020 was characterized by worry and uncertainty.",
+    "startTime": 0,
+    "endTime": 9070,
+    "words": [
+     {
+      "german": "sie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 278
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 278,
+      "endTime": 623
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 623,
+      "endTime": 971
+     },
+     {
+      "german": "zynisch",
+      "english": "",
+      "startTime": 971,
+      "endTime": 1525
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1525,
+      "endTime": 1804
+     },
+     {
+      "german": "grausam",
+      "english": "",
+      "startTime": 1804,
+      "endTime": 2358
+     },
+     {
+      "german": "diesen",
+      "english": "",
+      "startTime": 2358,
+      "endTime": 2844
+     },
+     {
+      "german": "Menschen",
+      "english": "",
+      "startTime": 2844,
+      "endTime": 3469
+     },
+     {
+      "german": "gegenüber.",
+      "english": "",
+      "startTime": 3469,
+      "endTime": 4232
+     },
+     {
+      "german": "2020",
+      "english": "",
+      "startTime": 5202,
+      "endTime": 5622
+     },
+     {
+      "german": "war",
+      "english": "",
+      "startTime": 5622,
+      "endTime": 5958
+     },
+     {
+      "german": "bestimmt",
+      "english": "",
+      "startTime": 5958,
+      "endTime": 6715
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 6715,
+      "endTime": 7052
+     },
+     {
+      "german": "Sorge",
+      "english": "",
+      "startTime": 7052,
+      "endTime": 7555
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 7555,
+      "endTime": 7893
+     },
+     {
+      "german": "Ungewissheit.",
+      "english": "",
+      "startTime": 7893,
+      "endTime": 9070
+     }
+    ],
+    "source": {
+     "start": 124.842,
+     "end": 133.912
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Zugleich war es aber auch ein Jahr, in dem so viele über sich hinausgewachsen sind,",
+    "englishTranslation": "Yet at the same time it was also a year in which so many rose above themselves,",
+    "startTime": 0,
+    "endTime": 5354,
+    "words": [
+     {
+      "german": "Zugleich",
+      "english": "",
+      "startTime": 0,
+      "endTime": 561
+     },
+     {
+      "german": "war",
+      "english": "",
+      "startTime": 561,
+      "endTime": 811
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 811,
+      "endTime": 998
+     },
+     {
+      "german": "aber",
+      "english": "",
+      "startTime": 998,
+      "endTime": 1311
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 1311,
+      "endTime": 1622
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 1622,
+      "endTime": 1871
+     },
+     {
+      "german": "Jahr,",
+      "english": "",
+      "startTime": 1871,
+      "endTime": 2246
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2246,
+      "endTime": 2424
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 2424,
+      "endTime": 2662
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 2662,
+      "endTime": 2840
+     },
+     {
+      "german": "viele",
+      "english": "",
+      "startTime": 2840,
+      "endTime": 3195
+     },
+     {
+      "german": "über",
+      "english": "",
+      "startTime": 3195,
+      "endTime": 3492
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 3492,
+      "endTime": 3788
+     },
+     {
+      "german": "hinausgewachsen",
+      "english": "",
+      "startTime": 3788,
+      "endTime": 4738
+     },
+     {
+      "german": "sind,",
+      "english": "",
+      "startTime": 4738,
+      "endTime": 5093
+     }
+    ],
+    "source": {
+     "start": 133.912,
+     "end": 139.267
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "ohne das an die große Glocke zu hängen.",
+    "englishTranslation": "without making a big fuss about it.",
+    "startTime": 0,
+    "endTime": 2272,
+    "words": [
+     {
+      "german": "ohne",
+      "english": "",
+      "startTime": 0,
+      "endTime": 283
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 283,
+      "endTime": 510
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 510,
+      "endTime": 682
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 682,
+      "endTime": 908
+     },
+     {
+      "german": "große",
+      "english": "",
+      "startTime": 908,
+      "endTime": 1250
+     },
+     {
+      "german": "Glocke",
+      "english": "",
+      "startTime": 1250,
+      "endTime": 1647
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 1647,
+      "endTime": 1818
+     },
+     {
+      "german": "hängen.",
+      "english": "",
+      "startTime": 1818,
+      "endTime": 2272
+     }
+    ],
+    "source": {
+     "start": 139.267,
+     "end": 141.54
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Das beweisen uns die Ärztinnen, Ärzte und Pflegekräfte in Krankenhäusern, Pflegeheimen und anderen Einrichtungen.",
+    "englishTranslation": "The doctors and nurses in hospitals, care homes and other facilities prove this to us.",
+    "startTime": 0,
+    "endTime": 7600,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 0,
+      "endTime": 277
+     },
+     {
+      "german": "beweisen",
+      "english": "",
+      "startTime": 277,
+      "endTime": 902
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 902,
+      "endTime": 1179
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1179,
+      "endTime": 1457
+     },
+     {
+      "german": "Ärztinnen,",
+      "english": "",
+      "startTime": 1457,
+      "endTime": 2219
+     },
+     {
+      "german": "Ärzte",
+      "english": "",
+      "startTime": 2219,
+      "endTime": 2586
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2586,
+      "endTime": 2829
+     },
+     {
+      "german": "Pflegekräfte",
+      "english": "",
+      "startTime": 2829,
+      "endTime": 3621
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3621,
+      "endTime": 3804
+     },
+     {
+      "german": "Krankenhäusern,",
+      "english": "",
+      "startTime": 3804,
+      "endTime": 4778
+     },
+     {
+      "german": "Pflegeheimen",
+      "english": "",
+      "startTime": 5067,
+      "endTime": 5891
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 5891,
+      "endTime": 6144
+     },
+     {
+      "german": "anderen",
+      "english": "",
+      "startTime": 6144,
+      "endTime": 6651
+     },
+     {
+      "german": "Einrichtungen.",
+      "english": "",
+      "startTime": 6651,
+      "endTime": 7600
+     }
+    ],
+    "source": {
+     "start": 141.54,
+     "end": 149.141
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Das zeigt sich bei den Mitarbeitern der Gesundheitsämter,",
+    "englishTranslation": "This is evident among the employees of the health authorities,",
+    "startTime": 0,
+    "endTime": 3395,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 0,
+      "endTime": 234
+     },
+     {
+      "german": "zeigt",
+      "english": "",
+      "startTime": 234,
+      "endTime": 585
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 585,
+      "endTime": 878
+     },
+     {
+      "german": "bei",
+      "english": "",
+      "startTime": 878,
+      "endTime": 1111
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 1111,
+      "endTime": 1346
+     },
+     {
+      "german": "Mitarbeitern",
+      "english": "",
+      "startTime": 1346,
+      "endTime": 2106
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2106,
+      "endTime": 2341
+     },
+     {
+      "german": "Gesundheitsämter,",
+      "english": "",
+      "startTime": 2341,
+      "endTime": 3395
+     }
+    ],
+    "source": {
+     "start": 149.141,
+     "end": 152.536
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "die so plötzlich ins Zentrum des Kampfes gegen das Virus gerückt sind.",
+    "englishTranslation": "who suddenly found themselves at the center of the fight against the virus.",
+    "startTime": 0,
+    "endTime": 4258,
+    "words": [
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 222
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 222,
+      "endTime": 388
+     },
+     {
+      "german": "plötzlich",
+      "english": "",
+      "startTime": 388,
+      "endTime": 943
+     },
+     {
+      "german": "ins",
+      "english": "",
+      "startTime": 943,
+      "endTime": 1164
+     },
+     {
+      "german": "Zentrum",
+      "english": "",
+      "startTime": 1164,
+      "endTime": 1608
+     },
+     {
+      "german": "des",
+      "english": "",
+      "startTime": 1608,
+      "endTime": 1830
+     },
+     {
+      "german": "Kampfes",
+      "english": "",
+      "startTime": 1830,
+      "endTime": 2274
+     },
+     {
+      "german": "gegen",
+      "english": "",
+      "startTime": 2274,
+      "endTime": 2670
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 2670,
+      "endTime": 2935
+     },
+     {
+      "german": "Virus",
+      "english": "",
+      "startTime": 2935,
+      "endTime": 3331
+     },
+     {
+      "german": "gerückt",
+      "english": "",
+      "startTime": 3331,
+      "endTime": 3860
+     },
+     {
+      "german": "sind.",
+      "english": "",
+      "startTime": 3860,
+      "endTime": 4258
+     }
+    ],
+    "source": {
+     "start": 152.536,
+     "end": 156.794
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Das sehen wir an der Einsatzfreude unserer Bundeswehr, die an allen Ecken und Enden Unterstützung leistet.",
+    "englishTranslation": "We see it in the dedication of our Bundeswehr, which provides support in every corner.",
+    "startTime": 0,
+    "endTime": 6854,
+    "words": [
+     {
+      "german": "Das",
+      "english": "",
+      "startTime": 0,
+      "endTime": 225
+     },
+     {
+      "german": "sehen",
+      "english": "",
+      "startTime": 225,
+      "endTime": 564
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 564,
+      "endTime": 790
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 790,
+      "endTime": 960
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 960,
+      "endTime": 1186
+     },
+     {
+      "german": "Einsatzfreude",
+      "english": "",
+      "startTime": 1186,
+      "endTime": 1977
+     },
+     {
+      "german": "unserer",
+      "english": "",
+      "startTime": 1977,
+      "endTime": 2429
+     },
+     {
+      "german": "Bundeswehr,",
+      "english": "",
+      "startTime": 2429,
+      "endTime": 3107
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 3395,
+      "endTime": 3634
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 3634,
+      "endTime": 3814
+     },
+     {
+      "german": "allen",
+      "english": "",
+      "startTime": 3814,
+      "endTime": 4173
+     },
+     {
+      "german": "Ecken",
+      "english": "",
+      "startTime": 4173,
+      "endTime": 4531
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4531,
+      "endTime": 4770
+     },
+     {
+      "german": "Enden",
+      "english": "",
+      "startTime": 4770,
+      "endTime": 5129
+     },
+     {
+      "german": "Unterstützung",
+      "english": "",
+      "startTime": 5129,
+      "endTime": 5966
+     },
+     {
+      "german": "leistet.",
+      "english": "",
+      "startTime": 5966,
+      "endTime": 6504
+     }
+    ],
+    "source": {
+     "start": 156.794,
+     "end": 163.649
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Unzählige Menschen haben dazu beigetragen, dass unser Leben trotz Pandemie weiter möglich war:",
+    "englishTranslation": "Countless people have contributed to making our lives possible despite the pandemic:",
+    "startTime": 0,
+    "endTime": 6474,
+    "words": [
+     {
+      "german": "Unzählige",
+      "english": "",
+      "startTime": 199,
+      "endTime": 735
+     },
+     {
+      "german": "Menschen",
+      "english": "",
+      "startTime": 735,
+      "endTime": 1217
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 1217,
+      "endTime": 1538
+     },
+     {
+      "german": "dazu",
+      "english": "",
+      "startTime": 1538,
+      "endTime": 1806
+     },
+     {
+      "german": "beigetragen,",
+      "english": "",
+      "startTime": 1806,
+      "endTime": 2502
+     },
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 2791,
+      "endTime": 3145
+     },
+     {
+      "german": "unser",
+      "english": "",
+      "startTime": 3145,
+      "endTime": 3570
+     },
+     {
+      "german": "Leben",
+      "english": "",
+      "startTime": 3570,
+      "endTime": 3995
+     },
+     {
+      "german": "trotz",
+      "english": "",
+      "startTime": 3995,
+      "endTime": 4420
+     },
+     {
+      "german": "Pandemie",
+      "english": "",
+      "startTime": 4420,
+      "endTime": 5057
+     },
+     {
+      "german": "weiter",
+      "english": "",
+      "startTime": 5057,
+      "endTime": 5553
+     },
+     {
+      "german": "möglich",
+      "english": "",
+      "startTime": 5553,
+      "endTime": 6120
+     },
+     {
+      "german": "war:",
+      "english": "",
+      "startTime": 6120,
+      "endTime": 6474
+     }
+    ],
+    "source": {
+     "start": 164.033,
+     "end": 170.508
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "in den Supermärkten und im Gütertransport,",
+    "englishTranslation": "in the supermarkets and in freight transport,",
+    "startTime": 0,
+    "endTime": 2820,
+    "words": [
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 0,
+      "endTime": 197
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 197,
+      "endTime": 459
+     },
+     {
+      "german": "Supermärkten",
+      "english": "",
+      "startTime": 459,
+      "endTime": 1311
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1311,
+      "endTime": 1574
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 1574,
+      "endTime": 1770
+     },
+     {
+      "german": "Gütertransport,",
+      "english": "",
+      "startTime": 1770,
+      "endTime": 2820
+     }
+    ],
+    "source": {
+     "start": 170.508,
+     "end": 173.329
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "in den Postfilialen, in Bussen und Bahnen, auf den Polizeiwachen,",
+    "englishTranslation": "in post offices, in buses and trains, at police stations,",
+    "startTime": 0,
+    "endTime": 4551,
+    "words": [
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 0,
+      "endTime": 215
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 215,
+      "endTime": 501
+     },
+     {
+      "german": "Postfilialen,",
+      "english": "",
+      "startTime": 501,
+      "endTime": 1504
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1504,
+      "endTime": 1719
+     },
+     {
+      "german": "Bussen",
+      "english": "",
+      "startTime": 1719,
+      "endTime": 2221
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2221,
+      "endTime": 2507
+     },
+     {
+      "german": "Bahnen,",
+      "english": "",
+      "startTime": 2507,
+      "endTime": 3080
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 3080,
+      "endTime": 3336
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 3336,
+      "endTime": 3592
+     },
+     {
+      "german": "Polizeiwachen,",
+      "english": "",
+      "startTime": 3592,
+      "endTime": 4551
+     }
+    ],
+    "source": {
+     "start": 173.329,
+     "end": 177.881
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-03",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "in den Schulen und Kitas, in den Kirchen, in den Redaktionen.",
+    "englishTranslation": "in schools and daycare centers, in churches, in newsrooms.",
+    "startTime": 0,
+    "endTime": 4834,
+    "words": [
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 0,
+      "endTime": 192
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 192,
+      "endTime": 448
+     },
+     {
+      "german": "Schulen",
+      "english": "",
+      "startTime": 448,
+      "endTime": 959
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 959,
+      "endTime": 1215
+     },
+     {
+      "german": "Kitas,",
+      "english": "",
+      "startTime": 1215,
+      "endTime": 1663
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1663,
+      "endTime": 1897
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 1897,
+      "endTime": 2211
+     },
+     {
+      "german": "Kirchen,",
+      "english": "",
+      "startTime": 2211,
+      "endTime": 2917
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2917,
+      "endTime": 3151
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 3151,
+      "endTime": 3465
+     },
+     {
+      "german": "Redaktionen.",
+      "english": "",
+      "startTime": 3465,
+      "endTime": 4484
+     }
+    ],
+    "source": {
+     "start": 177.881,
+     "end": 182.715
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-neujahr-2021-04",
+   "sk": "META",
+   "id": "merkel-neujahr-2021-04",
+   "title": "Merkel: Was für ein Jahr · Teil 4/8",
+   "englishTitle": "Angela Merkel, Neujahrsansprache, 31.12.2020",
+   "topic": "speeches",
+   "difficulty": "advanced",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Neujahrsansprache der Bundeskanzlerin zum Jahreswechsel 2020/21, 31.12.2020. Seite: https://www.bundesregierung.de/breg-de/suche/merkel-neujahrsansprache-2020-1833774 · Video: https://video.bundesregierung.de/2021/12/31/xh88mj-20201231-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 11,
+   "maxScore": 805,
+   "createdAt": "2026-12-08T11:32:0004.000Z",
+   "series": {
+    "id": "merkel-neujahr-2021",
+    "title": "Merkel: Was für ein Jahr",
+    "speaker": "Angela Merkel",
+    "date": "31.12.2020",
+    "part": 4,
+    "parts": 8
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Ich bin auch immer wieder dankbar dafür,",
+    "englishTranslation": "I am also repeatedly grateful for",
+    "startTime": 0,
+    "endTime": 2502,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 199,
+      "endTime": 396
+     },
+     {
+      "german": "bin",
+      "english": "",
+      "startTime": 396,
+      "endTime": 592
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 592,
+      "endTime": 838
+     },
+     {
+      "german": "immer",
+      "english": "",
+      "startTime": 838,
+      "endTime": 1133
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 1133,
+      "endTime": 1477
+     },
+     {
+      "german": "dankbar",
+      "english": "",
+      "startTime": 1477,
+      "endTime": 1870
+     },
+     {
+      "german": "dafür,",
+      "english": "",
+      "startTime": 1870,
+      "endTime": 2214
+     }
+    ],
+    "source": {
+     "start": 183.283,
+     "end": 185.786
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "wie diszipliniert die allermeisten Menschen ihre Masken tragen, wie sie sich um Abstand bemühen.",
+    "englishTranslation": "how disciplined the vast majority of people wear their masks, how they strive to maintain distance.",
+    "startTime": 0,
+    "endTime": 5668,
+    "words": [
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 211
+     },
+     {
+      "german": "diszipliniert",
+      "english": "",
+      "startTime": 211,
+      "endTime": 955
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 955,
+      "endTime": 1167
+     },
+     {
+      "german": "allermeisten",
+      "english": "",
+      "startTime": 1167,
+      "endTime": 1856
+     },
+     {
+      "german": "Menschen",
+      "english": "",
+      "startTime": 1856,
+      "endTime": 2334
+     },
+     {
+      "german": "ihre",
+      "english": "",
+      "startTime": 2334,
+      "endTime": 2598
+     },
+     {
+      "german": "Masken",
+      "english": "",
+      "startTime": 2598,
+      "endTime": 2971
+     },
+     {
+      "german": "tragen,",
+      "english": "",
+      "startTime": 2971,
+      "endTime": 3395
+     },
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 3395,
+      "endTime": 3635
+     },
+     {
+      "german": "sie",
+      "english": "",
+      "startTime": 3635,
+      "endTime": 3876
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 3876,
+      "endTime": 4176
+     },
+     {
+      "german": "um",
+      "english": "",
+      "startTime": 4176,
+      "endTime": 4358
+     },
+     {
+      "german": "Abstand",
+      "english": "",
+      "startTime": 4358,
+      "endTime": 4838
+     },
+     {
+      "german": "bemühen.",
+      "english": "",
+      "startTime": 4838,
+      "endTime": 5381
+     }
+    ],
+    "source": {
+     "start": 185.786,
+     "end": 191.454
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Darin drückt sich für mich aus, was ein Leben in einer menschenfreundlichen Gesellschaft erst möglich macht:",
+    "englishTranslation": "In this I see expressed what makes life in a humane society possible in the first place:",
+    "startTime": 0,
+    "endTime": 6399,
+    "words": [
+     {
+      "german": "Darin",
+      "english": "",
+      "startTime": 0,
+      "endTime": 425
+     },
+     {
+      "german": "drückt",
+      "english": "",
+      "startTime": 425,
+      "endTime": 923
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 923,
+      "endTime": 1277
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 1277,
+      "endTime": 1561
+     },
+     {
+      "german": "mich",
+      "english": "",
+      "startTime": 1561,
+      "endTime": 1915
+     },
+     {
+      "german": "aus,",
+      "english": "",
+      "startTime": 1915,
+      "endTime": 2270
+     },
+     {
+      "german": "was",
+      "english": "",
+      "startTime": 2270,
+      "endTime": 2554
+     },
+     {
+      "german": "ein",
+      "english": "",
+      "startTime": 2554,
+      "endTime": 2838
+     },
+     {
+      "german": "Leben",
+      "english": "",
+      "startTime": 2838,
+      "endTime": 3264
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3264,
+      "endTime": 3413
+     },
+     {
+      "german": "einer",
+      "english": "",
+      "startTime": 3413,
+      "endTime": 3712
+     },
+     {
+      "german": "menschenfreundlichen",
+      "english": "",
+      "startTime": 3712,
+      "endTime": 4757
+     },
+     {
+      "german": "Gesellschaft",
+      "english": "",
+      "startTime": 4757,
+      "endTime": 5403
+     },
+     {
+      "german": "erst",
+      "english": "",
+      "startTime": 5403,
+      "endTime": 5652
+     },
+     {
+      "german": "möglich",
+      "english": "",
+      "startTime": 5652,
+      "endTime": 6050
+     },
+     {
+      "german": "macht:",
+      "english": "",
+      "startTime": 6050,
+      "endTime": 6399
+     }
+    ],
+    "source": {
+     "start": 191.454,
+     "end": 197.853
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Rücksichtnahme auf andere, die Einsicht, sich selbst auch einmal zurückzunehmen, das Bewusstsein von Gemeinsinn.",
+    "englishTranslation": "consideration for others, the insight to sometimes step back oneself, the awareness of common good.",
+    "startTime": 0,
+    "endTime": 7976,
+    "words": [
+     {
+      "german": "Rücksichtnahme",
+      "english": "",
+      "startTime": 0,
+      "endTime": 1137
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 1137,
+      "endTime": 1441
+     },
+     {
+      "german": "andere,",
+      "english": "",
+      "startTime": 1441,
+      "endTime": 2046
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2046,
+      "endTime": 2350
+     },
+     {
+      "german": "Einsicht,",
+      "english": "",
+      "startTime": 2350,
+      "endTime": 3108
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 3108,
+      "endTime": 3393
+     },
+     {
+      "german": "selbst",
+      "english": "",
+      "startTime": 3393,
+      "endTime": 3790
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 3790,
+      "endTime": 4074
+     },
+     {
+      "german": "einmal",
+      "english": "",
+      "startTime": 4074,
+      "endTime": 4472
+     },
+     {
+      "german": "zurückzunehmen,",
+      "english": "",
+      "startTime": 4472,
+      "endTime": 5382
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 5643,
+      "endTime": 5890
+     },
+     {
+      "german": "Bewusstsein",
+      "english": "",
+      "startTime": 5890,
+      "endTime": 6634
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 6634,
+      "endTime": 6882
+     },
+     {
+      "german": "Gemeinsinn.",
+      "english": "",
+      "startTime": 6882,
+      "endTime": 7626
+     }
+    ],
+    "source": {
+     "start": 197.853,
+     "end": 205.83
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Diese Haltung von Millionen von Mitbürgern hat uns auf unserem bisherigen Weg durch die Pandemie manches erspart.",
+    "englishTranslation": "This attitude of millions of my fellow citizens has spared us much on our path through the pandemic so far.",
+    "startTime": 0,
+    "endTime": 6912,
+    "words": [
+     {
+      "german": "Diese",
+      "english": "",
+      "startTime": 199,
+      "endTime": 542
+     },
+     {
+      "german": "Haltung",
+      "english": "",
+      "startTime": 542,
+      "endTime": 998
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 998,
+      "endTime": 1227
+     },
+     {
+      "german": "Millionen",
+      "english": "",
+      "startTime": 1227,
+      "endTime": 1798
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 1798,
+      "endTime": 2026
+     },
+     {
+      "german": "Mitbürgern",
+      "english": "",
+      "startTime": 2026,
+      "endTime": 2653
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 2653,
+      "endTime": 2877
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 2877,
+      "endTime": 3100
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 3100,
+      "endTime": 3324
+     },
+     {
+      "german": "unserem",
+      "english": "",
+      "startTime": 3324,
+      "endTime": 3772
+     },
+     {
+      "german": "bisherigen",
+      "english": "",
+      "startTime": 3772,
+      "endTime": 4388
+     },
+     {
+      "german": "Weg",
+      "english": "",
+      "startTime": 4388,
+      "endTime": 4611
+     },
+     {
+      "german": "durch",
+      "english": "",
+      "startTime": 4611,
+      "endTime": 4947
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 4947,
+      "endTime": 5170
+     },
+     {
+      "german": "Pandemie",
+      "english": "",
+      "startTime": 5170,
+      "endTime": 5674
+     },
+     {
+      "german": "manches",
+      "english": "",
+      "startTime": 5674,
+      "endTime": 6121
+     },
+     {
+      "german": "erspart.",
+      "english": "",
+      "startTime": 6121,
+      "endTime": 6625
+     }
+    ],
+    "source": {
+     "start": 206.137,
+     "end": 213.049
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Sie wird auch im kommenden Jahr nötig sein.",
+    "englishTranslation": "It will also be needed in the coming year.",
+    "startTime": 0,
+    "endTime": 3171,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 257
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 257,
+      "endTime": 576
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 576,
+      "endTime": 897
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 897,
+      "endTime": 1090
+     },
+     {
+      "german": "kommenden",
+      "english": "",
+      "startTime": 1090,
+      "endTime": 1731
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 1731,
+      "endTime": 2051
+     },
+     {
+      "german": "nötig",
+      "english": "",
+      "startTime": 2051,
+      "endTime": 2436
+     },
+     {
+      "german": "sein.",
+      "english": "",
+      "startTime": 2436,
+      "endTime": 2822
+     }
+    ],
+    "source": {
+     "start": 213.049,
+     "end": 216.221
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Was lässt mich hoffen?",
+    "englishTranslation": "What gives me hope?",
+    "startTime": 0,
+    "endTime": 2084,
+    "words": [
+     {
+      "german": "Was",
+      "english": "",
+      "startTime": 199,
+      "endTime": 527
+     },
+     {
+      "german": "lässt",
+      "english": "",
+      "startTime": 527,
+      "endTime": 1019
+     },
+     {
+      "german": "mich",
+      "english": "",
+      "startTime": 1019,
+      "endTime": 1428
+     },
+     {
+      "german": "hoffen?",
+      "english": "",
+      "startTime": 1428,
+      "endTime": 2084
+     }
+    ],
+    "source": {
+     "start": 216.528,
+     "end": 218.613
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Seit wenigen Tagen hat die Hoffnung Gesichter: Es sind die Gesichter der ersten Geimpften,",
+    "englishTranslation": "For the past few days, hope has had faces: the faces of those first vaccinated,",
+    "startTime": 0,
+    "endTime": 6503,
+    "words": [
+     {
+      "german": "Seit",
+      "english": "",
+      "startTime": 0,
+      "endTime": 360
+     },
+     {
+      "german": "wenigen",
+      "english": "",
+      "startTime": 360,
+      "endTime": 938
+     },
+     {
+      "german": "Tagen",
+      "english": "",
+      "startTime": 938,
+      "endTime": 1372
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 1372,
+      "endTime": 1661
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1661,
+      "endTime": 1949
+     },
+     {
+      "german": "Hoffnung",
+      "english": "",
+      "startTime": 1949,
+      "endTime": 2599
+     },
+     {
+      "german": "Gesichter:",
+      "english": "",
+      "startTime": 2599,
+      "endTime": 3395
+     },
+     {
+      "german": "Es",
+      "english": "",
+      "startTime": 3395,
+      "endTime": 3606
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 3606,
+      "endTime": 3960
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 3960,
+      "endTime": 4242
+     },
+     {
+      "german": "Gesichter",
+      "english": "",
+      "startTime": 4242,
+      "endTime": 4949
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 4949,
+      "endTime": 5231
+     },
+     {
+      "german": "ersten",
+      "english": "",
+      "startTime": 5231,
+      "endTime": 5727
+     },
+     {
+      "german": "Geimpften,",
+      "english": "",
+      "startTime": 5727,
+      "endTime": 6503
+     }
+    ],
+    "source": {
+     "start": 218.613,
+     "end": 225.117
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "der ganz Alten und ihrer Pfleger und Pflegerinnen,",
+    "englishTranslation": "the very elderly and their caregivers,",
+    "startTime": 0,
+    "endTime": 2847,
+    "words": [
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 0,
+      "endTime": 223
+     },
+     {
+      "german": "ganz",
+      "english": "",
+      "startTime": 223,
+      "endTime": 502
+     },
+     {
+      "german": "Alten",
+      "english": "",
+      "startTime": 502,
+      "endTime": 837
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 837,
+      "endTime": 1061
+     },
+     {
+      "german": "ihrer",
+      "english": "",
+      "startTime": 1061,
+      "endTime": 1396
+     },
+     {
+      "german": "Pfleger",
+      "english": "",
+      "startTime": 1396,
+      "endTime": 1842
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1842,
+      "endTime": 2064
+     },
+     {
+      "german": "Pflegerinnen,",
+      "english": "",
+      "startTime": 2064,
+      "endTime": 2847
+     }
+    ],
+    "source": {
+     "start": 225.117,
+     "end": 227.964
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "des medizinischen Personals auf den Intensivstationen - nicht nur bei uns,",
+    "englishTranslation": "the medical staff in intensive care units - not just here with us,",
+    "startTime": 0,
+    "endTime": 4806,
+    "words": [
+     {
+      "german": "des",
+      "english": "",
+      "startTime": 0,
+      "endTime": 252
+     },
+     {
+      "german": "medizinischen",
+      "english": "",
+      "startTime": 252,
+      "endTime": 1132
+     },
+     {
+      "german": "Personals",
+      "english": "",
+      "startTime": 1132,
+      "endTime": 1760
+     },
+     {
+      "german": "auf",
+      "english": "",
+      "startTime": 1760,
+      "endTime": 2013
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 2013,
+      "endTime": 2265
+     },
+     {
+      "german": "Intensivstationen",
+      "english": "",
+      "startTime": 2265,
+      "endTime": 3396
+     },
+     {
+      "german": "-",
+      "english": "",
+      "startTime": 3396,
+      "endTime": 3531
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 3531,
+      "endTime": 3933
+     },
+     {
+      "german": "nur",
+      "english": "",
+      "startTime": 3933,
+      "endTime": 4203
+     },
+     {
+      "german": "bei",
+      "english": "",
+      "startTime": 4203,
+      "endTime": 4471
+     },
+     {
+      "german": "uns,",
+      "english": "",
+      "startTime": 4471,
+      "endTime": 4806
+     }
+    ],
+    "source": {
+     "start": 227.964,
+     "end": 232.771
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-04",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "sondern in allen europäischen und vielen anderen Ländern.",
+    "englishTranslation": "but in all European countries and many others around the world.",
+    "startTime": 0,
+    "endTime": 3971,
+    "words": [
+     {
+      "german": "sondern",
+      "english": "",
+      "startTime": 0,
+      "endTime": 508
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 508,
+      "endTime": 699
+     },
+     {
+      "german": "allen",
+      "english": "",
+      "startTime": 699,
+      "endTime": 1080
+     },
+     {
+      "german": "europäischen",
+      "english": "",
+      "startTime": 1080,
+      "endTime": 1905
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1905,
+      "endTime": 2159
+     },
+     {
+      "german": "vielen",
+      "english": "",
+      "startTime": 2159,
+      "endTime": 2604
+     },
+     {
+      "german": "anderen",
+      "english": "",
+      "startTime": 2604,
+      "endTime": 3112
+     },
+     {
+      "german": "Ländern.",
+      "english": "",
+      "startTime": 3112,
+      "endTime": 3683
+     }
+    ],
+    "source": {
+     "start": 232.771,
+     "end": 236.742
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-neujahr-2021-05",
+   "sk": "META",
+   "id": "merkel-neujahr-2021-05",
+   "title": "Merkel: Was für ein Jahr · Teil 5/8",
+   "englishTitle": "Angela Merkel, Neujahrsansprache, 31.12.2020",
+   "topic": "speeches",
+   "difficulty": "advanced",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Neujahrsansprache der Bundeskanzlerin zum Jahreswechsel 2020/21, 31.12.2020. Seite: https://www.bundesregierung.de/breg-de/suche/merkel-neujahrsansprache-2020-1833774 · Video: https://video.bundesregierung.de/2021/12/31/xh88mj-20201231-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 840,
+   "createdAt": "2026-12-08T11:32:0005.000Z",
+   "series": {
+    "id": "merkel-neujahr-2021",
+    "title": "Merkel: Was für ein Jahr",
+    "speaker": "Angela Merkel",
+    "date": "31.12.2020",
+    "part": 5,
+    "parts": 8
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Tagtäglich werden es mehr, schrittweise werden andere Alters- und Berufsgruppen dazukommen – und dann alle, die es möchten.",
+    "englishTranslation": "Every day there are more, and gradually other age groups and professions will join them – and then everyone who wants to.",
+    "startTime": 0,
+    "endTime": 9045,
+    "words": [
+     {
+      "german": "Tagtäglich",
+      "english": "",
+      "startTime": 0,
+      "endTime": 915
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 915,
+      "endTime": 1497
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 1497,
+      "endTime": 1747
+     },
+     {
+      "german": "mehr,",
+      "english": "",
+      "startTime": 1747,
+      "endTime": 2246
+     },
+     {
+      "german": "schrittweise",
+      "english": "",
+      "startTime": 2533,
+      "endTime": 3281
+     },
+     {
+      "german": "werden",
+      "english": "",
+      "startTime": 3281,
+      "endTime": 3683
+     },
+     {
+      "german": "andere",
+      "english": "",
+      "startTime": 3683,
+      "endTime": 4087
+     },
+     {
+      "german": "Alters-",
+      "english": "",
+      "startTime": 4087,
+      "endTime": 4546
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4546,
+      "endTime": 4777
+     },
+     {
+      "german": "Berufsgruppen",
+      "english": "",
+      "startTime": 4777,
+      "endTime": 5582
+     },
+     {
+      "german": "dazukommen",
+      "english": "",
+      "startTime": 5582,
+      "endTime": 6216
+     },
+     {
+      "german": "–",
+      "english": "",
+      "startTime": 6216,
+      "endTime": 6370
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 6370,
+      "endTime": 6677
+     },
+     {
+      "german": "dann",
+      "english": "",
+      "startTime": 6677,
+      "endTime": 7061
+     },
+     {
+      "german": "alle,",
+      "english": "",
+      "startTime": 7061,
+      "endTime": 7521
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 7521,
+      "endTime": 7829
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 7829,
+      "endTime": 8058
+     },
+     {
+      "german": "möchten.",
+      "english": "",
+      "startTime": 8058,
+      "endTime": 8750
+     }
+    ],
+    "source": {
+     "start": 236.742,
+     "end": 245.787
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Auch ich werde mich impfen lassen, wenn ich an der Reihe bin.",
+    "englishTranslation": "I too will be vaccinated when it's my turn.",
+    "startTime": 0,
+    "endTime": 3639,
+    "words": [
+     {
+      "german": "Auch",
+      "english": "",
+      "startTime": 0,
+      "endTime": 264
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 264,
+      "endTime": 477
+     },
+     {
+      "german": "werde",
+      "english": "",
+      "startTime": 477,
+      "endTime": 795
+     },
+     {
+      "german": "mich",
+      "english": "",
+      "startTime": 795,
+      "endTime": 1061
+     },
+     {
+      "german": "impfen",
+      "english": "",
+      "startTime": 1061,
+      "endTime": 1432
+     },
+     {
+      "german": "lassen,",
+      "english": "",
+      "startTime": 1432,
+      "endTime": 1856
+     },
+     {
+      "german": "wenn",
+      "english": "",
+      "startTime": 1856,
+      "endTime": 2122
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 2122,
+      "endTime": 2335
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 2335,
+      "endTime": 2494
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2494,
+      "endTime": 2705
+     },
+     {
+      "german": "Reihe",
+      "english": "",
+      "startTime": 2705,
+      "endTime": 3025
+     },
+     {
+      "german": "bin.",
+      "english": "",
+      "startTime": 3025,
+      "endTime": 3289
+     }
+    ],
+    "source": {
+     "start": 245.787,
+     "end": 249.427
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Hoffen lassen mich auch die Wissenschaftler - weltweit, aber gerade auch bei uns in Deutschland.",
+    "englishTranslation": "Scientists give me hope as well - worldwide, but especially here in Germany too.",
+    "startTime": 0,
+    "endTime": 6341,
+    "words": [
+     {
+      "german": "Hoffen",
+      "english": "",
+      "startTime": 199,
+      "endTime": 647
+     },
+     {
+      "german": "lassen",
+      "english": "",
+      "startTime": 647,
+      "endTime": 1094
+     },
+     {
+      "german": "mich",
+      "english": "",
+      "startTime": 1094,
+      "endTime": 1414
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 1414,
+      "endTime": 1734
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1734,
+      "endTime": 1990
+     },
+     {
+      "german": "Wissenschaftler",
+      "english": "",
+      "startTime": 1990,
+      "endTime": 3014
+     },
+     {
+      "german": "-",
+      "english": "",
+      "startTime": 3014,
+      "endTime": 3141
+     },
+     {
+      "german": "weltweit,",
+      "english": "",
+      "startTime": 3141,
+      "endTime": 3781
+     },
+     {
+      "german": "aber",
+      "english": "",
+      "startTime": 3781,
+      "endTime": 4093
+     },
+     {
+      "german": "gerade",
+      "english": "",
+      "startTime": 4093,
+      "endTime": 4531
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 4531,
+      "endTime": 4842
+     },
+     {
+      "german": "bei",
+      "english": "",
+      "startTime": 4842,
+      "endTime": 5092
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 5092,
+      "endTime": 5342
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 5342,
+      "endTime": 5530
+     },
+     {
+      "german": "Deutschland.",
+      "english": "",
+      "startTime": 5530,
+      "endTime": 6341
+     }
+    ],
+    "source": {
+     "start": 250.108,
+     "end": 256.45
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Der erste verlässliche Coronatest wurde hier entwickelt - und nun auch",
+    "englishTranslation": "The first reliable coronavirus test was developed here - and now also",
+    "startTime": 0,
+    "endTime": 4408,
+    "words": [
+     {
+      "german": "Der",
+      "english": "",
+      "startTime": 0,
+      "endTime": 263
+     },
+     {
+      "german": "erste",
+      "english": "",
+      "startTime": 263,
+      "endTime": 657
+     },
+     {
+      "german": "verlässliche",
+      "english": "",
+      "startTime": 657,
+      "endTime": 1512
+     },
+     {
+      "german": "Coronatest",
+      "english": "",
+      "startTime": 1512,
+      "endTime": 2235
+     },
+     {
+      "german": "wurde",
+      "english": "",
+      "startTime": 2235,
+      "endTime": 2629
+     },
+     {
+      "german": "hier",
+      "english": "",
+      "startTime": 2629,
+      "endTime": 2959
+     },
+     {
+      "german": "entwickelt",
+      "english": "",
+      "startTime": 2959,
+      "endTime": 3682
+     },
+     {
+      "german": "-",
+      "english": "",
+      "startTime": 3682,
+      "endTime": 3778
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3778,
+      "endTime": 3973
+     },
+     {
+      "german": "nun",
+      "english": "",
+      "startTime": 3973,
+      "endTime": 4167
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 4167,
+      "endTime": 4408
+     }
+    ],
+    "source": {
+     "start": 256.45,
+     "end": 260.859
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "der erste in Europa und vielen Ländern der Welt zugelassene Impfstoff.",
+    "englishTranslation": "the first vaccine approved in Europe and many countries of the world.",
+    "startTime": 0,
+    "endTime": 4078,
+    "words": [
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 0,
+      "endTime": 194
+     },
+     {
+      "german": "erste",
+      "english": "",
+      "startTime": 194,
+      "endTime": 485
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 485,
+      "endTime": 631
+     },
+     {
+      "german": "Europa",
+      "english": "",
+      "startTime": 631,
+      "endTime": 970
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1232,
+      "endTime": 1455
+     },
+     {
+      "german": "vielen",
+      "english": "",
+      "startTime": 1455,
+      "endTime": 1846
+     },
+     {
+      "german": "Ländern",
+      "english": "",
+      "startTime": 1846,
+      "endTime": 2292
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2292,
+      "endTime": 2515
+     },
+     {
+      "german": "Welt",
+      "english": "",
+      "startTime": 2515,
+      "endTime": 2795
+     },
+     {
+      "german": "zugelassene",
+      "english": "",
+      "startTime": 2795,
+      "endTime": 3463
+     },
+     {
+      "german": "Impfstoff.",
+      "english": "",
+      "startTime": 3463,
+      "endTime": 4078
+     }
+    ],
+    "source": {
+     "start": 260.859,
+     "end": 264.937
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Er ist aus der Forschungsarbeit eines deutschen Unternehmens hervorgegangen und wird jetzt als deutsch-amerikanische Koproduktion hergestellt.",
+    "englishTranslation": "It emerged from the research work of a German company and is now being produced as a German-American joint venture.",
+    "startTime": 0,
+    "endTime": 9283,
+    "words": [
+     {
+      "german": "Er",
+      "english": "",
+      "startTime": 0,
+      "endTime": 200
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 200,
+      "endTime": 467
+     },
+     {
+      "german": "aus",
+      "english": "",
+      "startTime": 467,
+      "endTime": 735
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 735,
+      "endTime": 1002
+     },
+     {
+      "german": "Forschungsarbeit",
+      "english": "",
+      "startTime": 1002,
+      "endTime": 2139
+     },
+     {
+      "german": "eines",
+      "english": "",
+      "startTime": 2139,
+      "endTime": 2455
+     },
+     {
+      "german": "deutschen",
+      "english": "",
+      "startTime": 2455,
+      "endTime": 2983
+     },
+     {
+      "german": "Unternehmens",
+      "english": "",
+      "startTime": 2983,
+      "endTime": 3668
+     },
+     {
+      "german": "hervorgegangen",
+      "english": "",
+      "startTime": 3668,
+      "endTime": 4459
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4459,
+      "endTime": 4670
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 4670,
+      "endTime": 4933
+     },
+     {
+      "german": "jetzt",
+      "english": "",
+      "startTime": 4933,
+      "endTime": 5250
+     },
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 5536,
+      "endTime": 5798
+     },
+     {
+      "german": "deutsch-amerikanische",
+      "english": "",
+      "startTime": 5798,
+      "endTime": 7235
+     },
+     {
+      "german": "Koproduktion",
+      "english": "",
+      "startTime": 7235,
+      "endTime": 8084
+     },
+     {
+      "german": "hergestellt.",
+      "english": "",
+      "startTime": 8084,
+      "endTime": 8932
+     }
+    ],
+    "source": {
+     "start": 264.937,
+     "end": 274.22
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Die Gründer Ugur Sahin und Özlem Türeci aus Mainz haben mir erzählt,",
+    "englishTranslation": "The founders Ugur Sahin and Özlem Türeci from Mainz told me",
+    "startTime": 0,
+    "endTime": 4685,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 199,
+      "endTime": 483
+     },
+     {
+      "german": "Gründer",
+      "english": "",
+      "startTime": 483,
+      "endTime": 1052
+     },
+     {
+      "german": "Ugur",
+      "english": "",
+      "startTime": 1052,
+      "endTime": 1406
+     },
+     {
+      "german": "Sahin",
+      "english": "",
+      "startTime": 1406,
+      "endTime": 1834
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1834,
+      "endTime": 2117
+     },
+     {
+      "german": "Özlem",
+      "english": "",
+      "startTime": 2117,
+      "endTime": 2543
+     },
+     {
+      "german": "Türeci",
+      "english": "",
+      "startTime": 2543,
+      "endTime": 3040
+     },
+     {
+      "german": "aus",
+      "english": "",
+      "startTime": 3040,
+      "endTime": 3268
+     },
+     {
+      "german": "Mainz",
+      "english": "",
+      "startTime": 3268,
+      "endTime": 3608
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 3608,
+      "endTime": 3947
+     },
+     {
+      "german": "mir",
+      "english": "",
+      "startTime": 3947,
+      "endTime": 4175
+     },
+     {
+      "german": "erzählt,",
+      "english": "",
+      "startTime": 4175,
+      "endTime": 4685
+     }
+    ],
+    "source": {
+     "start": 274.683,
+     "end": 279.368
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "dass Menschen aus 60 Nationen in ihrem Unternehmen arbeiten.",
+    "englishTranslation": "that people from 60 nations work in their company.",
+    "startTime": 0,
+    "endTime": 4646,
+    "words": [
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 0,
+      "endTime": 352
+     },
+     {
+      "german": "Menschen",
+      "english": "",
+      "startTime": 352,
+      "endTime": 985
+     },
+     {
+      "german": "aus",
+      "english": "",
+      "startTime": 985,
+      "endTime": 1268
+     },
+     {
+      "german": "60",
+      "english": "",
+      "startTime": 1268,
+      "endTime": 1478
+     },
+     {
+      "german": "Nationen",
+      "english": "",
+      "startTime": 1478,
+      "endTime": 2112
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 2112,
+      "endTime": 2324
+     },
+     {
+      "german": "ihrem",
+      "english": "",
+      "startTime": 2324,
+      "endTime": 2747
+     },
+     {
+      "german": "Unternehmen",
+      "english": "",
+      "startTime": 2747,
+      "endTime": 3591
+     },
+     {
+      "german": "arbeiten.",
+      "english": "",
+      "startTime": 3591,
+      "endTime": 4295
+     }
+    ],
+    "source": {
+     "start": 279.368,
+     "end": 284.014
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Nichts könnte besser zeigen, dass es die europäische und internationale Zusammenarbeit,",
+    "englishTranslation": "Nothing could better show that it is European and international cooperation,",
+    "startTime": 0,
+    "endTime": 5848,
+    "words": [
+     {
+      "german": "Nichts",
+      "english": "",
+      "startTime": 199,
+      "endTime": 604
+     },
+     {
+      "german": "könnte",
+      "english": "",
+      "startTime": 604,
+      "endTime": 1010
+     },
+     {
+      "german": "besser",
+      "english": "",
+      "startTime": 1010,
+      "endTime": 1415
+     },
+     {
+      "german": "zeigen,",
+      "english": "",
+      "startTime": 1415,
+      "endTime": 1878
+     },
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 1878,
+      "endTime": 2190
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 2190,
+      "endTime": 2377
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2377,
+      "endTime": 2627
+     },
+     {
+      "german": "europäische",
+      "english": "",
+      "startTime": 2627,
+      "endTime": 3377
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3377,
+      "endTime": 3625
+     },
+     {
+      "german": "internationale",
+      "english": "",
+      "startTime": 3625,
+      "endTime": 4562
+     },
+     {
+      "german": "Zusammenarbeit,",
+      "english": "",
+      "startTime": 4562,
+      "endTime": 5560
+     }
+    ],
+    "source": {
+     "start": 284.033,
+     "end": 289.882
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "dass es die Kraft der Vielfalt ist, die den Fortschritt bringt.",
+    "englishTranslation": "that it is the power of diversity that brings progress.",
+    "startTime": 0,
+    "endTime": 4608,
+    "words": [
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 0,
+      "endTime": 332
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 332,
+      "endTime": 531
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 531,
+      "endTime": 798
+     },
+     {
+      "german": "Kraft",
+      "english": "",
+      "startTime": 798,
+      "endTime": 1197
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1197,
+      "endTime": 1463
+     },
+     {
+      "german": "Vielfalt",
+      "english": "",
+      "startTime": 1463,
+      "endTime": 2062
+     },
+     {
+      "german": "ist,",
+      "english": "",
+      "startTime": 2062,
+      "endTime": 2394
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2394,
+      "endTime": 2661
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 2661,
+      "endTime": 2927
+     },
+     {
+      "german": "Fortschritt",
+      "english": "",
+      "startTime": 2927,
+      "endTime": 3725
+     },
+     {
+      "german": "bringt.",
+      "english": "",
+      "startTime": 3725,
+      "endTime": 4257
+     }
+    ],
+    "source": {
+     "start": 289.882,
+     "end": 294.49
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-neujahr-2021-06",
+   "sk": "META",
+   "id": "merkel-neujahr-2021-06",
+   "title": "Merkel: Was für ein Jahr · Teil 6/8",
+   "englishTitle": "Angela Merkel, Neujahrsansprache, 31.12.2020",
+   "topic": "speeches",
+   "difficulty": "advanced",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Neujahrsansprache der Bundeskanzlerin zum Jahreswechsel 2020/21, 31.12.2020. Seite: https://www.bundesregierung.de/breg-de/suche/merkel-neujahrsansprache-2020-1833774 · Video: https://video.bundesregierung.de/2021/12/31/xh88mj-20201231-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 11,
+   "maxScore": 713,
+   "createdAt": "2026-12-08T11:32:0006.000Z",
+   "series": {
+    "id": "merkel-neujahr-2021",
+    "title": "Merkel: Was für ein Jahr",
+    "speaker": "Angela Merkel",
+    "date": "31.12.2020",
+    "part": 6,
+    "parts": 8
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Die Aufgaben, vor die die Pandemie uns stellt, bleiben gewaltig.",
+    "englishTranslation": "The challenges that the pandemic poses to us remain enormous.",
+    "startTime": 0,
+    "endTime": 4906,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 199,
+      "endTime": 490
+     },
+     {
+      "german": "Aufgaben,",
+      "english": "",
+      "startTime": 490,
+      "endTime": 1213
+     },
+     {
+      "german": "vor",
+      "english": "",
+      "startTime": 1213,
+      "endTime": 1502
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1502,
+      "endTime": 1793
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1793,
+      "endTime": 2082
+     },
+     {
+      "german": "Pandemie",
+      "english": "",
+      "startTime": 2082,
+      "endTime": 2735
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 2735,
+      "endTime": 3024
+     },
+     {
+      "german": "stellt,",
+      "english": "",
+      "startTime": 3024,
+      "endTime": 3603
+     },
+     {
+      "german": "bleiben",
+      "english": "",
+      "startTime": 3603,
+      "endTime": 4182
+     },
+     {
+      "german": "gewaltig.",
+      "english": "",
+      "startTime": 4182,
+      "endTime": 4906
+     }
+    ],
+    "source": {
+     "start": 294.509,
+     "end": 299.416
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Bei vielen Gewerbetreibenden, Arbeitnehmern, Solo-Selbstständigen und Künstlern herrschen Unsicherheit, ja Existenzangst.",
+    "englishTranslation": "Among many business owners, employees, independent contractors, and artists, there is uncertainty, indeed existential fear.",
+    "startTime": 0,
+    "endTime": 8750,
+    "words": [
+     {
+      "german": "Bei",
+      "english": "",
+      "startTime": 0,
+      "endTime": 250
+     },
+     {
+      "german": "vielen",
+      "english": "",
+      "startTime": 250,
+      "endTime": 689
+     },
+     {
+      "german": "Gewerbetreibenden,",
+      "english": "",
+      "startTime": 689,
+      "endTime": 1881
+     },
+     {
+      "german": "Arbeitnehmern,",
+      "english": "",
+      "startTime": 1881,
+      "endTime": 2821
+     },
+     {
+      "german": "Solo-Selbstständigen",
+      "english": "",
+      "startTime": 2821,
+      "endTime": 4184
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 4184,
+      "endTime": 4444
+     },
+     {
+      "german": "Künstlern",
+      "english": "",
+      "startTime": 4444,
+      "endTime": 5093
+     },
+     {
+      "german": "herrschen",
+      "english": "",
+      "startTime": 5093,
+      "endTime": 5901
+     },
+     {
+      "german": "Unsicherheit,",
+      "english": "",
+      "startTime": 5901,
+      "endTime": 7033
+     },
+     {
+      "german": "ja",
+      "english": "",
+      "startTime": 7033,
+      "endTime": 7276
+     },
+     {
+      "german": "Existenzangst.",
+      "english": "",
+      "startTime": 7276,
+      "endTime": 8488
+     }
+    ],
+    "source": {
+     "start": 299.416,
+     "end": 308.167
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Die Bundesregierung hat sie in dieser ganz unverschuldeten Notlage nicht allein gelassen.",
+    "englishTranslation": "The Federal Government has not left them alone in this wholly undeserved crisis.",
+    "startTime": 0,
+    "endTime": 5381,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 205
+     },
+     {
+      "german": "Bundesregierung",
+      "english": "",
+      "startTime": 205,
+      "endTime": 1026
+     },
+     {
+      "german": "hat",
+      "english": "",
+      "startTime": 1026,
+      "endTime": 1231
+     },
+     {
+      "german": "sie",
+      "english": "",
+      "startTime": 1231,
+      "endTime": 1436
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1436,
+      "endTime": 1627
+     },
+     {
+      "german": "dieser",
+      "english": "",
+      "startTime": 1627,
+      "endTime": 2072
+     },
+     {
+      "german": "ganz",
+      "english": "",
+      "startTime": 2072,
+      "endTime": 2390
+     },
+     {
+      "german": "unverschuldeten",
+      "english": "",
+      "startTime": 2390,
+      "endTime": 3408
+     },
+     {
+      "german": "Notlage",
+      "english": "",
+      "startTime": 3408,
+      "endTime": 3918
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 3918,
+      "endTime": 4299
+     },
+     {
+      "german": "allein",
+      "english": "",
+      "startTime": 4299,
+      "endTime": 4745
+     },
+     {
+      "german": "gelassen.",
+      "english": "",
+      "startTime": 4745,
+      "endTime": 5381
+     }
+    ],
+    "source": {
+     "start": 308.167,
+     "end": 313.548
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Staatliche Unterstützung in nie dagewesener Höhe hilft.",
+    "englishTranslation": "State support on an unprecedented scale is helping.",
+    "startTime": 0,
+    "endTime": 4257,
+    "words": [
+     {
+      "german": "Staatliche",
+      "english": "",
+      "startTime": 0,
+      "endTime": 779
+     },
+     {
+      "german": "Unterstützung",
+      "english": "",
+      "startTime": 779,
+      "endTime": 1771
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 1771,
+      "endTime": 1985
+     },
+     {
+      "german": "nie",
+      "english": "",
+      "startTime": 1985,
+      "endTime": 2269
+     },
+     {
+      "german": "dagewesener",
+      "english": "",
+      "startTime": 2269,
+      "endTime": 3118
+     },
+     {
+      "german": "Höhe",
+      "english": "",
+      "startTime": 3118,
+      "endTime": 3473
+     },
+     {
+      "german": "hilft.",
+      "english": "",
+      "startTime": 3473,
+      "endTime": 3969
+     }
+    ],
+    "source": {
+     "start": 313.548,
+     "end": 317.806
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Verbesserte Kurzarbeitsregeln greifen.",
+    "englishTranslation": "Improved short-time work regulations are taking effect.",
+    "startTime": 0,
+    "endTime": 2821,
+    "words": [
+     {
+      "german": "Verbesserte",
+      "english": "",
+      "startTime": 0,
+      "endTime": 867
+     },
+     {
+      "german": "Kurzarbeitsregeln",
+      "english": "",
+      "startTime": 867,
+      "endTime": 2170
+     },
+     {
+      "german": "greifen.",
+      "english": "",
+      "startTime": 2170,
+      "endTime": 2821
+     }
+    ],
+    "source": {
+     "start": 317.806,
+     "end": 320.627
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Arbeitsplätze können so bewahrt werden.",
+    "englishTranslation": "Jobs can be preserved this way.",
+    "startTime": 0,
+    "endTime": 3198,
+    "words": [
+     {
+      "german": "Arbeitsplätze",
+      "english": "",
+      "startTime": 0,
+      "endTime": 997
+     },
+     {
+      "german": "können",
+      "english": "",
+      "startTime": 997,
+      "endTime": 1495
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 1495,
+      "endTime": 1709
+     },
+     {
+      "german": "bewahrt",
+      "english": "",
+      "startTime": 1709,
+      "endTime": 2277
+     },
+     {
+      "german": "werden.",
+      "english": "",
+      "startTime": 2277,
+      "endTime": 2848
+     }
+    ],
+    "source": {
+     "start": 320.627,
+     "end": 323.825
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Ist also auch im neuen Jahr alles Corona?",
+    "englishTranslation": "So is everything about Corona in the new year?",
+    "startTime": 0,
+    "endTime": 3233,
+    "words": [
+     {
+      "german": "Ist",
+      "english": "",
+      "startTime": 199,
+      "endTime": 489
+     },
+     {
+      "german": "also",
+      "english": "",
+      "startTime": 489,
+      "endTime": 850
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 850,
+      "endTime": 1211
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 1211,
+      "endTime": 1427
+     },
+     {
+      "german": "neuen",
+      "english": "",
+      "startTime": 1427,
+      "endTime": 1860
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 1860,
+      "endTime": 2221
+     },
+     {
+      "german": "alles",
+      "english": "",
+      "startTime": 2221,
+      "endTime": 2655
+     },
+     {
+      "german": "Corona?",
+      "english": "",
+      "startTime": 2655,
+      "endTime": 3233
+     }
+    ],
+    "source": {
+     "start": 324.106,
+     "end": 327.339
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Nein, und das war es auch im alten nicht.",
+    "englishTranslation": "No, and it wasn't in the old year either.",
+    "startTime": 0,
+    "endTime": 3108,
+    "words": [
+     {
+      "german": "Nein,",
+      "english": "",
+      "startTime": 0,
+      "endTime": 444
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 444,
+      "endTime": 740
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 740,
+      "endTime": 1036
+     },
+     {
+      "german": "war",
+      "english": "",
+      "startTime": 1036,
+      "endTime": 1331
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 1331,
+      "endTime": 1555
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 1555,
+      "endTime": 1925
+     },
+     {
+      "german": "im",
+      "english": "",
+      "startTime": 1925,
+      "endTime": 2146
+     },
+     {
+      "german": "alten",
+      "english": "",
+      "startTime": 2146,
+      "endTime": 2591
+     },
+     {
+      "german": "nicht.",
+      "english": "",
+      "startTime": 2591,
+      "endTime": 3108
+     }
+    ],
+    "source": {
+     "start": 327.339,
+     "end": 330.448
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Nicht erst seit Beginn der Pandemie verändert sich die Welt, in der wir leben, rasant und grundlegend.",
+    "englishTranslation": "The world we live in has been changing rapidly and fundamentally, not just since the pandemic began.",
+    "startTime": 0,
+    "endTime": 6504,
+    "words": [
+     {
+      "german": "Nicht",
+      "english": "",
+      "startTime": 0,
+      "endTime": 334
+     },
+     {
+      "german": "erst",
+      "english": "",
+      "startTime": 334,
+      "endTime": 612
+     },
+     {
+      "german": "seit",
+      "english": "",
+      "startTime": 612,
+      "endTime": 891
+     },
+     {
+      "german": "Beginn",
+      "english": "",
+      "startTime": 891,
+      "endTime": 1280
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 1280,
+      "endTime": 1503
+     },
+     {
+      "german": "Pandemie",
+      "english": "",
+      "startTime": 1503,
+      "endTime": 2004
+     },
+     {
+      "german": "verändert",
+      "english": "",
+      "startTime": 2004,
+      "endTime": 2561
+     },
+     {
+      "german": "sich",
+      "english": "",
+      "startTime": 2561,
+      "endTime": 2838
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2838,
+      "endTime": 3062
+     },
+     {
+      "german": "Welt,",
+      "english": "",
+      "startTime": 3062,
+      "endTime": 3396
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3396,
+      "endTime": 3598
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 3598,
+      "endTime": 3866
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 3866,
+      "endTime": 4135
+     },
+     {
+      "german": "leben,",
+      "english": "",
+      "startTime": 4135,
+      "endTime": 4605
+     },
+     {
+      "german": "rasant",
+      "english": "",
+      "startTime": 4605,
+      "endTime": 5076
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 5076,
+      "endTime": 5345
+     },
+     {
+      "german": "grundlegend.",
+      "english": "",
+      "startTime": 5345,
+      "endTime": 6218
+     }
+    ],
+    "source": {
+     "start": 330.448,
+     "end": 336.953
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Umso wichtiger ist es, dass Deutschland mit all seiner Kraft",
+    "englishTranslation": "All the more important then is that Germany with all its strength",
+    "startTime": 0,
+    "endTime": 3970,
+    "words": [
+     {
+      "german": "Umso",
+      "english": "",
+      "startTime": 0,
+      "endTime": 325
+     },
+     {
+      "german": "wichtiger",
+      "english": "",
+      "startTime": 325,
+      "endTime": 975
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 975,
+      "endTime": 1237
+     },
+     {
+      "german": "es,",
+      "english": "",
+      "startTime": 1237,
+      "endTime": 1497
+     },
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 1497,
+      "endTime": 1822
+     },
+     {
+      "german": "Deutschland",
+      "english": "",
+      "startTime": 1822,
+      "endTime": 2603
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 2603,
+      "endTime": 2864
+     },
+     {
+      "german": "all",
+      "english": "",
+      "startTime": 2864,
+      "endTime": 3124
+     },
+     {
+      "german": "seiner",
+      "english": "",
+      "startTime": 3124,
+      "endTime": 3580
+     },
+     {
+      "german": "Kraft",
+      "english": "",
+      "startTime": 3580,
+      "endTime": 3970
+     }
+    ],
+    "source": {
+     "start": 336.953,
+     "end": 340.923
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-06",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "und seiner Kreativität mutige Ideen für die Zukunft entwickelt.",
+    "englishTranslation": "and its creativity develops bold ideas for the future.",
+    "startTime": 0,
+    "endTime": 4519,
+    "words": [
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 281
+     },
+     {
+      "german": "seiner",
+      "english": "",
+      "startTime": 281,
+      "endTime": 776
+     },
+     {
+      "german": "Kreativität",
+      "english": "",
+      "startTime": 776,
+      "endTime": 1624
+     },
+     {
+      "german": "mutige",
+      "english": "",
+      "startTime": 1624,
+      "endTime": 2117
+     },
+     {
+      "german": "Ideen",
+      "english": "",
+      "startTime": 2117,
+      "endTime": 2541
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 2541,
+      "endTime": 2824
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 2824,
+      "endTime": 3106
+     },
+     {
+      "german": "Zukunft",
+      "english": "",
+      "startTime": 3106,
+      "endTime": 3672
+     },
+     {
+      "german": "entwickelt.",
+      "english": "",
+      "startTime": 3672,
+      "endTime": 4519
+     }
+    ],
+    "source": {
+     "start": 340.923,
+     "end": 345.442
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-neujahr-2021-07",
+   "sk": "META",
+   "id": "merkel-neujahr-2021-07",
+   "title": "Merkel: Was für ein Jahr · Teil 7/8",
+   "englishTitle": "Angela Merkel, Neujahrsansprache, 31.12.2020",
+   "topic": "speeches",
+   "difficulty": "advanced",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Neujahrsansprache der Bundeskanzlerin zum Jahreswechsel 2020/21, 31.12.2020. Seite: https://www.bundesregierung.de/breg-de/suche/merkel-neujahrsansprache-2020-1833774 · Video: https://video.bundesregierung.de/2021/12/31/xh88mj-20201231-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 11,
+   "maxScore": 772,
+   "createdAt": "2026-12-08T11:32:0007.000Z",
+   "series": {
+    "id": "merkel-neujahr-2021",
+    "title": "Merkel: Was für ein Jahr",
+    "speaker": "Angela Merkel",
+    "date": "31.12.2020",
+    "part": 7,
+    "parts": 8
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Dass unser Wirtschaften, unsere Mobilität, unser Leben klimaschonend wird.",
+    "englishTranslation": "That our economy, our mobility, our lives become climate-friendly.",
+    "startTime": 0,
+    "endTime": 5382,
+    "words": [
+     {
+      "german": "Dass",
+      "english": "",
+      "startTime": 0,
+      "endTime": 361
+     },
+     {
+      "german": "unser",
+      "english": "",
+      "startTime": 361,
+      "endTime": 795
+     },
+     {
+      "german": "Wirtschaften,",
+      "english": "",
+      "startTime": 795,
+      "endTime": 1807
+     },
+     {
+      "german": "unsere",
+      "english": "",
+      "startTime": 1807,
+      "endTime": 2313
+     },
+     {
+      "german": "Mobilität,",
+      "english": "",
+      "startTime": 2313,
+      "endTime": 3110
+     },
+     {
+      "german": "unser",
+      "english": "",
+      "startTime": 3110,
+      "endTime": 3536
+     },
+     {
+      "german": "Leben",
+      "english": "",
+      "startTime": 3536,
+      "endTime": 3961
+     },
+     {
+      "german": "klimaschonend",
+      "english": "",
+      "startTime": 3961,
+      "endTime": 4956
+     },
+     {
+      "german": "wird.",
+      "english": "",
+      "startTime": 4956,
+      "endTime": 5382
+     }
+    ],
+    "source": {
+     "start": 345.442,
+     "end": 350.824
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Dass alle Menschen in Deutschland von gleichwertigen Lebensverhältnissen und echter Bildungsgerechtigkeit profitieren können.",
+    "englishTranslation": "That all people in Germany can benefit from equal living conditions and genuine educational justice.",
+    "startTime": 0,
+    "endTime": 7429,
+    "words": [
+     {
+      "german": "Dass",
+      "english": "",
+      "startTime": 0,
+      "endTime": 250
+     },
+     {
+      "german": "alle",
+      "english": "",
+      "startTime": 250,
+      "endTime": 498
+     },
+     {
+      "german": "Menschen",
+      "english": "",
+      "startTime": 498,
+      "endTime": 947
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 947,
+      "endTime": 1098
+     },
+     {
+      "german": "Deutschland",
+      "english": "",
+      "startTime": 1098,
+      "endTime": 1697
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 1697,
+      "endTime": 1901
+     },
+     {
+      "german": "gleichwertigen",
+      "english": "",
+      "startTime": 1901,
+      "endTime": 2664
+     },
+     {
+      "german": "Lebensverhältnissen",
+      "english": "",
+      "startTime": 2664,
+      "endTime": 3683
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3971,
+      "endTime": 4205
+     },
+     {
+      "german": "echter",
+      "english": "",
+      "startTime": 4205,
+      "endTime": 4615
+     },
+     {
+      "german": "Bildungsgerechtigkeit",
+      "english": "",
+      "startTime": 4615,
+      "endTime": 5906
+     },
+     {
+      "german": "profitieren",
+      "english": "",
+      "startTime": 5906,
+      "endTime": 6610
+     },
+     {
+      "german": "können.",
+      "english": "",
+      "startTime": 6610,
+      "endTime": 7079
+     }
+    ],
+    "source": {
+     "start": 350.824,
+     "end": 358.253
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Dass wir uns auch mit Europa besser behaupten in der globalisierten, digitalisierten Welt.",
+    "englishTranslation": "That we also assert ourselves better with Europe in a globalized, digitalized world.",
+    "startTime": 0,
+    "endTime": 6586,
+    "words": [
+     {
+      "german": "Dass",
+      "english": "",
+      "startTime": 199,
+      "endTime": 486
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 486,
+      "endTime": 715
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 715,
+      "endTime": 945
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 945,
+      "endTime": 1232
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 1232,
+      "endTime": 1461
+     },
+     {
+      "german": "Europa",
+      "english": "",
+      "startTime": 1461,
+      "endTime": 1863
+     },
+     {
+      "german": "besser",
+      "english": "",
+      "startTime": 1863,
+      "endTime": 2264
+     },
+     {
+      "german": "behaupten",
+      "english": "",
+      "startTime": 2264,
+      "endTime": 2838
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3126,
+      "endTime": 3333
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 3333,
+      "endTime": 3610
+     },
+     {
+      "german": "globalisierten,",
+      "english": "",
+      "startTime": 3610,
+      "endTime": 4715
+     },
+     {
+      "german": "digitalisierten",
+      "english": "",
+      "startTime": 4715,
+      "endTime": 5820
+     },
+     {
+      "german": "Welt.",
+      "english": "",
+      "startTime": 5820,
+      "endTime": 6235
+     }
+    ],
+    "source": {
+     "start": 358.46,
+     "end": 365.046
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Liebe Mitbürgerinnen, liebe Mitbürger, diese Tage und Wochen,",
+    "englishTranslation": "Dear fellow citizens,",
+    "startTime": 0,
+    "endTime": 3971,
+    "words": [
+     {
+      "german": "Liebe",
+      "english": "",
+      "startTime": 199,
+      "endTime": 533
+     },
+     {
+      "german": "Mitbürgerinnen,",
+      "english": "",
+      "startTime": 533,
+      "endTime": 1423
+     },
+     {
+      "german": "liebe",
+      "english": "",
+      "startTime": 1423,
+      "endTime": 1757
+     },
+     {
+      "german": "Mitbürger,",
+      "english": "",
+      "startTime": 1757,
+      "endTime": 2370
+     },
+     {
+      "german": "diese",
+      "english": "",
+      "startTime": 2370,
+      "endTime": 2788
+     },
+     {
+      "german": "Tage",
+      "english": "",
+      "startTime": 2788,
+      "endTime": 3136
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 3136,
+      "endTime": 3415
+     },
+     {
+      "german": "Wochen,",
+      "english": "",
+      "startTime": 3415,
+      "endTime": 3971
+     }
+    ],
+    "source": {
+     "start": 365.726,
+     "end": 369.698
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "da gibt es nichts zu beschönigen, sind schwere Zeiten für unser Land.",
+    "englishTranslation": "these days and weeks, let there be no sugarcoating, are difficult times for our country.",
+    "startTime": 0,
+    "endTime": 4929,
+    "words": [
+     {
+      "german": "da",
+      "english": "",
+      "startTime": 0,
+      "endTime": 209
+     },
+     {
+      "german": "gibt",
+      "english": "",
+      "startTime": 209,
+      "endTime": 557
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 557,
+      "endTime": 766
+     },
+     {
+      "german": "nichts",
+      "english": "",
+      "startTime": 766,
+      "endTime": 1254
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 1254,
+      "endTime": 1463
+     },
+     {
+      "german": "beschönigen,",
+      "english": "",
+      "startTime": 1463,
+      "endTime": 2369
+     },
+     {
+      "german": "sind",
+      "english": "",
+      "startTime": 2656,
+      "endTime": 2972
+     },
+     {
+      "german": "schwere",
+      "english": "",
+      "startTime": 2972,
+      "endTime": 3477
+     },
+     {
+      "german": "Zeiten",
+      "english": "",
+      "startTime": 3477,
+      "endTime": 3919
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 3919,
+      "endTime": 4171
+     },
+     {
+      "german": "unser",
+      "english": "",
+      "startTime": 4171,
+      "endTime": 4550
+     },
+     {
+      "german": "Land.",
+      "english": "",
+      "startTime": 4550,
+      "endTime": 4929
+     }
+    ],
+    "source": {
+     "start": 369.698,
+     "end": 374.627
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Und so wird es auch noch eine ganze Weile bleiben.",
+    "englishTranslation": "And it will remain so for quite some time to come.",
+    "startTime": 0,
+    "endTime": 3396,
+    "words": [
+     {
+      "german": "Und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 265
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 265,
+      "endTime": 466
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 466,
+      "endTime": 798
+     },
+     {
+      "german": "es",
+      "english": "",
+      "startTime": 798,
+      "endTime": 998
+     },
+     {
+      "german": "auch",
+      "english": "",
+      "startTime": 998,
+      "endTime": 1331
+     },
+     {
+      "german": "noch",
+      "english": "",
+      "startTime": 1331,
+      "endTime": 1664
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 1664,
+      "endTime": 1997
+     },
+     {
+      "german": "ganze",
+      "english": "",
+      "startTime": 1997,
+      "endTime": 2397
+     },
+     {
+      "german": "Weile",
+      "english": "",
+      "startTime": 2397,
+      "endTime": 2798
+     },
+     {
+      "german": "bleiben.",
+      "english": "",
+      "startTime": 2798,
+      "endTime": 3396
+     }
+    ],
+    "source": {
+     "start": 374.627,
+     "end": 378.024
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Es wird noch eine ganze Zeit an uns allen liegen, wie wir durch diese Pandemie kommen.",
+    "englishTranslation": "It will continue to depend on all of us how we get through this pandemic.",
+    "startTime": 0,
+    "endTime": 5641,
+    "words": [
+     {
+      "german": "Es",
+      "english": "",
+      "startTime": 0,
+      "endTime": 204
+     },
+     {
+      "german": "wird",
+      "english": "",
+      "startTime": 204,
+      "endTime": 543
+     },
+     {
+      "german": "noch",
+      "english": "",
+      "startTime": 543,
+      "endTime": 882
+     },
+     {
+      "german": "eine",
+      "english": "",
+      "startTime": 882,
+      "endTime": 1223
+     },
+     {
+      "german": "ganze",
+      "english": "",
+      "startTime": 1223,
+      "endTime": 1629
+     },
+     {
+      "german": "Zeit",
+      "english": "",
+      "startTime": 1629,
+      "endTime": 1970
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 1970,
+      "endTime": 2173
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 2173,
+      "endTime": 2444
+     },
+     {
+      "german": "allen",
+      "english": "",
+      "startTime": 2444,
+      "endTime": 2853
+     },
+     {
+      "german": "liegen,",
+      "english": "",
+      "startTime": 2853,
+      "endTime": 3396
+     },
+     {
+      "german": "wie",
+      "english": "",
+      "startTime": 3656,
+      "endTime": 3841
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 3841,
+      "endTime": 4024
+     },
+     {
+      "german": "durch",
+      "english": "",
+      "startTime": 4024,
+      "endTime": 4298
+     },
+     {
+      "german": "diese",
+      "english": "",
+      "startTime": 4298,
+      "endTime": 4574
+     },
+     {
+      "german": "Pandemie",
+      "english": "",
+      "startTime": 4574,
+      "endTime": 4988
+     },
+     {
+      "german": "kommen.",
+      "english": "",
+      "startTime": 4988,
+      "endTime": 5355
+     }
+    ],
+    "source": {
+     "start": 378.024,
+     "end": 383.665
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Der Winter ist und bleibt hart.",
+    "englishTranslation": "The winter is and remains hard.",
+    "startTime": 0,
+    "endTime": 3108,
+    "words": [
+     {
+      "german": "Der",
+      "english": "",
+      "startTime": 0,
+      "endTime": 388
+     },
+     {
+      "german": "Winter",
+      "english": "",
+      "startTime": 388,
+      "endTime": 1068
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 1068,
+      "endTime": 1456
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1456,
+      "endTime": 1846
+     },
+     {
+      "german": "bleibt",
+      "english": "",
+      "startTime": 1846,
+      "endTime": 2525
+     },
+     {
+      "german": "hart.",
+      "english": "",
+      "startTime": 2525,
+      "endTime": 3108
+     }
+    ],
+    "source": {
+     "start": 383.665,
+     "end": 386.774
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Wir wissen ja, was wir dem Virus entgegensetzen können.",
+    "englishTranslation": "We know what we can set against this virus.",
+    "startTime": 0,
+    "endTime": 3396,
+    "words": [
+     {
+      "german": "Wir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 242
+     },
+     {
+      "german": "wissen",
+      "english": "",
+      "startTime": 242,
+      "endTime": 666
+     },
+     {
+      "german": "ja,",
+      "english": "",
+      "startTime": 666,
+      "endTime": 910
+     },
+     {
+      "german": "was",
+      "english": "",
+      "startTime": 910,
+      "endTime": 1151
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 1151,
+      "endTime": 1394
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 1394,
+      "endTime": 1637
+     },
+     {
+      "german": "Virus",
+      "english": "",
+      "startTime": 1637,
+      "endTime": 2000
+     },
+     {
+      "german": "entgegensetzen",
+      "english": "",
+      "startTime": 2000,
+      "endTime": 2911
+     },
+     {
+      "german": "können.",
+      "english": "",
+      "startTime": 2911,
+      "endTime": 3396
+     }
+    ],
+    "source": {
+     "start": 386.774,
+     "end": 390.17
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Die neben dem Impfstoff wirksamsten Mittel haben wir selbst in der Hand,",
+    "englishTranslation": "The most effective means, besides the vaccine, are in our own hands,",
+    "startTime": 0,
+    "endTime": 4258,
+    "words": [
+     {
+      "german": "Die",
+      "english": "",
+      "startTime": 0,
+      "endTime": 237
+     },
+     {
+      "german": "neben",
+      "english": "",
+      "startTime": 237,
+      "endTime": 596
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 596,
+      "endTime": 834
+     },
+     {
+      "german": "Impfstoff",
+      "english": "",
+      "startTime": 834,
+      "endTime": 1428
+     },
+     {
+      "german": "wirksamsten",
+      "english": "",
+      "startTime": 1428,
+      "endTime": 2144
+     },
+     {
+      "german": "Mittel",
+      "english": "",
+      "startTime": 2144,
+      "endTime": 2560
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 2847,
+      "endTime": 3129
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 3129,
+      "endTime": 3317
+     },
+     {
+      "german": "selbst",
+      "english": "",
+      "startTime": 3317,
+      "endTime": 3647
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 3647,
+      "endTime": 3788
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 3788,
+      "endTime": 3976
+     },
+     {
+      "german": "Hand,",
+      "english": "",
+      "startTime": 3976,
+      "endTime": 4258
+     }
+    ],
+    "source": {
+     "start": 390.17,
+     "end": 394.429
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-07",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "indem wir uns an die Regeln halten, jeder und jede von uns.",
+    "englishTranslation": "by all of us adhering to the rules, each and every one of us.",
+    "startTime": 0,
+    "endTime": 3683,
+    "words": [
+     {
+      "german": "indem",
+      "english": "",
+      "startTime": 0,
+      "endTime": 368
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 368,
+      "endTime": 614
+     },
+     {
+      "german": "uns",
+      "english": "",
+      "startTime": 614,
+      "endTime": 859
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 859,
+      "endTime": 1044
+     },
+     {
+      "german": "die",
+      "english": "",
+      "startTime": 1044,
+      "endTime": 1289
+     },
+     {
+      "german": "Regeln",
+      "english": "",
+      "startTime": 1289,
+      "endTime": 1719
+     },
+     {
+      "german": "halten,",
+      "english": "",
+      "startTime": 1719,
+      "endTime": 2210
+     },
+     {
+      "german": "jeder",
+      "english": "",
+      "startTime": 2210,
+      "endTime": 2578
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2578,
+      "endTime": 2824
+     },
+     {
+      "german": "jede",
+      "english": "",
+      "startTime": 2824,
+      "endTime": 3131
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 3131,
+      "endTime": 3376
+     },
+     {
+      "german": "uns.",
+      "english": "",
+      "startTime": 3376,
+      "endTime": 3683
+     }
+    ],
+    "source": {
+     "start": 394.429,
+     "end": 398.112
+    }
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#merkel-neujahr-2021-08",
+   "sk": "META",
+   "id": "merkel-neujahr-2021-08",
+   "title": "Merkel: Was für ein Jahr · Teil 8/8",
+   "englishTitle": "Angela Merkel, Neujahrsansprache, 31.12.2020",
+   "topic": "speeches",
+   "difficulty": "advanced",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "personal-use-only",
+   "monetizable": false,
+   "sourceAttribution": "Bundesregierung, Neujahrsansprache der Bundeskanzlerin zum Jahreswechsel 2020/21, 31.12.2020. Seite: https://www.bundesregierung.de/breg-de/suche/merkel-neujahrsansprache-2020-1833774 · Video: https://video.bundesregierung.de/2021/12/31/xh88mj-20201231-b-master.mp4 · Text: offizielle Untertitel",
+   "totalSegments": 10,
+   "maxScore": 652,
+   "createdAt": "2026-12-08T11:32:0008.000Z",
+   "series": {
+    "id": "merkel-neujahr-2021",
+    "title": "Merkel: Was für ein Jahr",
+    "speaker": "Angela Merkel",
+    "date": "31.12.2020",
+    "part": 8,
+    "parts": 8
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Wir alle zusammen.",
+    "englishTranslation": "All of us together.",
+    "startTime": 0,
+    "endTime": 2595,
+    "words": [
+     {
+      "german": "Wir",
+      "english": "",
+      "startTime": 0,
+      "endTime": 472
+     },
+     {
+      "german": "alle",
+      "english": "",
+      "startTime": 472,
+      "endTime": 1062
+     },
+     {
+      "german": "zusammen.",
+      "english": "",
+      "startTime": 1062,
+      "endTime": 2245
+     }
+    ],
+    "source": {
+     "start": 398.112,
+     "end": 400.707
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Lassen Sie mich zum Schluss noch etwas Persönliches sagen:",
+    "englishTranslation": "Let me say something personal in closing:",
+    "startTime": 0,
+    "endTime": 3939,
+    "words": [
+     {
+      "german": "Lassen",
+      "english": "",
+      "startTime": 199,
+      "endTime": 610
+     },
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 610,
+      "endTime": 843
+     },
+     {
+      "german": "mich",
+      "english": "",
+      "startTime": 843,
+      "endTime": 1136
+     },
+     {
+      "german": "zum",
+      "english": "",
+      "startTime": 1136,
+      "endTime": 1370
+     },
+     {
+      "german": "Schluss",
+      "english": "",
+      "startTime": 1370,
+      "endTime": 1838
+     },
+     {
+      "german": "noch",
+      "english": "",
+      "startTime": 1838,
+      "endTime": 2130
+     },
+     {
+      "german": "etwas",
+      "english": "",
+      "startTime": 2130,
+      "endTime": 2481
+     },
+     {
+      "german": "Persönliches",
+      "english": "",
+      "startTime": 2481,
+      "endTime": 3242
+     },
+     {
+      "german": "sagen:",
+      "english": "",
+      "startTime": 3242,
+      "endTime": 3653
+     }
+    ],
+    "source": {
+     "start": 401.536,
+     "end": 405.475
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "In neun Monaten ist Bundestagswahl, zu der ich ja nicht wieder antreten werde.",
+    "englishTranslation": "In nine months there will be a federal election, to which I will not be running again.",
+    "startTime": 0,
+    "endTime": 5094,
+    "words": [
+     {
+      "german": "In",
+      "english": "",
+      "startTime": 0,
+      "endTime": 186
+     },
+     {
+      "german": "neun",
+      "english": "",
+      "startTime": 186,
+      "endTime": 500
+     },
+     {
+      "german": "Monaten",
+      "english": "",
+      "startTime": 500,
+      "endTime": 998
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 998,
+      "endTime": 1248
+     },
+     {
+      "german": "Bundestagswahl,",
+      "english": "",
+      "startTime": 1248,
+      "endTime": 2247
+     },
+     {
+      "german": "zu",
+      "english": "",
+      "startTime": 2534,
+      "endTime": 2693
+     },
+     {
+      "german": "der",
+      "english": "",
+      "startTime": 2693,
+      "endTime": 2904
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 2904,
+      "endTime": 3115
+     },
+     {
+      "german": "ja",
+      "english": "",
+      "startTime": 3115,
+      "endTime": 3274
+     },
+     {
+      "german": "nicht",
+      "english": "",
+      "startTime": 3274,
+      "endTime": 3591
+     },
+     {
+      "german": "wieder",
+      "english": "",
+      "startTime": 3591,
+      "endTime": 3961
+     },
+     {
+      "german": "antreten",
+      "english": "",
+      "startTime": 3961,
+      "endTime": 4437
+     },
+     {
+      "german": "werde.",
+      "english": "",
+      "startTime": 4437,
+      "endTime": 4807
+     }
+    ],
+    "source": {
+     "start": 405.475,
+     "end": 410.57
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Dies ist deshalb heute aller Voraussicht nach das letzte Mal,",
+    "englishTranslation": "This is therefore, all things considered, likely the last time",
+    "startTime": 0,
+    "endTime": 3944,
+    "words": [
+     {
+      "german": "Dies",
+      "english": "",
+      "startTime": 0,
+      "endTime": 297
+     },
+     {
+      "german": "ist",
+      "english": "",
+      "startTime": 297,
+      "endTime": 533
+     },
+     {
+      "german": "deshalb",
+      "english": "",
+      "startTime": 533,
+      "endTime": 1009
+     },
+     {
+      "german": "heute",
+      "english": "",
+      "startTime": 1009,
+      "endTime": 1365
+     },
+     {
+      "german": "aller",
+      "english": "",
+      "startTime": 1365,
+      "endTime": 1721
+     },
+     {
+      "german": "Voraussicht",
+      "english": "",
+      "startTime": 1721,
+      "endTime": 2435
+     },
+     {
+      "german": "nach",
+      "english": "",
+      "startTime": 2435,
+      "endTime": 2732
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 2732,
+      "endTime": 2968
+     },
+     {
+      "german": "letzte",
+      "english": "",
+      "startTime": 2968,
+      "endTime": 3384
+     },
+     {
+      "german": "Mal,",
+      "english": "",
+      "startTime": 3384,
+      "endTime": 3682
+     }
+    ],
+    "source": {
+     "start": 410.57,
+     "end": 414.515
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "dass ich mich als Bundeskanzlerin mit einer Neujahrsansprache an Sie wenden darf.",
+    "englishTranslation": "that I may address you as Federal Chancellor with a New Year's address.",
+    "startTime": 0,
+    "endTime": 5093,
+    "words": [
+     {
+      "german": "dass",
+      "english": "",
+      "startTime": 0,
+      "endTime": 250
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 250,
+      "endTime": 449
+     },
+     {
+      "german": "mich",
+      "english": "",
+      "startTime": 449,
+      "endTime": 699
+     },
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 699,
+      "endTime": 898
+     },
+     {
+      "german": "Bundeskanzlerin",
+      "english": "",
+      "startTime": 898,
+      "endTime": 1697
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 1984,
+      "endTime": 2242
+     },
+     {
+      "german": "einer",
+      "english": "",
+      "startTime": 2242,
+      "endTime": 2632
+     },
+     {
+      "german": "Neujahrsansprache",
+      "english": "",
+      "startTime": 2632,
+      "endTime": 3798
+     },
+     {
+      "german": "an",
+      "english": "",
+      "startTime": 3798,
+      "endTime": 3992
+     },
+     {
+      "german": "Sie",
+      "english": "",
+      "startTime": 3992,
+      "endTime": 4252
+     },
+     {
+      "german": "wenden",
+      "english": "",
+      "startTime": 4252,
+      "endTime": 4705
+     },
+     {
+      "german": "darf.",
+      "english": "",
+      "startTime": 4705,
+      "endTime": 5093
+     }
+    ],
+    "source": {
+     "start": 414.515,
+     "end": 419.609
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Ich denke, ich übertreibe nicht, wenn ich sage:",
+    "englishTranslation": "I do not think I am exaggerating when I say:",
+    "startTime": 0,
+    "endTime": 2846,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "",
+      "startTime": 0,
+      "endTime": 237
+     },
+     {
+      "german": "denke,",
+      "english": "",
+      "startTime": 237,
+      "endTime": 652
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 652,
+      "endTime": 889
+     },
+     {
+      "german": "übertreibe",
+      "english": "",
+      "startTime": 889,
+      "endTime": 1542
+     },
+     {
+      "german": "nicht,",
+      "english": "",
+      "startTime": 1542,
+      "endTime": 1956
+     },
+     {
+      "german": "wenn",
+      "english": "",
+      "startTime": 1956,
+      "endTime": 2253
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 2253,
+      "endTime": 2490
+     },
+     {
+      "german": "sage:",
+      "english": "",
+      "startTime": 2490,
+      "endTime": 2846
+     }
+    ],
+    "source": {
+     "start": 419.609,
+     "end": 422.455
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Nie in den letzten 15 Jahren haben wir alle das alte Jahr als so schwer empfunden –",
+    "englishTranslation": "Never in the last 15 years have we all felt the old year to be so difficult –",
+    "startTime": 0,
+    "endTime": 6886,
+    "words": [
+     {
+      "german": "Nie",
+      "english": "",
+      "startTime": 0,
+      "endTime": 323
+     },
+     {
+      "german": "in",
+      "english": "",
+      "startTime": 323,
+      "endTime": 564
+     },
+     {
+      "german": "den",
+      "english": "",
+      "startTime": 564,
+      "endTime": 888
+     },
+     {
+      "german": "letzten",
+      "english": "",
+      "startTime": 888,
+      "endTime": 1533
+     },
+     {
+      "german": "15",
+      "english": "",
+      "startTime": 1533,
+      "endTime": 1776
+     },
+     {
+      "german": "Jahren",
+      "english": "",
+      "startTime": 1776,
+      "endTime": 2340
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 2340,
+      "endTime": 2824
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 2824,
+      "endTime": 3146
+     },
+     {
+      "german": "alle",
+      "english": "",
+      "startTime": 3146,
+      "endTime": 3550
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 3550,
+      "endTime": 3817
+     },
+     {
+      "german": "alte",
+      "english": "",
+      "startTime": 3817,
+      "endTime": 4150
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 4150,
+      "endTime": 4482
+     },
+     {
+      "german": "als",
+      "english": "",
+      "startTime": 4482,
+      "endTime": 4747
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 4747,
+      "endTime": 4948
+     },
+     {
+      "german": "schwer",
+      "english": "",
+      "startTime": 4948,
+      "endTime": 5414
+     },
+     {
+      "german": "empfunden",
+      "english": "",
+      "startTime": 5414,
+      "endTime": 6079
+     },
+     {
+      "german": "–",
+      "english": "",
+      "startTime": 6771,
+      "endTime": 6886
+     }
+    ],
+    "source": {
+     "start": 422.455,
+     "end": 429.341
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "und nie haben wir trotz aller Sorgen und mancher Skepsis mit so viel Hoffnung dem neuen Jahr entgegengesehen.",
+    "englishTranslation": "and never have we, despite all our concerns and some skepticism, looked forward to the new year with so much hope.",
+    "startTime": 0,
+    "endTime": 7278,
+    "words": [
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 0,
+      "endTime": 230
+     },
+     {
+      "german": "nie",
+      "english": "",
+      "startTime": 230,
+      "endTime": 459
+     },
+     {
+      "german": "haben",
+      "english": "",
+      "startTime": 459,
+      "endTime": 805
+     },
+     {
+      "german": "wir",
+      "english": "",
+      "startTime": 805,
+      "endTime": 1034
+     },
+     {
+      "german": "trotz",
+      "english": "",
+      "startTime": 1034,
+      "endTime": 1379
+     },
+     {
+      "german": "aller",
+      "english": "",
+      "startTime": 1379,
+      "endTime": 1724
+     },
+     {
+      "german": "Sorgen",
+      "english": "",
+      "startTime": 1724,
+      "endTime": 2127
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 2127,
+      "endTime": 2349
+     },
+     {
+      "german": "mancher",
+      "english": "",
+      "startTime": 2349,
+      "endTime": 2793
+     },
+     {
+      "german": "Skepsis",
+      "english": "",
+      "startTime": 2793,
+      "endTime": 3235
+     },
+     {
+      "german": "mit",
+      "english": "",
+      "startTime": 3235,
+      "endTime": 3457
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 3457,
+      "endTime": 3623
+     },
+     {
+      "german": "viel",
+      "english": "",
+      "startTime": 3623,
+      "endTime": 3901
+     },
+     {
+      "german": "Hoffnung",
+      "english": "",
+      "startTime": 3901,
+      "endTime": 4399
+     },
+     {
+      "german": "dem",
+      "english": "",
+      "startTime": 4399,
+      "endTime": 4716
+     },
+     {
+      "german": "neuen",
+      "english": "",
+      "startTime": 4716,
+      "endTime": 5189
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 5189,
+      "endTime": 5584
+     },
+     {
+      "german": "entgegengesehen.",
+      "english": "",
+      "startTime": 5584,
+      "endTime": 6927
+     }
+    ],
+    "source": {
+     "start": 429.341,
+     "end": 436.619
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Und so wünsche ich Ihnen und Ihren Familien von Herzen Gesundheit,",
+    "englishTranslation": "And so I wish you and your families from the bottom of my heart good health,",
+    "startTime": 0,
+    "endTime": 4069,
+    "words": [
+     {
+      "german": "Und",
+      "english": "",
+      "startTime": 199,
+      "endTime": 363
+     },
+     {
+      "german": "so",
+      "english": "",
+      "startTime": 363,
+      "endTime": 485
+     },
+     {
+      "german": "wünsche",
+      "english": "",
+      "startTime": 485,
+      "endTime": 813
+     },
+     {
+      "german": "ich",
+      "english": "",
+      "startTime": 813,
+      "endTime": 976
+     },
+     {
+      "german": "Ihnen",
+      "english": "",
+      "startTime": 976,
+      "endTime": 1222
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1222,
+      "endTime": 1493
+     },
+     {
+      "german": "Ihren",
+      "english": "",
+      "startTime": 1493,
+      "endTime": 1900
+     },
+     {
+      "german": "Familien",
+      "english": "",
+      "startTime": 1900,
+      "endTime": 2510
+     },
+     {
+      "german": "von",
+      "english": "",
+      "startTime": 2510,
+      "endTime": 2781
+     },
+     {
+      "german": "Herzen",
+      "english": "",
+      "startTime": 2781,
+      "endTime": 3256
+     },
+     {
+      "german": "Gesundheit,",
+      "english": "",
+      "startTime": 3256,
+      "endTime": 4069
+     }
+    ],
+    "source": {
+     "start": 436.905,
+     "end": 440.975
+    }
+   },
+   {
+    "pk": "CONTENT#merkel-neujahr-2021-08",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Zuversicht und Gottes Segen für das neue Jahr 2021.",
+    "englishTranslation": "confidence and God's blessing for the new year 2021.",
+    "startTime": 0,
+    "endTime": 5677,
+    "words": [
+     {
+      "german": "Zuversicht",
+      "english": "",
+      "startTime": 0,
+      "endTime": 1126
+     },
+     {
+      "german": "und",
+      "english": "",
+      "startTime": 1126,
+      "endTime": 1536
+     },
+     {
+      "german": "Gottes",
+      "english": "",
+      "startTime": 1536,
+      "endTime": 2253
+     },
+     {
+      "german": "Segen",
+      "english": "",
+      "startTime": 2253,
+      "endTime": 2867
+     },
+     {
+      "german": "für",
+      "english": "",
+      "startTime": 2867,
+      "endTime": 3277
+     },
+     {
+      "german": "das",
+      "english": "",
+      "startTime": 3277,
+      "endTime": 3687
+     },
+     {
+      "german": "neue",
+      "english": "",
+      "startTime": 3687,
+      "endTime": 4199
+     },
+     {
+      "german": "Jahr",
+      "english": "",
+      "startTime": 4199,
+      "endTime": 4711
+     },
+     {
+      "german": "2021.",
+      "english": "",
+      "startTime": 4711,
+      "endTime": 5326
+     }
+    ],
+    "source": {
+     "start": 440.975,
+     "end": 446.652
+    }
+   }
+  ]
+ }
+]
