@@ -45,9 +45,31 @@ export interface Theme {
   tokens: Record<ThemeToken, string>;
 }
 
-export const AUTO_THEME_ID = 'auto';
+export interface ThemeFamily {
+  id: string;
+  name: string;
+  light: Theme;
+  dark: Theme;
+}
 
-/** The /userstate/<type> key the chosen theme id is stored under. */
+export type ThemePreferenceMode = 'auto' | 'light' | 'dark' | 'schedule';
+
+export interface ThemeSchedule {
+  lightFrom: string;
+  darkFrom: string;
+}
+
+export interface ThemePreference {
+  familyId: string;
+  mode: ThemePreferenceMode;
+  schedule?: ThemeSchedule;
+}
+
+export const THEME_PREFERENCE_MODES: readonly ThemePreferenceMode[] = ['auto', 'light', 'dark', 'schedule'];
+
+export const DEFAULT_THEME_SCHEDULE: ThemeSchedule = { lightFrom: '07:00', darkFrom: '19:00' };
+
+/** The /userstate/<type> key the theme preference is stored under. */
 export const THEME_STATE_TYPE = 'theme' as const;
 
 export function themeCssVariable(token: ThemeToken): string {

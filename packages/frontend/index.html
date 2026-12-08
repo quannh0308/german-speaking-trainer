@@ -7,15 +7,42 @@
     <title>German Speaking Trainer</title>
     <script>
       (function () {
-        var bg = { papier: '#f7f4ee', nacht: '#0f1320', ostsee: '#eef6f8', schwarzwald: '#101a14' };
-        var id = localStorage.getItem('theme_id');
-        if (!id || !bg[id]) {
-          var legacy = localStorage.getItem('dark_mode');
-          var dark = legacy ? legacy === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches;
-          id = dark ? 'nacht' : 'papier';
+        var families = {
+          klassik: { light: '#f7f4ee', dark: '#0f1320' },
+          ostsee: { light: '#eef6f8', dark: '#0a1a21' },
+          schwarzwald: { light: '#f5f2e6', dark: '#101a14' }
+        };
+        var legacy = {
+          auto: ['klassik', 'auto'], papier: ['klassik', 'light'], nacht: ['klassik', 'dark'],
+          ostsee: ['ostsee', 'light'], schwarzwald: ['schwarzwald', 'dark']
+        };
+        var pref = null;
+        try { pref = JSON.parse(localStorage.getItem('theme_pref') || 'null'); } catch (e) { pref = null; }
+        if (!pref || !families[pref.familyId]) {
+          var oldId = localStorage.getItem('theme_id');
+          var darkMode = localStorage.getItem('dark_mode');
+          if (!oldId && darkMode) oldId = darkMode === 'true' ? 'nacht' : 'papier';
+          var mapped = legacy[oldId] || legacy.auto;
+          pref = { familyId: mapped[0], mode: mapped[1] };
         }
-        document.documentElement.style.backgroundColor = bg[id];
-        if (id === 'nacht' || id === 'schwarzwald') document.documentElement.classList.add('dark');
+        var minutes = function (t, d) {
+          var m = /^([01]\d|2[0-3]):([0-5]\d)$/.exec(t || '') || /^(\d\d):(\d\d)$/.exec(d);
+          return Number(m[1]) * 60 + Number(m[2]);
+        };
+        var mode = pref.mode;
+        if (mode === 'schedule') {
+          var s = pref.schedule || {};
+          var light = minutes(s.lightFrom, '07:00');
+          var dark = minutes(s.darkFrom, '19:00');
+          var now = new Date();
+          var cur = now.getHours() * 60 + now.getMinutes();
+          var inLight = light === dark || (light < dark ? cur >= light && cur < dark : cur >= light || cur < dark);
+          mode = inLight ? 'light' : 'dark';
+        } else if (mode !== 'light' && mode !== 'dark') {
+          mode = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.style.backgroundColor = families[pref.familyId][mode];
+        if (mode === 'dark') document.documentElement.classList.add('dark');
       })();
     </script>
   </head>

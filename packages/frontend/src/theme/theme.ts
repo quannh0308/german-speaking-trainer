@@ -1,66 +1,92 @@
 import {
-  AUTO_THEME_ID,
   THEME_STATE_TYPE,
   THEME_TOKENS,
-  findTheme,
+  parseThemePreference,
+  resolveTheme,
   themeCssVariable,
   type Theme,
   type ThemeMode,
+  type ThemePreference,
 } from '@german-trainer/shared';
 import { api } from '../services/api';
 
-export const THEME_STORAGE_KEY = 'theme_id';
+export const THEME_PREFERENCE_KEY = 'theme_pref';
+const LEGACY_THEME_ID_KEY = 'theme_id';
 const LEGACY_DARK_MODE_KEY = 'dark_mode';
+const SCHEDULE_CHECK_MS = 60_000;
+
+let appliedThemeId: string | null = null;
 
 function readSystemMode(): ThemeMode {
   return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
-export function readSavedThemeId(): string {
-  const saved = localStorage.getItem(THEME_STORAGE_KEY);
-  if (saved) return saved;
-  const legacy = localStorage.getItem(LEGACY_DARK_MODE_KEY);
-  if (legacy === 'true') return 'nacht';
-  if (legacy === 'false') return 'papier';
-  return AUTO_THEME_ID;
+function migrateLegacyPreference(): ThemePreference {
+  const themeId = localStorage.getItem(LEGACY_THEME_ID_KEY);
+  const darkMode = localStorage.getItem(LEGACY_DARK_MODE_KEY);
+  const legacyId = themeId ?? (darkMode === 'true' ? 'nacht' : darkMode === 'false' ? 'papier' : 'auto');
+  const pref = parseThemePreference({ themeId: legacyId });
+  localStorage.setItem(THEME_PREFERENCE_KEY, JSON.stringify(pref));
+  localStorage.removeItem(LEGACY_THEME_ID_KEY);
+  localStorage.removeItem(LEGACY_DARK_MODE_KEY);
+  return pref;
 }
 
-export function resolveTheme(themeId: string): Theme {
-  return findTheme(themeId, readSystemMode());
+export function readThemePreference(): ThemePreference {
+  const saved = localStorage.getItem(THEME_PREFERENCE_KEY);
+  if (!saved) return migrateLegacyPreference();
+  try {
+    return parseThemePreference(JSON.parse(saved));
+  } catch {
+    return parseThemePreference(null);
+  }
 }
 
-export function applyTheme(themeId: string): Theme {
-  const theme = resolveTheme(themeId);
+function writeTheme(theme: Theme): void {
   const root = document.documentElement;
   for (const token of THEME_TOKENS) {
     root.style.setProperty(themeCssVariable(token), theme.tokens[token]);
   }
+  root.style.backgroundColor = theme.tokens.bg;
   root.dataset.theme = theme.id;
   root.classList.toggle('dark', theme.mode === 'dark');
   root.style.colorScheme = theme.mode;
+  appliedThemeId = theme.id;
+}
+
+export function applyThemePreference(pref: ThemePreference): Theme {
+  const theme = resolveTheme(pref, readSystemMode(), new Date());
+  writeTheme(theme);
   return theme;
 }
 
-export function chooseTheme(themeId: string): Theme {
-  localStorage.setItem(THEME_STORAGE_KEY, themeId);
-  api.put(`/userstate/${THEME_STATE_TYPE}`, { themeId }).catch(() => {});
-  return applyTheme(themeId);
+function reapplyIfChanged(): void {
+  const theme = resolveTheme(readThemePreference(), readSystemMode(), new Date());
+  if (theme.id !== appliedThemeId) writeTheme(theme);
+}
+
+export function chooseThemePreference(pref: ThemePreference): Theme {
+  localStorage.setItem(THEME_PREFERENCE_KEY, JSON.stringify(pref));
+  api.put(`/userstate/${THEME_STATE_TYPE}`, pref).catch(() => {});
+  return applyThemePreference(pref);
 }
 
 export async function syncThemeFromCloud(): Promise<void> {
   try {
-    const cloud = await api.get<{ themeId?: string } | null>(`/userstate/${THEME_STATE_TYPE}`);
-    if (cloud?.themeId && cloud.themeId !== localStorage.getItem(THEME_STORAGE_KEY)) {
-      localStorage.setItem(THEME_STORAGE_KEY, cloud.themeId);
-      applyTheme(cloud.themeId);
+    const cloud = await api.get<unknown>(`/userstate/${THEME_STATE_TYPE}`);
+    if (!cloud) return;
+    const pref = parseThemePreference(cloud);
+    if (JSON.stringify(pref) !== JSON.stringify(readThemePreference())) {
+      localStorage.setItem(THEME_PREFERENCE_KEY, JSON.stringify(pref));
+      applyThemePreference(pref);
+      window.dispatchEvent(new CustomEvent('theme-preference-change'));
     }
   } catch {
     return;
   }
 }
 
-export function watchSystemMode(): void {
-  window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener('change', () => {
-    if (readSavedThemeId() === AUTO_THEME_ID) applyTheme(AUTO_THEME_ID);
-  });
+export function watchThemeChanges(): void {
+  window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener('change', reapplyIfChanged);
+  window.setInterval(reapplyIfChanged, SCHEDULE_CHECK_MS);
 }
