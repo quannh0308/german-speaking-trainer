@@ -1,0 +1,576 @@
+{
+  "gen-a2-anmeldung-2f9391": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "While most sentences are A2-appropriate, some constructions ('welche Dokumente ich noch brauche', 'das Sie unterschreiben müssen', 'denn ich habe heute noch andere Termine') use subordinate clauses and complexity slightly beyond typical A2.",
+      "fix": "Simplify relative clauses and conditional structures: 'Welche Dokumente brauche ich noch?' instead of 'welche Dokumente ich noch brauche'; 'Ich habe heute noch andere Termine' instead of using 'denn' as a connector; keep main clauses shorter and more direct for A2 level."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Some sentences exceed A2 complexity with subordinate clauses, formal register, and sophisticated vocabulary ('Bestätigung', 'problematisch', 'normalerweise') that push toward B1.",
+      "fix": "Simplify sentences 5-6: 'Ich habe meinen Pass, aber ich habe die Bestätigung vom Vermieter nicht mitgenommen.' / 'Das ist ein Problem. Ohne die Bestätigung kann ich Sie nicht anmelden.' Remove 'normalerweise' in sentence 8 or use 'dauert meist'. Keep the core communicative intent but use more basic structures and vocabulary."
+    }
+  },
+  "gen-a2-apotheke-222845": {
+    "first": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary (Kopfschmerzen, Husten, Erkältung, Tabletten, Mittel) and sentence structures are appropriately simple, using present tense and modal verbs (können, müssen, sollten) typical of A2, with minimal subordination and concrete, everyday pharmacy context.",
+      "fix": ""
+    }
+  },
+  "gen-a2-arzttermin-fc7122": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The final sentence about insurance details is overly complex and formal for A2; the overall task mixes naturally conversational A2 elements with unnecessarily abstract administrative language.",
+      "fix": "Replace the last sentence with simpler language: 'Mein Name ist Müller. Meine Versichertenkarte ist Nummer fünfhundertzweiundvierzig.' Or simplify to: 'Ich habe meine Versichertenkarte mit.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate for A2, but 'Mein Name ist Müller und ich bin Patientin bei Ihnen' and 'Ich habe meine Versichertenkarte dabei' are slightly formal/advanced, and the overall sequence feels slightly rehearsed rather than naturally communicative.",
+      "fix": "Simplify to: 'Ich heiße Müller' instead of 'Mein Name ist Müller und ich bin Patientin bei Ihnen' and use 'Ich habe meine Versichertenkarte' without 'dabei' for more natural A2 speech; alternatively, the learner could simply say 'Hier ist meine Versichertenkarte.'"
+    }
+  },
+  "gen-a2-fahrrad-8da7f6": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The dialogue contains multiple complex structures (relative clauses, subordinate clauses with 'weil', 'aber', perfect tense with modal verbs) and sophisticated vocabulary ('interessiere mich für', 'einigen') that exceed typical A2 requirements.",
+      "fix": "Simplify by: (1) reducing relative clauses ('das Fahrrad, das du verkaufst' → 'dein Fahrrad'), (2) using simpler conjunctions and shorter sentences, (3) replacing 'funktionieren perfekt' with 'funktionieren gut', (4) using present tense more consistently ('ich brauche es nicht mehr' is acceptable, but the overall density of past tenses is high for A2), (5) avoiding 'einigen' in favor of simpler agreement phrases like 'Okay, wir haben einen Deal'."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "Vocabulary, sentence structures, present tense, and everyday conversational context are all appropriate for A2 learners; no complex clauses, subjunctive moods, or abstract concepts present.",
+      "fix": ""
+    }
+  },
+  "gen-a2-handwerker-e519ac": {
+    "first": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The language uses appropriate A2 vocabulary (Heizung, Klempner, Ventil), simple past and present tense, causal clauses with 'weil', and practical everyday situations without excessive complexity or abstraction.",
+      "fix": ""
+    }
+  },
+  "gen-a2-handyvertrag-80ebb1": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The language uses complex sentence structures with subordinate clauses (\"da er mehr Daten bietet\", \"deshalb möchte ich\"), formal register, and specialized vocabulary (\"abschließen\", \"unbegrenzte SMS\", \"Bonus\") that exceed typical A2 requirements.",
+      "fix": "Simplify to: 'Ich möchte einen Handyvertrag. Haben Sie zwei Verträge? Der erste kostet 25 Euro und hat 5 Gigabyte. Der zweite kostet 39 Euro und hat 10 Gigabyte und SMS. Ich brauche viel Internet, also nehme ich den zweiten Vertrag. Er ist teuer, aber ich bekomme auch ein neues Handy.'"
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary, sentence structures, and use of present tense with simple clauses are appropriate for A2; the topic is practical and the language is natural for this level.",
+      "fix": null
+    }
+  },
+  "gen-a2-kaffeekueche-99d5df": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The dialogue is predominantly A2-appropriate, but several sentences exceed A2 expectations through complex structures, abstract concepts, and sophisticated vocabulary.",
+      "fix": "Simplify: replace 'Probleme mit der Kaffeemaschine gehabt' with 'Die Kaffeemaschine kaputt?'; remove 'weil ich schlecht geschlafen habe' or simplify to 'Ich bin müde'; replace 'Es gibt so viel zu tun' with 'Ich habe so viel zu tun' or 'Es ist viel Arbeit'; consider replacing 'entspannt' with 'ruhig' or 'schön'; shorten complex past constructions."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate A2, but some structures like 'danke der Nachfrage,' 'es hat nicht geklappt,' and 'Das klingt toll' exceed typical A2 range; also the overall flow and sophistication slightly exceed A2 expectations.",
+      "fix": "Simplify to: 'Mir geht es gut, danke. Aber ich bin müde.' Replace 'es hat nicht geklappt' with 'es hat nicht funktioniert.' Use 'Das ist schön!' instead of 'Das klingt toll!' Keep other sentences or simplify 'Wir müssen den Techniker anrufen' to 'Wir müssen einen Techniker anrufen.'"
+    }
+  },
+  "gen-a2-kita-cfbbd6": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The language exceeds A2 with complex subordinate clauses (weil, dass, wenn), perfect tense usage, and abstract concepts like 'vertrauen' and emotional nuance that are characteristic of B1.",
+      "fix": "Simplify by: (1) breaking long sentences into shorter ones, (2) reducing subordinate clauses (e.g., 'Sie ist sehr sozial. Sie möchte spielen.' instead of 'weil sie sehr sozial ist'), (3) using more present tense instead of perfect ('Sie hat Angst' → 'Sie ist nervös'), (4) replacing abstract verbs like 'vertrauen' with simpler alternatives ('Ich glaube, Sie sind nett')."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The language uses appropriate A2 vocabulary (Kita, nervös, Lieblingsspielzeug, Mittagsschlaf), simple present and perfect tenses, straightforward sentence structures with mostly one clause per sentence, and concrete, everyday topics suitable for the level.",
+      "fix": ""
+    }
+  },
+  "gen-a2-konto-11193e": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The vocabulary (Girokonto, regelmäßig, Geldautomaten, Gebühr) and sentence complexity exceed A2, and the overall context involves too many specific financial terms and conditional structures typical of B1.",
+      "fix": "Simplify to: 'Ich möchte ein Konto eröffnen' instead of 'Girokonto'; replace 'regelmäßig Geld überweisen' with 'oft Geld überweisen'; use simpler terms like 'Karte' instead of technical banking vocabulary; shorten sentences and reduce conditional statements about fees."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary (Konto, eröffnen, überweisen, Gebühren, Karte) is appropriate for A2, sentence structures are mostly simple with some subordinate clauses (weil, bis), and the use of modal verbs (möchte, muss, können) and present tense is consistent with A2 level.",
+      "fix": ""
+    }
+  },
+  "gen-a2-krankmeldung-9b21b3": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The language exceeds A2 with complex structures like subordinate clauses (sobald ich sie bekomme), formal register (kurzfristige Absage, Verständnis), and sophisticated vocabulary (Marketingabteilung, übernehmen, entschuldige mich).",
+      "fix": "Simplify to: 'Guten Morgen Herr Müller, ich bin Thomas. Ich bin heute krank und kann nicht arbeiten. Ich habe Kopfschmerzen und Fieber. Ich gehe zum Arzt. Ich bringe eine Krankmeldung. Petra macht meine Arbeit. Entschuldigung! Danke!' - Use shorter sentences, present tense, and common A2 vocabulary."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary (krank, Kopfschmerzen, Fieber, Arzt, Krankmeldung) and sentence structures (simple present, present perfect, modal verbs) are appropriate for A2, with natural workplace communication and no unnecessary complexity.",
+      "fix": null
+    }
+  },
+  "gen-a2-markt-dd5e84": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The sentences are mostly A2-appropriate, but 'ausgezeichnet' (excellent) and the phrase 'denn ich brauche noch etwas für heute Abend' (using 'denn' as a causal conjunction in this context) push slightly beyond typical A2 vocabulary and naturalness.",
+      "fix": "Replace 'ausgezeichnet' with 'sehr gut' or 'lecker'; rephrase to 'Ich brauche noch etwas für heute Abend' or 'weil ich noch etwas für heute Abend brauche' for more natural A2 expression. Also, 'Kartenterminal' could be simplified to 'Kartenzahlung' or just 'Karte'."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary (market items, quantities, prices), sentence structures (simple and compound sentences with 'weil'), present tense, and everyday transaction context are all appropriate for A2 level.",
+      "fix": ""
+    }
+  },
+  "gen-a2-nachbarn-8d0624": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate A2, but some vocabulary (Müllabfuhr, Nachbarschaft) and the mix of simple and more complex structures (kennenzulernen, gegrüßt) push slightly into B1 territory.",
+      "fix": "Replace 'Müllabfuhr' with 'Müll' or 'Mülleimer', simplify 'Die Nachbarschaft sieht sehr freundlich aus' to 'Die Nachbarn sind sehr freundlich', and ensure consistent use of basic past participles; otherwise the dialogue is largely acceptable for A2 with minor adjustments."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary, sentence structures, present and perfect tenses, and conversational context are all appropriate for A2 level, with mostly simple sentences and some coordination, though one sentence contains a subordinate clause.",
+      "fix": ""
+    }
+  },
+  "gen-a2-ostern-688450": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text contains multiple complex sentences with subordinate clauses, advanced conjunctions (weil, dass, wenn, und), and abstract reflections that exceed A2 requirements.",
+      "fix": "Simplify by: (1) breaking longer sentences into shorter ones, (2) reducing subordinate clauses (especially 'dass' and 'wenn' clauses), (3) removing abstract expressions like 'Es ist immer schön, wenn die ganze Familie beisammen ist', (4) using simpler conjunctions primarily 'und', (5) keeping mostly present perfect and present tense. Example: 'Morgen fahren wir zu meinen Eltern. Die Kinder freuen sich auf Ostern. Wir haben bunte Eier gekauft und versteckt. Die Kinder suchen die Eier gerne. Meine Mutter hat einen Kuchen gebacken. Die Großeltern haben auch Süßigkeiten gekauft. Wir bleiben bis Montag. Das ist schön!'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2 (mostly A1)",
+      "reason": "The sentences are predominantly simple and short, with limited use of subordinate clauses and complex structures expected at A2; vocabulary is basic and concrete rather than slightly more varied.",
+      "fix": "Add more variety: use subordinate clauses (z.B. 'Weil die Kinder sich freuen, verstecken wir die Eier'), include more descriptive adjectives, vary sentence openings, and incorporate conditional or causal relationships (z.B. 'Wenn wir ankommen, suchen die Kinder sofort die Eier')."
+    }
+  },
+  "gen-a2-paket-d00458": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The sentences are mostly A2-appropriate, but 'Benachrichtigungskarte' and the complex past perfect construction 'bin leider nicht zu Hause gewesen' exceed typical A2 vocabulary and grammatical complexity.",
+      "fix": "Replace 'Benachrichtigungskarte' with 'Nachricht' or 'Brief'; simplify 'bin leider nicht zu Hause gewesen' to 'war leider nicht zu Hause' or 'ich war nicht da'."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The infinitive constructions ('es abholen möchte', 'zu Hause zu sein', 'arbeiten musste') and the complexity of sentence 5 with multiple clauses exceed typical A2 production.",
+      "fix": "Simplify to: 'Ich bin hier, weil ich ein Paket abholen möchte' (keep simple); 'Ich war gestern nicht zu Hause' (remove infinitive construction); 'Ich musste arbeiten' (simpler); 'Können Sie das Paket für mich suchen?' (direct request); 'Ich bin sehr froh, das Paket zu haben' would work, or use 'Das Paket ist da. Ich freue mich!' to stay more solidly A2."
+    }
+  },
+  "gen-a2-pfand-aaad80": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The language is mostly A2-appropriate, but some sentences are slightly complex or contain vocabulary/structures that push toward B1.",
+      "fix": "Simplify 'weil ich das Pfand brauche' to 'ich brauche das Pfand'; replace 'Der Automat hat mir einen Bon gegeben und ich habe jetzt...' with two shorter sentences; remove 'Haferdrink' (replace with 'Hafermilch' or 'Milch') as it's specialized; simplify 'ich bin neu hier im Supermarkt' to 'ich kenne diesen Supermarkt nicht'; remove 'möchte jetzt gerne weitermachen' (too wordy) and replace with 'ich möchte einkaufen' or similar."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate A2, but 'Jetzt kann ich einkaufen und dann gehe ich zur Kasse' uses a compound structure with two independent clauses connected by 'und dann' that feels slightly advanced; also 'hilfreich' is more B1 vocabulary.",
+      "fix": "Replace 'Jetzt kann ich einkaufen und dann gehe ich zur Kasse' with 'Jetzt kaufe ich ein und gehe zur Kasse' or simply 'Danke! Jetzt gehe ich zur Kasse.' Replace 'hilfreich' with 'danke!' or 'sehr nett!'"
+    }
+  },
+  "gen-a2-rechnung-8ec16e": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The sentences contain too many complex structures, subordinate clauses with 'weil' and 'deshalb', and abstract concepts like 'zufrieden' and 'bedient' that exceed typical A2 range.",
+      "fix": "Simplify to: 'Zahlen bitte!', 'Das Essen war sehr lecker.', 'Ich zahle separat.', 'Ich gebe Trinkgeld.', 'Das Personal war freundlich.', 'Danke und auf Wiedersehen!' – use shorter main clauses and simpler vocabulary."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "While most sentences are appropriate A2, 'Das Personal war freundlich und hilfsbereit' and the overall sophistication slightly exceed A2 expectations; additionally, 'Die Rechnung hat...gekostet' is grammatically awkward.",
+      "fix": "Replace 'Das Personal war freundlich und hilfsbereit' with 'Die Kellnerin war nett.' Change 'Die Rechnung hat fünfunddreißig Euro gekostet' to 'Die Rechnung kostet fünfunddreißig Euro' or 'Das macht fünfunddreißig Euro.'"
+    }
+  },
+  "gen-a2-sportverein-bc53d9": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "While most sentences are A2-appropriate, the response 'denn es ist sehr wichtig, viel zu trinken' introduces a causal clause with abstract reasoning that exceeds typical A2 output.",
+      "fix": "Simplify to: 'Sie brauchen Sportschuhe, Sportkleidung und eine Wasserflasche. Sie müssen viel trinken.' or use a simpler connector like 'weil' in a more concrete context."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary, sentence structures, present tense usage, and simple causal clauses (weil) are appropriate for A2; the dialogue flows naturally with practical, concrete topics.",
+      "fix": ""
+    }
+  },
+  "gen-a2-verspaetung-e09d69": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The dialogue mixes A2 basics with more complex structures; sentences like 'ob sie uns helfen kann' and 'wenn der Zug trotzdem kommt' use subordinate clauses that push toward B1, while some phrasing ('das wird jetzt eng', 'das hat meistens geklappt') is slightly advanced for A2.",
+      "fix": "Simplify by reducing subordinate clauses: replace 'ob sie uns helfen kann' with 'ob sie uns helfen können' or use simpler constructions like 'Vielleicht können wir die Bahn anrufen'; use shorter sentences and more present tense instead of perfect tense where natural ('es funktioniert meistens' instead of 'es hat meistens geklappt'); keep conditional 'wenn' clauses but with simpler consequences."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The final sentence uses a subordinate clause with 'dass' and conditional logic ('wenn...wird') that exceeds typical A2 complexity; additionally, 'anerkannt wird' (passive voice) and the overall abstractness of discussing ticket validity are B1 features.",
+      "fix": "Simplify the last sentence to: 'Das Problem ist, ich habe nur ein billiges Ticket' or 'Mein Ticket ist sehr billig und vielleicht funktioniert es nicht.' Also consider simplifying sentence 7 to avoid the conditional: 'Ich fahre auch nach München und buche vielleicht einen neuen Zug.'"
+    }
+  },
+  "gen-a2-weihnachten-79fdf5": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text contains several B1 features: complex sentence structures with multiple clauses, sophisticated vocabulary (bereiten vor, Traditionen, wunderbar), and abstract reflections (jedes Jahr ist es wieder neu und schön) that exceed typical A2 complexity.",
+      "fix": "Simplify by breaking long sentences into shorter ones, replace 'bereiten...vor' with 'machen', remove abstract reflections, and use simpler connectors: 'Abends singen wir Weihnachtslieder. Dann öffnen wir die Geschenke. Das mag ich sehr.' Also replace 'Mein Bruder und ich haben schon viele Traditionen zusammen gemacht, aber jedes Jahr ist es wieder neu und schön' with 'Jedes Jahr ist es schön.'"
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary, sentence structures, verb tenses (present, simple past constructions), and everyday topics align well with A2 level; sentences are appropriately varied with some subordinate clauses introduced by 'weil' and 'und', and the abstractness remains concrete and personal.",
+      "fix": null
+    }
+  },
+  "gen-a2-wetter-151f5c": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "While most sentences are appropriate A2, some structures exceed A2 complexity: 'seit dem Morgen' with present perfect, 'am Wochenende soll es noch schlimmer werden' (modal + comparative), and multiple subordinate clauses ('weil ich Freunde treffen sollte') push toward B1.",
+      "fix": "Simplify to: 'Es regnet. Ich bin nass.' / 'Die Woche war kalt.' / 'Am Wochenende ist es noch kälter.' / 'Ich wollte rausgehen und Freunde treffen, aber es geht nicht.' / Keep 'Hoffentlich wird es schöner' but remove 'endlich.'"
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary is simple and weather-related, sentence structures use basic conjunctions and conditional ideas, past and future tenses appear naturally, and the content is concrete and everyday without abstract complexity—all appropriate for A2.",
+      "fix": ""
+    }
+  },
+  "gen-a2-wohnung-suchen-799baa": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text uses complex sentence structures with multiple subordinate clauses, relative pronouns (das), and abstract reasoning that exceed A2 requirements.",
+      "fix": "Simplify by using shorter sentences and reducing subordinate clauses: 'Ich suche eine neue Wohnung. Die Wohnungen sind sehr teuer. Gestern habe ich eine Wohnung gesehen. Sie hat mir gefallen, aber die Miete war zu hoch. Heute habe ich eine andere Wohnung gefunden. Sie ist billiger und größer. Aber sie liegt außerhalb der Stadt. Ich brauche 20 Minuten mit der U-Bahn. Ich möchte die Wohnung besichtigen. Der Termin ist am Samstag. Ich bin nervös.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate A2, but 'die Miete betrug fünfhundert Euro' uses the past tense 'betrug' (Präteritum) which is typically B1, and the overall sophistication edges toward B1.",
+      "fix": "Replace 'betrug' with 'hat...gekostet' (Die erste Wohnung war schön, aber sie hat fünfhundert Euro pro Monat gekostet) to keep the narrative consistently in Perfekt, which is more natural for A2 spoken German."
+    }
+  },
+  "gen-a2-zahnarzt-5acd27": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate A2, but some elements (complex causal explanations, passive constructions, and narrative past tense throughout) push toward B1.",
+      "fix": "Simplify 'Er erklärt mir, dass ich eine Füllung brauche, weil der Zahn beschädigt ist' to 'Der Zahn hat ein Loch. Ich brauche eine Füllung.' Use present tense instead of Präteritum ('dauerte') for consistency with A2 narrative style, e.g., 'Die Behandlung dauert nur zwanzig Minuten.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate A2, but some elements exceed A2 level: 'Das Problem besteht schon seit drei Tagen' uses formal/abstract language ('besteht'), and the conditional clause structure 'Wenn ich etwas Kaltes trinke, tut mir ein Zahn sehr weh' is slightly advanced for A2.",
+      "fix": "Simplify to: 'Ich habe seit drei Tagen Zahnschmerzen' and 'Wenn ich kalte Getränke trinke, tut mir ein Zahn weh' to use more concrete, typical A2 vocabulary and structures."
+    }
+  },
+  "gen-b1-bahn-erstattung-8f8e9d": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The language is overall solid B1, but the conditional subjunctive in sentence 6 ('Wenn ich das gewusst hätte, würde ich...') and the abstract reasoning throughout push slightly toward B2.",
+      "fix": "Simplify sentence 6 to: 'Wenn ich das gewusst hätte, hätte ich online direkt einen Antrag gestellt' (using hätte instead of würde) or use a simpler construction: 'Wenn ich das früher gewusst hätte, hätte ich sofort angerufen.' The rest of the text matches B1 well."
+    },
+    "retry": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The language demonstrates appropriate B1 complexity with varied sentence structures, past tenses, conditional mood, subordinate clauses, and emotionally nuanced vocabulary, while remaining accessible and natural.",
+      "fix": null
+    }
+  },
+  "gen-b1-bank-ueberweisung-664943": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary (Überweisung, Vermieter, Kontonummer, pünktlich), sentence structures with subordinate clauses (weil, falls, damit, bis), and use of conditional mood (würde) are all appropriate for B1 level, with natural and varied expression.",
+      "fix": ""
+    }
+  },
+  "gen-b1-besichtigung-fragen-a88155": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The passage is mostly B1-appropriate, but sentence 6 uses the conditional subjunctive (hätten...gerne) and complex subordination that leans toward B2.",
+      "fix": "Simplify sentence 6 to: 'Die Lage ist sehr schön, aber wir möchten gerne mehr Informationen über die Hausgemeinschaft haben.' This maintains B1 level with simpler conjunctions and indicative mood."
+    },
+    "retry": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The language uses appropriate B1 vocabulary (Heizkosten, Kaution, Hausgemeinschaft), conditional forms (würden...gerne wissen, könnten), subordinate clauses, and natural conversational structures suitable for a formal apartment viewing scenario.",
+      "fix": ""
+    }
+  },
+  "gen-b1-elternabend-f0d2d8": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The language is predominantly B1 but includes some B2 features (formal register, 'Bezüglich', 'umfangreiche Versicherungen abgeschlossen') that make it slightly inconsistent for a pure B1 level.",
+      "fix": "Simplify 'Bezüglich der Sicherheit möchte ich Sie beruhigen' to 'Bei der Sicherheit möchte ich Sie beruhigen' and replace 'wir haben umfangreiche Versicherungen abgeschlossen' with 'wir haben gute Versicherungen' to maintain consistent B1 vocabulary and formality."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "Most sentences are solidly B1, but 'Bezüglich der Sicherheit' (formal register with prepositional phrase) and the conditional subjunctive 'würde...reagieren, wenn es Probleme gäbe' exceed typical B1 complexity.",
+      "fix": "Replace 'Bezüglich der Sicherheit möchte ich Sie beruhigen' with 'Was die Sicherheit angeht, möchte ich Sie beruhigen' or 'Zur Sicherheit möchte ich sagen'; simplify 'Jeder Lehrer würde sofort reagieren, wenn es Probleme gäbe' to 'Wenn es Probleme gibt, reagiert jeder Lehrer sofort' or 'Die Lehrer reagieren sofort, wenn es Probleme gibt'."
+    }
+  },
+  "gen-b1-fahrrad-unfall-a97ae6": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary, sentence structures with subordinate clauses, conditional constructions (würde, können), and conversational complexity align well with B1 level; the content is realistic and appropriately sophisticated without being overly abstract or requiring advanced grammatical structures.",
+      "fix": null
+    }
+  },
+  "gen-b1-grundschule-992582": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary (Anmeldung, Betreuung, Vegetarierin, Schwimmunterricht), sentence structures with subordinate clauses (obwohl, falls, ob), conditional forms (es wäre wichtig, würden gerne wissen), and mix of simple and complex sentences are all appropriate for B1 learners.",
+      "fix": null
+    }
+  },
+  "gen-b1-handwerker-termin-885b28": {
+    "first": {
+      "matches": false,
+      "level": "B2",
+      "reason": "The text contains multiple complex structures (Plusquamperfekt, Konjunktiv II counterfactuals, subordinate clauses with 'obwohl') and sophisticated vocabulary that exceed typical B1 requirements.",
+      "fix": "Simplify by: (1) replacing 'Wenn ich gewusst hätte, dass es so schwierig werden würde, hätte ich früher angerufen' with 'Ich hätte früher anrufen sollen'; (2) shortening sentences or reducing subordinate clauses; (3) using more straightforward constructions like 'Die Preise waren sehr hoch, deshalb konnte ich nicht viel verhandeln' instead of 'Obwohl die Preise sehr hoch waren...'"
+    },
+    "retry": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The text uses appropriate B1 vocabulary (Handwerker, Angebot, ausgebucht), varied sentence structures with subordinate clauses, Konjunktiv II (hätte, hätte sollen), past tense narration, and concrete everyday situations with some evaluation of complexity—all typical of B1 level.",
+      "fix": ""
+    }
+  },
+  "gen-b1-handy-kuendigen-452ce0": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The sentences are mostly B1, but the conditional clause 'Falls Sie mir ein besseres Angebot machen würden, hätte ich vielleicht Interesse, zu bleiben' uses subjunctive II (Konjunktiv II) which is typically B2 material.",
+      "fix": "Replace the conditional subjunctive with a simpler B1 structure: 'Falls Sie mir ein besseres Angebot machen, könnte ich interessiert sein, zu bleiben' or 'Wenn Sie mir ein besseres Angebot machen würden, würde ich vielleicht bleiben.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The language is mostly B1 but contains some advanced elements (conditional sentences with würde, abstract concepts like 'inbegriffen') that push toward B2, and the overall sophistication slightly exceeds typical B1 requirements.",
+      "fix": "Simplify the conditional sentence 'Wenn Sie mir ein besseres Angebot machen würden, würde ich vielleicht doch bleiben' to 'Wenn Sie mir ein besseres Angebot machen, bleibe ich vielleicht'; replace 'inbegriffen' with more common 'enthalten'; consider shortening some sentences to be more conversational and less formal."
+    }
+  },
+  "gen-b1-hausarzt-ueberweisung-6f0586": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary, sentence structures, use of conditional forms (möchte, könnten, wäre), and practical healthcare context are all appropriate for B1 level, with natural and varied sentence construction.",
+      "fix": ""
+    }
+  },
+  "gen-b1-kaffeekueche-tratsch-8bf8d9": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The dialogue uses appropriate B1 vocabulary, natural sentence structures with subordinate clauses (weil, obwohl, dass, wenn), mixed tenses (present, perfect, conditional), and discusses everyday workplace topics with some abstraction, all characteristic of B1 level.",
+      "fix": null
+    }
+  },
+  "gen-b1-krank-kind-46eb63": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "While most sentences are solidly B1, the overall complexity and sophisticated structures ('Obwohl ich nicht im Büro bin', conditional constructions, 'falls etwas Dringendes vorkommt') occasionally exceed B1 and lean toward B2.",
+      "fix": "Simplify some constructions: replace 'Obwohl ich nicht im Büro bin, könnte ich die E-Mails von zu Hause aus bearbeiten' with 'Ich bin nicht im Büro, aber ich kann die E-Mails von zu Hause bearbeiten'; simplify 'falls etwas Dringendes vorkommt' to 'wenn etwas Wichtiges passiert'; the remaining sentences are appropriate for B1."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The language is slightly more formal and complex than typical B1, with sophisticated structures like 'würde ich gerne' conditional, multiple subordinate clauses, and very polished business register that exceeds B1 requirements.",
+      "fix": "Simplify to more direct B1 register: 'Mein Sohn ist krank. Er hat Fieber und muss zu Hause bleiben. Ich möchte heute und morgen frei nehmen. Ich kann von zu Hause arbeiten und meine E-Mails lesen. Wenn es wichtig ist, können Sie mich anrufen. Danke für dein Verständnis.' - Remove 'würde' conditional, reduce subordinate clauses, use more direct language."
+    }
+  },
+  "gen-b1-nachbar-laerm-266acc": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The dialogue contains several B2-level features (conditional II 'wäre...hätte', complex subordination, abstract concepts like 'verständnisvoll') mixed with B1 structures, making it slightly above B1 target level.",
+      "fix": "Simplify sentence 4 to 'Wenn die Musik um zweiundzwanzig Uhr leiser ist, habe ich kein Problem damit' (conditional I instead of II) and replace 'verständnisvoll' with 'verständig' or 'nett' to maintain consistent B1 vocabulary throughout."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The text is slightly above B1 in complexity, particularly with sophisticated structures like conditional clauses with subjunctive II (\"Wenn du dich damit einverstanden erklärst, würde ich mich sehr freuen\") and abstract reasoning that push toward B2.",
+      "fix": "Simplify sentences 7-8: Replace \"Wenn du dich damit einverstanden erklärst, würde ich mich sehr freuen\" with \"Das würde mir sehr helfen\" and \"Wir sind Nachbarn und sollten gut miteinander auskommen, obwohl wir unterschiedliche Gewohnheiten haben\" with \"Wir sind Nachbarn und sollten gut miteinander auskommen.\""
+    }
+  },
+  "gen-b1-reklamation-966c98": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The language demonstrates appropriate B1 complexity with varied sentence structures, conditional forms (Konjunktiv II), subordinate clauses, formal register vocabulary (Reklamation, Entschädigung, Versand), and clear communicative purpose in a realistic complaint scenario.",
+      "fix": null
+    }
+  },
+  "gen-b1-restaurant-beschwerde-554fca": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1 (mixed)",
+      "reason": "While most sentences are B1-appropriate, sentence 6 contains a grammatical error that undermines credibility, and the overall register is slightly inconsistent.",
+      "fix": "Change 'weil wir Ihre Zufriedenheit möchten' to 'weil uns Ihre Zufriedenheit wichtig ist' or 'weil wir zufriedene Gäste mögen'. The original phrasing is unnatural; B1 learners should use more precise constructions with Wichtigkeit or Verben wie 'schätzen/wertschätzen'."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The sentences are mostly B1-appropriate, but sentence 5 uses the conditional perfect (hätten...können) and sentence 6-7 contain sophisticated conjunctions and abstract reasoning that push toward B2.",
+      "fix": "Simplify sentences 5-7: Replace 'Wir hätten das Essen besser vorbereiten können' with 'Es tut uns leid, dass das Essen nicht gut war' and 'Weil uns die Zufriedenheit unserer Gäste sehr wichtig ist' with 'Die Zufriedenheit unserer Gäste ist uns wichtig, darum...' to maintain B1 level."
+    }
+  },
+  "gen-b1-silvester-5b8b1e": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary, sentence structures, use of past tense, conditional mood, subordinate clauses (obwohl, weil, ob, wenn, damit), and abstract concepts about New Year's resolutions are all appropriate for B1 level and sound natural.",
+      "fix": null
+    }
+  },
+  "gen-b1-supermarkt-angebote-e413f0": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "Sentence 4 uses the pluperfect subjunctive (hätte...gewusst) which exceeds B1 complexity; sentence 8 contains the abstract noun 'unwirtschaftlich' and conditional reasoning that pushes toward B2.",
+      "fix": "Sentence 4: Change to 'Ich wünschte, ich hätte vorher gewusst, dass diese Ölmarke im Angebot ist' or simplify to 'Ich hätte gerne vorher gewusst, dass...' Sentence 8: Replace 'unwirtschaftlich' with 'zu teuer' and simplify to 'Es wäre besser, wenn wir nicht so oft Fertigprodukte kaufen würden, weil sie zu viel kosten.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The text mixes appropriate B1 content with several B2-level structures, particularly the extended use of conditional clauses and subjunctive mood that exceed typical B1 complexity.",
+      "fix": "Reduce the frequency of conditional sentences (Konjunktiv II): keep 1-2 examples but simplify others like 'Wenn wir regionale Produkte kaufen würden...' to 'Wenn wir regionale Produkte kaufen, unterstützen wir die lokalen Bauern' and 'Es wäre besser, wenn...' to 'Es ist besser, wenn...'. This maintains B1 level while keeping the topic natural."
+    }
+  },
+  "gen-b1-verein-ehrenamt-c9e076": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The sentences demonstrate appropriate B1 vocabulary (Ehrenamt, begeistert, erfüllt), mix of simple and complex structures with subordinate clauses (weil, dass, wenn, obwohl), conditional mood (würde), and present perfect tense, all expressed naturally about a concrete personal topic.",
+      "fix": null
+    }
+  },
+  "gen-b1-wetter-klima-d441b8": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary, sentence structures, use of conditional clauses (würden eingehen, könnten kaufen), comparison structures, and mix of simple and complex sentences are appropriate for B1 level and sound natural.",
+      "fix": ""
+    }
+  },
+  "gen-c2-debatte-cdd23a": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated argumentation with complex subordination, abstract conceptualization, rhetorical devices (rhetorical questions, antithesis), advanced vocabulary (Kohäsion, Divergenzen, Bürgerhaftung, Zwangsmaßnahmen), and nuanced conditional reasoning appropriate for formal debate at the highest level.",
+      "fix": null
+    }
+  },
+  "gen-c2-essay-zeit-f2e471": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated vocabulary (vielbeschworene, Reizüberflutung, Muße, Tiefendimension), complex multi-clause sentences with embedded subordinate clauses, philosophical abstraction, and mastery of German stylistic conventions appropriate for formal academic discourse.",
+      "fix": null
+    }
+  },
+  "gen-c2-feuilleton-db1efc": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated vocabulary (Verunsicherung, Kontemplation, Akkumulation), complex sentence structures with multiple subordinate clauses, advanced grammatical constructions (als würden, zu wünschen, nachgelagert sein), abstract philosophical reasoning, and nuanced argumentation typical of C2 level.",
+      "fix": null
+    }
+  },
+  "gen-c2-interview-ironie-985e37": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated vocabulary (Feuilletonist, gnadenlos zerfetzt, Projektion), complex nested clause structures, masterful use of irony and paradox, advanced syntactic patterns (participial constructions, conditional arguments), subjunctive moods, and abstract conceptual argumentation typical of C2 level.",
+      "fix": null
+    }
+  },
+  "gen-c2-jura-862722": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The language demonstrates sophisticated legal German with complex nested clauses, formal register, advanced vocabulary (obwalten, obliegen, einschlägig, Gesetzeswortlaut), conditional subjunctive constructions, and abstract conceptualization appropriate for C2 academic discourse.",
+      "fix": null
+    }
+  },
+  "gen-c2-kabarett-354a98": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated command of German with complex nested clauses, elevated vocabulary (sakrosankt, ellenlang, dergestalt), nuanced use of subjunctive mood, ironic tone, and abstract conceptual argumentation typical of C2 level.",
+      "fix": null
+    }
+  },
+  "gen-c2-leitartikel-8da86e": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text employs sophisticated vocabulary (pulsierende Zentren, Geisterstädte, Urbanität, Revitalisierung), complex sentence structures with multiple subordinate clauses, conditional constructions (sofern nicht, würde bedeuten), abstract conceptual thinking about urban identity and societal values, and maintains a formal editorial register throughout.",
+      "fix": null
+    }
+  },
+  "gen-c2-literarisch-079d34": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The language demonstrates sophisticated vocabulary (melancholische Heiligtum, Übergänglichkeit, verdichten, Apotheose), complex nested clause structures, masterful use of subjunctive mood and conditional constructions, abstract philosophical contemplation, and genuinely natural literary register appropriate for C2 level.",
+      "fix": null
+    }
+  },
+  "gen-c2-wirtschaft-fc7560": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated academic discourse with complex nested structures, abstract conceptualization, nuanced argumentation, advanced vocabulary (Konglomerat, Versäumnisse, Asymmetrie, Erosion, konzertierte Maßnahmen), and appropriate use of subjunctive mood and conditional reasoning typical of C2 economic analysis.",
+      "fix": null
+    }
+  },
+  "gen-c2-wissenschaft-d456af": {
+    "first": {
+      "matches": true,
+      "level": "C2",
+      "reason": "The text demonstrates sophisticated academic vocabulary (Rekonsolidierung, Implikationen, Plastizität), complex nested clause structures, nuanced use of subjunctive mood and hedging expressions (scheint, könnte, wäre freilich), and abstract conceptual thinking appropriate for scientific discourse at the highest level.",
+      "fix": null
+    }
+  }
+}

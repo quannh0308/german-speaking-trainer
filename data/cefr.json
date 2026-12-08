@@ -414,15 +414,215 @@
     "reason": "Simple present-tense sentences with concrete, everyday vocabulary (train, hotel, old town, museums) and no subordinate clauses typical of routine travel planning.",
     "durationSec": 8
   },
+  "gen-a2-anmeldung-2f9391": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic everyday vocabulary (Adresse, Dokumente, Pass), short sentences connected with und/aber, minimal subordination (denn, ohne), and concrete transactional context typical of routine administrative situations.",
+    "durationSec": 35
+  },
+  "gen-a2-apotheke-222845": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, frequent use of modal verbs (können, müssen, sollten) and one subordinate clause (weil), but limited complexity and concrete, everyday pharmacy scenario.",
+    "durationSec": 29
+  },
+  "gen-a2-arzttermin-fc7122": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, mostly present tense and Perfekt, few subordinate clauses (weil), concrete everyday situation (doctor's appointment), appropriate for routine needs at A2 level.",
+    "durationSec": 19
+  },
+  "gen-a2-fahrrad-8da7f6": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, minimal subordination (only 'weil'), present tense with simple questions, and concrete transactional dialogue about buying a bicycle.",
+    "durationSec": 30
+  },
+  "gen-a2-handwerker-e519ac": {
+    "cefr": "A2",
+    "reason": "Simple present and perfect tenses with basic conjunctions (und, aber, weil), everyday vocabulary about home repairs, short to medium sentences, and concrete situational context, but limited subordinate clauses and no complex structures.",
+    "durationSec": 26
+  },
+  "gen-a2-handyvertrag-80ebb1": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, occasional coordination (aber, also), present tense and modal verbs (möchte, brauche), concrete everyday transaction context.",
+    "durationSec": 22
+  },
+  "gen-a2-kaffeekueche-99d5df": {
+    "cefr": "A2",
+    "reason": "Mix of present and Perfekt tenses, some subordinate clauses (weil, da), medium sentence length, concrete everyday topic with personal experience, but limited abstract vocabulary and simple clause structures. (model said B1, clamped to the beginner band)",
+    "durationSec": 31
+  },
+  "gen-a2-kita-cfbbd6": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic everyday vocabulary, short sentences with und/aber coordination, few subordinate clauses (wenn), and concrete here-and-now situations typical of routine communication.",
+    "durationSec": 22
+  },
+  "gen-a2-konto-11193e": {
+    "cefr": "A2",
+    "reason": "Simple present and modal verbs (möchte, muss, kann) with basic subordinate clauses (weil), concrete everyday banking vocabulary, and short to medium sentences typical of routine transactional dialogue.",
+    "durationSec": 24
+  },
+  "gen-a2-krankmeldung-9b21b3": {
+    "cefr": "A2",
+    "reason": "Simple present and perfect tenses, common everyday vocabulary, short sentences joined coordinately, minimal subordination, and concrete immediate situation typical of A2 level.",
+    "durationSec": 17
+  },
+  "gen-a2-markt-dd5e84": {
+    "cefr": "A2",
+    "reason": "Everyday vocabulary and simple sentences with basic subordination (weil), routine present tense, and concrete marketplace transactions typical of A2 communicative tasks.",
+    "durationSec": 23
+  },
+  "gen-a2-nachbarn-8d0624": {
+    "cefr": "A2",
+    "reason": "Simple present and perfect tenses, basic subordinate clauses (weil, und), concrete everyday vocabulary about moving and neighbors, but limited sentence complexity and mostly here-and-now topics.",
+    "durationSec": 30
+  },
+  "gen-a2-ostern-688450": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, mostly present and Perfekt tenses, few subordinate clauses, and concrete everyday family situations.",
+    "durationSec": 23
+  },
+  "gen-a2-paket-d00458": {
+    "cefr": "A2",
+    "reason": "Learner uses medium-length sentences with regular subordinate clauses (weil, dass-equivalent), past tenses (Perfekt, Präteritum context), modal verbs, and personal experience, but lacks complex nested structures and abstract argumentation typical of B2. (model said B1, clamped to the beginner band)",
+    "durationSec": 24
+  },
+  "gen-a2-pfand-aaad80": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, mostly present tense and Perfekt, concrete everyday situation (bottle deposit, shopping), minimal subordination, and short sentence structures typical of A2 level.",
+    "durationSec": 23
+  },
+  "gen-a2-rechnung-8ec16e": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, occasional subordinate clauses (weil), present tense and Perfekt, concrete situational context, but limited sentence complexity and minimal use of advanced structures.",
+    "durationSec": 17
+  },
+  "gen-a2-sportverein-bc53d9": {
+    "cefr": "A2",
+    "reason": "Simple, mostly present-tense sentences with basic vocabulary, few subordinate clauses (only 'weil'), and concrete, transactional content suitable for routine administrative situations.",
+    "durationSec": 29
+  },
+  "gen-a2-verspaetung-e09d69": {
+    "cefr": "A2",
+    "reason": "Mix of present and perfect tenses, some subordinate clauses (dass, wenn, ob, weil implied), concrete personal situation with modest complexity, but limited abstract vocabulary and straightforward sentence construction. (model said B1, clamped to the beginner band)",
+    "durationSec": 28
+  },
+  "gen-a2-weihnachten-79fdf5": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, some modal verbs and subordinate clauses (weil), but limited complexity and mostly present tense with concrete, everyday Christmas activities.",
+    "durationSec": 26
+  },
+  "gen-a2-wetter-151f5c": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, occasional coordination (und/aber), Perfekt and modal verbs (wollte), but no subordinate clauses or complex structures beyond elementary small talk about weather.",
+    "durationSec": 16
+  },
+  "gen-a2-wohnung-suchen-799baa": {
+    "cefr": "A2",
+    "reason": "Mix of present and Perfekt tenses, simple subordinate clauses (weil), personal experience narrative, and familiar vocabulary about routine life topics, but limited complexity and abstraction. (model said B1, clamped to the beginner band)",
+    "durationSec": 27
+  },
+  "gen-a2-zahnarzt-5acd27": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, frequent use of und/aber, few subordinate clauses (weil, wenn), present and modal verbs (brauchst, kannst, solltest), concrete everyday situation with minimal complexity.",
+    "durationSec": 26
+  },
+  "gen-b1-bahn-erstattung-8f8e9d": {
+    "cefr": "B1",
+    "reason": "Uses regular subordinate clauses (weil, dass, wenn, obwohl), Perfekt and Präteritum tenses, some Konjunktiv II (hätte gewusst, hätte angerufen), and discusses personal experience with familiar but slightly less frequent vocabulary; however, lacks the complexity, passive constructions, and abstract argumentation of B2.",
+    "durationSec": 34
+  },
+  "gen-b1-bank-ueberweisung-664943": {
+    "cefr": "B1",
+    "reason": "Mix of present and Perfekt tenses, regular subordinate clauses (weil, falls, damit), topic-specific vocabulary (Überweisung, Kontonummer, Vermieter), medium sentence length, and personal problem-solving context, but limited use of complex structures and abstract reasoning.",
+    "durationSec": 33
+  },
+  "gen-b1-besichtigung-fragen-a88155": {
+    "cefr": "B1",
+    "reason": "The learner uses a mix of present tense, modal verbs (könnten, würden), and subordinate clauses (wie hoch, ob, wenn), with practical vocabulary and coherent medium-length sentences appropriate for a real-world scenario.",
+    "durationSec": 29
+  },
+  "gen-b1-elternabend-f0d2d8": {
+    "cefr": "B2",
+    "reason": "Formal register with subordinate clauses (weil, Falls, Obwohl, wenn), conditional Konjunktiv II (würde reagieren), abstract reasoning about safety and organization, and sophisticated vocabulary (finanzielle Probleme, Versicherungen, Sicherheit) indicate upper-intermediate professional competence.",
+    "durationSec": 31
+  },
   "gen-b1-erster-monat-job-a9ff1a": {
     "cefr": "B1",
     "reason": "Mix of Perfekt and Präteritum with regular subordinate clauses (weil, wenn, dass), personal narrative with some opinion, and medium sentence complexity; vocabulary is accessible but includes some less frequent words like 'überfordert' and 'anstrengend'.",
     "durationSec": 33
   },
+  "gen-b1-fahrrad-unfall-a97ae6": {
+    "cefr": "B1",
+    "reason": "Learner uses medium-length sentences with regular subordinate clauses (weil, falls, wenn), conditional constructions (würde, können wir), and handles a practical situation with some opinion expression, but lacks complex nested structures and abstract reasoning expected at B2.",
+    "durationSec": 35
+  },
+  "gen-b1-grundschule-992582": {
+    "cefr": "B1",
+    "reason": "Mostly simple sentences with some subordinate clauses (weil, dass, wenn, obwohl), modal verbs and Perfekt used appropriately, concrete personal situation discussed with some conditional structures (Es wäre, würden), but vocabulary and syntax remain straightforward without complex nesting or abstract reasoning.",
+    "durationSec": 30
+  },
+  "gen-b1-handwerker-termin-885b28": {
+    "cefr": "B1",
+    "reason": "Mix of Präteritum and Konjunktiv II, regular subordinate clauses (weil, deshalb), personal narrative with some abstract reflection, but vocabulary and sentence structure remain straightforward without complex nesting or formal register.",
+    "durationSec": 33
+  },
+  "gen-b1-handy-kuendigen-452ce0": {
+    "cefr": "B1",
+    "reason": "The learner uses a mix of present and conditional tenses, subordinate clauses (weil, wenn, was), formal business vocabulary (Kündigungsfrist, Tarif, inbegriffen), and discusses abstract concepts (prices, contract terms), but lacks the sophisticated passive constructions, nested clauses, and idiomatic precision expected at B2.",
+    "durationSec": 38
+  },
   "gen-b1-hausarzt-ruecken-b272de": {
     "cefr": "B1",
     "reason": "Medical context with regular subordinate clauses (als, obwohl, wenn, dass), Perfekt and Konjunktiv II (hätte sollen, würde), and concrete personal experience, but vocabulary and structures remain accessible without advanced abstractions or complex nested syntax.",
     "durationSec": 36
+  },
+  "gen-b1-hausarzt-ueberweisung-6f0586": {
+    "cefr": "B1",
+    "reason": "Mix of present and conditional tenses, some subordinate clauses (dass, wenn, auch wenn), medical vocabulary appropriate to context, but sentence structure remains relatively straightforward without complex nesting or formal abstractions.",
+    "durationSec": 32
+  },
+  "gen-b1-kaffeekueche-tratsch-8bf8d9": {
+    "cefr": "B1",
+    "reason": "The text uses regular subordinate clauses (weil, dass, obwohl, wenn), Perfekt and conditional constructions (würde, könnte), and discusses personal workplace experiences with some opinion, but lacks the density, passive constructions, and abstract argumentation expected at B2.",
+    "durationSec": 39
+  },
+  "gen-b1-krank-kind-46eb63": {
+    "cefr": "B1",
+    "reason": "The text uses medium sentence length, regular subordinate clauses (dass, wenn), conditional structures (würde), and demonstrates personal communication about a concrete situation with some politeness formulas, but lacks the complexity, passive constructions, and abstract argumentation expected at B2 level.",
+    "durationSec": 30
+  },
+  "gen-b1-nachbar-laerm-266acc": {
+    "cefr": "B1",
+    "reason": "The text uses medium-length sentences with regular subordinate clauses (weil, dass, wenn, obwohl), Perfekt and conditional forms (würde, Konjunktiv II), and addresses personal experience with some abstraction, but lacks the complexity, density, and formal register of B2.",
+    "durationSec": 32
+  },
+  "gen-b1-reklamation-966c98": {
+    "cefr": "B1",
+    "reason": "Learner uses regular subordinate clauses, modal verbs, and Konjunktiv II (würde, wäre), discusses personal experience with appropriate vocabulary, but lacks the complexity, abstractness, and formal register expected at B2.",
+    "durationSec": 34
+  },
+  "gen-b1-restaurant-beschwerde-554fca": {
+    "cefr": "B1",
+    "reason": "Mix of simple and medium sentences with regular subordinate clauses (weil, dass, wenn, obwohl), Perfekt and conditional (würde, hätten), and personal opinions on familiar topics, but lacks complex nested structures and abstract discourse of B2.",
+    "durationSec": 26
+  },
+  "gen-b1-silvester-5b8b1e": {
+    "cefr": "B1",
+    "reason": "Mix of Perfekt and Konjunktiv II, regular subordinate clauses (weil, obwohl, wenn, damit), personal experience with some opinion, medium sentence complexity.",
+    "durationSec": 36
+  },
+  "gen-b1-supermarkt-angebote-e413f0": {
+    "cefr": "B2",
+    "reason": "Consistent use of Konjunktiv II (hätte gerne gewusst, würden kaufen, wäre besser), subordinate clauses with wenn/weil/obwohl, Perfekt, abstract reasoning about shopping strategies, and varied sentence length demonstrate solid upper-intermediate proficiency.",
+    "durationSec": 38
+  },
+  "gen-b1-verein-ehrenamt-c9e076": {
+    "cefr": "B1",
+    "reason": "Mix of present and conditional tenses, regular subordinate clauses (weil, dass, wenn, obwohl), personal experience with some abstraction, and moderate sentence complexity with familiar but varied vocabulary.",
+    "durationSec": 29
+  },
+  "gen-b1-wetter-klima-d441b8": {
+    "cefr": "B1",
+    "reason": "Mix of present and conditional tenses, regular subordinate clauses (weil, obwohl, wenn, dass), personal opinions on familiar topics, and mostly medium sentence length with some complexity.",
+    "durationSec": 31
   },
   "gen-b1-wohnungsbesichtigung-d484a8": {
     "cefr": "B1",
@@ -589,10 +789,25 @@
     "reason": "The text employs sophisticated vocabulary (kunstvolles Konstrukt, Nominalstil, Verschleierung), complex nested subordinate clauses with infinitive constructions, formal Konjunktiv I (es handle sich), passive voice with modals, and abstract rhetorical discourse with ironic commentary on bureaucracy as a coherent argumentative structure.",
     "durationSec": 99
   },
+  "gen-c2-debatte-cdd23a": {
+    "cefr": "C1",
+    "reason": "The text employs sophisticated vocabulary (Kohäsion, Divergenzen, Partizipation, Bürgerhaftung), complex nested subordinate clauses with infinitive constructions, Konjunktiv I and II in formal rhetorical contexts, abstract argumentation with counterarguments, and formal discourse markers (indes, gleichwohl, ferner) characteristic of advanced academic debate.",
+    "durationSec": 119
+  },
   "gen-c2-erinnerungskultur-7f2df6": {
     "cefr": "C2",
     "reason": "The text demonstrates rare vocabulary (Verfassung, Unbehagen, anheimfallen, Penetranz), highly complex nested subordinate clauses with infinitive and participle constructions, sophisticated use of Konjunktiv I (ließe sich argumentieren, würde), abstract philosophical discourse on collective memory, and dense nominal style characteristic of formal academic writing at the highest proficiency level.",
     "durationSec": 131
+  },
+  "gen-c2-essay-zeit-f2e471": {
+    "cefr": "C2",
+    "reason": "The text employs sophisticated abstract vocabulary (Reizüberflutung, Tiefendimension, Zivilcourage), complex nested subordinate clauses with infinitive constructions, Konjunktiv II past forms (wäre zu überdenken, könnte sich erweisen), nominal style (das Unbehagen, die Muße), and sustained formal philosophical argumentation with rare, stylistically refined expressions (vielbeschworene, rastlosen Umherirrens, stimulierender Widerstand).",
+    "durationSec": 98
+  },
+  "gen-c2-feuilleton-db1efc": {
+    "cefr": "C1",
+    "reason": "The text employs sophisticated abstract argumentation, complex nested subordinate clauses, formal nominalization (die Verunsicherung, die Konfrontation, die Kontemplation), Konjunktiv II constructions (würden, wäre zu wünschen), participial phrases (von keinem Filter vermittelte Konfrontation), and idiomatic precision (zur zweiten Natur geworden, sich einer Sache hinzugeben) characteristic of philosophical and critical discourse.",
+    "durationSec": 114
   },
   "gen-c2-firmenjubilaeum-242ffa": {
     "cefr": "C2",
@@ -609,10 +824,45 @@
     "reason": "The text employs sophisticated abstract economic discourse with complex nested subordinate clauses, formal passive constructions with modals, Konjunktiv I/II (wäre, bedürften, hätte, könnte), rare technical vocabulary (Gratwanderung, Transmission, asymmetrisch belastet, Plusquamperfekt context), and dense nominal style characteristic of academic German at the highest level.",
     "durationSec": 89
   },
+  "gen-c2-interview-ironie-985e37": {
+    "cefr": "C2",
+    "reason": "The text demonstrates exceptional command of sophisticated vocabulary (Feuilletonist, Oberflächlichkeit, paradoxe Kunstfertigkeit), complex nested subordinate clauses with infinitive constructions, formal register with rhetorical irony, abstract argumentation about art and criticism, and masterful use of Konjunktiv II and modal constructions—all hallmarks of native-like proficiency.",
+    "durationSec": 118
+  },
+  "gen-c2-jura-862722": {
+    "cefr": "C2",
+    "reason": "Sophisticated legal discourse with complex nested subordinate clauses, formal nominalized constructions (Eigenbedarfskündigung, Gesetzeswortlauts), Konjunktiv I (obwalten, obliegt), passive structures with modals, and abstract argumentation about legal principles using rare vocabulary (fragil, widrigenfalls, einschlägig) and rhetorical density.",
+    "durationSec": 122
+  },
+  "gen-c2-kabarett-354a98": {
+    "cefr": "C2",
+    "reason": "The text employs sophisticated vocabulary (sakrosankten, dergestalt, avanciert), complex nested subordinate clauses with infinitive constructions, Konjunktiv I and II in formal contexts, and abstract rhetorical discourse on social philosophy delivered through ironic, stylistically refined commentary.",
+    "durationSec": 122
+  },
+  "gen-c2-leitartikel-8da86e": {
+    "cefr": "C2",
+    "reason": "The text employs sophisticated vocabulary (pulsierende, verwandeln sich, Geisterstädte, Planungskatastrophe), complex nested subordinate clauses with infinitive constructions, Konjunktiv I and II in formal register, abstract rhetorical argumentation with metaphorical language (Herz einer Gesellschaft), and dense nominal style characteristic of formal editorial discourse.",
+    "durationSec": 84
+  },
+  "gen-c2-literarisch-079d34": {
+    "cefr": "C2",
+    "reason": "The text employs rare and nuanced vocabulary (melancholisch, Übergänglichkeit, fahle Neonröhren, sublime Regungslosigkeit), complex nested subordinate clauses with infinitive and participle constructions (zu versetzen vermag, zu verklären vermöchte), sophisticated syntactic patterns (inversion, rhetorical questions), Konjunktiv I and II in formal registers, and highly abstract philosophical discourse on human existence and perception rather than concrete observation.",
+    "durationSec": 100
+  },
   "gen-c2-sprache-feuilleton-d42af6": {
     "cefr": "C2",
     "reason": "The text employs sophisticated philosophical vocabulary (Kontingenz, Palimpsest, performativ, semantische Vitalität), complex nested subordinate clauses with infinitive constructions, formal Konjunktiv I and II, passive voice, and abstract rhetorical discourse on language and culture that demands mastery of rare, nuanced, and stylistically refined German.",
     "durationSec": 90
+  },
+  "gen-c2-wirtschaft-fc7560": {
+    "cefr": "C1",
+    "reason": "The text employs sophisticated vocabulary (Phänomen, Bedrängnis, Konglomerat, Versäumnisse), complex nested subordinate clauses with passive and infinitive constructions, formal register with rhetorical devices (paradox, Teufelskreis), and abstract argumentation typical of academic discourse.",
+    "durationSec": 89
+  },
+  "gen-c2-wissenschaft-d456af": {
+    "cefr": "C1",
+    "reason": "The text employs sophisticated academic vocabulary (Rekonsolidierung, Implikationen, Plastizität), complex nested subordinate clauses with infinitive constructions, Konjunktiv I and II in formal contexts, abstract theoretical discourse on neuroscience, and dense nominal style characteristic of scientific German at advanced professional level.",
+    "durationSec": 83
   },
   "merkel-corona-2020-01": {
     "cefr": "B2",
@@ -684,6 +934,21 @@
     "reason": "Complex sentence structures with nested subordinate clauses (conditional, causal), formal register, abstract argumentation about collective responsibility, and sophisticated vocabulary (Einschränkungen, Disziplin, herzlich, vernünftig) indicate upper-intermediate to advanced proficiency.",
     "durationSec": 44
   },
+  "merkel-gewalt-frauen-2020-01": {
+    "cefr": "B2",
+    "reason": "Formal register with broad vocabulary (Unrecht, Leid, kriegerische Auseinandersetzungen, sexualisierte Gewalt), complex subordinate clauses (wie viel...angetan wird, dass wir...zu tun haben), passive constructions, and abstract societal discourse, but lacks the dense complexity and stylistic nuance of C1.",
+    "durationSec": 47
+  },
+  "merkel-gewalt-frauen-2020-02": {
+    "cefr": "B2",
+    "reason": "Formal political discourse with complex sentence structures, nested subordinate clauses, abstract argumentation, passive constructions, and sophisticated vocabulary (Entwicklung, Schicksal, Zufluchtswohnungen) appropriate to a government statement.",
+    "durationSec": 48
+  },
+  "merkel-gewalt-frauen-2020-03": {
+    "cefr": "B2",
+    "reason": "Formal political discourse with complex sentence structures, nested subordinate clauses (bei dem, dass, wenn), passive constructions, abstract arguments about policy measures, and sophisticated vocabulary (Engagement, Maßnahmen, abzustimmen, Betroffenen) typical of official statements.",
+    "durationSec": 46
+  },
   "merkel-neujahr-2021-01": {
     "cefr": "C1",
     "reason": "Sophisticated vocabulary (Mitbürgerinnen, allermenschlichsten, Schutzmaßnahmen), complex nested subordinate clauses with infinitive constructions (sich als richtig erweisen würden), formal register, abstract argumentation about societal challenges, and elevated rhetorical style characteristic of political discourse.",
@@ -723,6 +988,66 @@
     "cefr": "C1",
     "reason": "Sophisticated formal register with complex nested subordinate clauses, abstract reflective content, varied tenses (Präsens, Perfekt, Plusquamperfekt), and rhetorical devices appropriate to high-level political discourse.",
     "durationSec": 47
+  },
+  "merkel-weihnachten-2020-01": {
+    "cefr": "B2",
+    "reason": "Formal register with abstract arguments (freedom, democracy, peace), complex subordinate clauses (dass, die, um zu), passive constructions, and sophisticated vocabulary (Einsatz, Botschafter, Stabilität) typical of political discourse.",
+    "durationSec": 42
+  },
+  "merkel-weihnachten-2020-02": {
+    "cefr": "B2",
+    "reason": "Complex sentence structures with nested subordinate clauses, abstract reasoning about sacrifice and duty, formal register, and sophisticated vocabulary (Auslandseinsatz, Rückhalt, einschränkt) place this at B2 level.",
+    "durationSec": 48
+  },
+  "merkel-weihnachten-2020-03": {
+    "cefr": "B2",
+    "reason": "Formal political discourse with complex subordination, abstract arguments about global conflicts, sophisticated vocabulary (Entbehrungen, würdigen, Engagement), passive constructions, and rhetorical address typical of official speeches. (model said C1, clamped to the intermediate band)",
+    "durationSec": 60
+  },
+  "merz-kabinettsklausur-2026-01": {
+    "cefr": "C1",
+    "reason": "Sophisticated formal political discourse with complex subordinate clauses, abstract argumentation, varied tenses, and elevated register appropriate to official speech-making.",
+    "durationSec": 75
+  },
+  "merz-kabinettsklausur-2026-02": {
+    "cefr": "B2",
+    "reason": "Broad vocabulary (Wettbewerbsfähigkeit, Aufschwung, Potenziale), frequent subordinate clauses (wenn auch nicht, davon bin ich überzeugt), complex sentence structures with passive and modal constructions, and abstract argumentation about economic policy and competitiveness.",
+    "durationSec": 59
+  },
+  "merz-kabinettsklausur-2026-03": {
+    "cefr": "B2",
+    "reason": "Formal political discourse with sophisticated vocabulary (Wettbewerbsfähigkeit, Mittelstand, Kabinettsklausur), complex sentence structures with multiple subordinate clauses, abstract argumentation about economic policy, and consistent use of passive constructions and conditional reasoning.",
+    "durationSec": 58
+  },
+  "merz-kabinettsklausur-2026-04": {
+    "cefr": "B2",
+    "reason": "Broad vocabulary (Wettbewerbsfähigkeit, Drohnenabwehr, handelspolitische Konflikte), frequent subordinate clauses (wie-clauses, die-clauses), complex sentence structures with passive and modal constructions, and abstract argumentation about policy and competitiveness.",
+    "durationSec": 71
+  },
+  "merz-kabinettsklausur-2026-05": {
+    "cefr": "B2",
+    "reason": "Formal political discourse with broad vocabulary (Fadenkreuz, hybrid, skrupellos, Sachschäden), frequent subordinate clauses (dass, um...zu, aber auch), passive constructions, and abstract argumentation about security policy, though lacking the dense complexity and stylistic nuance of C1.",
+    "durationSec": 50
+  },
+  "merz-kabinettsklausur-2026-06": {
+    "cefr": "B2",
+    "reason": "Formal political discourse with complex sentence structures, abstract concepts (deterrence, hybrid attacks), passive constructions, and sophisticated vocabulary (Urheber, hybrid Angriffe, Nachrichtendienste), though syntax remains relatively straightforward without deeply nested subordination.",
+    "durationSec": 42
+  },
+  "merz-kabinettsklausur-2026-07": {
+    "cefr": "B2",
+    "reason": "Complex sentence structures with nested subordinate clauses (um...zu, dass-clauses), formal political discourse, abstract concepts (Wettbewerbsfähigkeit, Handlungsbedarf), and sophisticated vocabulary (Einsatzkräfte, Ernteausfälle, Plusquamperfekt 'habe...besucht') mark this as upper-intermediate formal German.",
+    "durationSec": 69
+  },
+  "merz-kabinettsklausur-2026-08": {
+    "cefr": "C1",
+    "reason": "Complex formal political discourse with nested subordinate clauses, abstract argumentation, Konjunktiv II constructions, passive voice, and sophisticated rhetorical devices typical of high-level institutional German.",
+    "durationSec": 86
+  },
+  "merz-kabinettsklausur-2026-09": {
+    "cefr": "B2",
+    "reason": "Formal political discourse with complex nested subordinate clauses, abstract argumentation, passive constructions, and sophisticated vocabulary (Wettbewerbsfähigkeit, Klausurtagung, Kabinett), though somewhat formulaic rather than demonstrating C1-level precision or idiomatic range.",
+    "durationSec": 38
   },
   "merz-neujahr-2026-01": {
     "cefr": "C1",
