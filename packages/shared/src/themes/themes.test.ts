@@ -33,6 +33,34 @@ describe('themes', () => {
     }
   });
 
+  it('text on CEFR level chips, the accent and the page reads at WCAG AA (4.5:1)', () => {
+    const luminance = (hex: string) => {
+      const [r, g, b] = [1, 3, 5].map((i) => {
+        const c = parseInt(hex.slice(i, i + 2), 16) / 255;
+        return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+      });
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    };
+    const contrast = (a: string, b: string) => {
+      const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x);
+      return (hi + 0.05) / (lo + 0.05);
+    };
+    for (const theme of THEMES) {
+      const t = theme.tokens;
+      const pairs: [string, string, string][] = [
+        ['fg', t.fg, t.bg],
+        ['fg on surface', t.fg, t.surface],
+        ['accent-fg', t['accent-fg'], t.accent],
+        ...(['level-a1', 'level-a2', 'level-b1', 'level-b2', 'level-c1', 'level-c2'] as const).map(
+          (level): [string, string, string] => [level, t['level-fg'], t[level]],
+        ),
+      ];
+      for (const [name, fg, bg] of pairs) {
+        expect(contrast(fg, bg), `${theme.id} ${name}`).toBeGreaterThanOrEqual(4.5);
+      }
+    }
+  });
+
   it('theme ids are unique', () => {
     expect(new Set(THEMES.map((t) => t.id)).size).toBe(THEMES.length);
   });
