@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import type { ActivityType, ActivityScore, ActivitySummary } from '../services/activity-scores';
+import type { ActivityType, ActivityScore, ActivitySummary } from '@german-trainer/shared';
 import { saveActivityScore, getActivitySummaries, getActivityHistory } from '../services/activity-scores';
 
 interface UseActivityScoreReturn {

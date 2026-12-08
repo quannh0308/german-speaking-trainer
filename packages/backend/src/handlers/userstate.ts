@@ -3,6 +3,7 @@ import { GetCommand, PutCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { corsHeaders } from "../utils/cors.js";
 import { getUserId } from "../utils/identity.js";
+import { userPk, userStateSk } from "@german-trainer/shared";
 
 function res(statusCode: number, body: unknown) {
   return {
@@ -24,8 +25,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
   const stateType = event.pathParameters?.type;
   if (!stateType) return res(400, { error: "Missing state type" });
 
-  const pk = `USER#${userId}`;
-  const sk = `STATE#${stateType}`;
+  const pk = userPk(userId);
+  const sk = userStateSk(stateType);
 
   if (event.httpMethod === "GET") {
     const result = await docClient.send(new GetCommand({ TableName: tableName, Key: { pk, sk } }));

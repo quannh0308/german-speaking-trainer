@@ -3,6 +3,14 @@ import { ScanCommand, BatchGetCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { getUserId } from "../utils/identity.js";
+import {
+  META_SK,
+  SEGMENT_SCORE_ATTRIBUTE_PREFIX,
+  contentIdFromPk,
+  contentPk,
+  type ContentProgress,
+  type RecentScore,
+} from "@german-trainer/shared";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -19,7 +27,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       const result = await docClient.send(new ScanCommand({
         TableName: tableName,
         FilterExpression: "userId = :uid AND sk = :meta",
-        ExpressionAttributeValues: { ":uid": userId, ":meta": "META" },
+        ExpressionAttributeValues: { ":uid": userId, ":meta": META_SK },
         ...(lastKey && { ExclusiveStartKey: lastKey }),
       }));
       items.push(...(result.Items ?? []));
@@ -30,10 +38,10 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     let totalScore = 0;
     let totalMaxScore = 0;
     const contentIds = new Set<string>();
-    const recentScores: any[] = [];
+    const recentScores: RecentScore[] = [];
     let thisWeekScore = 0;
     let thisWeekSessions = 0;
-    const progressMap: Record<string, { totalScore: number; maxScore: number; segmentsCompleted: number }> = {};
+    const progressMap: Record<string, ContentProgress> = {};
 
     const now = new Date();
     const startOfWeek = new Date(now);
@@ -50,7 +58,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       let segCount = 0;
 
       for (const [key, val] of Object.entries(session)) {
-        if (key.startsWith('score_seg') && val && typeof val === 'object') {
+        if (key.startsWith(SEGMENT_SCORE_ATTRIBUTE_PREFIX) && val && typeof val === 'object') {
           const seg = val as any;
           sessionScore += Number(seg.score) || 0;
           sessionMax += Number(seg.maxScore) || 0;
@@ -95,14 +103,14 @@ export const handler: APIGatewayProxyHandler = async (event) => {
           const result = await docClient.send(new BatchGetCommand({
             RequestItems: {
               [contentTable]: {
-                Keys: batch.map(id => ({ pk: `CONTENT#${id}`, sk: 'META' })),
+                Keys: batch.map(id => ({ pk: contentPk(id), sk: META_SK })),
                 ProjectionExpression: 'pk, title',
               },
             },
           }));
           const items = result.Responses?.[contentTable] || [];
           for (const item of items) {
-            const id = (item.pk as string).replace('CONTENT#', '');
+            const id = contentIdFromPk(item.pk as string);
             for (const score of recentScores) {
               if (score.contentId === id) score.title = item.title;
             }

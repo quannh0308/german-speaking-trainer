@@ -1,24 +1,9 @@
 import { useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
+import type { GrammarDrill } from '@german-trainer/shared';
 import { useDrillProgress } from '../hooks/useDrillProgress';
 
-interface DrillQuestion {
-  type: 'article-choice' | 'fill-blank' | 'conjugation' | 'sentence-builder';
-  prompt: string;
-  options?: string[];
-  answer: string | string[];
-  explanation?: string;
-}
-
-interface DrillData {
-  id: string;
-  title: string;
-  topic: string;
-  level: string;
-  questions: DrillQuestion[];
-}
-
-const grammarFiles = import.meta.glob<{ default: DrillData }>(
+const grammarFiles = import.meta.glob<{ default: GrammarDrill }>(
   '/data/grammar/*.json',
   { eager: true }
 );
@@ -26,7 +11,7 @@ const grammarFiles = import.meta.glob<{ default: DrillData }>(
 interface TopicGroup {
   topic: string;
   level: string;
-  drills: DrillData[];
+  drills: GrammarDrill[];
   bestPct: number | null;
   completedCount: number;
 }

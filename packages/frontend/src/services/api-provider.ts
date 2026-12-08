@@ -4,18 +4,23 @@
  *
  * Pages/components import from this module instead of individual API files.
  */
-import type { ContentFilters, ContentListResponse, ContentDetail } from './content-api';
-import type { ScoresSummary, ContentScores, WeeklyScoresResponse } from './scores-api';
-import type { Session, AnalysisResult } from './session-api';
+import type {
+  AnalysisResult,
+  ContentDetail,
+  ContentScores,
+  ScoresSummary,
+  Session,
+  TranslationResult,
+  WeeklyScoresResponse,
+} from '@german-trainer/shared';
+import type { ContentFilters, ContentListResponse } from './content-api';
 import type { ExerciseSet, ExerciseAnswer, ExerciseSubmitResult } from './exercises-api';
-import type { TranslationResult, TTSResult } from './translate-api';
+import type { TTSResult } from './translate-api';
 
 // Re-export all types for consumer convenience
-export type { ContentItem, ContentDetail, ContentFilters, ContentListResponse, ContentSegment, ContentWord } from './content-api';
-export type { ScoresSummary, ContentScores, WeeklyScoresResponse, CumulativeScore, WeeklyScore, RecentScore, WeeklyScoreEntry } from './scores-api';
-export type { Session, AnalysisResult, WordScore } from './session-api';
+export type { ContentFilters, ContentListResponse } from './content-api';
 export type { Exercise, ExerciseSet, ExerciseAnswer, ExerciseResult, ExerciseSubmitResult } from './exercises-api';
-export type { TranslationResult, TTSResult } from './translate-api';
+export type { TTSResult } from './translate-api';
 
 
 // Content

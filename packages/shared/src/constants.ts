@@ -1,14 +1,9 @@
-/**
- * Shared constants for the German Speaking Trainer application.
- */
+import type { LicenseType } from './model/content';
 
-import type { LicenseType } from './types';
+export { DIFFICULTY_LEVELS } from './model/content';
 
 /** Available topic categories for content items. */
 export const TOPIC_CATEGORIES = ['political', 'science', 'daily'] as const;
-
-/** Available difficulty levels for content items. */
-export const DIFFICULTY_LEVELS = ['beginner', 'intermediate', 'advanced'] as const;
 
 /** License definitions mapping each LicenseType to its properties. */
 export const LICENSE_DEFINITIONS: Record<

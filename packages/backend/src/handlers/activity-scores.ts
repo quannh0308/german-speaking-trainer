@@ -4,10 +4,15 @@ import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
 import { getUserId } from "../utils/identity.js";
-
-type ActivityType = "speaking" | "vocabulary" | "grammar" | "conversation" | "exam" | "writing";
-
-const VALID_TYPES: ActivityType[] = ["speaking", "vocabulary", "grammar", "conversation", "exam", "writing"];
+import {
+  ACTIVITY_TYPES,
+  SUMMARY_SK_PREFIX,
+  activitySk,
+  activitySkPrefix,
+  activitySummarySk,
+  userPk,
+  type ActivityType,
+} from "@german-trainer/shared";
 
 function res(statusCode: number, body: unknown) {
   return {
@@ -25,8 +30,8 @@ async function handlePost(event: any) {
   const body = JSON.parse(event.body || "{}");
   const { type, score, maxScore, details, contentId } = body;
 
-  if (!type || !VALID_TYPES.includes(type)) {
-    return res(400, { error: `Invalid type. Must be one of: ${VALID_TYPES.join(", ")}` });
+  if (!type || !ACTIVITY_TYPES.includes(type)) {
+    return res(400, { error: `Invalid type. Must be one of: ${ACTIVITY_TYPES.join(", ")}` });
   }
   if (typeof score !== "number" || score < 0 || score > 100) {
     return res(400, { error: "score must be 0-100" });
@@ -37,14 +42,14 @@ async function handlePost(event: any) {
 
   const timestamp = new Date().toISOString();
   const tableName = env.SCORES_TABLE_NAME;
-  const pk = `USER#${userId}`;
+  const pk = userPk(userId);
 
   // Save activity record
   await docClient.send(new PutCommand({
     TableName: tableName,
     Item: {
       pk,
-      sk: `ACTIVITY#${type}#${timestamp}`,
+      sk: activitySk(type, timestamp),
       type,
       score,
       maxScore,
@@ -58,7 +63,7 @@ async function handlePost(event: any) {
   try {
     await docClient.send(new UpdateCommand({
       TableName: tableName,
-      Key: { pk, sk: `SUMMARY#${type}` },
+      Key: { pk, sk: activitySummarySk(type) },
       UpdateExpression:
         "SET #type = :type, lastActivityAt = :now, " +
         "totalSessions = if_not_exists(totalSessions, :zero) + :one, " +
@@ -77,7 +82,7 @@ async function handlePost(event: any) {
     // bestScore wasn't beaten — update without bestScore
     await docClient.send(new UpdateCommand({
       TableName: tableName,
-      Key: { pk, sk: `SUMMARY#${type}` },
+      Key: { pk, sk: activitySummarySk(type) },
       UpdateExpression:
         "SET #type = :type, lastActivityAt = :now, " +
         "totalSessions = if_not_exists(totalSessions, :zero) + :one",
@@ -95,7 +100,7 @@ async function handlePost(event: any) {
   const summaryResult = await docClient.send(new QueryCommand({
     TableName: tableName,
     KeyConditionExpression: "pk = :pk AND sk = :sk",
-    ExpressionAttributeValues: { ":pk": pk, ":sk": `SUMMARY#${type}` },
+    ExpressionAttributeValues: { ":pk": pk, ":sk": activitySummarySk(type) },
   }));
   const summary = summaryResult.Items?.[0];
   if (summary) {
@@ -107,7 +112,7 @@ async function handlePost(event: any) {
 
     await docClient.send(new UpdateCommand({
       TableName: tableName,
-      Key: { pk, sk: `SUMMARY#${type}` },
+      Key: { pk, sk: activitySummarySk(type) },
       UpdateExpression: "SET averageScore = :avg, bestScore = :best",
       ExpressionAttributeValues: { ":avg": newAvg, ":best": bestScore },
     }));
@@ -124,20 +129,20 @@ async function handleGet(event: any) {
   const params = event.queryStringParameters || {};
   const type = params.type || "all";
   const tableName = env.SCORES_TABLE_NAME;
-  const pk = `USER#${userId}`;
+  const pk = userPk(userId);
 
   if (type === "all") {
     // Get all summary records
     const result = await docClient.send(new QueryCommand({
       TableName: tableName,
       KeyConditionExpression: "pk = :pk AND begins_with(sk, :prefix)",
-      ExpressionAttributeValues: { ":pk": pk, ":prefix": "SUMMARY#" },
+      ExpressionAttributeValues: { ":pk": pk, ":prefix": SUMMARY_SK_PREFIX },
     }));
     return res(200, { summaries: result.Items || [] });
   }
 
-  if (!VALID_TYPES.includes(type as ActivityType)) {
-    return res(400, { error: `Invalid type. Must be 'all' or one of: ${VALID_TYPES.join(", ")}` });
+  if (!ACTIVITY_TYPES.includes(type as ActivityType)) {
+    return res(400, { error: `Invalid type. Must be 'all' or one of: ${ACTIVITY_TYPES.join(", ")}` });
   }
 
   // Get summary + recent activities for specific type
@@ -145,12 +150,12 @@ async function handleGet(event: any) {
     docClient.send(new QueryCommand({
       TableName: tableName,
       KeyConditionExpression: "pk = :pk AND sk = :sk",
-      ExpressionAttributeValues: { ":pk": pk, ":sk": `SUMMARY#${type}` },
+      ExpressionAttributeValues: { ":pk": pk, ":sk": activitySummarySk(type) },
     })),
     docClient.send(new QueryCommand({
       TableName: tableName,
       KeyConditionExpression: "pk = :pk AND begins_with(sk, :prefix)",
-      ExpressionAttributeValues: { ":pk": pk, ":prefix": `ACTIVITY#${type}#` },
+      ExpressionAttributeValues: { ":pk": pk, ":prefix": activitySkPrefix(type) },
       ScanIndexForward: false,
       Limit: 20,
     })),

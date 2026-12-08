@@ -1,5 +1,5 @@
 import { createInterface } from "node:readline";
-import type { LicenseType } from "../commands/import-content.js";
+import type { LicenseType } from "@german-trainer/shared";
 
 /**
  * Interactive CLI prompt utility for the import-content command.

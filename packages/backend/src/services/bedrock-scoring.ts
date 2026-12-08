@@ -7,23 +7,13 @@ import {
   BedrockRuntimeClient,
   InvokeModelCommand,
 } from "@aws-sdk/client-bedrock-runtime";
+import type { WordScore } from "@german-trainer/shared";
 
 const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
 });
 
 const MODEL_ID = process.env.BEDROCK_MODEL_ID || "us.anthropic.claude-haiku-4-5-20251001-v1:0";
-
-export interface WordScore {
-  /** The expected word */
-  expected: string;
-  /** The word the learner actually spoke (or empty if missing) */
-  spoken: string;
-  /** Score: 1.0 = correct, 0.5 = partial, 0.0 = incorrect/missing */
-  score: number;
-  /** Brief feedback for this word */
-  feedback: string;
-}
 
 export interface BedrockScoringResult {
   /** Per-word scoring breakdown */

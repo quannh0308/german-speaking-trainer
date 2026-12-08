@@ -1,22 +1,5 @@
+import { ACTIVITY_TYPES, type ActivityScore, type ActivitySummary, type ActivityType } from '@german-trainer/shared';
 import { api } from './api';
-
-export type ActivityType = 'speaking' | 'vocabulary' | 'grammar' | 'conversation' | 'exam' | 'writing';
-
-export interface ActivityScore {
-  type: ActivityType;
-  score: number;
-  maxScore: number;
-  details?: Record<string, unknown>;
-  completedAt: string;
-}
-
-export interface ActivitySummary {
-  type: ActivityType;
-  totalSessions: number;
-  averageScore: number;
-  bestScore: number;
-  lastActivityAt: string;
-}
 
 const STORAGE_KEY = 'activity_scores';
 
@@ -78,8 +61,7 @@ export async function getActivityHistory(type: ActivityType, limit = 20): Promis
 function computeLocalSummaries(): Record<string, ActivitySummary> {
   const scores = getStoredScores();
   const result: Record<string, ActivitySummary> = {};
-  const types: ActivityType[] = ['speaking', 'vocabulary', 'grammar', 'conversation', 'exam', 'writing'];
-  for (const t of types) {
+  for (const t of ACTIVITY_TYPES) {
     const ts = scores.filter(s => s.type === t);
     if (ts.length > 0) {
       result[t] = {

@@ -1,6 +1,6 @@
 import { useRef, useState, useCallback, useMemo } from 'react';
 import type { MediaPlayerHandle } from '../components/player/MediaPlayer';
-import type { ContentSegment } from '../services/api-provider';
+import type { ContentSegment } from '@german-trainer/shared';
 
 export interface UseMediaPlayerOptions {
   /** Array of content segments for the current media */

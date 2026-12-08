@@ -1,11 +1,10 @@
 import { useCallback } from 'react';
+import type { PracticeActivity } from '@german-trainer/shared';
 import { saveToCloud } from "../services/user-state-sync";
 
 const STORAGE_KEY = 'german_xp';
 
-export type XPSource = 'speaking' | 'practice' | 'srs_review' | 'grammar' | 'dictation' | 'dialog';
-
-export const XP_VALUES: Record<XPSource, number> = {
+export const XP_VALUES: Record<PracticeActivity, number> = {
   speaking: 15,
   practice: 10,
   srs_review: 1,
@@ -16,7 +15,7 @@ export const XP_VALUES: Record<XPSource, number> = {
 
 interface XPEntry {
   amount: number;
-  source: XPSource;
+  source: PracticeActivity;
   date: string; // YYYY-MM-DD
   timestamp: number;
 }
@@ -41,7 +40,7 @@ function saveXP(data: XPData): void {
 }
 
 export function useXP() {
-  const addXP = useCallback((amount: number, source: XPSource) => {
+  const addXP = useCallback((amount: number, source: PracticeActivity) => {
     const data = loadXP();
     data.total += amount;
     data.entries.push({ amount, source, date: getToday(), timestamp: Date.now() });

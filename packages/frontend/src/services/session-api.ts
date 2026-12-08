@@ -1,40 +1,11 @@
+import type { AnalysisResult, Session } from '@german-trainer/shared';
 import { api } from './api';
 
 // --- Interfaces ---
 
-export interface SegmentScore {
-  segmentIndex: number;
-  score: number;
-  maxScore: number;
-  feedback?: string;
-}
-
-export interface Session {
-  id: string;
-  contentId: string;
-  status: string;
-  segmentScores: SegmentScore[];
-  createdAt: string;
-}
-
 export interface RecordingUploadResponse {
   uploadUrl: string;
   recordingId: string;
-}
-
-export interface WordScore {
-  expected: string;
-  spoken: string;
-  score: number;
-  feedback?: string;
-}
-
-export interface AnalysisResult {
-  segmentIndex: number;
-  score: number;
-  maxScore: number;
-  wordScores: WordScore[];
-  overallFeedback?: string;
 }
 
 // --- API Methods ---

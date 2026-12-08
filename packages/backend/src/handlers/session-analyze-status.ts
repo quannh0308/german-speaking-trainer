@@ -15,6 +15,7 @@ import { getEnv } from "../utils/env.js";
 import { scoreWithBedrock } from "../services/bedrock-scoring.js";
 import { calculateSegmentScore } from "../services/scoring-engine.js";
 import { corsHeaders } from "../utils/cors.js";
+import { META_SK, analysisJobSk, sessionPk, transcriptKey, type AnalysisJob } from "@german-trainer/shared";
 
 const transcribeClient = new TranscribeClient({
   region: process.env.AWS_REGION || "us-east-1",
@@ -40,7 +41,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const jobRecord = await docClient.send(
       new GetCommand({
         TableName: sessionsTable,
-        Key: { pk: `SESSION#${sessionId}`, sk: `JOB#${jobId}` },
+        Key: { pk: sessionPk(sessionId), sk: analysisJobSk(jobId) },
       }),
     );
 
@@ -48,10 +49,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       return response(404, { error: "Job not found." });
     }
 
-    const { segmentIndex, expectedText } = jobRecord.Item as {
-      segmentIndex: number;
-      expectedText: string;
-    };
+    const { segmentIndex, expectedText } = jobRecord.Item as AnalysisJob;
 
     // Check Transcribe job status
     const jobResponse = await transcribeClient.send(
@@ -74,9 +72,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     }
 
     // COMPLETED — fetch transcript and score
-    const transcriptKey = `transcriptions/${jobId}.json`;
     const s3Response = await s3Client.send(
-      new GetObjectCommand({ Bucket: recordingsBucket, Key: transcriptKey }),
+      new GetObjectCommand({ Bucket: recordingsBucket, Key: transcriptKey(jobId) }),
     );
 
     if (!s3Response.Body) {
@@ -102,7 +99,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     await docClient.send(
       new UpdateCommand({
         TableName: sessionsTable,
-        Key: { pk: `SESSION#${sessionId}`, sk: "META" },
+        Key: { pk: sessionPk(sessionId), sk: META_SK },
         UpdateExpression: "SET #segments[#idx] = :segScore, #updatedAt = :now",
         ExpressionAttributeNames: {
           "#segments": "segments",

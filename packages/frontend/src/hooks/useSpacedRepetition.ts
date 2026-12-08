@@ -1,14 +1,6 @@
 import { useState, useCallback } from 'react';
+import type { SRSCard } from '@german-trainer/shared';
 import { saveToCloud } from "../services/user-state-sync";
-
-export interface SRSCard {
-  word: string;
-  interval: number;      // days until next review
-  ease: number;          // ease factor (>=1.3)
-  repetitions: number;   // consecutive correct answers
-  nextReview: string;    // ISO date string
-  lastReview: string;    // ISO date string
-}
 
 export interface SRSStats {
   total: number;

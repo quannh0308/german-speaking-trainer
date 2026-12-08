@@ -12,11 +12,10 @@ import {
   RECOVERY_TURNS,
   MODE_META,
   PRACTICE_MODES,
-  type Dialog,
-  type DialogTurn,
   type PracticeMode,
   type WordTilesSetup,
 } from '../utils/conversation-practice';
+import type { Dialog, DialogTurn } from '@german-trainer/shared';
 import { fetchAiDistractors } from '../services/conversation-ai';
 import FreeChat from './FreeChat';
 

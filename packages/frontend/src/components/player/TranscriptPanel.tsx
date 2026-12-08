@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import type { ContentSegment, ContentWord } from '../../services/api-provider';
+import type { ContentSegment, Word } from '@german-trainer/shared';
 import { getWordSelectionClass, type SelectionRange } from '../../utils/word-selection-styles';
 
 /**
@@ -18,7 +18,7 @@ export interface TranscriptPanelProps {
   /** Index of the currently playing segment */
   currentSegmentIndex: number;
   /** Callback when a word is clicked in any segment */
-  onWordClick?: (word: ContentWord, wordIndex: number, segmentIndex: number) => void;
+  onWordClick?: (word: Word, wordIndex: number, segmentIndex: number) => void;
   /** Index of the currently highlighted word (after click) */
   activeWordIndex?: number | null;
   /** Index of the segment containing the active word */

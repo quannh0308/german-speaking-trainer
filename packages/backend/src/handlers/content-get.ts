@@ -4,6 +4,7 @@ import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { getPresignedGetUrl } from "../utils/s3.js";
 import { corsHeaders } from "../utils/cors.js";
+import { META_SK, SEGMENT_SK_PREFIX, contentPk, segmentAudioKey, segmentIndexFromSk } from "@german-trainer/shared";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -22,7 +23,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
         TableName: tableName,
         KeyConditionExpression: "pk = :pk",
         ExpressionAttributeValues: {
-          ":pk": `CONTENT#${contentId}`,
+          ":pk": contentPk(contentId),
         },
       }),
     );
@@ -30,17 +31,15 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const items = result.Items ?? [];
 
     // Separate META record from segment records
-    const metaRecord = items.find((item) => item.sk === "META");
+    const metaRecord = items.find((item) => item.sk === META_SK);
     if (!metaRecord) {
       return response(404, { error: "Content not found." });
     }
 
     const segments = items
-      .filter((item) => typeof item.sk === "string" && item.sk.startsWith("SEG#"))
+      .filter((item) => typeof item.sk === "string" && item.sk.startsWith(SEGMENT_SK_PREFIX))
       .sort((a, b) => {
-        const indexA = parseInt((a.sk as string).replace("SEG#", ""), 10);
-        const indexB = parseInt((b.sk as string).replace("SEG#", ""), 10);
-        return indexA - indexB;
+        return segmentIndexFromSk(a.sk as string) - segmentIndexFromSk(b.sk as string);
       });
 
     // Generate presigned GET URLs for media fields
@@ -63,8 +62,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     // Generate presigned URLs for each segment's audio
     const segmentsWithAudio = await Promise.all(
       segments.map(async (seg, i) => {
-        const audioKey = `content/${contentId}/seg-${i}.mp3`;
-        const audioUrl = await getPresignedGetUrl(mediaBucket, audioKey);
+        const audioUrl = await getPresignedGetUrl(mediaBucket, segmentAudioKey(contentId, i));
         const imageUrl = seg.imageUrl
           ? await getPresignedGetUrl(mediaBucket, seg.imageUrl as string)
           : undefined;

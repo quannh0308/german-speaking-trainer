@@ -4,6 +4,16 @@ import { InvokeModelCommand, BedrockRuntimeClient } from "@aws-sdk/client-bedroc
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { getUserId } from "../utils/identity.js";
+import {
+  GRAMMAR_REVIEW_SK,
+  PRACTICE_DRILLS_SK,
+  SEGMENT_SK_PREFIX,
+  contentPk,
+  drillScorePk,
+  lessonPk,
+  type DrillAnswer,
+  type DrillExerciseScore,
+} from "@german-trainer/shared";
 
 const bedrock = new BedrockRuntimeClient({});
 
@@ -38,7 +48,7 @@ async function handleGrammarReview(contentId: string) {
 
   // Check cache
   const cached = await docClient.send(new GetCommand({
-    TableName: tableName, Key: { pk: `LESSON#${contentId}`, sk: "GRAMMAR" },
+    TableName: tableName, Key: { pk: lessonPk(contentId), sk: GRAMMAR_REVIEW_SK },
   }));
   if (cached.Item?.data) return response(200, cached.Item.data);
 
@@ -46,7 +56,7 @@ async function handleGrammarReview(contentId: string) {
   const segments = await docClient.send(new QueryCommand({
     TableName: env.CONTENT_TABLE_NAME,
     KeyConditionExpression: "pk = :pk AND begins_with(sk, :seg)",
-    ExpressionAttributeValues: { ":pk": `CONTENT#${contentId}`, ":seg": "SEG#" },
+    ExpressionAttributeValues: { ":pk": contentPk(contentId), ":seg": SEGMENT_SK_PREFIX },
   }));
   const sentences = (segments.Items || []).map((s: any) => s.germanText).filter(Boolean);
   if (!sentences.length) return response(404, { error: "No segments found" });
@@ -76,7 +86,7 @@ Keep explanations short and beginner-friendly. Use English for explanations. Inc
 
   // Cache
   await docClient.send(new PutCommand({
-    TableName: tableName, Item: { pk: `LESSON#${contentId}`, sk: "GRAMMAR", data, createdAt: new Date().toISOString() },
+    TableName: tableName, Item: { pk: lessonPk(contentId), sk: GRAMMAR_REVIEW_SK, data, createdAt: new Date().toISOString() },
   }));
 
   return response(200, data);
@@ -88,7 +98,7 @@ async function handleDrillsGenerate(contentId: string) {
 
   // Check cache
   const cached = await docClient.send(new GetCommand({
-    TableName: tableName, Key: { pk: `LESSON#${contentId}`, sk: "DRILLS" },
+    TableName: tableName, Key: { pk: lessonPk(contentId), sk: PRACTICE_DRILLS_SK },
   }));
   if (cached.Item?.data) return response(200, { exercises: cached.Item.data });
 
@@ -96,7 +106,7 @@ async function handleDrillsGenerate(contentId: string) {
   const segments = await docClient.send(new QueryCommand({
     TableName: env.CONTENT_TABLE_NAME,
     KeyConditionExpression: "pk = :pk AND begins_with(sk, :seg)",
-    ExpressionAttributeValues: { ":pk": `CONTENT#${contentId}`, ":seg": "SEG#" },
+    ExpressionAttributeValues: { ":pk": contentPk(contentId), ":seg": SEGMENT_SK_PREFIX },
   }));
   const sentences = (segments.Items || []).map((s: any) => s.germanText).filter(Boolean);
   if (!sentences.length) return response(404, { error: "No segments found" });
@@ -128,7 +138,7 @@ Focus on grammar from the sentences: verb conjugation, articles, word order, cas
 
   // Cache
   await docClient.send(new PutCommand({
-    TableName: tableName, Item: { pk: `LESSON#${contentId}`, sk: "DRILLS", data: exercises, createdAt: new Date().toISOString() },
+    TableName: tableName, Item: { pk: lessonPk(contentId), sk: PRACTICE_DRILLS_SK, data: exercises, createdAt: new Date().toISOString() },
   }));
 
   return response(200, { exercises });
@@ -137,9 +147,9 @@ Focus on grammar from the sentences: verb conjugation, articles, word order, cas
 async function handleDrillsSubmit(contentId: string, userId: string, body: any) {
   const env = getEnv();
   const tableName = env.DRILLS_TABLE_NAME;
-  const answers: Array<{ exerciseIndex: number; answer: string; attempts: number }> = body.answers || [];
+  const answers: DrillAnswer[] = body.answers || [];
 
-  const perExercise = answers.map(a => {
+  const perExercise: DrillExerciseScore[] = answers.map(a => {
     const score = a.attempts === 1 ? 100 : a.attempts === 2 ? 66 : a.attempts === 3 ? 33 : 0;
     return { index: a.exerciseIndex, score, maxScore: 100 };
   });
@@ -149,7 +159,7 @@ async function handleDrillsSubmit(contentId: string, userId: string, body: any) 
   await docClient.send(new PutCommand({
     TableName: tableName,
     Item: {
-      pk: `DRILL_SCORE#${userId}#${contentId}`,
+      pk: drillScorePk(userId, contentId),
       sk: new Date().toISOString(),
       totalScore, maxScore, perExercise,
       completedAt: new Date().toISOString(),

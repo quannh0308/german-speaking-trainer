@@ -10,19 +10,24 @@ import { extractThumbnail } from "../utils/thumbnail.js";
 import { promptLicense } from "../utils/prompt.js";
 import { storeImportedContent } from "../utils/import-store.js";
 import { detectImporter, type DetectedImporter } from "../importers/index.js";
+import {
+  DIFFICULTY_LEVELS,
+  LICENSE_TYPES,
+  TOPICS,
+  type DifficultyLevel,
+  type LicenseType,
+  type MediaType,
+  type Topic,
+} from "@german-trainer/shared";
 
 // --- Types ---
-
-export type LicenseType = "owned" | "cc-educational" | "public-domain" | "personal-use-only";
-export type TopicCategory = "political" | "science" | "daily" | "travel" | "food" | "sports" | "culture" | "technology";
-export type DifficultyLevel = "beginner" | "intermediate" | "advanced";
 
 export interface ImportContentOptions {
   url?: string;
   file?: string;
   transcript?: string;
   license?: LicenseType;
-  topic: TopicCategory;
+  topic: Topic;
   difficulty: DifficultyLevel;
   title?: string;
   sourceAttribution?: string;
@@ -31,19 +36,15 @@ export interface ImportContentOptions {
 export interface ImportResult {
   contentId: string;
   title: string;
-  mediaType: "video" | "audio-with-image";
+  mediaType: MediaType;
   license: LicenseType;
-  topic: TopicCategory;
+  topic: Topic;
   difficulty: DifficultyLevel;
   segmentsCount: number;
   thumbnailPath: string;
 }
 
 // --- Validation ---
-
-const VALID_LICENSES: LicenseType[] = ["owned", "cc-educational", "public-domain", "personal-use-only"];
-const VALID_TOPICS: TopicCategory[] = ["political", "science", "daily", "travel", "food", "sports", "culture", "technology"];
-const VALID_DIFFICULTIES: DifficultyLevel[] = ["beginner", "intermediate", "advanced"];
 
 /**
  * Validates that either --url or --file is provided, and that enum options are valid.
@@ -63,21 +64,21 @@ export function validateOptions(options: ImportContentOptions): { needsLicensePr
 
   if (!options.license) {
     needsLicensePrompt = true;
-  } else if (!VALID_LICENSES.includes(options.license)) {
+  } else if (!LICENSE_TYPES.includes(options.license)) {
     throw new Error(
-      `Invalid license type "${options.license}". Must be one of: ${VALID_LICENSES.join(", ")}`
+      `Invalid license type "${options.license}". Must be one of: ${LICENSE_TYPES.join(", ")}`
     );
   }
 
-  if (!VALID_TOPICS.includes(options.topic)) {
+  if (!TOPICS.includes(options.topic)) {
     throw new Error(
-      `Invalid topic "${options.topic}". Must be one of: ${VALID_TOPICS.join(", ")}`
+      `Invalid topic "${options.topic}". Must be one of: ${TOPICS.join(", ")}`
     );
   }
 
-  if (!VALID_DIFFICULTIES.includes(options.difficulty)) {
+  if (!DIFFICULTY_LEVELS.includes(options.difficulty)) {
     throw new Error(
-      `Invalid difficulty "${options.difficulty}". Must be one of: ${VALID_DIFFICULTIES.join(", ")}`
+      `Invalid difficulty "${options.difficulty}". Must be one of: ${DIFFICULTY_LEVELS.join(", ")}`
     );
   }
 

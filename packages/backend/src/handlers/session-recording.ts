@@ -3,6 +3,7 @@ import { getPresignedPutUrl } from "../utils/s3.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
 import { getUserId } from "../utils/identity.js";
+import { recordingKey } from "@german-trainer/shared";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -54,7 +55,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     }
 
     // Build S3 key
-    const key = `recordings/${sessionId}/seg-${segmentIndex}.webm`;
+    const key = recordingKey(sessionId, segmentIndex);
 
     // Determine content type (default to audio/webm)
     const resolvedContentType =

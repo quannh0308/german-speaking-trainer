@@ -1,32 +1,7 @@
+import type { AnalysisResult, WordScore } from '@german-trainer/shared';
 import { api } from './api';
 
 // --- Types ---
-
-/** Per-word pronunciation feedback from the speech analyzer. */
-export interface WordFeedback {
-  /** The expected German word */
-  expected: string;
-  /** What the learner actually said (transcribed) */
-  spoken: string;
-  /** Score for this word: 1.0 = correct, 0.5 = partial, 0.0 = incorrect */
-  score: number;
-  /** Optional feedback hint for the learner */
-  feedback?: string;
-}
-
-/** Full analysis result returned after speech analysis completes. */
-export interface RecordingAnalysisResult {
-  /** Which segment was analyzed */
-  segmentIndex: number;
-  /** Achieved score for this segment */
-  score: number;
-  /** Maximum possible score for this segment */
-  maxScore: number;
-  /** Per-word pronunciation feedback */
-  wordScores: WordFeedback[];
-  /** Optional overall feedback message */
-  overallFeedback?: string;
-}
 
 /** Progress state during the recording submission flow. */
 export type RecordingFlowStep =
@@ -147,7 +122,7 @@ interface AnalyzeStatusResponse {
   transcribedText?: string;
   score?: number;
   maxScore?: number;
-  wordScores?: WordFeedback[];
+  wordScores?: WordScore[];
   error?: string;
 }
 
@@ -159,7 +134,7 @@ async function triggerAnalysis(
   sessionId: string,
   segmentIndex: number,
   expectedText: string,
-): Promise<RecordingAnalysisResult> {
+): Promise<AnalysisResult> {
   // Start the async job
   const startResponse = await api.post<AnalyzeStartResponse>(
     `/sessions/${encodeURIComponent(sessionId)}/analyze`,
@@ -212,7 +187,7 @@ function sleep(ms: number): Promise<void> {
  */
 export async function submitRecording(
   options: SubmitRecordingOptions,
-): Promise<RecordingAnalysisResult> {
+): Promise<AnalysisResult> {
   const { sessionId, segmentIndex, audioBlob, expectedText, onProgress } = options;
   const contentType = audioBlob.type || 'audio/webm';
 
@@ -249,7 +224,7 @@ export async function submitRecording(
   // Step 3: Trigger analysis
   onProgress?.({ step: 'analyzing' });
 
-  let result: RecordingAnalysisResult;
+  let result: AnalysisResult;
   try {
     result = await triggerAnalysis(sessionId, segmentIndex, expectedText);
   } catch (err) {

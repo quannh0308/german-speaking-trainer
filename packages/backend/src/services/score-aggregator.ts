@@ -6,12 +6,13 @@
 import { PutCommand, UpdateCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
-
-export interface SegmentScoreEntry {
-  segmentIndex: number;
-  score: number;
-  maxScore: number;
-}
+import {
+  CUMULATIVE_SUMMARY_SK,
+  sessionScoreSk,
+  userPk,
+  weeklySummarySk,
+  type SegmentScore,
+} from "@german-trainer/shared";
 
 /**
  * Returns the current ISO 8601 week string, e.g. "2024-W03".
@@ -51,7 +52,7 @@ export async function aggregateSessionScore(
   userId: string,
   contentId: string,
   sessionId: string,
-  segmentScores: SegmentScoreEntry[],
+  segmentScores: SegmentScore[],
 ): Promise<{ totalScore: number; maxScore: number }> {
   const env = getEnv();
   const tableName = env.SCORES_TABLE_NAME;
@@ -66,8 +67,8 @@ export async function aggregateSessionScore(
     new PutCommand({
       TableName: tableName,
       Item: {
-        PK: `USER#${userId}`,
-        SK: `SCORE#CONTENT#${contentId}#SESSION#${sessionId}`,
+        PK: userPk(userId),
+        SK: sessionScoreSk(contentId, sessionId),
         segmentScores: segmentScores.map(({ segmentIndex, score, maxScore: ms }) => ({
           segmentIndex,
           score,
@@ -85,8 +86,8 @@ export async function aggregateSessionScore(
     new UpdateCommand({
       TableName: tableName,
       Key: {
-        PK: `USER#${userId}`,
-        SK: "SUMMARY#CUMULATIVE",
+        PK: userPk(userId),
+        SK: CUMULATIVE_SUMMARY_SK,
       },
       UpdateExpression:
         "ADD totalScore :ts, totalMaxScore :ms, contentItemsCompleted :one",
@@ -104,8 +105,8 @@ export async function aggregateSessionScore(
     new UpdateCommand({
       TableName: tableName,
       Key: {
-        PK: `USER#${userId}`,
-        SK: `SUMMARY#WEEKLY#${yearWeek}`,
+        PK: userPk(userId),
+        SK: weeklySummarySk(yearWeek),
       },
       UpdateExpression: "ADD weeklyScore :ws, sessionsCompleted :one",
       ExpressionAttributeValues: {

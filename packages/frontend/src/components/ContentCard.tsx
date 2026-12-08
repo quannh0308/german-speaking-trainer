@@ -1,4 +1,4 @@
-import type { ContentItem } from '../services/api-provider';
+import type { ContentItem } from '@german-trainer/shared';
 
 interface ContentCardProps {
   item: ContentItem;

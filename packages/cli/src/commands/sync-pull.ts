@@ -26,6 +26,13 @@ import {
   fileExists,
 } from "../utils/local-store.js";
 import { matchesETag } from "../utils/hash.js";
+import {
+  CUMULATIVE_SUMMARY_SK,
+  SCORE_SK_PREFIX,
+  WEEKLY_SUMMARY_SK_PREFIX,
+  contentIdFromPk,
+  exerciseIdFromPk,
+} from "@german-trainer/shared";
 import { join, dirname } from "node:path";
 import { writeFile } from "node:fs/promises";
 import type { Readable } from "node:stream";
@@ -100,8 +107,7 @@ async function writeContentRecords(
 
   let filesWritten = 0;
   for (const [pk, items] of grouped) {
-    // Strip "CONTENT#" prefix to get the ID
-    const id = pk.replace(/^CONTENT#/, "");
+    const id = contentIdFromPk(pk);
     const filePath = join(contentDir, `${id}.json`);
     await writeJsonFile(filePath, items);
     filesWritten++;
@@ -128,20 +134,20 @@ async function writeScoreRecords(
   for (const record of records) {
     const sk = record.SK as string;
 
-    if (sk.startsWith("SCORE#")) {
+    if (sk.startsWith(SCORE_SK_PREFIX)) {
       // Session score: SK = "SCORE#CONTENT#{contentId}#SESSION#{sessionId}"
       const sessionMatch = sk.match(/SESSION#(.+)$/);
       const sessionId = sessionMatch ? sessionMatch[1] : sanitizeKey(sk);
       const filePath = join(sessionsDir, `${sessionId}.json`);
       await writeJsonFile(filePath, record);
       filesWritten++;
-    } else if (sk.startsWith("SUMMARY#WEEKLY#")) {
+    } else if (sk.startsWith(WEEKLY_SUMMARY_SK_PREFIX)) {
       // Weekly summary: SK = "SUMMARY#WEEKLY#{yearWeek}"
-      const yearWeek = sk.replace("SUMMARY#WEEKLY#", "");
+      const yearWeek = sk.replace(WEEKLY_SUMMARY_SK_PREFIX, "");
       const filePath = join(weeklyDir, `${yearWeek}.json`);
       await writeJsonFile(filePath, record);
       filesWritten++;
-    } else if (sk.startsWith("SUMMARY#CUMULATIVE")) {
+    } else if (sk.startsWith(CUMULATIVE_SUMMARY_SK)) {
       // Cumulative summary
       const filePath = join(scoresDir, "cumulative.json");
       await writeJsonFile(filePath, record);
@@ -171,7 +177,7 @@ async function writeExerciseRecords(
   for (const record of records) {
     // Use PK or a unique identifier from the record
     const pk = (record.PK as string) ?? (record.SK as string) ?? `exercise-${filesWritten}`;
-    const id = pk.replace(/^EXERCISE#/, "").replace(/^EXERCISES#/, "");
+    const id = exerciseIdFromPk(pk).replace(/^EXERCISES#/, "");
     const filePath = join(exercisesDir, `${sanitizeKey(id)}.json`);
     await writeJsonFile(filePath, record);
     filesWritten++;

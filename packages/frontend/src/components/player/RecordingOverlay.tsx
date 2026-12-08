@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { ContentSegment } from '../../services/api-provider';
+import type { ContentSegment } from '@german-trainer/shared';
 import Waveform from './Waveform';
 import MicLevelIndicator from './MicLevelIndicator';
 

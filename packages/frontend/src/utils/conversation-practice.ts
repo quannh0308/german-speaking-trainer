@@ -12,30 +12,14 @@
 // the pool of *other* scenarios' user lines/words — plausible German that does
 // not fit the current moment.
 
+import type { Dialog, DialogTurn } from '@german-trainer/shared';
+
 export type PracticeMode = 'pick' | 'build' | 'simulate' | 'freechat';
 
 export const PRACTICE_MODES: PracticeMode[] = ['pick', 'build', 'simulate', 'freechat'];
 
 /** Modes that walk the authored dialog turns (everything except open-ended Free Chat). */
 export const SCRIPTED_MODES: PracticeMode[] = ['pick', 'build', 'simulate'];
-
-export interface DialogTurn {
-  speaker: 'npc' | 'user';
-  german: string;
-  english: string;
-  prompt?: string;
-  expected?: string;
-  alternatives?: string[];
-}
-
-export interface Dialog {
-  id: string;
-  level: string;
-  scenario: string;
-  scenarioEmoji: string;
-  characters?: { name: string; voice: string }[];
-  turns: DialogTurn[];
-}
 
 const dialogFiles = import.meta.glob('/data/dialogs/*.json', { eager: true }) as Record<
   string,

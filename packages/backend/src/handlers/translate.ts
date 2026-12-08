@@ -14,7 +14,7 @@ import {
   getCachedTranslation,
   cacheTranslation,
 } from "../services/translation-cache.js";
-import type { TranslationResult } from "../services/translation-cache.js";
+import type { TranslationResult } from "@german-trainer/shared";
 import { corsHeaders } from "../utils/cors.js";
 import { sanitizeInput } from "../utils/sanitize.js";
 

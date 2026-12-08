@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { calculateSegmentScore } from "../scoring-engine.js";
-import type { WordScore } from "../bedrock-scoring.js";
+import type { WordScore } from "@german-trainer/shared";
 
 describe("calculateSegmentScore", () => {
   it("returns full score when all words are correct (score 1.0)", () => {

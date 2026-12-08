@@ -14,11 +14,7 @@ import type { APIGatewayProxyHandler } from "aws-lambda";
 import { PutCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
-import {
-  generateContent,
-  type Topic,
-  type DifficultyLevel,
-} from "../services/content-generator.js";
+import { generateContent } from "../services/content-generator.js";
 import {
   generateTranslations,
   type TranslationInput,
@@ -34,13 +30,16 @@ import {
 } from "../services/image-generator.js";
 import { sendSyncEvent } from "../services/dual-write.js";
 import { corsHeaders } from "../utils/cors.js";
-
-const VALID_TOPICS: Topic[] = ["political", "science", "daily", "travel", "food", "sports", "culture", "technology"];
-const VALID_DIFFICULTIES: DifficultyLevel[] = [
-  "beginner",
-  "intermediate",
-  "advanced",
-];
+import {
+  DIFFICULTY_LEVELS,
+  META_SK,
+  TOPICS,
+  contentPk,
+  segmentAudioKey,
+  segmentSk,
+  type DifficultyLevel,
+  type Topic,
+} from "@german-trainer/shared";
 
 interface GenerateRequestBody {
   topic: Topic;
@@ -64,15 +63,15 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       return response(400, { error: "Invalid JSON in request body." });
     }
 
-    if (!body.topic || !VALID_TOPICS.includes(body.topic)) {
+    if (!body.topic || !TOPICS.includes(body.topic)) {
       return response(400, {
-        error: `Invalid topic. Must be one of: ${VALID_TOPICS.join(", ")}`,
+        error: `Invalid topic. Must be one of: ${TOPICS.join(", ")}`,
       });
     }
 
-    if (!body.difficulty || !VALID_DIFFICULTIES.includes(body.difficulty)) {
+    if (!body.difficulty || !DIFFICULTY_LEVELS.includes(body.difficulty)) {
       return response(400, {
-        error: `Invalid difficulty. Must be one of: ${VALID_DIFFICULTIES.join(", ")}`,
+        error: `Invalid difficulty. Must be one of: ${DIFFICULTY_LEVELS.join(", ")}`,
       });
     }
 
@@ -155,8 +154,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       });
 
       return {
-        pk: `CONTENT#${contentId}`,
-        sk: `SEG#${index}`,
+        pk: contentPk(contentId),
+        sk: segmentSk(index),
         germanText: seg.germanText,
         englishTranslation: translatedSeg?.englishTranslation ?? "",
         startTime,
@@ -172,11 +171,11 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     );
 
     // The media URL points to the first segment audio (or could be a combined file)
-    const mediaUrl = `content/${contentId}/seg-0.mp3`;
+    const mediaUrl = segmentAudioKey(contentId, 0);
 
     const contentItem = {
-      pk: `CONTENT#${contentId}`,
-      sk: "META",
+      pk: contentPk(contentId),
+      sk: META_SK,
       id: contentId,
       title: generated.title,
       topic: body.topic,
@@ -214,7 +213,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     await sendSyncEvent({
       type: "dynamodb-write",
       table: tableName,
-      key: `CONTENT#${contentId}#META`,
+      key: `${contentPk(contentId)}#${META_SK}`,
       operation: "put",
       data: contentItem,
       timestamp: new Date().toISOString(),
@@ -224,7 +223,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       await sendSyncEvent({
         type: "dynamodb-write",
         table: tableName,
-        key: `CONTENT#${contentId}#${segment.SK}`,
+        key: `${contentPk(contentId)}#${segment.SK}`,
         operation: "put",
         data: segment,
         timestamp: new Date().toISOString(),
@@ -246,7 +245,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       await sendSyncEvent({
         type: "s3-write",
         bucket: env.MEDIA_BUCKET_NAME,
-        key: `content/${contentId}/seg-${audioSeg.segmentIndex}.mp3`,
+        key: segmentAudioKey(contentId, audioSeg.segmentIndex),
         operation: "put",
         timestamp: new Date().toISOString(),
       });

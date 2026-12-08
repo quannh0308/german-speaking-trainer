@@ -3,9 +3,9 @@ import { useNavigate, useSearchParams } from 'react-router-dom';
 import TopicTabs from '../components/TopicTabs';
 import ContentCard from '../components/ContentCard';
 import { listContent } from '../services/api-provider';
-import type { ContentItem } from '../services/api-provider';
+import type { ContentItem, ContentProgress } from '@german-trainer/shared';
 
-type ProgressMap = Record<string, { totalScore: number; maxScore: number; segmentsCompleted: number }>;
+type ProgressMap = Record<string, ContentProgress>;
 
 const DIFFICULTIES = [
   { label: 'All', value: null },

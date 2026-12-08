@@ -1,5 +1,5 @@
 import { useRef, useCallback, useEffect, useImperativeHandle, forwardRef, useState, type RefObject } from 'react';
-import type { ContentSegment } from '../../services/api-provider';
+import type { ContentSegment } from '@german-trainer/shared';
 
 export interface MediaPlayerProps {
   /** URL to the media source (presigned S3 URL) */

@@ -8,9 +8,8 @@ import {
   isAssemblyCorrect,
   buildSentencePool,
   loadAllDialogs,
-  type Dialog,
-  type DialogTurn,
 } from './conversation-practice';
+import type { Dialog, DialogTurn } from '@german-trainer/shared';
 
 const turn: DialogTurn = {
   speaker: 'user',

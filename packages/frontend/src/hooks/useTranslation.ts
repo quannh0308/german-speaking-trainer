@@ -1,6 +1,6 @@
 import { useState, useCallback, useRef } from 'react';
 import { translate } from '../services/api-provider';
-import type { TranslationResult } from '../services/api-provider';
+import type { TranslationResult } from '@german-trainer/shared';
 
 export interface UseTranslationReturn {
   /** The current translation result (null if not yet loaded or cleared) */

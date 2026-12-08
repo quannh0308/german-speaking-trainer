@@ -1,26 +1,6 @@
 import { useState, useCallback, useEffect, useRef } from 'react';
+import type { MasteryRecord, VocabWord } from '@german-trainer/shared';
 import { api } from '../services/api';
-
-export interface VocabWord {
-  german: string;
-  english: string;
-  contentId: string;
-  firstSeen: string;
-  timesReviewed: number;
-  lastReviewed: string | null;
-  mastery: 0 | 1 | 2 | 3;
-  context?: string;
-  contextTranslation?: string;
-  topic?: string;
-  level?: string;
-}
-
-/** Compact mastery record stored in DDB — only progress metadata, not full word data */
-interface MasteryRecord {
-  mastery: 0 | 1 | 2 | 3;
-  timesReviewed: number;
-  lastReviewed: string | null;
-}
 
 /** What we store in DDB: a map of german_word -> mastery state */
 type MasteryMap = Record<string, MasteryRecord>;

@@ -1,4 +1,4 @@
-import type { TranslationResult } from '../../services/api-provider';
+import type { TranslationResult } from '@german-trainer/shared';
 import type { PopoverPosition } from '../../hooks/usePopoverPosition';
 
 export interface TranslationPopoverProps {

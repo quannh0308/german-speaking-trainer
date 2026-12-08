@@ -6,30 +6,10 @@
 import { GetCommand, PutCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
-
-export interface TranslationResult {
-  /** The original German text */
-  text: string;
-  /** English translation */
-  translation: string;
-  /** Part of speech (noun, verb, adjective, etc.) */
-  partOfSpeech?: string;
-  /** IPA pronunciation */
-  ipa?: string;
-  /** Example usage in a sentence */
-  exampleUsage?: string;
-}
+import { TRANSLATION_SK, translationPk, type TranslationResult } from "@german-trainer/shared";
 
 /** TTL duration: 30 days in seconds */
 const TTL_SECONDS = 30 * 24 * 60 * 60;
-
-/**
- * Normalize text for use as a cache key.
- * Lowercases and trims whitespace.
- */
-function normalizeText(text: string): string {
-  return text.toLowerCase().trim();
-}
 
 /**
  * Look up a cached translation by normalized text.
@@ -39,14 +19,14 @@ export async function getCachedTranslation(
   text: string,
 ): Promise<TranslationResult | null> {
   const tableName = getEnv().TRANSLATIONS_TABLE_NAME;
-  const pk = normalizeText(text);
+  const pk = translationPk(text);
 
   const result = await docClient.send(
     new GetCommand({
       TableName: tableName,
       Key: {
         pk: pk,
-        sk: "TRANSLATION",
+        sk: TRANSLATION_SK,
       },
     }),
   );
@@ -78,7 +58,7 @@ export async function cacheTranslation(
   result: TranslationResult,
 ): Promise<void> {
   const tableName = getEnv().TRANSLATIONS_TABLE_NAME;
-  const pk = normalizeText(text);
+  const pk = translationPk(text);
   const now = new Date().toISOString();
   const ttl = Math.floor(Date.now() / 1000) + TTL_SECONDS;
 
@@ -87,7 +67,7 @@ export async function cacheTranslation(
       TableName: tableName,
       Item: {
         pk: pk,
-        sk: "TRANSLATION",
+        sk: TRANSLATION_SK,
         text: result.text,
         translation: result.translation,
         partOfSpeech: result.partOfSpeech,

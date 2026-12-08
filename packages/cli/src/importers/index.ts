@@ -7,7 +7,7 @@
  * Detection order: YouTube → Deutsche Welle → Bundestag → null
  */
 
-import type { LicenseType } from "../commands/import-content.js";
+import type { LicenseType } from "@german-trainer/shared";
 import { isYouTubeUrl, importFromYouTube } from "./youtube-importer.js";
 import { isDWUrl, importFromDW } from "./dw-importer.js";
 import { isBundestagUrl, importFromBundestag } from "./bundestag-importer.js";

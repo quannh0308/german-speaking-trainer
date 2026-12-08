@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom';
-import type { RecentScore } from '../../services/api-provider';
+import type { RecentScore } from '@german-trainer/shared';
 import { listContent } from '../../services/local-data';
 
 // Build a title lookup from local content

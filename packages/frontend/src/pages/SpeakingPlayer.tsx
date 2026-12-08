@@ -3,7 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { useStreak } from '../hooks/useStreak';
 import { useXP } from '../hooks/useXP';
 import { getContent, createSession } from '../services/api-provider';
-import type { ContentDetail, ContentSegment } from '../services/api-provider';
+import type { ContentDetail, ContentSegment } from '@german-trainer/shared';
 import { useVocabularyBank } from '../hooks/useVocabularyBank';
 import GrammarReview from '../components/player/GrammarReview';
 import PracticeDrills from '../components/player/PracticeDrills';

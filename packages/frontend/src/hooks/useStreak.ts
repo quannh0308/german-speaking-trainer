@@ -1,18 +1,9 @@
 import { useCallback } from 'react';
+import type { PracticeActivity, Streak } from '@german-trainer/shared';
 import { saveToCloud } from "../services/user-state-sync";
 
 const STORAGE_KEY = 'german_streak';
 const DAILY_GOAL = 5;
-
-export type ActivityType = 'speaking' | 'practice' | 'srs_review' | 'grammar' | 'dictation' | 'dialog';
-
-interface StreakData {
-  current: number;
-  longest: number;
-  todayCount: number;
-  lastActiveDate: string; // YYYY-MM-DD
-  history: string[]; // dates with activity
-}
 
 function getToday(): string {
   return new Date().toISOString().split('T')[0];
@@ -24,13 +15,13 @@ function getYesterday(): string {
   return d.toISOString().split('T')[0];
 }
 
-function loadStreak(): StreakData {
+function loadStreak(): Streak {
   const raw = localStorage.getItem(STORAGE_KEY);
   if (!raw) return { current: 0, longest: 0, todayCount: 0, lastActiveDate: '', history: [] };
   return JSON.parse(raw);
 }
 
-function saveStreak(data: StreakData): void {
+function saveStreak(data: Streak): void {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); saveToCloud("streak", data);
 }
 
@@ -42,7 +33,7 @@ export function useStreak() {
     return d.lastActiveDate === today || d.lastActiveDate === getYesterday();
   }, []);
 
-  const recordActivity = useCallback((_type: ActivityType) => {
+  const recordActivity = useCallback((_type: PracticeActivity) => {
     const d = loadStreak();
     const today = getToday();
 

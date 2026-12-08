@@ -1,10 +1,10 @@
-import type { RecordingAnalysisResult } from '../../services/recording-flow';
+import type { AnalysisResult } from '@german-trainer/shared';
 import SegmentScore from './SegmentScore';
 import WordFeedbackList from './WordFeedback';
 
 export interface ScoreBreakdownProps {
   /** The full analysis result from the recording flow */
-  analysisResult: RecordingAnalysisResult;
+  analysisResult: AnalysisResult;
   /** Called when the learner wants to continue to the next segment */
   onContinue: () => void;
   /** Called when the learner wants to re-record the same segment */

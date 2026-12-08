@@ -5,6 +5,7 @@ import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
 import { getUserId } from "../utils/identity.js";
+import { META_SK, sessionPk, type SessionRecord } from "@german-trainer/shared";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -35,9 +36,9 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const sessionId = randomUUID();
     const createdAt = new Date().toISOString();
 
-    const sessionRecord = {
-      pk: `SESSION#${sessionId}`,
-      sk: "META",
+    const sessionRecord: SessionRecord & { pk: string; sk: string } = {
+      pk: sessionPk(sessionId),
+      sk: META_SK,
       sessionId,
       userId,
       contentId: contentId.trim(),

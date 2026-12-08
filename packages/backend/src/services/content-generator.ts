@@ -10,18 +10,13 @@ import {
   BedrockRuntimeClient,
   InvokeModelCommand,
 } from "@aws-sdk/client-bedrock-runtime";
+import type { DifficultyLevel, Topic } from "@german-trainer/shared";
 
 const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
 });
 
 const MODEL_ID = process.env.BEDROCK_MODEL_ID || "us.anthropic.claude-haiku-4-5-20251001-v1:0";
-
-/** Supported topic categories for content generation */
-export type Topic = "political" | "science" | "daily" | "travel" | "food" | "sports" | "culture" | "technology";
-
-/** Supported difficulty levels */
-export type DifficultyLevel = "beginner" | "intermediate" | "advanced";
 
 /** A single generated segment with German text and boundaries */
 export interface GeneratedSegment {

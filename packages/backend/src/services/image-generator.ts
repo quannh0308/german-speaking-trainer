@@ -13,6 +13,7 @@ import {
 import { PutObjectCommand } from "@aws-sdk/client-s3";
 import { s3Client } from "../utils/s3.js";
 import { getEnv } from "../utils/env.js";
+import { contentThumbnailKey } from "@german-trainer/shared";
 
 const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
@@ -216,7 +217,7 @@ export async function storeImageInS3(
   imageBuffer: Buffer | Uint8Array,
 ): Promise<StoreImageResult> {
   const bucket = getEnv().MEDIA_BUCKET_NAME;
-  const key = `content/${contentId}.jpg`;
+  const key = contentThumbnailKey(contentId);
 
   await s3Client.send(
     new PutObjectCommand({

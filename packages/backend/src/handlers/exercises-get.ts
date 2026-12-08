@@ -10,6 +10,7 @@ import { GetCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
+import { META_SK, exercisePk } from "@german-trainer/shared";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -24,8 +25,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new GetCommand({
         TableName: env.EXERCISES_TABLE_NAME,
         Key: {
-          pk: `EXERCISE#${exerciseId}`,
-          sk: "META",
+          pk: exercisePk(exerciseId),
+          sk: META_SK,
         },
       }),
     );

@@ -11,20 +11,7 @@ import { GetCommand, UpdateCommand } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
-
-/** A single submitted answer from the frontend. */
-interface SubmittedAnswer {
-  exerciseIndex: number;
-  answer: string;
-}
-
-/** Result for a single exercise after grading. */
-interface ExerciseResult {
-  exerciseIndex: number;
-  submittedAnswer: string;
-  correctAnswer: string;
-  isCorrect: boolean;
-}
+import { META_SK, exercisePk, type ExerciseResult, type SubmittedAnswer } from "@german-trainer/shared";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -83,8 +70,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new GetCommand({
         TableName: env.EXERCISES_TABLE_NAME,
         Key: {
-          pk: `EXERCISE#${exerciseId}`,
-          sk: "META",
+          pk: exercisePk(exerciseId),
+          sk: META_SK,
         },
       }),
     );
@@ -123,8 +110,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new UpdateCommand({
         TableName: env.EXERCISES_TABLE_NAME,
         Key: {
-          pk: `EXERCISE#${exerciseId}`,
-          sk: "META",
+          pk: exercisePk(exerciseId),
+          sk: META_SK,
         },
         UpdateExpression:
           "SET #results = :results, #correct = :correct, #incorrect = :incorrect, #submittedAt = :submittedAt",

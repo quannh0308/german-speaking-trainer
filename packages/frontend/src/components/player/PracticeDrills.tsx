@@ -1,13 +1,5 @@
 import { useState, useEffect } from 'react';
-
-interface Exercise {
-  type: 'multiple_choice' | 'fill_blank' | 'word_order' | 'match_pairs';
-  question: string;
-  options?: string[] | Array<{ left: string; right: string }>;
-  correctAnswer: string;
-  hint: string;
-  explanation: string;
-}
+import type { DrillExercise } from '@german-trainer/shared';
 
 interface Props {
   contentId: string;
@@ -15,7 +7,7 @@ interface Props {
 }
 
 export default function PracticeDrills({ contentId, onComplete }: Props) {
-  const [exercises, setExercises] = useState<Exercise[]>([]);
+  const [exercises, setExercises] = useState<DrillExercise[]>([]);
   const [loading, setLoading] = useState(true);
   const [current, setCurrent] = useState(0);
   const [attempts, setAttempts] = useState(0);
@@ -30,7 +22,7 @@ export default function PracticeDrills({ contentId, onComplete }: Props) {
     (async () => {
       try {
         const { api } = await import('../../services/api');
-        const result = await api.post<{ exercises: Exercise[] }>(`/lessons/${contentId}/drills`);
+        const result = await api.post<{ exercises: DrillExercise[] }>(`/lessons/${contentId}/drills`);
         setExercises(result.exercises || []);
       } catch { setExercises([]); }
       finally { setLoading(false); }

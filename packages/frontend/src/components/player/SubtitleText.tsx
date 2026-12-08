@@ -1,11 +1,11 @@
-import type { ContentSegment, ContentWord } from '../../services/api-provider';
+import type { ContentSegment, Word } from '@german-trainer/shared';
 import { getWordSelectionClassOverlay, type SelectionRange } from '../../utils/word-selection-styles';
 
 export interface SubtitleTextProps {
   /** The current content segment to display */
   segment: ContentSegment | null;
   /** Callback when a word is clicked, receives the word object and its index */
-  onWordClick?: (word: ContentWord, index: number) => void;
+  onWordClick?: (word: Word, index: number) => void;
   /** Index of the currently highlighted word (e.g., after click) */
   activeWordIndex?: number | null;
   /** The current word/phrase selection range for highlighting */

@@ -2,25 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { saveActivityScore } from '../services/activity-scores';
 import { createSession, uploadRecording, analyzeRecording } from '../services/session-api';
-import type { WordScore } from '../services/session-api';
-
-interface DialogTurn {
-  speaker: 'npc' | 'user';
-  german: string;
-  english: string;
-  prompt?: string;
-  expected?: string;
-  alternatives?: string[];
-}
-
-interface Dialog {
-  id: string;
-  level: string;
-  scenario: string;
-  scenarioEmoji: string;
-  characters: { name: string; voice: string }[];
-  turns: DialogTurn[];
-}
+import type { Dialog, DialogTurn, WordScore } from '@german-trainer/shared';
 
 interface TurnResult {
   turn: DialogTurn;

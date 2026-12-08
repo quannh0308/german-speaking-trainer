@@ -1,7 +1,7 @@
-import type { WeeklyScoreEntry } from '../../services/api-provider';
+import type { WeeklyScore } from '@german-trainer/shared';
 
 interface WeeklyChartProps {
-  data: WeeklyScoreEntry[];
+  data: WeeklyScore[];
 }
 
 /**

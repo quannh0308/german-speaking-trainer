@@ -13,6 +13,32 @@ _Last updated: 2026-06-07_
 
 ---
 
+## Entities (code)
+
+The domain model lives in `packages/shared/src` (`@german-trainer/shared`). Frontend, backend and cli import types and key builders from it. `packages/shared/src/keys.test.ts` pins every key string; a failing pin means stored data would be orphaned.
+
+| Entity | Table | pk / sk | Defined in |
+|---|---|---|---|
+| ContentItem (META) | Content | `CONTENT#{id}` / `META` | `model/content.ts` |
+| ContentSegment | Content | `CONTENT#{id}` / `SEG#{n}` (cli import: `SEG#{nnnn}`) | `model/content.ts` |
+| Media keys | media bucket | `content/{id}/seg-{n}.mp3`, `covers/{id}.jpg`, `video/{id}.mp4`, `scenes/{id}/seg-{n}.jpg` | `model/media.ts` |
+| SessionRecord | Scores | `SESSION#{id}` / `META` (segment scores in `score_seg{n}`) | `model/session.ts` |
+| AnalysisJob | Scores | `SESSION#{id}` / `JOB#{jobName}` | `model/session.ts` |
+| Recording | recordings bucket | `recordings/{sessionId}/seg-{n}.webm`, `transcriptions/{jobName}.json` | `model/media.ts` |
+| SessionScore | Scores | `USER#{userId}` / `SCORE#CONTENT#{contentId}#SESSION#{sessionId}` | `model/score.ts` |
+| Score summaries | Scores | `USER#{userId}` / `SUMMARY#CUMULATIVE`, `SUMMARY#WEEKLY#{yyyy-Www}` | `model/score.ts` |
+| ActivityScore / ActivitySummary | Scores | `USER#{userId}` / `ACTIVITY#{type}#{iso}`, `SUMMARY#{type}` | `model/score.ts` |
+| User state (vocab, streak, SRS, ...) | Scores | `USER#{userId}` / `STATE#{type}` | `model/user.ts`, `vocab.ts`, `streak.ts` |
+| ExerciseSetRecord | Exercises | `EXERCISE#{id}` / `META` | `model/exercise.ts` |
+| GrammarAnalysis / DrillExercise | Drills | `LESSON#{contentId}` / `GRAMMAR`, `DRILLS` | `model/drill.ts` |
+| Drill score | Drills | `DRILL_SCORE#{userId}#{contentId}` / `{iso}` | `model/drill.ts` |
+| TranslationResult | Translations | `{lowercased text}` / `TRANSLATION` | `model/translation.ts` |
+| GrammarDrill, Dialog, Exam | bundled `data/` JSON | — | `model/grammar.ts`, `dialog.ts`, `exam.ts` |
+
+All pk/sk builders are in `keys.ts`. Attribute names are `pk`/`sk`, except rows written by `score-aggregator.ts` and the cli import (`PK`/`SK`).
+
+---
+
 ## DynamoDB Tables
 
 ### `GermanTrainer-Storage-Content` (universal content store)

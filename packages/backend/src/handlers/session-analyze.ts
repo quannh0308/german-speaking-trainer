@@ -7,6 +7,7 @@ import { transcribeStreaming } from "../services/transcribe-streaming.js";
 import { transcribeAudio } from "../services/transcribe.js";
 import { corsHeaders } from "../utils/cors.js";
 import { sanitizeInput } from "../utils/sanitize.js";
+import { META_SK, recordingKey as buildRecordingKey, segmentScoreAttribute, sessionPk } from "@german-trainer/shared";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -61,7 +62,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const sanitizedExpectedText = sanitizeInput(expectedText.trim());
 
     // Construct S3 key for the recording (could be .webm or .ogg)
-    const recordingKey = `recordings/${sessionId}/seg-${segmentIndex}.webm`;
+    const recordingKey = buildRecordingKey(sessionId, segmentIndex);
 
     // Scoring: SageMaker (Whisper, always warm) → Transcribe fallback
     let transcription;
@@ -120,13 +121,13 @@ export const handler: APIGatewayProxyHandler = async (event) => {
         new UpdateCommand({
           TableName: sessionsTable,
           Key: {
-            pk: `SESSION#${sessionId}`,
-            sk: "META",
+            pk: sessionPk(sessionId),
+            sk: META_SK,
           },
           UpdateExpression: "SET #updatedAt = :now, #lastScore = :segScore",
           ExpressionAttributeNames: {
             "#updatedAt": "updatedAt",
-            "#lastScore": `score_seg${segmentIndex}`,
+            "#lastScore": segmentScoreAttribute(segmentIndex),
           },
           ExpressionAttributeValues: {
             ":segScore": {

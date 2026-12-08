@@ -1,8 +1,8 @@
-import type { WordFeedback } from '../../services/recording-flow';
+import type { WordScore } from '@german-trainer/shared';
 
 export interface WordFeedbackListProps {
   /** Per-word pronunciation scores from the speech analyzer */
-  wordScores: WordFeedback[];
+  wordScores: WordScore[];
 }
 
 /**

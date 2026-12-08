@@ -4,11 +4,13 @@ import {
   getWeeklyScores,
 } from '../services/api-provider';
 import type {
+  ActivityScore,
+  ActivitySummary,
+  ActivityType,
   ScoresSummary,
-  WeeklyScoreEntry,
-} from '../services/api-provider';
+  WeeklyScore,
+} from '@german-trainer/shared';
 import { getActivitySummaries, getActivityHistory } from '../services/activity-scores';
-import type { ActivitySummary, ActivityScore, ActivityType } from '../services/activity-scores';
 import CumulativeScore from '../components/scores/CumulativeScore';
 import WeeklyChart from '../components/scores/WeeklyChart';
 import ContentScoreList from '../components/scores/ContentScoreList';
@@ -76,7 +78,7 @@ function conversationModeBreakdown(history: ActivityScore[]): Array<{ mode: stri
 
 function ScoresDashboard() {
   const [summary, setSummary] = useState<ScoresSummary | null>(null);
-  const [weeklyData, setWeeklyData] = useState<WeeklyScoreEntry[]>([]);
+  const [weeklyData, setWeeklyData] = useState<WeeklyScore[]>([]);
   const [activityData, setActivityData] = useState<Record<string, ActivitySummary>>({});
   const [loading, setLoading] = useState(true);
   const [expandedType, setExpandedType] = useState<string | null>(null);
@@ -344,7 +346,7 @@ function ScoresDashboard() {
   );
 }
 
-function calculateStreak(weeklyData: WeeklyScoreEntry[]): number {
+function calculateStreak(weeklyData: WeeklyScore[]): number {
   if (weeklyData.length === 0) return 0;
   const sorted = [...weeklyData].sort((a, b) => b.yearWeek.localeCompare(a.yearWeek));
   let streak = 0;

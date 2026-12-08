@@ -1,13 +1,12 @@
 import { useState, useCallback, useRef } from 'react';
-import type { ContentWord } from '../services/api-provider';
 import { translate, getTTS } from '../services/api-provider';
-import type { TranslationResult } from '../services/api-provider';
+import type { TranslationResult, Word } from '@german-trainer/shared';
 
 export interface WordInteractionState {
   /** Index of the currently active/highlighted word */
   activeWordIndex: number | null;
   /** The word data for the currently active word */
-  activeWord: ContentWord | null;
+  activeWord: Word | null;
   /** Translation result from the API (null if not yet loaded) */
   translation: TranslationResult | null;
   /** Whether the translation is currently loading */
@@ -22,7 +21,7 @@ export interface WordInteractionState {
 
 export interface UseWordInteractionReturn extends WordInteractionState {
   /** Handler to pass to SubtitleText's onWordClick prop */
-  handleWordClick: (word: ContentWord, index: number) => void;
+  handleWordClick: (word: Word, index: number) => void;
   /** Dismiss the active word selection and clear all state */
   dismiss: () => void;
   /** Replay the last TTS audio without re-fetching (for the popover Play button) */
@@ -35,7 +34,7 @@ export interface UseWordInteractionReturn extends WordInteractionState {
  */
 export function useWordInteraction(): UseWordInteractionReturn {
   const [activeWordIndex, setActiveWordIndex] = useState<number | null>(null);
-  const [activeWord, setActiveWord] = useState<ContentWord | null>(null);
+  const [activeWord, setActiveWord] = useState<Word | null>(null);
   const [translation, setTranslation] = useState<TranslationResult | null>(null);
   const [translationLoading, setTranslationLoading] = useState(false);
   const [translationError, setTranslationError] = useState<string | null>(null);
@@ -62,7 +61,7 @@ export function useWordInteraction(): UseWordInteractionReturn {
     }
   }, []);
 
-  const handleWordClick = useCallback((word: ContentWord, index: number) => {
+  const handleWordClick = useCallback((word: Word, index: number) => {
     // If clicking the same word, dismiss it (toggle behavior)
     if (activeWordIndex === index) {
       dismiss();

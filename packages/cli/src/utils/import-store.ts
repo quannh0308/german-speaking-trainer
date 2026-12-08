@@ -27,7 +27,19 @@ import {
   getMediaDir,
   ensureDir,
 } from "./local-store.js";
-import type { LicenseType, TopicCategory, DifficultyLevel } from "../commands/import-content.js";
+import {
+  META_SK,
+  contentMediaKey,
+  contentPk,
+  contentThumbnailKey,
+  segmentSk,
+  type ContentItem,
+  type ContentSegment,
+  type DifficultyLevel,
+  type LicenseType,
+  type MediaType,
+  type Topic,
+} from "@german-trainer/shared";
 import type { TranslatedImportSegment } from "./translation.js";
 
 // --- Types ---
@@ -35,9 +47,9 @@ import type { TranslatedImportSegment } from "./translation.js";
 export interface StoreOptions {
   contentId: string;
   title: string;
-  topic: TopicCategory;
+  topic: Topic;
   difficulty: DifficultyLevel;
-  mediaType: "video" | "audio-with-image";
+  mediaType: MediaType;
   license: LicenseType;
   sourceAttribution: string;
   mediaFilePath: string;
@@ -45,31 +57,16 @@ export interface StoreOptions {
   segments: TranslatedImportSegment[];
 }
 
-export interface ContentItemMetadata {
+export interface ContentItemMetadata extends Omit<ContentItem, "id" | "topic" | "difficulty"> {
   PK: string;
   SK: string;
-  title: string;
-  topic: TopicCategory;
+  topic: Topic;
   difficulty: DifficultyLevel;
-  mediaType: "video" | "audio-with-image";
-  mediaUrl: string;
-  coverImageUrl: string;
-  license: LicenseType;
-  sourceAttribution: string;
-  monetizable: boolean;
-  totalSegments: number;
-  maxScore: number;
-  createdAt: string;
 }
 
-export interface ContentSegmentRecord {
+export interface ContentSegmentRecord extends ContentSegment {
   PK: string;
   SK: string;
-  germanText: string;
-  englishTranslation: string;
-  startTime: number;
-  endTime: number;
-  words: Array<{ german: string; english: string; startTime: number; endTime: number }>;
 }
 
 // --- Helpers ---
@@ -96,7 +93,7 @@ export function calculateMaxScore(segments: TranslatedImportSegment[]): number {
  * Determines the media file extension for local storage.
  * Falls back to .mp4 for video and .mp3 for audio.
  */
-export function getMediaExtension(mediaFilePath: string, mediaType: "video" | "audio-with-image"): string {
+export function getMediaExtension(mediaFilePath: string, mediaType: MediaType): string {
   const ext = extname(mediaFilePath).toLowerCase();
   if (ext) return ext;
   return mediaType === "video" ? ".mp4" : ".mp3";
@@ -129,7 +126,7 @@ async function storeLocalMetadata(
 async function storeLocalMedia(
   contentId: string,
   mediaFilePath: string,
-  mediaType: "video" | "audio-with-image",
+  mediaType: MediaType,
 ): Promise<string> {
   const mediaDir = await getMediaDir();
   await ensureDir(mediaDir);
@@ -185,10 +182,10 @@ async function uploadToS3(
 async function uploadMediaToS3(
   contentId: string,
   mediaFilePath: string,
-  mediaType: "video" | "audio-with-image",
+  mediaType: MediaType,
 ): Promise<string> {
   const ext = getMediaExtension(mediaFilePath, mediaType);
-  const s3Key = `content/${contentId}${ext}`;
+  const s3Key = contentMediaKey(contentId, ext);
   const contentType = mediaType === "video" ? "video/mp4" : "audio/mpeg";
 
   await uploadToS3(s3Key, mediaFilePath, contentType);
@@ -202,7 +199,7 @@ async function uploadThumbnailToS3(
   contentId: string,
   thumbnailPath: string,
 ): Promise<string> {
-  const s3Key = `content/${contentId}.jpg`;
+  const s3Key = contentThumbnailKey(contentId);
   await uploadToS3(s3Key, thumbnailPath, "image/jpeg");
   return s3Key;
 }
@@ -276,13 +273,13 @@ export async function storeImportedContent(options: StoreOptions): Promise<void>
 
   // Build S3 keys for URL references
   const mediaExt = getMediaExtension(mediaFilePath, mediaType);
-  const mediaS3Key = `content/${contentId}${mediaExt}`;
-  const thumbnailS3Key = `content/${contentId}.jpg`;
+  const mediaS3Key = contentMediaKey(contentId, mediaExt);
+  const thumbnailS3Key = contentThumbnailKey(contentId);
 
   // Build ContentItem metadata
   const contentItem: ContentItemMetadata = {
-    PK: `CONTENT#${contentId}`,
-    SK: "META",
+    PK: contentPk(contentId),
+    SK: META_SK,
     title,
     topic,
     difficulty,
@@ -299,8 +296,8 @@ export async function storeImportedContent(options: StoreOptions): Promise<void>
 
   // Build ContentSegment records
   const segmentRecords: ContentSegmentRecord[] = segments.map((seg, index) => ({
-    PK: `CONTENT#${contentId}`,
-    SK: `SEG#${String(index).padStart(4, "0")}`,
+    PK: contentPk(contentId),
+    SK: segmentSk(String(index).padStart(4, "0")),
     germanText: seg.germanText,
     englishTranslation: seg.englishTranslation,
     startTime: seg.words[0]?.startTime ?? 0,

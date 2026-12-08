@@ -1,7 +1,8 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { saveActivityScore } from '../services/activity-scores';
-import { findDialog, type Dialog } from '../utils/conversation-practice';
+import type { Dialog } from '@german-trainer/shared';
+import { findDialog } from '../utils/conversation-practice';
 import { fetchAiTurn, type AiTurnOption } from '../services/conversation-ai';
 
 interface ChatEntry {

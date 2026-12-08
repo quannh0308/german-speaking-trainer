@@ -1,44 +1,12 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { useExamProgress, type ExamAttempt } from '../hooks/useExamProgress';
+import type { Exam, ExamAttempt } from '@german-trainer/shared';
+import { useExamProgress } from '../hooks/useExamProgress';
 import { useTTS } from '../hooks/useTTS';
 import { useRecorder } from '../hooks/useRecorder';
 import { saveActivityScore } from '../services/activity-scores';
 const examModules = import.meta.glob('/data/exams/*.json', { eager: true }) as Record<string, any>;
 const allExams = Object.values(examModules).map((m: any) => m.default ?? m);
-
-interface ExamQuestion {
-  id: string;
-  type: string;
-  audioText?: string;
-  question?: string;
-  text?: string;
-  options?: string[];
-  correctAnswer?: number;
-  instruction?: string;
-  fields?: { label: string; key: string; placeholder: string }[];
-  keywords?: string[];
-  minSentences?: number;
-  expectedTopics?: string[];
-  exampleAnswer?: string;
-  points: number;
-}
-
-interface ExamSection {
-  id: string;
-  name: string;
-  nameEn: string;
-  questions: ExamQuestion[];
-}
-
-interface ExamData {
-  id: string;
-  level: string;
-  title: string;
-  timeLimit: number;
-  sections: ExamSection[];
-}
-
 
 type Answers = Record<string, number | string | Record<string, string>>;
 
@@ -49,7 +17,7 @@ function ExamSession() {
   const { speak: speak } = useTTS();
   const { state: recState, audioBlob: audioBlob, startRecording: startRecording, stopRecording: stopRecording } = useRecorder();
 
-  const examData = (allExams.find((e: any) => e.id === examId) ?? allExams[0]) as ExamData;
+  const examData = (allExams.find((e: any) => e.id === examId) ?? allExams[0]) as Exam;
   const [activeSection, setActiveSection] = useState(0);
   const [answers, setAnswers] = useState<Answers>({});
   const [timeLeft, setTimeLeft] = useState(examData.timeLimit * 60);

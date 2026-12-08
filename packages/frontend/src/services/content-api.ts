@@ -1,44 +1,7 @@
+import type { ContentDetail, ContentItem } from '@german-trainer/shared';
 import { api } from './api';
 
 // --- Interfaces ---
-
-export interface ContentItem {
-  id: string;
-  title: string;
-  englishTitle?: string;
-  topic: string;
-  difficulty: string;
-  mediaType: string;
-  mediaUrl: string;
-  coverImageUrl: string;
-  videoUrl?: string;
-  license: string;
-  sourceAttribution: string;
-  monetizable: boolean;
-  totalSegments: number;
-  maxScore: number;
-  createdAt: string;
-}
-
-export interface ContentWord {
-  german: string;
-  english: string;
-  startTime: number;
-  endTime: number;
-}
-
-export interface ContentSegment {
-  germanText: string;
-  englishTranslation: string;
-  startTime: number;
-  endTime: number;
-  words: ContentWord[];
-  imageUrl?: string;
-}
-
-export interface ContentDetail extends ContentItem {
-  segments: ContentSegment[];
-}
 
 export interface ContentFilters {
   topic?: string;

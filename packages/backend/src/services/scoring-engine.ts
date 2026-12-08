@@ -11,18 +11,7 @@
  * 4. Segment Score: achieved / max (as a ratio, not percentage)
  */
 
-import type { WordScore } from "./bedrock-scoring.js";
-
-export interface SegmentScore {
-  /** Index of the segment within the content item */
-  segmentIndex: number;
-  /** Achieved score for this segment */
-  score: number;
-  /** Maximum achievable score for this segment (based on text length) */
-  maxScore: number;
-  /** Per-word scoring breakdown */
-  wordScores: WordScore[];
-}
+import type { AnalysisResult, WordScore } from "@german-trainer/shared";
 
 /**
  * Calculate the segment score from word-level Bedrock results.
@@ -37,7 +26,7 @@ export function calculateSegmentScore(
   segmentIndex: number,
   wordScores: WordScore[],
   expectedText: string,
-): SegmentScore {
+): AnalysisResult {
   // Calculate max score from expected text: sum of character counts per word
   const expectedWords = expectedText.split(/\s+/).filter(Boolean);
   const maxScore = expectedWords.reduce(

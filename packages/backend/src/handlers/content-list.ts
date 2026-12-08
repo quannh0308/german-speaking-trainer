@@ -4,9 +4,8 @@ import type { ScanCommandInput } from "@aws-sdk/lib-dynamodb";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { getPresignedGetUrl } from "../utils/s3.js";
+import { CONTENT_PK_PREFIX, DIFFICULTY_LEVELS, META_SK, TOPICS } from "@german-trainer/shared";
 
-const VALID_TOPICS = ["political", "science", "daily", "travel", "food", "sports", "culture", "technology"] as const;
-const VALID_DIFFICULTIES = ["beginner", "intermediate", "advanced"] as const;
 const DEFAULT_PAGE_SIZE = 20;
 const MAX_PAGE_SIZE = 500;
 
@@ -18,12 +17,12 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     const params = event.queryStringParameters ?? {};
     const { topic, difficulty, page: pageStr, pageSize: pageSizeStr } = params;
 
-    if (topic && !VALID_TOPICS.includes(topic as (typeof VALID_TOPICS)[number])) {
-      return response(400, { error: `Invalid topic. Must be one of: ${VALID_TOPICS.join(", ")}` });
+    if (topic && !TOPICS.includes(topic as (typeof TOPICS)[number])) {
+      return response(400, { error: `Invalid topic. Must be one of: ${TOPICS.join(", ")}` });
     }
 
-    if (difficulty && !VALID_DIFFICULTIES.includes(difficulty as (typeof VALID_DIFFICULTIES)[number])) {
-      return response(400, { error: `Invalid difficulty. Must be one of: ${VALID_DIFFICULTIES.join(", ")}` });
+    if (difficulty && !DIFFICULTY_LEVELS.includes(difficulty as (typeof DIFFICULTY_LEVELS)[number])) {
+      return response(400, { error: `Invalid difficulty. Must be one of: ${DIFFICULTY_LEVELS.join(", ")}` });
     }
 
     let pageSize = DEFAULT_PAGE_SIZE;
@@ -48,7 +47,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     // The table also holds VOCAB#, DIALOG#, EXAM# and GRAMMAR# META rows; the
     // browser lists speaking content only.
     const filterExpressions: string[] = ["sk = :sk", "begins_with(pk, :pk)"];
-    const expressionAttributeValues: Record<string, unknown> = { ":sk": "META", ":pk": "CONTENT#" };
+    const expressionAttributeValues: Record<string, unknown> = { ":sk": META_SK, ":pk": CONTENT_PK_PREFIX };
 
     if (topic) {
       filterExpressions.push("topic = :topic");

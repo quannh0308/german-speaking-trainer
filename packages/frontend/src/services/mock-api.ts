@@ -1,8 +1,15 @@
-import type { ContentFilters, ContentListResponse, ContentDetail } from './content-api';
-import type { ScoresSummary, ContentScores, WeeklyScoresResponse } from './scores-api';
-import type { Session, AnalysisResult } from './session-api';
+import type {
+  AnalysisResult,
+  ContentDetail,
+  ContentScores,
+  ScoresSummary,
+  Session,
+  TranslationResult,
+  WeeklyScoresResponse,
+} from '@german-trainer/shared';
+import type { ContentFilters, ContentListResponse } from './content-api';
 import type { Exercise, ExerciseSet, ExerciseAnswer, ExerciseSubmitResult } from './exercises-api';
-import type { TranslationResult, TTSResult } from './translate-api';
+import type { TTSResult } from './translate-api';
 import { listContent as localListContent, getContent as localGetContent } from './local-data';
 
 // --- Mock Auth ---

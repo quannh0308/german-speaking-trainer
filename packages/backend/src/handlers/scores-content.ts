@@ -4,6 +4,7 @@ import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
 import { getUserId } from "../utils/identity.js";
+import { contentScoresSkPrefix, sessionIdFromScoreSk, userPk, type ContentSession } from "@german-trainer/shared";
 
 export const handler: APIGatewayProxyHandler = async (event) => {
   try {
@@ -25,15 +26,15 @@ export const handler: APIGatewayProxyHandler = async (event) => {
         TableName: tableName,
         KeyConditionExpression: "PK = :pk AND begins_with(SK, :skPrefix)",
         ExpressionAttributeValues: {
-          ":pk": `USER#${userId}`,
-          ":skPrefix": `SCORE#CONTENT#${contentId}#SESSION#`,
+          ":pk": userPk(userId),
+          ":skPrefix": contentScoresSkPrefix(contentId),
         },
         ScanIndexForward: false,
       }),
     );
 
-    const sessions = (result.Items ?? []).map((item) => ({
-      sessionId: extractSessionId(item.SK as string),
+    const sessions: ContentSession[] = (result.Items ?? []).map((item) => ({
+      sessionId: sessionIdFromScoreSk(item.SK as string),
       totalScore: item.totalScore,
       maxScore: item.maxScore,
       segmentScores: item.segmentScores ?? [],
@@ -46,15 +47,6 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     return response(500, { error: "Internal server error" });
   }
 };
-
-/**
- * Extracts sessionId from SK format: SCORE#CONTENT#{contentId}#SESSION#{sessionId}
- */
-function extractSessionId(sk: string): string {
-  const parts = sk.split("#");
-  // parts = ["SCORE", "CONTENT", contentId, "SESSION", sessionId]
-  return parts[4] ?? "";
-}
 
 function response(statusCode: number, body: unknown) {
   return {

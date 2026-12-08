@@ -1,13 +1,7 @@
+import type { TranslationResult } from '@german-trainer/shared';
 import { api } from './api';
 
 // --- Interfaces ---
-
-export interface TranslationResult {
-  translation: string;
-  partOfSpeech?: string;
-  ipa?: string;
-  exampleUsage?: string;
-}
 
 export interface TTSResult {
   audioUrl: string;

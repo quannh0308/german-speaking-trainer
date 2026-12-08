@@ -5,13 +5,12 @@
  * On write: write localStorage immediately + fire-and-forget PUT to DDB.
  */
 
+import type { UserStateType } from '@german-trainer/shared';
 import { api } from './api';
-
-type StateType = 'vocabulary' | 'streak' | 'xp' | 'badges' | 'srs' | 'progress' | 'drillprogress' | 'dailywords';
 
 const SYNC_PREFIX = 'synced_';
 
-export async function syncFromCloud(stateType: StateType, localKey: string): Promise<void> {
+export async function syncFromCloud(stateType: UserStateType, localKey: string): Promise<void> {
   try {
     const cloudData = await api.get<unknown>(`/userstate/${stateType}`);
     if (cloudData) {
@@ -23,13 +22,13 @@ export async function syncFromCloud(stateType: StateType, localKey: string): Pro
   }
 }
 
-export function saveToCloud(stateType: StateType, data: unknown): void {
+export function saveToCloud(stateType: UserStateType, data: unknown): void {
   // Fire and forget - don't block UI
   api.put(`/userstate/${stateType}`, data).catch(() => {});
 }
 
 export async function syncAllUserState(): Promise<void> {
-  const pairs: [StateType, string][] = [
+  const pairs: [UserStateType, string][] = [
     ['vocabulary', 'vocabulary_bank'],
     ['streak', 'german_streak'],
     ['xp', 'german_xp'],

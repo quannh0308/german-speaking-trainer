@@ -1,13 +1,5 @@
 import { useState, useCallback } from 'react';
-
-export interface ExamAttempt {
-  examId: string;
-  score: number;
-  maxScore: number;
-  sections: { id: string; score: number; maxScore: number }[];
-  completedAt: string;
-  passed: boolean;
-}
+import type { ExamAttempt } from '@german-trainer/shared';
 
 const STORAGE_KEY = 'exam_attempts';
 

@@ -12,6 +12,7 @@ import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
 import { sanitizeInput } from "../utils/sanitize.js";
+import { analysisJobSk, recordingKey, sessionPk, transcriptKey } from "@german-trainer/shared";
 
 const transcribeClient = new TranscribeClient({
   region: process.env.AWS_REGION || "us-east-1",
@@ -55,8 +56,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
     }
 
     const sanitizedExpectedText = sanitizeInput(expectedText.trim());
-    const recordingKey = `recordings/${sessionId}/seg-${segmentIndex}.webm`;
-    const mediaUri = `s3://${recordingsBucket}/${recordingKey}`;
+    const mediaUri = `s3://${recordingsBucket}/${recordingKey(sessionId, segmentIndex)}`;
     const jobName = `german-trainer-${Date.now()}-${Math.random().toString(36).substring(2, 8)}`;
 
     // Start Transcribe job
@@ -67,7 +67,7 @@ export const handler: APIGatewayProxyHandler = async (event) => {
         MediaFormat: "webm",
         Media: { MediaFileUri: mediaUri },
         OutputBucketName: recordingsBucket,
-        OutputKey: `transcriptions/${jobName}.json`,
+        OutputKey: transcriptKey(jobName),
       }),
     );
 
@@ -76,8 +76,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new PutCommand({
         TableName: sessionsTable,
         Item: {
-          pk: `SESSION#${sessionId}`,
-          sk: `JOB#${jobName}`,
+          pk: sessionPk(sessionId),
+          sk: analysisJobSk(jobName),
           jobName,
           sessionId,
           segmentIndex,

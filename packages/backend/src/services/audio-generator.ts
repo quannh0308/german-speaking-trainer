@@ -15,6 +15,7 @@ import {
 import { PutObjectCommand } from "@aws-sdk/client-s3";
 import { s3Client } from "../utils/s3.js";
 import { getEnv } from "../utils/env.js";
+import { contentAudioKey, segmentAudioKey } from "@german-trainer/shared";
 
 const pollyClient = new PollyClient({
   region: process.env.AWS_REGION || "us-east-1",
@@ -350,8 +351,8 @@ export async function storeAudioInS3(
 
   const key =
     segmentIndex !== undefined
-      ? `content/${contentId}/seg-${segmentIndex}.mp3`
-      : `content/${contentId}/audio.mp3`;
+      ? segmentAudioKey(contentId, segmentIndex)
+      : contentAudioKey(contentId);
 
   await s3Client.send(
     new PutObjectCommand({

@@ -9,6 +9,7 @@ import {
 } from "@aws-sdk/client-transcribe";
 import { GetObjectCommand } from "@aws-sdk/client-s3";
 import { s3Client } from "../utils/s3.js";
+import { transcriptKey } from "@german-trainer/shared";
 
 const transcribeClient = new TranscribeClient({
   region: process.env.AWS_REGION || "us-east-1",
@@ -54,7 +55,7 @@ export async function transcribeAudio(
         MediaFileUri: mediaUri,
       },
       OutputBucketName: bucket,
-      OutputKey: `transcriptions/${jobName}.json`,
+      OutputKey: transcriptKey(jobName),
     }),
   );
 

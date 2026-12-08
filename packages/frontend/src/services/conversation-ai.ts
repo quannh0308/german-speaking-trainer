@@ -5,7 +5,7 @@
 // That keeps all silent modes fully usable offline / when AI is unavailable.
 
 import { api } from './api';
-import type { DialogTurn, Dialog } from '../utils/conversation-practice';
+import type { Dialog, DialogTurn } from '@german-trainer/shared';
 import { correctReply } from '../utils/conversation-practice';
 
 export interface AiTurnOption {

@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@aws-amplify/auth": "^6.20.0",
+    "@german-trainer/shared": "0.0.1",
     "autoprefixer": "^10.5.0",
     "aws-amplify": "^6.17.0",
     "postcss": "^8.5.14",

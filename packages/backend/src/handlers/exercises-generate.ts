@@ -16,44 +16,13 @@ import { randomUUID } from "node:crypto";
 import { docClient } from "../utils/dynamodb.js";
 import { getEnv } from "../utils/env.js";
 import { corsHeaders } from "../utils/cors.js";
+import { META_SK, exercisePk, type Exercise, type VocabularyItem } from "@german-trainer/shared";
 
 const bedrockClient = new BedrockRuntimeClient({
   region: process.env.AWS_REGION || "us-east-1",
 });
 
 const MODEL_ID = "us.anthropic.claude-haiku-4-5-20251001-v1:0";
-
-/** A single vocabulary item from the session. */
-interface VocabularyItem {
-  german: string;
-  english?: string;
-}
-
-/** Exercise types returned by Bedrock. */
-interface VocabularyExercise {
-  type: "vocabulary";
-  question: string;
-  germanWord: string;
-  options: string[];
-  correctAnswer: string;
-}
-
-interface FillBlankExercise {
-  type: "fill-blank";
-  sentence: string;
-  blank: string;
-  options: string[];
-  correctAnswer: string;
-}
-
-interface ListeningExercise {
-  type: "listening";
-  germanWord: string;
-  options: string[];
-  correctAnswer: string;
-}
-
-type Exercise = VocabularyExercise | FillBlankExercise | ListeningExercise;
 
 /**
  * Build the exercise generation prompt for Bedrock.
@@ -239,8 +208,8 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       new PutCommand({
         TableName: env.EXERCISES_TABLE_NAME,
         Item: {
-          pk: `EXERCISE#${exerciseId}`,
-          sk: "META",
+          pk: exercisePk(exerciseId),
+          sk: META_SK,
           exerciseId,
           sessionId: sessionId.trim(),
           exercises,

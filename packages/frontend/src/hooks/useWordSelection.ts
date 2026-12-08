@@ -1,9 +1,9 @@
 import { useState, useCallback, useRef } from 'react';
-import type { ContentWord } from '../services/api-provider';
+import type { Word } from '@german-trainer/shared';
 
 export interface WordSelection {
   /** The selected words (single word or phrase) */
-  words: ContentWord[];
+  words: Word[];
   /** Combined German text of the selection */
   text: string;
   /** Start index of the selection within the segment */
@@ -23,21 +23,21 @@ export interface UseWordSelectionReturn {
   selection: WordSelection | null;
   /** Handle a word click event — detects single click vs shift-click for phrase */
   handleWordClick: (
-    word: ContentWord,
+    word: Word,
     wordIndex: number,
     segmentIndex: number,
     event: React.MouseEvent<HTMLElement>
   ) => void;
   /** Handle pointer down for drag-selection start */
   handlePointerDown: (
-    word: ContentWord,
+    word: Word,
     wordIndex: number,
     segmentIndex: number,
     event: React.PointerEvent<HTMLElement>
   ) => void;
   /** Handle pointer enter during drag to extend selection */
   handlePointerEnter: (
-    word: ContentWord,
+    word: Word,
     wordIndex: number,
     segmentIndex: number
   ) => void;
@@ -57,7 +57,7 @@ interface DragState {
   /** Current end word index during drag */
   currentWordIndex: number;
   /** The segment's words array for building the selection */
-  segmentWords: ContentWord[];
+  segmentWords: Word[];
   /** The anchor element (first word span) */
   anchorElement: HTMLElement;
 }
@@ -75,7 +75,7 @@ interface DragState {
  * Returns the selected word(s) text and anchor element for popover positioning.
  */
 export function useWordSelection(
-  getSegmentWords: (segmentIndex: number) => ContentWord[]
+  getSegmentWords: (segmentIndex: number) => Word[]
 ): UseWordSelectionReturn {
   const [selection, setSelection] = useState<WordSelection | null>(null);
   const [isDragging, setIsDragging] = useState(false);
@@ -92,7 +92,7 @@ export function useWordSelection(
       startIndex: number,
       endIndex: number,
       anchorElement: HTMLElement | null,
-      segmentWords: ContentWord[]
+      segmentWords: Word[]
     ): WordSelection => {
       const lo = Math.min(startIndex, endIndex);
       const hi = Math.max(startIndex, endIndex);
@@ -121,7 +121,7 @@ export function useWordSelection(
 
   const handleWordClick = useCallback(
     (
-      _word: ContentWord,
+      _word: Word,
       wordIndex: number,
       segmentIndex: number,
       event: React.MouseEvent<HTMLElement>
@@ -170,7 +170,7 @@ export function useWordSelection(
 
   const handlePointerDown = useCallback(
     (
-      _word: ContentWord,
+      _word: Word,
       wordIndex: number,
       segmentIndex: number,
       event: React.PointerEvent<HTMLElement>
@@ -195,7 +195,7 @@ export function useWordSelection(
   );
 
   const handlePointerEnter = useCallback(
-    (_word: ContentWord, wordIndex: number, segmentIndex: number) => {
+    (_word: Word, wordIndex: number, segmentIndex: number) => {
       const drag = dragStateRef.current;
       if (!drag) return;
 

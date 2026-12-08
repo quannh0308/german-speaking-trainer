@@ -1,4 +1,5 @@
-import type { ContentItem, ContentDetail, ContentFilters, ContentListResponse } from './content-api';
+import { contentIdFromPk, type ContentDetail, type ContentItem, type LicenseType, type MediaType, type Word } from '@german-trainer/shared';
+import type { ContentFilters, ContentListResponse } from './content-api';
 
 interface RawContentJson {
   contentItem: {
@@ -9,10 +10,10 @@ interface RawContentJson {
     englishTitle?: string;
     topic: string;
     difficulty: string;
-    mediaType: string;
+    mediaType: MediaType;
     mediaUrl: string;
     coverImageUrl: string;
-    license: string;
+    license: LicenseType;
     sourceAttribution: string;
     monetizable: boolean;
     totalSegments: number;
@@ -27,20 +28,16 @@ interface RawContentJson {
     englishTranslation: string;
     startTime: number;
     endTime: number;
-    words: Array<{ german: string; english: string; startTime: number; endTime: number }>;
+    words: Word[];
   }>;
 }
 
 const contentModules = import.meta.glob('/data/content/*.json', { eager: true }) as Record<string, { default: RawContentJson }>;
 
-function extractId(pk: string): string {
-  return pk.replace('CONTENT#', '');
-}
-
 function parseItem(raw: RawContentJson): ContentItem {
   const c = raw.contentItem;
   return {
-    id: c.id || extractId(c.pk || c.PK || ''),
+    id: c.id || contentIdFromPk(c.pk || c.PK || ''),
     title: c.title,
     englishTitle: c.englishTitle,
     topic: c.topic,
@@ -103,7 +100,7 @@ export function listContent(filters?: ContentFilters): ContentListResponse {
  * Get full content detail by ID from local JSON files.
  */
 export function getContent(id: string): ContentDetail | null {
-  const raw = getAllRaw().find((r) => r.contentItem.id || extractId(r.contentItem.pk || r.contentItem.PK || '') === id);
+  const raw = getAllRaw().find((r) => r.contentItem.id || contentIdFromPk(r.contentItem.pk || r.contentItem.PK || '') === id);
   return raw ? parseDetail(raw) : null;
 }
 

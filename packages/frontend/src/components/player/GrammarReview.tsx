@@ -1,12 +1,5 @@
 import { useState, useEffect } from 'react';
-
-interface GrammarData {
-  sentenceAnalysis: Array<{ sentence: string; structure: string; explanation: string }>;
-  verbConjugation: Array<{ verb: string; infinitive: string; conjugation: Record<string, string> }>;
-  nounCases: Array<{ noun: string; article: string; nominativ: string; akkusativ: string; dativ: string }>;
-  keyRule: { title: string; explanation: string; example: string };
-  commonMistakes: Array<{ mistake: string; correction: string; tip: string }>;
-}
+import type { GrammarAnalysis } from '@german-trainer/shared';
 
 interface Props {
   contentId: string;
@@ -14,7 +7,7 @@ interface Props {
 }
 
 export default function GrammarReview({ contentId, onContinue }: Props) {
-  const [data, setData] = useState<GrammarData | null>(null);
+  const [data, setData] = useState<GrammarAnalysis | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
@@ -23,7 +16,7 @@ export default function GrammarReview({ contentId, onContinue }: Props) {
       try {
         const { api } = await import('../../services/api');
         // POST generates (with DDB cache on server side)
-        const result = await api.post<GrammarData>(`/lessons/${contentId}/grammar-review`);
+        const result = await api.post<GrammarAnalysis>(`/lessons/${contentId}/grammar-review`);
         setData(result);
       } catch (e) {
         setError(e instanceof Error ? e.message : 'Failed to load grammar review');

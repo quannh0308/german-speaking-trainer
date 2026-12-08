@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import type { ContentItem, LicenseType, Word } from './types';
+import type { ContentDetail, LicenseType, Word } from './types';
 import { TOPIC_CATEGORIES, DIFFICULTY_LEVELS, LICENSE_DEFINITIONS } from './constants';
 
 describe('shared types', () => {
@@ -16,7 +16,7 @@ describe('shared types', () => {
   });
 
   it('ContentItem interface is usable', () => {
-    const item: ContentItem = {
+    const item: ContentDetail = {
       id: 'test-1',
       title: 'Test Content',
       topic: 'science',

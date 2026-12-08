@@ -1,24 +1,17 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
+import type { Dialog } from '@german-trainer/shared';
 import { PRACTICE_MODES, MODE_META } from '../utils/conversation-practice';
 
-interface DialogMeta {
-  id: string;
-  level: string;
-  scenario: string;
-  scenarioEmoji: string;
-  turns: { speaker: string }[];
-}
+const dialogFiles = import.meta.glob('/data/dialogs/*.json', { eager: true }) as Record<string, { default?: Dialog } & Dialog>;
 
-const dialogFiles = import.meta.glob('/data/dialogs/*.json', { eager: true }) as Record<string, { default?: DialogMeta } & DialogMeta>;
-
-function loadDialogs(): DialogMeta[] {
-  return Object.values(dialogFiles).map(m => ('default' in m && m.default) ? m.default : m as DialogMeta);
+function loadDialogs(): Dialog[] {
+  return Object.values(dialogFiles).map(m => ('default' in m && m.default) ? m.default : m as Dialog);
 }
 
 export default function ConversationsPage() {
   const navigate = useNavigate();
-  const [dialogs, setDialogs] = useState<DialogMeta[]>([]);
+  const [dialogs, setDialogs] = useState<Dialog[]>([]);
   const [openId, setOpenId] = useState<string | null>(null);
 
   useEffect(() => {
