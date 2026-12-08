@@ -4,6 +4,7 @@ Generate lesson cover images and short loop videos with Bedrock, keep them in
 git, and publish them to the app.
 
   python3 scripts/generate-media.py            # generate missing files + publish
+  python3 scripts/generate-media.py --all      # also write cover prompts for every lesson
   python3 scripts/generate-media.py --publish  # only upload existing files + set DDB
 
 Prompts live in data/media-prompts.json. Outputs:
@@ -54,6 +55,81 @@ def generate_image(rt, content_id, prompt, style):
     png.unlink()
     print(f"  image  {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB)")
     return out
+
+
+PROMPT_MODEL = "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+PROMPT_INSTRUCTIONS = (
+    "Write one English image prompt (25-45 words) for the cover illustration of a German "
+    "speaking lesson. Show a concrete, friendly scene that matches the lesson, set in Germany "
+    "or a German-speaking place where it fits. Name people, setting and objects. No text, "
+    "letters, signs or logos in the picture. Reply with the prompt only.\n\n"
+    "Lesson title: {title}\nEnglish title: {english}\nTopic: {topic}\nSentences:\n{sentences}"
+)
+
+
+def lesson_rows():
+    """Live speaking lessons: contentId -> (META row, segment texts)."""
+    table = boto3.resource("dynamodb", region_name=APP_REGION).Table(CONTENT_TABLE)
+    rows, kwargs = [], {}
+    while True:
+        page = table.scan(**kwargs)
+        rows += [r for r in page["Items"] if str(r["pk"]).startswith("CONTENT#")]
+        if "LastEvaluatedKey" not in page:
+            break
+        kwargs["ExclusiveStartKey"] = page["LastEvaluatedKey"]
+    lessons = {}
+    for r in rows:
+        cid = r["pk"].split("#", 1)[1]
+        meta, segs = lessons.setdefault(cid, [None, []])
+        if r["sk"] == "META":
+            lessons[cid][0] = r
+        elif str(r["sk"]).startswith("SEG#"):
+            segs.append((int(r["sk"][4:]), r.get("germanText") or r.get("text") or ""))
+    return {c: (m, [t for _, t in sorted(s)]) for c, (m, s) in lessons.items() if m}
+
+
+def write_prompt(text_rt, meta, sentences):
+    msg = PROMPT_INSTRUCTIONS.format(
+        title=meta.get("title", ""), english=meta.get("englishTitle") or "",
+        topic=meta.get("topic", ""), sentences="\n".join(sentences[:4]))
+    body = {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 200,
+            "messages": [{"role": "user", "content": msg}]}
+    resp = text_rt.invoke_model(modelId=PROMPT_MODEL, body=json.dumps(body))
+    return json.loads(resp["body"].read())["content"][0]["text"].strip().strip('"')
+
+
+def fill_prompts(cfg):
+    from concurrent.futures import ThreadPoolExecutor
+
+    text_rt = boto3.client("bedrock-runtime", region_name=APP_REGION)
+    todo = {c: v for c, v in lesson_rows().items() if c not in cfg["items"]}
+    with ThreadPoolExecutor(8) as pool:
+        prompts = dict(zip(todo, pool.map(lambda v: write_prompt(text_rt, *v), todo.values())))
+    for cid in sorted(prompts):
+        cfg["items"][cid] = {"image": prompts[cid]}
+    PROMPTS.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")
+    print(f"  prompts {len(prompts)} new, {len(cfg['items'])} total")
+
+
+def generate_images(rt, items, style, workers=3):
+    # SD3.5 Large allows 15 requests per minute: 3 workers, back off on throttling.
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(cid):
+        for attempt in range(8):
+            try:
+                return generate_image(rt, cid, items[cid]["image"], style)
+            except rt.exceptions.ThrottlingException:
+                time.sleep(15 * (attempt + 1))
+            except Exception as e:  # filtered prompt or transient error: report, continue
+                print(f"  image  FAILED {cid}: {e}")
+                return None
+        print(f"  image  GAVE UP {cid} (throttled)")
+
+    todo = [c for c in items if not (MEDIA / "covers" / f"{c}.jpg").exists()]
+    print(f"  images to make: {len(todo)}")
+    with ThreadPoolExecutor(workers) as pool:
+        list(pool.map(one, todo))
 
 
 def ensure_bucket(s3, name):
@@ -136,20 +212,25 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--publish", action="store_true", help="skip generation")
     ap.add_argument("--no-video", action="store_true")
+    ap.add_argument("--all", action="store_true",
+                    help="write missing cover prompts (Claude) for every live lesson first")
     args = ap.parse_args()
     cfg = json.loads(PROMPTS.read_text())
+    if args.all and not args.publish:
+        print("Prompts:")
+        fill_prompts(cfg)
     items = cfg["items"]
     if not args.publish:
         rt = boto3.client("bedrock-runtime", region_name=GEN_REGION)
         print("Images:")
-        for cid, p in items.items():
-            generate_image(rt, cid, p["image"], cfg["style"])
-        if not args.no_video:
+        generate_images(rt, items, cfg["style"])
+        videos = {c: p for c, p in items.items() if "video" in p}
+        if videos and not args.no_video:
             print("Videos:")
             s3w = boto3.client("s3", region_name=GEN_REGION)
             bucket = f"germantrainer-genmedia-{account_id()}-usw2"
             ensure_bucket(s3w, bucket)
-            generate_videos(rt, s3w, bucket, items, cfg["videoStyle"])
+            generate_videos(rt, s3w, bucket, videos, cfg["videoStyle"])
     print("Publish:")
     publish(items)
 
