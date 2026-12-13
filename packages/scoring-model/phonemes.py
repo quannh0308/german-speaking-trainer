@@ -29,10 +29,11 @@ COST_GAP = 1.0
 COST_GAP_EXTEND = 0.95
 BOUNDARY_NUDGE = 0.02
 
-EQUIVALENT = {"ɔø": "ɔʏ", "ɑ": "a", "ʁ": "r", "ʀ": "r", "ɾ": "r", "ɜ": "ɐ", "g": "ɡ"}
+EQUIVALENT = {"ɔʏ": "ɔø", "ɑ": "a", "ʁ": "r", "ʀ": "r", "ɾ": "r", "ɜ": "ɐ", "g": "ɡ"}
 
 VARIANT_GROUPS = [
     {"r", "ɐ"},
+    {"ɔø", "ɔɪ", "oɪ"},
 ]
 
 CLOSE_GROUPS = [
@@ -51,7 +52,7 @@ CLOSE_GROUPS = [
     {"ts", "s"},
     {"aɪ", "ae"},
     {"aʊ", "ao"},
-    {"ɔʏ", "aʊ"},
+    {"ɔø", "aʊ"},
     {"d", "t"},
     {"b", "p"},
     {"ɡ", "k"},
@@ -274,6 +275,7 @@ def split_to_vocab(phone: str, vocab: dict) -> list:
                 i += size
                 break
         else:
+            pieces.append(phone[i])
             i += 1
     return pieces
 

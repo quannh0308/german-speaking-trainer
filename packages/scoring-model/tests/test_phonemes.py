@@ -50,6 +50,11 @@ class PhonemeScoringTest(unittest.TestCase):
         self.assertEqual(p.phone_relation("ʃ", "s"), "wrong")
         self.assertEqual(p.phone_relation("ç", "ʃ"), "wrong")
 
+    def test_eu_diphthong_spellings_are_variants(self):
+        self.assertEqual(p.normalize_phone("ɔʏ"), "ɔø")
+        self.assertEqual(p.phone_relation("ɔø", "oɪ"), "variant")
+        self.assertEqual(p.phone_relation("ɔø", "aʊ"), "close")
+
     def test_r_variants_and_espeak_a_are_equal(self):
         self.assertEqual(p.normalize_phone("ʁ"), p.normalize_phone("ɾ"))
         self.assertEqual(p.normalize_phone("ɑː"), "aː")
