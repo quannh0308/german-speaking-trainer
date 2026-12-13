@@ -56,33 +56,42 @@ The German Speaking Trainer uses a multi-tier scoring system with graceful fallb
 
 ## SageMaker Container Internals
 
-### Pipeline
+### Pipeline (sound-level scorer `phoneme-v1`, since 2026-12-13)
 
 ```
-Audio (webm) → ffmpeg (convert to wav 16kHz) → Whisper (transcribe) → MFA (align) → Score
+Audio (webm) → ffmpeg (wav 16 kHz) ─┬→ wav2vec2 phoneme model → heard sounds ─┐
+                                     │                                          ├→ align → sound / word / sentence scores
+expected text → espeak-ng (de) ──────┼──────────────────→ expected sounds ─────┘
+                                     └→ Whisper tiny → transcript + "you said" word (display only)
 ```
 
-### Components
+Code: `packages/scoring-model/phonemes.py` (all scoring rules), `scoring.py` (pipeline).
 
-1. **Whisper tiny** (39M params): Transcribes audio to text with word timestamps
-2. **Montreal Forced Aligner**: Aligns audio to expected phoneme sequence using German acoustic model
-3. **Scoring logic**: Scores each phoneme based on alignment duration (short = poorly articulated)
+1. **Expected sounds**: espeak-ng (via `phonemizer`) turns each word into IPA phonemes, e.g. `Wissenschaft` → `v ɪ s ə n ʃ a f t`.
+2. **Heard sounds**: `facebook/wav2vec2-xlsr-53-espeak-cv-ft` (trained to output espeak phonemes) transcribes the recording into phonemes, greedy CTC decoding.
+3. **Alignment**: a weighted edit distance (Gotoh, cheaper runs of missing sounds, ties broken on word boundaries) lines the two lists up, so one skipped word costs only that word.
+4. **Each expected sound** gets a status and score:
 
-### Scoring Algorithm
+| Status | Meaning | Score |
+|---|---|---|
+| ok | same sound | 1.0 |
+| variant | accepted variant (vocalised r: `ɐ` ≈ `r`) | 0.95 |
+| length | right sound, vowel too short or long | 0.9 |
+| close | near miss (`ɪ`/`i`, `ə`/`ɛ`, final `d`/`t`, `ts`/`s` ...) | 0.7 |
+| wrong | another sound (`ʃ` said as `s`, `ç` as `ʃ`, `y` as `u`) | 0.1 |
+| missing | not heard | 0 |
 
-For each expected word:
-1. MFA produces phoneme-level alignment with timing
-2. Each phoneme scored by duration: `score = min(1.0, duration / 0.08)`
-   - Phonemes shorter than 30ms → low score (rushed/missing)
-   - Phonemes around 80ms+ → full score (well articulated)
-3. Word score = average of constituent phoneme scores
-4. Overall score = average of word scores
+5. **Word score** = mean of its sound scores (extra sounds count half a sound against it), capped at `0.5 + 0.5 × worst sound`. One wrong sound makes the word red (≤ 0.55), one close sound yellow (≤ 0.85).
+6. **Sentence score** = word scores weighted by word length. When fewer than 60% of the sounds were recognised (another sentence, noise), it is multiplied by `(recognised / 0.6)²`.
+7. The UI shows each word coloured (green ≥ 90, yellow ≥ 75, red below); tapping a word shows the target and heard IPA and each sound, e.g. `/ʃ/ → /s/`, `/t/ missing`.
 
-### Fallback (when MFA fails)
+Rules equal by design (espeak and the model disagree, not the learner): `ɑ` = `a`, all r sounds = `r`, `ɜ` = `ɐ`, `ɔø` = `ɔʏ`.
 
-Uses Whisper word-level probability as pronunciation proxy:
-- High probability (>0.9) = clearly pronounced
-- Low probability (<0.5) = unclear/mispronounced
+### Evaluation (2026-12-13)
+
+`packages/scoring-model/eval/`: `make_manifest.py` (real family recordings from `data/s3-recordings` + native lesson audio + native audio checked against another sentence), `make_synthetic.py` (Polly clips with known mistakes via SSML `<phoneme>`), `run_eval.py` (runs inside the scoring image, old and new scorer), `summarize.py`. Unit tests: `python3 -m unittest tests.test_phonemes` in `packages/scoring-model`.
+
+EVAL_TABLE_PLACEHOLDER
 
 ## Endpoint and Latency (measured 2026-12-08)
 
@@ -106,6 +115,9 @@ Measured with `aws sagemaker-runtime invoke-endpoint` on a real recording (4 cal
 | Model downloaded at container start | Every cold start fetched 75 MB from the internet | The Dockerfile bakes `tiny.pt` into `/opt/ml/whisper` (`WHISPER_DOWNLOAD_ROOT`) |
 | Pushing a new image under the same tag | SageMaker never re-pulls a tag, so the endpoint keeps the old code | `build-and-push.sh` tags the image with the git commit; deploy with `-c scoringImageTag=<commit>`, which creates a new model and config |
 | Serverless endpoint | Scales to zero, cold starts of 30-60 s | Keep the real-time instance while practising (~$0.20/h list price, estimate) |
+| More torch threads than CPUs | `set_num_threads(os.cpu_count())` on a CPU-limited container (or two models setting threads) made each clip 20-40 s instead of 0.6 s | `scoring.py` uses `len(os.sched_getaffinity(0))`; reset threads after loading a second scorer |
+| CTC forced-alignment confidence as a score | Correct native sounds got 0.004-0.1, so natives scored ~85 | Not used. Scores come from the sound match only |
+| Polly `<phoneme>` on some voices | Hans (standard) and partly Daniel ignore the IPA, so "mistake" clips are said correctly | Check `heardIpa` before trusting a synthetic label; Vicki (neural) follows it |
 | Testing only `/ping` | A healthy ping does not prove scoring works (the `--preload` hang passed it) | After any image change, time a real `invoke-endpoint` call |
 
 If SageMaker fails or times out, the backend falls back to Transcribe (word-level only, slower).
@@ -135,23 +147,31 @@ curl -X POST http://localhost:8080/invocations \
 
 ```json
 {
-  "transcribedText": "Guten Morgen",
-  "overallScore": 0.85,
+  "scorer": "phoneme-v1",
+  "transcribedText": "Der Tisch",
+  "heardIpa": "d ɛ r t ɪ s",
+  "completeness": 0.83,
+  "overallScore": 0.62,
   "words": [
     {
-      "word": "Guten",
-      "wordScore": 0.88,
+      "word": "Tisch",
+      "wordScore": 0.55,
+      "spoken": "Tisch",
+      "expectedIpa": "tɪʃ",
+      "heardIpa": "tɪs",
+      "extraSounds": 0,
+      "feedback": "/ʃ/ sounded like /s/",
       "phonemes": [
-        {"phoneme": "ɡ", "score": 0.95, "start": 0.1, "end": 0.18},
-        {"phoneme": "uː", "score": 0.82, "start": 0.18, "end": 0.35},
-        {"phoneme": "t", "score": 0.90, "start": 0.35, "end": 0.42},
-        {"phoneme": "ə", "score": 0.85, "start": 0.42, "end": 0.50},
-        {"phoneme": "n", "score": 0.88, "start": 0.50, "end": 0.58}
+        {"phoneme": "t", "status": "ok", "heard": "t", "score": 1.0},
+        {"phoneme": "ɪ", "status": "ok", "heard": "ɪ", "score": 1.0},
+        {"phoneme": "ʃ", "status": "wrong", "heard": "s", "score": 0.1}
       ]
     }
   ]
 }
 ```
+
+The backend stores `overallScore × maxScore` (`maxScore` = letters in the sentence) and passes `phonemes`, `feedback`, `expectedIpa`, `heardIpa` and `spoken` to the player.
 
 ## Cost Optimization Notes
 

@@ -1,0 +1,221 @@
+[
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/wiss-ok-vicki.mp3",
+  "text": "Die Wissenschaft studiert die Natur.",
+  "badWords": null,
+  "voice": "Vicki"
+ },
+ {
+  "kind": "mistake",
+  "audio": "data/scoring-eval/wiss-sch-vicki.mp3",
+  "text": "Die Wissenschaft studiert die Natur.",
+  "badWords": [
+   "Wissenschaft",
+   "studiert"
+  ],
+  "voice": "Vicki"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/broet-ok-vicki.mp3",
+  "text": "Ich möchte ein Brötchen.",
+  "badWords": null,
+  "voice": "Vicki"
+ },
+ {
+  "kind": "mistake",
+  "audio": "data/scoring-eval/broet-vowels-vicki.mp3",
+  "text": "Ich möchte ein Brötchen.",
+  "badWords": [
+   "Ich",
+   "möchte",
+   "Brötchen"
+  ],
+  "voice": "Vicki"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/buecher-ok-vicki.mp3",
+  "text": "Die Bücher liegen auf dem Tisch.",
+  "badWords": null,
+  "voice": "Vicki"
+ },
+ {
+  "kind": "mistake",
+  "audio": "data/scoring-eval/buecher-u-vicki.mp3",
+  "text": "Die Bücher liegen auf dem Tisch.",
+  "badWords": [
+   "Bücher",
+   "Tisch"
+  ],
+  "voice": "Vicki"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/hamburg-ok-vicki.mp3",
+  "text": "Wir fahren morgen nach Hamburg.",
+  "badWords": null,
+  "voice": "Vicki"
+ },
+ {
+  "kind": "missing-sounds",
+  "audio": "data/scoring-eval/hamburg-drop-vicki.mp3",
+  "text": "Wir fahren morgen nach Hamburg.",
+  "badWords": [
+   "morgen",
+   "Hamburg"
+  ],
+  "voice": "Vicki"
+ },
+ {
+  "kind": "missing-word",
+  "audio": "data/scoring-eval/hamburg-noword-vicki.mp3",
+  "text": "Wir fahren morgen nach Hamburg.",
+  "badWords": [
+   "morgen"
+  ],
+  "voice": "Vicki"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/zug-ok-vicki.mp3",
+  "text": "Der Zug fährt um acht Uhr ab.",
+  "badWords": null,
+  "voice": "Vicki"
+ },
+ {
+  "kind": "mistake",
+  "audio": "data/scoring-eval/zug-z-vicki.mp3",
+  "text": "Der Zug fährt um acht Uhr ab.",
+  "badWords": [
+   "Zug",
+   "fährt",
+   "acht"
+  ],
+  "voice": "Vicki"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/wiss-ok-daniel.mp3",
+  "text": "Die Wissenschaft studiert die Natur.",
+  "badWords": null,
+  "voice": "Daniel"
+ },
+ {
+  "kind": "mistake",
+  "audio": "data/scoring-eval/wiss-sch-daniel.mp3",
+  "text": "Die Wissenschaft studiert die Natur.",
+  "badWords": [
+   "Wissenschaft",
+   "studiert"
+  ],
+  "voice": "Daniel"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/broet-ok-daniel.mp3",
+  "text": "Ich möchte ein Brötchen.",
+  "badWords": null,
+  "voice": "Daniel"
+ },
+ {
+  "kind": "mistake",
+  "audio": "data/scoring-eval/broet-vowels-daniel.mp3",
+  "text": "Ich möchte ein Brötchen.",
+  "badWords": [
+   "Ich",
+   "möchte",
+   "Brötchen"
+  ],
+  "voice": "Daniel"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/buecher-ok-daniel.mp3",
+  "text": "Die Bücher liegen auf dem Tisch.",
+  "badWords": null,
+  "voice": "Daniel"
+ },
+ {
+  "kind": "mistake",
+  "audio": "data/scoring-eval/buecher-u-daniel.mp3",
+  "text": "Die Bücher liegen auf dem Tisch.",
+  "badWords": [
+   "Bücher",
+   "Tisch"
+  ],
+  "voice": "Daniel"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/hamburg-ok-daniel.mp3",
+  "text": "Wir fahren morgen nach Hamburg.",
+  "badWords": null,
+  "voice": "Daniel"
+ },
+ {
+  "kind": "missing-sounds",
+  "audio": "data/scoring-eval/hamburg-drop-daniel.mp3",
+  "text": "Wir fahren morgen nach Hamburg.",
+  "badWords": [
+   "morgen",
+   "Hamburg"
+  ],
+  "voice": "Daniel"
+ },
+ {
+  "kind": "missing-word",
+  "audio": "data/scoring-eval/hamburg-noword-daniel.mp3",
+  "text": "Wir fahren morgen nach Hamburg.",
+  "badWords": [
+   "morgen"
+  ],
+  "voice": "Daniel"
+ },
+ {
+  "kind": "correct",
+  "audio": "data/scoring-eval/zug-ok-daniel.mp3",
+  "text": "Der Zug fährt um acht Uhr ab.",
+  "badWords": null,
+  "voice": "Daniel"
+ },
+ {
+  "kind": "mistake",
+  "audio": "data/scoring-eval/zug-z-daniel.mp3",
+  "text": "Der Zug fährt um acht Uhr ab.",
+  "badWords": [
+   "Zug",
+   "fährt",
+   "acht"
+  ],
+  "voice": "Daniel"
+ },
+ {
+  "kind": "english-voice",
+  "audio": "data/scoring-eval/wiss-en-joanna.mp3",
+  "text": "Die Wissenschaft studiert die Natur.",
+  "badWords": null,
+  "voice": "Joanna"
+ },
+ {
+  "kind": "english-voice",
+  "audio": "data/scoring-eval/broet-en-joanna.mp3",
+  "text": "Ich möchte ein Brötchen.",
+  "badWords": null,
+  "voice": "Joanna"
+ },
+ {
+  "kind": "english-voice",
+  "audio": "data/scoring-eval/zug-en-joanna.mp3",
+  "text": "Der Zug fährt um acht Uhr ab.",
+  "badWords": null,
+  "voice": "Joanna"
+ },
+ {
+  "kind": "silence",
+  "audio": "data/scoring-eval/silence.mp3",
+  "text": "Die Wissenschaft studiert die Natur.",
+  "badWords": null
+ }
+]

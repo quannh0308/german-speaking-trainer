@@ -16,13 +16,17 @@ const ENDPOINT_NAME = process.env.SCORING_ENDPOINT_NAME || "";
 export interface PhonemeScore {
   phoneme: string;
   score: number;
-  start: number;
-  end: number;
+  status?: "ok" | "length" | "close" | "wrong" | "missing";
+  heard?: string;
 }
 
 export interface WordPhonemeScore {
   word: string;
   wordScore: number;
+  spoken?: string;
+  feedback?: string;
+  expectedIpa?: string;
+  heardIpa?: string;
   phonemes: PhonemeScore[];
 }
 

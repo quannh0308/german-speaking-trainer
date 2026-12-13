@@ -82,12 +82,15 @@ export const handler: APIGatewayProxyHandler = async (event) => {
       const expectedWords = sanitizedExpectedText.split(/\s+/).filter(Boolean);
       wordScores = sagemakerResult.words.map((w, i) => ({
         expected: expectedWords[i] || w.word,
-        spoken: w.word,
+        spoken: w.spoken ?? "",
         score: w.wordScore,
-        feedback: w.wordScore >= 0.8 ? "excellent" : w.wordScore >= 0.5 ? "good" : "needs improvement",
+        feedback: w.feedback ?? (w.wordScore >= 0.8 ? "excellent" : w.wordScore >= 0.5 ? "good" : "needs improvement"),
+        expectedIpa: w.expectedIpa,
+        heardIpa: w.heardIpa,
+        phonemes: (w.phonemes ?? []).map((p) => ({ phoneme: p.phoneme, score: p.score, status: p.status, heard: p.heard })),
       }));
       maxScore = expectedWords.reduce((sum, w) => sum + w.length, 0);
-      totalScore = wordScores.reduce((sum, ws) => sum + ws.score * ws.expected.length, 0);
+      totalScore = sagemakerResult.overallScore * maxScore;
       transcription = { transcribedText: sagemakerResult.transcribedText };
     } catch (sagemakerErr) {
       console.warn("[Scoring] SageMaker failed, using Transcribe:", (sagemakerErr as Error).message);

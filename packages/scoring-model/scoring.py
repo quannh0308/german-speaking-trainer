@@ -1,14 +1,23 @@
 """
-Pronunciation scoring using OpenAI Whisper with word-level timestamps.
-Uses Whisper's built-in word_timestamps for alignment (no MFA/CTranslate2 needed).
+Pronunciation scoring.
+
+Each word is scored from its sounds (phonemes.py): wav2vec2 hears the sounds,
+espeak-ng gives the expected sounds, and an alignment marks each sound
+ok / close / wrong / missing. Whisper only supplies the transcript and the
+"you said" word, aligned to the expected words with difflib.
 """
 
+import difflib
 import os
+import re
 import subprocess
+
 import torch
 import whisper
 
-torch.set_num_threads(os.cpu_count() or 4)
+import phonemes
+
+torch.set_num_threads(len(os.sched_getaffinity(0)) or 4)
 
 WHISPER_MODEL_SIZE = os.environ.get("WHISPER_MODEL", "tiny")
 WHISPER_DOWNLOAD_ROOT = os.environ.get("WHISPER_DOWNLOAD_ROOT")
@@ -19,94 +28,72 @@ def get_model():
     global _model
     if _model is None:
         _model = whisper.load_model(WHISPER_MODEL_SIZE, download_root=WHISPER_DOWNLOAD_ROOT)
+        phonemes.load_models()
     return _model
 
 
-def score_pronunciation(audio_path: str, expected_text: str, language: str = "de") -> dict:
-    """
-    Score pronunciation using Whisper word timestamps + probability.
-    
-    Whisper provides per-word probability which correlates with pronunciation clarity.
-    """
-    # Convert to wav 16kHz if needed
-    wav_path = audio_path
-    if not audio_path.endswith(".wav"):
-        wav_path = audio_path.rsplit(".", 1)[0] + ".wav"
-        subprocess.run(
-            ["ffmpeg", "-y", "-i", audio_path, "-ar", "16000", "-ac", "1", wav_path],
-            capture_output=True, check=True
-        )
+def normalize_word(word: str) -> str:
+    return re.sub(r"[^\wäöüß]", "", word.lower())
 
-    # Transcribe with word timestamps
-    model = get_model()
-    result = model.transcribe(
-        wav_path,
-        language=language,
-        word_timestamps=True,
-        temperature=0.0,
-        condition_on_previous_text=False,
-        fp16=False,
+
+def align_spoken_words(expected_words: list, spoken_words: list) -> list:
+    """For each expected word, the Whisper word aligned to it ('' when none)."""
+    a = [normalize_word(w) for w in expected_words]
+    b = [normalize_word(w) for w in spoken_words]
+    result = [""] * len(expected_words)
+    matcher = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "equal" or (tag == "replace" and i2 - i1 == j2 - j1):
+            for k in range(i2 - i1):
+                result[i1 + k] = spoken_words[j1 + k]
+        elif tag == "replace":
+            for k in range(i2 - i1):
+                if j1 + k < j2:
+                    result[i1 + k] = spoken_words[j1 + k]
+    return result
+
+
+def to_wav(audio_path: str) -> str:
+    if audio_path.endswith(".wav"):
+        return audio_path
+    wav_path = audio_path.rsplit(".", 1)[0] + ".wav"
+    subprocess.run(
+        ["ffmpeg", "-y", "-i", audio_path, "-ar", "16000", "-ac", "1", wav_path],
+        capture_output=True, check=True,
     )
+    return wav_path
 
-    transcribed_text = result.get("text", "").strip()
-    expected_words = expected_text.split()
 
-    # Collect all words with their probabilities
-    whisper_words = []
-    for seg in result.get("segments", []):
-        for w in seg.get("words", []):
-            whisper_words.append(w)
+def score_pronunciation(audio_path: str, expected_text: str, language: str = "de") -> dict:
+    wav_path = to_wav(audio_path)
+    try:
+        audio = whisper.load_audio(wav_path)
+        result = get_model().transcribe(
+            audio,
+            language=language,
+            word_timestamps=True,
+            temperature=0.0,
+            condition_on_previous_text=False,
+            fp16=False,
+        )
+        transcribed_text = result.get("text", "").strip()
+        whisper_words = [w for seg in result.get("segments", []) for w in seg.get("words", [])]
+        spoken = align_spoken_words(expected_text.split(), [w.get("word", "").strip() for w in whisper_words])
 
-    # Score each expected word
-    word_scores = []
-    for i, expected_word in enumerate(expected_words):
-        if i < len(whisper_words):
-            ww = whisper_words[i]
-            spoken = ww.get("word", "").strip()
-            prob = ww.get("probability", 0.5)
-            start = ww.get("start", 0)
-            end = ww.get("end", 0)
+        sounds = phonemes.score_audio(audio, expected_text)
+        for word, spoken_word in zip(sounds["words"], spoken):
+            word["spoken"] = spoken_word
 
-            # Score based on: word match + Whisper probability (pronunciation confidence)
-            expected_clean = expected_word.lower().strip(".,!?;:")
-            spoken_clean = spoken.lower().strip(".,!?;:")
-
-            if expected_clean == spoken_clean:
-                # Correct word — probability reflects pronunciation quality
-                word_score = prob
-            elif len(expected_clean) > 2 and spoken_clean.startswith(expected_clean[:3]):
-                # Partial match
-                word_score = prob * 0.7
-            else:
-                # Wrong word
-                word_score = prob * 0.2
-
-            word_scores.append({
-                "word": expected_word,
-                "wordScore": round(word_score, 2),
-                "spoken": spoken,
-                "start": start,
-                "end": end,
-                "phonemes": [],
-            })
-        else:
-            word_scores.append({
-                "word": expected_word,
-                "wordScore": 0.0,
-                "spoken": "",
-                "start": 0,
-                "end": 0,
-                "phonemes": [],
-            })
-
-    overall = sum(w["wordScore"] for w in word_scores) / max(len(word_scores), 1)
-
-    # Clean up
-    if wav_path != audio_path and os.path.exists(wav_path):
-        os.unlink(wav_path)
-
-    return {
-        "transcribedText": transcribed_text,
-        "overallScore": round(overall, 2),
-        "words": word_scores,
-    }
+        words = sounds["words"]
+        overall = phonemes.sentence_score(words, sounds["completeness"])
+        return {
+            "transcribedText": transcribed_text,
+            "heardIpa": sounds["heardIpa"],
+            "completeness": sounds["completeness"],
+            "overallScore": round(overall, 3),
+            "words": words,
+            "scorer": "phoneme-v1",
+        }
+    finally:
+        if wav_path != audio_path and os.path.exists(wav_path):
+            os.unlink(wav_path)

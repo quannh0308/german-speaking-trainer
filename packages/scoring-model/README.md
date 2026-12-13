@@ -1,50 +1,56 @@
-# Scoring Model — Phoneme-Level Pronunciation Assessment
+# Scoring Model — Sound-Level Pronunciation Assessment
 
-Docker container for a SageMaker real-time endpoint (ml.c5.xlarge; see docs/SCORING.md for pitfalls) that provides phoneme-level pronunciation scoring using Whisper + Montreal Forced Aligner.
-
-## Architecture
+Docker container for a SageMaker real-time endpoint (ml.c5.xlarge). It scores each sound of each word:
+espeak-ng gives the expected German sounds, a wav2vec2 phoneme model hears the sounds, and an alignment
+marks every sound ok / variant / length / close / wrong / missing. Whisper tiny adds the transcript.
+Full rules, evaluation and pitfalls: [docs/SCORING.md](../../docs/SCORING.md).
 
 ```
-Audio (webm/ogg) → Whisper (transcribe) → MFA (forced alignment to expected text) → Per-phoneme scores
+Audio (webm/ogg) → wav2vec2 phonemes ┐
+expected text → espeak-ng phonemes ──┴→ alignment → sound, word and sentence scores
+Audio → Whisper tiny → transcript ("you said")
 ```
 
-## Local Development
+## Files
+
+- `phonemes.py` — expected and heard sounds, alignment, all scoring rules
+- `scoring.py` — pipeline (ffmpeg, Whisper, phonemes)
+- `serve.py` — SageMaker `/ping` and `/invocations`
+- `tests/test_phonemes.py` — unit tests for the rules (`python3 -m unittest tests.test_phonemes`)
+- `eval/` — evaluation on real recordings, native audio and Polly clips with known mistakes
+
+## Evaluate
 
 ```bash
-# Build
+# from the repo root
+python3 packages/scoring-model/eval/make_manifest.py
+python3 packages/scoring-model/eval/make_synthetic.py --profile <aws-profile>
+docker build -t gst-scoring-dev packages/scoring-model
+docker run --rm --cpuset-cpus=0-3 -v $PWD:/repo -v /tmp/eval:/out -w /repo --entrypoint python gst-scoring-dev \
+  packages/scoring-model/eval/run_eval.py synthetic.json manifest.json --out /out/results.json
+python3 packages/scoring-model/eval/summarize.py /tmp/eval/results.json
+```
+
+## Local server
+
+```bash
 docker build -t german-trainer-scoring .
-
-# Run locally
-docker run -p 8080:8080 -e AWS_REGION=us-east-1 german-trainer-scoring
-
-# Test health
-curl http://localhost:8080/ping
-
-# Test scoring (requires audio file in S3)
-curl -X POST http://localhost:8080/invocations \
-  -H "Content-Type: application/json" \
-  -d '{"audio_s3_bucket":"germantrainer-storage-recordings","audio_s3_key":"recordings/test/seg-0.webm","expected_text":"Die Regierung möchte","language":"de"}'
+docker run -p 127.0.0.1:8080:8080 -e AWS_REGION=us-east-1 german-trainer-scoring
+curl http://127.0.0.1:8080/ping
 ```
 
 ## Deploy to ECR + SageMaker
 
 ```bash
-chmod +x build-and-push.sh
-./build-and-push.sh 181194338862 us-east-1
+./build-and-push.sh <aws-account-id> us-east-1
+# then, in packages/infrastructure:
+npx cdk deploy GermanTrainer-Scoring -c scoringImageTag=<commit> --require-approval never
 ```
 
-Then deploy the CDK ScoringStack which creates the SageMaker endpoint.
+SageMaker never re-pulls a tag, so always deploy the commit tag the script prints.
 
-## Scoring Algorithm
+## Models
 
-1. **Whisper** transcribes audio with word timestamps and probability scores
-2. **MFA** performs forced alignment of audio against expected phoneme sequence
-3. **Phoneme scoring**: each phoneme scored by duration (short = poorly articulated)
-4. **Word score**: average of constituent phoneme scores
-5. **Fallback**: if MFA fails, uses Whisper word probability as pronunciation proxy
-
-## Models Used
-
-- **Whisper tiny** (39M params, ~2s inference on CPU)
-- **MFA German acoustic model** (pretrained, ~1s alignment)
-- **MFA German dictionary** (word → phoneme mapping)
+- **wav2vec2-xlsr-53-espeak-cv-ft** (300M params, ~0.3 s for a 3 s clip on 4 vCPU) — heard sounds
+- **espeak-ng** German voice — expected sounds
+- **Whisper tiny** (39M params, ~0.4 s) — transcript only

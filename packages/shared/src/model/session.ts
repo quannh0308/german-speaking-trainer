@@ -35,11 +35,23 @@ export function segmentScoreAttribute(segmentIndex: number): string {
   return `${SEGMENT_SCORE_ATTRIBUTE_PREFIX}${segmentIndex}`;
 }
 
+export type PhonemeStatus = 'ok' | 'length' | 'close' | 'wrong' | 'missing';
+
+export interface PhonemeResult {
+  phoneme: string;
+  score: number;
+  status?: PhonemeStatus;
+  heard?: string;
+}
+
 export interface WordScore {
   expected: string;
   spoken: string;
   score: number;
   feedback?: string;
+  expectedIpa?: string;
+  heardIpa?: string;
+  phonemes?: PhonemeResult[];
 }
 
 export interface AnalysisResult extends SegmentScore {

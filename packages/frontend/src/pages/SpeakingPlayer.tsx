@@ -3,12 +3,36 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { useStreak } from '../hooks/useStreak';
 import { useXP } from '../hooks/useXP';
 import { getContent, createSession } from '../services/api-provider';
-import type { ContentDetail, ContentSegment } from '@german-trainer/shared';
+import type { ContentDetail, ContentSegment, WordScore as SharedWordScore } from '@german-trainer/shared';
 import { useVocabularyBank } from '../hooks/useVocabularyBank';
 import GrammarReview from '../components/player/GrammarReview';
 import PracticeDrills from '../components/player/PracticeDrills';
 import DictationMode from '../components/DictationMode';
 import { saveActivityScore } from '../services/activity-scores';
+
+export function toPlayerWordScore(ws: SharedWordScore): WordScore {
+  return {
+    word: ws.expected,
+    score: Math.round(ws.score * 100),
+    feedback: ws.feedback,
+    spoken: ws.spoken,
+    expectedIpa: ws.expectedIpa,
+    heardIpa: ws.heardIpa,
+    phonemes: ws.phonemes?.map(p => ({ phoneme: p.phoneme, score: Math.round(p.score * 100), status: p.status, heard: p.heard })),
+  };
+}
+
+function normalizeWord(word: string): string {
+  return word.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+}
+
+function phonemeHint(p: { phoneme: string; score: number; status?: string; heard?: string }): string {
+  if (p.status === 'missing') return `/${p.phoneme}/ was not heard`;
+  if (p.status === 'wrong') return `/${p.phoneme}/ sounded like /${p.heard}/`;
+  if (p.status === 'close') return `/${p.phoneme}/ was close (/${p.heard}/)`;
+  if (p.status === 'length') return `/${p.phoneme}/ too long or too short`;
+  return `/${p.phoneme}/ ${p.score}%`;
+}
 
 type Phase = 'loading' | 'listen' | 'speak' | 'scoring' | 'score' | 'grammar-review' | 'drills' | 'complete';
 
@@ -17,7 +41,9 @@ interface WordScore {
   score: number; // 0-100
   feedback?: string;
   spoken?: string;
-  phonemes?: Array<{ phoneme: string; score: number }>;
+  expectedIpa?: string;
+  heardIpa?: string;
+  phonemes?: Array<{ phoneme: string; score: number; status?: string; heard?: string }>;
 }
 
 // Points per difficulty
@@ -233,8 +259,8 @@ export default function SpeakingPlayer() {
           const putResult = await fetch(uploadResp.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': recordingType } });
           if (!putResult.ok) throw new Error(`S3 upload failed: ${putResult.status}`);
           console.log('[Scoring] Upload done, analyzing...');
-          const result = await api.post<{ score: number; maxScore: number; wordScores: Array<{ expected: string; spoken: string; score: number; feedback: string }>; scoringMethod?: string }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment?.germanText ?? '' });
-          const scores = result.wordScores.map(ws => ({ word: ws.expected, score: Math.round(ws.score * 100), feedback: ws.feedback, spoken: ws.spoken }));
+          const result = await api.post<{ score: number; maxScore: number; wordScores: SharedWordScore[]; scoringMethod?: string }>(`/sessions/${sid}/analyze`, { segmentIndex: segIndex, expectedText: currentSegment?.germanText ?? '' });
+          const scores = result.wordScores.map(toPlayerWordScore);
           setWordScores(scores);
           setScoringMethod(result.scoringMethod || 'backend');
           const pct = result.maxScore > 0 ? Math.round((result.score / result.maxScore) * 100) : 0;
@@ -599,7 +625,7 @@ export default function SpeakingPlayer() {
                     if (!ws) return null;
                     return (
                       <>
-                        {ws.spoken && ws.spoken !== ws.word && <span className="text-danger ml-2">You said: "{ws.spoken}"</span>}
+                        {ws.spoken && normalizeWord(ws.spoken) !== normalizeWord(ws.word) && <span className="text-danger ml-2">You said: "{ws.spoken}"</span>}
                         {ws.feedback && <span className="text-fg-subtle ml-2">— {ws.feedback}</span>}
                       </>
                     );
@@ -610,16 +636,23 @@ export default function SpeakingPlayer() {
                   const ws = wordScores.find((_, i) => i === selectedWord.index);
                   if (!ws?.phonemes?.length) return null;
                   return (
-                    <div className="flex flex-wrap gap-1 justify-center pt-1 border-t border-border">
-                      {ws.phonemes.map((p, pi) => (
-                        <span key={pi} className={`px-1.5 py-0.5 rounded text-xs font-mono ${
-                          p.score >= 80 ? 'bg-success-soft text-success-strong' :
-                          p.score >= 50 ? 'bg-warning-soft text-warning-strong' :
-                          'bg-danger-soft text-danger-strong'
-                        }`}>
-                          /{p.phoneme}/ {p.score}%
-                        </span>
-                      ))}
+                    <div className="pt-1 border-t border-border space-y-1">
+                      {ws.expectedIpa && (
+                        <p className="text-xs text-fg-subtle font-mono">
+                          target /{ws.expectedIpa}/{ws.heardIpa !== undefined && <> · heard /{ws.heardIpa || '—'}/</>}
+                        </p>
+                      )}
+                      <div className="flex flex-wrap gap-1 justify-center">
+                        {ws.phonemes.map((p, pi) => (
+                          <span key={pi} title={phonemeHint(p)} className={`px-1.5 py-0.5 rounded text-xs font-mono ${
+                            p.score >= 80 ? 'bg-success-soft text-success-strong' :
+                            p.score >= 50 ? 'bg-warning-soft text-warning-strong' :
+                            'bg-danger-soft text-danger-strong'
+                          } ${p.status === 'missing' ? 'line-through' : ''}`}>
+                            /{p.phoneme}/{p.status === 'wrong' || p.status === 'close' ? ` → /${p.heard}/` : ''}{p.status === 'missing' ? ' missing' : ''}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   );
                 })()}
