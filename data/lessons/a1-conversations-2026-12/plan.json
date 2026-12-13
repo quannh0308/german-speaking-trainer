@@ -1,0 +1,932 @@
+[
+ {
+  "id": "gen-a1-begruessung-sie-c02fea",
+  "title": "Guten Morgen, Herr Wagner! (Sie)",
+  "englishTitle": "Good Morning, Mr Wagner! (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two neighbours meet in the stairwell in the morning, greet each other formally, ask how the other is, talk briefly and say goodbye (Auf Wiedersehen, Schönen Tag noch).",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Schmidt",
+    "role": "a neighbour, about sixty",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Wagner",
+    "role": "a neighbour, about fifty",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-begruessung-du-dcfd04",
+  "title": "Hallo, wie geht's? (du)",
+  "englishTitle": "Hi, How Are You? (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two classmates meet before the German course, say hello informally, ask how it is going, talk about the course and say goodbye (Tschüss, bis morgen).",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Lena",
+    "role": "a student in a German course",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Tom",
+    "role": "a student in the same course",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-name-buchstabieren-d3186e",
+  "title": "Wie heißen Sie? (Sie)",
+  "englishTitle": "What Is Your Name? (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A new participant registers at the language school office. The secretary asks for his first and last name, he spells his last name letter by letter, she checks it and gives him his course room.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Klein",
+    "role": "the secretary at a language school",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Okafor",
+    "role": "a new course participant",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-herkunft-sprachen-e6f9ae",
+  "title": "Woher kommst du? (du)",
+  "englishTitle": "Where Are You From? (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two new course partners introduce themselves, ask where the other comes from, where they live now and which languages they speak.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Sofia",
+    "role": "a course participant from Spain",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Jan",
+    "role": "a course participant from Poland",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-alter-geburtstag-7e1d2b",
+  "title": "Wann hast du Geburtstag? (du)",
+  "englishTitle": "When Is Your Birthday? (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two new flatmates talk about how old they are, when their birthdays are (month and day) and how they celebrate.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Mia",
+    "role": "a young woman",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Ben",
+    "role": "her new flatmate",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-beruf-1d3586",
+  "title": "Was sind Sie von Beruf? (Sie)",
+  "englishTitle": "What Do You Do for a Living? (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two adults meet at a neighbourhood party and ask each other about their jobs, where they work and whether they like their work.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Berger",
+    "role": "a nurse",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Yilmaz",
+    "role": "a mechanic",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-familie-d89ac7",
+  "title": "Das ist meine Familie (du)",
+  "englishTitle": "This Is My Family (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Emma shows Paul photos on her phone: her parents, her brother, her sister and her grandmother. Paul asks names, ages and where they live.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Emma",
+    "role": "a young woman showing family photos",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Paul",
+    "role": "her friend",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-hobbys-762b48",
+  "title": "Was machst du gern? (du)",
+  "englishTitle": "What Do You Like Doing? (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two friends talk about their hobbies: football, reading, cooking, music and swimming, and what they do at the weekend.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Julia",
+    "role": "a young woman",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Max",
+    "role": "a young man",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-telefonnummer-382ca0",
+  "title": "Ihre Telefonnummer, bitte (Sie)",
+  "englishTitle": "Your Phone Number, Please (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A man signs up at a gym. The receptionist asks for his address, house number, phone number and e-mail, repeats the numbers to check them, and tells him the opening hours.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Neumann",
+    "role": "the receptionist at a gym",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Costa",
+    "role": "a new gym member",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-uhrzeit-termin-5aed1b",
+  "title": "Wann treffen wir uns? (du)",
+  "englishTitle": "When Shall We Meet? (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two friends ask what time it is and arrange to meet for a coffee. One day does not work, they find another day and time.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Laura",
+    "role": "a young woman",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Felix",
+    "role": "her friend",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-baeckerei-4f14a4",
+  "title": "In der Bäckerei (Sie)",
+  "englishTitle": "At the Bakery (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer buys bread rolls, a loaf of bread and a piece of cake, asks what something costs and pays.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Roth",
+    "role": "a customer",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Lang",
+    "role": "the baker",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-supermarkt-18e5e6",
+  "title": "Im Supermarkt (Sie)",
+  "englishTitle": "At the Supermarket (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer asks a shop assistant where the milk, the eggs and the rice are, then pays at the checkout and is asked for a bag.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Weber",
+    "role": "a customer",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Schulz",
+    "role": "a shop assistant",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-markt-708823",
+  "title": "Auf dem Markt (Sie)",
+  "englishTitle": "At the Market (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer buys apples by the kilo, tomatoes by the gram and a bunch of flowers, asks for prices and pays.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Fischer",
+    "role": "a customer",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Bauer",
+    "role": "a market seller of fruit and vegetables",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-cafe-434341",
+  "title": "Im Café (Sie)",
+  "englishTitle": "At the Café (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A guest orders a coffee, a mineral water and a piece of apple cake, then asks for the bill and pays with a tip.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Krüger",
+    "role": "a guest",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Vogel",
+    "role": "the waiter",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-wohnung-5edbc5",
+  "title": "Meine neue Wohnung (du)",
+  "englishTitle": "My New Flat (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Anna shows Lukas her new flat: the kitchen, the bathroom, the bedroom and the living room, and what furniture there is. Lukas says what he likes.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Anna",
+    "role": "she just moved into a new flat",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Lukas",
+    "role": "her friend who visits",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-schule-821936",
+  "title": "Der erste Schultag (du / Sie)",
+  "englishTitle": "The First School Day (mixed: du / Sie)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A new pupil arrives in class. The teacher greets him, shows him his seat, explains the timetable (Mathe, Deutsch, Sport) and the break, and asks if he has his books.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du/Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Becker",
+    "role": "a class teacher",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Leon",
+    "role": "a new pupil, about twelve",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-restaurant-78b587",
+  "title": "Im Restaurant (Sie)",
+  "englishTitle": "At the Restaurant (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A guest asks for a table, asks for the menu, orders soup and a main dish and a drink, says the food tastes good and pays separately.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Hoffmann",
+    "role": "a guest",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Maier",
+    "role": "the waiter",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-arzt-d0f549",
+  "title": "Beim Arzt (Sie)",
+  "englishTitle": "At the Doctor's (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A patient tells the doctor that her head and throat hurt and she has a fever. The doctor asks since when, examines her, and says she must stay in bed and drink a lot.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Lehmann",
+    "role": "a patient",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Doktor Braun",
+    "role": "a family doctor",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-apotheke-442455",
+  "title": "In der Apotheke (Sie)",
+  "englishTitle": "At the Pharmacy (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer asks for something against a cold and a cough. The pharmacist offers tablets and tea, says how often to take them, and he pays.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Schuster",
+    "role": "a pharmacist",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Peters",
+    "role": "a customer with a cold",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-erster-arbeitstag-62e2cf",
+  "title": "Der erste Arbeitstag (Sie → du)",
+  "englishTitle": "The First Day at Work (formal, then informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "On his first day a new employee meets a colleague. She shows him his desk, the kitchen and the boss's office, offers to say du, and explains when the team has lunch.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie→du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Sarah",
+    "role": "a team colleague in an office",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Novak",
+    "role": "a new employee",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-zu-hause-1912f8",
+  "title": "Zu Hause: Essen und Aufräumen (du)",
+  "englishTitle": "At Home: Dinner and Chores (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A mother and her son talk at home: what there is for dinner, he must set the table, after dinner he must wash the dishes and tidy his room. He asks if he can play first.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Mama",
+    "role": "a mother",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Niklas",
+    "role": "her teenage son",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-weg-cd564b",
+  "title": "Wie komme ich zum Bahnhof? (Sie)",
+  "englishTitle": "How Do I Get to the Station? (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A visitor asks a woman in the street the way to the station. She explains: straight on, then left at the traffic lights, then right; it is about ten minutes on foot. He thanks her.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Wolf",
+    "role": "a local woman",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Haddad",
+    "role": "a visitor",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-bahnhof-97f206",
+  "title": "Am Bahnhof (Sie)",
+  "englishTitle": "At the Train Station (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A traveller buys a ticket to Hamburg, asks when the next train leaves, from which platform, whether he must change trains and how much it costs.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Graf",
+    "role": "a ticket clerk",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Simon",
+    "role": "a traveller",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-hotel-86c961",
+  "title": "Im Hotel (Sie)",
+  "englishTitle": "At the Hotel (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A guest checks in: he has a reservation for two nights, gives his name, asks when breakfast is and if there is Wi-Fi, and gets his room key for room two hundred and twelve.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Busch",
+    "role": "a hotel receptionist",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Kaya",
+    "role": "a guest",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-kleidung-670aeb",
+  "title": "Kleidung kaufen (Sie)",
+  "englishTitle": "Buying Clothes (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer looks for a jacket. She asks for another colour and size, tries it on, it is too small, the next size fits, and she pays.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Zimmermann",
+    "role": "a customer",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr König",
+    "role": "a shop assistant",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-wetter-259090",
+  "title": "Was für ein Wetter! (du)",
+  "englishTitle": "What Weather! (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two friends meet at the bus stop and make small talk about the weather: it is cold and rainy today, tomorrow it will be sunny, and they plan to go for a walk.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Nina",
+    "role": "a young woman",
+    "voice": "Vicki"
+   },
+   {
+    "name": "David",
+    "role": "her neighbour and friend",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-einladung-8a1951",
+  "title": "Kommst du am Samstag? (du)",
+  "englishTitle": "Are You Coming on Saturday? (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Clara invites Simon to dinner at her place on Saturday. He has to work in the afternoon but can come at seven, asks what he can bring and gets her address.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Clara",
+    "role": "a young woman",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Simon",
+    "role": "her friend",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-telefon-75b5e0",
+  "title": "Am Telefon: einen Termin machen (Sie)",
+  "englishTitle": "On the Phone: Making an Appointment (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer phones a hairdresser to book an appointment. The receptionist offers Tuesday at ten, he cannot, they agree on Wednesday at four, and she asks for his name and number.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Schröder",
+    "role": "a receptionist at a hairdresser's",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Ali",
+    "role": "a customer",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-post-3a69db",
+  "title": "Auf der Post (Sie)",
+  "englishTitle": "At the Post Office (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer wants to send a parcel to Austria and buy stamps for two letters. The clerk weighs the parcel, says the price and how long it takes.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Herrmann",
+    "role": "a post office clerk",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Ivanov",
+    "role": "a customer",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-buergeramt-ad11e4",
+  "title": "Auf dem Bürgeramt (Sie)",
+  "englishTitle": "At the Citizens' Office (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A man registers his new address. The clerk asks for his passport, the form and the landlord's confirmation, checks his address and date of birth, and gives him the registration paper.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Krause",
+    "role": "a clerk at the Bürgeramt",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Mendes",
+    "role": "a man who moved to a new flat",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-geburtstagsparty-a6cd0e",
+  "title": "Die Geburtstagsparty (du)",
+  "englishTitle": "The Birthday Party (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Jonas arrives at Lisa's birthday party, wishes her a happy birthday, gives her a present, she thanks him, offers drinks and cake, and introduces him to her friends.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Lisa",
+    "role": "she is celebrating her birthday",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Jonas",
+    "role": "a friend who arrives at the party",
+    "voice": "Daniel"
+   }
+  ]
+ }
+]
