@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="German Trainer">
+  <defs>
+    <clipPath id="bubble">
+      <path d="M14 6h36a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10H30l-12 10v-10h-4A10 10 0 0 1 4 38V16A10 10 0 0 1 14 6z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bubble)">
+    <rect x="0" y="0" width="64" height="20.67" fill="#1a1a1a"/>
+    <rect x="0" y="20.67" width="64" height="13.33" fill="#dd2a2a"/>
+    <rect x="0" y="34" width="64" height="30" fill="#ffce00"/>
+  </g>
+  <path d="M14 6h36a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10H30l-12 10v-10h-4A10 10 0 0 1 4 38V16A10 10 0 0 1 14 6z"
+        fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round">
+    <path d="M20 22v10"/>
+    <path d="M27 17v20"/>
+    <path d="M34 20v14"/>
+    <path d="M41 14v26"/>
+    <path d="M48 21v12"/>
+  </g>
+</svg>
