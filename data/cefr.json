@@ -434,6 +434,11 @@
     "reason": "Very frequent everyday vocabulary, short simple sentences with minimal subordination, only present tense and modal verb (möchte), entirely concrete here-and-now bakery transaction with no complex structures.",
     "durationSec": 30
   },
+  "gen-a1-baeckerei-chaos-318f1a": {
+    "cefr": "A1",
+    "reason": "Very frequent everyday vocabulary (Brötchen, Kuchen, Bahnhof), exclusively present tense, short simple sentences joined with und, no subordinate clauses, concrete immediate situation (ordering at bakery), and minimal grammatical complexity.",
+    "durationSec": 35
+  },
   "gen-a1-bahnhof-97f206": {
     "cefr": "A2",
     "reason": "Simple present-tense sentences with basic travel vocabulary, occasional modal verbs (möchte, muss), and straightforward transactional dialogue typical of routine situations.",
@@ -454,10 +459,20 @@
     "reason": "Very frequent everyday vocabulary, simple present-tense sentences with minimal subordination, concrete here-and-now topics, and short sentence structures typical of basic introductory exchanges.",
     "durationSec": 32
   },
+  "gen-a1-brille-fc6fb1": {
+    "cefr": "A1",
+    "reason": "Very basic vocabulary (Brille, Küche, Bad, Sofa), simple short sentences with present tense only, no subordinate clauses, and concrete everyday situation.",
+    "durationSec": 16
+  },
   "gen-a1-buergeramt-ad11e4": {
     "cefr": "A2",
     "reason": "Simple present-tense sentences with basic vocabulary, minimal subordination, concrete administrative context, and routine survival communication typical of A2 level.",
     "durationSec": 34
+  },
+  "gen-a1-bus-endstation-e556e2": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic everyday vocabulary, short sentences with minimal subordination (one 'und' conjunction), and concrete narrative suitable for beginner learners.",
+    "durationSec": 25
   },
   "gen-a1-cafe-434341": {
     "cefr": "A1",
@@ -474,10 +489,20 @@
     "reason": "Very short sentences with basic vocabulary (Schreibtisch, Küche, Büro), present tense only, no subordinate clauses, and concrete immediate workplace context.",
     "durationSec": 27
   },
+  "gen-a1-falsch-verbunden-d04698": {
+    "cefr": "A1",
+    "reason": "Very simple, mostly present tense sentences with basic vocabulary (Pizza, Wohnung, Cola), no subordinate clauses, and concrete immediate context typical of absolute beginner level.",
+    "durationSec": 20
+  },
   "gen-a1-familie-d89ac7": {
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, exclusively short simple sentences, no subordinate clauses, present tense only, and concrete here-and-now family descriptions.",
     "durationSec": 27
+  },
+  "gen-a1-fliege-suppe-545e9b": {
+    "cefr": "A2",
+    "reason": "Simple present and modal verbs (möchte) in short sentences with basic everyday vocabulary and minimal subordination, though some humor requires inferential understanding.",
+    "durationSec": 23
   },
   "gen-a1-geburtstagsparty-a6cd0e": {
     "cefr": "A1",
@@ -499,6 +524,11 @@
     "reason": "Very frequent everyday vocabulary, short simple sentences with minimal subordination, present tense only, and concrete here-and-now hotel check-in scenario typical of A1 survival communication.",
     "durationSec": 33
   },
+  "gen-a1-hund-heisst-katze-998f50": {
+    "cefr": "A1",
+    "reason": "Very simple vocabulary (basic animal and name words), short sentences (mostly 3-6 words), present tense only, no subordinate clauses, and entirely concrete, here-and-now context.",
+    "durationSec": 20
+  },
   "gen-a1-kleidung-670aeb": {
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, short simple sentences (mostly 4-8 words), minimal subordination, present tense with basic modals (möchte, können), and concrete here-and-now shopping scenario typical of absolute beginner level.",
@@ -513,6 +543,11 @@
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, exclusively present tense, short simple sentences without subordinate clauses, and concrete immediate context (greetings, names, locations).",
     "durationSec": 20
+  },
+  "gen-a1-papagei-52cd4e": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic vocabulary, short sentences with minimal subordination, concrete everyday narrative about family and a parrot.",
+    "durationSec": 23
   },
   "gen-a1-post-3a69db": {
     "cefr": "A2",
@@ -564,6 +599,11 @@
     "reason": "Very basic vocabulary (rooms, furniture), exclusively simple present tense, short sentences (mostly 3–6 words), no subordinate clauses, and purely concrete, here-and-now descriptions of immediate surroundings.",
     "durationSec": 30
   },
+  "gen-a1-zeitung-hund-290bb1": {
+    "cefr": "A2",
+    "reason": "Simple present and past tense sentences with basic conjunctions (aber), concrete everyday vocabulary, and minimal subordination typical of A2 level.",
+    "durationSec": 23
+  },
   "gen-a1-zu-hause-1912f8": {
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, short simple sentences (mostly 3-8 words), minimal subordination, only present tense and basic modals (magst, darf, musst, kann), concrete immediate situation with no abstraction or complex structures.",
@@ -584,6 +624,26 @@
     "reason": "Simple sentences with basic vocabulary, mostly present tense and Perfekt, few subordinate clauses (weil), concrete everyday situation (doctor's appointment), appropriate for routine needs at A2 level.",
     "durationSec": 19
   },
+  "gen-a2-baumarkt-dings-1ef886": {
+    "cefr": "A2",
+    "reason": "Simple present-tense sentences with basic vocabulary, minimal subordination, concrete everyday context, but shows some ability to describe and clarify through rephrasing (meinen Sie, es ist zum Aufhängen).",
+    "durationSec": 34
+  },
+  "gen-a2-doktor-internet-334bdf": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic everyday medical vocabulary, short sentences joined with und/aber, few subordinate clauses (weil, dass), and concrete here-and-now dialogue about routine medical needs.",
+    "durationSec": 51
+  },
+  "gen-a2-einkaufszettel-8303d6": {
+    "cefr": "A2",
+    "reason": "Narrative uses regular subordinate clauses (als, wenn, warum), past tenses (Perfekt, Präteritum implied), medium sentence length, and personal storytelling with concrete details, but lacks complex nested structures and abstract reasoning typical of B2. (model said B1, clamped to the beginner band)",
+    "durationSec": 20
+  },
+  "gen-a2-fahrkartenautomat-d2176d": {
+    "cefr": "A1",
+    "reason": "Very basic vocabulary (Fahrkarte, Zug, Geld, Zeit), predominantly present tense, short simple sentences with minimal subordination, and purely concrete, immediate transaction-based communication.",
+    "durationSec": 32
+  },
   "gen-a2-fahrrad-8da7f6": {
     "cefr": "A2",
     "reason": "Simple sentences with basic vocabulary, minimal subordination (only 'weil'), present tense with simple questions, and concrete transactional dialogue about buying a bicycle.",
@@ -599,10 +659,35 @@
     "reason": "Simple sentences with basic vocabulary, occasional coordination (aber, also), present tense and modal verbs (möchte, brauche), concrete everyday transaction context.",
     "durationSec": 22
   },
+  "gen-a2-hausaufgaben-logik-ab6b0d": {
+    "cefr": "A2",
+    "reason": "Simple present and perfect tenses, basic vocabulary about school routines, short sentences with minimal subordination (only 'weil' and 'dass' absent), and concrete immediate context typical of A2 level.",
+    "durationSec": 26
+  },
+  "gen-a2-hund-wurst-f4add4": {
+    "cefr": "A2",
+    "reason": "Simple present and imperative sentences with basic vocabulary, minimal subordination, concrete narrative about everyday situation, mostly short clauses connected with und/aber.",
+    "durationSec": 29
+  },
+  "gen-a2-joghurt-wg-c1a339": {
+    "cefr": "A2",
+    "reason": "Simple past tense (Perfekt) and present tense in short to medium sentences with basic conjunctions (und, aber, denn); concrete everyday vocabulary and narrative; occasional subordinate clauses with weil/dass implied but mostly simple structures typical of A2 level.",
+    "durationSec": 27
+  },
   "gen-a2-kaffeekueche-99d5df": {
     "cefr": "A2",
     "reason": "Mix of present and Perfekt tenses, some subordinate clauses (weil, da), medium sentence length, concrete everyday topic with personal experience, but limited abstract vocabulary and simple clause structures. (model said B1, clamped to the beginner band)",
     "durationSec": 31
+  },
+  "gen-a2-katze-homeoffice-fa95d2": {
+    "cefr": "A2",
+    "reason": "Narrative uses regular subordinate clauses (weil, und), past tenses (Perfekt, Präteritum), concrete storytelling with some opinion/reaction, and medium sentence complexity throughout. (model said B1, clamped to the beginner band)",
+    "durationSec": 33
+  },
+  "gen-a2-kekse-zug-4255b6": {
+    "cefr": "A2",
+    "reason": "Simple past-tense narrative with basic vocabulary, short to medium sentences, minimal subordination, and concrete sequencing of everyday events.",
+    "durationSec": 32
   },
   "gen-a2-kita-cfbbd6": {
     "cefr": "A2",
@@ -619,6 +704,11 @@
     "reason": "Simple present and perfect tenses, common everyday vocabulary, short sentences joined coordinately, minimal subordination, and concrete immediate situation typical of A2 level.",
     "durationSec": 17
   },
+  "gen-a2-kuchen-nachbar-bcf2ff": {
+    "cefr": "A2",
+    "reason": "Simple sentences with und/aber conjunctions, basic past tense (Perfekt), concrete everyday vocabulary, and no complex subordinate clauses or abstract concepts.",
+    "durationSec": 29
+  },
   "gen-a2-markt-dd5e84": {
     "cefr": "A2",
     "reason": "Everyday vocabulary and simple sentences with basic subordination (weil), routine present tense, and concrete marketplace transactions typical of A2 communicative tasks.",
@@ -628,6 +718,26 @@
     "cefr": "A2",
     "reason": "Simple present and perfect tenses, basic subordinate clauses (weil, und), concrete everyday vocabulary about moving and neighbors, but limited sentence complexity and mostly here-and-now topics.",
     "durationSec": 30
+  },
+  "gen-a2-navi-kuehe-7e0d3e": {
+    "cefr": "A2",
+    "reason": "Mix of simple and medium sentences with regular subordinate clauses (dass, denn), Perfekt and present tenses, and concrete narrative about personal experience, but limited abstractness and vocabulary range. (model said B1, clamped to the beginner band)",
+    "durationSec": 31
+  },
+  "gen-a2-neunzig-kerzen-37d745": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, mostly present tense, occasional subordinate clauses (dass, und), and concrete narrative about a familiar event.",
+    "durationSec": 24
+  },
+  "gen-a2-nur-bahnhof-2fc464": {
+    "cefr": "A2",
+    "reason": "Mix of present and simple past tenses, regular subordinate clauses (weil, dass), concrete personal experience with some abstract vocabulary (Steuererklärung, Sprichwort), medium sentence length, and natural conversational flow with occasional more complex structures. (model said B1, clamped to the beginner band)",
+    "durationSec": 47
+  },
+  "gen-a2-oma-nachricht-f1bb08": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic everyday vocabulary, short sentences joined with und/aber, few subordinate clauses (dass, weil implied), and concrete here-and-now narrative about a familiar daily activity.",
+    "durationSec": 48
   },
   "gen-a2-ostern-688450": {
     "cefr": "A2",
@@ -644,20 +754,40 @@
     "reason": "Simple sentences with basic vocabulary, mostly present tense and Perfekt, concrete everyday situation (bottle deposit, shopping), minimal subordination, and short sentence structures typical of A2 level.",
     "durationSec": 23
   },
+  "gen-a2-plastikblumen-c8502a": {
+    "cefr": "A2",
+    "reason": "Simple past tense (Perfekt), basic everyday vocabulary, short sentences with few subordinate clauses (only 'dass'), and concrete here-and-now narrative typical of A2 level.",
+    "durationSec": 27
+  },
   "gen-a2-rechnung-8ec16e": {
     "cefr": "A2",
     "reason": "Simple sentences with basic vocabulary, occasional subordinate clauses (weil), present tense and Perfekt, concrete situational context, but limited sentence complexity and minimal use of advanced structures.",
     "durationSec": 17
+  },
+  "gen-a2-smart-speaker-596734": {
+    "cefr": "A2",
+    "reason": "Simple past tense with mostly common vocabulary and short sentences connected by und/aber, with occasional subordinate clauses (weil, aber) typical of A2 narrative fluency.",
+    "durationSec": 25
   },
   "gen-a2-sportverein-bc53d9": {
     "cefr": "A2",
     "reason": "Simple, mostly present-tense sentences with basic vocabulary, few subordinate clauses (only 'weil'), and concrete, transactional content suitable for routine administrative situations.",
     "durationSec": 29
   },
+  "gen-a2-tomaten-augen-ba13cf": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic vocabulary, short sentences with minimal subordination (one weil-clause absent here), concrete everyday situations, and simple conjunctions (und, aber understood implicitly).",
+    "durationSec": 32
+  },
   "gen-a2-verspaetung-e09d69": {
     "cefr": "A2",
     "reason": "Mix of present and perfect tenses, some subordinate clauses (dass, wenn, ob, weil implied), concrete personal situation with modest complexity, but limited abstract vocabulary and straightforward sentence construction. (model said B1, clamped to the beginner band)",
     "durationSec": 28
+  },
+  "gen-a2-wecker-sonntag-0b2c34": {
+    "cefr": "A2",
+    "reason": "Consistent use of Perfekt and Präteritum with regular subordinate clauses (weil), moderate vocabulary range, and narrative about personal experience, though some sentences remain simple and abstractness is limited to straightforward cause-and-effect reasoning. (model said B1, clamped to the beginner band)",
+    "durationSec": 47
   },
   "gen-a2-weihnachten-79fdf5": {
     "cefr": "A2",
@@ -669,6 +799,11 @@
     "reason": "Simple sentences with basic vocabulary, occasional coordination (und/aber), Perfekt and modal verbs (wollte), but no subordinate clauses or complex structures beyond elementary small talk about weather.",
     "durationSec": 16
   },
+  "gen-a2-wetter-app-c99a3b": {
+    "cefr": "A2",
+    "reason": "Simple present and modal verbs (solltest, könntest) with basic subordinate clauses (weil, obwohl) and concrete, everyday vocabulary about weather and a phone app.",
+    "durationSec": 32
+  },
   "gen-a2-wohnung-suchen-799baa": {
     "cefr": "A2",
     "reason": "Mix of present and Perfekt tenses, simple subordinate clauses (weil), personal experience narrative, and familiar vocabulary about routine life topics, but limited complexity and abstraction. (model said B1, clamped to the beginner band)",
@@ -678,6 +813,26 @@
     "cefr": "A2",
     "reason": "Simple sentences with basic vocabulary, frequent use of und/aber, few subordinate clauses (weil, wenn), present and modal verbs (brauchst, kannst, solltest), concrete everyday situation with minimal complexity.",
     "durationSec": 26
+  },
+  "gen-a2-ziege-selfie-a3d09e": {
+    "cefr": "A2",
+    "reason": "Simple past-tense narration with basic conjunctions (und, aber, weil) and common vocabulary, but limited subordinate clauses and no complex structures.",
+    "durationSec": 30
+  },
+  "gen-a2-zimmer-meerblick-bfd07e": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic everyday vocabulary, short sentences with minimal subordination (only 'aber'), concrete situational context typical of routine service interactions.",
+    "durationSec": 29
+  },
+  "gen-b1-aufzug-chef-225593": {
+    "cefr": "B1",
+    "reason": "Mix of simple and subordinate clauses with regular Perfekt/Präteritum, some Konjunktiv II (hätte sagen sollen), personal narrative with concrete details, but limited abstract vocabulary and mostly straightforward sentence structure.",
+    "durationSec": 40
+  },
+  "gen-b1-baer-aufbinden-2a2f42": {
+    "cefr": "B1",
+    "reason": "Mix of present and simple past tense, some subordinate clauses (weil-equivalent in idiom explanation), concrete narrative with personal anecdote, and colloquial German idioms; vocabulary and sentence complexity stay within B1 range without reaching B2's abstract argumentation or formal structures.",
+    "durationSec": 40
   },
   "gen-b1-bahn-erstattung-8f8e9d": {
     "cefr": "B1",
@@ -694,6 +849,11 @@
     "reason": "The learner uses a mix of present tense, modal verbs (könnten, würden), and subordinate clauses (wie hoch, ob, wenn), with practical vocabulary and coherent medium-length sentences appropriate for a real-world scenario.",
     "durationSec": 29
   },
+  "gen-b1-blind-date-cafe-db4283": {
+    "cefr": "B1",
+    "reason": "Mix of present and past tenses with some subordination; vocabulary covers everyday and slightly more complex situations; sentences are mostly medium length with occasional complexity, though abstractness remains grounded in personal experience rather than opinion or argumentation.",
+    "durationSec": 32
+  },
   "gen-b1-elternabend-f0d2d8": {
     "cefr": "B2",
     "reason": "Formal register with subordinate clauses (weil, Falls, Obwohl, wenn), conditional Konjunktiv II (würde reagieren), abstract reasoning about safety and organization, and sophisticated vocabulary (finanzielle Probleme, Versicherungen, Sicherheit) indicate upper-intermediate professional competence.",
@@ -709,10 +869,25 @@
     "reason": "Learner uses medium-length sentences with regular subordinate clauses (weil, falls, wenn), conditional constructions (würde, können wir), and handles a practical situation with some opinion expression, but lacks complex nested structures and abstract reasoning expected at B2.",
     "durationSec": 35
   },
+  "gen-b1-friseur-kuerzer-46fb33": {
+    "cefr": "B1",
+    "reason": "Uses simple Konjunktiv II (hätte gerne, hätte bleiben können), past tense (war im Urlaub), regular subordinate clauses (weil, da implied), and conversational vocabulary, but lacks complex structures, formal register, and abstract reasoning typical of B2.",
+    "durationSec": 45
+  },
+  "gen-b1-gartenzwerg-30dd92": {
+    "cefr": "B1",
+    "reason": "Mix of Perfekt and Präteritum with regular subordinate clauses (weil, dass), medium sentence complexity, and narrative about personal experience, though some sophistication in Konjunktiv II past (hätte gewusst) suggests upper B1.",
+    "durationSec": 38
+  },
   "gen-b1-grundschule-992582": {
     "cefr": "B1",
     "reason": "Mostly simple sentences with some subordinate clauses (weil, dass, wenn, obwohl), modal verbs and Perfekt used appropriately, concrete personal situation discussed with some conditional structures (Es wäre, würden), but vocabulary and syntax remain straightforward without complex nesting or abstract reasoning.",
     "durationSec": 30
+  },
+  "gen-b1-hahn-sonntag-e8bd9a": {
+    "cefr": "B1",
+    "reason": "Mix of Präteritum and Konjunktiv II (würde), subordinate clauses (obwohl, dass, während), personal narrative with some complexity, but vocabulary and sentence construction remain solidly intermediate without advanced abstract reasoning or sophisticated embedded structures.",
+    "durationSec": 39
   },
   "gen-b1-handwerker-termin-885b28": {
     "cefr": "B1",
@@ -744,10 +919,20 @@
     "reason": "The text uses medium sentence length, regular subordinate clauses (dass, wenn), conditional structures (würde), and demonstrates personal communication about a concrete situation with some politeness formulas, but lacks the complexity, passive constructions, and abstract argumentation expected at B2 level.",
     "durationSec": 30
   },
+  "gen-b1-mini-sofa-336c24": {
+    "cefr": "B1",
+    "reason": "Narrative uses Präteritum consistently, includes regular subordinate clauses (dass, die), maintains medium sentence length with some complexity, and demonstrates control of past events, though vocabulary and structures remain grounded in concrete storytelling rather than abstract argumentation.",
+    "durationSec": 34
+  },
   "gen-b1-nachbar-laerm-266acc": {
     "cefr": "B1",
     "reason": "The text uses medium-length sentences with regular subordinate clauses (weil, dass, wenn, obwohl), Perfekt and conditional forms (würde, Konjunktiv II), and addresses personal experience with some abstraction, but lacks the complexity, density, and formal register of B2.",
     "durationSec": 32
+  },
+  "gen-b1-pullover-reklamation-87e664": {
+    "cefr": "B1",
+    "reason": "Simple past tense and modal verbs present, but vocabulary and sentence structures remain elementary with mostly short sentences, basic subordination (weil, bei), and concrete everyday transactions. (model said A2, clamped to the intermediate band)",
+    "durationSec": 34
   },
   "gen-b1-reklamation-966c98": {
     "cefr": "B1",
@@ -759,10 +944,25 @@
     "reason": "Mix of simple and medium sentences with regular subordinate clauses (weil, dass, wenn, obwohl), Perfekt and conditional (würde, hätten), and personal opinions on familiar topics, but lacks complex nested structures and abstract discourse of B2.",
     "durationSec": 26
   },
+  "gen-b1-schluessel-fenster-29a3d5": {
+    "cefr": "B1",
+    "reason": "Narrative uses Präteritum consistently, includes subordinate clauses (weil, da, obwohl, dass), medium sentence length, and personal story with concrete events, but lacks complex nested structures and abstract reasoning expected at B2.",
+    "durationSec": 44
+  },
+  "gen-b1-seltsames-interview-dce12d": {
+    "cefr": "B1",
+    "reason": "The text uses medium-length sentences with regular subordinate clauses (wenn, da), simple conditional constructions (würde implied), and shows personal expression with some humor, but lacks the complexity, passive structures, and abstract argumentation expected at B2+.",
+    "durationSec": 31
+  },
   "gen-b1-silvester-5b8b1e": {
     "cefr": "B1",
     "reason": "Mix of Perfekt and Konjunktiv II, regular subordinate clauses (weil, obwohl, wenn, damit), personal experience with some opinion, medium sentence complexity.",
     "durationSec": 36
+  },
+  "gen-b1-socken-raetsel-f63071": {
+    "cefr": "B1",
+    "reason": "Mix of present and past tenses with some subordinate clauses (weil, obwohl, um zu), moderate vocabulary range, and narrative about personal experience, though some sentences are longer and more complex than typical A2.",
+    "durationSec": 37
   },
   "gen-b1-supermarkt-angebote-e413f0": {
     "cefr": "B2",

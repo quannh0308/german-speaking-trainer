@@ -1,0 +1,806 @@
+[
+ {
+  "id": "gen-a1-zeitung-hund-290bb1",
+  "title": "Der Hund und die Zeitung",
+  "englishTitle": "The Dog and the Newspaper",
+  "topic": "fun",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "Every morning a man's dog brings him the newspaper from the door and gets a treat. One morning there are seven newspapers on the doormat: the dog has brought the newspapers of all the neighbours, because he wants seven treats."
+ },
+ {
+  "id": "gen-a1-brille-fc6fb1",
+  "title": "Wo ist meine Brille?",
+  "englishTitle": "Where Are My Glasses?",
+  "topic": "fun",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "A grandfather looks for his glasses everywhere: in the kitchen, in the bathroom, under the sofa, in the fridge. He is angry. His granddaughter laughs: the glasses are on his head the whole time."
+ },
+ {
+  "id": "gen-a1-bus-endstation-e556e2",
+  "title": "Der Bus fährt nicht mehr",
+  "englishTitle": "The Bus Stops Here",
+  "topic": "fun",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "A tired woman takes the bus to work, sits down and falls asleep. She wakes up, the bus is empty and dark. The friendly driver says: this is the bus depot, the next bus leaves tomorrow morning."
+ },
+ {
+  "id": "gen-a1-papagei-52cd4e",
+  "title": "Der Papagei",
+  "englishTitle": "The Parrot",
+  "topic": "fun",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "A family has a parrot that says 'Hallo' and 'Guten Tag' to every guest. On Sunday the grandmother visits. The parrot says: 'Oh nein, die Oma schon wieder!' Everybody looks at the father: he says that sentence every Saturday."
+ },
+ {
+  "id": "gen-a2-kuchen-nachbar-bcf2ff",
+  "title": "Ein Kuchen für den Nachbarn",
+  "englishTitle": "A Cake for the Neighbour",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "A woman bakes a cake for her new neighbour, but by mistake uses salt instead of sugar. The neighbour eats a piece politely and says it is very interesting. The next day he brings back the clean plate, and on it lies a small bag of sugar."
+ },
+ {
+  "id": "gen-a2-wecker-sonntag-0b2c34",
+  "title": "Der Wecker",
+  "englishTitle": "The Alarm Clock",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "A young man has an important job interview. He sets three alarm clocks, gets up at six, irons his shirt, runs to the bus and is very proud to be early. The office building is closed and empty: it is Sunday, the interview is tomorrow."
+ },
+ {
+  "id": "gen-a2-navi-kuehe-7e0d3e",
+  "title": "Das Navi weiß alles",
+  "englishTitle": "The Sat Nav Knows Everything",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "A family drives to a hotel in the countryside and follows the sat nav even when the road gets smaller and smaller. Finally the car stands in a field full of cows. The sat nav says proudly: 'Sie haben Ihr Ziel erreicht.'"
+ },
+ {
+  "id": "gen-a2-smart-speaker-596734",
+  "title": "Der schlaue Lautsprecher",
+  "englishTitle": "The Smart Speaker",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "A father buys a smart speaker. It misunderstands everything: 'Licht an' plays loud music, 'Musik leiser' turns on the oven. In the evening he says 'Mach die Lichter aus'. A week later twenty parcels with fairy lights (Lichterketten) arrive at the door."
+ },
+ {
+  "id": "gen-a2-hund-wurst-f4add4",
+  "title": "Mein Hund versteht Deutsch",
+  "englishTitle": "My Dog Understands German",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "A man tells his friend that his dog understands German perfectly. He says 'Sitz!', 'Platz!', 'Komm!' and the dog does nothing. Then a child in the park says quietly 'Wurst', and the dog runs to it immediately. The man says: 'Gut, er versteht ein Wort.'"
+ },
+ {
+  "id": "gen-a2-einkaufszettel-8303d6",
+  "title": "Der Einkaufszettel",
+  "englishTitle": "The Shopping List",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "A woman asks her very literal husband: 'Bring bitte eine Milch mit. Und wenn sie Eier haben, bring sechs.' He comes home with six bottles of milk. She asks why. He answers: 'Sie hatten Eier.'"
+ },
+ {
+  "id": "gen-a2-neunzig-kerzen-37d745",
+  "title": "Neunzig Kerzen",
+  "englishTitle": "Ninety Candles",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "A grandfather turns ninety and the family puts ninety candles on his cake. There is so much smoke that the smoke alarm rings and the fire brigade comes. The firefighters see the cake, laugh and sing 'Happy Birthday' with the family, and the grandfather blows out all the candles at once."
+ },
+ {
+  "id": "gen-a2-kekse-zug-4255b6",
+  "title": "Die Kekse im Zug",
+  "englishTitle": "The Biscuits on the Train",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "On a train a woman buys a packet of biscuits and puts it on the table. A man opposite takes a biscuit, then she takes one, then he takes one, until the last biscuit; he breaks it in half and gives her half. She is very angry. When she gets off the train, she finds her own, unopened packet of biscuits in her handbag: she ate his biscuits the whole time."
+ },
+ {
+  "id": "gen-a2-ziege-selfie-a3d09e",
+  "title": "Das Selfie mit der Ziege",
+  "englishTitle": "The Selfie with the Goat",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "A tourist on a hiking holiday in the Alps wants the perfect selfie with a cute goat. It takes many tries: the goat turns away, sneezes, walks away. At last the photo is perfect, but the goat has eaten her paper hiking map. Now she must follow the goat back to the village."
+ },
+ {
+  "id": "gen-a2-katze-homeoffice-fa95d2",
+  "title": "Die Katze im Homeoffice",
+  "englishTitle": "The Cat in the Home Office",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "During a long, boring video meeting a man's cat walks over the keyboard and accidentally mutes the boss and ends the meeting. The colleagues are happy. The next day the boss writes: the meeting was never so short, and the cat is now invited to every meeting."
+ },
+ {
+  "id": "gen-b1-socken-raetsel-f63071",
+  "title": "Das Rätsel der verschwundenen Socken",
+  "englishTitle": "The Mystery of the Missing Socks",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "For months socks disappear from a family's washing: always only one of each pair. They suspect the washing machine, the neighbours, even ghosts. The daughter sets up a little camera and solves the mystery: the dog takes one sock every night and collects them all in his basket, where he sleeps on a mountain of socks."
+ },
+ {
+  "id": "gen-b1-gartenzwerg-30dd92",
+  "title": "Der reisende Gartenzwerg",
+  "englishTitle": "The Travelling Garden Gnome",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "A retired man's garden gnome disappears one night. Then postcards arrive 'from the gnome': from Paris, from Rome, from the beach in Spain, always with a photo of the gnome in front of a famous sight. After three months the gnome is back in the garden, with a tiny sunhat and a suntan. The man never finds out who did it, but his grandson has suspiciously many holiday photos."
+ },
+ {
+  "id": "gen-b1-aufzug-chef-225593",
+  "title": "Im Aufzug",
+  "englishTitle": "In the Lift",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "On the way to a job interview a nervous young woman tells a friendly older man in the lift that she has heard the company is boring and the boss is very strict. The man only smiles. In the interview room the same man sits behind the desk: he is the boss. At the end he says she gets the job, because the company needs honest people, and he will try to be less boring."
+ },
+ {
+  "id": "gen-b1-hahn-sonntag-e8bd9a",
+  "title": "Die Rache am Sonntag",
+  "englishTitle": "Revenge on Sunday",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "Every Sunday at seven a neighbour mows his lawn, although Sunday is a day of rest in Germany. The narrator wants revenge and buys a rooster that will crow loudly at five in the morning outside the neighbour's window. The plan works: on Sunday at five the rooster crows, but the rooster stands under the narrator's own bedroom window, and the neighbour sleeps until nine."
+ },
+ {
+  "id": "gen-b1-mini-sofa-336c24",
+  "title": "Das neue Sofa",
+  "englishTitle": "The New Sofa",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Vicki",
+  "brief": "A woman finally orders a new sofa online after weeks of comparing. A tiny parcel arrives. Inside is a perfect sofa, only fifteen centimetres long, because she read millimetres instead of centimetres. She is disappointed, but her cat climbs onto the tiny sofa and now refuses to sleep anywhere else."
+ },
+ {
+  "id": "gen-b1-schluessel-fenster-29a3d5",
+  "title": "Der Schlüssel",
+  "englishTitle": "The Key",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny and warm; build the situation step by step and land a clear punchline in the last sentence",
+  "voiceId": "Daniel",
+  "brief": "A man cannot find his key and is locked out. He climbs through the kitchen window into his flat; a neighbour sees it and calls the police. The police officer who comes is his old school friend, and they laugh about it. When the officer leaves, the man puts his hand in his jacket pocket and finds the key, which was there all along."
+ },
+ {
+  "id": "gen-a1-baeckerei-chaos-318f1a",
+  "title": "Beim Bäcker: Oder doch nicht? (Sie)",
+  "englishTitle": "At the Bakery: Or Maybe Not? (formal)",
+  "topic": "fun",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A customer orders bread rolls, then changes his mind again and again (two rolls, no, a pretzel, no, a cake). The patient baker finally has everything on the counter. At the end he says he only wanted to ask the way to the station.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Krause",
+    "role": "the baker, very patient",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Lang",
+    "role": "a customer who cannot decide",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-falsch-verbunden-d04698",
+  "title": "Falsch verbunden! (Sie)",
+  "englishTitle": "Wrong Number! (formal)",
+  "topic": "fun",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A woman phones what she thinks is a pizzeria and orders a pizza. The man says this is not a pizzeria, it is his flat. She does not listen and keeps ordering. In the end he gives up and asks her: please, order one for me too.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Berger",
+    "role": "a woman who wants to order pizza",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Roth",
+    "role": "a man at home who gets the call",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-hund-heisst-katze-998f50",
+  "title": "Mein Hund heißt Katze (du)",
+  "englishTitle": "My Dog Is Called Cat (informal)",
+  "topic": "fun",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Two children meet in the park. Lena says her dog is called Katze. Tim does not believe it. Lena says her cat at home is called Hund, and her fish is called Vogel. Tim thinks for a moment and says his name is actually Tim, but his hamster is called Lena.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Lena",
+    "role": "a girl, eight years old",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Tim",
+    "role": "a boy, eight years old",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-fliege-suppe-545e9b",
+  "title": "Herr Ober, die Suppe! (Sie)",
+  "englishTitle": "Waiter, the Soup! (formal)",
+  "topic": "fun",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A guest calls the waiter: there is a fly in her soup. The calm waiter answers with funny excuses (the fly is swimming, the fly does not eat much, the soup is fresh, the fly is also hungry). At the end he says the fly does not cost extra.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Hoffmann",
+    "role": "a guest in a restaurant",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Kühn",
+    "role": "the waiter, very calm",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-fahrkartenautomat-d2176d",
+  "title": "Der Fahrkartenautomat (Sie)",
+  "englishTitle": "The Ticket Machine (formal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A tourist talks to a talking ticket machine that takes everything literally: 'Ich möchte nach Berlin' – 'Berlin ist dort, bitte gehen Sie geradeaus'; 'Ich brauche eine Karte' – 'Möchten Sie eine Landkarte oder eine Postkarte?'. When she finally has a ticket, the machine says: 'Ihr Zug ist gerade abgefahren. Schönen Tag noch.'",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Silva",
+    "role": "a tourist at a German train station",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Automat",
+    "role": "a talking ticket machine that takes everything literally",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-oma-nachricht-f1bb08",
+  "title": "Oma schreibt Nachrichten (du)",
+  "englishTitle": "Grandma Writes Messages (informal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Jonas shows his grandmother how to send messages. She writes everything in capital letters, sends a photo of her thumb and uses 'LOL' because she thinks it means 'lots of love', for example under the message that the neighbour's cat ran away. At the end she proudly sends Jonas a voice message, although he is sitting right next to her.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Oma Erika",
+    "role": "a grandmother learning to use her new smartphone",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Jonas",
+    "role": "her grandson, sixteen",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-nur-bahnhof-2fc464",
+  "title": "Ich verstehe nur Bahnhof (du)",
+  "englishTitle": "It's All Greek to Me (informal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Paul explains a complicated tax form and Sofia says she understands nothing. Paul says: 'Du verstehst nur Bahnhof, oder?' Sofia is confused: why the station? Paul explains the idiom. At the end Sofia says: now she understands Bahnhof, but still not the form.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Sofia",
+    "role": "an exchange student, new in Germany",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Paul",
+    "role": "her German flatmate",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-tomaten-augen-ba13cf",
+  "title": "Tomaten auf den Augen (du)",
+  "englishTitle": "Tomatoes on Your Eyes (informal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Mia looks for her phone while holding it in her hand. Felix laughs. Later Felix cannot find the keys that lie in front of him, and Mia says: 'Hast du Tomaten auf den Augen?' Felix touches his eyes to check for tomatoes. Mia explains the idiom. Felix says, then today they both have tomatoes on their eyes, and they could make a salad.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Mia",
+    "role": "a woman looking for her phone",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Felix",
+    "role": "her friend, from abroad, learning German",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-hausaufgaben-logik-ab6b0d",
+  "title": "Wo sind deine Hausaufgaben? (du/Sie)",
+  "englishTitle": "Where Is Your Homework? (mixed)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "The teacher asks Max for his homework. Max explains with child logic: the task said 'Lies die Seite zehn', so he read it, but writing was not in the task; maths homework: he found the X, it was under the table. At the end the teacher says he can do the homework now, during the break, and Max says that is not logical.",
+  "format": "dialog",
+  "register": "du/Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Becker",
+    "role": "a primary school teacher",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Max",
+    "role": "a pupil, nine years old, with clever excuses",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-doktor-internet-334bdf",
+  "title": "Doktor Internet (Sie)",
+  "englishTitle": "Doctor Internet (formal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A patient tells the doctor she has read online that her symptoms mean five terrible rare illnesses. The doctor examines her and says: it is a cold, she should drink tea and sleep. She is almost disappointed. At the end she asks if she can at least have a long, complicated name for it.",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Wolf",
+    "role": "a patient who has read too much on the internet",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Dr. Neumann",
+    "role": "a calm family doctor",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-plastikblumen-c8502a",
+  "title": "Die Blumen der Nachbarin (Sie)",
+  "englishTitle": "The Neighbour's Flowers (formal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Frau Lehmann comes back from two weeks of holiday and thanks Herr Schulz for watering her plants every day. He proudly says the flowers on the balcony never looked so fresh, although they never grew. She laughs: those flowers are plastic. The real plant was in the kitchen.",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Lehmann",
+    "role": "a neighbour back from holiday",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Schulz",
+    "role": "the helpful neighbour who watered her plants",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-baumarkt-dings-1ef886",
+  "title": "Das Dings im Baumarkt (Sie)",
+  "englishTitle": "The Thingy at the DIY Store (formal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A customer wants 'ein Dings für das Ding an der Wand'. The salesperson guesses: a nail, a screw, a hammer, a picture hook. He describes it with his hands. Finally she brings it and it is right. He is happy, then says he now also needs a 'Dings' for the 'Dings', and she just hands him the whole box.",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Vogel",
+    "role": "a salesperson in a DIY store",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Peters",
+    "role": "a customer who forgot the word",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-joghurt-wg-c1a339",
+  "title": "Wer hat meinen Joghurt gegessen? (du)",
+  "englishTitle": "Who Ate My Yoghurt? (informal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Clara accuses Ben of eating her strawberry yoghurt from the fridge. Ben says he was not even at home. Clara investigates like a detective (the spoon, the time, the empty pot). In the end Ben points at the spoon in Clara's own room: she ate it herself at midnight and forgot.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Clara",
+    "role": "a student in a shared flat",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Ben",
+    "role": "her flatmate",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-zimmer-meerblick-bfd07e",
+  "title": "Zimmer mit Meerblick (Sie)",
+  "englishTitle": "Room with a Sea View (formal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A guest complains: she booked a room with a sea view, but outside the window there is a wall with a big photo of the sea. The receptionist says the view is always sunny, never rainy. She wants another room. He offers one with a mountain view: the photo on the other side of the wall.",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Dietrich",
+    "role": "a hotel guest",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Baumann",
+    "role": "the receptionist",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-wetter-app-c99a3b",
+  "title": "Die Wetter-App (du)",
+  "englishTitle": "The Weather App (informal)",
+  "topic": "fun",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Anna and Lukas stand outside in heavy rain. Anna looks at her app and insists: the app says sun, zero percent rain. Lukas is soaking wet. Anna refreshes the app again and again. At the end the app finally shows rain, just as the sun comes out.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Anna",
+    "role": "a woman who trusts her weather app completely",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Lukas",
+    "role": "her friend, getting wet",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-b1-seltsames-interview-dce12d",
+  "title": "Ein seltsames Vorstellungsgespräch (Sie)",
+  "englishTitle": "A Strange Job Interview (formal)",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "In a job interview the applicant answers every classic question literally: 'Wo sehen Sie sich in fünf Jahren?' – on this chair, if the interview takes that long; 'Was ist Ihre größte Schwäche?' – he is too honest; 'Können Sie unter Druck arbeiten?' – he works best under a deadline that was yesterday. At the end she says they will call him, and he asks whether she has his number, because he forgot to write it on the CV.",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Kaiser",
+    "role": "the head of personnel",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Brandt",
+    "role": "an applicant who answers everything literally",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-b1-baer-aufbinden-2a2f42",
+  "title": "Einen Bären aufbinden (du)",
+  "englishTitle": "Pulling Someone's Leg (informal)",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Julia tells Tom an unbelievable story: she saw a kangaroo at the bakery on the way to work, and it paid with coins. Tom believes it and asks many questions. Julia laughs and explains: 'Ich habe dir einen Bären aufgebunden.' Tom is confused about the bear. In the end Tom says he saw a bear at the bus stop, and this time Julia believes him.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Julia",
+    "role": "a woman who loves to tell tall tales",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Tom",
+    "role": "her colleague, who believes everything",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-b1-friseur-kuerzer-46fb33",
+  "title": "Nur ein bisschen kürzer (Sie)",
+  "englishTitle": "Just a Little Shorter (formal)",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A customer asks for 'nur ein bisschen kürzer, wirklich nur ein bisschen'. The hairdresser talks the whole time about his holiday and keeps cutting. When she looks in the mirror, her hair is very short. He says it is the fashion this year. At the end she says: then next time he gets a little less tip, really only a little.",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Yilmaz",
+    "role": "a customer at the hairdresser's",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Koch",
+    "role": "an overconfident hairdresser",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-b1-pullover-reklamation-87e664",
+  "title": "Der Pullover ist zu klein (Sie)",
+  "englishTitle": "The Jumper Is Too Small (formal)",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "A customer brings back a wool jumper that is now as small as a child's jumper. He says he washed it only once, completely normally. The salesperson asks at how many degrees. He says ninety, like his towels. She explains wool. At the end he says it is fine, he will keep it: it fits his dog perfectly.",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Frau Albrecht",
+    "role": "a salesperson in a clothes shop",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Weber",
+    "role": "a customer returning a jumper",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-b1-blind-date-cafe-db4283",
+  "title": "Wo bist du? (du)",
+  "englishTitle": "Where Are You? (informal)",
+  "topic": "fun",
+  "cefr": "B1",
+  "difficulty": "intermediate",
+  "tone": "funny; the joke builds line by line and lands in the last two lines",
+  "voiceId": "Vicki",
+  "brief": "Two people meet for a first date in a café, but they only know each other from photos. Both sit in the café and text each other: 'Ich bin da, wo bist du?', 'Ich sitze am Fenster', 'Ich auch'. It turns out they have been sitting back to back for twenty minutes. Both used very old photos. At the end they laugh and agree that at least they are both honest about not being honest.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   6,
+   12
+  ],
+  "cast": [
+   {
+    "name": "Sarah",
+    "role": "a woman on a first date from an app",
+    "voice": "Vicki"
+   },
+   {
+    "name": "David",
+    "role": "the man she is meeting",
+    "voice": "Daniel"
+   }
+  ]
+ }
+]

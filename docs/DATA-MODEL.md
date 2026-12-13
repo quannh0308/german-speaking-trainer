@@ -45,7 +45,7 @@ All pk/sk builders are in `keys.ts`. Attribute names are `pk`/`sk`, except rows 
 
 | PK | SK | What |
 |----|-----|------|
-| `CONTENT#{id}` | `META` | Content item metadata (title, englishTitle, topic, difficulty, voice, tone, totalSegments, maxScore, `coverImageUrl`, `videoUrl`; dialog lessons also `stage`, `register`) |
+| `CONTENT#{id}` | `META` | Content item metadata (title, englishTitle, topic, difficulty, voice, tone, totalSegments, maxScore, `coverImageUrl`, `videoUrl`; dialog lessons also `register`, and `stage` for A1) |
 | `CONTENT#{id}` | `SEG#{n}` | Segment (germanText, englishTranslation, words[{german, english, startTime, endTime}], `imageUrl`; dialog lessons also `speaker`, `voiceId`) |
 | `GRAMMAR#{id}` | `META` | Grammar drill metadata (title, englishTitle, level, topic, description) |
 | `GRAMMAR#{id}` | `DRILL#{n}` | Individual question (type, prompt, options, answer, explanation) |

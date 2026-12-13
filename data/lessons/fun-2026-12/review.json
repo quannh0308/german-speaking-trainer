@@ -1,0 +1,476 @@
+{
+  "gen-a1-baeckerei-chaos-318f1a": {
+    "first": {
+      "matches": false,
+      "level": "A1.2 - A2",
+      "reason": "The final sentence introduces an unexpected narrative element (asking for directions) that breaks the coherence of the bakery scenario, and the phrase 'ich wollte nur fragen' uses past tense unnecessarily for A1.2 level.",
+      "fix": "Replace the last exchange with something that stays in the bakery context and uses present tense: 'Nein, ich möchte alles. Wie viel kostet das?' Or simplify the previous sentence to present tense: 'Nein, Frau Krause, ich frage – wo ist der Bahnhof?' However, ideally keep the dialogue focused on the bakery transaction for A1.2."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2 (mixed)",
+      "reason": "Most sentences are appropriate A1.2, but 'Ich wollte nur fragen – wo ist der Bahnhof?' uses past tense (wollte) and contains an abrupt topic shift that feels unnatural for the scenario.",
+      "fix": "Replace 'Ich wollte nur fragen – wo ist der Bahnhof?' with 'Entschuldigung – wo ist der Bahnhof?' or 'Kann ich fragen – wo ist der Bahnhof?' to maintain present tense and A1.2 level."
+    }
+  },
+  "gen-a1-brille-fc6fb1": {
+    "first": {
+      "matches": false,
+      "level": "A1-A2",
+      "reason": "Most sentences are appropriate for A1, but 'Die Enkelin lacht und lacht' uses repetition stylistically, 'sitzt die ganze Zeit auf seinem Kopf' is slightly complex with the time phrase, and the overall narrative structure with multiple clauses exceeds typical A1 production.",
+      "fix": "Simplify to: 'Die Enkelin lacht. Sie sagt: Großvater, schau oben! Die Brille ist auf seinem Kopf!' Use shorter sentences, avoid stylistic repetition, and reduce dependent clauses for clearer A1-level speech."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A1",
+      "reason": "The vocabulary is simple and concrete (Brille, Küche, Bad, Sofa, Kopf), sentences are short with present tense, there are no complex clauses or abstract concepts, and the narrative is straightforward and natural for A1 learners.",
+      "fix": null
+    }
+  },
+  "gen-a1-bus-endstation-e556e2": {
+    "first": {
+      "matches": false,
+      "level": "A1-A2",
+      "reason": "The narrative sequence is appropriate, but several sentences exceed typical A1 complexity: 'Sie wacht auf und sieht: Dunkelheit!' uses abstract noun 'Dunkelkeit' and compound structure; 'Der Bus ist leer und sehr still' stacks two adjectives; 'Das ist das Depot' uses specialized vocabulary; the overall story structure with past tense narration leans toward A2.",
+      "fix": "Simplify to: 'Maria schläft. Sie wacht auf. Es ist dunkel. Der Bus ist leer. Der Fahrer sagt: Hallo! Maria fragt: Wo bin ich? Der Fahrer sagt: Das ist das Depot. Ein Bus kommt morgen.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2",
+      "reason": "The dialogue contains several elements slightly beyond A1: 'das Depot' is specialized vocabulary, the conditional/subjunctive implication in 'du schläfst hier besser' is advanced, and the overall narrative complexity with multiple scene changes exceeds typical A1 speaking tasks.",
+      "fix": "Simplify to: use 'die Bushaltestelle' or 'der Busbahnhof' instead of 'das Depot'; replace 'du schläfst hier besser' with 'Du kannst hier schlafen' or 'Schlaf hier!'; reduce the dialogue length and use simpler, more direct exchanges with present tense and basic vocabulary only."
+    }
+  },
+  "gen-a1-falsch-verbunden-d04698": {
+    "first": {
+      "matches": false,
+      "level": "A1+ to A2",
+      "reason": "The dialogue contains several phrases and structures slightly beyond A1.2, particularly 'das ist keine Pizzeria', 'falsch gewählt', and the conditional 'Bestellen Sie auch eine für mich?' which require more advanced vocabulary and grammatical awareness.",
+      "fix": "Simplify to: 'Guten Tag! Ich möchte eine Pizza.' / 'Das ist keine Pizzeria!' / 'Eine große Pizza Margherita, bitte.' / 'Das ist meine Wohnung!' / 'Noch eine Pizza Hawaii?' / 'Falsch! Das ist falsch!' / 'Das kostet zwanzig Euro.' / 'Okay! Kaufen Sie auch eine Pizza für mich?'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1+ to A2",
+      "reason": "The final sentence uses a complex conditional structure ('Kaufen Sie auch eine Pizza für mich?') with an implied hypothetical that exceeds typical A1.2 production, though most other sentences are appropriate.",
+      "fix": "Replace the last sentence with a simpler direct request: 'Kaufen Sie eine Pizza für mich?' or 'Ich möchte auch eine Pizza.'"
+    }
+  },
+  "gen-a1-fliege-suppe-545e9b": {
+    "first": {
+      "matches": false,
+      "level": "A2",
+      "reason": "The dialogue contains several A2+ features: complex humor requiring cultural understanding, the subjunctive mood ('Das ist gut, nicht schlecht' as irony), and phrases like 'Jetzt reicht es mir aber wirklich!' that are idiomatic and emotionally nuanced beyond A1.2.",
+      "fix": "Simplify to: 'Herr Ober, die Suppe!' / 'Ja?' / 'Eine Fliege ist in der Suppe!' / 'Ah, sorry! Eine neue Suppe.' / 'Danke!' Remove irony, subjunctive implications, and idiomatic expressions; use direct, literal language and simpler sentence structures typical of A1.2."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2 (mixed)",
+      "reason": "While most sentences are A1-appropriate, some lines contain vocabulary and structures slightly beyond A1.2 (e.g., 'verstehe', 'kostet', 'extra'), and the dialogue's humor relies on abstract irony that may challenge A1 learners.",
+      "fix": "Simplify 'Das verstehe ich nicht' to 'Ich verstehe das nicht' or 'Das ist komisch'; replace 'Die Fliege kostet nichts extra' with 'Die Fliege ist kostenlos' or 'Das kostet nichts'; consider replacing 'frisch' with 'gut'; remove the waiter's ironic responses or make them more concrete and less abstract."
+    }
+  },
+  "gen-a1-hund-heisst-katze-998f50": {
+    "first": {
+      "matches": false,
+      "level": "A1.2-A2",
+      "reason": "The dialogue is mostly A1-appropriate, but the cumulative complexity of multiple possessive adjectives (mein, meine, deine, dein) across different genders and the sustained use of the verb 'heißen' in varied contexts slightly exceeds A1.1 expectations, which typically focus on singular, high-frequency structures.",
+      "fix": "Simplify by reducing the number of different possessive forms and genders in one dialogue; for example, limit to 'mein Hund', 'meine Katze' and use shorter exchanges: 'Das ist mein Hund. Er heißt Katze. / Das ist lustig!' This keeps vocabulary and grammatical variety more tightly controlled for true A1.1 level."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary (animals, names, simple verbs like heißen), sentence structure (simple present tense, short independent clauses), and conversational format are all appropriate for A1.1 learners, with natural and engaging dialogue about naming pets humorously.",
+      "fix": ""
+    }
+  },
+  "gen-a1-papagei-52cd4e": {
+    "first": {
+      "matches": false,
+      "level": "A1-A2",
+      "reason": "The final sentence uses complex temporal and frequency expressions ('jeden Samstag genau diesen Satz') and indirect speech reporting that exceed typical A1 output; additionally, the narrative structure with multiple clauses and the reflexive humor require stronger linguistic competence.",
+      "fix": "Simplify the last sentence to: 'Der Vater sagt immer: Ach nein, die Oma schon wieder!' or break it into shorter sentences: 'Das sagt der Vater jeden Samstag. Er sagt immer diesen Satz.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2",
+      "reason": "Most sentences are appropriate for A1, but some elements exceed the level: 'zu Besuch kommen' is slightly advanced, the narrative structure with reported speech and character reactions is more complex than typical A1, and the overall coherence suggests borderline A2.",
+      "fix": "Simplify by removing 'zu Besuch' (use 'kommt' or 'besucht'), shorten complex sentences like 'Alle schauen den Vater an' to simpler actions, and reduce the narrative complexity—focus on simple present tense statements about the parrot's characteristics and actions rather than a story with multiple perspectives and emotional reactions."
+    }
+  },
+  "gen-a1-zeitung-hund-290bb1": {
+    "first": {
+      "matches": false,
+      "level": "A1-A2",
+      "reason": "Most sentences are appropriate for A1, but several use complex structures, perfect tense, and abstract reasoning that exceed A1 requirements.",
+      "fix": "Simplify: Replace 'Der Hund hat alle Zeitungen der Nachbarn geholt' with 'Der Hund holt sieben Zeitungen.' Change 'Der Mann versteht sofort: Der Hund will sieben Leckerlis!' to 'Der Mann sieht: Der Hund will sieben Leckerlis!' Remove 'Das ist clever, aber auch sehr frech!' or replace with 'Das ist nicht normal!' Avoid perfect tense and abstract adjectives like 'clever' and 'frech' at A1."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2",
+      "reason": "The text includes complex structures like subordinate clauses (\"Der Mann sieht: Der Hund will...\"), possessive constructions with datives (\"von den Nachbarn\"), and abstract concepts (\"intelligent\", \"normal\") that exceed A1 requirements.",
+      "fix": "Simplify to shorter sentences: 'Der Hund bringt die Zeitung. Der Mann gibt dem Hund ein Leckerli. Der Hund ist glücklich. Heute bringt der Hund sieben Zeitungen! Der Mann sagt: Das ist nicht normal! Der Hund bekommt sieben Leckerlis. Der Hund ist klug.' Remove 'von den Nachbarn' and 'intelligenter Dieb'."
+    }
+  },
+  "gen-a2-baumarkt-dings-1ef886": {
+    "first": {
+      "matches": false,
+      "level": "A1",
+      "reason": "The repetitive use of 'Ding' instead of specific vocabulary, simple sentences with minimal subordination, and lack of any complex structures or varied tenses make this too easy for A2.",
+      "fix": "Replace vague 'Ding' references with actual vocabulary (e.g., 'Ich brauche einen Haken für das Regal' or 'Ich suche etwas zum Aufhängen'); add more varied sentence structures, perhaps a question with 'ob' clause or conditional; use a past tense reference (e.g., 'Ich habe gestern...')."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2 (borderline)",
+      "reason": "The repeated use of 'Dings' as a placeholder is colloquial and somewhat childish; the dialogue relies too heavily on this avoidance strategy rather than demonstrating A2 vocabulary range, and the past perfect construction 'Ich habe es noch gestern gehabt' is awkwardly phrased for A2.",
+      "fix": "Replace some instances of 'Dings' with actual attempts at description (e.g., 'Ich brauche etwas Kleines mit einem Loch' or 'Haben Sie etwas zum Aufhängen?'), and rephrase to 'Ich hatte es gestern noch' or 'Ich hatte es noch gestern' for more natural A2 usage."
+    }
+  },
+  "gen-a2-doktor-internet-334bdf": {
+    "first": {
+      "matches": true,
+      "level": "A2",
+      "reason": "Vocabulary, sentence structures, and tenses (present, perfect, modal verbs) are appropriate for A2; the dialogue uses simple, natural exchanges with familiar medical/health contexts and occasional humor that fits the level.",
+      "fix": null
+    }
+  },
+  "gen-a2-einkaufszettel-8303d6": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The dialogue contains several B1 elements: conditional clause with 'wenn' + subjunctive mood ('wenn sie Eier haben'), past perfect tense ('hast du gekauft'), and abstract humor requiring inferential comprehension.",
+      "fix": "Simplify the conditional: 'Und wenn es Eier gibt, bring sechs.' Use simple past consistently instead of perfect ('Thomas kaufte' instead of 'hast du gekauft'), and remove the subjunctive mood construction to match A2's typical use of only indicative present/past."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The narrative uses multiple past tenses (Präteritum and Perfekt mixed), subordinate clauses with 'weil' and 'wenn', indirect speech, and complex sentence structures that exceed A2 complexity.",
+      "fix": "Simplify to primarily Perfekt tense, reduce subordinate clauses, use shorter sentences: 'Meine Frau sagte: Bitte kauf Milch und Eier! Ich bin zum Supermarkt gegangen. Ich habe eine Milch gekauft. Der Verkäufer sagte: Wir haben Eier. Ich habe noch mehr Milch gekauft – insgesamt sechs. Meine Frau fragte: Warum hast du sechs Milchen gekauft? Ich sagte: Du wolltest sechs!'"
+    }
+  },
+  "gen-a2-fahrkartenautomat-d2176d": {
+    "first": {
+      "matches": false,
+      "level": "A1-A2 mix with some B1 elements",
+      "reason": "Most sentences are appropriate A2, but the dialogue contains some awkward/unnatural exchanges and the ticket seller's responses are sometimes unclear or overly complex for the scenario.",
+      "fix": "Line 2 should be more natural: 'Sie können am Schalter eine Fahrkarte kaufen' or 'Der Automat ist dort drüben.' Line 4 is confusing—replace with 'Einfach oder Hin- und Rückfahrt?' Line 10 ends abruptly; consider 'Der nächste Zug fährt um 14 Uhr ab' for A2 appropriateness. Also, the dialogue scenario is unclear—if it's a ticket machine (Fahrkartenautomat), why is there a person responding?"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1 (mixed)",
+      "reason": "Most sentences match A2, but the dialogue contains unnatural exchanges and one awkward phrase that disrupts the realistic flow of a ticket machine interaction.",
+      "fix": "Remove or replace 'Berlin ist dort drüben, bitte gehen Sie geradeaus' (this response doesn't fit a ticket machine scenario and uses an unnecessarily colloquial construction). Replace 'Möchten Sie eine Landkarte oder eine Postkarte?' with a more natural ticket-related question like 'Erste oder zweite Klasse?' The phrase 'Wie viel Zeit habe ich noch?' is grammatically correct but awkwardly phrased for A2—use 'Wie lange habe ich Zeit?' or 'Wann muss ich am Bahnhof sein?' instead."
+    }
+  },
+  "gen-a2-hausaufgaben-logik-ab6b0d": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The dialogue contains several B1-level features (subordinate clauses with 'dass', conditional 'sollten', abstract reasoning about logic) that exceed typical A2 production, though most vocabulary and structures are A2-appropriate.",
+      "fix": "Simplify sentences like 'Das stand nicht in der Aufgabe' to 'Das war nicht in der Aufgabe' and replace 'das ist nicht logisch' with more concrete A2 phrasing like 'aber ich möchte spielen!' or remove abstract argumentation entirely."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The language uses simple present and perfect tenses, basic vocabulary, short sentences with occasional subordinate clauses (du solltest, Es war), and everyday school context appropriate for A2 learners.",
+      "fix": ""
+    }
+  },
+  "gen-a2-hund-wurst-f4add4": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The narrative uses multiple perfect tense constructions and sophisticated colloquialisms ('schneller als der Blitz', 'gar nichts', 'einfach nur') that exceed typical A2 complexity; most sentences are appropriate for A2, but the overall piece pushes toward B1.",
+      "fix": "Simplify by: (1) reducing perfect tense usage—replace 'hat er nichts gemacht' with 'er macht nichts', (2) remove idioms like 'schneller als der Blitz' and replace with 'sehr schnell', (3) shorten some compound narratives, (4) keep direct commands ('Sitz!', 'Platz!') and basic past events but use simpler constructions like 'Er macht das nicht' instead of 'er ist einfach nur spaziert'."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2 (mostly A1)",
+      "reason": "The vocabulary and sentence structures are very simple and repetitive, mostly A1 level, with minimal use of complex constructions expected at A2.",
+      "fix": "Add more varied sentence structures, include subordinate clauses (z.B. 'Wenn ich „Sitz“ sage...'), use more descriptive vocabulary (z.B. 'gehorsam', 'reagiert'), or include conditional/comparative elements (z.B. 'Obwohl ich Deutsch spreche, versteht er mich nicht, aber...') to reach solid A2."
+    }
+  },
+  "gen-a2-joghurt-wg-c1a339": {
+    "first": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The dialogue uses appropriate A2 vocabulary (Joghurt, Löffel, Zimmer), simple past tense (war, warst, kam, ging, schlief), present perfect (habe gegessen, bin gekommen, habe geschlafen), and natural conversational structures with manageable sentence lengths and straightforward temporal references.",
+      "fix": null
+    }
+  },
+  "gen-a2-katze-homeoffice-fa95d2": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text uses complex sentence structures with multiple clauses, sophisticated vocabulary (zufällig, beendet, Stumm-Button), and narrative complexity that exceed A2 requirements.",
+      "fix": "Simplify by using shorter sentences with 'und' instead of complex constructions: 'Markus sitzt im Homeoffice. Er hat eine lange Videokonferenz. Die Katze springt auf den Schreibtisch. Sie läuft über die Tastatur. Der Chef kann nicht mehr sprechen.' Replace 'zufällig' with 'versehentlich' or just remove it. Use simpler verbs like 'macht das Meeting kaputt' instead of 'beendet das ganze Meeting.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The text is mostly appropriate for A2, but some elements (complex causality with 'versehentlich', sophisticated vocabulary like 'beendet', and the ironic conclusion) push toward B1.",
+      "fix": "Simplify sentence 4 to 'Die Katze drückt viele Tasten und das Meeting endet.' and replace 'versehentlich' with 'by accident' or omit it; replace 'beendet' with 'endet'; simplify the final sentence to 'Der Chef schreibt: Die Katze ist jetzt immer bei den Konferenzen dabei!' to avoid irony."
+    }
+  },
+  "gen-a2-kekse-zug-4255b6": {
+    "first": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary, sentence structures, tenses (mostly present and perfect), and narrative complexity are well-suited to A2 learners, with simple past contexts and straightforward chronological storytelling.",
+      "fix": ""
+    }
+  },
+  "gen-a2-kuchen-nachbar-bcf2ff": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text uses complex sentence structures with multiple subordinate clauses, sophisticated vocabulary (speziell, Experiment, Nachbarschaft), and abstract concepts that exceed typical A2 requirements.",
+      "fix": "Simplify by using shorter sentences, reducing subordinate clauses, replacing 'speziell' with 'besonders', removing abstract humor, and using more basic vocabulary: 'Meine neue Nachbarin hat mir heute einen Kuchen gebracht. Ich war sehr überrascht. Sie hat gesagt, dass sie mich kennenlernen möchte. Ich habe ein großes Stück genommen. Nach dem ersten Bissen habe ich gemerkt: Der Kuchen schmeckt sehr salzig! Aber ich wollte nicht unhöflich sein. Ich habe gelächelt und gesagt: Das ist ja sehr interessant! Am nächsten Morgen hat sie geklopft und mir den sauberen Teller zurückgebracht.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text uses sophisticated vocabulary (überrascht, darum, gemerkt, unhöflich, besonders interessant, Zettel), complex sentence structures with subordinate clauses, and a nuanced narrative tone that exceeds A2 requirements.",
+      "fix": "Simplify to: use basic adjectives (schön, gut, traurig), avoid 'darum' (use 'weil' or 'deshalb'), replace 'gemerkt' with 'gesehen', remove 'unhöflich' and 'besonders', and shorten sentences to 1-2 clauses per sentence."
+    }
+  },
+  "gen-a2-navi-kuehe-7e0d3e": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The text is predominantly A2-appropriate, but contains some B1 elements like 'schmäler' (comparative adjective), the passive construction 'wird immer kleiner', and the abstract notion of the GPS being 'proud', which exceeds typical A2 vocabulary and conceptual complexity.",
+      "fix": "Replace 'wird immer kleiner und schmäler' with 'ist immer kleiner', simplify 'Das Navi macht einen Ton und sagt ganz stolz' to 'Das Navi sagt: Ziel erreicht', and use more concrete A2 vocabulary and shorter sentences throughout."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate for A2, but several use subordinate clauses and sophisticated structures that push toward B1 level.",
+      "fix": "Simplify sentences 3, 6, and 8: (3) 'Die Straße ist sehr klein. Nur ein Auto passt hier.' (6) 'Das Auto muss weiterfahren. Das Navi sagt immer noch: Fahren Sie geradeaus.' (8) 'Das Navi sagt: Sie haben Ihr Ziel erreicht.' (remove 'stolz' or use simpler construction like 'Das Navi ist stolz')."
+    }
+  },
+  "gen-a2-neunzig-kerzen-37d745": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text uses complex sentence structures, subordinate clauses, and vocabulary (Rauchmelder, herzerwärmend, Atemzug) that exceed A2 level.",
+      "fix": "Simplify by: using shorter sentences (break up complex structures), replacing 'herzerwärmend' with 'schön', using 'Loch' instead of 'Rauchmelder', and reducing subordinate clauses. Example: 'Die Enkelin zündet alle Kerzen an. Dann wird es dunkel. Es gibt zu viel Rauch. Der Rauchmelder piept.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The text is mostly A2 but contains some B1 elements: 'Rauchmelder' (compound noun requiring more advanced vocabulary), the causal clause 'dass man den Kuchen nicht mehr sieht' (complex structure), and 'nimmt einen tiefen Atemzug' (more sophisticated phrasing) push slightly above A2.",
+      "fix": "Simplify to: 'Es gibt so viel Rauch, dass man den Kuchen nicht sieht.' Replace 'nimmt einen tiefen Atemzug' with 'atmet tief ein' and 'Rauchmelder' with 'Feuermelder' or just 'der Alarm' for more natural A2 usage."
+    }
+  },
+  "gen-a2-nur-bahnhof-2fc464": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The first sentence contains complex technical vocabulary (Steuererklärung, Formular, addierst, multiplizierst, Faktor, Anlage) and compound structures that exceed A2 requirements; the idiomatic expression 'nur Bahnhof verstehen' is also too advanced.",
+      "fix": "Replace the technical explanation with simpler content: 'Also, du machst zuerst deine Hausaufgaben, dann...'; keep the dialogue about the idiom but use simpler vocabulary and shorter sentences throughout."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The dialogue contains several B1 elements: complex sentence structures with multiple clauses connected by 'und', 'dann', 'danach'; abstract concepts like explaining idioms and cultural references; and sophisticated vocabulary ('Sprichwort', 'genau', 'einfach so').",
+      "fix": "Simplify by: (1) breaking up long sentences (e.g., 'du machst zuerst deine Hausaufgaben' as separate sentence), (2) reducing clause complexity, (3) removing the extended explanation about the proverb origin, (4) using simpler vocabulary and more repetition typical of A2 dialogues."
+    }
+  },
+  "gen-a2-oma-nachricht-f1bb08": {
+    "first": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The dialogue uses simple present tense, imperative forms, basic vocabulary, short sentences, and natural conversational structures appropriate for A2 learners, with only occasional subordinate clauses and no complex grammatical structures.",
+      "fix": null
+    }
+  },
+  "gen-a2-plastikblumen-c8502a": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The dialogue uses complex sentence structures, subordinate clauses with 'dass', past participles in complex contexts, and abstract humor that exceed A2 expectations.",
+      "fix": "Simplify by removing subordinate clauses (e.g., 'Vielen Dank, dass Sie meine Blumen gegossen haben' → 'Danke, Sie haben meine Blumen gegossen'), use simpler past tense forms, reduce vocabulary complexity ('merkwürdig', 'überlebt'), and shorten sentences overall. Example: 'Das freut mich! Sind die Blumen auch gewachsen?' instead of 'Das freut mich! Und wie geht es ihnen – sind sie auch gewachsen?'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The dialogue contains natural A2 elements but includes some B1 features: the subjunctive 'das seien' is typically B1, and the overall narrative complexity with the punchline structure exceeds typical A2 speaking tasks.",
+      "fix": "Replace 'das seien echte Blumen' with 'das sind echte Blumen' and simplify the final exchanges; alternatively, shorten the dialogue and remove the ironic twist that requires more sophisticated pragmatic understanding."
+    }
+  },
+  "gen-a2-smart-speaker-596734": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text uses complex sentence structures with multiple clauses, subordinate clauses (weil, doch), and sophisticated vocabulary (intelligenten, Lichterketten, verstanden) that exceed A2 requirements.",
+      "fix": "Simplify by: (1) shortening sentences and reducing embedded clauses, (2) replacing 'intelligenten' with 'smarten' or 'neuen', (3) breaking up complex sentences like 'Der nächste Tag ist noch schlimmer: Der Vater möchte die Musik leiser machen...' into 'Am nächsten Tag ist alles schlimmer. Der Vater möchte die Musik leiser machen.', (4) replacing 'Lichterketten' with 'Lichter', (5) simplifying the final sentence structure."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary, simple past tense, compound sentences with 'und'/'aber', and concrete narrative about a relatable everyday situation all align well with A2 level expectations.",
+      "fix": null
+    }
+  },
+  "gen-a2-tomaten-augen-ba13cf": {
+    "first": {
+      "matches": true,
+      "level": "A2",
+      "reason": "The vocabulary, sentence structures, present tense usage, and conversational context are all appropriate for A2, with natural dialogue, simple clauses, and accessible everyday expressions including the idiomatic phrase 'Tomaten auf den Augen'."
+    }
+  },
+  "gen-a2-wecker-sonntag-0b2c34": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text uses advanced structures like subjunctive ('hätte einfach noch schlafen können'), complex subordinate clauses ('weil er auf keinen Fall zu spät kommen will'), and sophisticated vocabulary ('mit großer Sorgfalt', 'Bürogebäude') that exceed A2 requirements.",
+      "fix": "Simplify to: shorter sentences, remove subjunctive mood, use basic past tense (er hat geschlafen), reduce subordinate clauses, replace 'mit großer Sorgfalt' with 'sehr sorgfältig', and use simpler vocabulary like 'Büro' instead of 'Bürogebäude'."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text contains several B1 features: complex sentence structures with multiple clauses, abstract concepts (der erste Eindruck, pünktlich), past participles in complex contexts, and narrative complexity that exceeds typical A2 production.",
+      "fix": "Simplify by: (1) breaking longer sentences into shorter ones, (2) removing subordinate clauses like 'weil der erste Eindruck wichtig ist' or replacing with simpler structures, (3) using more present tense and fewer perfect tense constructions, (4) replacing 'sorgfältig' and 'Nachbar' with simpler vocabulary, (5) shortening the narrative to fewer, more straightforward sentences."
+    }
+  },
+  "gen-a2-wetter-app-c99a3b": {
+    "first": {
+      "matches": false,
+      "level": "A1-A2 (mostly A1)",
+      "reason": "While vocabulary is accessible, the dialogue relies heavily on repetition of 'aktualisiere' and simple present tense; it lacks the variety of structures, some subordinate clauses, and modal verb usage expected at solid A2 level.",
+      "fix": "Introduce more A2 features: add modal verbs (könnte, sollte), include subordinate clauses (weil, wenn, obwohl), vary sentence structures, and use past tense (hat geregnet) alongside present; e.g., 'Ich glaube, die App funktioniert nicht richtig, weil sie das Wetter nicht korrekt anzeigt' or 'Du solltest die App löschen und neu installieren.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Mostly A2, but 'Das kann nicht sein, weil die App immer richtig ist' and 'Vielleicht hat die App ein Problem. Du könntest sie löschen' use conditional mood (Konjunktiv II) and subordinate clause complexity that slightly exceeds A2.",
+      "fix": "Replace 'Das kann nicht sein, weil die App immer richtig ist' with 'Das ist nicht möglich! Die App ist doch immer richtig!' and 'Du könntest sie löschen' with 'Du kannst sie löschen' to stay within typical A2 structures."
+    }
+  },
+  "gen-a2-ziege-selfie-a3d09e": {
+    "first": {
+      "matches": false,
+      "level": "B1",
+      "reason": "The text uses complex sentence structures, subordinate clauses, and sophisticated vocabulary (e.g., 'überall hin', 'einziger Weg') that exceed A2 requirements.",
+      "fix": "Simplify by using shorter sentences with 'und' instead of complex subordinate clauses, replace 'überall hin' with 'überall', remove the final two sentences or simplify them significantly, and use more basic vocabulary overall."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "Most sentences are appropriate A2, but 'merke ich, dass die Ziege meine Wanderkarte gegessen hat' uses complex subordinate clause with perfect tense in a way that feels slightly advanced for A2.",
+      "fix": "Simplify to: 'Aber dann sehe ich: Die Ziege hat meine Wanderkarte gegessen!' or use simpler construction like 'Ich merke, die Ziege aß meine Wanderkarte' (though past tense is less typical A2). Overall, the narrative is mostly solid A2—just watch subordinate clauses with perfect tense combinations."
+    }
+  },
+  "gen-a2-zimmer-meerblick-bfd07e": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The final sentence contains sophisticated humor and conditional logic ('immer sonnig und nie regnerisch') that exceeds typical A2 expression, plus the overall dialogue flow becomes somewhat abstract in its reasoning.",
+      "fix": "Simplify the last response to: 'Aber das Foto ist immer schön!' or 'Aber im Foto scheint immer die Sonne!' to maintain A2-level vocabulary and straightforward reasoning."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A2-B1",
+      "reason": "The dialogue mixes A2 basics with B1 elements; the humor and sarcasm ('Das Foto ist immer schön!') plus the word 'dasselbe' push slightly beyond A2, though most sentences are appropriate.",
+      "fix": "Replace 'dasselbe' with 'das gleiche' (more common at A2); simplify the ironic final line to something more literal like 'Das ist sehr praktisch!' to keep the register consistently A2."
+    }
+  },
+  "gen-b1-aufzug-chef-225593": {
+    "first": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The narrative is well-structured and mostly appropriate for B1, but contains some elements that exceed B1 expectations (complex subordinate clauses, sophisticated vocabulary like 'vertraute mir an', 'erkannte mich sofort'), making it slightly advanced for the level.",
+      "fix": "Simplify some constructions: replace 'die ständig ihre Bewerbungsunterlagen überprüfte' with 'die überprüfte ihre Unterlagen'; use 'sagte mir' instead of 'vertraute mir an'; simplify 'erkannte mich sofort' to 'erkannte mich' or 'sah mich'; shorten some complex sentences to make the language more naturally B1."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B2",
+      "reason": "The language is slightly above B1, particularly with subjunctive constructions ('obwohl ich das nicht hätte sagen sollen'), complex subordinate clauses, and some sophisticated vocabulary and narrative flow.",
+      "fix": "Simplify sentence 4 to 'obwohl ich das nicht hätte sagen sollen' → 'obwohl ich das vielleicht nicht sagen sollte'; use simpler connectors; reduce narrative complexity by shortening some sentences or using more straightforward constructions."
+    }
+  },
+  "gen-b1-baer-aufbinden-2a2f42": {
+    "first": {
+      "matches": false,
+      "level": "A2-B1 (mostly A2)",
+      "reason": "While the dialogue contains some B1 elements (past participles, modal constructions), the vocabulary is predominantly A2 level with simple sentences and minimal complex structures; the abstractness of 'einen Bären aufbinden' is appropriate, but overall the linguistic complexity falls short of consistent B1 performance.",
+      "fix": "Increase sentence complexity with more subordinate clauses (z.B. 'Obwohl es verrückt klingt...'), use more varied tenses (Plusquamperfekt), include more B1 vocabulary (z.B. 'glaubwürdig', 'skeptisch', 'täuschen'), and add conditional or subjunctive constructions (z.B. 'Wenn ich dir das erzählt hätte, würdest du mir glauben?')."
+    },
+    "retry": {
+      "matches": false,
+      "level": "B1-B2",
+      "reason": "The dialogue is mostly appropriate for B1, but contains several B2-level features including complex conditional constructions (Wenn du mir das nicht erzählt hättest, würde ich...), advanced idiomatic expressions (einen Bären aufbinden, du Schaf), and sophisticated narrative structures that exceed typical B1 complexity.",
+      "fix": "Simplify the conditional clause to 'Wenn du mir das nicht gesagt hättest, würde ich denken...' or use simpler past tense; replace 'du Schaf' with a more neutral expression; reduce the number of subordinate clauses in single sentences to match B1 sentence structure norms."
+    }
+  },
+  "gen-b1-blind-date-cafe-db4283": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The dialogue uses appropriate B1 vocabulary (erkennen, aktuell, ehrlich), present perfect tense, conditional structures (Das könnte...), and natural conversational exchanges with varying sentence complexity, all suitable for B1 learners.",
+      "fix": null
+    }
+  },
+  "gen-b1-friseur-kuerzer-46fb33": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The dialogue uses appropriate B1 vocabulary (Urlaub, Strand, Mode, Trinkgeld), mix of simple and compound sentences, conditional mood (hätte gerne, hätte bleiben können), past tense, and natural conversational exchanges with some humor and social nuance.",
+      "fix": ""
+    }
+  },
+  "gen-b1-gartenzwerg-30dd92": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The text uses appropriate B1 vocabulary, varied sentence structures with subordinate clauses, conditional and subjunctive forms (hätte gedacht, obwohl), and maintains narrative coherence with natural progression and mild abstractness suitable for the level.",
+      "fix": ""
+    }
+  },
+  "gen-b1-hahn-sonntag-e8bd9a": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The text uses appropriate B1 vocabulary, varied sentence structures with subordinate clauses (obwohl, denn, aber), past tense narration, conditional constructions (hätte...können, würde), and maintains natural, coherent storytelling throughout.",
+      "fix": null
+    }
+  },
+  "gen-b1-mini-sofa-336c24": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary, sentence structures with subordinate clauses, past tenses, and narrative complexity are appropriate for B1, though some sentences approach B2 level in sophistication.",
+      "fix": ""
+    }
+  },
+  "gen-b1-pullover-reklamation-87e664": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The dialogue uses appropriate B1 vocabulary (schrumpft, Etikett, ärgerlich), simple past and present tenses naturally, straightforward sentence structures with occasional subordinate clauses (Bei wie vielen Grad haben Sie ihn gewaschen?), and practical, concrete scenarios typical of B1 spoken German.",
+      "fix": null
+    }
+  },
+  "gen-b1-schluessel-fenster-29a3d5": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The text uses appropriate B1 vocabulary (Wohnungstür, Schlüssel, Nachbarin, peinlich), varied sentence structures with subordinate clauses (Weil, obwohl, damit, Als), past tenses (Präteritum and Perfekt), and maintains a coherent narrative with realistic situational language.",
+      "fix": ""
+    }
+  },
+  "gen-b1-seltsames-interview-dce12d": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The vocabulary, sentence structures, use of conditional clauses (wenn das Gespräch so lange dauert), past participles, and conversational tone with humor are appropriate for B1 level, demonstrating good command of present and past tenses while maintaining natural, idiomatic German dialogue."
+    }
+  },
+  "gen-b1-socken-raetsel-f63071": {
+    "first": {
+      "matches": true,
+      "level": "B1",
+      "reason": "The text uses appropriate B1 vocabulary, varied sentence structures with subordinate clauses, past tenses (Präteritum and Perfekt), and maintains natural, coherent narration throughout a humorous anecdote.",
+      "fix": ""
+    }
+  }
+}

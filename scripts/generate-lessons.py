@@ -10,8 +10,8 @@ Generate new AI-written speaking lessons from a plan, with Polly audio.
 
 Input data/lessons/<batch>/plan.json: a list of
   {id, title, englishTitle, topic, cefr, difficulty, tone, voiceId, brief}
-A dialog lesson adds {format: "dialog", stage: "A1.1"|"A1.2", register, lines: [min, max],
-  cast: [{name, role, voice}]}: one segment per line, each with its speaker, spoken by that
+A dialog lesson adds {format: "dialog", register, lines: [min, max], cast: [{name, role, voice}]}
+  and, for A1, stage: "A1.1"|"A1.2" (other levels use the CEFR level guide): one segment per line, each with its speaker, spoken by that
   speaker's voice.
 
 Steps per lesson:
@@ -80,6 +80,7 @@ Rules:
 - 6 to 10 natural, idiomatic sentences that a native speaker would really say or write in
   this situation, forming one coherent text. Each sentence must make sense when spoken alone.
 - No real, identifiable living person by name. No numbers written as digits; write them as words.
+- Mark direct speech with German quotation marks „…“, never with straight double quotes.
 - For each sentence give a natural English translation.
 {feedback}
 Reply with JSON only:
@@ -99,11 +100,12 @@ REGISTER = {
     "Sie→du": "they start with Sie; in the middle one speaker offers du, and from then on both say du.",
 }
 
-DIALOG_PROMPT = """Write an everyday German dialog for a beginners' textbook at level {stage}
+DIALOG_PROMPT = """Write an everyday German dialog for a German textbook at level {stage}
 (like the dialogs in Menschen, Netzwerk or Schritte).
 
 Title: {title}
 Situation: {brief}
+Tone: {tone}
 Speakers: {cast}
 Register: {register}
 Language at {stage}: {guide}
@@ -125,7 +127,8 @@ Reply with JSON only:
 PROOFREAD_PROMPT = """You are a strict German proofreader. Fix every grammar, spelling, case, article,
 conjugation, word-order and idiom error in these German sentences, and make any unnatural phrase
 sound like a native speaker. Keep the meaning, the level of difficulty and the number of sentences.
-Keep the register (du or Sie) of each sentence. Write numbers as words. Update the English
+Keep the register (du or Sie) of each sentence. Write numbers as words. Keep German quotation
+marks „…“ for direct speech. Update the English
 translation if the German changed.
 Reply with JSON only, same shape: {"sentences": [{"de": "...", "en": "..."}]}
 
@@ -159,7 +162,8 @@ def claude(rt, prompt, max_tokens=4000):
         try:
             resp = rt.invoke_model(modelId=MODEL, body=json.dumps(body))
             text = json.loads(resp["body"].read())["content"][0]["text"]
-            return json.loads(text[text.index("{"):text.rindex("}") + 1])
+            text = re.sub(r'„([^"„“]*)"', r"„\1“", text[text.index("{"):text.rindex("}") + 1])
+            return json.loads(text)
         except rt.exceptions.ThrottlingException:
             time.sleep(5 * (attempt + 1))
         except ValueError:
@@ -169,8 +173,10 @@ def claude(rt, prompt, max_tokens=4000):
 
 def dialog_prompt(item, feedback):
     lo, hi = item["lines"]
+    stage = item.get("stage", item["cefr"])
     return DIALOG_PROMPT.format(
-        stage=item["stage"], title=item["title"], brief=item["brief"], guide=STAGE_GUIDE[item["stage"]],
+        stage=stage, title=item["title"], brief=item["brief"], tone=item.get("tone", "conversational"),
+        guide=STAGE_GUIDE.get(stage) or LEVEL_GUIDE[item["cefr"]],
         cast="; ".join(f"{c['name']} ({c['role']})" for c in item["cast"]),
         register=REGISTER[item["register"]], lo=lo, hi=hi,
         feedback=f"- A reviewer asked for this change to the last draft: {feedback}\n" if feedback else "")
@@ -318,7 +324,8 @@ def build_lesson(rt, polly, item, feedback=""):
         "totalSegments": len(segments), "maxScore": sum(len(s["germanText"]) for s in segments),
         "durationSec": round(sum(s["endTime"] for s in segments) / 1000),
         "createdAt": now,
-        **({"stage": item["stage"], "register": item["register"]} if item.get("format") == "dialog" else {}),
+        **({"register": item["register"]} if item.get("format") == "dialog" else {}),
+        **({"stage": item["stage"]} if item.get("stage") else {}),
     }
     print(f"  made {item['id']}: {len(segments)} sentences, {meta['durationSec']} s ({item['voiceId']})")
     return {"meta": meta, "segments": segments}

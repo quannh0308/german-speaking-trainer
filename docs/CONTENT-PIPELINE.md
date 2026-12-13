@@ -59,7 +59,7 @@ Each batch lives in `data/lessons/<batch>/` (kept in git):
 5. **Upload:** `scripts/sync-media.py` (run by a person).
 
 **Dialog lessons.** A plan entry with `format: "dialog"` also has `stage` (`A1.1` or
-`A1.2`), `register` (`Sie`, `du`, `du/Sie` or `Sie→du`), `lines` (`[10, 16]`) and `cast`
+`A1.2`; A2 and higher dialogs leave it out and use the CEFR level guide), `register` (`Sie`, `du`, `du/Sie` or `Sie→du`), `lines` (`[10, 16]`) and `cast`
 (two fictional speakers, each with a `name`, a `role` and a Polly `voice`). Claude writes
 one line per turn in that register; each line is one segment with a `speaker` and a
 `voiceId`, spoken by that speaker's voice (Vicki for the woman, Daniel for the man). The
@@ -74,6 +74,7 @@ whose files exist. `migrate-restore.py` runs it for every batch after the speech
 | `b1-c2-2026-12` | 40: 4 B1, 15 B2, 15 C1, 6 C2 (work, housing, health, media, climate, money, culture, history, relationships, AI, travel problems, debate) |
 | `a2-b1-2026-12-b` | 50: 22 A2, 18 B1, 10 C2 (everyday life in Germany: doctor, pharmacy, Bürgeramt, bank, phone contract, flat, neighbours, Kita and school, Pfand, train, bike, weather, holidays, sports club, office, sick note, post, restaurant, tradesmen; C2: feuilleton, cabaret, legal, science, editorial, essay, debate, literary, economics, ironic interview) |
 | `a1-conversations-2026-12` | 31 dialogs, topic `conversations` ("Alltagsgespräche"), 10-16 lines each: 15 A1.1 (greetings Sie and du, names and spelling, origin and languages, age and birthday, jobs, family, hobbies, phone number, time and appointments, bakery, supermarket, market, café, flat) and 16 A1.2 (school, restaurant, doctor, pharmacy, first day at work, chores at home, the way, train station, hotel, clothes, weather, invitation, phone, post office, Bürgeramt, birthday party) |
+| `fun-2026-12` | 40, topic `fun` ("Spaß & Geschichten"): 20 funny short stories, 6-10 sentences, one narrator (4 A1, 10 A2, 6 B1: mishaps with a punchline, a clever twist, animals, a small mystery) and 20 funny dialogs, 6-12 lines (4 A1, 11 A2, 5 B1: a confusing bakery order, a wrong number, a literal ticket machine, a grandma learning to text, homework logic, idioms such as *Ich verstehe nur Bahnhof*, *Tomaten auf den Augen haben* and *einen Bären aufbinden*) |
 
 ## External Content Import
 

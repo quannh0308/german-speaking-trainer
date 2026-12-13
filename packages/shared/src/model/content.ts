@@ -1,4 +1,4 @@
-export const TOPICS = ['political', 'science', 'daily', 'travel', 'food', 'sports', 'culture', 'technology', 'speeches', 'conversations'] as const;
+export const TOPICS = ['political', 'science', 'daily', 'travel', 'food', 'sports', 'culture', 'technology', 'speeches', 'conversations', 'fun'] as const;
 export type Topic = (typeof TOPICS)[number];
 
 export const DIFFICULTY_LEVELS = ['beginner', 'intermediate', 'advanced'] as const;

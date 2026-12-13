@@ -88,7 +88,8 @@ def lesson_rows():
         if r["sk"] == "META":
             lessons[cid][0] = r
         elif str(r["sk"]).startswith("SEG#"):
-            segs.append((int(r["sk"][4:]), r.get("germanText") or r.get("text") or ""))
+            text = r.get("germanText") or r.get("text") or ""
+            segs.append((int(r["sk"][4:]), f"{r['speaker']}: {text}" if r.get("speaker") else text))
     return {c: (m, [t for _, t in sorted(s)]) for c, (m, s) in lessons.items() if m}
 
 
@@ -124,6 +125,8 @@ SCENE_INSTRUCTIONS = (
     "words>\", ...]}} with exactly {n} scenes, in order. Each scene must make the sentence's "
     "meaning visible; turn abstract sentences into a concrete moment. Never show a real, identifiable "
     "person (politicians, celebrities) or violence: use anonymous people, places and peaceful symbols. "
+    "In a dialog each sentence starts with its speaker's name: put every speaker in the cast line as "
+    "the person the name and lines suggest (Frau is a woman, Herr is a man, a machine is a machine). "
     "No text, letters or "
     "signs in any picture.\n\nLesson: {title}\nCover idea: {cover}\nSentences:\n{sentences}"
 )
