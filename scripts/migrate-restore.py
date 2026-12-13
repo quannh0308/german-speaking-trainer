@@ -183,6 +183,16 @@ def restore_speeches():
                         folder.parent.name, "--publish"], check=True)
 
 
+def restore_fairytales():
+    """Grimm fairy-tale lessons live only in git; each tale's lessons.json holds every row,
+    and import-fairytale.py --publish writes them (no Bedrock, no Polly)."""
+    import subprocess
+
+    for folder in sorted((ROOT / "data" / "fairytales").glob("*/lessons.json")):
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "import-fairytale.py"),
+                        folder.parent.name, "--publish"], check=True)
+
+
 def restore_generated_lessons():
     """AI-generated lessons may be newer than migration-export/; each batch's lessons.json
     holds every row, and generate-lessons.py --publish writes them (no Bedrock, no Polly)."""
@@ -264,6 +274,8 @@ def main():
         sys.exit(1)
     print("\nRestoring real-speech lessons from git (data/speeches)...")
     restore_speeches()
+    print("\nRestoring Grimm fairy-tale lessons from git (data/fairytales)...")
+    restore_fairytales()
     print("\nRestoring AI-generated lessons from git (data/lessons)...")
     restore_generated_lessons()
     print("\nRestoring CEFR levels and durations from git (data/cefr.json)...")

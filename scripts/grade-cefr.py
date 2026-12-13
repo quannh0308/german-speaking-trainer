@@ -5,6 +5,7 @@ Grade every speaking lesson with a CEFR level and keep the result in git.
   python3 scripts/grade-cefr.py            # grade lessons missing from data/cefr.json, then publish
   python3 scripts/grade-cefr.py --dry-run  # grade only, no DynamoDB writes
   python3 scripts/grade-cefr.py --publish  # only write cefr + durationSec from data/cefr.json (no Bedrock)
+  python3 scripts/grade-cefr.py <id> ...   # grade only these lessons (if missing), then publish
 
 Claude Haiku 4.5 reads the title and every sentence and answers {cefr, reason}. The
 level is clamped to the band of the lesson's difficulty (beginner A1-A2, intermediate
@@ -120,10 +121,10 @@ def save(results):
     OUT.write_text(json.dumps(dict(sorted(results.items())), indent=2, ensure_ascii=False) + "\n")
 
 
-def run_grading():
+def run_grading(only=None):
     results = json.loads(OUT.read_text()) if OUT.exists() else {}
     all_lessons = lessons()
-    todo = [c for c in all_lessons if c not in results]
+    todo = [c for c in all_lessons if c not in results and (not only or c in only)]
     print(f"lessons: {len(all_lessons)}, already graded: {len(all_lessons) - len(todo)}, to grade: {len(todo)}")
     rt = boto3.client("bedrock-runtime", region_name=REGION)
     lock = threading.Lock()
@@ -172,9 +173,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--publish", action="store_true", help="only write data/cefr.json to DynamoDB")
     ap.add_argument("--dry-run", action="store_true", help="grade only, no DynamoDB writes")
+    ap.add_argument("ids", nargs="*", help="grade only these content ids")
     args = ap.parse_args()
     if not args.publish:
-        run_grading()
+        run_grading(set(args.ids))
     if not args.dry_run:
         publish()
 

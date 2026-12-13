@@ -1,0 +1,8165 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+   "sk": "META",
+   "id": "grimm-bremer-stadtmusikanten-01",
+   "title": "Die Bremer Stadtmusikanten · Teil 1/5",
+   "englishTitle": "The Town Musicians of Bremen (Brothers Grimm, 1857) · Part 1/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Die_Bremer_Stadtmusikanten_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1209,
+   "durationSec": 68,
+   "createdAt": "2026-12-13T18:07:01.000Z",
+   "series": {
+    "id": "grimm-bremer-stadtmusikanten",
+    "title": "Die Bremer Stadtmusikanten",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 1,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Es hatte ein Mann einen Esel, der schon lange Jahre die Säcke unverdrossen zur Mühle getragen hatte,",
+    "englishTranslation": "There was a man who had a donkey that for many long years had faithfully carried sacks to the mill,",
+    "startTime": 0,
+    "endTime": 5568,
+    "words": [
+     {
+      "german": "Es",
+      "english": "It",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel,",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lange",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahre",
+      "english": "years",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Säcke",
+      "english": "sacks",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unverdrossen",
+      "english": "faithfully",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mühle",
+      "english": "mill",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "getragen",
+      "english": "carried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "dessen Kräfte aber nun zu Ende gingen, so dass er zur Arbeit immer untauglicher ward.",
+    "englishTranslation": "but now his strength was failing, so that he became less and less fit for work.",
+    "startTime": 0,
+    "endTime": 4776,
+    "words": [
+     {
+      "german": "dessen",
+      "english": "whose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kräfte",
+      "english": "strength",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ende",
+      "english": "end",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gingen,",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Arbeit",
+      "english": "work",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "ever",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "untauglicher",
+      "english": "unsuitable",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward.",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Da dachte der Herr daran, ihn aus dem Futter zu schaffen, aber der Esel merkte dass kein guter Wind wehte,",
+    "englishTranslation": "Then the master thought about getting rid of him, but the donkey noticed that no good wind was blowing for him,",
+    "startTime": 0,
+    "endTime": 5784,
+    "words": [
+     {
+      "german": "Da",
+      "english": "Then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herr",
+      "english": "master",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daran,",
+      "english": "about it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "out of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Futter",
+      "english": "feed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schaffen,",
+      "english": "dispose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "merkte",
+      "english": "noticed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kein",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "guter",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wind",
+      "english": "wind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wehte,",
+      "english": "blew",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "lief fort und machte sich auf den Weg nach Bremen: dort, meinte er, könnte er ja Stadtmusikant werden.",
+    "englishTranslation": "so he ran away and set off on the road to Bremen: there, he thought, he could become a town musician.",
+    "startTime": 0,
+    "endTime": 5880,
+    "words": [
+     {
+      "german": "lief",
+      "english": "ran",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort",
+      "english": "away",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weg",
+      "english": "way",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "toward",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bremen:",
+      "english": "Bremen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dort,",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meinte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er,",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "könnte",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ja",
+      "english": "perhaps",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stadtmusikant",
+      "english": "town musician",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden.",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Als er ein Weilchen fortgegangen war, fand er einen Jagdhund auf dem Wege liegen,",
+    "englishTranslation": "When he had gone on for a while, he found a hunting dog lying on the path,",
+    "startTime": 0,
+    "endTime": 4320,
+    "words": [
+     {
+      "german": "Als",
+      "english": "When",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weilchen",
+      "english": "while",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fortgegangen",
+      "english": "gone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fand",
+      "english": "found",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jagdhund",
+      "english": "hunting dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wege",
+      "english": "path",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liegen,",
+      "english": "lying",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "der jappte wie einer, der sich müde gelaufen hat.",
+    "englishTranslation": "who was panting like someone who had tired himself out running.",
+    "startTime": 0,
+    "endTime": 2592,
+    "words": [
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jappte",
+      "english": "panted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "like",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer,",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müde",
+      "english": "tired",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gelaufen",
+      "english": "run",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat.",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "„Nun, was jappst du so, Packan?“ fragte der Esel.",
+    "englishTranslation": "\"Well, why are you panting so, Packer?\" asked the donkey.",
+    "startTime": 0,
+    "endTime": 3504,
+    "words": [
+     {
+      "german": "„Nun,",
+      "english": "Now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jappst",
+      "english": "pant",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so,",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Packan?“",
+      "english": "Packman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fragte",
+      "english": "asked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel.",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "„Ach,“ sagte der Hund, „weil ich alt bin und jeden Tag schwächer werde, auch auf der Jagd nicht mehr fort kann,",
+    "englishTranslation": "\"Ah,\" said the dog, \"because I am old and grow weaker every day, and can no longer keep up with the hunt,",
+    "startTime": 0,
+    "endTime": 6384,
+    "words": [
+     {
+      "german": "„Ach,“",
+      "english": "Ah",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund,",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alt",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jeden",
+      "english": "every",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwächer",
+      "english": "weaker",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werde,",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jagd",
+      "english": "hunt",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "longer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann,",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "hat mich mein Herr wollen tot schlagen, da hab ich Reißaus genommen; aber womit soll ich nun mein Brot verdienen?“",
+    "englishTranslation": "my master wanted to beat me to death, so I ran away; but how am I to earn my bread now?\"",
+    "startTime": 0,
+    "endTime": 5904,
+    "words": [
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herr",
+      "english": "master",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollen",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tot",
+      "english": "dead",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlagen,",
+      "english": "beat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hab",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reißaus",
+      "english": "runaway",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "genommen;",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "womit",
+      "english": "with what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brot",
+      "english": "bread",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verdienen?“",
+      "english": "earn",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "„Weißt du was,“ sprach der Esel, „ich gehe nach Bremen und werde dort Stadtmusikant,",
+    "englishTranslation": "\"I'll tell you what,\" said the donkey, \"I am going to Bremen and will become a town musician there,",
+    "startTime": 0,
+    "endTime": 4944,
+    "words": [
+     {
+      "german": "„Weißt",
+      "english": "Do you know",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was,“",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel,",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehe",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bremen",
+      "english": "Bremen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werde",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dort",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stadtmusikant,",
+      "english": "town musician",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "geh mit und lass dich auch bei der Musik annehmen.",
+    "englishTranslation": "come with me and let yourself be taken on for the music too.",
+    "startTime": 0,
+    "endTime": 2544,
+    "words": [
+     {
+      "german": "geh",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lass",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "yourself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Musik",
+      "english": "music",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "annehmen.",
+      "english": "engage",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Ich spiele die Laute, und du schlägst die Pauken.“",
+    "englishTranslation": "I will play the lute, and you will beat the drums.\"",
+    "startTime": 0,
+    "endTime": 2784,
+    "words": [
+     {
+      "german": "Ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spiele",
+      "english": "play",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Laute,",
+      "english": "lute",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlägst",
+      "english": "strike",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pauken.“",
+      "english": "drums",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Der Hund wars zufrieden, und sie gingen weiter.",
+    "englishTranslation": "The dog was satisfied with this, and they went on together.",
+    "startTime": 0,
+    "endTime": 2568,
+    "words": [
+     {
+      "german": "Der",
+      "english": "The",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wars",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zufrieden,",
+      "english": "satisfied",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gingen",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter.",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Es dauerte nicht lange, so saß da eine Katze an dem Weg und machte ein Gesicht wie drei Tage Regenwetter.",
+    "englishTranslation": "It was not long before a cat was sitting on the path, looking like three days of rainy weather.",
+    "startTime": 0,
+    "endTime": 6000,
+    "words": [
+     {
+      "german": "Es",
+      "english": "It",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dauerte",
+      "english": "lasted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lange,",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weg",
+      "english": "path",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesicht",
+      "english": "face",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "like",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "drei",
+      "english": "three",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tage",
+      "english": "days",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Regenwetter.",
+      "english": "rainy weather",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-01",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "„Nun, was ist dir in die Quere gekommen, alter Bartputzer?“ sprach der Esel.",
+    "englishTranslation": "\"Well, what has gotten into you, old whisker-washer?\" said the donkey.",
+    "startTime": 0,
+    "endTime": 4704,
+    "words": [
+     {
+      "german": "„Nun,",
+      "english": "Now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Quere",
+      "english": "way",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekommen,",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alter",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bartputzer?“",
+      "english": "whisker-washer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel.",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+   "sk": "META",
+   "id": "grimm-bremer-stadtmusikanten-02",
+   "title": "Die Bremer Stadtmusikanten · Teil 2/5",
+   "englishTitle": "The Town Musicians of Bremen (Brothers Grimm, 1857) · Part 2/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Die_Bremer_Stadtmusikanten_%281857%29; modern spelling",
+   "totalSegments": 17,
+   "maxScore": 1412,
+   "durationSec": 77,
+   "createdAt": "2026-12-13T18:07:02.000Z",
+   "series": {
+    "id": "grimm-bremer-stadtmusikanten",
+    "title": "Die Bremer Stadtmusikanten",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 2,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„Wer kann da lustig sein, wenns einem an den Kragen geht,“ antwortete die Katze,",
+    "englishTranslation": "\"Who can be cheerful when it comes down to your neck?\" answered the cat,",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "„Wer",
+      "english": "Who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lustig",
+      "english": "cheerful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein,",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenns",
+      "english": "when to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kragen",
+      "english": "throat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geht,“",
+      "english": "goes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze,",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "„weil ich nun zu Jahren komme, meine Zähne stumpf werden, und ich lieber hinter dem Ofen sitze und spinne,",
+    "englishTranslation": "\"because now that I am getting old, my teeth are worn down, and I would rather sit behind the stove and spin",
+    "startTime": 0,
+    "endTime": 5976,
+    "words": [
+     {
+      "german": "„weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahren",
+      "english": "years",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "komme,",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meine",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zähne",
+      "english": "teeth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stumpf",
+      "english": "dull",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden,",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieber",
+      "english": "rather",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinter",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ofen",
+      "english": "stove",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sitze",
+      "english": "sit",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinne,",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "als nach Mäusen herum jage, hat mich meine Frau ersäufen wollen;",
+    "englishTranslation": "than chase after mice, my mistress wanted to drown me;",
+    "startTime": 0,
+    "endTime": 3888,
+    "words": [
+     {
+      "german": "als",
+      "english": "than",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mäusen",
+      "english": "mice",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herum",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jage,",
+      "english": "hunt",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meine",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "wife",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ersäufen",
+      "english": "drown",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollen;",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "ich habe mich zwar noch fortgemacht, aber nun ist guter Rat teuer: wo soll ich hin?“",
+    "englishTranslation": "I managed to escape, but now good advice is hard to come by: where should I go?\"",
+    "startTime": 0,
+    "endTime": 4824,
+    "words": [
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "myself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zwar",
+      "english": "indeed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fortgemacht,",
+      "english": "escaped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "guter",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rat",
+      "english": "counsel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "teuer:",
+      "english": "precious",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hin?“",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "„Geh mit uns nach Bremen, du verstehst dich doch auf die Nachtmusik, da kannst du ein Stadtmusikant werden.“",
+    "englishTranslation": "\"Come with us to Bremen, you surely know something about night music, there you can become a town musician.\"",
+    "startTime": 0,
+    "endTime": 5256,
+    "words": [
+     {
+      "german": "„Geh",
+      "english": "Go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "uns",
+      "english": "us",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bremen,",
+      "english": "Bremen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verstehst",
+      "english": "understand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "yourself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "indeed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nachtmusik,",
+      "english": "night music",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kannst",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stadtmusikant",
+      "english": "town musician",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden.“",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Die Katze hielt das für gut und ging mit.",
+    "englishTranslation": "The cat thought this was good and went along.",
+    "startTime": 0,
+    "endTime": 2112,
+    "words": [
+     {
+      "german": "Die",
+      "english": "The",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hielt",
+      "english": "held",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit.",
+      "english": "along",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Darauf kamen die drei Landesflüchtigen an einem Hof vorbei, da saß auf dem Tor der Haushahn und schrie aus Leibeskräften.",
+    "englishTranslation": "After that, the three refugees came past a farm, and on the gate sat the rooster screaming with all his might.",
+    "startTime": 0,
+    "endTime": 7104,
+    "words": [
+     {
+      "german": "Darauf",
+      "english": "Then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kamen",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "drei",
+      "english": "three",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Landesflüchtigen",
+      "english": "fugitives",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hof",
+      "english": "farm",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vorbei,",
+      "english": "past",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tor",
+      "english": "gate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haushahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schrie",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leibeskräften.",
+      "english": "all might",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "„Du schreist einem durch Mark und Bein,“ sprach der Esel, „was hast du vor?“",
+    "englishTranslation": "\"You are screaming right through my bones,\" said the donkey, \"what are you up to?\"",
+    "startTime": 0,
+    "endTime": 4056,
+    "words": [
+     {
+      "german": "„Du",
+      "english": "You",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schreist",
+      "english": "cry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "durch",
+      "english": "through",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mark",
+      "english": "marrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bein,“",
+      "english": "bone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel,",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor?“",
+      "english": "planned",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "„Da hab ich gut Wetter prophezeit,“ sprach der Hahn, „weil unserer lieben Frauen Tag ist,",
+    "englishTranslation": "\"I have been prophesying good weather,\" said the rooster, \"because it is Our Dear Lady's Day,",
+    "startTime": 0,
+    "endTime": 4824,
+    "words": [
+     {
+      "german": "„Da",
+      "english": "There",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hab",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wetter",
+      "english": "weather",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "prophezeit,“",
+      "english": "prophesied",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn,",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unserer",
+      "english": "our",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieben",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frauen",
+      "english": "Lady",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist,",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "wo sie dem Christkindlein die Hemdchen gewaschen hat und sie trocknen will; aber weil Morgen zum Sonntag Gäste kommen,",
+    "englishTranslation": "when she washed the Christ Child's little shirts and wants to dry them; but because guests are coming tomorrow for Sunday,",
+    "startTime": 0,
+    "endTime": 6072,
+    "words": [
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Christkindlein",
+      "english": "Christ child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hemdchen",
+      "english": "shirts",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewaschen",
+      "english": "washed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "them",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trocknen",
+      "english": "dry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will;",
+      "english": "wants",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen",
+      "english": "tomorrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sonntag",
+      "english": "Sunday",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gäste",
+      "english": "guests",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommen,",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "so hat die Hausfrau doch kein Erbarmen, und hat der Köchin gesagt sie wollte mich Morgen in der Suppe essen,",
+    "englishTranslation": "the mistress has no mercy, and has told the cook that she wants to eat me in soup tomorrow,",
+    "startTime": 0,
+    "endTime": 5472,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hausfrau",
+      "english": "housewife",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kein",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Erbarmen,",
+      "english": "mercy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Köchin",
+      "english": "cook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesagt",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen",
+      "english": "tomorrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Suppe",
+      "english": "soup",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "essen,",
+      "english": "eat",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "und da soll ich mir heut Abend den Kopf abschneiden lassen.",
+    "englishTranslation": "and so I am supposed to have my head cut off this evening.",
+    "startTime": 0,
+    "endTime": 2760,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "myself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heut",
+      "english": "today",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abend",
+      "english": "evening",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kopf",
+      "english": "head",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abschneiden",
+      "english": "cut off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassen.",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Nun schrei ich aus vollem Hals, so lang ich noch kann.“",
+    "englishTranslation": "Now I am screaming at the top of my lungs, as long as I still can.\"",
+    "startTime": 0,
+    "endTime": 3144,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "Now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schrei",
+      "english": "cry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vollem",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hals,",
+      "english": "throat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lang",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann.“",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "„Ei was, du Rotkopf,“ sagte der Esel, „zieh lieber mit uns fort, wir gehen nach Bremen,",
+    "englishTranslation": "\"Oh, come now, you red-head,\" said the donkey, \"come away with us instead, we are going to Bremen,",
+    "startTime": 0,
+    "endTime": 5280,
+    "words": [
+     {
+      "german": "„Ei",
+      "english": "Oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was,",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkopf,“",
+      "english": "redhead",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel,",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„zieh",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieber",
+      "english": "rather",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "uns",
+      "english": "us",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort,",
+      "english": "away",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehen",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bremen,",
+      "english": "Bremen",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "etwas besseres als den Tod findest du überall; du hast eine gute Stimme,",
+    "englishTranslation": "you can find something better than death anywhere; you have a good voice,",
+    "startTime": 0,
+    "endTime": 4104,
+    "words": [
+     {
+      "german": "etwas",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besseres",
+      "english": "better",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "than",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "death",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tod",
+      "english": "find",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "findest",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "everywhere",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "überall;",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gute",
+      "english": "voice",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stimme,",
+      "english": "voice",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "und wenn wir zusammen musicieren, so muss es eine Art haben.“",
+    "englishTranslation": "and when we make music together, it must be done properly.",
+    "startTime": 0,
+    "endTime": 3600,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammen",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musicieren,",
+      "english": "make music",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "muss",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Art",
+      "english": "manner",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben.“",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-02",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "Der Hahn ließ sich den Vorschlag gefallen, und sie gingen alle viere zusammen fort.",
+    "englishTranslation": "The rooster liked the suggestion, and all four of them went off together.",
+    "startTime": 0,
+    "endTime": 4512,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vorschlag",
+      "english": "proposal",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefallen,",
+      "english": "please",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gingen",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all four",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viere",
+      "english": "four",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammen",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort.",
+      "english": "away",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+   "sk": "META",
+   "id": "grimm-bremer-stadtmusikanten-03",
+   "title": "Die Bremer Stadtmusikanten · Teil 3/5",
+   "englishTitle": "The Town Musicians of Bremen (Brothers Grimm, 1857) · Part 3/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Die_Bremer_Stadtmusikanten_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1134,
+   "durationSec": 64,
+   "createdAt": "2026-12-13T18:07:03.000Z",
+   "series": {
+    "id": "grimm-bremer-stadtmusikanten",
+    "title": "Die Bremer Stadtmusikanten",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 3,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Sie konnten aber die Stadt Bremen in einem Tag nicht erreichen und kamen Abends in einen Wald, wo sie übernachten wollten.",
+    "englishTranslation": "But they could not reach the city of Bremen in one day, and in the evening they came to a forest where they wanted to spend the night.",
+    "startTime": 0,
+    "endTime": 6528,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnten",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stadt",
+      "english": "city",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bremen",
+      "english": "Bremen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erreichen",
+      "english": "reach",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kamen",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abends",
+      "english": "evening",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald,",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "übernachten",
+      "english": "spend night",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollten.",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Der Esel und der Hund legten sich unter einen großen Baum, die Katze und der Hahn machten sich in die Äste,",
+    "englishTranslation": "The donkey and the dog lay down under a large tree, the cat and the rooster climbed up into the branches,",
+    "startTime": 0,
+    "endTime": 6048,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "legten",
+      "english": "laid",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unter",
+      "english": "under",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großen",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Baum,",
+      "english": "tree",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machten",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Äste,",
+      "english": "branches",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "der Hahn aber flog bis in die Spitze, wo es am sichersten für ihn war.",
+    "englishTranslation": "but the rooster flew all the way to the top, where it was safest for him.",
+    "startTime": 0,
+    "endTime": 4008,
+    "words": [
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "flog",
+      "english": "flew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "up to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spitze,",
+      "english": "top",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "am",
+      "english": "most",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sichersten",
+      "english": "safest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war.",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Ehe er einschlief, sah er sich noch einmal nach allen vier Winden um,",
+    "englishTranslation": "Before he fell asleep, he looked around once more in all four directions,",
+    "startTime": 0,
+    "endTime": 4152,
+    "words": [
+     {
+      "german": "Ehe",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einschlief,",
+      "english": "fell asleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allen",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vier",
+      "english": "four",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Winden",
+      "english": "winds",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um,",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "da däuchte ihn er sähe in der Ferne ein Fünkchen brennen",
+    "englishTranslation": "and it seemed to him that he saw a little light burning in the distance",
+    "startTime": 0,
+    "endTime": 3336,
+    "words": [
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "däuchte",
+      "english": "seemed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sähe",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ferne",
+      "english": "distance",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fünkchen",
+      "english": "spark",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brennen",
+      "english": "burning",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "und rief seinen Gesellen zu es müsste nicht gar weit ein Haus sein,",
+    "englishTranslation": "and he called out to his companions that there must be a house not far away, (Geselle here means 'fellow, companion'; today it means 'journeyman'.)",
+    "startTime": 0,
+    "endTime": 3744,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinen",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesellen",
+      "english": "fellows, companions (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müsste",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "very",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weit",
+      "english": "far",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein,",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "denn es scheine ein Licht.",
+    "englishTranslation": "for a light was shining.",
+    "startTime": 0,
+    "endTime": 1440,
+    "words": [
+     {
+      "german": "denn",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "scheine",
+      "english": "seems",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Licht.",
+      "english": "light",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Sprach der Esel „so müssen wir uns aufmachen und noch hingehen, denn hier ist die Herberge schlecht.“",
+    "englishTranslation": "Said the donkey, \"then we must get up and go there, for the lodging here is poor.\"",
+    "startTime": 0,
+    "endTime": 5592,
+    "words": [
+     {
+      "german": "Sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müssen",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "uns",
+      "english": "ourselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufmachen",
+      "english": "get up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hingehen,",
+      "english": "go there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "denn",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hier",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herberge",
+      "english": "lodging",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlecht.“",
+      "english": "bad",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Der Hund meinte ein paar Knochen und etwas Fleisch dran, täten ihm auch gut.",
+    "englishTranslation": "The dog thought that a few bones and some meat on them would do him good too.",
+    "startTime": 0,
+    "endTime": 4056,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meinte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "paar",
+      "english": "couple",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Knochen",
+      "english": "bones",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "some",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fleisch",
+      "english": "meat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dran,",
+      "english": "on it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "täten",
+      "english": "would do",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut.",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Also machten sie sich auf den Weg nach der Gegend, wo das Licht war,",
+    "englishTranslation": "So they set off on the way toward where the light was,",
+    "startTime": 0,
+    "endTime": 3384,
+    "words": [
+     {
+      "german": "Also",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machten",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weg",
+      "english": "way",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "toward",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gegend,",
+      "english": "region",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Licht",
+      "english": "light",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "und sahen es bald heller schimmern, und es ward immer größer, bis sie vor ein hell erleuchtetes Räuberhaus kamen.",
+    "englishTranslation": "and soon saw it shining brighter, and it grew larger and larger, until they came to a brightly lit robbers' house.",
+    "startTime": 0,
+    "endTime": 6720,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sahen",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bald",
+      "english": "soon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heller",
+      "english": "brighter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schimmern,",
+      "english": "shimmer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "ever",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "größer,",
+      "english": "larger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hell",
+      "english": "brightly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erleuchtetes",
+      "english": "illuminated",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Räuberhaus",
+      "english": "robber house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kamen.",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Der Esel, als der größte, näherte sich dem Fenster und schaute hinein.",
+    "englishTranslation": "The donkey, being the largest, approached the window and looked in.",
+    "startTime": 0,
+    "endTime": 4320,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel,",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "größte,",
+      "english": "tallest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "näherte",
+      "english": "approached",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fenster",
+      "english": "window",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schaute",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein.",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "„Was siehst du, Grauschimmel?“ fragte der Hahn.",
+    "englishTranslation": "\"What do you see, Graycoat?\" asked the rooster.",
+    "startTime": 0,
+    "endTime": 2640,
+    "words": [
+     {
+      "german": "„Was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "siehst",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du,",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Grauschimmel?“",
+      "english": "Grayback",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fragte",
+      "english": "asked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn.",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "„Was ich sehe?“ antwortete der Esel, „einen gedeckten Tisch mit schönem Essen und Trinken,",
+    "englishTranslation": "\"What do I see?\" answered the donkey, \"a table set with fine food and drink,",
+    "startTime": 0,
+    "endTime": 5592,
+    "words": [
+     {
+      "german": "„Was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehe?“",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel,",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gedeckten",
+      "english": "set",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tisch",
+      "english": "table",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönem",
+      "english": "fine",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Essen",
+      "english": "food",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Trinken,",
+      "english": "drink",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-03",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "und Räuber sitzen daran und lassens sich wohl sein.“",
+    "englishTranslation": "and robbers sitting at it, enjoying themselves.\"",
+    "startTime": 0,
+    "endTime": 2928,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Räuber",
+      "english": "robbers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sitzen",
+      "english": "sit",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daran",
+      "english": "around it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassens",
+      "english": "let themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohl",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein.“",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+   "sk": "META",
+   "id": "grimm-bremer-stadtmusikanten-04",
+   "title": "Die Bremer Stadtmusikanten · Teil 4/5",
+   "englishTitle": "The Town Musicians of Bremen (Brothers Grimm, 1857) · Part 4/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Die_Bremer_Stadtmusikanten_%281857%29; modern spelling",
+   "totalSegments": 16,
+   "maxScore": 1578,
+   "durationSec": 89,
+   "createdAt": "2026-12-13T18:07:04.000Z",
+   "series": {
+    "id": "grimm-bremer-stadtmusikanten",
+    "title": "Die Bremer Stadtmusikanten",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 4,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„Das wäre was für uns“ sprach der Hahn.",
+    "englishTranslation": "\"That would be just the thing for us,\" said the rooster.",
+    "startTime": 0,
+    "endTime": 2328,
+    "words": [
+     {
+      "german": "„Das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wäre",
+      "english": "would be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "uns“",
+      "english": "us",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn.",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "„Ja, ja, ach, wären wir da!“ sagte der Esel.",
+    "englishTranslation": "\"Yes, yes, oh, if only we were there!\" said the donkey.",
+    "startTime": 0,
+    "endTime": 3720,
+    "words": [
+     {
+      "german": "„Ja,",
+      "english": "yes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ja,",
+      "english": "yes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ach,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wären",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da!“",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel.",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Da ratschlagten die Tiere wie sie es anfangen müßten, um die Räuber hinaus zu jagen und fanden endlich ein Mittel.",
+    "englishTranslation": "Then the animals discussed how they should go about driving the robbers out and finally found a way.",
+    "startTime": 0,
+    "endTime": 6624,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ratschlagten",
+      "english": "deliberated",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tiere",
+      "english": "animals",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anfangen",
+      "english": "begin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müßten,",
+      "english": "would have to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "in order to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Räuber",
+      "english": "robbers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jagen",
+      "english": "drive",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fanden",
+      "english": "found",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mittel.",
+      "english": "means",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Der Esel musste sich mit den Vorderfüßen auf das Fenster stellen, der Hund auf des Esels Rücken springen,",
+    "englishTranslation": "The donkey had to put his front hooves on the window, the dog jump onto the donkey's back,",
+    "startTime": 0,
+    "endTime": 5568,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vorderfüßen",
+      "english": "front hooves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fenster",
+      "english": "window",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stellen,",
+      "english": "place",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esels",
+      "english": "donkey's",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rücken",
+      "english": "back",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "springen,",
+      "english": "jump",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "die Katze auf den Hund klettern, und endlich flog der Hahn hinauf, und setzte sich der Katze auf den Kopf.",
+    "englishTranslation": "the cat climb onto the dog, and finally the rooster flew up and perched on the cat's head.",
+    "startTime": 0,
+    "endTime": 5952,
+    "words": [
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "klettern,",
+      "english": "climb",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "flog",
+      "english": "flew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf,",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzte",
+      "english": "placed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kopf.",
+      "english": "head",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Wie das geschehen war, fingen sie auf ein Zeichen insgesammt an ihre Musik zu machen: der Esel schrie, der Hund bellte,",
+    "englishTranslation": "When this was done, they all started making their music at a signal: the donkey brayed, the dog barked,",
+    "startTime": 0,
+    "endTime": 6888,
+    "words": [
+     {
+      "german": "Wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geschehen",
+      "english": "happened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fingen",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeichen",
+      "english": "signal",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "insgesammt",
+      "english": "all together",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "their",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Musik",
+      "english": "music",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machen:",
+      "english": "make",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schrie,",
+      "english": "screamed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bellte,",
+      "english": "barked",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "die Katze miaute und der Hahn krähte; dann stürzten sie durch das Fenster in die Stube hinein dass die Scheiben klirrten.",
+    "englishTranslation": "the cat meowed and the rooster crowed; then they crashed through the window into the room so that the panes rattled.",
+    "startTime": 0,
+    "endTime": 6744,
+    "words": [
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "miaute",
+      "english": "meowed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "krähte;",
+      "english": "crowed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stürzten",
+      "english": "crashed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "durch",
+      "english": "through",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fenster",
+      "english": "window",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stube",
+      "english": "room",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Scheiben",
+      "english": "panes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "klirrten.",
+      "english": "clattered",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Die Räuber fuhren bei dem entsetzlichen Geschrei in die Höhe,",
+    "englishTranslation": "The robbers jumped up at the dreadful noise,",
+    "startTime": 0,
+    "endTime": 3096,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Räuber",
+      "english": "robbers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fuhren",
+      "english": "jumped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "entsetzlichen",
+      "english": "terrible",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Geschrei",
+      "english": "noise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Höhe,",
+      "english": "air",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "meinten nicht anders als ein Gespenst käme herein und flohen in größter Furcht in den Wald hinaus.",
+    "englishTranslation": "thinking nothing other than that a ghost was coming in, and fled in great fear out into the forest.",
+    "startTime": 0,
+    "endTime": 5664,
+    "words": [
+     {
+      "german": "meinten",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anders",
+      "english": "otherwise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "than",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gespenst",
+      "english": "ghost",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "käme",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "flohen",
+      "english": "fled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "größter",
+      "english": "greatest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Furcht",
+      "english": "fear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus.",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Nun setzten sich die vier Gesellen an den Tisch, nahmen mit dem vorlieb,",
+    "englishTranslation": "Now the four companions sat down at the table, made do with what was left, (Geselle here means 'fellow, companion'; today it means 'journeyman'.)",
+    "startTime": 0,
+    "endTime": 3888,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzten",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vier",
+      "english": "four",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesellen",
+      "english": "fellows, companions (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tisch,",
+      "english": "table",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahmen",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vorlieb,",
+      "english": "content",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "was übrig geblieben war, und aßen als wenn sie vier Wochen hungern sollten.",
+    "englishTranslation": "and ate as if they were going to starve for four weeks.",
+    "startTime": 0,
+    "endTime": 4392,
+    "words": [
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "übrig",
+      "english": "leftover",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geblieben",
+      "english": "remained",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aßen",
+      "english": "ate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vier",
+      "english": "four",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wochen",
+      "english": "weeks",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hungern",
+      "english": "starve",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollten.",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Wie die vier Spielleute fertig waren, löschten sie das Licht aus und suchten sich eine Schlafstätte, jeder nach seiner Natur und Bequemlichkeit.",
+    "englishTranslation": "When the four musicians were finished, they put out the light and looked for a place to sleep, each according to his nature and comfort.",
+    "startTime": 0,
+    "endTime": 7968,
+    "words": [
+     {
+      "german": "Wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vier",
+      "english": "four",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spielleute",
+      "english": "musicians",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fertig",
+      "english": "finished",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren,",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "löschten",
+      "english": "extinguished",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Licht",
+      "english": "light",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "suchten",
+      "english": "sought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlafstätte,",
+      "english": "sleeping place",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jeder",
+      "english": "each",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "according to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seiner",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Natur",
+      "english": "nature",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bequemlichkeit.",
+      "english": "comfort",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Der Esel legte sich auf den Mist, der Hund hinter die Thüre, die Katze auf den Herd bei die warme Asche,",
+    "englishTranslation": "The donkey lay down on the manure, the dog behind the door, the cat on the hearth by the warm ashes,",
+    "startTime": 0,
+    "endTime": 6120,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "legte",
+      "english": "laid",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mist,",
+      "english": "manure",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinter",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thüre,",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herd",
+      "english": "hearth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warme",
+      "english": "warm",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Asche,",
+      "english": "ashes",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "und der Hahn setzte sich auf den Hahnenbalken: und weil sie müde waren von ihrem langen Weg, schliefen sie auch bald ein.",
+    "englishTranslation": "and the rooster perched himself on the rafter: and because they were tired from their long journey, they soon fell asleep.",
+    "startTime": 0,
+    "endTime": 6792,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzte",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahnenbalken:",
+      "english": "rooster beam",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müde",
+      "english": "tired",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "their",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "langen",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weg,",
+      "english": "journey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schliefen",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bald",
+      "english": "soon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein.",
+      "english": "fell asleep",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "Als Mitternacht vorbei war, und die Räuber von weitem sahen dass kein Licht mehr im Haus brannte, auch alles ruhig schien,",
+    "englishTranslation": "When midnight had passed, and the robbers saw from a distance that no light was burning in the house anymore, and everything seemed quiet,",
+    "startTime": 0,
+    "endTime": 6744,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mitternacht",
+      "english": "midnight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vorbei",
+      "english": "passed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Räuber",
+      "english": "robbers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weitem",
+      "english": "afar",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sahen",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kein",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Licht",
+      "english": "light",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "more",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brannte,",
+      "english": "burned",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ruhig",
+      "english": "quiet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schien,",
+      "english": "seemed",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-04",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "sprach der Hauptmann „wir hätten uns doch nicht sollen ins Bockshorn jagen lassen,“ und hieß einen hingehen und das Haus untersuchen.",
+    "englishTranslation": "the captain said \"we really shouldn't have let ourselves be frightened,\" and ordered one to go and examine the house.",
+    "startTime": 0,
+    "endTime": 6888,
+    "words": [
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hauptmann",
+      "english": "captain",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätten",
+      "english": "should have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "uns",
+      "english": "ourselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollen",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bockshorn",
+      "english": "fool's trap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jagen",
+      "english": "scare",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassen,“",
+      "english": "get",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hieß",
+      "english": "ordered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hingehen",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "untersuchen.",
+      "english": "investigate",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+   "sk": "META",
+   "id": "grimm-bremer-stadtmusikanten-05",
+   "title": "Die Bremer Stadtmusikanten · Teil 5/5",
+   "englishTitle": "The Town Musicians of Bremen (Brothers Grimm, 1857) · Part 5/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Die_Bremer_Stadtmusikanten_%281857%29; modern spelling",
+   "totalSegments": 16,
+   "maxScore": 1352,
+   "durationSec": 77,
+   "createdAt": "2026-12-13T18:07:05.000Z",
+   "series": {
+    "id": "grimm-bremer-stadtmusikanten",
+    "title": "Die Bremer Stadtmusikanten",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 5,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Der Abgeschickte fand alles still, ging in die Küche, ein Licht anzuzünden, und weil er die glühenden,",
+    "englishTranslation": "The one sent found everything still, went into the kitchen to light a fire, and because he mistook the glowing,",
+    "startTime": 0,
+    "endTime": 6000,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abgeschickte",
+      "english": "sent one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fand",
+      "english": "found",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "still,",
+      "english": "quiet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Küche,",
+      "english": "kitchen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Licht",
+      "english": "light",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anzuzünden,",
+      "english": "to light",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "glühenden,",
+      "english": "glowing",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "feurigen Augen der Katze für lebendige Kohlen ansah, hielt er ein Schwefelhölzchen daran, dass es Feuer fangen sollte.",
+    "englishTranslation": "fiery eyes of the cat for glowing coals, he held a match to them so it would catch fire.",
+    "startTime": 0,
+    "endTime": 6864,
+    "words": [
+     {
+      "german": "feurigen",
+      "english": "fiery",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lebendige",
+      "english": "living",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kohlen",
+      "english": "coals",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ansah,",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hielt",
+      "english": "held",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schwefelhölzchen",
+      "english": "match",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daran,",
+      "english": "to it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Feuer",
+      "english": "fire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fangen",
+      "english": "catch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte.",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Aber die Katze verstand keinen Spaß, sprang ihm ins Gesicht, spie und kratzte.",
+    "englishTranslation": "But the cat would have none of it, sprang in his face, spat and scratched.",
+    "startTime": 0,
+    "endTime": 4920,
+    "words": [
+     {
+      "german": "Aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verstand",
+      "english": "understood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keinen",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spaß,",
+      "english": "joke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesicht,",
+      "english": "face",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spie",
+      "english": "spat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kratzte.",
+      "english": "scratched",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Da erschrack er gewaltig, lief und wollte zur Hinterthüre hinaus, aber der Hund, der da lag,",
+    "englishTranslation": "Then he was terribly frightened, ran and wanted to get out through the back door, but the dog that lay there,",
+    "startTime": 0,
+    "endTime": 5616,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschrack",
+      "english": "frightened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewaltig,",
+      "english": "greatly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lief",
+      "english": "ran",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hinterthüre",
+      "english": "back door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus,",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hund,",
+      "english": "dog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag,",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "sprang auf und biss ihn ins Bein: und als er über den Hof an dem Miste vorbei rannte,",
+    "englishTranslation": "sprang up and bit him in the leg: and as he ran across the yard past the dung heap,",
+    "startTime": 0,
+    "endTime": 4968,
+    "words": [
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "biss",
+      "english": "bit",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bein:",
+      "english": "leg",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hof",
+      "english": "courtyard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Miste",
+      "english": "manure",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vorbei",
+      "english": "past",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rannte,",
+      "english": "ran",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "gab ihm der Esel noch einen tüchtigen Schlag mit dem Hinterfuß; der Hahn aber,",
+    "englishTranslation": "the donkey gave him a solid blow with his hind leg; but the rooster,",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "gab",
+      "english": "gave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Esel",
+      "english": "donkey",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tüchtigen",
+      "english": "mighty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlag",
+      "english": "blow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hinterfuß;",
+      "english": "hind leg",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber,",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "der vom Lärmen aus dem Schlaf geweckt und munter geworden war, rief vom Balken herab „kikeriki!“",
+    "englishTranslation": "who had been awakened from sleep by the noise and was now alert, called down from the rafter \"cock-a-doodle-doo!\"",
+    "startTime": 0,
+    "endTime": 5376,
+    "words": [
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Lärmen",
+      "english": "noise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "out of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlaf",
+      "english": "sleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geweckt",
+      "english": "awakened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "munter",
+      "english": "awake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geworden",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Balken",
+      "english": "beam",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herab",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„kikeriki!“",
+      "english": "cock-a-doodle-doo",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Da lief der Räuber, was er konnte, zu seinem Hauptmann zurück und sprach „ach, in dem Haus sitzt eine gräuliche Hexe,",
+    "englishTranslation": "Then the robber ran as fast as he could back to his captain and said \"oh, in that house sits a dreadful witch,",
+    "startTime": 0,
+    "endTime": 6600,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lief",
+      "english": "ran",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Räuber,",
+      "english": "robber",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinem",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hauptmann",
+      "english": "captain",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zurück",
+      "english": "back",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ach,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sitzt",
+      "english": "sits",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gräuliche",
+      "english": "dreadful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hexe,",
+      "english": "witch",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "die hat mich angehaucht und mit ihren langen Fingern mir das Gesicht zerkratzt:",
+    "englishTranslation": "she breathed on me and scratched my face with her long fingers:",
+    "startTime": 0,
+    "endTime": 3840,
+    "words": [
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "angehaucht",
+      "english": "breathed on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihren",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "langen",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fingern",
+      "english": "fingers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesicht",
+      "english": "face",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zerkratzt:",
+      "english": "scratched",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "und vor der Thüre steht ein Mann mit einem Messer,",
+    "englishTranslation": "and in front of the door stands a man with a knife,",
+    "startTime": 0,
+    "endTime": 2472,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thüre",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steht",
+      "english": "stands",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Messer,",
+      "english": "knife",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "der hat mich ins Bein gestochen: und auf dem Hof liegt ein schwarzes Ungetüm, das hat mit einer Holzkeule auf mich losgeschlagen:",
+    "englishTranslation": "he stabbed me in the leg: and in the yard lies a black monster that attacked me with a wooden club:",
+    "startTime": 0,
+    "endTime": 6984,
+    "words": [
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bein",
+      "english": "leg",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gestochen:",
+      "english": "stabbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hof",
+      "english": "courtyard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liegt",
+      "english": "lies",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwarzes",
+      "english": "black",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ungetüm,",
+      "english": "monster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holzkeule",
+      "english": "wooden club",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "losgeschlagen:",
+      "english": "struck",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "und oben auf dem Dache, da sitzt der Richter, der rief bringt mir den Schelm her.",
+    "englishTranslation": "and up on the roof sits the judge, who cried bring me that scoundrel.",
+    "startTime": 0,
+    "endTime": 4776,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dache,",
+      "english": "roof",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sitzt",
+      "english": "sits",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Richter,",
+      "english": "judge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bringt",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schelm",
+      "english": "knave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "her.",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Da machte ich dass ich fortkam.“",
+    "englishTranslation": "So I got out of there as fast as I could.\"",
+    "startTime": 0,
+    "endTime": 1824,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fortkam.“",
+      "english": "got away",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Von nun an getrauten sich die Räuber nicht weiter in das Haus,",
+    "englishTranslation": "From that time on, the robbers did not dare go into the house again,",
+    "startTime": 0,
+    "endTime": 3384,
+    "words": [
+     {
+      "german": "Von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "getrauten",
+      "english": "dared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Räuber",
+      "english": "robbers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus,",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "den vier Bremer Musikanten gefiel's aber so wohl darin, dass sie nicht wieder heraus wollten.",
+    "englishTranslation": "but the four Bremen musicians liked it so well there that they did not want to leave.",
+    "startTime": 0,
+    "endTime": 4992,
+    "words": [
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vier",
+      "english": "four",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bremer",
+      "english": "Bremen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Musikanten",
+      "english": "musicians",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefiel's",
+      "english": "pleased it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohl",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darin,",
+      "english": "in it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heraus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollten.",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-bremer-stadtmusikanten-05",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "Und der das zuletzt erzählt hat, dem ist der Mund noch warm.",
+    "englishTranslation": "And whoever told this story last still has a warm mouth.",
+    "startTime": 0,
+    "endTime": 3504,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zuletzt",
+      "english": "last",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erzählt",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat,",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "to him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mund",
+      "english": "mouth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warm.",
+      "english": "warm",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ }
+]

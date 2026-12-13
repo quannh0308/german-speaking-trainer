@@ -1,0 +1,8362 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-dornroeschen-01",
+   "sk": "META",
+   "id": "grimm-dornroeschen-01",
+   "title": "Dornröschen · Teil 1/5",
+   "englishTitle": "Little Briar Rose (Brothers Grimm, 1857) · Part 1/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Dornr%C3%B6schen_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1143,
+   "durationSec": 67,
+   "createdAt": "2026-12-13T18:09:01.000Z",
+   "series": {
+    "id": "grimm-dornroeschen",
+    "title": "Dornröschen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 1,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Vor Zeiten war ein König und eine Königin, die sprachen jeden Tag „ach,",
+    "englishTranslation": "Once upon a time there was a king and a queen who said every day, 'Oh,",
+    "startTime": 0,
+    "endTime": 4440,
+    "words": [
+     {
+      "german": "Vor",
+      "english": "long ago",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeiten",
+      "english": "times",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin,",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprachen",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jeden",
+      "english": "every",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ach,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "wenn wir doch ein Kind hätten!“ und kriegten immer keins.",
+    "englishTranslation": "if only we had a child!' but they never had one.",
+    "startTime": 0,
+    "endTime": 3240,
+    "words": [
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätten!“",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kriegten",
+      "english": "got",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "always",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keins.",
+      "english": "none",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Da trug sich zu, als die Königin einmal im Bade saß,",
+    "englishTranslation": "Then it happened that as the queen was once sitting in her bath,",
+    "startTime": 0,
+    "endTime": 3384,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trug",
+      "english": "happened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bade",
+      "english": "bath",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß,",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "dass ein Frosch aus dem Wasser ans Land kroch und zu ihr sprach,",
+    "englishTranslation": "a frog crawled out of the water onto the land and spoke to her,",
+    "startTime": 0,
+    "endTime": 3456,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wasser",
+      "english": "water",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ans",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Land",
+      "english": "land",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kroch",
+      "english": "crawled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach,",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "„dein Wunsch wird erfüllt werden, ehe ein Jahr vergeht, wirst du eine Tochter zur Welt bringen.“",
+    "englishTranslation": "'Your wish will be fulfilled; before a year passes, you will give birth to a daughter.'",
+    "startTime": 0,
+    "endTime": 4848,
+    "words": [
+     {
+      "german": "„dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wunsch",
+      "english": "wish",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "will be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erfüllt",
+      "english": "fulfilled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden,",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ehe",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahr",
+      "english": "year",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vergeht,",
+      "english": "passes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wirst",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tochter",
+      "english": "daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bringen.“",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Was der Frosch gesagt hatte, das geschah, und die Königin gebar ein Mädchen, das war so schön,",
+    "englishTranslation": "What the frog had said came to pass, and the queen gave birth to a girl who was so beautiful",
+    "startTime": 0,
+    "endTime": 5784,
+    "words": [
+     {
+      "german": "Was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesagt",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geschah,",
+      "english": "happened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gebar",
+      "english": "bore",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen,",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schön,",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "dass der König vor Freude sich nicht zu lassen wusste und ein großes Fest anstellte.",
+    "englishTranslation": "that the king was beside himself with joy and held a great celebration.",
+    "startTime": 0,
+    "endTime": 4680,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "out of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Freude",
+      "english": "joy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassen",
+      "english": "contain",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großes",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fest",
+      "english": "feast",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anstellte.",
+      "english": "held",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Er ladete nicht blos seine Verwandte, Freunde und Bekannte,",
+    "englishTranslation": "He invited not only his relatives, friends, and acquaintances,",
+    "startTime": 0,
+    "endTime": 3648,
+    "words": [
+     {
+      "german": "Er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ladete",
+      "english": "invited",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blos",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seine",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Verwandte,",
+      "english": "relatives",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Freunde",
+      "english": "friends",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bekannte,",
+      "english": "acquaintances",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "sondern auch die weisen Frauen dazu ein, damit sie dem Kind hold und gewogen wären.",
+    "englishTranslation": "but also the wise women, so that they would be kind and favorable to the child.",
+    "startTime": 0,
+    "endTime": 4920,
+    "words": [
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weisen",
+      "english": "wise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frauen",
+      "english": "women",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dazu",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein,",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hold",
+      "english": "favorable",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewogen",
+      "english": "well-disposed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wären.",
+      "english": "would be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Es waren ihrer dreizehn in seinem Reiche, weil er aber nur zwölf goldene Teller hatte,",
+    "englishTranslation": "There were thirteen of them in his kingdom, but because he had only twelve golden plates",
+    "startTime": 0,
+    "endTime": 5040,
+    "words": [
+     {
+      "german": "Es",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrer",
+      "english": "of them",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dreizehn",
+      "english": "thirteen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinem",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reiche,",
+      "english": "kingdom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zwölf",
+      "english": "twelve",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Teller",
+      "english": "plates",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "von welchen sie essen sollten, so musste eine von ihnen daheim bleiben.",
+    "englishTranslation": "from which they were to eat, one of them had to stay home.",
+    "startTime": 0,
+    "endTime": 4032,
+    "words": [
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "welchen",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "essen",
+      "english": "eat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollten,",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihnen",
+      "english": "them",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daheim",
+      "english": "at home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bleiben.",
+      "english": "remain",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Das Fest ward mit aller Pracht gefeiert, und als es zu Ende war, beschenkten die weisen Frauen das Kind mit ihren Wundergaben:",
+    "englishTranslation": "The celebration was held with great splendor, and when it ended, the wise women blessed the child with their magical gifts:",
+    "startTime": 0,
+    "endTime": 7344,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fest",
+      "english": "feast",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aller",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pracht",
+      "english": "splendor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefeiert,",
+      "english": "celebrated",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ende",
+      "english": "end",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "beschenkten",
+      "english": "presented",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weisen",
+      "english": "wise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frauen",
+      "english": "women",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihren",
+      "english": "their",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wundergaben:",
+      "english": "magical gifts",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "die eine mit Tugend, die andere mit Schönheit, die dritte mit Reichtum,",
+    "englishTranslation": "one with virtue, another with beauty, the third with wealth,",
+    "startTime": 0,
+    "endTime": 4272,
+    "words": [
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tugend,",
+      "english": "virtue",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andere",
+      "english": "other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schönheit,",
+      "english": "beauty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dritte",
+      "english": "third",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reichtum,",
+      "english": "wealth",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "und so mit allem, was auf der Welt zu wünschen ist.",
+    "englishTranslation": "and so with everything that is to be wished for in the world.",
+    "startTime": 0,
+    "endTime": 2808,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allem,",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wünschen",
+      "english": "wish",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist.",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-01",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "Als elfe ihre Sprüche eben getan hatten, trat plötzlich die dreizehnte herein.",
+    "englishTranslation": "When eleven of them had spoken their wishes, suddenly the thirteenth one entered.",
+    "startTime": 0,
+    "endTime": 4776,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "elfe",
+      "english": "eleven",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "their",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sprüche",
+      "english": "blessings",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eben",
+      "english": "just",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "getan",
+      "english": "done",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatten,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trat",
+      "english": "stepped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "plötzlich",
+      "english": "suddenly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dreizehnte",
+      "english": "thirteenth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herein.",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-dornroeschen-02",
+   "sk": "META",
+   "id": "grimm-dornroeschen-02",
+   "title": "Dornröschen · Teil 2/5",
+   "englishTitle": "Little Briar Rose (Brothers Grimm, 1857) · Part 2/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Dornr%C3%B6schen_%281857%29; modern spelling",
+   "totalSegments": 20,
+   "maxScore": 1847,
+   "durationSec": 107,
+   "createdAt": "2026-12-13T18:09:02.000Z",
+   "series": {
+    "id": "grimm-dornroeschen",
+    "title": "Dornröschen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 2,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Sie wollte sich dafür rächen dass sie nicht eingeladen war, und ohne jemand zu grüßen oder nur anzusehen,",
+    "englishTranslation": "She wanted to take revenge for not being invited, and without greeting anyone or even looking at them,",
+    "startTime": 0,
+    "endTime": 5736,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dafür",
+      "english": "for it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rächen",
+      "english": "revenge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eingeladen",
+      "english": "invited",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ohne",
+      "english": "without",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jemand",
+      "english": "anyone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "grüßen",
+      "english": "greet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oder",
+      "english": "or",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "even",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anzusehen,",
+      "english": "look at",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "rief sie mit lauter Stimme „die Königstochter soll sich in ihrem funfzehnten Jahr an einer Spindel stechen und tot hinfallen.“",
+    "englishTranslation": "she cried out in a loud voice, 'The king's daughter shall prick her finger on a spindle in her fifteenth year and fall down dead.'",
+    "startTime": 0,
+    "endTime": 6936,
+    "words": [
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lauter",
+      "english": "loud",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stimme",
+      "english": "voice",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter",
+      "english": "king's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "funfzehnten",
+      "english": "fifteenth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahr",
+      "english": "year",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spindel",
+      "english": "spindle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stechen",
+      "english": "prick",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tot",
+      "english": "dead",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinfallen.“",
+      "english": "fall",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Und ohne ein Wort weiter zu sprechen kehrte sie sich um und verließ den Saal.",
+    "englishTranslation": "And without speaking another word, she turned around and left the hall.",
+    "startTime": 0,
+    "endTime": 4368,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ohne",
+      "english": "without",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wort",
+      "english": "word",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprechen",
+      "english": "speak",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kehrte",
+      "english": "turned",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verließ",
+      "english": "left",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Saal.",
+      "english": "hall",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Alle waren erschrocken, da trat die zwölfte hervor, die ihren Wunsch noch übrig hatte und weil sie den bösen Spruch nicht aufheben,",
+    "englishTranslation": "Everyone was horrified, then the twelfth wise woman stepped forward, who still had her wish to give, and because she could not undo the evil spell,",
+    "startTime": 0,
+    "endTime": 7440,
+    "words": [
+     {
+      "german": "Alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschrocken,",
+      "english": "frightened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trat",
+      "english": "stepped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zwölfte",
+      "english": "twelfth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hervor,",
+      "english": "forward",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihren",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wunsch",
+      "english": "wish",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "übrig",
+      "english": "left",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bösen",
+      "english": "evil",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spruch",
+      "english": "curse",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufheben,",
+      "english": "lift",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "sondern nur ihn mildern konnte, so sagte sie „es soll aber kein Tod sein,",
+    "englishTranslation": "but only soften it, she said, 'It shall not be death,",
+    "startTime": 0,
+    "endTime": 4632,
+    "words": [
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mildern",
+      "english": "soften",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kein",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tod",
+      "english": "death",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein,",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "sondern ein hundertjähriger tiefer Schlaf, in welchen die Königstochter fällt.“",
+    "englishTranslation": "but rather a hundred-year-long deep sleep into which the king's daughter shall fall.'",
+    "startTime": 0,
+    "endTime": 4632,
+    "words": [
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hundertjähriger",
+      "english": "hundred-year",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tiefer",
+      "english": "deep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlaf,",
+      "english": "sleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "welchen",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter",
+      "english": "king's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fällt.“",
+      "english": "falls",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Der König, der sein liebes Kind vor dem Unglück gern bewahren wollte,",
+    "englishTranslation": "The king, who wished to protect his dear child from this misfortune,",
+    "startTime": 0,
+    "endTime": 4032,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König,",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liebes",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Unglück",
+      "english": "misfortune",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gern",
+      "english": "gladly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bewahren",
+      "english": "protect",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte,",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "ließ den Befehl ausgehen, dass alle Spindeln im ganzen Königreiche sollten verbrannt werden.",
+    "englishTranslation": "issued a command that all spindles in the entire kingdom should be burned.",
+    "startTime": 0,
+    "endTime": 5256,
+    "words": [
+     {
+      "german": "ließ",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Befehl",
+      "english": "command",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ausgehen,",
+      "english": "issued",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spindeln",
+      "english": "spindles",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganzen",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königreiche",
+      "english": "kingdom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollten",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verbrannt",
+      "english": "burned",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden.",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "An dem Mädchen aber wurden die Gaben der weisen Frauen sämtlich erfüllt, denn es war so schön,",
+    "englishTranslation": "In the girl, all the gifts of the wise women were fully realized, for she was so beautiful,",
+    "startTime": 0,
+    "endTime": 5328,
+    "words": [
+     {
+      "german": "An",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wurden",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gaben",
+      "english": "gifts",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weisen",
+      "english": "wise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frauen",
+      "english": "women",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sämtlich",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erfüllt,",
+      "english": "fulfilled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "denn",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schön,",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "sittsam, freundlich und verständig, dass es jedermann, der es ansah, lieb haben musste.",
+    "englishTranslation": "virtuous, kind, and intelligent that everyone who saw her had to love her.",
+    "startTime": 0,
+    "endTime": 5304,
+    "words": [
+     {
+      "german": "sittsam,",
+      "english": "virtuous",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "freundlich",
+      "english": "friendly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verständig,",
+      "english": "sensible",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jedermann,",
+      "english": "everyone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ansah,",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieb",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste.",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Es geschah, dass an dem Tage, wo es gerade funfzehn Jahr alt ward,",
+    "englishTranslation": "It happened that on the very day when she turned fifteen years old,",
+    "startTime": 0,
+    "endTime": 4152,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geschah,",
+      "english": "happened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tage,",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerade",
+      "english": "just",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "funfzehn",
+      "english": "fifteen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahr",
+      "english": "year",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alt",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward,",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "der König und die Königin nicht zu Haus waren, und das Mädchen ganz allein im Schloss zurückblieb.",
+    "englishTranslation": "the king and queen were not at home, and the girl was left alone in the castle.",
+    "startTime": 0,
+    "endTime": 5472,
+    "words": [
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren,",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "quite",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allein",
+      "english": "alone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zurückblieb.",
+      "english": "remained",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Da ging es aller Orten herum, besah Stuben und Kammern, wie es Lust hatte, und kam endlich auch an einen alten Turm.",
+    "englishTranslation": "Then she wandered about everywhere, looking at rooms and chambers as she pleased, and finally came to an old tower.",
+    "startTime": 0,
+    "endTime": 7104,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aller",
+      "english": "everywhere",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Orten",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herum,",
+      "english": "about",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besah",
+      "english": "looked at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stuben",
+      "english": "rooms",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kammern,",
+      "english": "chambers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Lust",
+      "english": "pleasure",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alten",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Turm.",
+      "english": "tower",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Es stieg die enge Wendeltreppe hinauf, und gelangte zu einer kleinen Türe.",
+    "englishTranslation": "She climbed the narrow winding stairs and reached a small door.",
+    "startTime": 0,
+    "endTime": 4296,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieg",
+      "english": "climbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "enge",
+      "english": "narrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wendeltreppe",
+      "english": "spiral staircase",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf,",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gelangte",
+      "english": "reached",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleinen",
+      "english": "small",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe.",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "In dem Schloss steckte ein verrosteter Schlüssel, und als es umdrehte, sprang die Türe auf,",
+    "englishTranslation": "In the lock was a rusty key, and when she turned it, the door sprang open,",
+    "startTime": 0,
+    "endTime": 5232,
+    "words": [
+     {
+      "german": "In",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss",
+      "english": "lock",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steckte",
+      "english": "stuck",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verrosteter",
+      "english": "rusty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlüssel,",
+      "english": "key",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "umdrehte,",
+      "english": "turned",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "und saß da in einem kleinen Stübchen eine alte Frau mit einer Spindel und spann emsig ihren Flachs.",
+    "englishTranslation": "and in a small room sat an old woman with a spindle, spinning her flax busily.",
+    "startTime": 0,
+    "endTime": 5784,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleinen",
+      "english": "small",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stübchen",
+      "english": "room",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alte",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spindel",
+      "english": "spindle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spann",
+      "english": "spun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "emsig",
+      "english": "diligently",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihren",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Flachs.",
+      "english": "flax",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "„Guten Tag, du altes Mütterchen,“ sprach die Königstochter, „was machst du da?“",
+    "englishTranslation": "\"Good day, old mother,\" said the king's daughter, \"what are you doing there?\"",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "„Guten",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag,",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "altes",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mütterchen,“",
+      "english": "mother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter,",
+      "english": "princess",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machst",
+      "english": "are you doing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da?“",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#17",
+    "segmentIndex": 17,
+    "germanText": "„Ich spinne,“ sagte die Alte und nickte mit dem Kopf.",
+    "englishTranslation": "\"I am spinning,\" said the old woman and nodded her head.",
+    "startTime": 0,
+    "endTime": 3216,
+    "words": [
+     {
+      "german": "„Ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinne,“",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Alte",
+      "english": "old woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nickte",
+      "english": "nodded",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kopf.",
+      "english": "head",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#18",
+    "segmentIndex": 18,
+    "germanText": "„Was ist das für ein Ding, das so lustig herumspringt?“ sprach das Mädchen, nahm die Spindel und wollte auch spinnen.",
+    "englishTranslation": "\"What is this thing that bounces around so merrily?\" said the girl, took the spindle and wanted to spin too.",
+    "startTime": 0,
+    "endTime": 6576,
+    "words": [
+     {
+      "german": "„Was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ding,",
+      "english": "thing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lustig",
+      "english": "merrily",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herumspringt?“",
+      "english": "bounces about",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen,",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahm",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spindel",
+      "english": "spindle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinnen.",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-02",
+    "sk": "SEG#19",
+    "segmentIndex": 19,
+    "germanText": "Kaum hatte sie aber die Spindel angerührt, so ging der Zauberspruch in Erfüllung, und sie stach sich damit in den Finger.",
+    "englishTranslation": "But hardly had she touched the spindle when the magic curse came true, and she pricked her finger with it.",
+    "startTime": 0,
+    "endTime": 6648,
+    "words": [
+     {
+      "german": "Kaum",
+      "english": "barely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spindel",
+      "english": "spindle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "angerührt,",
+      "english": "touched",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberspruch",
+      "english": "magic spell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Erfüllung,",
+      "english": "fulfillment",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stach",
+      "english": "pricked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "with it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Finger.",
+      "english": "finger",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-dornroeschen-03",
+   "sk": "META",
+   "id": "grimm-dornroeschen-03",
+   "title": "Dornröschen · Teil 3/5",
+   "englishTitle": "Little Briar Rose (Brothers Grimm, 1857) · Part 3/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Dornr%C3%B6schen_%281857%29; modern spelling",
+   "totalSegments": 13,
+   "maxScore": 1193,
+   "durationSec": 68,
+   "createdAt": "2026-12-13T18:09:03.000Z",
+   "series": {
+    "id": "grimm-dornroeschen",
+    "title": "Dornröschen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 3,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "In dem Augenblick aber, wo sie den Stich empfand,",
+    "englishTranslation": "In that very moment, as she felt the prick,",
+    "startTime": 0,
+    "endTime": 2904,
+    "words": [
+     {
+      "german": "In",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augenblick",
+      "english": "moment",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber,",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stich",
+      "english": "prick",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "empfand,",
+      "english": "felt",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "fiel sie auf das Bett nieder, das da stand, und lag in einem tiefen Schlaf.",
+    "englishTranslation": "she fell down on the bed that stood there, and lay in a deep sleep.",
+    "startTime": 0,
+    "endTime": 4392,
+    "words": [
+     {
+      "german": "fiel",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nieder,",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand,",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tiefen",
+      "english": "deep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlaf.",
+      "english": "sleep",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Und dieser Schlaf verbreitete sich über das ganze Schloss: der König und die Königin,",
+    "englishTranslation": "And this sleep spread over the whole castle: the king and the queen,",
+    "startTime": 0,
+    "endTime": 4896,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dieser",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlaf",
+      "english": "sleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verbreitete",
+      "english": "spread",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganze",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss:",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin,",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "die eben heim gekommen waren und in den Saal getreten waren, fingen an einzuschlafen, und der ganze Hofstaat mit ihnen.",
+    "englishTranslation": "who had just come home and entered the hall, began to fall asleep, and all the court with them.",
+    "startTime": 0,
+    "endTime": 6744,
+    "words": [
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eben",
+      "english": "just",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heim",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekommen",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Saal",
+      "english": "hall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "getreten",
+      "english": "entered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren,",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fingen",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einzuschlafen,",
+      "english": "fall asleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganze",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hofstaat",
+      "english": "court",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihnen.",
+      "english": "them",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Da schliefen auch die Pferde im Stall, die Hunde im Hofe, die Tauben auf dem Dache,",
+    "englishTranslation": "Then the horses in the stable slept, the dogs in the courtyard, the doves on the roof,",
+    "startTime": 0,
+    "endTime": 4800,
+    "words": [
+     {
+      "german": "Da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schliefen",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pferde",
+      "english": "horses",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stall,",
+      "english": "stable",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hunde",
+      "english": "dogs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hofe,",
+      "english": "courtyard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tauben",
+      "english": "doves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dache,",
+      "english": "roof",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "die Fliegen an der Wand, ja, das Feuer, das auf dem Herde flackerte,",
+    "englishTranslation": "the flies on the wall, yes, the fire that flickered on the hearth,",
+    "startTime": 0,
+    "endTime": 4176,
+    "words": [
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fliegen",
+      "english": "flies",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wand,",
+      "english": "wall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ja,",
+      "english": "yes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Feuer,",
+      "english": "fire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herde",
+      "english": "hearth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "flackerte,",
+      "english": "flickered",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "ward still und schlief ein, und der Braten hörte auf zu brutzeln, und der Koch,",
+    "englishTranslation": "became still and fell asleep, and the roast stopped sizzling, and the cook,",
+    "startTime": 0,
+    "endTime": 4944,
+    "words": [
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "still",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlief",
+      "english": "fell asleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein,",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Braten",
+      "english": "roast",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte",
+      "english": "ceased",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "sizzle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brutzeln,",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "cook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Koch,",
+      "english": "chef",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "der den Küchenjungen, weil er etwas versehen hatte, in den Haaren ziehen wollte, ließ ihn los und schlief.",
+    "englishTranslation": "who wanted to pull the kitchen boy by the hair because he had made a mistake, let him go and fell asleep.",
+    "startTime": 0,
+    "endTime": 5760,
+    "words": [
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Küchenjungen,",
+      "english": "kitchen boy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versehen",
+      "english": "neglected",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haaren",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ziehen",
+      "english": "pull",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte,",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "los",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlief.",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Und der Wind legte sich, und auf den Bäumen vor dem Schloss regte sich kein Blättchen mehr.",
+    "englishTranslation": "And the wind died down, and not a leaf stirred on the trees in front of the castle.",
+    "startTime": 0,
+    "endTime": 4992,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wind",
+      "english": "wind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "legte",
+      "english": "lay down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich,",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bäumen",
+      "english": "trees",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "regte",
+      "english": "stirred",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kein",
+      "english": "not a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blättchen",
+      "english": "leaf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr.",
+      "english": "more",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Rings um das Schloss aber begann eine Dornenhecke zu wachsen, die jedes Jahr höher ward, und endlich das ganze Schloss umzog,",
+    "englishTranslation": "But all around the castle a thorn hedge began to grow, which became higher every year, and finally surrounded the whole castle,",
+    "startTime": 0,
+    "endTime": 7296,
+    "words": [
+     {
+      "german": "Rings",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "about",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "begann",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornenhecke",
+      "english": "thorn hedge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wachsen,",
+      "english": "grow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jedes",
+      "english": "every",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahr",
+      "english": "year",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "höher",
+      "english": "higher",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward,",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganze",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "umzog,",
+      "english": "enclosed",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "und darüber hinaus wuchs, dass gar nichts mehr davon zu sehen war, selbst nicht die Fahne auf dem Dach.",
+    "englishTranslation": "and grew over it, so that nothing of it could be seen anymore, not even the flag on the roof.",
+    "startTime": 0,
+    "endTime": 5712,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darüber",
+      "english": "beyond",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wuchs,",
+      "english": "grew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "nothing at all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nichts",
+      "english": "nothing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "more",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davon",
+      "english": "of it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehen",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selbst",
+      "english": "not even",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fahne",
+      "english": "flag",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dach.",
+      "english": "roof",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Es ging aber die Sage in dem Land von dem schönen schlafenden Dornröschen, denn so ward die Königstochter genannt,",
+    "englishTranslation": "But the tale spread through the land of the beautiful sleeping Briar Rose, for so the king's daughter was called,",
+    "startTime": 0,
+    "endTime": 6360,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sage",
+      "english": "legend",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Land",
+      "english": "land",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönen",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlafenden",
+      "english": "sleeping",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornröschen,",
+      "english": "Briar Rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "denn",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter",
+      "english": "princess",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "genannt,",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-03",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "also dass von Zeit zu Zeit Königssöhne kamen und durch die Hecke in das Schloss dringen wollten.",
+    "englishTranslation": "so that from time to time princes came and wanted to break through the hedge into the castle.",
+    "startTime": 0,
+    "endTime": 5352,
+    "words": [
+     {
+      "german": "also",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeit",
+      "english": "time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeit",
+      "english": "time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssöhne",
+      "english": "princes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kamen",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "durch",
+      "english": "through",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hecke",
+      "english": "hedge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dringen",
+      "english": "penetrate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollten.",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-dornroeschen-04",
+   "sk": "META",
+   "id": "grimm-dornroeschen-04",
+   "title": "Dornröschen · Teil 4/5",
+   "englishTitle": "Little Briar Rose (Brothers Grimm, 1857) · Part 4/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Dornr%C3%B6schen_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1426,
+   "durationSec": 78,
+   "createdAt": "2026-12-13T18:09:04.000Z",
+   "series": {
+    "id": "grimm-dornroeschen",
+    "title": "Dornröschen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 4,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Es war ihnen aber nicht möglich, denn die Dornen, als hätten sie Hände, hielten fest zusammen,",
+    "englishTranslation": "But it was not possible for them, for the thorns, as if they had hands, held fast together,",
+    "startTime": 0,
+    "endTime": 5304,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihnen",
+      "english": "them",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "möglich,",
+      "english": "possible",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "denn",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornen,",
+      "english": "thorns",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätten",
+      "english": "had they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hände,",
+      "english": "hands",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hielten",
+      "english": "held",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fest",
+      "english": "firmly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammen,",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "und die Jünglinge blieben darin hängen, konnten sich nicht wieder los machen und starben eines jämmerlichen Todes.",
+    "englishTranslation": "and the young men got stuck in them, could not get loose again, and died a miserable death.",
+    "startTime": 0,
+    "endTime": 5976,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jünglinge",
+      "english": "youths",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blieben",
+      "english": "remained",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darin",
+      "english": "in it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hängen,",
+      "english": "caught",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnten",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "los",
+      "english": "free",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machen",
+      "english": "make",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "starben",
+      "english": "died",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eines",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jämmerlichen",
+      "english": "miserable",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Todes.",
+      "english": "death",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Nach langen langen Jahren kam wieder einmal ein Königssohn in das Land,",
+    "englishTranslation": "After many, many years, a prince came to the land once again,",
+    "startTime": 0,
+    "endTime": 4200,
+    "words": [
+     {
+      "german": "Nach",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "langen",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "langen",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahren",
+      "english": "years",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Land,",
+      "english": "land",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "und hörte wie ein alter Mann von der Dornhecke erzählte, es sollte ein Schloss dahinter stehen,",
+    "englishTranslation": "and heard an old man tell of the thorn hedge, that there should be a castle behind it,",
+    "startTime": 0,
+    "endTime": 5160,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alter",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornhecke",
+      "english": "thorn hedge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erzählte,",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dahinter",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stehen,",
+      "english": "stand",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "in welchem eine wunderschöne Königstochter, Dornröschen genannt, schon seit hundert Jahren schliefe,",
+    "englishTranslation": "in which a most beautiful king's daughter, called Briar Rose, had been sleeping for a hundred years,",
+    "startTime": 0,
+    "endTime": 5784,
+    "words": [
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "welchem",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wunderschöne",
+      "english": "most beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter,",
+      "english": "princess",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornröschen",
+      "english": "Briar Rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "genannt,",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seit",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hundert",
+      "english": "a hundred",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahren",
+      "english": "years",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schliefe,",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "und mit ihr schliefe der König und die Königin und der ganze Hofstaat.",
+    "englishTranslation": "and with her slept the king and the queen and all the court.",
+    "startTime": 0,
+    "endTime": 3888,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schliefe",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganze",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hofstaat.",
+      "english": "court",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Er wusste auch von seinem Großvater dass schon viele Königssöhne gekommen wären und versucht hätten durch die Dornenhecke zu dringen,",
+    "englishTranslation": "He also knew from his grandfather that many princes had already come and tried to break through the thorn hedge,",
+    "startTime": 0,
+    "endTime": 6864,
+    "words": [
+     {
+      "german": "Er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinem",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großvater",
+      "english": "grandfather",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viele",
+      "english": "many",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssöhne",
+      "english": "princes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekommen",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wären",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versucht",
+      "english": "tried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätten",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "durch",
+      "english": "through",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornenhecke",
+      "english": "thorn hedge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dringen,",
+      "english": "penetrate",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "aber sie wären darin hängen geblieben und eines traurigen Todes gestorben.",
+    "englishTranslation": "but had gotten stuck in it and died a sorrowful death.",
+    "startTime": 0,
+    "endTime": 4080,
+    "words": [
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wären",
+      "english": "had been",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darin",
+      "english": "in it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hängen",
+      "english": "caught",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geblieben",
+      "english": "remained",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eines",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "traurigen",
+      "english": "sorrowful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Todes",
+      "english": "death",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gestorben.",
+      "english": "died",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Da sprach der Jüngling „ich fürchte mich nicht, ich will hinaus und das schöne Dornröschen sehen.“",
+    "englishTranslation": "Then the young man said, \"I am not afraid, I will go and see the beautiful Briar Rose.\"",
+    "startTime": 0,
+    "endTime": 5208,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jüngling",
+      "english": "youth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fürchte",
+      "english": "fear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "myself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht,",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schöne",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornröschen",
+      "english": "Briar Rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehen.“",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Der gute Alte mochte ihm abrathen, wie er wollte, er hörte nicht auf seine Worte.",
+    "englishTranslation": "The good old man tried to dissuade him as he might, but he did not listen to his words.",
+    "startTime": 0,
+    "endTime": 4632,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gute",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Alte",
+      "english": "old man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mochte",
+      "english": "tried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abrathen,",
+      "english": "dissuade",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte,",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seine",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Worte.",
+      "english": "words",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Nun waren aber gerade die hundert Jahre verflossen, und der Tag war gekommen, wo Dornröschen wieder erwachen sollte.",
+    "englishTranslation": "Now the hundred years had just passed, and the day had come when Briar Rose should awaken again.",
+    "startTime": 0,
+    "endTime": 6456,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerade",
+      "english": "just",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hundert",
+      "english": "hundred",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahre",
+      "english": "years",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verflossen,",
+      "english": "passed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekommen,",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornröschen",
+      "english": "Briar Rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erwachen",
+      "english": "awake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte.",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Als der Königssohn sich der Dornenhecke näherte, waren es lauter große schöne Blumen,",
+    "englishTranslation": "As the prince approached the thorn hedge, they were nothing but large beautiful flowers,",
+    "startTime": 0,
+    "endTime": 5160,
+    "words": [
+     {
+      "german": "Als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornenhecke",
+      "english": "thorn hedge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "näherte,",
+      "english": "approached",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lauter",
+      "english": "nothing but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schöne",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blumen,",
+      "english": "flowers",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "die taten sich von selbst auseinander und ließen ihn unbeschädigt hindurch, und hinter ihm taten sie sich wieder als eine Hecke zusammen.",
+    "englishTranslation": "The thorns parted of their own accord and let him pass through unharmed, and behind him they closed together again like a hedge.",
+    "startTime": 0,
+    "endTime": 7320,
+    "words": [
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "taten",
+      "english": "parted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selbst",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auseinander",
+      "english": "apart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließen",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unbeschädigt",
+      "english": "unharmed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hindurch,",
+      "english": "through",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinter",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "taten",
+      "english": "parted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hecke",
+      "english": "hedge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammen.",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Im Schlosshof sah er die Pferde und scheckigen Jagdhunde liegen und schlafen,",
+    "englishTranslation": "In the castle courtyard he saw the horses and spotted hunting dogs lying and sleeping.",
+    "startTime": 0,
+    "endTime": 4128,
+    "words": [
+     {
+      "german": "Im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlosshof",
+      "english": "castle courtyard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pferde",
+      "english": "horses",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "scheckigen",
+      "english": "spotted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jagdhunde",
+      "english": "hunting dogs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liegen",
+      "english": "lying",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlafen,",
+      "english": "sleeping",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-04",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "auf dem Dache saßen die Tauben und hatten das Köpfchen unter den Flügel gesteckt.",
+    "englishTranslation": "On the roof sat the pigeons with their little heads tucked under their wings.",
+    "startTime": 0,
+    "endTime": 4272,
+    "words": [
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dache",
+      "english": "roof",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saßen",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tauben",
+      "english": "pigeons",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatten",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Köpfchen",
+      "english": "little head",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unter",
+      "english": "under",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Flügel",
+      "english": "wing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesteckt.",
+      "english": "tucked",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-dornroeschen-05",
+   "sk": "META",
+   "id": "grimm-dornroeschen-05",
+   "title": "Dornröschen · Teil 5/5",
+   "englishTitle": "Little Briar Rose (Brothers Grimm, 1857) · Part 5/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Dornr%C3%B6schen_%281857%29; modern spelling",
+   "totalSegments": 17,
+   "maxScore": 1440,
+   "durationSec": 83,
+   "createdAt": "2026-12-13T18:09:05.000Z",
+   "series": {
+    "id": "grimm-dornroeschen",
+    "title": "Dornröschen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 5,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Und als er ins Haus kam, schliefen die Fliegen an der Wand, der Koch in der Küche hielt noch die Hand,",
+    "englishTranslation": "And when he came into the house, flies slept on the wall, the cook in the kitchen still held his hand,",
+    "startTime": 0,
+    "endTime": 5376,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schliefen",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fliegen",
+      "english": "flies",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wand,",
+      "english": "wall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Koch",
+      "english": "cook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Küche",
+      "english": "kitchen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hielt",
+      "english": "held",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand,",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "als wollte er den Jungen anpacken, und die Magd saß vor dem schwarzen Huhn, das sollte gerupft werden.",
+    "englishTranslation": "as if he wanted to grab the boy, and the maid sat in front of the black hen that was to be plucked. (Magd is an old word for a servant girl on a farm or in a house.)",
+    "startTime": 0,
+    "endTime": 5496,
+    "words": [
+     {
+      "german": "als",
+      "english": "as if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jungen",
+      "english": "boy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anpacken,",
+      "english": "grab",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Magd",
+      "english": "maid, servant girl (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwarzen",
+      "english": "black",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Huhn,",
+      "english": "hen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerupft",
+      "english": "plucked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden.",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Da ging er weiter, und sah im Saale den ganzen Hofstaat liegen und schlafen,",
+    "englishTranslation": "Then he went further and saw the entire court lying and sleeping in the hall,",
+    "startTime": 0,
+    "endTime": 4320,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter,",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Saale",
+      "english": "the hall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganzen",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hofstaat",
+      "english": "court",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liegen",
+      "english": "lying",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlafen,",
+      "english": "sleeping",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "und oben bei dem Throne lag der König und die Königin.",
+    "englishTranslation": "and up by the throne lay the king and the queen.",
+    "startTime": 0,
+    "endTime": 3192,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "above",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Throne",
+      "english": "throne",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin.",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Da ging er noch weiter, und alles war so still, dass einer seinen Atem hören konnte,",
+    "englishTranslation": "Then he went on further, and everything was so quiet that one could hear his own breath,",
+    "startTime": 0,
+    "endTime": 5232,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter,",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "still,",
+      "english": "quiet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinen",
+      "english": "one's",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Atem",
+      "english": "breath",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hören",
+      "english": "hear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "und endlich kam er zu dem Turm und öffnete die Thüre zu der kleinen Stube, in welcher Dornröschen schlief.",
+    "englishTranslation": "and finally he came to the tower and opened the door to the little room in which Sleeping Beauty slept.",
+    "startTime": 0,
+    "endTime": 6168,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Turm",
+      "english": "tower",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "öffnete",
+      "english": "opened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thüre",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleinen",
+      "english": "little",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stube,",
+      "english": "room",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "welcher",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornröschen",
+      "english": "Briar Rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlief.",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Da lag es und war so schön, dass er die Augen nicht abwenden konnte,",
+    "englishTranslation": "There she lay and was so beautiful that he could not take his eyes away,",
+    "startTime": 0,
+    "endTime": 4128,
+    "words": [
+     {
+      "german": "Da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schön,",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abwenden",
+      "english": "turn away",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "und er bückte sich und gab ihm einen Kuss.",
+    "englishTranslation": "and he bent down and gave her a kiss.",
+    "startTime": 0,
+    "endTime": 2352,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bückte",
+      "english": "bent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gab",
+      "english": "gave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kuss.",
+      "english": "kiss",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Wie er es mit dem Kuss berührt hatte, schlug Dornröschen die Augen auf, erwachte, und blickte ihn ganz freundlich an.",
+    "englishTranslation": "As soon as he touched her with the kiss, Sleeping Beauty opened her eyes, awoke, and looked at him very kindly.",
+    "startTime": 0,
+    "endTime": 6576,
+    "words": [
+     {
+      "german": "Wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kuss",
+      "english": "kiss",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "berührt",
+      "english": "touched",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlug",
+      "english": "opened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornröschen",
+      "english": "Briar Rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erwachte,",
+      "english": "awoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blickte",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "very",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "freundlich",
+      "english": "friendly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an.",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Da gingen sie zusammen herab, und der König erwachte und die Königin,",
+    "englishTranslation": "Then they went down together, and the king awoke and the queen,",
+    "startTime": 0,
+    "endTime": 3912,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gingen",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammen",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herab,",
+      "english": "downstairs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erwachte",
+      "english": "awoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin,",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "und der ganze Hofstaat, und sahen einander mit großen Augen an.",
+    "englishTranslation": "and the entire court, and they looked at each other with wide eyes.",
+    "startTime": 0,
+    "endTime": 3696,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganze",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hofstaat,",
+      "english": "court",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sahen",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einander",
+      "english": "each other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großen",
+      "english": "big",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an.",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Und die Pferde im Hof standen auf und rüttelten sich: die Jagdhunde sprangen und wedelten:",
+    "englishTranslation": "And the horses in the courtyard stood up and shook themselves: the hunting dogs jumped up and wagged their tails:",
+    "startTime": 0,
+    "endTime": 5184,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pferde",
+      "english": "horses",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hof",
+      "english": "courtyard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "standen",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rüttelten",
+      "english": "shook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich:",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jagdhunde",
+      "english": "hunting dogs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprangen",
+      "english": "jumped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wedelten:",
+      "english": "wagged",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "die Tauben auf dem Dache zogen das Köpfchen unterm Flügel hervor,",
+    "englishTranslation": "the pigeons on the roof pulled their little heads out from under their wings,",
+    "startTime": 0,
+    "endTime": 3672,
+    "words": [
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tauben",
+      "english": "pigeons",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dache",
+      "english": "roof",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zogen",
+      "english": "pulled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Köpfchen",
+      "english": "little head",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unterm",
+      "english": "from under",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Flügel",
+      "english": "wing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hervor,",
+      "english": "forth",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "sahen umher und flogen ins Feld: die Fliegen an den Wänden krochen weiter:",
+    "englishTranslation": "looked around and flew into the field: the flies on the walls crawled on:",
+    "startTime": 0,
+    "endTime": 4632,
+    "words": [
+     {
+      "german": "sahen",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "umher",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "flogen",
+      "english": "flew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Feld:",
+      "english": "field",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fliegen",
+      "english": "flies",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wänden",
+      "english": "walls",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "krochen",
+      "english": "crawled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter:",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "das Feuer in der Küche erhob sich, flackerte: und kochte das Essen: der Braten fing wieder an zu brutzeln:",
+    "englishTranslation": "the fire in the kitchen rose up, flickered and cooked the food: the roast began to sizzle again:",
+    "startTime": 0,
+    "endTime": 6192,
+    "words": [
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Feuer",
+      "english": "fire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Küche",
+      "english": "kitchen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erhob",
+      "english": "rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich,",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "flackerte:",
+      "english": "flickered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kochte",
+      "english": "cooked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Essen:",
+      "english": "food",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Braten",
+      "english": "roast",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "sizzle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brutzeln:",
+      "english": "sizzle",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "und der Koch gab dem Jungen eine Ohrfeige dass er schrie: und die Magd rupfte das Huhn fertig.",
+    "englishTranslation": "and the cook gave the boy a slap on the cheek so that he cried out: and the maid finished plucking the hen. (Magd is an old word for a servant girl on a farm or in a house.)",
+    "startTime": 0,
+    "endTime": 5256,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Koch",
+      "english": "cook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gab",
+      "english": "gave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jungen",
+      "english": "boy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ohrfeige",
+      "english": "box on the ear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schrie:",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Magd",
+      "english": "maid, servant girl (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rupfte",
+      "english": "plucked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Huhn",
+      "english": "hen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fertig.",
+      "english": "finished",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-dornroeschen-05",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "Und da wurde die Hochzeit des Königssohns mit dem Dornröschen in aller Pracht gefeiert, und sie lebten vergnügt bis an ihr Ende.",
+    "englishTranslation": "And then the wedding of the king's son with Sleeping Beauty was celebrated in great splendor, and they lived contentedly until the end of their days.",
+    "startTime": 0,
+    "endTime": 7152,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wurde",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hochzeit",
+      "english": "wedding",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohns",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornröschen",
+      "english": "Briar Rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aller",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pracht",
+      "english": "splendor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefeiert,",
+      "english": "celebrated",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lebten",
+      "english": "lived",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vergnügt",
+      "english": "contented",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "their",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ende.",
+      "english": "end",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ }
+]

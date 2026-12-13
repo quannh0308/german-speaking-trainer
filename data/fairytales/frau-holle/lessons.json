@@ -1,0 +1,7498 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-frau-holle-01",
+   "sk": "META",
+   "id": "grimm-frau-holle-01",
+   "title": "Frau Holle · Teil 1/5",
+   "englishTitle": "Mother Hulda (Brothers Grimm, 1857) · Part 1/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Frau_Holle_%281857%29; modern spelling",
+   "totalSegments": 14,
+   "maxScore": 1106,
+   "durationSec": 62,
+   "createdAt": "2026-12-13T18:06:01.000Z",
+   "series": {
+    "id": "grimm-frau-holle",
+    "title": "Frau Holle",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 1,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Eine Witwe hatte zwei Töchter, davon war die eine schön und fleißig, die andere hässlich und faul.",
+    "englishTranslation": "A widow had two daughters, one was beautiful and hardworking, the other was ugly and lazy.",
+    "startTime": 0,
+    "endTime": 5976,
+    "words": [
+     {
+      "german": "Eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Witwe",
+      "english": "widow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zwei",
+      "english": "two",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Töchter,",
+      "english": "daughters",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davon",
+      "english": "of which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schön",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fleißig,",
+      "english": "diligent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andere",
+      "english": "other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hässlich",
+      "english": "ugly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "faul.",
+      "english": "lazy",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Sie hatte aber die hässliche und faule, weil sie ihre rechte Tochter war,",
+    "englishTranslation": "But she loved the ugly and lazy one much more because she was her own daughter,",
+    "startTime": 0,
+    "endTime": 4152,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hässliche",
+      "english": "ugly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "faule,",
+      "english": "lazy one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rechte",
+      "english": "true",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tochter",
+      "english": "daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "viel lieber, und die andere musste alle Arbeit tun und der Aschenputtel im Hause sein.",
+    "englishTranslation": "and the other had to do all the work and be like Cinderella in the house.",
+    "startTime": 0,
+    "endTime": 4776,
+    "words": [
+     {
+      "german": "viel",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieber,",
+      "english": "dearer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andere",
+      "english": "other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Arbeit",
+      "english": "work",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tun",
+      "english": "do",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Aschenputtel",
+      "english": "cinder girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hause",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein.",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Das arme Mädchen musste sich täglich auf die große Straße bei einem Brunnen setzen,",
+    "englishTranslation": "The poor girl had to sit every day on the great road by a well,",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "arme",
+      "english": "poor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "täglich",
+      "english": "daily",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Straße",
+      "english": "road",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzen,",
+      "english": "sit",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "und musste so viel spinnen, dass ihm das Blut aus den Fingern sprang.",
+    "englishTranslation": "and had to spin so much that blood ran from her fingers.",
+    "startTime": 0,
+    "endTime": 3600,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viel",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinnen,",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blut",
+      "english": "blood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fingern",
+      "english": "fingers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang.",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Nun trug es sich zu, dass die Spule einmal ganz blutig war,",
+    "englishTranslation": "Now it happened that the spool was once completely covered in blood,",
+    "startTime": 0,
+    "endTime": 3504,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trug",
+      "english": "it happened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "occurred",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spule",
+      "english": "bobbin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "quite",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blutig",
+      "english": "bloody",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "da bückte es sich damit in den Brunnen und wollte sie abwaschen: sie sprang ihm aber aus der Hand und fiel hinab.",
+    "englishTranslation": "so she bent down with it into the well and wanted to wash it, but it jumped from her hand and fell down.",
+    "startTime": 0,
+    "endTime": 5712,
+    "words": [
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bückte",
+      "english": "bent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "with it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abwaschen:",
+      "english": "wash off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "out of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinab.",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Es weinte, lief zur Stiefmutter und erzählte ihr das Unglück.",
+    "englishTranslation": "She cried, ran to her stepmother, and told her of the misfortune.",
+    "startTime": 0,
+    "endTime": 3744,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinte,",
+      "english": "wept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lief",
+      "english": "ran",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stiefmutter",
+      "english": "stepmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erzählte",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Unglück.",
+      "english": "misfortune",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Sie schalt es aber so heftig und war so unbarmherzig,",
+    "englishTranslation": "But her stepmother scolded her so harshly and was so merciless,",
+    "startTime": 0,
+    "endTime": 3336,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schalt",
+      "english": "scolded",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heftig",
+      "english": "violently",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unbarmherzig,",
+      "english": "merciless",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "dass sie sprach „hast du die Spule hinunterfallen lassen, so hol sie auch wieder herauf.“",
+    "englishTranslation": "that she said \"if you let the spool fall down, then bring it back up again.\"",
+    "startTime": 0,
+    "endTime": 4680,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„hast",
+      "english": "have you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spule",
+      "english": "bobbin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinunterfallen",
+      "english": "fall down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassen,",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hol",
+      "english": "get",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herauf.“",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Da ging das Mädchen zu dem Brunnen zurück und wusste nicht was es anfangen sollte:",
+    "englishTranslation": "So the girl went back to the well and did not know what to do:",
+    "startTime": 0,
+    "endTime": 4176,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zurück",
+      "english": "back",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anfangen",
+      "english": "begin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte:",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "und in seiner Herzensangst sprang es in den Brunnen hinein, um die Spule zu holen.",
+    "englishTranslation": "and in her great distress she jumped into the well to fetch the spool.",
+    "startTime": 0,
+    "endTime": 4680,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seiner",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herzensangst",
+      "english": "heart's anguish",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein,",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "in order",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spule",
+      "english": "bobbin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "holen.",
+      "english": "fetch",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Es verlor die Besinnung, und als es erwachte und wieder zu sich selber kam,",
+    "englishTranslation": "She lost consciousness, and when she awoke and came to herself again,",
+    "startTime": 0,
+    "endTime": 4392,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verlor",
+      "english": "lost",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Besinnung,",
+      "english": "consciousness",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erwachte",
+      "english": "awoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selber",
+      "english": "self",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-01",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "war es auf einer schönen Wiese wo die Sonne schien und viel tausend Blumen standen.",
+    "englishTranslation": "she was in a beautiful meadow where the sun was shining and many thousands of flowers were growing.",
+    "startTime": 0,
+    "endTime": 4608,
+    "words": [
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönen",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wiese",
+      "english": "meadow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sonne",
+      "english": "sun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schien",
+      "english": "shone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viel",
+      "english": "many",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tausend",
+      "english": "thousand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blumen",
+      "english": "flowers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "standen.",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-frau-holle-02",
+   "sk": "META",
+   "id": "grimm-frau-holle-02",
+   "title": "Frau Holle · Teil 2/5",
+   "englishTitle": "Mother Hulda (Brothers Grimm, 1857) · Part 2/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Frau_Holle_%281857%29; modern spelling",
+   "totalSegments": 16,
+   "maxScore": 1423,
+   "durationSec": 81,
+   "createdAt": "2026-12-13T18:06:02.000Z",
+   "series": {
+    "id": "grimm-frau-holle",
+    "title": "Frau Holle",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 2,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Auf dieser Wiese ging es fort und kam zu einem Backofen, der war voller Brot;",
+    "englishTranslation": "On this meadow she went along and came to an oven that was full of bread;",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "Auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dieser",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wiese",
+      "english": "meadow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort",
+      "english": "forth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Backofen,",
+      "english": "oven",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voller",
+      "english": "full of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brot;",
+      "english": "bread",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "das Brot aber rief „ach, zieh mich raus, zieh mich raus, sonst verbrenn ich: ich bin schon längst ausgebacken.“",
+    "englishTranslation": "and the bread cried out \"oh, pull me out, pull me out, or I will burn: I have been baked for a long time now.\"",
+    "startTime": 0,
+    "endTime": 6144,
+    "words": [
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brot",
+      "english": "bread",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ach,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zieh",
+      "english": "pull",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "raus,",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zieh",
+      "english": "pull",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "raus,",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sonst",
+      "english": "otherwise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verbrenn",
+      "english": "burn",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich:",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "längst",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ausgebacken.“",
+      "english": "baked",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Da trat es herzu, und holte mit dem Brotschieber alles nach einander heraus.",
+    "englishTranslation": "So she went over and took everything out one after another with the bread peel.",
+    "startTime": 0,
+    "endTime": 4440,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trat",
+      "english": "stepped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herzu,",
+      "english": "over there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "holte",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brotschieber",
+      "english": "bread shovel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "one after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einander",
+      "english": "another",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heraus.",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Danach ging es weiter und kam zu einem Baum, der hing voll Äpfel,",
+    "englishTranslation": "After that she went on and came to a tree that was full of apples,",
+    "startTime": 0,
+    "endTime": 3912,
+    "words": [
+     {
+      "german": "Danach",
+      "english": "after that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Baum,",
+      "english": "tree",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hing",
+      "english": "hung",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "full of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Äpfel,",
+      "english": "apples",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "und rief ihm zu „ach schüttel mich, schüttel mich, wir Äpfel sind alle mit einander reif.“",
+    "englishTranslation": "and it called out to her \"oh, shake me, shake me, we apples are all ripe together.\"",
+    "startTime": 0,
+    "endTime": 5064,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ach",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schüttel",
+      "english": "shake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schüttel",
+      "english": "shake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Äpfel",
+      "english": "apples",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sind",
+      "english": "are",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einander",
+      "english": "one another",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "reif.“",
+      "english": "ripe",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Da schüttelte es den Baum, dass die Äpfel fielen als regneten sie, und schüttelte bis keiner mehr oben war;",
+    "englishTranslation": "So she shook the tree so that the apples fell as if it were raining, and shook until none were left up high;",
+    "startTime": 0,
+    "endTime": 5904,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schüttelte",
+      "english": "shook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Baum,",
+      "english": "tree",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Äpfel",
+      "english": "apples",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fielen",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "regneten",
+      "english": "rained",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie,",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schüttelte",
+      "english": "shook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keiner",
+      "english": "none",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "more",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "above",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war;",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "und als es alle in einen Haufen zusammengelegt hatte, ging es wieder weiter.",
+    "englishTranslation": "and when she had gathered them all into a pile, she went on her way again.",
+    "startTime": 0,
+    "endTime": 4104,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haufen",
+      "english": "heap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammengelegt",
+      "english": "gathered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter.",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Endlich kam es zu einem kleinen Haus, daraus guckte eine alte Frau,",
+    "englishTranslation": "Finally she came to a little house, and an old woman peeked out,",
+    "startTime": 0,
+    "endTime": 4104,
+    "words": [
+     {
+      "german": "Endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleinen",
+      "english": "small",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus,",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daraus",
+      "english": "from which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "guckte",
+      "english": "peeked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alte",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau,",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "weil sie aber so große Zähne hatte, ward ihm angst, und es wollte fortlaufen.",
+    "englishTranslation": "but because she had such big teeth, the girl became frightened and wanted to run away.",
+    "startTime": 0,
+    "endTime": 4560,
+    "words": [
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zähne",
+      "english": "teeth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "angst,",
+      "english": "afraid",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fortlaufen.",
+      "english": "run away",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Die alte Frau aber rief ihm nach „was fürchtest du dich, liebes Kind? bleib bei mir,",
+    "englishTranslation": "But the old woman called after her \"why are you afraid, dear child? stay with me,",
+    "startTime": 0,
+    "endTime": 4848,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alte",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fürchtest",
+      "english": "fear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich,",
+      "english": "yourself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liebes",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind?",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bleib",
+      "english": "stay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "wenn du alle Arbeit im Hause ordentlich tun willst, so soll dirs gut gehn.",
+    "englishTranslation": "if you will do all the work in the house properly, then things will go well for you.",
+    "startTime": 0,
+    "endTime": 4128,
+    "words": [
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Arbeit",
+      "english": "work",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hause",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ordentlich",
+      "english": "properly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tun",
+      "english": "do",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "willst,",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dirs",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehn.",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Du musst nur Acht geben dass du mein Bett gut machst und es fleißig aufschüttelst,",
+    "englishTranslation": "You must only be careful to make my bed well and shake it diligently,",
+    "startTime": 0,
+    "endTime": 4320,
+    "words": [
+     {
+      "german": "Du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musst",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Acht",
+      "english": "attention",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geben",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machst",
+      "english": "make",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fleißig",
+      "english": "diligently",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufschüttelst,",
+      "english": "shake",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "dass die Federn fliegen, dann schneit es in der Welt; ich bin die Frau Holle.“",
+    "englishTranslation": "so that the feathers fly, then it snows in the world; I am Mother Holle.\"",
+    "startTime": 0,
+    "endTime": 4080,
+    "words": [
+     {
+      "german": "dass",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Federn",
+      "english": "feathers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fliegen,",
+      "english": "fly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schneit",
+      "english": "snows",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt;",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle.“",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Weil die Alte ihm so gut zusprach, so fasste sich das Mädchen ein Herz, willigte ein und begab sich in ihren Dienst.",
+    "englishTranslation": "Because the old woman spoke so kindly to her, the girl took heart, agreed, and entered her service.",
+    "startTime": 0,
+    "endTime": 6720,
+    "words": [
+     {
+      "german": "Weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Alte",
+      "english": "old woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusprach,",
+      "english": "spoke to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fasste",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herz,",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "willigte",
+      "english": "agreed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "begab",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihren",
+      "english": "service",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dienst.",
+      "english": "service",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "Es besorgte auch alles nach ihrer Zufriedenheit, und schüttelte ihr das Bett immer gewaltig auf dass die Federn wie Schneeflocken umher flogen;",
+    "englishTranslation": "She took care of everything to her satisfaction, and always shook her bed so vigorously that the feathers flew about like snowflakes;",
+    "startTime": 0,
+    "endTime": 7704,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besorgte",
+      "english": "cared for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrer",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zufriedenheit,",
+      "english": "satisfaction",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schüttelte",
+      "english": "shook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "always",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewaltig",
+      "english": "mightily",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "feathers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Federn",
+      "english": "like",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "snowflakes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schneeflocken",
+      "english": "about",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "umher",
+      "english": "flew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "flogen;",
+      "english": "flew",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-02",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "dafür hatte es auch ein gut Leben bei ihr, kein böses Wort, und alle Tage Gesottenes und Gebratenes.",
+    "englishTranslation": "and in return she had a good life with her, no harsh words, and boiled and roasted meat every day.",
+    "startTime": 0,
+    "endTime": 6240,
+    "words": [
+     {
+      "german": "dafür",
+      "english": "for that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leben",
+      "english": "life",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr,",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kein",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "böses",
+      "english": "harsh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wort,",
+      "english": "word",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "every",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tage",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesottenes",
+      "english": "boiled food",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gebratenes.",
+      "english": "roasted food",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-frau-holle-03",
+   "sk": "META",
+   "id": "grimm-frau-holle-03",
+   "title": "Frau Holle · Teil 3/5",
+   "englishTitle": "Mother Hulda (Brothers Grimm, 1857) · Part 3/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Frau_Holle_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1166,
+   "durationSec": 64,
+   "createdAt": "2026-12-13T18:06:03.000Z",
+   "series": {
+    "id": "grimm-frau-holle",
+    "title": "Frau Holle",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 3,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Nun war es eine Zeitlang bei der Frau Holle, da ward es traurig und wusste anfangs selbst nicht was ihm fehlte,",
+    "englishTranslation": "Now she had been with Frau Holle for some time, and she became sad and at first didn't even know what was wrong with her,",
+    "startTime": 0,
+    "endTime": 6144,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeitlang",
+      "english": "while",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle,",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "traurig",
+      "english": "sad",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anfangs",
+      "english": "at first",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selbst",
+      "english": "even",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fehlte,",
+      "english": "lacked",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "endlich merkte es dass es Heimweh war;",
+    "englishTranslation": "but finally she realized that it was homesickness;",
+    "startTime": 0,
+    "endTime": 2376,
+    "words": [
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "merkte",
+      "english": "realized",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Heimweh",
+      "english": "homesickness",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war;",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "ob es ihm hier gleich viel tausendmal besser ging als zu Haus, so hatte es doch ein Verlangen dahin.",
+    "englishTranslation": "even though things were going a thousand times better for her here than at home, she still had a longing to go back.",
+    "startTime": 0,
+    "endTime": 5640,
+    "words": [
+     {
+      "german": "ob",
+      "english": "although",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hier",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gleich",
+      "english": "just",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viel",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tausendmal",
+      "english": "thousand times",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besser",
+      "english": "better",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "than",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus,",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Verlangen",
+      "english": "longing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dahin.",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Endlich sagte es zu ihr „ich habe den Jammer nach Haus kriegt,",
+    "englishTranslation": "Finally she said to her, 'I have gotten such a terrible yearning for home,",
+    "startTime": 0,
+    "endTime": 3432,
+    "words": [
+     {
+      "german": "Endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jammer",
+      "english": "misery",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kriegt,",
+      "english": "gotten",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "und wenn es mir auch noch so gut hier unten geht,",
+    "englishTranslation": "and even if things go ever so well for me down here,",
+    "startTime": 0,
+    "endTime": 2448,
+    "words": [
+     {
+      "german": "und",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "even",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hier",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unten",
+      "english": "below",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geht,",
+      "english": "goes",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "so kann ich doch nicht länger bleiben, ich muss wieder hinauf zu den Meinigen.“",
+    "englishTranslation": "I still cannot stay any longer, I must go back up to my family.'",
+    "startTime": 0,
+    "endTime": 3912,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "länger",
+      "english": "longer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bleiben,",
+      "english": "stay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "muss",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Meinigen.“",
+      "english": "mine",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Die Frau Holle sagte „es gefällt mir, dass du wieder nach Haus verlangst,",
+    "englishTranslation": "Frau Holle said, 'It pleases me that you long for home again,",
+    "startTime": 0,
+    "endTime": 3552,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefällt",
+      "english": "pleases",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verlangst,",
+      "english": "yearn",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "und weil du mir so treu gedient hast, so will ich dich selbst wieder hinauf bringen.“",
+    "englishTranslation": "and because you have served me so faithfully, I myself will take you back up.'",
+    "startTime": 0,
+    "endTime": 4224,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "treu",
+      "english": "faithfully",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gedient",
+      "english": "served",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast,",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selbst",
+      "english": "myself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bringen.“",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Sie nahm es darauf bei der Hand und führte es vor ein großes Thor.",
+    "englishTranslation": "She took her by the hand and led her to a great gate.",
+    "startTime": 0,
+    "endTime": 3624,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahm",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darauf",
+      "english": "thereupon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "führte",
+      "english": "led",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großes",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thor.",
+      "english": "gate",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Das Thor ward aufgetan, und wie das Mädchen gerade darunter stand, fiel ein gewaltiger Goldregen,",
+    "englishTranslation": "The gate opened, and as the girl stood right beneath it, a mighty rain of gold fell,",
+    "startTime": 0,
+    "endTime": 5952,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thor",
+      "english": "gate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufgetan,",
+      "english": "opened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "maiden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerade",
+      "english": "just",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darunter",
+      "english": "underneath",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand,",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewaltiger",
+      "english": "mighty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Goldregen,",
+      "english": "gold rain",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "und alles Gold blieb an ihm hängen, so dass es über und über davon bedeckt war.",
+    "englishTranslation": "and all the gold stuck to her, so that she was completely covered with it.",
+    "startTime": 0,
+    "endTime": 4776,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blieb",
+      "english": "stayed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hängen,",
+      "english": "clinging",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davon",
+      "english": "with it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bedeckt",
+      "english": "covered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war.",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "„Das sollst du haben, weil du so fleißig gewesen bist“ sprach die Frau Holle und gab ihm auch die Spule wieder,",
+    "englishTranslation": "'You shall have this because you have been so diligent,' said Frau Holle, and also gave her back the spindle,",
+    "startTime": 0,
+    "endTime": 5904,
+    "words": [
+     {
+      "german": "„Das",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollst",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben,",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fleißig",
+      "english": "diligent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewesen",
+      "english": "been",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bist“",
+      "english": "are",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gab",
+      "english": "gave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spule",
+      "english": "spindle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder,",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "die ihm in den Brunnen gefallen war.",
+    "englishTranslation": "which had fallen into the well.",
+    "startTime": 0,
+    "endTime": 1968,
+    "words": [
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefallen",
+      "english": "fallen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war.",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Darauf ward das Thor verschlossen, und das Mädchen befand sich oben auf der Welt, nicht weit von seiner Mutter Haus:",
+    "englishTranslation": "Then the gate was closed, and the girl found herself up in the world again, not far from her mother's house;",
+    "startTime": 0,
+    "endTime": 6216,
+    "words": [
+     {
+      "german": "Darauf",
+      "english": "thereupon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thor",
+      "english": "gate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verschlossen,",
+      "english": "closed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "maiden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "befand",
+      "english": "found",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "above",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt,",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weit",
+      "english": "far",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seiner",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mutter",
+      "english": "mother's",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus:",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-03",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "und als es in den Hof kam, saß der Hahn auf dem Brunnen und rief",
+    "englishTranslation": "and when she came into the courtyard, the rooster sat on the well and cried",
+    "startTime": 0,
+    "endTime": 3792,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hof",
+      "english": "courtyard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-frau-holle-04",
+   "sk": "META",
+   "id": "grimm-frau-holle-04",
+   "title": "Frau Holle · Teil 4/5",
+   "englishTitle": "Mother Hulda (Brothers Grimm, 1857) · Part 4/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Frau_Holle_%281857%29; modern spelling",
+   "totalSegments": 14,
+   "maxScore": 1132,
+   "durationSec": 63,
+   "createdAt": "2026-12-13T18:06:04.000Z",
+   "series": {
+    "id": "grimm-frau-holle",
+    "title": "Frau Holle",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 4,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„kikeriki, unsere goldene Jungfrau ist wieder hie.“",
+    "englishTranslation": "'cock-a-doodle-doo, our golden maiden is back here.' (Jungfrau here means 'maiden, young woman'; today it usually means 'virgin'.)",
+    "startTime": 0,
+    "endTime": 3192,
+    "words": [
+     {
+      "german": "„kikeriki,",
+      "english": "cock-a-doodle-doo",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unsere",
+      "english": "our",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jungfrau",
+      "english": "maiden (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hie.“",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Da ging es hinein zu seiner Mutter, und weil es so mit Gold bedeckt ankam,",
+    "englishTranslation": "Then she went inside to her mother, and because she arrived so covered with gold,",
+    "startTime": 0,
+    "endTime": 4200,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein",
+      "english": "inside",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seiner",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mutter,",
+      "english": "mother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bedeckt",
+      "english": "covered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ankam,",
+      "english": "arrived",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "ward es von ihr und der Schwester gut aufgenommen.",
+    "englishTranslation": "she was well received by her and her sister.",
+    "startTime": 0,
+    "endTime": 2736,
+    "words": [
+     {
+      "german": "ward",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schwester",
+      "english": "sister",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufgenommen.",
+      "english": "received",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Das Mädchen erzählte alles, was ihm begegnet war, und als die Mutter hörte wie es zu dem großen Reichtum gekommen war,",
+    "englishTranslation": "The girl told everything that had happened to her, and when the mother heard how she had come by such great wealth,",
+    "startTime": 0,
+    "endTime": 6648,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "maiden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erzählte",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles,",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "begegnet",
+      "english": "befallen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mutter",
+      "english": "mother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großen",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reichtum",
+      "english": "wealth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekommen",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "wollte sie der andern hässlichen und faulen Tochter gerne dasselbe Glück verschaffen.",
+    "englishTranslation": "she wanted to arrange the same good fortune for her other ugly and lazy daughter.",
+    "startTime": 0,
+    "endTime": 4440,
+    "words": [
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andern",
+      "english": "other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hässlichen",
+      "english": "ugly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "faulen",
+      "english": "lazy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tochter",
+      "english": "daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerne",
+      "english": "gladly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dasselbe",
+      "english": "the same",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Glück",
+      "english": "luck",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verschaffen.",
+      "english": "procure",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Sie musste sich an den Brunnen setzen und spinnen; und damit ihre Spule blutig ward,",
+    "englishTranslation": "She had to sit by the well and spin; and so that her spindle would become bloody,",
+    "startTime": 0,
+    "endTime": 4824,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzen",
+      "english": "sit",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinnen;",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spule",
+      "english": "spindle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blutig",
+      "english": "bloody",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward,",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "stach sie sich in die Finger und stieß sich die Hand in die Dornhecke.",
+    "englishTranslation": "she pricked her fingers and pushed her hand into the thorn hedge.",
+    "startTime": 0,
+    "endTime": 3456,
+    "words": [
+     {
+      "german": "stach",
+      "english": "pricked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Finger",
+      "english": "fingers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieß",
+      "english": "thrust",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornhecke.",
+      "english": "thorn hedge",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Dann warf sie die Spule in den Brunnen und sprang selber hinein.",
+    "englishTranslation": "Then she threw the spindle into the well and jumped in herself.",
+    "startTime": 0,
+    "endTime": 3312,
+    "words": [
+     {
+      "german": "Dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warf",
+      "english": "threw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spule",
+      "english": "spindle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "jumped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selber",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein.",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Sie kam, wie die andere, auf die schöne Wiese und ging auf demselben Pfade weiter.",
+    "englishTranslation": "She came, like the other, to the beautiful meadow and went further on the same path.",
+    "startTime": 0,
+    "endTime": 4872,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andere,",
+      "english": "other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schöne",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wiese",
+      "english": "meadow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "demselben",
+      "english": "the same",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pfade",
+      "english": "path",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter.",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Als sie zu dem Backofen gelangte, schrie das Brot wieder „ach,",
+    "englishTranslation": "When she came to the oven, the bread cried out again, 'Oh,",
+    "startTime": 0,
+    "endTime": 3456,
+    "words": [
+     {
+      "german": "Als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Backofen",
+      "english": "oven",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gelangte,",
+      "english": "reached",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schrie",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brot",
+      "english": "bread",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ach,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "zieh mich raus, zieh mich raus, sonst verbrenn ich, ich bin schon längst ausgebacken.“",
+    "englishTranslation": "pull me out, pull me out, or I'll burn, I've been baked for a long time.'",
+    "startTime": 0,
+    "endTime": 4776,
+    "words": [
+     {
+      "german": "zieh",
+      "english": "pull",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "raus,",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zieh",
+      "english": "pull",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "raus,",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sonst",
+      "english": "or else",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verbrenn",
+      "english": "burn",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich,",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "längst",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ausgebacken.“",
+      "english": "baked",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Die Faule aber antwortete „da hätt ich Lust mich schmutzig zu machen,“ und ging fort.",
+    "englishTranslation": "But the lazy one answered, 'As if I'd want to get myself dirty,' and went on.",
+    "startTime": 0,
+    "endTime": 4704,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Faule",
+      "english": "lazy one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätt",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Lust",
+      "english": "desire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "myself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schmutzig",
+      "english": "dirty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to make",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machen,“",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "forth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort.",
+      "english": "went away",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Bald kam sie zu dem Apfelbaum, der rief „ach, schüttel mich, schüttel mich, wir Äpfel sind alle mit einander reif.“",
+    "englishTranslation": "Soon she came to the apple tree, which called out, 'Oh, shake me, shake me, we apples are all ripe together.'",
+    "startTime": 0,
+    "endTime": 6432,
+    "words": [
+     {
+      "german": "Bald",
+      "english": "soon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Apfelbaum,",
+      "english": "apple tree",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ach,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schüttel",
+      "english": "shake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schüttel",
+      "english": "shake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Äpfel",
+      "english": "apples",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sind",
+      "english": "are",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einander",
+      "english": "ripe",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "reif.“",
+      "english": "ripe",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-04",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Sie antwortete aber „du kommst mir recht, es könnte mir einer auf den Kopf fallen,“ und ging damit weiter.",
+    "englishTranslation": "But she answered, 'You suit me well, one might fall on my head,' and went on past.",
+    "startTime": 0,
+    "endTime": 5664,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommst",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "recht,",
+      "english": "right",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "könnte",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kopf",
+      "english": "head",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fallen,“",
+      "english": "fall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "therewith",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter.",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-frau-holle-05",
+   "sk": "META",
+   "id": "grimm-frau-holle-05",
+   "title": "Frau Holle · Teil 5/5",
+   "englishTitle": "Mother Hulda (Brothers Grimm, 1857) · Part 5/5",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Frau_Holle_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1151,
+   "durationSec": 65,
+   "createdAt": "2026-12-13T18:06:05.000Z",
+   "series": {
+    "id": "grimm-frau-holle",
+    "title": "Frau Holle",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 5,
+    "parts": 5
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Als sie vor der Frau Holle Haus kam, fürchtete sie sich nicht,",
+    "englishTranslation": "When she came to Frau Holle's house, she was not afraid,",
+    "startTime": 0,
+    "endTime": 3312,
+    "words": [
+     {
+      "german": "Als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fürchtete",
+      "english": "feared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht,",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "weil sie von ihren großen Zähnen schon gehört hatte, und verdingte sich gleich zu ihr.",
+    "englishTranslation": "because she had already heard about her big teeth, and hired herself out to her right away.",
+    "startTime": 0,
+    "endTime": 4752,
+    "words": [
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihren",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großen",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zähnen",
+      "english": "teeth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehört",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verdingte",
+      "english": "hired herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gleich",
+      "english": "immediately",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr.",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Am ersten Tag tat sie sich Gewalt an, war fleißig und folgte der Frau Holle,",
+    "englishTranslation": "On the first day she forced herself to work hard and obeyed Frau Holle,",
+    "startTime": 0,
+    "endTime": 4656,
+    "words": [
+     {
+      "german": "Am",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ersten",
+      "english": "first",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tat",
+      "english": "did",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gewalt",
+      "english": "violence",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an,",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fleißig",
+      "english": "diligent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "folgte",
+      "english": "followed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle,",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "wenn sie ihr etwas sagte, denn sie dachte an das viele Gold,",
+    "englishTranslation": "when she told her to do something, because she thought of all the gold,",
+    "startTime": 0,
+    "endTime": 3600,
+    "words": [
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte,",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "denn",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viele",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold,",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "das sie ihr schenken würde; am zweiten Tag aber fing sie schon an zu faullenzen,",
+    "englishTranslation": "that she would give her; but on the second day she already began to be lazy,",
+    "startTime": 0,
+    "endTime": 4632,
+    "words": [
+     {
+      "german": "das",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schenken",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "würde;",
+      "english": "would",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "am",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zweiten",
+      "english": "second",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "lazed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "faullenzen,",
+      "english": "loaf about",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "am dritten noch mehr, da wollte sie Morgens gar nicht aufstehen.",
+    "englishTranslation": "on the third day even more, so that in the morning she didn't want to get up at all.",
+    "startTime": 0,
+    "endTime": 3624,
+    "words": [
+     {
+      "german": "am",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dritten",
+      "english": "third",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "even",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr,",
+      "english": "more",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgens",
+      "english": "mornings",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "at all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufstehen.",
+      "english": "get up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Sie machte auch der Frau Holle das Bett nicht wie sichs gebührte, und schüttelte es nicht, dass die Federn aufflogen.",
+    "englishTranslation": "She also didn't make Frau Holle's bed as it should be done, and didn't shake it so that the feathers flew up.",
+    "startTime": 0,
+    "endTime": 5712,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sichs",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gebührte,",
+      "english": "behooved",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schüttelte",
+      "english": "shook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht,",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Federn",
+      "english": "feathers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufflogen.",
+      "english": "flew up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Das ward die Frau Holle bald müde und sagte ihr den Dienst auf.",
+    "englishTranslation": "Frau Holle soon grew tired of this and dismissed her from service.",
+    "startTime": 0,
+    "endTime": 3432,
+    "words": [
+     {
+      "german": "Das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "Mrs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle",
+      "english": "soon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bald",
+      "english": "tired",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müde",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "service",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dienst",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf.",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Die Faule war das wohl zufrieden und meinte nun würde der Goldregen kommen; die Frau Holle führte sie auch zu dem Thor,",
+    "englishTranslation": "The lazy girl was quite happy about this and now thought the gold rain would come; Frau Holle also led her to the gate,",
+    "startTime": 0,
+    "endTime": 6792,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Faule",
+      "english": "lazy one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohl",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zufrieden",
+      "english": "satisfied",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meinte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "würde",
+      "english": "would",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Goldregen",
+      "english": "gold rain",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommen;",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "führte",
+      "english": "led",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thor,",
+      "english": "gate",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "als sie aber darunter stand, ward statt des Goldes ein großer Kessel voll Pech ausgeschüttet.",
+    "englishTranslation": "but when she stood beneath it, instead of gold a large cauldron full of pitch was poured out.",
+    "startTime": 0,
+    "endTime": 5352,
+    "words": [
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darunter",
+      "english": "beneath it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand,",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "statt",
+      "english": "instead of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Goldes",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großer",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kessel",
+      "english": "kettle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pech",
+      "english": "pitch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ausgeschüttet.",
+      "english": "poured out",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "„Das ist zur Belohnung deiner Dienste“ sagte die Frau Holle und schloss das Thor zu.",
+    "englishTranslation": "\"That is the reward for your service,\" said Frau Holle and closed the gate.",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "„Das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Belohnung",
+      "english": "reward",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deiner",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dienste“",
+      "english": "services",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Holle",
+      "english": "Holle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schloss",
+      "english": "shut",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thor",
+      "english": "gate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu.",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Da kam die Faule heim, aber sie war ganz mit Pech bedeckt,",
+    "englishTranslation": "Then the lazy girl came home, but she was covered all over with pitch,",
+    "startTime": 0,
+    "endTime": 3552,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Faule",
+      "english": "lazy one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heim,",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "entirely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pech",
+      "english": "pitch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bedeckt,",
+      "english": "covered",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "und der Hahn auf dem Brunnen, als er sie sah, rief",
+    "englishTranslation": "and the rooster on the well, when he saw her, cried out",
+    "startTime": 0,
+    "endTime": 2808,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hahn",
+      "english": "rooster",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen,",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah,",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "„kikeriki, unsere schmutzige Jungfrau ist wieder hie.“",
+    "englishTranslation": "\"cock-a-doodle-doo, our dirty maiden is here again.\" (Jungfrau here means 'maiden, young woman'; today it usually means 'virgin'.)",
+    "startTime": 0,
+    "endTime": 3288,
+    "words": [
+     {
+      "german": "„kikeriki,",
+      "english": "cock-a-doodle-doo",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unsere",
+      "english": "our",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schmutzige",
+      "english": "dirty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jungfrau",
+      "english": "maiden (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hie.“",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-frau-holle-05",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "Das Pech aber blieb fest an ihr hängen und wollte, so lange sie lebte, nicht abgehen.",
+    "englishTranslation": "But the pitch stuck fast to her and would not come off as long as she lived.",
+    "startTime": 0,
+    "endTime": 5016,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pech",
+      "english": "pitch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blieb",
+      "english": "stayed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fest",
+      "english": "firmly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hängen",
+      "english": "stuck",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte,",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "as long as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lange",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lebte,",
+      "english": "lived",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abgehen.",
+      "english": "come off",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ }
+]

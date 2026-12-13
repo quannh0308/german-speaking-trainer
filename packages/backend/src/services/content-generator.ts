@@ -109,6 +109,8 @@ function getTopicDescription(topic: Topic): string {
       return "Technology and digital life: smartphones, apps, social media, online shopping, smart home, German tech companies, startups";
     case "conversations":
       return "Everyday conversations in Germany: greeting people, shopping, ordering in a café, asking the way, small talk with neighbours and colleagues";
+    case "fairytales":
+      return "German fairy tales in the style of the Brothers Grimm: kings and princesses, forests, talking animals, clever tailors, wicked witches and happy endings";
   }
 }
 

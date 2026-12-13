@@ -28,6 +28,7 @@ export interface ContentQueryResult {
 export const TOPIC_LABELS: Record<string, string> = {
   speeches: 'Echte Reden',
   conversations: 'Alltagsgespräche',
+  fairytales: 'Märchen',
   daily: 'Daily Life',
   political: 'Political',
   science: 'Science',

@@ -1,0 +1,8932 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-froschkoenig-01",
+   "sk": "META",
+   "id": "grimm-froschkoenig-01",
+   "title": "Der Froschkönig oder der eiserne Heinrich · Teil 1/6",
+   "englishTitle": "The Frog King, or Iron Henry (Brothers Grimm, 1857) · Part 1/6",
+   "topic": "fairytales",
+   "difficulty": "advanced",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1300,
+   "durationSec": 76,
+   "createdAt": "2026-12-13T18:08:01.000Z",
+   "series": {
+    "id": "grimm-froschkoenig",
+    "title": "Der Froschkönig oder der eiserne Heinrich",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 1,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König,",
+    "englishTranslation": "In the old times, when wishing still helped, there lived a king,",
+    "startTime": 0,
+    "endTime": 4632,
+    "words": [
+     {
+      "german": "In",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alten",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeiten,",
+      "english": "times",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wünschen",
+      "english": "wishing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geholfen",
+      "english": "helped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat,",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lebte",
+      "english": "lived",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König,",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "dessen Töchter waren alle schön, aber die jüngste war so schön,",
+    "englishTranslation": "whose daughters were all beautiful, but the youngest was so beautiful,",
+    "startTime": 0,
+    "endTime": 3936,
+    "words": [
+     {
+      "german": "dessen",
+      "english": "whose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Töchter",
+      "english": "daughters",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schön,",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jüngste",
+      "english": "youngest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schön,",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "dass die Sonne selber, die doch so vieles gesehen hat, sich verwunderte so oft sie ihr ins Gesicht schien.",
+    "englishTranslation": "that the sun itself, which has seen so much, was amazed every time it shone in her face.",
+    "startTime": 0,
+    "endTime": 6384,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sonne",
+      "english": "sun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selber,",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "surely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vieles",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesehen",
+      "english": "seen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat,",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verwunderte",
+      "english": "marveled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oft",
+      "english": "often",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "into-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesicht",
+      "english": "face",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schien.",
+      "english": "shone",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Nahe bei dem Schlosse des Königs lag ein großer dunkler Wald,",
+    "englishTranslation": "Near the king's castle lay a great dark forest,",
+    "startTime": 0,
+    "endTime": 3720,
+    "words": [
+     {
+      "german": "Nahe",
+      "english": "near",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schlosse",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "of-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königs",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großer",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dunkler",
+      "english": "dark",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald,",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "und in dem Walde unter einer alten Linde war ein Brunnen: wenn nun der Tag recht heiß war,",
+    "englishTranslation": "and in the forest under an old linden tree was a well: when the day was very hot,",
+    "startTime": 0,
+    "endTime": 5328,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Walde",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unter",
+      "english": "under",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alten",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Linde",
+      "english": "linden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen:",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "recht",
+      "english": "quite",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heiß",
+      "english": "hot",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "so ging das Königskind hinaus in den Wald und setzte sich an den Rand des kühlen Brunnens: und wenn sie Langeweile hatte,",
+    "englishTranslation": "the king's child would go out into the forest and sit at the edge of the cool well: and when she was bored,",
+    "startTime": 0,
+    "endTime": 6768,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königskind",
+      "english": "royal-child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzte",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rand",
+      "english": "edge",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "of-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kühlen",
+      "english": "cool",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnens:",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Langeweile",
+      "english": "boredom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "so nahm sie eine goldene Kugel, warf sie in die Höhe und fing sie wieder; und das war ihr liebstes Spielwerk.",
+    "englishTranslation": "she would take a golden ball, throw it up in the air and catch it again; and that was her favorite toy.",
+    "startTime": 0,
+    "endTime": 6288,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahm",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kugel,",
+      "english": "ball",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warf",
+      "english": "threw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Höhe",
+      "english": "air",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "caught",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder;",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liebstes",
+      "english": "dearest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spielwerk.",
+      "english": "plaything",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Nun trug es sich einmal zu, dass die goldene Kugel der Königstochter nicht in ihr Händchen fiel,",
+    "englishTranslation": "Now it happened once that the golden ball of the king's daughter did not fall into her little hand,",
+    "startTime": 0,
+    "endTime": 5352,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trug",
+      "english": "happened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "ball",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kugel",
+      "english": "of-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "royal-daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "little-hand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Händchen",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel,",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "das sie in die Höhe gehalten hatte, sondern vorbei auf die Erde schlug und geradezu ins Wasser hinein rollte.",
+    "englishTranslation": "which she had held up in the air, but instead bounced past onto the ground and rolled straight into the water.",
+    "startTime": 0,
+    "endTime": 5904,
+    "words": [
+     {
+      "german": "das",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Höhe",
+      "english": "air",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehalten",
+      "english": "held",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vorbei",
+      "english": "past",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "onto",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Erde",
+      "english": "ground",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlug",
+      "english": "struck",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geradezu",
+      "english": "straight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "into-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wasser",
+      "english": "water",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein",
+      "english": "within",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rollte.",
+      "english": "rolled",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Die Königstochter folgte ihr mit den Augen nach, aber die Kugel verschwand,",
+    "englishTranslation": "The king's daughter followed it with her eyes, but the ball disappeared,",
+    "startTime": 0,
+    "endTime": 4008,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter",
+      "english": "royal-daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "folgte",
+      "english": "followed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach,",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kugel",
+      "english": "ball",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verschwand,",
+      "english": "disappeared",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "und der Brunnen war tief, so tief dass man keinen Grund sah.",
+    "englishTranslation": "and the well was deep, so deep that you could not see the bottom.",
+    "startTime": 0,
+    "endTime": 3768,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tief,",
+      "english": "deep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tief",
+      "english": "deep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "man",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keinen",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Grund",
+      "english": "bottom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah.",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Da fing sie an zu weinen und weinte immer lauter und konnte sich gar nicht trösten.",
+    "englishTranslation": "Then she began to cry and cried louder and louder and could not be comforted at all.",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "weep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinen",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "wept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinte",
+      "english": "ever",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "louder",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lauter",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "at-all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "console",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trösten.",
+      "english": "comfort",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Und wie sie so klagte, rief ihr jemand zu „was hast du vor,",
+    "englishTranslation": "And as she was lamenting, someone called out to her, \"What is the matter,",
+    "startTime": 0,
+    "endTime": 3912,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "klagte,",
+      "english": "lamented",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jemand",
+      "english": "someone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor,",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Königstochter, du schreist ja dass sich ein Stein erbarmen möchte.“",
+    "englishTranslation": "king's daughter, that you are screaming as if a stone would have pity on you.\"",
+    "startTime": 0,
+    "endTime": 3696,
+    "words": [
+     {
+      "german": "Königstochter,",
+      "english": "royal-daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schreist",
+      "english": "scream",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ja",
+      "english": "yes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stein",
+      "english": "stone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erbarmen",
+      "english": "pity",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "möchte.“",
+      "english": "might",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-01",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "Sie sah sich um, woher die Stimme käme, da erblickte sie einen Frosch, der seinen dicken hässlichen Kopf aus dem Wasser streckte.",
+    "englishTranslation": "She looked around to see where the voice was coming from, then she spotted a frog who was stretching his thick, ugly head out of the water.",
+    "startTime": 0,
+    "endTime": 7344,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um,",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "woher",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stimme",
+      "english": "voice",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "käme,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erblickte",
+      "english": "caught-sight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch,",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinen",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dicken",
+      "english": "thick",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hässlichen",
+      "english": "ugly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kopf",
+      "english": "head",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "of-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wasser",
+      "english": "water",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "streckte.",
+      "english": "stretched",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-froschkoenig-02",
+   "sk": "META",
+   "id": "grimm-froschkoenig-02",
+   "title": "Der Froschkönig oder der eiserne Heinrich · Teil 2/6",
+   "englishTitle": "The Frog King, or Iron Henry (Brothers Grimm, 1857) · Part 2/6",
+   "topic": "fairytales",
+   "difficulty": "advanced",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_%281857%29; modern spelling",
+   "totalSegments": 17,
+   "maxScore": 1690,
+   "durationSec": 94,
+   "createdAt": "2026-12-13T18:08:02.000Z",
+   "series": {
+    "id": "grimm-froschkoenig",
+    "title": "Der Froschkönig oder der eiserne Heinrich",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 2,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„Ach, du bists, alter Wasserpatscher,“ sagte sie, „ich weine über meine goldene Kugel, die mir in den Brunnen hinab gefallen ist.“",
+    "englishTranslation": "\"Oh, it's you, old water-splasher,\" she said, \"I am crying over my golden ball that fell down into the well.\"",
+    "startTime": 0,
+    "endTime": 7800,
+    "words": [
+     {
+      "german": "„Ach,",
+      "english": "ah",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bists,",
+      "english": "it-is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alter",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wasserpatscher,“",
+      "english": "water-splasher",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie,",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weine",
+      "english": "weep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meine",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kugel,",
+      "english": "ball",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinab",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefallen",
+      "english": "fallen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist.“",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "„Sei still und weine nicht“, antwortete der Frosch, „ich kann wohl Rat schaffen,",
+    "englishTranslation": "\"Be quiet and do not cry,\" answered the frog, \"I can help you,",
+    "startTime": 0,
+    "endTime": 4368,
+    "words": [
+     {
+      "german": "„Sei",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "still",
+      "english": "quiet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weine",
+      "english": "weep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht“,",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch,",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohl",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rat",
+      "english": "advice",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schaffen,",
+      "english": "provide",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "aber was gibst du mir, wenn ich dein Spielwerk wieder heraufhole“?",
+    "englishTranslation": "but what will you give me if I bring your toy back up for you?\"",
+    "startTime": 0,
+    "endTime": 3312,
+    "words": [
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gibst",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spielwerk",
+      "english": "plaything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heraufhole“?",
+      "english": "fetch-up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "„Was du haben willst, lieber Frosch,“ sagte sie, „meine Kleider, meine Perlen und Edelsteine, auch noch die goldene Krone, die ich trage.“",
+    "englishTranslation": "\"Whatever you want, dear frog,\" she said, \"my clothes, my pearls and jewels, and even the golden crown that I wear.\"",
+    "startTime": 0,
+    "endTime": 8232,
+    "words": [
+     {
+      "german": "„Was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "willst,",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieber",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch,“",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie,",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„meine",
+      "english": "clothes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kleider,",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meine",
+      "english": "pearls",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Perlen",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "jewels",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Edelsteine,",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "crown",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Krone,",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "wear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trage.“",
+      "english": "wear",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Der Frosch antwortete „deine Kleider, deine Perlen und Edelsteine, und deine goldene Krone, die mag ich nicht:",
+    "englishTranslation": "The frog answered, \"Your clothes, your pearls and jewels, and your golden crown, I do not want those:",
+    "startTime": 0,
+    "endTime": 6792,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„deine",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kleider,",
+      "english": "clothes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deine",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Perlen",
+      "english": "pearls",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Edelsteine,",
+      "english": "jewels",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deine",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Krone,",
+      "english": "crown",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mag",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht:",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "aber wenn du mich lieb haben willst, und ich soll dein Geselle und Spielkamerad sein,",
+    "englishTranslation": "but if you will love me, and I am to be your companion and playmate, (Geselle here means 'fellow, companion'; today it means 'journeyman'.)",
+    "startTime": 0,
+    "endTime": 4416,
+    "words": [
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieb",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "willst,",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Geselle",
+      "english": "fellow, companion (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spielkamerad",
+      "english": "playmate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein,",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "an deinem Tischlein neben dir sitzen, von deinem goldenen Tellerlein essen, aus deinem Becherlein trinken, in deinem Bettlein schlafen:",
+    "englishTranslation": "sit next to you at your little table, eat from your little golden plate, drink from your little cup, sleep in your little bed:",
+    "startTime": 0,
+    "endTime": 7896,
+    "words": [
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deinem",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tischlein",
+      "english": "little-table",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "neben",
+      "english": "beside",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sitzen,",
+      "english": "sit",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deinem",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldenen",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tellerlein",
+      "english": "little-plate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "essen,",
+      "english": "eat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deinem",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Becherlein",
+      "english": "little-cup",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trinken,",
+      "english": "drink",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deinem",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bettlein",
+      "english": "little-bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlafen:",
+      "english": "sleep",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "wenn du mir das versprichst, so will ich hinunter steigen und dir die goldene Kugel wieder herauf holen.“",
+    "englishTranslation": "if you promise me that, then I will go down and bring you the golden ball back up.\"",
+    "startTime": 0,
+    "endTime": 5160,
+    "words": [
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versprichst,",
+      "english": "promise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinunter",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steigen",
+      "english": "descend",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kugel",
+      "english": "ball",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "holen.“",
+      "english": "fetch",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "„Ach ja,“ sagte sie, „ich verspreche dir alles, was du willst, wenn du mir nur die Kugel wieder bringst.“",
+    "englishTranslation": "\"Oh yes,\" she said, \"I promise you everything you want, if you only bring me the ball back.\"",
+    "startTime": 0,
+    "endTime": 5520,
+    "words": [
+     {
+      "german": "„Ach",
+      "english": "ah",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ja,“",
+      "english": "yes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie,",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verspreche",
+      "english": "promise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles,",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "willst,",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kugel",
+      "english": "ball",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bringst.“",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Sie dachte aber „was der einfältige Frosch schwätzt,",
+    "englishTranslation": "But she thought, \"What foolish things this silly frog is saying,",
+    "startTime": 0,
+    "endTime": 2736,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einfältige",
+      "english": "simple-minded",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwätzt,",
+      "english": "chatters",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "der sitzt im Wasser bei seines Gleichen und quackt, und kann keines Menschen Geselle sein.“",
+    "englishTranslation": "he sits in the water with his own kind and croaks, and cannot be a human's companion.\" (Geselle here means 'fellow, companion'; today it means 'journeyman'.)",
+    "startTime": 0,
+    "endTime": 4872,
+    "words": [
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sitzt",
+      "english": "sits",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wasser",
+      "english": "water",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seines",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gleichen",
+      "english": "own-kind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "quackt,",
+      "english": "croaks",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keines",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Menschen",
+      "english": "human's",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Geselle",
+      "english": "fellow, companion (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein.“",
+      "english": "be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Der Frosch, als er die Zusage erhalten hatte, tauchte seinen Kopf unter,",
+    "englishTranslation": "The frog, as soon as he had received her promise, ducked his head under,",
+    "startTime": 0,
+    "endTime": 4272,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch,",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zusage",
+      "english": "promise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erhalten",
+      "english": "received",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tauchte",
+      "english": "dipped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinen",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kopf",
+      "english": "head",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unter,",
+      "english": "under",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "sank hinab und über ein Weilchen kam er wieder herauf gerudert, hatte die Kugel im Maul und warf sie ins Gras.",
+    "englishTranslation": "sank down and after a while came back up paddling, had the ball in his mouth and threw it into the grass.",
+    "startTime": 0,
+    "endTime": 6312,
+    "words": [
+     {
+      "german": "sank",
+      "english": "sank",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinab",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weilchen",
+      "english": "while",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerudert,",
+      "english": "paddled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kugel",
+      "english": "ball",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Maul",
+      "english": "mouth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warf",
+      "english": "threw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "into-the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gras.",
+      "english": "grass",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Die Königstochter war voll Freude, als sie ihr schönes Spielwerk wieder erblickte, hob es auf und sprang damit fort.",
+    "englishTranslation": "The king's daughter was full of joy when she saw her beautiful toy again, picked it up and ran away with it.",
+    "startTime": 0,
+    "endTime": 6384,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter",
+      "english": "royal-daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Freude,",
+      "english": "of-joy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönes",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spielwerk",
+      "english": "plaything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erblickte,",
+      "english": "caught-sight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hob",
+      "english": "lifted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "with-it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort.",
+      "english": "away",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "„Warte, warte,“ rief der Frosch, „nimm mich mit, ich kann nicht so laufen wie du.“",
+    "englishTranslation": "\"Wait, wait,\" called the frog, \"take me with you, I cannot run as fast as you.\"",
+    "startTime": 0,
+    "endTime": 4536,
+    "words": [
+     {
+      "german": "„Warte,",
+      "english": "wait",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warte,“",
+      "english": "wait",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch,",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„nimm",
+      "english": "take",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit,",
+      "english": "along",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "laufen",
+      "english": "run",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du.“",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "Aber was half ihm dass er ihr sein quack quack so laut nachschrie als er konnte! sie hörte nicht darauf,",
+    "englishTranslation": "But what good did it do him that he called out his quack quack as loudly as he could! She did not listen to it,",
+    "startTime": 0,
+    "endTime": 6000,
+    "words": [
+     {
+      "german": "Aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "half",
+      "english": "helped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "quack",
+      "english": "quack",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "quack",
+      "english": "quack",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "laut",
+      "english": "loudly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nachschrie",
+      "english": "cried after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte!",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darauf,",
+      "english": "to it",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-02",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "eilte nach Haus und hatte bald den armen Frosch vergessen, der wieder in seinen Brunnen hinab steigen musste.",
+    "englishTranslation": "hurried home and had soon forgotten the poor frog, who had to climb back down into his well.",
+    "startTime": 0,
+    "endTime": 5568,
+    "words": [
+     {
+      "german": "eilte",
+      "english": "hurried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "toward",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bald",
+      "english": "soon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "armen",
+      "english": "poor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vergessen,",
+      "english": "forgotten",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinen",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinab",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steigen",
+      "english": "descend",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste.",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-froschkoenig-03",
+   "sk": "META",
+   "id": "grimm-froschkoenig-03",
+   "title": "Der Froschkönig oder der eiserne Heinrich · Teil 3/6",
+   "englishTitle": "The Frog King, or Iron Henry (Brothers Grimm, 1857) · Part 3/6",
+   "topic": "fairytales",
+   "difficulty": "advanced",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1161,
+   "durationSec": 67,
+   "createdAt": "2026-12-13T18:08:03.000Z",
+   "series": {
+    "id": "grimm-froschkoenig",
+    "title": "Der Froschkönig oder der eiserne Heinrich",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 3,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Am andern Tage, als sie mit dem König und allen Hofleuten sich zur Tafel gesetzt hatte",
+    "englishTranslation": "The next day, when she sat down at the table with the king and all the courtiers",
+    "startTime": 0,
+    "endTime": 5112,
+    "words": [
+     {
+      "german": "Am",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andern",
+      "english": "another",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tage,",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allen",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hofleuten",
+      "english": "courtiers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tafel",
+      "english": "table",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesetzt",
+      "english": "seated",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "und von ihrem goldenen Tellerlein aß, da kam, plitsch platsch,",
+    "englishTranslation": "and ate from her golden plate, there came, splish splash,",
+    "startTime": 0,
+    "endTime": 4056,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldenen",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tellerlein",
+      "english": "little plate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aß,",
+      "english": "ate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "plitsch",
+      "english": "splash",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "platsch,",
+      "english": "splash",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "plitsch platsch, etwas die Marmortreppe herauf gekrochen, und als es oben angelangt war,",
+    "englishTranslation": "splish splash, something crawling up the marble stairs, and when it reached the top,",
+    "startTime": 0,
+    "endTime": 5328,
+    "words": [
+     {
+      "german": "plitsch",
+      "english": "splash",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "platsch,",
+      "english": "splash",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Marmortreppe",
+      "english": "marble stairs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekrochen,",
+      "english": "crawled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "at top",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "angelangt",
+      "english": "arrived",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "klopfte es an der Tür und rief „Königstochter, jüngste, mach mir auf.“",
+    "englishTranslation": "it knocked on the door and called out \"Princess, youngest, let me in.\"",
+    "startTime": 0,
+    "endTime": 4128,
+    "words": [
+     {
+      "german": "klopfte",
+      "english": "knocked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tür",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„Königstochter,",
+      "english": "princess",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jüngste,",
+      "english": "youngest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mach",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf.“",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Sie lief und wollte sehen wer draußen wäre, als sie aber aufmachte, so saß der Frosch davor.",
+    "englishTranslation": "She ran and wanted to see who was outside, but when she opened the door, there sat the frog.",
+    "startTime": 0,
+    "endTime": 5472,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lief",
+      "english": "ran",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehen",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wer",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "draußen",
+      "english": "outside",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wäre,",
+      "english": "would be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufmachte,",
+      "english": "opened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davor.",
+      "english": "before it",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Da warf sie die Tür hastig zu, setzte sich wieder an den Tisch, und war ihr ganz angst.",
+    "englishTranslation": "Then she quickly shut the door, sat down at the table again, and was very frightened.",
+    "startTime": 0,
+    "endTime": 5040,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warf",
+      "english": "threw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tür",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hastig",
+      "english": "hastily",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "shut",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzte",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tisch,",
+      "english": "table",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "quite",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "angst.",
+      "english": "frightened",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Der König sah wohl dass ihr das Herz gewaltig klopfte und sprach „mein Kind,",
+    "englishTranslation": "The king saw well that her heart was beating hard and said \"my child,",
+    "startTime": 0,
+    "endTime": 4440,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohl",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herz",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewaltig",
+      "english": "violently",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "klopfte",
+      "english": "pounded",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind,",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "was fürchtest du dich, steht etwa ein Riese vor der Tür und will dich holen?“",
+    "englishTranslation": "what are you afraid of? Is perhaps a giant at the door and wants to take you away?\"",
+    "startTime": 0,
+    "endTime": 3960,
+    "words": [
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fürchtest",
+      "english": "fear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich,",
+      "english": "yourself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steht",
+      "english": "stands",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwa",
+      "english": "perhaps",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Riese",
+      "english": "giant",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tür",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "wants",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "holen?“",
+      "english": "fetch",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "„Ach nein,“ antwortete sie, „es ist kein Riese, sondern ein garstiger Frosch.“",
+    "englishTranslation": "\"Oh no,\" she answered, \"it is not a giant, but a nasty frog.\"",
+    "startTime": 0,
+    "endTime": 4896,
+    "words": [
+     {
+      "german": "„Ach",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nein,“",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie,",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kein",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Riese,",
+      "english": "giant",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "garstiger",
+      "english": "nasty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch.“",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "„Was will der Frosch von dir?“",
+    "englishTranslation": "\"What does the frog want from you?\"",
+    "startTime": 0,
+    "endTime": 1584,
+    "words": [
+     {
+      "german": "„Was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "wants",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir?“",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "„Ach lieber Vater, als ich gestern im Wald bei dem Brunnen saß und spielte, da fiel meine goldene Kugel ins Wasser.",
+    "englishTranslation": "\"Oh dear father, when I was sitting yesterday in the forest by the well and playing, my golden ball fell into the water.",
+    "startTime": 0,
+    "endTime": 6456,
+    "words": [
+     {
+      "german": "„Ach",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieber",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vater,",
+      "english": "father",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gestern",
+      "english": "yesterday",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spielte,",
+      "english": "played",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meine",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldene",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kugel",
+      "english": "ball",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "into water",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wasser.",
+      "english": "water",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Und weil ich so weinte, hat sie der Frosch wieder heraufgeholt, und weil er es durchaus verlangte,",
+    "englishTranslation": "And because I cried so much, the frog brought it back up for me, and because he insisted on it,",
+    "startTime": 0,
+    "endTime": 5280,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinte,",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heraufgeholt,",
+      "english": "fetched up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "durchaus",
+      "english": "absolutely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verlangte,",
+      "english": "demanded",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "so versprach ich ihm er sollte mein Geselle werden, ich dachte aber nimmermehr dass er aus seinem Wasser heraus könnte.",
+    "englishTranslation": "I promised him that he should be my companion, but I never thought that he could come out of his water. (Geselle here means 'fellow, companion'; today it means 'journeyman'.)",
+    "startTime": 0,
+    "endTime": 6000,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versprach",
+      "english": "promised",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Geselle",
+      "english": "fellow, companion (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden,",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nimmermehr",
+      "english": "never",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "out of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinem",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wasser",
+      "english": "water",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heraus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "könnte.",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Nun ist er draußen und will zu mir herein.“",
+    "englishTranslation": "Now he is outside and wants to come in to me.\"",
+    "startTime": 0,
+    "endTime": 2328,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "draußen",
+      "english": "outside",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "wants",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herein.“",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-03",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "Indem klopfte es zum zweitenmal und rief",
+    "englishTranslation": "Just then it knocked a second time and called out",
+    "startTime": 0,
+    "endTime": 2664,
+    "words": [
+     {
+      "german": "Indem",
+      "english": "meanwhile",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "klopfte",
+      "english": "knocked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zweitenmal",
+      "english": "second time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-froschkoenig-04",
+   "sk": "META",
+   "id": "grimm-froschkoenig-04",
+   "title": "Der Froschkönig oder der eiserne Heinrich · Teil 4/6",
+   "englishTitle": "The Frog King, or Iron Henry (Brothers Grimm, 1857) · Part 4/6",
+   "topic": "fairytales",
+   "difficulty": "advanced",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_%281857%29; modern spelling",
+   "totalSegments": 12,
+   "maxScore": 919,
+   "durationSec": 54,
+   "createdAt": "2026-12-13T18:08:04.000Z",
+   "series": {
+    "id": "grimm-froschkoenig",
+    "title": "Der Froschkönig oder der eiserne Heinrich",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 4,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„Königstochter, jüngste, mach mir auf, weißt du nicht was gestern du zu mir gesagt bei dem kühlen Brunnenwasser?",
+    "englishTranslation": "\"Princess, youngest, let me in, do you not know what you said to me yesterday by the cool well water?",
+    "startTime": 0,
+    "endTime": 6768,
+    "words": [
+     {
+      "german": "„Königstochter,",
+      "english": "princess",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jüngste,",
+      "english": "youngest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mach",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weißt",
+      "english": "know",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gestern",
+      "english": "yesterday",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesagt",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kühlen",
+      "english": "cool",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnenwasser?",
+      "english": "well water",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Königstochter, jüngste, mach mir auf.“",
+    "englishTranslation": "Princess, youngest, let me in.\"",
+    "startTime": 0,
+    "endTime": 2688,
+    "words": [
+     {
+      "german": "Königstochter,",
+      "english": "princess",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jüngste,",
+      "english": "youngest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mach",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf.“",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Da sagte der König „was du versprochen hast, das musst du auch halten; geh nur und mach ihm auf.“",
+    "englishTranslation": "Then the king said \"what you have promised, you must also keep; go on and let him in.\"",
+    "startTime": 0,
+    "endTime": 5496,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versprochen",
+      "english": "promised",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast,",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musst",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "halten;",
+      "english": "keep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geh",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mach",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf.“",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Sie ging und öffnete die Türe, da hüpfte der Frosch herein, ihr immer auf dem Fuße nach, bis zu ihrem Stuhl.",
+    "englishTranslation": "She went and opened the door, and the frog hopped in, following close at her heels all the way to her chair.",
+    "startTime": 0,
+    "endTime": 6576,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "öffnete",
+      "english": "opened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe,",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hüpfte",
+      "english": "hopped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herein,",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "always",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fuße",
+      "english": "foot",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach,",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stuhl.",
+      "english": "chair",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Da saß er und rief „heb mich herauf zu dir.“",
+    "englishTranslation": "There he sat and called out \"lift me up to you.\"",
+    "startTime": 0,
+    "endTime": 2712,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„heb",
+      "english": "lift",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir.“",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Sie zauderte bis es endlich der König befahl.",
+    "englishTranslation": "She hesitated until finally the king ordered her to do it.",
+    "startTime": 0,
+    "endTime": 2832,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zauderte",
+      "english": "hesitated",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "befahl.",
+      "english": "commanded",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Als der Frosch erst auf dem Stuhl war, wollte er auf den Tisch,",
+    "englishTranslation": "When the frog was first on the chair, he wanted to get on the table,",
+    "startTime": 0,
+    "endTime": 3432,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erst",
+      "english": "first",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stuhl",
+      "english": "chair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "onto",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tisch,",
+      "english": "table",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "und als er da saß, sprach er „nun schieb mir dein goldenes Tellerlein näher, damit wir zusammen essen.“",
+    "englishTranslation": "and when he was sitting there, he said \"now push your golden plate closer to me, so that we can eat together.\"",
+    "startTime": 0,
+    "endTime": 5880,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß,",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schieb",
+      "english": "push",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldenes",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tellerlein",
+      "english": "little plate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "näher,",
+      "english": "nearer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammen",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "essen.“",
+      "english": "eat",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Das tat sie zwar, aber man sah wohl dass sies nicht gerne tat.",
+    "englishTranslation": "She did it, but it was clear that she did not do it willingly.",
+    "startTime": 0,
+    "endTime": 3792,
+    "words": [
+     {
+      "german": "Das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tat",
+      "english": "did",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zwar,",
+      "english": "indeed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "man",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohl",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sies",
+      "english": "she it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerne",
+      "english": "gladly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tat.",
+      "english": "did",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Der Frosch ließ sichs gut schmecken, aber ihr blieb fast jedes Bißlein im Halse.",
+    "englishTranslation": "The frog enjoyed his food, but she could hardly swallow a single bite.",
+    "startTime": 0,
+    "endTime": 4680,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sichs",
+      "english": "it him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schmecken,",
+      "english": "taste",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blieb",
+      "english": "remained",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fast",
+      "english": "almost",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jedes",
+      "english": "every",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bißlein",
+      "english": "morsel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Halse.",
+      "english": "throat",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Endlich sprach er „ich habe mich satt gegessen, und bin müde,",
+    "englishTranslation": "Finally he said \"I have eaten my fill and I am tired,",
+    "startTime": 0,
+    "endTime": 3504,
+    "words": [
+     {
+      "german": "Endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "myself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "satt",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gegessen,",
+      "english": "eaten",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müde,",
+      "english": "tired",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-04",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "nun trag mich in dein Kämmerlein und mach dein seiden Bettlein zurecht, da wollen wir uns schlafen legen.“",
+    "englishTranslation": "now carry me to your little room and make your silken bed ready, there we shall go to sleep.\"",
+    "startTime": 0,
+    "endTime": 5568,
+    "words": [
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trag",
+      "english": "carry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kämmerlein",
+      "english": "chamber",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mach",
+      "english": "make",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seiden",
+      "english": "silk",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bettlein",
+      "english": "little bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zurecht,",
+      "english": "ready",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollen",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "uns",
+      "english": "us",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlafen",
+      "english": "sleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "legen.“",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-froschkoenig-05",
+   "sk": "META",
+   "id": "grimm-froschkoenig-05",
+   "title": "Der Froschkönig oder der eiserne Heinrich · Teil 5/6",
+   "englishTitle": "The Frog King, or Iron Henry (Brothers Grimm, 1857) · Part 5/6",
+   "topic": "fairytales",
+   "difficulty": "advanced",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_%281857%29; modern spelling",
+   "totalSegments": 13,
+   "maxScore": 1019,
+   "durationSec": 58,
+   "createdAt": "2026-12-13T18:08:05.000Z",
+   "series": {
+    "id": "grimm-froschkoenig",
+    "title": "Der Froschkönig oder der eiserne Heinrich",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 5,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Die Königstochter fing an zu weinen und fürchtete sich vor dem kalten Frosch,",
+    "englishTranslation": "The princess began to cry and was afraid of the cold frog,",
+    "startTime": 0,
+    "endTime": 4200,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königstochter",
+      "english": "princess",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "weep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinen",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "feared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fürchtete",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "cold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kalten",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch,",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "den sie nicht anzurühren getraute, und der nun in ihrem schönen reinen Bettlein schlafen sollte.",
+    "englishTranslation": "which she did not dare to touch, and who was now supposed to sleep in her beautiful, clean little bed.",
+    "startTime": 0,
+    "endTime": 5520,
+    "words": [
+     {
+      "german": "den",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anzurühren",
+      "english": "touch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "getraute,",
+      "english": "dared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönen",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "reinen",
+      "english": "pure",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bettlein",
+      "english": "little bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlafen",
+      "english": "sleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte.",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Der König aber ward zornig und sprach „wer dir geholfen hat,",
+    "englishTranslation": "But the king became angry and said, 'You must not despise whoever helped you",
+    "startTime": 0,
+    "endTime": 3744,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zornig",
+      "english": "angry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„wer",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geholfen",
+      "english": "helped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat,",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "als du in der Not warst, den sollst du hernach nicht verachten.“",
+    "englishTranslation": "when you were in need.'",
+    "startTime": 0,
+    "endTime": 3576,
+    "words": [
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Not",
+      "english": "need",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warst,",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollst",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hernach",
+      "english": "afterwards",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verachten.“",
+      "english": "despise",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Da packte sie ihn mit zwei Fingern, trug ihn hinauf und setzte ihn in eine Ecke.",
+    "englishTranslation": "Then she grabbed him with two fingers, carried him upstairs, and set him in a corner.",
+    "startTime": 0,
+    "endTime": 4584,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "packte",
+      "english": "grabbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zwei",
+      "english": "two",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fingern,",
+      "english": "fingers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trug",
+      "english": "carried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf",
+      "english": "upstairs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzte",
+      "english": "set",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ecke.",
+      "english": "corner",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Als sie aber im Bett lag, kam er gekrochen und sprach „ich bin müde,",
+    "englishTranslation": "But when she lay in bed, he came crawling and said, 'I am tired,",
+    "startTime": 0,
+    "endTime": 4008,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag,",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekrochen",
+      "english": "crawling",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müde,",
+      "english": "tired",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "ich will schlafen so gut wie du: heb mich herauf, oder ich sags deinem Vater.“",
+    "englishTranslation": "I want to sleep as well as you do: lift me up, or I will tell your father.'",
+    "startTime": 0,
+    "endTime": 4440,
+    "words": [
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlafen",
+      "english": "sleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du:",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heb",
+      "english": "lift",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herauf,",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oder",
+      "english": "or",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sags",
+      "english": "tell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deinem",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vater.“",
+      "english": "father",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Da ward sie erst bitterböse, holte ihn herauf und warf ihn aus allen Kräften wider die Wand,",
+    "englishTranslation": "Then she became very angry, picked him up and threw him with all her might against the wall,",
+    "startTime": 0,
+    "endTime": 5472,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erst",
+      "english": "first",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bitterböse,",
+      "english": "furious",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "holte",
+      "english": "fetched",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warf",
+      "english": "threw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allen",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kräften",
+      "english": "strength",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wider",
+      "english": "against",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wand,",
+      "english": "wall",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "„nun wirst du Ruhe haben, du garstiger Frosch.“",
+    "englishTranslation": "'Now you will have peace, you disgusting frog.'",
+    "startTime": 0,
+    "endTime": 2736,
+    "words": [
+     {
+      "german": "„nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wirst",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ruhe",
+      "english": "rest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben,",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "garstiger",
+      "english": "nasty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch.“",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Als er aber herab fiel, war er kein Frosch, sondern ein Königssohn mit schönen und freundlichen Augen.",
+    "englishTranslation": "But when he fell down, he was no frog, but a king's son with beautiful and kind eyes.",
+    "startTime": 0,
+    "endTime": 6024,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herab",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel,",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kein",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch,",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönen",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "freundlichen",
+      "english": "friendly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen.",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Der war nun nach ihres Vaters Willen ihr lieber Geselle und Gemahl.",
+    "englishTranslation": "He was now, according to her father's will, her dear companion and husband. (Geselle here means 'fellow, companion'; today it means 'journeyman'.)",
+    "startTime": 0,
+    "endTime": 3648,
+    "words": [
+     {
+      "german": "Der",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "according to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihres",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vaters",
+      "english": "father's",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Willen",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieber",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Geselle",
+      "english": "fellow, companion (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gemahl.",
+      "english": "husband",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Da erzählte er ihr, er wäre von einer bösen Hexe verwünscht worden,",
+    "englishTranslation": "Then he told her that he had been cursed by an evil witch,",
+    "startTime": 0,
+    "endTime": 3864,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erzählte",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr,",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wäre",
+      "english": "would be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bösen",
+      "english": "evil",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hexe",
+      "english": "witch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verwünscht",
+      "english": "cursed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "worden,",
+      "english": "been",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-05",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "und Niemand hätte ihn aus dem Brunnen erlösen können als sie allein, und morgen wollten sie zusammen in sein Reich gehen.",
+    "englishTranslation": "and no one could have freed him from the well but her alone, and tomorrow they would go together to his kingdom.",
+    "startTime": 0,
+    "endTime": 6600,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Niemand",
+      "english": "no one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätte",
+      "english": "would have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erlösen",
+      "english": "freed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "können",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "except",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allein,",
+      "english": "alone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "morgen",
+      "english": "tomorrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollten",
+      "english": "would",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammen",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reich",
+      "english": "kingdom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehen.",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-froschkoenig-06",
+   "sk": "META",
+   "id": "grimm-froschkoenig-06",
+   "title": "Der Froschkönig oder der eiserne Heinrich · Teil 6/6",
+   "englishTitle": "The Frog King, or Iron Henry (Brothers Grimm, 1857) · Part 6/6",
+   "topic": "fairytales",
+   "difficulty": "advanced",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_%281857%29; modern spelling",
+   "totalSegments": 16,
+   "maxScore": 1251,
+   "durationSec": 72,
+   "createdAt": "2026-12-13T18:08:06.000Z",
+   "series": {
+    "id": "grimm-froschkoenig",
+    "title": "Der Froschkönig oder der eiserne Heinrich",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 6,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Dann schliefen sie ein, und am andern Morgen, als die Sonne sie aufweckte,",
+    "englishTranslation": "Then they fell asleep, and the next morning, when the sun woke them,",
+    "startTime": 0,
+    "endTime": 4296,
+    "words": [
+     {
+      "german": "Dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schliefen",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein,",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "am",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andern",
+      "english": "the next",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen,",
+      "english": "morning",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sonne",
+      "english": "sun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "them",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufweckte,",
+      "english": "awakened",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "kam ein Wagen heran gefahren mit acht weißen Pferden bespannt,",
+    "englishTranslation": "a carriage came driving up drawn by eight white horses,",
+    "startTime": 0,
+    "endTime": 3840,
+    "words": [
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wagen",
+      "english": "carriage",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heran",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefahren",
+      "english": "driven",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "acht",
+      "english": "eight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weißen",
+      "english": "white",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pferden",
+      "english": "horses",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bespannt,",
+      "english": "harnessed",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "die hatten weiße Straußfedern auf dem Kopf, und gingen in goldenen Ketten,",
+    "englishTranslation": "which had white ostrich feathers on their heads, and went in golden chains,",
+    "startTime": 0,
+    "endTime": 4272,
+    "words": [
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatten",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiße",
+      "english": "white",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Straußfedern",
+      "english": "ostrich feathers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kopf,",
+      "english": "head",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gingen",
+      "english": "walked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldenen",
+      "english": "golden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ketten,",
+      "english": "chains",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "und hinten stand der Diener des jungen Königs, das war der treue Heinrich.",
+    "englishTranslation": "and behind stood the servant of the young king, that was faithful Henry.",
+    "startTime": 0,
+    "endTime": 4152,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinten",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Diener",
+      "english": "servant",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jungen",
+      "english": "young",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königs,",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "treue",
+      "english": "faithful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Heinrich.",
+      "english": "Henry",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Der treue Heinrich hatte sich so betrübt, als sein Herr war in einen Frosch verwandelt worden,",
+    "englishTranslation": "Faithful Henry had been so grieved when his master was turned into a frog",
+    "startTime": 0,
+    "endTime": 4920,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "treue",
+      "english": "faithful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Heinrich",
+      "english": "Henry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "betrübt,",
+      "english": "grieved",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herr",
+      "english": "master",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frosch",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verwandelt",
+      "english": "transformed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "worden,",
+      "english": "been",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "dass er drei eiserne Bande hatte um sein Herz legen lassen, damit es ihm nicht vor Weh und Traurigkeit zerspränge.",
+    "englishTranslation": "that he had three iron bands placed around his heart, so that it would not burst from pain and sorrow.",
+    "startTime": 0,
+    "endTime": 6048,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "drei",
+      "english": "three",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eiserne",
+      "english": "iron",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bande",
+      "english": "bands",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herz",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "legen",
+      "english": "place",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassen,",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weh",
+      "english": "sorrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Traurigkeit",
+      "english": "sadness",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zerspränge.",
+      "english": "burst",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Der Wagen aber sollte den jungen König in sein Reich abholen; der treue Heinrich hob beide hinein,",
+    "englishTranslation": "But the carriage was to fetch the young king to his kingdom; faithful Henry lifted both of them in,",
+    "startTime": 0,
+    "endTime": 5472,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wagen",
+      "english": "carriage",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jungen",
+      "english": "young",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reich",
+      "english": "kingdom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abholen;",
+      "english": "fetch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "treue",
+      "english": "faithful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Heinrich",
+      "english": "Henry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hob",
+      "english": "lifted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "beide",
+      "english": "both",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein,",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "stellte sich wieder hinten auf und war voller Freude über die Erlösung.",
+    "englishTranslation": "stood up behind again and was full of joy at the deliverance.",
+    "startTime": 0,
+    "endTime": 3768,
+    "words": [
+     {
+      "german": "stellte",
+      "english": "placed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinten",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voller",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Freude",
+      "english": "of joy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "about",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Erlösung.",
+      "english": "redemption",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Und als sie ein Stück Wegs gefahren waren, hörte der Königssohn dass es hinter ihm krachte, als wäre etwas zerbrochen.",
+    "englishTranslation": "And when they had driven some distance, the king's son heard it crack behind him, as if something had broken.",
+    "startTime": 0,
+    "endTime": 6600,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stück",
+      "english": "distance",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wegs",
+      "english": "along",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefahren",
+      "english": "had driven",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren,",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinter",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "krachte,",
+      "english": "cracked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wäre",
+      "english": "would be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zerbrochen.",
+      "english": "broken",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Da drehte er sich um und rief",
+    "englishTranslation": "Then he turned around and called out",
+    "startTime": 0,
+    "endTime": 1728,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "drehte",
+      "english": "turned",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "„Heinrich, der Wagen bricht.“",
+    "englishTranslation": "'Henry, the carriage is breaking.'",
+    "startTime": 0,
+    "endTime": 1752,
+    "words": [
+     {
+      "german": "„Heinrich,",
+      "english": "Henry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wagen",
+      "english": "carriage",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bricht.“",
+      "english": "breaks",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "„Nein, Herr, der Wagen nicht, es ist ein Band von meinem Herzen, das da lag in großen Schmerzen,",
+    "englishTranslation": "'No, sir, not the carriage, it is a band from my heart, which lay there in great pain,",
+    "startTime": 0,
+    "endTime": 5856,
+    "words": [
+     {
+      "german": "„Nein,",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herr,",
+      "english": "sir",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wagen",
+      "english": "carriage",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht,",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Band",
+      "english": "band",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meinem",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herzen,",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großen",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schmerzen,",
+      "english": "pain",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "als ihr in dem Brunnen saßt, als ihr eine Fretsche (Frosch) wast (wart).“",
+    "englishTranslation": "when you sat in the well, when you were a frog.'",
+    "startTime": 0,
+    "endTime": 5016,
+    "words": [
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Brunnen",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saßt,",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fretsche",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "(Frosch)",
+      "english": "frog",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wast",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "(wart).“",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Noch einmal und noch einmal krachte es auf dem Weg, und der Königssohn meinte immer der Wagen bräche,",
+    "englishTranslation": "Once more and once more it cracked on the way, and the king's son always thought the carriage was breaking,",
+    "startTime": 0,
+    "endTime": 5904,
+    "words": [
+     {
+      "german": "Noch",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "krachte",
+      "english": "cracked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weg,",
+      "english": "road",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meinte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "always",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wagen",
+      "english": "carriage",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bräche,",
+      "english": "would break",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "und es waren doch nur die Bande, die vom Herzen des treuen Heinrich absprangen, weil sein Herr erlöst und glücklich war.",
+    "englishTranslation": "but they were only the bands that sprang from the heart of faithful Henry, because his master was freed and happy.",
+    "startTime": 0,
+    "endTime": 6696,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bande,",
+      "english": "bands",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herzen",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "treuen",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Heinrich",
+      "english": "faithful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "absprangen,",
+      "english": "Henry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "burst",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herr",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erlöst",
+      "english": "master",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "redeemed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "glücklich",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war.",
+      "english": "happy",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-froschkoenig-06",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "Datei speichern | Lizenz",
+    "englishTranslation": "Save file | License",
+    "startTime": 0,
+    "endTime": 2016,
+    "words": [
+     {
+      "german": "Datei",
+      "english": "file",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "speichern",
+      "english": "save",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "|",
+      "english": "|",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Lizenz",
+      "english": "license",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ }
+]
