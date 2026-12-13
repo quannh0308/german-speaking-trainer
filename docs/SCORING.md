@@ -91,7 +91,25 @@ Rules equal by design (espeak and the model disagree, not the learner): `ɑ` = `
 
 `packages/scoring-model/eval/`: `make_manifest.py` (real family recordings from `data/s3-recordings` + native lesson audio + native audio checked against another sentence), `make_synthetic.py` (Polly clips with known mistakes via SSML `<phoneme>`), `run_eval.py` (runs inside the scoring image, old and new scorer), `summarize.py`. Unit tests: `python3 -m unittest tests.test_phonemes` in `packages/scoring-model`.
 
-EVAL_TABLE_PLACEHOLDER
+Sentence scores in % (263 clips, 2026-12-13):
+
+| Clips | n | New median | New range | Old median | Old range |
+|---|---|---|---|---|---|
+| native lesson audio | 30 | 91 | 66-100 | 86 | 16-99 |
+| Polly, correct | 10 | 98 | 89-100 | 86 | 70-96 |
+| Polly, missing sounds | 2 | 68 | 63-73 | 46 | 39-54 |
+| Polly, wrong sounds | 8 | 76 | 55-100 | 31 | 15-79 |
+| Polly, missing word | 2 | 69 | 64-74 | 44 | 43-46 |
+| real family recordings | 197 | 63 | 0-93 | 38 | 0-93 |
+| English voice reading German | 3 | 52 | 37-66 | 9 | 9-20 |
+| native audio, other sentence | 10 | 11 | 2-26 | 16 | 15-32 |
+| silence | 1 | 0 | 0 | 0 | 0 |
+
+Real recordings by band, new (old): below 40: 14 (102), 40-59: 61 (57), 60-74: 93 (23), 75-89: 28 (14), 90+: 1 (1).
+The two "wrong sounds" clips at 89-100 are Daniel clips where Polly ignored the `<phoneme>` hint. The old scorer gave
+correct natives as little as 16 and could not tell a wrong sound from a wrong word; the new one stays strict on
+learners (one wrong sound = red word) but no longer punishes a slip in word order or a Whisper mishearing.
+Speed: median 0.65 s per clip on 4-8 vCPU in the container (Whisper 0.4 s + wav2vec2 0.3 s, warm).
 
 ## Endpoint and Latency (measured 2026-12-08)
 
