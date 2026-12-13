@@ -16,3 +16,4 @@ export * from './keys';
 export { TOPIC_CATEGORIES, LICENSE_DEFINITIONS } from './constants';
 export * from './model/theme';
 export * from './themes';
+export * from './grammar-review';

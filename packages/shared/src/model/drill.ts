@@ -1,9 +1,15 @@
-export interface GrammarAnalysis {
-  sentenceAnalysis: Array<{ sentence: string; structure: string; explanation: string }>;
-  verbConjugation: Array<{ verb: string; infinitive: string; conjugation: Record<string, string> }>;
-  nounCases: Array<{ noun: string; article: string; nominativ: string; akkusativ: string; dativ: string }>;
-  keyRule: { title: string; explanation: string; example: string };
-  commonMistakes: Array<{ mistake: string; correction: string; tip: string }>;
+export const SENTENCE_ROLES = ['subject', 'verb', 'accusative', 'dative', 'time', 'place', 'other'] as const;
+export type SentenceRole = (typeof SENTENCE_ROLES)[number];
+
+export const PERSONS = ['ich', 'du', 'er/sie/es', 'wir', 'ihr', 'sie/Sie'] as const;
+export type Person = (typeof PERSONS)[number];
+
+export interface GrammarReview {
+  version: 2;
+  rule: { title: string; summary: string; example: string; exampleEnglish: string };
+  sentences: Array<{ german: string; english: string; parts: Array<{ text: string; role: SentenceRole }>; note: string }>;
+  verbs: Array<{ infinitive: string; english: string; irregular: boolean; forms: Record<Person, string> }>;
+  mistakes: Array<{ wrong: string; right: string; why: string }>;
 }
 
 export type DrillExerciseType = 'multiple_choice' | 'fill_blank' | 'word_order' | 'match_pairs';

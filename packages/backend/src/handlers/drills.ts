@@ -6,13 +6,17 @@ import { getEnv } from "../utils/env.js";
 import { getUserId } from "../utils/identity.js";
 import {
   GRAMMAR_REVIEW_SK,
+  META_SK,
   PRACTICE_DRILLS_SK,
   SEGMENT_SK_PREFIX,
   contentPk,
   drillScorePk,
+  grammarReviewPrompt,
   lessonPk,
+  readGrammarReview,
   type DrillAnswer,
   type DrillExerciseScore,
+  type GrammarReview,
 } from "@german-trainer/shared";
 
 const bedrock = new BedrockRuntimeClient({});
@@ -25,9 +29,9 @@ function response(statusCode: number, body: unknown) {
   };
 }
 
-async function callBedrock(prompt: string): Promise<string> {
+async function callBedrock(prompt: string, model?: string): Promise<string> {
   const env = getEnv();
-  const modelId = (env as any).BEDROCK_MODEL_ID || "us.anthropic.claude-haiku-4-5-20251001-v1:0";
+  const modelId = model || (env as any).BEDROCK_MODEL_ID || "us.anthropic.claude-haiku-4-5-20251001-v1:0";
   const result = await bedrock.send(new InvokeModelCommand({
     modelId,
     contentType: "application/json",
@@ -39,7 +43,7 @@ async function callBedrock(prompt: string): Promise<string> {
     }),
   }));
   const parsed = JSON.parse(new TextDecoder().decode(result.body));
-  return parsed.content?.[0]?.text || "";
+  return (parsed.content || []).filter((c: any) => c.type === "text").map((c: any) => c.text).join("");
 }
 
 async function handleGrammarReview(contentId: string) {
@@ -58,31 +62,22 @@ async function handleGrammarReview(contentId: string) {
     KeyConditionExpression: "pk = :pk AND begins_with(sk, :seg)",
     ExpressionAttributeValues: { ":pk": contentPk(contentId), ":seg": SEGMENT_SK_PREFIX },
   }));
-  const sentences = (segments.Items || []).map((s: any) => s.germanText).filter(Boolean);
+  const sentences: string[] = (segments.Items || []).map((s: any) => s.germanText).filter(Boolean);
   if (!sentences.length) return response(404, { error: "No segments found" });
 
-  const prompt = `You are a German language teacher for A1 beginners. Analyze these German sentences and return ONLY valid JSON (no markdown):
+  const meta = await docClient.send(new GetCommand({
+    TableName: env.CONTENT_TABLE_NAME, Key: { pk: contentPk(contentId), sk: META_SK },
+  }));
+  const level: string = meta.Item?.cefr || "A1";
 
-Sentences:
-${sentences.map((s: string, i: number) => `${i + 1}. ${s}`).join("\n")}
-
-Return this exact JSON structure:
-{
-  "sentenceAnalysis": [{"sentence": "...", "structure": "Subject + Verb + Object", "explanation": "..."}],
-  "verbConjugation": [{"verb": "used form", "infinitive": "...", "conjugation": {"ich": "...", "du": "...", "er_sie_es": "...", "wir": "...", "ihr": "...", "sie_Sie": "..."}}],
-  "nounCases": [{"noun": "...", "article": "der/die/das", "nominativ": "der Mann", "akkusativ": "den Mann", "dativ": "dem Mann"}],
-  "keyRule": {"title": "...", "explanation": "...", "example": "..."},
-  "commonMistakes": [{"mistake": "...", "correction": "...", "tip": "..."}]
-}
-
-Keep explanations short and beginner-friendly. Use English for explanations. Include 2-3 verbs max, 2-3 nouns max.`;
-
-  const text = await callBedrock(prompt);
-  let data: any;
+  const text = await callBedrock(grammarReviewPrompt(sentences, level), process.env.GRAMMAR_MODEL_ID);
+  let data: GrammarReview | null = null;
   try {
-    const jsonMatch = text.match(/\{[\s\S]*\}/);
-    data = JSON.parse(jsonMatch?.[0] || text);
-  } catch { return response(500, { error: "Failed to parse grammar review" }); }
+    data = readGrammarReview(JSON.parse(text.match(/\{[\s\S]*\}/)?.[0] || text), sentences);
+  } catch {
+    data = null;
+  }
+  if (!data) return response(500, { error: "Failed to build grammar review" });
 
   // Cache
   await docClient.send(new PutCommand({

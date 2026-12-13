@@ -79,7 +79,7 @@ export function analysisJobSk(jobName: string): string {
   return `JOB#${jobName}`;
 }
 
-export const GRAMMAR_REVIEW_SK = 'GRAMMAR';
+export const GRAMMAR_REVIEW_SK = 'GRAMMAR#v2';
 export const PRACTICE_DRILLS_SK = 'DRILLS';
 
 export function lessonPk(contentId: string): string {

@@ -105,7 +105,7 @@ describe('scores table keys', () => {
 describe('drills and translations table keys', () => {
   it('pins lesson and drill keys', () => {
     expect(lessonPk('c1')).toBe('LESSON#c1');
-    expect(GRAMMAR_REVIEW_SK).toBe('GRAMMAR');
+    expect(GRAMMAR_REVIEW_SK).toBe('GRAMMAR#v2');
     expect(PRACTICE_DRILLS_SK).toBe('DRILLS');
     expect(drillScorePk('papa', 'c1')).toBe('DRILL_SCORE#papa#c1');
   });

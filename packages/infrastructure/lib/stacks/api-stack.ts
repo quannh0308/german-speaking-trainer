@@ -148,6 +148,8 @@ export class APIStack extends cdk.Stack {
       // System-defined "us." inference profile: exists in every account (unlike
       // account-scoped profile ARNs). Claude 3 Haiku reached end of life (Dec 2026).
       BEDROCK_MODEL_ID: "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      // Grammar reviews need correct case labels; Haiku got cases wrong (e.g. "in den Bergen" as accusative).
+      GRAMMAR_MODEL_ID: "us.anthropic.claude-sonnet-5-5",
       SCORING_ENDPOINT_NAME: "GermanTrainer-Scoring-endpoint",
     };
 
