@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { isDrillAnswerCorrect } from '@german-trainer/shared';
 import type { DrillExercise } from '@german-trainer/shared';
 
 interface Props {
@@ -32,7 +33,7 @@ export default function PracticeDrills({ contentId, onComplete }: Props) {
   const ex = exercises[current];
 
   const submitAnswer = (answer: string) => {
-    const correct = answer.trim().toLowerCase() === ex.correctAnswer.trim().toLowerCase();
+    const correct = isDrillAnswerCorrect(answer, ex.correctAnswer);
     if (correct) {
       const score = attempts === 0 ? 100 : attempts === 1 ? 66 : 33;
       setScores(s => [...s, score]);
@@ -115,7 +116,7 @@ export default function PracticeDrills({ contentId, onComplete }: Props) {
         {ex.type === 'multiple_choice' && Array.isArray(ex.options) && (
           <div className="grid grid-cols-1 gap-2">
             {(ex.options as string[]).map((opt, i) => {
-              const isCorrect = opt.toLowerCase() === ex.correctAnswer.toLowerCase();
+              const isCorrect = isDrillAnswerCorrect(opt, ex.correctAnswer);
               const isSelected = selected.toLowerCase() === opt.toLowerCase();
               let cls = 'border border-border-strong  text-fg  hover:bg-surface-2 ';
               if (isDone && isCorrect) cls = 'border-2 border-success bg-success-soft  text-success-strong ';
