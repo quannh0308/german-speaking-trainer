@@ -58,6 +58,14 @@ Each batch lives in `data/lessons/<batch>/` (kept in git):
 4. **Levels:** `grade-cefr.py`, then `--publish`.
 5. **Upload:** `scripts/sync-media.py` (run by a person).
 
+**Dialog lessons.** A plan entry with `format: "dialog"` also has `stage` (`A1.1` or
+`A1.2`), `register` (`Sie`, `du`, `du/Sie` or `Sie→du`), `lines` (`[10, 16]`) and `cast`
+(two fictional speakers, each with a `name`, a `role` and a Polly `voice`). Claude writes
+one line per turn in that register; each line is one segment with a `speaker` and a
+`voiceId`, spoken by that speaker's voice (Vicki for the woman, Daniel for the man). The
+register is also in the title, e.g. `Im Café (Sie)`. To fix one lesson after reading it,
+run `--redo <id> "<note>"`: Claude rewrites it with the note, and Polly and DynamoDB follow.
+
 `--publish` rewrites DynamoDB from `lessons.json` only, and links covers and scenes
 whose files exist. `migrate-restore.py` runs it for every batch after the speeches.
 
@@ -65,6 +73,7 @@ whose files exist. `migrate-restore.py` runs it for every batch after the speech
 |---|---|
 | `b1-c2-2026-12` | 40: 4 B1, 15 B2, 15 C1, 6 C2 (work, housing, health, media, climate, money, culture, history, relationships, AI, travel problems, debate) |
 | `a2-b1-2026-12-b` | 50: 22 A2, 18 B1, 10 C2 (everyday life in Germany: doctor, pharmacy, Bürgeramt, bank, phone contract, flat, neighbours, Kita and school, Pfand, train, bike, weather, holidays, sports club, office, sick note, post, restaurant, tradesmen; C2: feuilleton, cabaret, legal, science, editorial, essay, debate, literary, economics, ironic interview) |
+| `a1-conversations-2026-12` | 31 dialogs, topic `conversations` ("Alltagsgespräche"), 10-16 lines each: 15 A1.1 (greetings Sie and du, names and spelling, origin and languages, age and birthday, jobs, family, hobbies, phone number, time and appointments, bakery, supermarket, market, café, flat) and 16 A1.2 (school, restaurant, doctor, pharmacy, first day at work, chores at home, the way, train station, hotel, clothes, weather, invitation, phone, post office, Bürgeramt, birthday party) |
 
 ## External Content Import
 

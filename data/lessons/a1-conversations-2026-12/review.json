@@ -1,0 +1,316 @@
+{
+  "gen-a1-alter-geburtstag-7e1d2b": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary (Geburtstag, Alter, Monatsnamen, Party, Kuchen) and sentence structures are simple and present-focused, with mostly present tense and basic past tense (hast, werde), matching A1.1 expectations.",
+      "fix": ""
+    }
+  },
+  "gen-a1-apotheke-442455": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The vocabulary (Apotheke, Erkältung, Husten, Tabletten, Tee, Euro) and sentence structures are simple and present-tense focused, with common pharmacy-related phrases appropriate for A1.2 learners in formal 'Sie' contexts.",
+      "fix": ""
+    }
+  },
+  "gen-a1-arzt-d0f549": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "Vocabulary, sentence structures, present tense, and modal verbs are appropriate for A1.2; the dialogue uses simple, concrete language with short sentences suitable for a doctor's visit scenario.",
+      "fix": ""
+    }
+  },
+  "gen-a1-baeckerei-4f14a4": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary is basic and concrete (bakery items, greetings, polite formulas), sentences are short and simple with minimal clauses, present tense and modal verbs (möchte) are appropriate, and the dialogue uses natural, everyday A1 expressions throughout.",
+      "fix": ""
+    }
+  },
+  "gen-a1-bahnhof-97f206": {
+    "first": {
+      "matches": false,
+      "level": "A1.2 to A2",
+      "reason": "The dialogue contains some phrases and structures slightly above A1.2, particularly 'Hin- und Rückfahrt', 'umsteigen', and the formal register, though most language is accessible.",
+      "fix": "Simplify 'Hin- und Rückfahrt' to 'Hin und zurück' or 'retour'; replace 'Muss ich umsteigen?' with 'Ist das direkt?' or 'Fährt der Zug direkt?'; use simpler alternatives like 'Ein Moment, bitte' instead of 'Einen Moment, ich prüfe das.'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1.2 to A2",
+      "reason": "Most sentences are appropriate for A1.2, but 'Fährt der Zug direkt nach Hamburg?' uses a complex question structure and 'Keine Umsteige' is awkward phrasing that doesn't sound natural.",
+      "fix": "Replace 'Fährt der Zug direkt nach Hamburg?' with 'Fährt der Zug direkt?' and change 'Keine Umsteige' to 'Nein, direkt' or 'Ja, direkt - kein Umsteigen' to maintain natural, A1.2-appropriate language."
+    }
+  },
+  "gen-a1-begruessung-du-dcfd04": {
+    "first": {
+      "matches": false,
+      "level": "A1.2",
+      "reason": "The sentence 'Freust du dich auf den Kurs?' uses the reflexive verb with accusative preposition, which is slightly beyond A1.1 basics; most other sentences are appropriate for A1.1.",
+      "fix": "Replace 'Freust du dich auf den Kurs?' with a simpler alternative like 'Magst du den Kurs?' or 'Ist der Kurs gut?' to stay within A1.1 vocabulary and structures."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A1 (A1.1)",
+      "reason": "All sentences use simple present tense, common A1 vocabulary, short sentence structures, and basic conversational phrases appropriate for absolute beginners greeting and chatting with a peer.",
+      "fix": ""
+    }
+  },
+  "gen-a1-begruessung-sie-c02fea": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary, simple present tense, short sentences, basic greetings, and everyday conversational topics (weather, daily activities, polite exchanges) all align perfectly with A1.1 requirements, and the formal Sie-register is appropriate for the context.",
+      "fix": ""
+    }
+  },
+  "gen-a1-beruf-1d3586": {
+    "first": {
+      "matches": false,
+      "level": "A1.2-A2",
+      "reason": "While most content is A1-appropriate, the cumulative complexity with multiple clauses, varied tenses (present perfect 'sind Sie schon'), and abstract concepts ('stressig', 'zufrieden') slightly exceeds A1.1 expectations.",
+      "fix": "Simplify by removing 'seit' constructions and 'stressig'; replace 'Wie lange arbeiten Sie schon dort?' with 'Arbeiten Sie gerne dort?'; remove 'Ich bin zufrieden mit meinem Job' or simplify to 'Der Job ist gut'; keep sentences shorter and more concrete."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1.2-A2",
+      "reason": "The final sentence 'Ich helfe gerne Menschen' uses incorrect case agreement (accusative 'Menschen' instead of dative) and the overall dialogue contains some structures slightly advanced for A1.1, though mostly appropriate.",
+      "fix": "Change 'Ich helfe gerne Menschen' to 'Ich helfe gerne den Menschen' or simplify to 'Ja, sehr gerne. Ich helfe Menschen gerne.' Also consider simplifying 'Arbeiten Sie gerne dort?' to 'Arbeiten Sie gerne?' for stricter A1.1."
+    }
+  },
+  "gen-a1-buergeramt-ad11e4": {
+    "first": {
+      "matches": false,
+      "level": "A2",
+      "reason": "The dialogue contains several A2-level elements: formal Sie-register throughout, complex vocabulary (Anmeldebescheinigung, Bestätigung, Vermieter), and the present perfect tense (Haben Sie...?) which exceeds A1.2 requirements.",
+      "fix": "Simplify by: (1) using present tense questions instead of perfect (Haben Sie → Ist das...?), (2) replacing 'Bestätigung von Ihrem Vermieter' with simpler phrasing like 'ein Brief vom Vermieter', (3) shortening final sentence to 'Danke, Frau Krause!' instead of 'Vielen Dank', and (4) replacing 'Anmeldebescheinigung' with 'ein Papier' or 'ein Dokument'."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The vocabulary is basic and contextual (Bürgeramt, anmelden, Pass, Formular, Vermieter), sentence structures are simple with mostly present tense and modal verbs (möchte, brauche), and the dialogue follows a predictable, authentic administrative scenario appropriate for A1.2 learners.",
+      "fix": ""
+    }
+  },
+  "gen-a1-cafe-434341": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary, sentence structures, tenses (present tense only), and social formulas are all appropriate for A1.1; the dialogue uses simple, concrete everyday language in a typical café ordering scenario with natural exchanges.",
+      "fix": ""
+    }
+  },
+  "gen-a1-einladung-8a1951": {
+    "first": {
+      "matches": false,
+      "level": "A1.2–A2",
+      "reason": "Most sentences are appropriate for A1.2, but 'Ich mache Essen' is awkward/unnatural German; 'Bis sechzehn Uhr' uses a preposition that feels slightly advanced for consistent A1.2; and 'Danke dir' (dative) adds complexity beyond basic A1.2.",
+      "fix": "Replace 'Ich mache Essen' with 'Ich koche' or 'Es gibt Essen'; use 'Um sechzehn Uhr bin ich da' instead of 'Bis sechzehn Uhr. Dann bin ich da'; replace 'Danke dir' with 'Danke!' or 'Vielen Dank!'"
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1.2–A2",
+      "reason": "Most sentences are appropriate for A1.2, but 'Was ist denn los?' and 'Das ist kein Problem' introduce conversational particles and slightly more complex reasoning that feel slightly advanced for A1.2.",
+      "fix": "Replace 'Was ist denn los?' with 'Was machst du?' or 'Warum fragst du?'; replace 'Das ist kein Problem' with 'Das geht' or simply 'Okay, kein Problem' to keep expressions more straightforward and typical of A1.2."
+    }
+  },
+  "gen-a1-erster-arbeitstag-62e2cf": {
+    "first": {
+      "matches": false,
+      "level": "A1-A2 (mixed)",
+      "reason": "The dialogue mixes formal Sie and informal du inconsistently, and contains several phrases and structures above A1.2 level (kennenzulernen, sich einarbeiten, conditional future wirst).",
+      "fix": "Establish consistent formality from the start: either use Sie throughout or switch clearly after agreement. Replace 'Schön, Sie kennenzulernen' with 'Schön, dich kennenzulernen' (after du agreement), simplify 'Du wirst dich schnell bei uns einarbeiten' to 'Du lernst schnell' or 'Du passt gut zu uns'. Keep sentences shorter and avoid subjunctive-like structures."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1-A2 (mixed)",
+      "reason": "The infinitive phrase 'Schön, dich kennenzulernen' and the modal construction 'Du musst nicht selbst kochen' exceed typical A1.2 complexity; most other sentences are appropriate.",
+      "fix": "Replace 'Schön, dich kennenzulernen' with 'Schön, dich zu treffen' or simply 'Das freut mich!' and change 'Du musst nicht selbst kochen!' to 'Du kochst nicht selbst!' to maintain A1.2 simplicity."
+    }
+  },
+  "gen-a1-familie-d89ac7": {
+    "first": {
+      "matches": true,
+      "level": "A1 (A1.1)",
+      "reason": "The vocabulary (family members, ages, names, cities), simple present tense, basic sentence structures, and concrete topics are all appropriate for A1.1 level, with natural and authentic dialogue flow.",
+      "fix": ""
+    }
+  },
+  "gen-a1-geburtstagsparty-a6cd0e": {
+    "first": {
+      "matches": false,
+      "level": "A1.2 to A2",
+      "reason": "Most sentences are appropriate for A1.2, but 'Ich sehe, du hast viele Freunde hier' (subordinate clause with 'dass' would be more natural) and 'Das ist mein Lieblingskuchen!' (possessive construction is correct but slightly advanced) push toward A2; additionally, 'Wir kennen uns aus der Schule' uses reflexive verb 'kennen sich' which is typically A2.",
+      "fix": "Replace 'Das ist mein Lieblingskuchen!' with 'Das ist sehr lecker!' and change 'Wir kennen uns aus der Schule' to 'Wir sind aus der Schule zusammen' or simply 'Das sind Schulfreunde' to maintain A1.2 level."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1.2-A2",
+      "reason": "Most sentences are appropriate A1.2, but 'Schön, dass du kommst!' uses a subordinate clause with subjunctive mood nuance that exceeds typical A1.2 production, and 'Das ist ja toll!' with the particle 'ja' shows slightly more advanced pragmatic usage.",
+      "fix": "Replace 'Schön, dass du kommst!' with 'Du kommst! Schön!' or 'Ich freue mich, dass du kommst!' Keep the rest as is, since it matches A1.2 well overall."
+    }
+  },
+  "gen-a1-herkunft-sprachen-e6f9ae": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary, sentence structures, verb tenses (present tense only), and topics (introductions, origin, residence, languages) are appropriate for A1.1 level, with simple and natural exchanges.",
+      "fix": ""
+    }
+  },
+  "gen-a1-hobbys-762b48": {
+    "first": {
+      "matches": false,
+      "level": "A1.2-A2",
+      "reason": "While most sentences are appropriate for A1.1, the use of 'jeden Tag' (frequency expression) and the question 'Liest du viel?' with follow-up 'Ja, sehr viel!' introduce slightly more complex temporal and intensifying language than typical A1.1 beginner material.",
+      "fix": "For strict A1.1, simplify to: replace 'Liest du viel?' with 'Liest du gern?' and 'Ja, sehr viel!' with 'Ja!' or 'Ja, gern!'; alternatively, remove temporal expressions like 'jeden Tag' and 'am Wochenende' and use simpler alternatives like 'Ich lese gern' without frequency markers."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary is basic and familiar (hobbies, sports, instruments), sentences are short and simple with predominantly present tense, minimal use of subordinate clauses, and no abstract concepts.",
+      "fix": ""
+    }
+  },
+  "gen-a1-hotel-86c961": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The dialogue uses simple present tense, basic vocabulary, short sentences, and common A1 hotel check-in scenarios appropriate for A1.2 learners.",
+      "fix": ""
+    }
+  },
+  "gen-a1-kleidung-670aeb": {
+    "first": {
+      "matches": false,
+      "level": "A1.2 - A2",
+      "reason": "Most sentences are appropriate for A1.2, but 'Dann probieren Sie bitte Größe achtunddreißig' and 'Hier ist das Terminal' introduce slightly more complex imperative constructions and specialized vocabulary that exceed typical A1.2 range.",
+      "fix": "Replace 'Dann probieren Sie bitte Größe achtunddreißig' with 'Probieren Sie Größe achtunddreißig' and replace 'Hier ist das Terminal' with simpler phrasing like 'Hier können Sie bezahlen' to maintain A1.2 level with basic imperatives and common vocabulary."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "Vocabulary, sentence structures, and tenses (present tense, modal verbs möchte/können/brauchen) are appropriate for A1.2; the dialogue is natural and covers everyday shopping vocabulary without abstract concepts or complex clauses.",
+      "fix": ""
+    }
+  },
+  "gen-a1-markt-708823": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The dialogue uses simple, present-tense sentences with basic vocabulary (shopping, numbers, prices), short clauses, and natural conversational exchanges appropriate for A1.1 learners in a market scenario.",
+      "fix": ""
+    }
+  },
+  "gen-a1-name-buchstabieren-d3186e": {
+    "first": {
+      "matches": false,
+      "level": "A1.2",
+      "reason": "The sentence 'Sie sind im Raum Nummer eins' uses a full clause with copula and location that slightly exceeds typical A1.1 greeting/introduction scope, though overall the material is still A1-appropriate.",
+      "fix": "Simplify to 'Raum Nummer eins' or 'Sie sind in Raum eins' to maintain A1.1 simplicity, or replace with a more typical A1.1 phrase like 'Hier ist Ihr Platz' or just 'Raum eins'."
+    },
+    "retry": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary, sentence structure, and language complexity are appropriate for A1.1 learners: simple greetings, basic questions, imperative forms, and straightforward statements with present tense.",
+      "fix": ""
+    }
+  },
+  "gen-a1-post-3a69db": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The vocabulary (Paket, senden, Briefmarken, Kosten) and simple present tense structures are appropriate for A1.2, with straightforward sentences, basic question forms, and practical everyday context.",
+      "fix": ""
+    }
+  },
+  "gen-a1-restaurant-78b587": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The dialogue uses simple present tense, basic vocabulary, short sentences, formal Sie-form appropriate for restaurant context, and practical everyday phrases suitable for A1.2 learners.",
+      "fix": ""
+    }
+  },
+  "gen-a1-schule-821936": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The dialogue uses simple present tense, basic vocabulary (school subjects, times, activities), short sentences, and concrete topics appropriate for A1.2 learners, with only minor naturally occurring imperative forms.",
+      "fix": ""
+    }
+  },
+  "gen-a1-supermarkt-18e5e6": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The dialogue uses simple vocabulary (Milch, Eier, Reis, Tasche), basic sentence structures with present tense, common courtesies (Guten Tag, Danke, Auf Wiedersehen), and straightforward questions about locations that are all appropriate for A1.1 learners.",
+      "fix": ""
+    }
+  },
+  "gen-a1-telefon-75b5e0": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The vocabulary, simple present and modal verbs (möchte, kann, passt), short sentences, and practical appointment-booking context all align well with A1.2 level expectations.",
+      "fix": ""
+    }
+  },
+  "gen-a1-telefonnummer-382ca0": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary, sentence structures, and tenses are all appropriate for A1.1 learners: simple present tense, basic greetings, common personal information exchanges, and straightforward questions without subordinate clauses or complex modal constructions.",
+      "fix": ""
+    }
+  },
+  "gen-a1-uhrzeit-termin-5aed1b": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The vocabulary, simple present tense, short sentences, concrete topics (greetings, telling time, making plans), and lack of complex structures are all appropriate for A1.1 level.",
+      "fix": ""
+    }
+  },
+  "gen-a1-weg-cd564b": {
+    "first": {
+      "matches": false,
+      "level": "A1-A2 (borderline, mostly A1 with some A2 elements)",
+      "reason": "Most sentences are appropriate A1, but 'Das ist nicht schwer' and 'Der Bahnhof ist sehr nah' introduce unnecessary complexity; the dialogue would be more naturally A1 with simpler alternatives.",
+      "fix": "Replace 'Das ist nicht schwer' with 'Das ist einfach' or 'Ja, das geht'; simplify 'Der Bahnhof ist sehr nah' to 'Der Bahnhof ist nah' (remove 'sehr' for A1 purity, though it's borderline acceptable)."
+    },
+    "retry": {
+      "matches": false,
+      "level": "A1.2–A2",
+      "reason": "Some sentences exceed A1.2 complexity: 'Sie können nicht falsch gehen' uses modal verb + negation in a slightly abstract way, and 'Etwa zehn Minuten zu Fuß' with the prepositional phrase is borderline; overall the dialogue is slightly advanced for A1.2.",
+      "fix": "Simplify 'Sie können nicht falsch gehen' to 'Das ist einfach' or 'Das ist nicht schwer'. Keep 'Etwa zehn Minuten zu Fuß' or replace with 'Zehn Minuten' alone. The rest is appropriate for A1.2."
+    }
+  },
+  "gen-a1-wetter-259090": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The vocabulary, sentence structures, present tense, and simple modal verbs (möchte, können) are appropriate for A1.2; the dialogue uses everyday topics (weather, meeting plans) with natural, conversational language suitable for this level.",
+      "fix": ""
+    }
+  },
+  "gen-a1-wohnung-5edbc5": {
+    "first": {
+      "matches": true,
+      "level": "A1.1",
+      "reason": "The language uses simple present tense, basic vocabulary (rooms, furniture), short sentences, and natural spoken German appropriate for introductory level learners introducing their home.",
+      "fix": ""
+    }
+  },
+  "gen-a1-zu-hause-1912f8": {
+    "first": {
+      "matches": true,
+      "level": "A1.2",
+      "reason": "The vocabulary, simple present tense, imperative forms, and short sentences with basic modal verbs (darf, muss, kann) are all appropriate for A1.2, with natural everyday family dialogue about household tasks and meals.",
+      "fix": ""
+    }
+  }
+}

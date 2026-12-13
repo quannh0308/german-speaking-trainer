@@ -107,6 +107,8 @@ function getTopicDescription(topic: Topic): string {
       return "German culture and history: festivals (Oktoberfest, Karneval), music, literature, architecture, traditions, reunification";
     case "technology":
       return "Technology and digital life: smartphones, apps, social media, online shopping, smart home, German tech companies, startups";
+    case "conversations":
+      return "Everyday conversations in Germany: greeting people, shopping, ordering in a café, asking the way, small talk with neighbours and colleagues";
   }
 }
 

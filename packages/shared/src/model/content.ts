@@ -1,4 +1,4 @@
-export const TOPICS = ['political', 'science', 'daily', 'travel', 'food', 'sports', 'culture', 'technology', 'speeches'] as const;
+export const TOPICS = ['political', 'science', 'daily', 'travel', 'food', 'sports', 'culture', 'technology', 'speeches', 'conversations'] as const;
 export type Topic = (typeof TOPICS)[number];
 
 export const DIFFICULTY_LEVELS = ['beginner', 'intermediate', 'advanced'] as const;
@@ -32,6 +32,9 @@ export interface ContentSegment {
   words: Word[];
   imageUrl?: string;
   audioUrl?: string;
+  /** Set on dialog lessons: who says this line, and the Polly voice that speaks it. */
+  speaker?: string;
+  voiceId?: string;
 }
 
 export interface ContentItem {

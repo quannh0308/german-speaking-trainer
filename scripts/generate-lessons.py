@@ -6,9 +6,13 @@ Generate new AI-written speaking lessons from a plan, with Polly audio.
   python3 scripts/generate-lessons.py <batch> --review   # Claude checks each lesson's CEFR level;
                                                          # flagged lessons are regenerated once
   python3 scripts/generate-lessons.py <batch> --publish  # rewrite DynamoDB from lessons.json only
+  python3 scripts/generate-lessons.py <batch> --redo <id> "<note>"  # regenerate one lesson with a fix note
 
 Input data/lessons/<batch>/plan.json: a list of
   {id, title, englishTitle, topic, cefr, difficulty, tone, voiceId, brief}
+A dialog lesson adds {format: "dialog", stage: "A1.1"|"A1.2", register, lines: [min, max],
+  cast: [{name, role, voice}]}: one segment per line, each with its speaker, spoken by that
+  speaker's voice.
 
 Steps per lesson:
   1. Claude Haiku 4.5 writes 6-10 sentences at exactly the plan's CEFR level, with an
@@ -81,10 +85,48 @@ Rules:
 Reply with JSON only:
 {{"sentences": [{{"de": "...", "en": "..."}}]}}"""
 
+STAGE_GUIDE = {
+    "A1.1": "present tense only, sein/haben, W-questions and yes/no questions, very frequent words, "
+            "3-8 words per line, no subordinate clauses.",
+    "A1.2": "present tense, modal verbs (möchten, können, müssen), the imperative, a little Perfekt "
+            "with haben/sein, und/aber/oder, 3-9 words per line, no subordinate clauses.",
+}
+
+REGISTER = {
+    "Sie": "formal: both speakers say Sie to each other (Herr/Frau + last name).",
+    "du": "informal: both speakers say du to each other.",
+    "du/Sie": "mixed: the child says Sie to the adult, the adult says du to the child.",
+    "Sie→du": "they start with Sie; in the middle one speaker offers du, and from then on both say du.",
+}
+
+DIALOG_PROMPT = """Write an everyday German dialog for a beginners' textbook at level {stage}
+(like the dialogs in Menschen, Netzwerk or Schritte).
+
+Title: {title}
+Situation: {brief}
+Speakers: {cast}
+Register: {register}
+Language at {stage}: {guide}
+
+Rules:
+- {lo} to {hi} lines. One short line per turn; the speakers take turns. Each line must make sense
+  when spoken alone and sound like what people really say in Germany in this situation.
+- Use only these speakers, with exactly these names. Check that every line fits its speaker's
+  role (who sells and who pays, who asks and who answers back). People who meet for the first
+  time do not know each other's names yet.
+- Numbers must add up (prices, change). Say codes and phone numbers digit by digit.
+- No real, identifiable person by name. No numbers written as digits; write them as words
+  (also prices, times and phone numbers).
+- For each line give a natural English translation.
+{feedback}
+Reply with JSON only:
+{{"lines": [{{"speaker": "<name>", "de": "...", "en": "..."}}]}}"""
+
 PROOFREAD_PROMPT = """You are a strict German proofreader. Fix every grammar, spelling, case, article,
 conjugation, word-order and idiom error in these German sentences, and make any unnatural phrase
 sound like a native speaker. Keep the meaning, the level of difficulty and the number of sentences.
-Write numbers as words. Update the English translation if the German changed.
+Keep the register (du or Sie) of each sentence. Write numbers as words. Update the English
+translation if the German changed.
 Reply with JSON only, same shape: {"sentences": [{"de": "...", "en": "..."}]}
 
 """
@@ -125,16 +167,38 @@ def claude(rt, prompt, max_tokens=4000):
     raise RuntimeError("no valid JSON from Claude")
 
 
-def write_sentences(rt, item, feedback=""):
+def dialog_prompt(item, feedback):
+    lo, hi = item["lines"]
+    return DIALOG_PROMPT.format(
+        stage=item["stage"], title=item["title"], brief=item["brief"], guide=STAGE_GUIDE[item["stage"]],
+        cast="; ".join(f"{c['name']} ({c['role']})" for c in item["cast"]),
+        register=REGISTER[item["register"]], lo=lo, hi=hi,
+        feedback=f"- A reviewer asked for this change to the last draft: {feedback}\n" if feedback else "")
+
+
+def draft(rt, item, feedback):
+    if item.get("format") == "dialog":
+        names = {c["name"] for c in item["cast"]}
+        lines = claude(rt, dialog_prompt(item, feedback), 5000).get("lines", [])
+        lo, hi = item["lines"]
+        ok = lo <= len(lines) <= hi and all(l.get("speaker") in names for l in lines)
+        return lines if ok else []
     prompt = WRITE_PROMPT.format(cefr=item["cefr"], title=item["title"], brief=item["brief"],
                                  tone=item.get("tone", "conversational"), guide=LEVEL_GUIDE[item["cefr"]],
                                  feedback=f"- An examiner said the last draft missed the level: {feedback}\n"
                                  if feedback else "")
+    sents = claude(rt, prompt).get("sentences", [])
+    return sents if 6 <= len(sents) <= 10 else []
+
+
+def write_sentences(rt, item, feedback=""):
     for attempt in range(4):
-        sents = claude(rt, prompt).get("sentences", [])
-        if 6 <= len(sents) <= 10 and all(s.get("de") and s.get("en") for s in sents):
-            sents = proofread(rt, sents)
-            sents = [{"de": re.sub(r"\s+", " ", s["de"]).strip(), "en": s["en"].strip()} for s in sents]
+        sents = draft(rt, item, feedback)
+        if sents and all(s.get("de") and s.get("en") for s in sents):
+            fixed = proofread(rt, sents)
+            sents = [{**({"speaker": s["speaker"]} if s.get("speaker") else {}),
+                      "de": re.sub(r"\s+", " ", f["de"]).strip(), "en": f["en"].strip()}
+                     for s, f in zip(sents, fixed)]
             for s, gloss in zip(sents, gloss_sentences(rt, item["id"], [s["de"] for s in sents])):
                 s["gloss"] = gloss
             return sents
@@ -223,15 +287,17 @@ def synthesize(polly, item, sentences):
     for old in folder.glob("seg-*.mp3"):
         old.unlink()
     folder.mkdir(parents=True, exist_ok=True)
-    voice = item["voiceId"]
+    voices = {c["name"]: c["voice"] for c in item.get("cast", [])}
     segments = []
     for i, s in enumerate(sentences):
+        voice = voices.get(s.get("speaker"), item["voiceId"])
         out = folder / f"seg-{i}.mp3"
         out.write_bytes(polly_call(polly, s["de"], voice, OutputFormat="mp3")["AudioStream"].read())
         end = duration_ms(out)
         marks = [] if voice in GENERATIVE else speech_marks(polly, s["de"], voice)
         segments.append({
             "pk": f"CONTENT#{item['id']}", "sk": f"SEG#{i}", "segmentIndex": i,
+            **({"speaker": s["speaker"], "voiceId": voice} if s.get("speaker") else {}),
             "germanText": s["de"], "englishTranslation": s["en"],
             "startTime": 0, "endTime": end, "words": timed_words(s, marks, end),
         })
@@ -252,6 +318,7 @@ def build_lesson(rt, polly, item, feedback=""):
         "totalSegments": len(segments), "maxScore": sum(len(s["germanText"]) for s in segments),
         "durationSec": round(sum(s["endTime"] for s in segments) / 1000),
         "createdAt": now,
+        **({"stage": item["stage"], "register": item["register"]} if item.get("format") == "dialog" else {}),
     }
     print(f"  made {item['id']}: {len(segments)} sentences, {meta['durationSec']} s ({item['voiceId']})")
     return {"meta": meta, "segments": segments}
@@ -339,7 +406,7 @@ def review(batch):
     def check(lesson):
         meta = lesson["meta"]
         return claude(rt, REVIEW_PROMPT.format(
-            cefr=meta["cefr"], title=meta["title"],
+            cefr=f"{meta['cefr']} ({meta['stage']})" if meta.get("stage") else meta["cefr"], title=meta["title"],
             sentences="\n".join(s["germanText"] for s in lesson["segments"])), 400)
 
     def one(cid):
@@ -366,6 +433,27 @@ def review(batch):
     print(f"reviewed {len(verdicts)}, flagged {len(flagged)}, still flagged after retry {len(still)}")
 
 
+def redo(batch, fixes):
+    rt = boto3.client("bedrock-runtime", region_name=REGION)
+    polly = boto3.client("polly", region_name=REGION)
+    plan = {p["id"]: p for p in batch.plan}
+
+    def one(fix):
+        cid, note = fix
+        old = len(batch.lessons[cid]["segments"]) if cid in batch.lessons else 0
+        try:
+            new = build_lesson(rt, polly, plan[cid], note)
+        except Exception as e:
+            print(f"  FAILED {cid}: {e}")
+            return
+        batch.put(new)
+        write_ddb([new])
+        delete_extra_segments(new, old)
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        list(pool.map(one, fixes))
+
+
 def v_ok(verdict):
     return bool(verdict and verdict.get("matches"))
 
@@ -375,9 +463,13 @@ def main():
     ap.add_argument("batch")
     ap.add_argument("--publish", action="store_true", help="only rewrite DynamoDB from lessons.json")
     ap.add_argument("--review", action="store_true", help="CEFR self-review; regenerate flagged once")
+    ap.add_argument("--redo", nargs=2, action="append", metavar=("ID", "NOTE"),
+                    help="regenerate one lesson with a reviewer's note (repeatable)")
     args = ap.parse_args()
     batch = Batch(args.batch)
-    if args.publish:
+    if args.redo:
+        redo(batch, args.redo)
+    elif args.publish:
         write_ddb(batch.rows())
     elif args.review:
         review(batch)

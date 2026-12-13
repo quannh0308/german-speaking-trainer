@@ -133,7 +133,7 @@ def plan_scenes(text_rt, cid, meta, sentences, cover):
     msg = SCENE_INSTRUCTIONS.format(
         n=len(sentences), title=meta.get("title", ""), cover=cover,
         sentences="\n".join(f"{i + 1}. {s}" for i, s in enumerate(sentences)))
-    body = {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 900,
+    body = {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1800,
             "messages": [{"role": "user", "content": msg}]}
     resp = text_rt.invoke_model(modelId=PROMPT_MODEL, body=json.dumps(body))
     text = json.loads(resp["body"].read())["content"][0]["text"]
