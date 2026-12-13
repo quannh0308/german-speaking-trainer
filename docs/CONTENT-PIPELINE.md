@@ -180,6 +180,52 @@ subtitles 1704094, page 1704090). Older Merkel podcasts (2020-2021) and
 Scholz's "Kanzler kompakt" (2022-2024) all carry subtitles and are 2-5 minutes
 long. Some `-n-master.mp4` videos are the English version: check the first cue.
 
+## Grimm Fairy Tales ("Märchen")
+
+Long stories from the Brüder Grimm, *Kinder- und Hausmärchen*, 7th edition 1857
+(public domain), read by a Polly narrator. Each tale lives in `data/fairytales/<slug>/`
+(kept in git): `tale.json` (title, English title, Wikisource page, difficulty, the
+illustration `cast` and `cover` lines), `source.txt` (the 1857 text), `text.txt`
+(modern spelling), `segments.json` (segments with translation and word gloss) and
+`lessons.json` (every DynamoDB row).
+
+1. **Lessons:** `python3 scripts/import-fairytale.py <slug>` fetches the page from
+   German Wikisource (parse API), and Claude rewrites each paragraph in modern spelling
+   (daß -> dass, Thier -> Tier, gieng -> ging). A token-by-token check keeps the 1857
+   word wherever the answer is more than a spelling change. Sentences are split at
+   clause boundaries into segments of 5-22 words; Claude translates and glosses them.
+   The tale is cut into parts of 12-20 segments at paragraph breaks; each part is one
+   lesson `grimm-<slug>-<nn>` with topic `fairytales` and a `series` field (speaker
+   `Brüder Grimm`, date `1857`), so the browser shows one card per tale. Polly Vicki
+   (generative) speaks every segment into `data/s3-media/content/<id>/seg-<n>.mp3`.
+   META: `license: public-domain`, `monetizable: true`, `sourceAttribution` names the
+   edition, the Wikisource URL and the modern spelling.
+2. **Media:** `--prompts` writes one cover prompt per tale and one scene plan per part
+   into `data/media-prompts.json`, all starting with the tale's fixed `cast` line
+   (storybook watercolour, nothing frightening). Then
+   `generate-media.py --covers <part-01 id>`, `import-fairytale.py <slug> --share-cover`
+   (copies that cover to every part), `generate-media.py --covers <all part ids>` and
+   `generate-media.py --scenes <all part ids>`.
+3. **Levels:** `grade-cefr.py <ids>`; **upload:** `scripts/sync-media.py`.
+
+`--publish` rewrites DynamoDB from `lessons.json` and links covers and scenes whose
+files exist; `migrate-restore.py` runs it for every tale.
+
+| Slug | Tale (Wikisource page) |
+|---|---|
+| `haensel-und-gretel` | Hänsel und Grethel (1857) |
+| `rotkaeppchen` | Rothkäppchen (1857) |
+| `aschenputtel` | Aschenputtel (1857) |
+| `schneewittchen` | Sneewittchen (1857) |
+| `rumpelstilzchen` | Rumpelstilzchen (1857) |
+| `frau-holle` | Frau Holle (1857) |
+| `bremer-stadtmusikanten` | Die Bremer Stadtmusikanten (1857) |
+| `froschkoenig` | Der Froschkönig oder der eiserne Heinrich (1857) |
+| `dornroeschen` | Dornröschen (1857) |
+| `rapunzel` | Rapunzel (1857) |
+| `tapferes-schneiderlein` | Das tapfere Schneiderlein (1857) |
+| `wolf-und-sieben-geisslein` | Der Wolf und die sieben jungen Geislein (1857) |
+
 ## Licensing Model
 
 Defined in `data/config/licensing.json`:

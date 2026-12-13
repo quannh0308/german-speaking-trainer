@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import type { ContentItem } from './content';
-import { applyContentQuery, filtersFromQuery, filtersToQuery, validateFilters } from './content-query';
+import { TOPICS, type ContentItem } from './content';
+import { TOPIC_LABELS, applyContentQuery, filtersFromQuery, filtersToQuery, validateFilters } from './content-query';
 
 function item(id: string, extra: Partial<ContentItem> = {}): ContentItem {
   return {
@@ -101,5 +101,12 @@ describe('applyContentQuery', () => {
   it('sorts by createdAt', () => {
     const r = applyContentQuery([item('3'), item('1'), item('2')], {});
     expect(r.items.map((i) => i.id)).toEqual(['1', '2', '3']);
+  });
+});
+
+describe('TOPIC_LABELS', () => {
+  it('labels every topic', () => {
+    expect(TOPICS.filter((t) => !TOPIC_LABELS[t])).toEqual([]);
+    expect(TOPIC_LABELS.fairytales).toBe('Märchen');
   });
 });

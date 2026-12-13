@@ -1,0 +1,6872 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rumpelstilzchen-01",
+   "sk": "META",
+   "id": "grimm-rumpelstilzchen-01",
+   "title": "Rumpelstilzchen · Teil 1/4",
+   "englishTitle": "Rumpelstiltskin (Brothers Grimm, 1857) · Part 1/4",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rumpelstilzchen_%281857%29; modern spelling",
+   "totalSegments": 17,
+   "maxScore": 1427,
+   "durationSec": 81,
+   "createdAt": "2026-12-13T18:05:01.000Z",
+   "series": {
+    "id": "grimm-rumpelstilzchen",
+    "title": "Rumpelstilzchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 1,
+    "parts": 4
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Es war einmal ein Müller, der war arm, aber er hatte eine schöne Tochter.",
+    "englishTranslation": "Once upon a time there was a miller who was poor, but he had a beautiful daughter.",
+    "startTime": 0,
+    "endTime": 4392,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müller,",
+      "english": "miller",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "arm,",
+      "english": "poor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schöne",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tochter.",
+      "english": "daughter",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Nun traf es sich, dass er mit dem König zu sprechen kam, und um sich ein Ansehen zu geben,",
+    "englishTranslation": "Now it happened that he came to speak with the king, and to give himself importance,",
+    "startTime": 0,
+    "endTime": 5136,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "traf",
+      "english": "happened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich,",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprechen",
+      "english": "speak",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "in order",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ansehen",
+      "english": "appearance",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geben,",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "sagte er zu ihm „ich habe eine Tochter, die kann Stroh zu Gold spinnen.“",
+    "englishTranslation": "he said to him, \"I have a daughter who can spin straw into gold.\"",
+    "startTime": 0,
+    "endTime": 4416,
+    "words": [
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tochter,",
+      "english": "daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinnen.“",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Der König sprach zum Müller „das ist eine Kunst, die mir wohl gefällt, wenn deine Tochter so geschickt ist,",
+    "englishTranslation": "The king said to the miller, \"that is an art that pleases me well, if your daughter is as skilled",
+    "startTime": 0,
+    "endTime": 5760,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müller",
+      "english": "miller",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kunst,",
+      "english": "art",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohl",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefällt,",
+      "english": "pleases",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deine",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tochter",
+      "english": "daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geschickt",
+      "english": "skilled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist,",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "wie du sagst, so bring sie Morgen in mein Schloss, da will ich sie auf die Probe stellen.“",
+    "englishTranslation": "as you say, then bring her to my castle tomorrow, there I will put her to the test.\"",
+    "startTime": 0,
+    "endTime": 4464,
+    "words": [
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagst,",
+      "english": "say",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bring",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen",
+      "english": "tomorrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schloss,",
+      "english": "castle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "test",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Probe",
+      "english": "put",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stellen.“",
+      "english": "put to test",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Als nun das Mädchen zu ihm gebracht ward, führte er es in eine Kammer,",
+    "englishTranslation": "When the girl was brought to him, he led her into a chamber,",
+    "startTime": 0,
+    "endTime": 3840,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gebracht",
+      "english": "brought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "führte",
+      "english": "led",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kammer,",
+      "english": "chamber",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "die ganz voll Stroh lag, gab ihr Rad und Haspel und sprach „jetzt mache dich an die Arbeit,",
+    "englishTranslation": "which was completely full of straw, gave her a spinning wheel and a reel and said, \"now set yourself to work,",
+    "startTime": 0,
+    "endTime": 5112,
+    "words": [
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "completely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag,",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gab",
+      "english": "gave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rad",
+      "english": "wheel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haspel",
+      "english": "bobbin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„jetzt",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mache",
+      "english": "make",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "yourself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "work",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Arbeit,",
+      "english": "work",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "und wenn du diese Nacht durch bis morgen früh dieses Stroh nicht zu Gold versponnen hast, so musst du sterben.“",
+    "englishTranslation": "and if you have not spun all this straw into gold by tomorrow morning, then you must die.\"",
+    "startTime": 0,
+    "endTime": 6144,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "diese",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nacht",
+      "english": "night",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "durch",
+      "english": "through",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "morgen",
+      "english": "tomorrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "früh",
+      "english": "early",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dieses",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versponnen",
+      "english": "spun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast,",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musst",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sterben.“",
+      "english": "die",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Darauf schloss er die Kammer selbst zu, und sie blieb allein darin.",
+    "englishTranslation": "Then he locked the chamber himself, and she remained alone in it.",
+    "startTime": 0,
+    "endTime": 3720,
+    "words": [
+     {
+      "german": "Darauf",
+      "english": "thereupon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schloss",
+      "english": "locked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kammer",
+      "english": "chamber",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selbst",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "shut",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blieb",
+      "english": "remained",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allein",
+      "english": "alone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darin.",
+      "english": "in it",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Da saß nun die arme Müllerstochter und wusste um ihr Leben keinen Rat: sie verstand gar nichts davon,",
+    "englishTranslation": "So sat the poor miller's daughter and knew no help for her life: she understood nothing at all",
+    "startTime": 0,
+    "endTime": 5760,
+    "words": [
+     {
+      "german": "Da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "saß",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "arme",
+      "english": "poor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müllerstochter",
+      "english": "miller's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leben",
+      "english": "life",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keinen",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rat:",
+      "english": "counsel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verstand",
+      "english": "understood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "at all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nichts",
+      "english": "nothing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davon,",
+      "english": "thereof",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "wie man Stroh zu Gold spinnen konnte, und ihre Angst ward immer größer, dass sie endlich zu weinen anfing.",
+    "englishTranslation": "about how to spin straw into gold, and her fear grew ever greater, until finally she began to weep.",
+    "startTime": 0,
+    "endTime": 6216,
+    "words": [
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "man",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinnen",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Angst",
+      "english": "fear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "ever",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "größer,",
+      "english": "greater",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinen",
+      "english": "weeping",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anfing.",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Da ging auf einmal die Thüre auf,",
+    "englishTranslation": "Then suddenly the door opened,",
+    "startTime": 0,
+    "endTime": 1944,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "suddenly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "at once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thüre",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "und trat ein kleines Männchen herein und sprach „guten Abend, Jungfer Müllerin, warum weint sie so sehr?“",
+    "englishTranslation": "and a little man stepped in and said, \"good evening, Miss Miller, why are you weeping so much?\" (Jungfer is an old word for a young unmarried woman.)",
+    "startTime": 0,
+    "endTime": 6072,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trat",
+      "english": "stepped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleines",
+      "english": "little",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„guten",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abend,",
+      "english": "evening",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jungfer",
+      "english": "young unmarried woman (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müllerin,",
+      "english": "miller's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warum",
+      "english": "why",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weint",
+      "english": "weeps",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehr?“",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "„Ach,“ antwortete das Mädchen, „ich soll Stroh zu Gold spinnen, und verstehe das nicht.“",
+    "englishTranslation": "\"Oh,\" answered the girl, \"I am supposed to spin straw into gold, and I do not understand it.\"",
+    "startTime": 0,
+    "endTime": 5088,
+    "words": [
+     {
+      "german": "„Ach,“",
+      "english": "ah",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen,",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinnen,",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verstehe",
+      "english": "understand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht.“",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "Sprach das Männchen „was gibst du mir, wenn ich dirs spinne?“",
+    "englishTranslation": "Said the little man, \"what will you give me if I spin it for you?\"",
+    "startTime": 0,
+    "endTime": 3576,
+    "words": [
+     {
+      "german": "Sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gibst",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dirs",
+      "english": "you it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinne?“",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "„Mein Halsband“ sagte das Mädchen.",
+    "englishTranslation": "\"My necklace,\" said the girl.",
+    "startTime": 0,
+    "endTime": 1944,
+    "words": [
+     {
+      "german": "„Mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Halsband“",
+      "english": "necklace",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen.",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-01",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "Das Männchen nahm das Halsband, setzte sich vor das Rädchen, und schnurr, schnurr, schnurr, dreimal gezogen, war die Spule voll.",
+    "englishTranslation": "The little man took the necklace, sat down at the little wheel, and whirr, whirr, whirr, three turns, and the bobbin was full.",
+    "startTime": 0,
+    "endTime": 7416,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahm",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Halsband,",
+      "english": "necklace",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzte",
+      "english": "sat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rädchen,",
+      "english": "little wheel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnurr,",
+      "english": "whirr",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnurr,",
+      "english": "whirr",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnurr,",
+      "english": "whirr",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dreimal",
+      "english": "three times",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gezogen,",
+      "english": "drawn",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spule",
+      "english": "bobbin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll.",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rumpelstilzchen-02",
+   "sk": "META",
+   "id": "grimm-rumpelstilzchen-02",
+   "title": "Rumpelstilzchen · Teil 2/4",
+   "englishTitle": "Rumpelstiltskin (Brothers Grimm, 1857) · Part 2/4",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rumpelstilzchen_%281857%29; modern spelling",
+   "totalSegments": 17,
+   "maxScore": 1416,
+   "durationSec": 79,
+   "createdAt": "2026-12-13T18:05:02.000Z",
+   "series": {
+    "id": "grimm-rumpelstilzchen",
+    "title": "Rumpelstilzchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 2,
+    "parts": 4
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Dann steckte es eine andere auf, und schnurr, schnurr, schnurr, dreimal gezogen, war auch die zweite voll:",
+    "englishTranslation": "Then he put another one on, and whirr, whirr, whirr, three turns, and the second was also full:",
+    "startTime": 0,
+    "endTime": 6576,
+    "words": [
+     {
+      "german": "Dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steckte",
+      "english": "put",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "another",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andere",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnurr,",
+      "english": "whirr",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnurr,",
+      "english": "whirr",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnurr,",
+      "english": "whirr",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dreimal",
+      "english": "three times",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gezogen,",
+      "english": "drawn",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zweite",
+      "english": "second",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll:",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "und so gings fort bis zum Morgen, da war alles Stroh versponnen, und alle Spulen waren voll Gold.",
+    "englishTranslation": "and so it went on until morning, when all the straw was spun, and all the bobbins were full of gold.",
+    "startTime": 0,
+    "endTime": 6024,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gings",
+      "english": "went it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort",
+      "english": "forth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen,",
+      "english": "morning",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versponnen,",
+      "english": "spun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Spulen",
+      "english": "bobbins",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold.",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Bei Sonnenaufgang kam schon der König und als er das Gold erblickte,",
+    "englishTranslation": "At sunrise the king came already, and when he saw the gold,",
+    "startTime": 0,
+    "endTime": 3672,
+    "words": [
+     {
+      "german": "Bei",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sonnenaufgang",
+      "english": "sunrise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erblickte,",
+      "english": "beheld",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "erstaunte er und freute sich, aber sein Herz ward nur noch goldgieriger.",
+    "englishTranslation": "he was astonished and delighted, but his heart only became more greedy for gold.",
+    "startTime": 0,
+    "endTime": 4344,
+    "words": [
+     {
+      "german": "erstaunte",
+      "english": "marveled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "freute",
+      "english": "rejoiced",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich,",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herz",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "goldgieriger.",
+      "english": "more gold-greedy",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Er ließ die Müllerstochter in eine andere Kammer voll Stroh bringen, die noch viel größer war,",
+    "englishTranslation": "He had the miller's daughter brought to another chamber full of straw, which was still much larger,",
+    "startTime": 0,
+    "endTime": 4848,
+    "words": [
+     {
+      "german": "Er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müllerstochter",
+      "english": "miller's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "another",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andere",
+      "english": "chamber",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kammer",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bringen,",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viel",
+      "english": "larger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "größer",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "und befahl ihr das auch in einer Nacht zu spinnen, wenn ihr das Leben lieb wäre.",
+    "englishTranslation": "and ordered her to spin it also in one night, if her life was dear to her.",
+    "startTime": 0,
+    "endTime": 4344,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "befahl",
+      "english": "commanded",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nacht",
+      "english": "night",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinnen,",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "life",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leben",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieb",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wäre.",
+      "english": "would be",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Das Mädchen wusste sich nicht zu helfen und weinte, da ging abermals die Thüre auf,",
+    "englishTranslation": "The girl did not know what to do and wept, then the door opened again,",
+    "startTime": 0,
+    "endTime": 4704,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "helfen",
+      "english": "help",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinte,",
+      "english": "wept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abermals",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thüre",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "und das kleine Männchen erschien und sprach „was gibst du mir, wenn ich dir das Stroh zu Gold spinne?“",
+    "englishTranslation": "and the little man appeared and said, \"what will you give me if I spin the straw into gold for you?\"",
+    "startTime": 0,
+    "endTime": 5664,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleine",
+      "english": "little",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschien",
+      "english": "appeared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gibst",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinne?“",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "„Meinen Ring von dem Finger“ antwortete das Mädchen.",
+    "englishTranslation": "\"My ring from my finger,\" answered the girl.",
+    "startTime": 0,
+    "endTime": 2952,
+    "words": [
+     {
+      "german": "„Meinen",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ring",
+      "english": "ring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Finger“",
+      "english": "finger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen.",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Das Männchen nahm den Ring,",
+    "englishTranslation": "The little man took the ring,",
+    "startTime": 0,
+    "endTime": 1464,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahm",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ring,",
+      "english": "ring",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "fing wieder an zu schnurren mit dem Rade und hatte bis zum Morgen alles Stroh zu glänzendem Gold gesponnen.",
+    "englishTranslation": "and began again to whirr with the wheel and had spun all the straw into gleaming gold by morning.",
+    "startTime": 0,
+    "endTime": 5760,
+    "words": [
+     {
+      "german": "fing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnurren",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "wheel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rade",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "morning",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "gleaming",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "glänzendem",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold",
+      "english": "spun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesponnen.",
+      "english": "spun",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Der König freute sich über die Maßen bei dem Anblick, war aber noch immer nicht Goldes satt,",
+    "englishTranslation": "The king was overjoyed at the sight, but was still not satisfied with gold,",
+    "startTime": 0,
+    "endTime": 4920,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "freute",
+      "english": "rejoiced",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Maßen",
+      "english": "measure",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Anblick,",
+      "english": "sight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "ever",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Goldes",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "satt,",
+      "english": "satisfied",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "sondern ließ die Müllerstochter in eine noch größere Kammer voll Stroh bringen und sprach „die musst du noch in dieser Nacht verspinnen:",
+    "englishTranslation": "and had the miller's daughter brought into an even larger chamber full of straw and said, \"you must spin this too in this night:",
+    "startTime": 0,
+    "endTime": 7728,
+    "words": [
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müllerstochter",
+      "english": "miller's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "larger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "größere",
+      "english": "chamber",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kammer",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bringen",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„die",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musst",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dieser",
+      "english": "night",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nacht",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verspinnen:",
+      "english": "spin up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "gelingt dirs aber, so sollst du meine Gemahlin werden.“",
+    "englishTranslation": "If you can do it, you shall become my wife.",
+    "startTime": 0,
+    "endTime": 3192,
+    "words": [
+     {
+      "german": "gelingt",
+      "english": "succeeds",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dirs",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber,",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollst",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meine",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gemahlin",
+      "english": "wife",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden.“",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "„Wenns auch eine Müllerstochter ist,“ dachte er, „eine reichere Frau finde ich in der ganzen Welt nicht.“",
+    "englishTranslation": "Even though she is a miller's daughter, I won't find a richer woman in all the world, he thought.",
+    "startTime": 0,
+    "endTime": 5760,
+    "words": [
+     {
+      "german": "„Wenns",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müllerstochter",
+      "english": "miller's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist,“",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er,",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "reichere",
+      "english": "richer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "finde",
+      "english": "find",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganzen",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht.“",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "Als das Mädchen allein war, kam das Männlein zum drittenmal wieder und sprach „was gibst du mir,",
+    "englishTranslation": "When the girl was alone, the little man came for the third time and said, \"What will you give me,",
+    "startTime": 0,
+    "endTime": 5256,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allein",
+      "english": "alone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männlein",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "for the third time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "drittenmal",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gibst",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir,",
+      "english": "to me",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-02",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "wenn ich dir noch diesmal das Stroh spinne?“",
+    "englishTranslation": "if I spin the straw into gold for you this one more time?\"",
+    "startTime": 0,
+    "endTime": 2280,
+    "words": [
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "diesmal",
+      "english": "this time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spinne?“",
+      "english": "spin",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rumpelstilzchen-03",
+   "sk": "META",
+   "id": "grimm-rumpelstilzchen-03",
+   "title": "Rumpelstilzchen · Teil 3/4",
+   "englishTitle": "Rumpelstiltskin (Brothers Grimm, 1857) · Part 3/4",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rumpelstilzchen_%281857%29; modern spelling",
+   "totalSegments": 12,
+   "maxScore": 1092,
+   "durationSec": 60,
+   "createdAt": "2026-12-13T18:05:03.000Z",
+   "series": {
+    "id": "grimm-rumpelstilzchen",
+    "title": "Rumpelstilzchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 3,
+    "parts": 4
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„Ich habe nichts mehr, das ich geben könnte“ antwortete das Mädchen.",
+    "englishTranslation": "\"I have nothing left that I could give,\" answered the girl.",
+    "startTime": 0,
+    "endTime": 3840,
+    "words": [
+     {
+      "german": "„Ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nichts",
+      "english": "nothing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr,",
+      "english": "more",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geben",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "könnte“",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen.",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "„So versprich mir, wenn du Königin wirst, dein erstes Kind.“",
+    "englishTranslation": "\"Then promise me that if you become queen, you will give me your first child.\"",
+    "startTime": 0,
+    "endTime": 3672,
+    "words": [
+     {
+      "german": "„So",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versprich",
+      "english": "promise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir,",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wirst,",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erstes",
+      "english": "first",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind.“",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "„Wer weiß wie das noch geht“ dachte die Müllerstochter und wusste sich auch in der Not nicht anders zu helfen;",
+    "englishTranslation": "\"Who knows how that will happen,\" thought the miller's daughter, and in her distress she didn't know what else to do;",
+    "startTime": 0,
+    "endTime": 5808,
+    "words": [
+     {
+      "german": "„Wer",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiß",
+      "english": "knows",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geht“",
+      "english": "goes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müllerstochter",
+      "english": "miller's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Not",
+      "english": "need",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anders",
+      "english": "otherwise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "helfen;",
+      "english": "help",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "sie versprach also dem Männchen was es verlangte, und das Männchen spann dafür noch einmal das Stroh zu Gold.",
+    "englishTranslation": "so she promised the little man what he demanded, and the little man spun the straw into gold once more.",
+    "startTime": 0,
+    "endTime": 6120,
+    "words": [
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versprach",
+      "english": "promised",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "also",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verlangte,",
+      "english": "demanded",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "spann",
+      "english": "spun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dafür",
+      "english": "therefore",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stroh",
+      "english": "straw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold.",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Und als am Morgen der König kam und alles fand wie er gewünscht hatte,",
+    "englishTranslation": "And when the king came in the morning and found everything as he had wished,",
+    "startTime": 0,
+    "endTime": 3768,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "am",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen",
+      "english": "morning",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "König",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fand",
+      "english": "found",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewünscht",
+      "english": "wished",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "so hielt er Hochzeit mit ihr, und die schöne Müllerstochter ward eine Königin.",
+    "englishTranslation": "he held a wedding with her, and the beautiful miller's daughter became a queen.",
+    "startTime": 0,
+    "endTime": 4560,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hielt",
+      "english": "held",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hochzeit",
+      "english": "wedding",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr,",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schöne",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Müllerstochter",
+      "english": "miller's daughter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin.",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Über ein Jahr brachte sie ein schönes Kind zur Welt und dachte gar nicht mehr an das Männchen:",
+    "englishTranslation": "After a year she gave birth to a beautiful child and no longer thought about the little man at all:",
+    "startTime": 0,
+    "endTime": 4680,
+    "words": [
+     {
+      "german": "Über",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahr",
+      "english": "year",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brachte",
+      "english": "brought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönes",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "into the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "not at all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "anymore",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen:",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "da trat es plötzlich in ihre Kammer und sprach „nun gib mir was du versprochen hast.“",
+    "englishTranslation": "when he suddenly appeared in her chamber and said, \"Now give me what you promised.\"",
+    "startTime": 0,
+    "endTime": 4584,
+    "words": [
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trat",
+      "english": "entered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "plötzlich",
+      "english": "suddenly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kammer",
+      "english": "chamber",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gib",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versprochen",
+      "english": "promised",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast.“",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Die Königin erschrack und bot dem Männchen alle Reichtümer des Königreichs an, wenn es ihr das Kind lassen wollte:",
+    "englishTranslation": "The queen was frightened and offered the little man all the riches of the kingdom if he would let her keep the child:",
+    "startTime": 0,
+    "endTime": 5976,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschrack",
+      "english": "was frightened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bot",
+      "english": "offered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reichtümer",
+      "english": "treasures",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königreichs",
+      "english": "kingdom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an,",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassen",
+      "english": "leave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte:",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "aber das Männchen sprach „nein, etwas Lebendes ist mir lieber als alle Schätze der Welt.“",
+    "englishTranslation": "but the little man said, \"No, something living is dearer to me than all the treasures of the world.\"",
+    "startTime": 0,
+    "endTime": 5136,
+    "words": [
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„nein,",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Lebendes",
+      "english": "living",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieber",
+      "english": "dearer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "than",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schätze",
+      "english": "treasures",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt.“",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Da fing die Königin so an zu jammern und zu weinen, dass das Männchen Mitleiden mit ihr hatte:",
+    "englishTranslation": "Then the queen began to lament and weep so much that the little man took pity on her:",
+    "startTime": 0,
+    "endTime": 5016,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jammern",
+      "english": "lament",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinen,",
+      "english": "weep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mitleiden",
+      "english": "pity",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte:",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-03",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "„drei Tage will ich dir Zeit lassen,“ sprach er, „wenn du bis dahin meinen Namen weißt, so sollst du dein Kind behalten.“",
+    "englishTranslation": "\"I will give you three days' time,\" he said, \"if you know my name by then, you shall keep your child.\"",
+    "startTime": 0,
+    "endTime": 6576,
+    "words": [
+     {
+      "german": "„drei",
+      "english": "three",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tage",
+      "english": "days",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeit",
+      "english": "time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassen,“",
+      "english": "leave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er,",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "by then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dahin",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meinen",
+      "english": "name",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Namen",
+      "english": "know",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weißt,",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollst",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "keep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "behalten.“",
+      "english": "keep",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rumpelstilzchen-04",
+   "sk": "META",
+   "id": "grimm-rumpelstilzchen-04",
+   "title": "Rumpelstilzchen · Teil 4/4",
+   "englishTitle": "Rumpelstiltskin (Brothers Grimm, 1857) · Part 4/4",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rumpelstilzchen_%281857%29; modern spelling",
+   "totalSegments": 22,
+   "maxScore": 1667,
+   "durationSec": 94,
+   "createdAt": "2026-12-13T18:05:04.000Z",
+   "series": {
+    "id": "grimm-rumpelstilzchen",
+    "title": "Rumpelstilzchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 4,
+    "parts": 4
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Nun besann sich die Königin die ganze Nacht über auf alle Namen, die sie jemals gehört hatte,",
+    "englishTranslation": "Now the queen thought all night long about all the names she had ever heard,",
+    "startTime": 0,
+    "endTime": 5136,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besann",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganze",
+      "english": "whole",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nacht",
+      "english": "night",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Namen,",
+      "english": "names",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jemals",
+      "english": "ever",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehört",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "und schickte einen Boten über Land, der sollte sich erkundigen weit und breit was es sonst noch für Namen gäbe.",
+    "englishTranslation": "and sent a messenger throughout the land to inquire far and wide what other names there might be.",
+    "startTime": 0,
+    "endTime": 5976,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schickte",
+      "english": "sent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Boten",
+      "english": "messenger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Land,",
+      "english": "land",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erkundigen",
+      "english": "inquire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weit",
+      "english": "far",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "breit",
+      "english": "wide",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sonst",
+      "english": "otherwise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Namen",
+      "english": "names",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gäbe.",
+      "english": "might give",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Als am andern Tag das Männchen kam, fing sie an mit Caspar, Melchior, Balzer, und sagte alle Namen,",
+    "englishTranslation": "When the little man came the next day, she began with Caspar, Melchior, Balzer, and said all the names",
+    "startTime": 0,
+    "endTime": 6192,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "am",
+      "english": "on the other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andern",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "Caspar",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "Melchior",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Caspar,",
+      "english": "Balzer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Melchior,",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Balzer,",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "names",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Namen,",
+      "english": "names",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "die sie wusste, nach der Reihe her, aber bei jedem sprach das Männlein „so heiß ich nicht.“",
+    "englishTranslation": "that she knew, one after another, but to each one the little man said, \"That is not my name.\"",
+    "startTime": 0,
+    "endTime": 5016,
+    "words": [
+     {
+      "german": "die",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste,",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "order",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reihe",
+      "english": "along",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "her,",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "each",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jedem",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männlein",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„so",
+      "english": "am I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heiß",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "named",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht.“",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Den zweiten Tag ließ sie in der Nachbarschaft herumfragen wie die Leute da genannt würden,",
+    "englishTranslation": "On the second day she had people in the neighborhood asked what their names were,",
+    "startTime": 0,
+    "endTime": 4536,
+    "words": [
+     {
+      "german": "Den",
+      "english": "the second",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zweiten",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "neighborhood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nachbarschaft",
+      "english": "inquire around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herumfragen",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "people",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leute",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "genannt",
+      "english": "would be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "würden,",
+      "english": "were called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "und sagte dem Männlein die ungewöhnlichsten und seltsamsten Namen vor,",
+    "englishTranslation": "and told the little man the most unusual and strange names,",
+    "startTime": 0,
+    "endTime": 4008,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männlein",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ungewöhnlichsten",
+      "english": "most unusual",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seltsamsten",
+      "english": "strangest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Namen",
+      "english": "names",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor,",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "„heißt du vielleicht Rippenbiest oder Hammelswade oder Schnürbein?“ aber es antwortete immer „so heiß ich nicht.“",
+    "englishTranslation": "\"Are you perhaps called Rippenbeast or Muttontail or Stringbone?\" but he always answered, \"That is not my name.\"",
+    "startTime": 0,
+    "endTime": 6360,
+    "words": [
+     {
+      "german": "„heißt",
+      "english": "are you called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "perhaps",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vielleicht",
+      "english": "Rippenbiest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rippenbiest",
+      "english": "or",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oder",
+      "english": "Hammelswade",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hammelswade",
+      "english": "or",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oder",
+      "english": "Schnürbein",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schnürbein?“",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "always",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„so",
+      "english": "am I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heiß",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "named",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht.“",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Den dritten Tag kam der Bote wieder zurück und erzählte „neue Namen habe ich keinen einzigen finden können,",
+    "englishTranslation": "On the third day the messenger came back and told her, \"I couldn't find a single new name,",
+    "startTime": 0,
+    "endTime": 5664,
+    "words": [
+     {
+      "german": "Den",
+      "english": "the third",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dritten",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "messenger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bote",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "back",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zurück",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erzählte",
+      "english": "new",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„neue",
+      "english": "names",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Namen",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "not a single",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keinen",
+      "english": "find",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einzigen",
+      "english": "been able",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "finden",
+      "english": "find",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "können,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "aber wie ich an einen hohen Berg um die Waldecke kam, wo Fuchs und Has sich gute Nacht sagen,",
+    "englishTranslation": "but when I came to a high mountain around the forest corner where the fox and the hare say goodnight to each other,",
+    "startTime": 0,
+    "endTime": 5616,
+    "words": [
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hohen",
+      "english": "high",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Berg",
+      "english": "mountain",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Waldecke",
+      "english": "forest corner",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fuchs",
+      "english": "fox",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Has",
+      "english": "hare",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "each other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gute",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nacht",
+      "english": "night",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagen,",
+      "english": "say",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "so sah ich da ein kleines Haus, und vor dem Haus brannte ein Feuer,",
+    "englishTranslation": "I saw a little house, and in front of the house a fire was burning,",
+    "startTime": 0,
+    "endTime": 4080,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleines",
+      "english": "small",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus,",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "in front of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brannte",
+      "english": "burned",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Feuer,",
+      "english": "fire",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "und um das Feuer sprang ein gar zu lächerliches Männchen, hüpfte auf einem Bein und schrie",
+    "englishTranslation": "and around the fire a ridiculous little man was hopping, jumping on one leg and crying out:",
+    "startTime": 0,
+    "endTime": 5016,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Feuer",
+      "english": "fire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "very",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "laughably",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lächerliches",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männchen,",
+      "english": "hopped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hüpfte",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "leg",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bein",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schrie",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "„heute back ich, morgen brau ich, übermorgen hol ich der Königin ihr Kind;",
+    "englishTranslation": "\"Today I bake, tomorrow I brew, the day after tomorrow I fetch the queen's child;",
+    "startTime": 0,
+    "endTime": 4704,
+    "words": [
+     {
+      "german": "„heute",
+      "english": "today",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "back",
+      "english": "bake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich,",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "morgen",
+      "english": "tomorrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brau",
+      "english": "brew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich,",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "übermorgen",
+      "english": "day after tomorrow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hol",
+      "english": "fetch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "queen's",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind;",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "ach, wie gut ist dass niemand weiß dass ich Rumpelstilzchen heiß!“",
+    "englishTranslation": "oh, how good it is that nobody knows that my name is Rumpelstiltskin!\"",
+    "startTime": 0,
+    "endTime": 3792,
+    "words": [
+     {
+      "german": "ach,",
+      "english": "ah",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "niemand",
+      "english": "nobody",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiß",
+      "english": "knows",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rumpelstilzchen",
+      "english": "Rumpelstiltskin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heiß!“",
+      "english": "am called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Da könnt ihr denken wie die Königin froh war, als sie den Namen hörte,",
+    "englishTranslation": "You can imagine how happy the queen was when she heard the name,",
+    "startTime": 0,
+    "endTime": 3576,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "könnt",
+      "english": "can you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "imagine",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "denken",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin",
+      "english": "glad",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "froh",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "name",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Namen",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte,",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "und als bald hernach das Männlein herein trat und fragte „nun, Frau Königin, wie heiß ich?“ fragte sie erst „heißest du Kunz?“",
+    "englishTranslation": "and soon after the little man came in and asked 'now, Mrs. Queen, what is my name?' she first asked 'are you called Kunz?'",
+    "startTime": 0,
+    "endTime": 7416,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bald",
+      "english": "soon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hernach",
+      "english": "thereafter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männlein",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trat",
+      "english": "stepped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fragte",
+      "english": "asked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„nun,",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königin,",
+      "english": "Queen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heiß",
+      "english": "am I called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich?“",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fragte",
+      "english": "asked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erst",
+      "english": "first",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„heißest",
+      "english": "are you called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kunz?“",
+      "english": "Kunz",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "„Nein.“",
+    "englishTranslation": "'No.'",
+    "startTime": 0,
+    "endTime": 600,
+    "words": [
+     {
+      "german": "„Nein.“",
+      "english": "No",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "„Heißest du Heinz?“",
+    "englishTranslation": "'Are you called Heinz?'",
+    "startTime": 0,
+    "endTime": 1224,
+    "words": [
+     {
+      "german": "„Heißest",
+      "english": "are you called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Heinz?“",
+      "english": "Heinz",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#17",
+    "segmentIndex": 17,
+    "germanText": "„Nein.“",
+    "englishTranslation": "'No.'",
+    "startTime": 0,
+    "endTime": 600,
+    "words": [
+     {
+      "german": "„Nein.“",
+      "english": "No",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#18",
+    "segmentIndex": 18,
+    "germanText": "„Das hat dir der Teufel gesagt,",
+    "englishTranslation": "'The devil told you that,",
+    "startTime": 0,
+    "endTime": 1608,
+    "words": [
+     {
+      "german": "„Das",
+      "english": "That",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Teufel",
+      "english": "Devil",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesagt,",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#19",
+    "segmentIndex": 19,
+    "germanText": "das hat dir der Teufel gesagt“ schrie das Männlein und stieß mit dem rechten Fuß vor Zorn so tief in die Erde,",
+    "englishTranslation": "the devil told you that' cried the little man and in his anger he stamped his right foot so hard into the earth",
+    "startTime": 0,
+    "endTime": 5784,
+    "words": [
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Teufel",
+      "english": "Devil",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesagt“",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schrie",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Männlein",
+      "english": "little man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieß",
+      "english": "thrust",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rechten",
+      "english": "right",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fuß",
+      "english": "foot",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zorn",
+      "english": "anger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tief",
+      "english": "deep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Erde,",
+      "english": "earth",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#20",
+    "segmentIndex": 20,
+    "germanText": "dass es bis an den Leib hineinfuhr,",
+    "englishTranslation": "that it sank into the ground up to his body,",
+    "startTime": 0,
+    "endTime": 2016,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "up to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "body",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leib",
+      "english": "drove in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hineinfuhr,",
+      "english": "drove in",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rumpelstilzchen-04",
+    "sk": "SEG#21",
+    "segmentIndex": 21,
+    "germanText": "dann packte es in seiner Wut den linken Fuß mit beiden Händen und riss sich selbst mitten entzwei.",
+    "englishTranslation": "then in his rage he grabbed his left foot with both hands and tore himself in two.",
+    "startTime": 0,
+    "endTime": 5400,
+    "words": [
+     {
+      "german": "dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "packte",
+      "english": "seized",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seiner",
+      "english": "its",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wut",
+      "english": "rage",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "linken",
+      "english": "left",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fuß",
+      "english": "foot",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "beiden",
+      "english": "both",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Händen",
+      "english": "hands",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "riss",
+      "english": "tore",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selbst",
+      "english": "self",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mitten",
+      "english": "in two",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "entzwei.",
+      "english": "in two",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ }
+]

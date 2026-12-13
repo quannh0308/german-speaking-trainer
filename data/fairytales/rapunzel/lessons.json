@@ -1,0 +1,9274 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rapunzel-01",
+   "sk": "META",
+   "id": "grimm-rapunzel-01",
+   "title": "Rapunzel · Teil 1/6",
+   "englishTitle": "Rapunzel (Brothers Grimm, 1857) · Part 1/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rapunzel_%281857%29; modern spelling",
+   "totalSegments": 15,
+   "maxScore": 1197,
+   "durationSec": 68,
+   "createdAt": "2026-12-13T18:10:01.000Z",
+   "series": {
+    "id": "grimm-rapunzel",
+    "title": "Rapunzel",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 1,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Es war einmal ein Mann und eine Frau, die wünschten sich schon lange vergeblich ein Kind,",
+    "englishTranslation": "Once upon a time there was a man and a woman who had long wished in vain for a child,",
+    "startTime": 0,
+    "endTime": 4632,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau,",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wünschten",
+      "english": "wished",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "themselves",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lange",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vergeblich",
+      "english": "in vain",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind,",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "endlich machte sich die Frau Hoffnung der liebe Gott werde ihren Wunsch erfüllen.",
+    "englishTranslation": "and finally the woman began to hope that dear God would fulfill their wish.",
+    "startTime": 0,
+    "endTime": 4392,
+    "words": [
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "conceived",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hoffnung",
+      "english": "hope",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liebe",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gott",
+      "english": "God",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werde",
+      "english": "would",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihren",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wunsch",
+      "english": "wish",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erfüllen.",
+      "english": "fulfill",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Die Leute hatten in ihrem Hinterhaus ein kleines Fenster,",
+    "englishTranslation": "The people had a small window in their back house,",
+    "startTime": 0,
+    "endTime": 3048,
+    "words": [
+     {
+      "german": "Die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leute",
+      "english": "people",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatten",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "their",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hinterhaus",
+      "english": "back house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleines",
+      "english": "small",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fenster,",
+      "english": "window",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "daraus konnte man in einen prächtigen Garten sehen, der voll der schönsten Blumen und Kräuter stand;",
+    "englishTranslation": "from which one could see into a magnificent garden that was full of the most beautiful flowers and herbs;",
+    "startTime": 0,
+    "endTime": 5472,
+    "words": [
+     {
+      "german": "daraus",
+      "english": "from there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "man",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "prächtigen",
+      "english": "magnificent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Garten",
+      "english": "garden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehen,",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönsten",
+      "english": "most beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blumen",
+      "english": "flowers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kräuter",
+      "english": "herbs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand;",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "er war aber von einer hohen Mauer umgeben, und niemand wagte hinein zu gehen,",
+    "englishTranslation": "but it was surrounded by a high wall, and no one dared to go inside,",
+    "startTime": 0,
+    "endTime": 4656,
+    "words": [
+     {
+      "german": "er",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hohen",
+      "english": "high",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mauer",
+      "english": "wall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "umgeben,",
+      "english": "surrounded",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "niemand",
+      "english": "nobody",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wagte",
+      "english": "dared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehen,",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "weil er einer Zauberin gehörte, die große Macht hatte und von aller Welt gefürchtet ward.",
+    "englishTranslation": "because it belonged to a sorceress who had great power and was feared by all the world.",
+    "startTime": 0,
+    "endTime": 5280,
+    "words": [
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "to a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehörte,",
+      "english": "belonged",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Macht",
+      "english": "power",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aller",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefürchtet",
+      "english": "feared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward.",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Eines Tags stand die Frau an diesem Fenster und sah in den Garten hinab,",
+    "englishTranslation": "One day the woman stood at this window and looked down into the garden,",
+    "startTime": 0,
+    "endTime": 3936,
+    "words": [
+     {
+      "german": "Eines",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tags",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "diesem",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fenster",
+      "english": "window",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Garten",
+      "english": "garden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinab,",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "da erblickte sie ein Beet, das mit den schönsten Rapunzeln bepflanzt war:",
+    "englishTranslation": "and there she saw a bed that was planted with the most beautiful rapunzel lettuce:",
+    "startTime": 0,
+    "endTime": 4056,
+    "words": [
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erblickte",
+      "english": "spotted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Beet,",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönsten",
+      "english": "most beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzeln",
+      "english": "lettuce",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bepflanzt",
+      "english": "planted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war:",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "und sie sahen so frisch und grün aus, dass sie lüstern ward und das größte Verlangen empfand von den Rapunzeln zu essen.",
+    "englishTranslation": "and it looked so fresh and green that she became greedy and felt a great desire to eat some of the rapunzel.",
+    "startTime": 0,
+    "endTime": 6552,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sahen",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "frisch",
+      "english": "fresh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "grün",
+      "english": "green",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus,",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lüstern",
+      "english": "lustful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "größte",
+      "english": "greatest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Verlangen",
+      "english": "desire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "empfand",
+      "english": "felt",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzeln",
+      "english": "lettuce",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "essen.",
+      "english": "eat",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Das Verlangen nahm jeden Tag zu, und da sie wusste dass sie keine davon bekommen konnte,",
+    "englishTranslation": "The desire grew every day, and since she knew she could not get any,",
+    "startTime": 0,
+    "endTime": 4992,
+    "words": [
+     {
+      "german": "Das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Verlangen",
+      "english": "desire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahm",
+      "english": "increased",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jeden",
+      "english": "every",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keine",
+      "english": "none",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davon",
+      "english": "of it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bekommen",
+      "english": "get",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "so fiel sie ganz ab, sah blaß und elend aus.",
+    "englishTranslation": "she wasted away entirely, looked pale and miserable.",
+    "startTime": 0,
+    "endTime": 3240,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "quite",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ab,",
+      "english": "away",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blaß",
+      "english": "pale",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "elend",
+      "english": "miserable",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus.",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Da erschrack der Mann und fragte „was fehlt dir, liebe Frau?“",
+    "englishTranslation": "Then the man became frightened and asked, \"What is wrong with you, dear wife?\"",
+    "startTime": 0,
+    "endTime": 3288,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschrack",
+      "english": "was alarmed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fragte",
+      "english": "asked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fehlt",
+      "english": "ails",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir,",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liebe",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau?“",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "„Ach,“ antwortete sie, „wenn ich keine Rapunzeln aus dem Garten hinter unserm Hause zu essen kriege, so sterbe ich.“",
+    "englishTranslation": "\"Oh,\" she answered, \"if I cannot get rapunzel from the garden behind our house to eat, I will die.\"",
+    "startTime": 0,
+    "endTime": 6744,
+    "words": [
+     {
+      "german": "„Ach,“",
+      "english": "ah",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie,",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keine",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzeln",
+      "english": "lettuce",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Garten",
+      "english": "garden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinter",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unserm",
+      "english": "our",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hause",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "essen",
+      "english": "eat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kriege,",
+      "english": "get",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sterbe",
+      "english": "die",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich.“",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Der Mann, der sie lieb hatte, dachte „eh du deine Frau sterben lässest,",
+    "englishTranslation": "The man, who loved her, thought, \"Before you let your wife die,",
+    "startTime": 0,
+    "endTime": 4128,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann,",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieb",
+      "english": "loved",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„eh",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deine",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "wife",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sterben",
+      "english": "die",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lässest,",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-01",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "holst du ihr von den Rapunzeln, es mag kosten was es will.“",
+    "englishTranslation": "you will get her some rapunzel, whatever it may cost.\"",
+    "startTime": 0,
+    "endTime": 3480,
+    "words": [
+     {
+      "german": "holst",
+      "english": "fetch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzeln,",
+      "english": "lettuce",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mag",
+      "english": "may",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kosten",
+      "english": "cost",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will.“",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rapunzel-02",
+   "sk": "META",
+   "id": "grimm-rapunzel-02",
+   "title": "Rapunzel · Teil 2/6",
+   "englishTitle": "Rapunzel (Brothers Grimm, 1857) · Part 2/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rapunzel_%281857%29; modern spelling",
+   "totalSegments": 18,
+   "maxScore": 1471,
+   "durationSec": 83,
+   "createdAt": "2026-12-13T18:10:02.000Z",
+   "series": {
+    "id": "grimm-rapunzel",
+    "title": "Rapunzel",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 2,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "In der Abenddämmerung stieg er also über die Mauer in den Garten der Zauberin,",
+    "englishTranslation": "In the twilight, he therefore climbed over the wall into the sorceress's garden,",
+    "startTime": 0,
+    "endTime": 4152,
+    "words": [
+     {
+      "german": "In",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abenddämmerung",
+      "english": "dusk",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieg",
+      "english": "climbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "also",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mauer",
+      "english": "wall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Garten",
+      "english": "garden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin,",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "stach in aller Eile eine Hand voll Rapunzeln und brachte sie seiner Frau.",
+    "englishTranslation": "quickly gathered a handful of rapunzel, and brought it to his wife.",
+    "startTime": 0,
+    "endTime": 4224,
+    "words": [
+     {
+      "german": "stach",
+      "english": "picked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aller",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Eile",
+      "english": "haste",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand",
+      "english": "handful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzeln",
+      "english": "lettuce",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brachte",
+      "english": "brought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seiner",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau.",
+      "english": "wife",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Sie machte sich sogleich Salat daraus und aß sie in voller Begierde auf.",
+    "englishTranslation": "She at once made it into a salad and ate it with great eagerness.",
+    "startTime": 0,
+    "endTime": 4176,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sogleich",
+      "english": "immediately",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Salat",
+      "english": "salad",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daraus",
+      "english": "from it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aß",
+      "english": "ate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voller",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Begierde",
+      "english": "eagerness",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf.",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Sie hatten ihr aber so gut, so gut geschmeckt, dass sie den andern Tag noch dreimal so viel Lust bekam.",
+    "englishTranslation": "But it tasted so good, so very good to her, that the next day she craved three times as much.",
+    "startTime": 0,
+    "endTime": 6408,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatten",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut,",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geschmeckt,",
+      "english": "tasted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "andern",
+      "english": "other",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dreimal",
+      "english": "three times",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viel",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Lust",
+      "english": "desire",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bekam.",
+      "english": "got",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Sollte sie Ruhe haben, so musste der Mann noch einmal in den Garten steigen.",
+    "englishTranslation": "If she was to have peace, the man had to climb into the garden once more.",
+    "startTime": 0,
+    "endTime": 4272,
+    "words": [
+     {
+      "german": "Sollte",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ruhe",
+      "english": "peace",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben,",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Garten",
+      "english": "garden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steigen.",
+      "english": "climb",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Er machte sich also in der Abenddämmerung wieder hinab, als er aber die Mauer herabgeklettert war,",
+    "englishTranslation": "So he went down again in the twilight, but when he had climbed down the wall,",
+    "startTime": 0,
+    "endTime": 5064,
+    "words": [
+     {
+      "german": "Er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "also",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abenddämmerung",
+      "english": "dusk",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinab,",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mauer",
+      "english": "wall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herabgeklettert",
+      "english": "climbed down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "erschrack er gewaltig, denn er sah die Zauberin vor sich stehen.",
+    "englishTranslation": "he was terribly frightened, for he saw the sorceress standing in front of him.",
+    "startTime": 0,
+    "endTime": 3720,
+    "words": [
+     {
+      "german": "erschrack",
+      "english": "was alarmed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewaltig,",
+      "english": "greatly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "denn",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stehen.",
+      "english": "standing",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "„Wie kannst du es wagen,“ sprach sie mit zornigem Blick,",
+    "englishTranslation": "\"How dare you,\" she said with an angry look,",
+    "startTime": 0,
+    "endTime": 3240,
+    "words": [
+     {
+      "german": "„Wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kannst",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wagen,“",
+      "english": "dare",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zornigem",
+      "english": "angry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blick,",
+      "english": "look",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "„in meinen Garten zu steigen und wie ein Dieb mir meine Rapunzeln zu stehlen? das soll dir schlecht bekommen.“",
+    "englishTranslation": "\"climb into my garden and steal my rapunzel like a thief? This will go badly for you.\"",
+    "startTime": 0,
+    "endTime": 5832,
+    "words": [
+     {
+      "german": "„in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meinen",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Garten",
+      "english": "garden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steigen",
+      "english": "climb",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "like",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dieb",
+      "english": "thief",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meine",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzeln",
+      "english": "lettuce",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stehlen?",
+      "english": "steal",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlecht",
+      "english": "badly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bekommen.“",
+      "english": "turn out",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "„Ach,“ antwortete er, „lasst Gnade für Recht ergehen, ich habe mich nur aus Not dazu entschlossen:",
+    "englishTranslation": "\"Oh,\" he answered, \"have mercy instead of justice, I only decided to do it out of necessity:",
+    "startTime": 0,
+    "endTime": 6216,
+    "words": [
+     {
+      "german": "„Ach,“",
+      "english": "ah",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "antwortete",
+      "english": "answered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er,",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„lasst",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gnade",
+      "english": "mercy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Recht",
+      "english": "right",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ergehen,",
+      "english": "prevail",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "myself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "out of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Not",
+      "english": "necessity",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dazu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "entschlossen:",
+      "english": "decided",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "meine Frau hat eure Rapunzeln aus dem Fenster erblickt,",
+    "englishTranslation": "my wife saw your rapunzel from the window,",
+    "startTime": 0,
+    "endTime": 2928,
+    "words": [
+     {
+      "german": "meine",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "wife",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eure",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzeln",
+      "english": "lettuce",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fenster",
+      "english": "window",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erblickt,",
+      "english": "spotted",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "und empfindet ein so großes Gelüsten, dass sie sterben würde, wenn sie nicht davon zu essen bekäme.“",
+    "englishTranslation": "and feels such a great craving that she would die if she could not eat some of it.\"",
+    "startTime": 0,
+    "endTime": 5856,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "empfindet",
+      "english": "feels",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "such a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großes",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gelüsten,",
+      "english": "craving",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sterben",
+      "english": "die",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "würde,",
+      "english": "would",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davon",
+      "english": "of it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "essen",
+      "english": "eat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bekäme.“",
+      "english": "get",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Da ließ die Zauberin in ihrem Zorne nach und sprach zu ihm „verhält es sich so, wie du sagst,",
+    "englishTranslation": "Then the sorceress's anger softened and she said to him, \"If it is as you say,",
+    "startTime": 0,
+    "endTime": 5184,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zorne",
+      "english": "anger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "relent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„verhält",
+      "english": "is it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so,",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagst,",
+      "english": "say",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "so will ich dir gestatten Rapunzeln mitzunehmen so viel du willst, allein ich mache eine Bedingung:",
+    "englishTranslation": "then I will allow you to take rapunzel with you as much as you want, but I make one condition:",
+    "startTime": 0,
+    "endTime": 5520,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gestatten",
+      "english": "allow",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzeln",
+      "english": "lettuce",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mitzunehmen",
+      "english": "to take",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viel",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "willst,",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allein",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mache",
+      "english": "make",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bedingung:",
+      "english": "condition",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "du musst mir das Kind geben, das deine Frau zur Welt bringen wird.",
+    "englishTranslation": "you must give me the child that your wife will bring into the world.\"",
+    "startTime": 0,
+    "endTime": 3384,
+    "words": [
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musst",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geben,",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deine",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "wife",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bringen",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird.",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "Es soll ihm gut gehen, und ich will für es sorgen wie eine Mutter.“",
+    "englishTranslation": "He shall be well, and I will care for him like a mother.",
+    "startTime": 0,
+    "endTime": 3480,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "shall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehen,",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sorgen",
+      "english": "care",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "like",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mutter.“",
+      "english": "mother",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "Der Mann sagte in der Angst alles zu, und als die Frau in Wochen kam,",
+    "englishTranslation": "In his fear, the man agreed to everything, and when the woman went into labor,",
+    "startTime": 0,
+    "endTime": 4056,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Angst",
+      "english": "fear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "agreed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wochen",
+      "english": "weeks",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-02",
+    "sk": "SEG#17",
+    "segmentIndex": 17,
+    "germanText": "so erschien sogleich die Zauberin, gab dem Kinde den Namen Rapunzel und nahm es mit sich fort.",
+    "englishTranslation": "the witch appeared at once, gave the child the name Rapunzel, and took her away with her.",
+    "startTime": 0,
+    "endTime": 5688,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschien",
+      "english": "appeared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sogleich",
+      "english": "immediately",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin,",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gab",
+      "english": "gave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kinde",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Namen",
+      "english": "name",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahm",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort.",
+      "english": "away",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rapunzel-03",
+   "sk": "META",
+   "id": "grimm-rapunzel-03",
+   "title": "Rapunzel · Teil 3/6",
+   "englishTitle": "Rapunzel (Brothers Grimm, 1857) · Part 3/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rapunzel_%281857%29; modern spelling",
+   "totalSegments": 16,
+   "maxScore": 1239,
+   "durationSec": 73,
+   "createdAt": "2026-12-13T18:10:03.000Z",
+   "series": {
+    "id": "grimm-rapunzel",
+    "title": "Rapunzel",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 3,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Rapunzel ward das schönste Kind unter der Sonne.",
+    "englishTranslation": "Rapunzel became the most beautiful child under the sun.",
+    "startTime": 0,
+    "endTime": 2808,
+    "words": [
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönste",
+      "english": "most beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unter",
+      "english": "under",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sonne.",
+      "english": "sun",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Als es zwölf Jahre alt war, schloss es die Zauberin in einen Turm,",
+    "englishTranslation": "When she was twelve years old, the witch locked her in a tower,",
+    "startTime": 0,
+    "endTime": 4056,
+    "words": [
+     {
+      "german": "Als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zwölf",
+      "english": "twelve",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahre",
+      "english": "years",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alt",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schloss",
+      "english": "locked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Turm,",
+      "english": "tower",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "der in einem Walde lag, und weder Treppe noch Türe hatte, nur ganz oben war ein kleines Fensterchen.",
+    "englishTranslation": "which lay in a forest, and had neither stairs nor door, only a small window high at the top.",
+    "startTime": 0,
+    "endTime": 5712,
+    "words": [
+     {
+      "german": "der",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Walde",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag,",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weder",
+      "english": "neither",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Treppe",
+      "english": "stairs",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "nor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "quite",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "above",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleines",
+      "english": "small",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fensterchen.",
+      "english": "window",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Wenn die Zauberin hinein wollte, so stellte sie sich unten hin, und rief",
+    "englishTranslation": "When the witch wanted to get in, she stood down below and called out",
+    "startTime": 0,
+    "endTime": 4272,
+    "words": [
+     {
+      "german": "Wenn",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte,",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stellte",
+      "english": "positioned",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unten",
+      "english": "below",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hin,",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "„Rapunzel, Rapunzel, lass mir dein Haar herunter.“",
+    "englishTranslation": "\"Rapunzel, Rapunzel, let down your hair.\"",
+    "startTime": 0,
+    "endTime": 3408,
+    "words": [
+     {
+      "german": "„Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lass",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haar",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herunter.“",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Rapunzel hatte lange prächtige Haare, fein wie gesponnen Gold.",
+    "englishTranslation": "Rapunzel had long, splendid hair, fine as spun gold.",
+    "startTime": 0,
+    "endTime": 4248,
+    "words": [
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lange",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "prächtige",
+      "english": "magnificent",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haare,",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fein",
+      "english": "fine",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "like",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesponnen",
+      "english": "spun",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gold.",
+      "english": "gold",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Wenn sie nun die Stimme der Zauberin vernahm, so band sie ihre Zöpfe los, wickelte sie oben um einen Fensterhaken,",
+    "englishTranslation": "When she heard the witch's voice, she unbound her braids, wound them around a window hook at the top,",
+    "startTime": 0,
+    "endTime": 6624,
+    "words": [
+     {
+      "german": "Wenn",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stimme",
+      "english": "voice",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vernahm,",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "band",
+      "english": "bound",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zöpfe",
+      "english": "braids",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "los,",
+      "english": "loose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wickelte",
+      "english": "wound",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "them",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "above",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fensterhaken,",
+      "english": "window hook",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "und dann fielen die Haare zwanzig Ellen tief herunter, und die Zauberin stieg daran hinauf.",
+    "englishTranslation": "and then the hair fell down twenty fathoms, and the witch climbed up it.",
+    "startTime": 0,
+    "endTime": 5472,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fielen",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haare",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zwanzig",
+      "english": "twenty",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ellen",
+      "english": "ells",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tief",
+      "english": "deep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herunter,",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieg",
+      "english": "climbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daran",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf.",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Nach ein paar Jahren trug es sich zu,",
+    "englishTranslation": "After a couple of years, it happened",
+    "startTime": 0,
+    "endTime": 2040,
+    "words": [
+     {
+      "german": "Nach",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "paar",
+      "english": "couple",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahren",
+      "english": "years",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trug",
+      "english": "happened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "dass der Sohn des Königs durch den Wald ritt und an dem Turm vorüber kam.",
+    "englishTranslation": "that the king's son rode through the forest and came past the tower.",
+    "startTime": 0,
+    "endTime": 3888,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sohn",
+      "english": "son",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königs",
+      "english": "king",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "durch",
+      "english": "through",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ritt",
+      "english": "rode",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Turm",
+      "english": "tower",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vorüber",
+      "english": "past",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam.",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Da hörte er einen Gesang, der war so lieblich, dass er still hielt und horchte.",
+    "englishTranslation": "There he heard a song that was so lovely that he stopped and listened.",
+    "startTime": 0,
+    "endTime": 4560,
+    "words": [
+     {
+      "german": "Da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesang,",
+      "english": "song",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieblich,",
+      "english": "lovely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "still",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hielt",
+      "english": "held",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "horchte.",
+      "english": "listened",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Das war Rapunzel, die in ihrer Einsamkeit sich die Zeit damit vertrieb, ihre süße Stimme erschallen zu lassen.",
+    "englishTranslation": "It was Rapunzel, who in her loneliness passed the time by letting her sweet voice ring out.",
+    "startTime": 0,
+    "endTime": 6192,
+    "words": [
+     {
+      "german": "Das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrer",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Einsamkeit",
+      "english": "solitude",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeit",
+      "english": "time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "with it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vertrieb,",
+      "english": "passed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "süße",
+      "english": "sweet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stimme",
+      "english": "voice",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschallen",
+      "english": "resound",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lassen.",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Der Königssohn wollte zu ihr hinauf steigen und suchte nach einer Thüre des Turms, aber es war keine zu finden.",
+    "englishTranslation": "The king's son wanted to climb up to her and searched for a door in the tower, but there was none to be found.",
+    "startTime": 0,
+    "endTime": 6288,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steigen",
+      "english": "climb",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "suchte",
+      "english": "sought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einer",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thüre",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "des",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Turms,",
+      "english": "tower",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keine",
+      "english": "none",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "finden.",
+      "english": "find",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Er ritt heim, doch der Gesang hatte ihm so sehr das Herz gerührt,",
+    "englishTranslation": "He rode home, but the song had touched his heart so much",
+    "startTime": 0,
+    "endTime": 3792,
+    "words": [
+     {
+      "german": "Er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ritt",
+      "english": "rode",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heim,",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesang",
+      "english": "song",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehr",
+      "english": "very",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herz",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerührt,",
+      "english": "touched",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "dass er jeden Tag hinaus in den Wald ging und zuhörte.",
+    "englishTranslation": "that he went out into the forest every day and listened.",
+    "startTime": 0,
+    "endTime": 3216,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jeden",
+      "english": "every",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zuhörte.",
+      "english": "listened",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-03",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "Als er einmal so hinter einem Baum stand, sah er dass eine Zauberin heran kam und hörte wie sie hinauf rief",
+    "englishTranslation": "Once as he stood behind a tree, he saw a witch come up and heard her call out",
+    "startTime": 0,
+    "endTime": 6360,
+    "words": [
+     {
+      "german": "Als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinter",
+      "english": "behind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Baum",
+      "english": "tree",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand,",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heran",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "heard",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörte",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rapunzel-04",
+   "sk": "META",
+   "id": "grimm-rapunzel-04",
+   "title": "Rapunzel · Teil 4/6",
+   "englishTitle": "Rapunzel (Brothers Grimm, 1857) · Part 4/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rapunzel_%281857%29; modern spelling",
+   "totalSegments": 14,
+   "maxScore": 975,
+   "durationSec": 57,
+   "createdAt": "2026-12-13T18:10:04.000Z",
+   "series": {
+    "id": "grimm-rapunzel",
+    "title": "Rapunzel",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 4,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„Rapunzel, Rapunzel, lass dein Haar herunter.“",
+    "englishTranslation": "\"Rapunzel, Rapunzel, let down your hair.\"",
+    "startTime": 0,
+    "endTime": 3336,
+    "words": [
+     {
+      "german": "„Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lass",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haar",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herunter.“",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Da ließ Rapunzel die Haarflechten herab, und die Zauberin stieg zu ihr hinauf.",
+    "englishTranslation": "Then Rapunzel let down her braids, and the witch climbed up to her.",
+    "startTime": 0,
+    "endTime": 4512,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haarflechten",
+      "english": "braids",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herab,",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieg",
+      "english": "climbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf.",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "„Ist das die Leiter, auf welcher man hinauf kommt, so will ich auch einmal mein Glück versuchen.“",
+    "englishTranslation": "\"If that is the ladder by which one climbs up, then I will try my luck as well.\"",
+    "startTime": 0,
+    "endTime": 4704,
+    "words": [
+     {
+      "german": "„Ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "this",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leiter,",
+      "english": "ladder",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "welcher",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "man",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommt,",
+      "english": "comes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Glück",
+      "english": "luck",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "versuchen.“",
+      "english": "try",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Und den folgenden Tag, als es anfing dunkel zu werden, ging er zu dem Thurme und rief",
+    "englishTranslation": "And the next day, as it began to grow dark, he went to the tower and called out",
+    "startTime": 0,
+    "endTime": 5160,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "folgenden",
+      "english": "following",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag,",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anfing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dunkel",
+      "english": "dark",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "werden,",
+      "english": "become",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Thurme",
+      "english": "tower",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "„Rapunzel, Rapunzel, lass dein Haar herunter.“",
+    "englishTranslation": "\"Rapunzel, Rapunzel, let down your hair.\"",
+    "startTime": 0,
+    "endTime": 3336,
+    "words": [
+     {
+      "german": "„Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lass",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haar",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herunter.“",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Alsbald fielen die Haare herab und der Königssohn stieg hinauf.",
+    "englishTranslation": "At once the hair fell down and the king's son climbed up.",
+    "startTime": 0,
+    "endTime": 3744,
+    "words": [
+     {
+      "german": "Alsbald",
+      "english": "immediately",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fielen",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haare",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herab",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieg",
+      "english": "climbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf.",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Anfangs erschrack Rapunzel gewaltig als ein Mann zu ihr herein kam, wie ihre Augen noch nie einen erblickt hatten,",
+    "englishTranslation": "At first Rapunzel was terribly frightened when a man came to her, whom her eyes had never seen before,",
+    "startTime": 0,
+    "endTime": 6360,
+    "words": [
+     {
+      "german": "Anfangs",
+      "english": "at first",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschrack",
+      "english": "was startled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewaltig",
+      "english": "greatly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mann",
+      "english": "man",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "ever",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nie",
+      "english": "never",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erblickt",
+      "english": "seen",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatten,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "doch der Königssohn fing an ganz freundlich mit ihr zu reden",
+    "englishTranslation": "but the king's son began to speak to her in a very friendly way",
+    "startTime": 0,
+    "endTime": 3360,
+    "words": [
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "quite",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "freundlich",
+      "english": "friendly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "reden",
+      "english": "speak",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "und erzählte ihr dass von ihrem Gesang sein Herz so sehr sei bewegt worden,",
+    "englishTranslation": "and told her that his heart had been so moved by her song",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erzählte",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesang",
+      "english": "song",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Herz",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehr",
+      "english": "very",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sei",
+      "english": "been",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bewegt",
+      "english": "moved",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "worden,",
+      "english": "been",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "dass es ihm keine Ruhe gelassen, und er sie selbst habe sehen müssen.",
+    "englishTranslation": "that it gave him no peace, and he had to see her himself.",
+    "startTime": 0,
+    "endTime": 3864,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keine",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ruhe",
+      "english": "rest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gelassen,",
+      "english": "left",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "selbst",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehen",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "müssen.",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Da verlor Rapunzel ihre Angst, und als er sie fragte ob sie ihn zum Manne nehmen wollte,",
+    "englishTranslation": "Then Rapunzel lost her fear, and when he asked her if she would take him for a husband,",
+    "startTime": 0,
+    "endTime": 4944,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verlor",
+      "english": "lost",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Angst,",
+      "english": "fear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fragte",
+      "english": "asked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ob",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Manne",
+      "english": "husband",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nehmen",
+      "english": "take",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte,",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "und sie sah dass er jung und schön war,",
+    "englishTranslation": "and she saw that he was young and handsome,",
+    "startTime": 0,
+    "endTime": 2280,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jung",
+      "english": "young",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schön",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "so dachte sie „der wird mich lieber haben als die alte Frau Gothel,“",
+    "englishTranslation": "so she thought \"he will love me more than old Mother Gothel,\"",
+    "startTime": 0,
+    "endTime": 3744,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„der",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieber",
+      "english": "more",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben",
+      "english": "love",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "than",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alte",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gothel,“",
+      "english": "Gothel",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-04",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "und sagte ja und legte ihre Hand in seine Hand.",
+    "englishTranslation": "and said yes and placed her hand in his hand.",
+    "startTime": 0,
+    "endTime": 3096,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ja",
+      "english": "yes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "legte",
+      "english": "placed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seine",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand.",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rapunzel-05",
+   "sk": "META",
+   "id": "grimm-rapunzel-05",
+   "title": "Rapunzel · Teil 5/6",
+   "englishTitle": "Rapunzel (Brothers Grimm, 1857) · Part 5/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rapunzel_%281857%29; modern spelling",
+   "totalSegments": 14,
+   "maxScore": 1277,
+   "durationSec": 71,
+   "createdAt": "2026-12-13T18:10:05.000Z",
+   "series": {
+    "id": "grimm-rapunzel",
+    "title": "Rapunzel",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 5,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Sie sprach „ich will gerne mit dir gehen, aber ich weiß nicht wie ich herab kommen kann.",
+    "englishTranslation": "She said \"I will gladly go with you, but I don't know how I can get down.",
+    "startTime": 0,
+    "endTime": 4632,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "She",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerne",
+      "english": "gladly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehen,",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiß",
+      "english": "know",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herab",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommen",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann.",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Wenn du kommst, so bring jedesmal einen Strang Seide mit, daraus will ich eine Leiter flechten und wenn die fertig ist,",
+    "englishTranslation": "When you come, bring a strand of silk each time, from which I will braid a ladder, and when it is finished,",
+    "startTime": 0,
+    "endTime": 6240,
+    "words": [
+     {
+      "german": "Wenn",
+      "english": "If",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommst,",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bring",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jedesmal",
+      "english": "each time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Strang",
+      "english": "strand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Seide",
+      "english": "silk",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit,",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daraus",
+      "english": "from which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leiter",
+      "english": "ladder",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "flechten",
+      "english": "braid",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fertig",
+      "english": "ready",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist,",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "so steige ich herunter und du nimmst mich auf dein Pferd.“",
+    "englishTranslation": "I will climb down and you will lift me onto your horse.\"",
+    "startTime": 0,
+    "endTime": 2904,
+    "words": [
+     {
+      "german": "so",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steige",
+      "english": "climb",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herunter",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nimmst",
+      "english": "take",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "onto",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pferd.“",
+      "english": "horse",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Sie verabredeten dass er bis dahin alle Abend zu ihr kommen sollte, denn bei Tag kam die Alte.",
+    "englishTranslation": "They agreed that he should come to her every evening, for the old woman came during the day.",
+    "startTime": 0,
+    "endTime": 5424,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "They",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verabredeten",
+      "english": "agreed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dahin",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "every",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abend",
+      "english": "evening",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommen",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte,",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "denn",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Alte.",
+      "english": "old woman",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Die Zauberin merkte auch nichts davon, bis einmal Rapunzel anfing und zu ihr sagte „sag sie mir doch, Frau Gothel,",
+    "englishTranslation": "The sorceress noticed nothing of this until one day Rapunzel began and said to her, \"Tell me, Mother Gothel,",
+    "startTime": 0,
+    "endTime": 6720,
+    "words": [
+     {
+      "german": "Die",
+      "english": "The",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "merkte",
+      "english": "noticed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nichts",
+      "english": "nothing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davon,",
+      "english": "of it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anfing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„sag",
+      "english": "tell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch,",
+      "english": "please",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gothel,",
+      "english": "Gothel",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "wie kommt es nur, sie wird mir viel schwerer heraufzuziehen, als der junge Königssohn, der ist in einem Augenblick bei mir.“",
+    "englishTranslation": "how is it that you are so much harder for me to pull up than the young prince, who is here with me in an instant?\"",
+    "startTime": 0,
+    "endTime": 6552,
+    "words": [
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommt",
+      "english": "comes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur,",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "are",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viel",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwerer",
+      "english": "harder",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heraufzuziehen,",
+      "english": "to pull up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "than",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "junge",
+      "english": "young",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn,",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augenblick",
+      "english": "moment",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "with me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mir.“",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "„Ach du gottloses Kind,“ rief die Zauberin, „was muss ich von dir hören,",
+    "englishTranslation": "\"Oh you godless child,\" cried the sorceress, \"what must I hear from you,",
+    "startTime": 0,
+    "endTime": 4296,
+    "words": [
+     {
+      "german": "„Ach",
+      "english": "Oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gottloses",
+      "english": "godless",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind,“",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin,",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "muss",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hören,",
+      "english": "hear",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "ich dachte ich hätte dich von aller Welt geschieden, und du hast mich doch betrogen!“",
+    "englishTranslation": "I thought I had separated you from the whole world, and yet you have deceived me!\"",
+    "startTime": 0,
+    "endTime": 4104,
+    "words": [
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aller",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Welt",
+      "english": "world",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geschieden,",
+      "english": "separated",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "betrogen!“",
+      "english": "deceived",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "In ihrem Zorne packte sie die schönen Haare der Rapunzel, schlug sie ein paar mal um ihre linke Hand,",
+    "englishTranslation": "In her anger she seized Rapunzel's beautiful hair, wound it a couple of times around her left hand,",
+    "startTime": 0,
+    "endTime": 5400,
+    "words": [
+     {
+      "german": "In",
+      "english": "In",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihrem",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zorne",
+      "english": "anger",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "packte",
+      "english": "seized",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönen",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haare",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlug",
+      "english": "wound",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a few",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "paar",
+      "english": "times",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mal",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "left",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "linke",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand,",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "griff eine Scheere mit der rechten, und ritsch, ratsch, waren sie abgeschnitten, und die schönen Flechten lagen auf der Erde.",
+    "englishTranslation": "grabbed a pair of scissors with her right hand, and snip, snap, it was cut off, and the beautiful braids lay on the ground.",
+    "startTime": 0,
+    "endTime": 7152,
+    "words": [
+     {
+      "german": "griff",
+      "english": "grabbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Scheere",
+      "english": "scissors",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rechten,",
+      "english": "right",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ritsch,",
+      "english": "snip",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ratsch,",
+      "english": "snap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abgeschnitten,",
+      "english": "cut off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönen",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Flechten",
+      "english": "braids",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lagen",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Erde.",
+      "english": "ground",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Und sie war so unbarmherzig dass sie die arme Rapunzel in eine Wüstenei brachte,",
+    "englishTranslation": "And she was so cruel that she took poor Rapunzel to a wilderness,",
+    "startTime": 0,
+    "endTime": 4752,
+    "words": [
+     {
+      "german": "Und",
+      "english": "And",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unbarmherzig",
+      "english": "merciless",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "arme",
+      "english": "poor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wüstenei",
+      "english": "wilderness",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brachte,",
+      "english": "brought",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "wo sie in großem Jammer und Elend leben musste.",
+    "englishTranslation": "where she had to live in great misery and wretchedness.",
+    "startTime": 0,
+    "endTime": 3000,
+    "words": [
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großem",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jammer",
+      "english": "misery",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Elend",
+      "english": "distress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "leben",
+      "english": "live",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musste.",
+      "english": "had to",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Denselben Tag aber, wo sie Rapunzel verstoßen hatte,",
+    "englishTranslation": "But on the same day that she cast out Rapunzel,",
+    "startTime": 0,
+    "endTime": 3336,
+    "words": [
+     {
+      "german": "Denselben",
+      "english": "That same",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber,",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verstoßen",
+      "english": "cast out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-05",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "machte Abends die Zauberin die abgeschnittenen Flechten oben am Fensterhaken fest, und als der Königssohn kam und rief",
+    "englishTranslation": "the sorceress fastened the cut-off braids to the window hook that evening, and when the prince came and called out",
+    "startTime": 0,
+    "endTime": 6888,
+    "words": [
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abends",
+      "english": "evening",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "abgeschnittenen",
+      "english": "cut-off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Flechten",
+      "english": "braids",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "am",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Fensterhaken",
+      "english": "window hook",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fest,",
+      "english": "fast",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rapunzel-06",
+   "sk": "META",
+   "id": "grimm-rapunzel-06",
+   "title": "Rapunzel · Teil 6/6",
+   "englishTitle": "Rapunzel (Brothers Grimm, 1857) · Part 6/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rapunzel_%281857%29; modern spelling",
+   "totalSegments": 17,
+   "maxScore": 1363,
+   "durationSec": 80,
+   "createdAt": "2026-12-13T18:10:06.000Z",
+   "series": {
+    "id": "grimm-rapunzel",
+    "title": "Rapunzel",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 6,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„Rapunzel, Rapunzel, lass dein Haar herunter,“ so ließ sie die Haare hinab.",
+    "englishTranslation": "\"Rapunzel, Rapunzel, let down your hair,\" she let the hair down.",
+    "startTime": 0,
+    "endTime": 4848,
+    "words": [
+     {
+      "german": "„Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lass",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haar",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herunter,“",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ließ",
+      "english": "let",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haare",
+      "english": "hair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinab.",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Der Königssohn stieg hinauf, aber er fand oben nicht seine liebste Rapunzel,",
+    "englishTranslation": "The prince climbed up, but he found not his beloved Rapunzel at the top,",
+    "startTime": 0,
+    "endTime": 4512,
+    "words": [
+     {
+      "german": "Der",
+      "english": "The",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieg",
+      "english": "climbed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinauf,",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fand",
+      "english": "found",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "oben",
+      "english": "above",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seine",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liebste",
+      "english": "dearest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel,",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "sondern die Zauberin, die ihn mit bösen und giftigen Blicken ansah.",
+    "englishTranslation": "but the sorceress, who looked at him with evil and poisonous eyes.",
+    "startTime": 0,
+    "endTime": 4128,
+    "words": [
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zauberin,",
+      "english": "sorceress",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bösen",
+      "english": "evil",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "giftigen",
+      "english": "poisonous",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blicken",
+      "english": "glances",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ansah.",
+      "english": "looked at",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "„Aha,“ rief sie höhnisch, „du willst die Frau Liebste holen,",
+    "englishTranslation": "\"Aha,\" she cried mockingly, \"you want to fetch your sweetheart,",
+    "startTime": 0,
+    "endTime": 3768,
+    "words": [
+     {
+      "german": "„Aha,“",
+      "english": "Aha",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "höhnisch,",
+      "english": "mockingly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "willst",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "Mrs.",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Liebste",
+      "english": "beloved",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "holen,",
+      "english": "fetch",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "aber der schöne Vogel sitzt nicht mehr im Nest und singt nicht mehr,",
+    "englishTranslation": "but the beautiful bird no longer sits in the nest and sings no more,",
+    "startTime": 0,
+    "endTime": 3624,
+    "words": [
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schöne",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vogel",
+      "english": "bird",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sitzt",
+      "english": "sits",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "anymore",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nest",
+      "english": "nest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "singt",
+      "english": "sings",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr,",
+      "english": "anymore",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "die Katze hat ihn geholt und wird dir auch noch die Augen auskratzen.",
+    "englishTranslation": "the cat has gotten it and will scratch out your eyes as well.",
+    "startTime": 0,
+    "endTime": 3384,
+    "words": [
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Katze",
+      "english": "cat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geholt",
+      "english": "fetched",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auskratzen.",
+      "english": "scratch out",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Für dich ist Rapunzel verloren, du wirst sie nie wieder erblicken.“",
+    "englishTranslation": "For you, Rapunzel is lost; you will never see her again.\"",
+    "startTime": 0,
+    "endTime": 3912,
+    "words": [
+     {
+      "german": "Für",
+      "english": "For",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verloren,",
+      "english": "lost",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wirst",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nie",
+      "english": "never",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erblicken.“",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Der Königssohn geriet außer sich vor Schmerz, und in der Verzweiflung sprang er den Turm herab:",
+    "englishTranslation": "The prince was beside himself with grief, and in despair he jumped down from the tower:",
+    "startTime": 0,
+    "endTime": 5064,
+    "words": [
+     {
+      "german": "Der",
+      "english": "The",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Königssohn",
+      "english": "prince",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geriet",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "außer",
+      "english": "out of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schmerz,",
+      "english": "pain",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "despair",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Verzweiflung",
+      "english": "jumped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "tower",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Turm",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herab:",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "das Leben brachte er davon, aber die Dornen, in die er fiel, zerstachen ihm die Augen.",
+    "englishTranslation": "he escaped with his life, but the thorns he fell into pricked out his eyes.",
+    "startTime": 0,
+    "endTime": 5136,
+    "words": [
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leben",
+      "english": "life",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brachte",
+      "english": "brought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "davon,",
+      "english": "away",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dornen,",
+      "english": "thorns",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel,",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zerstachen",
+      "english": "pricked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen.",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Da irrte er blind im Walde umher, aß nichts als Wurzeln und Beeren,",
+    "englishTranslation": "Then he wandered blind in the forest, eating nothing but roots and berries,",
+    "startTime": 0,
+    "endTime": 4488,
+    "words": [
+     {
+      "german": "Da",
+      "english": "Then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "irrte",
+      "english": "wandered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "blind",
+      "english": "blind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Walde",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "umher,",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aß",
+      "english": "ate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nichts",
+      "english": "nothing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wurzeln",
+      "english": "roots",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Beeren,",
+      "english": "berries",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "und tat nichts als jammern und weinen über den Verlust seiner liebsten Frau.",
+    "englishTranslation": "and did nothing but lament and weep over the loss of his beloved wife.",
+    "startTime": 0,
+    "endTime": 4272,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tat",
+      "english": "did",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nichts",
+      "english": "nothing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jammern",
+      "english": "lament",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinen",
+      "english": "weep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "über",
+      "english": "over",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Verlust",
+      "english": "loss",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seiner",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "liebsten",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau.",
+      "english": "dearest wife",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "So wanderte er einige Jahre im Elend umher und geriet endlich in die Wüstenei,",
+    "englishTranslation": "So he wandered about in misery for some years and finally came to the wilderness,",
+    "startTime": 0,
+    "endTime": 4728,
+    "words": [
+     {
+      "german": "So",
+      "english": "So",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wanderte",
+      "english": "wandered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einige",
+      "english": "some",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jahre",
+      "english": "years",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Elend",
+      "english": "misery",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "umher",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geriet",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wüstenei,",
+      "english": "wilderness",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "wo Rapunzel mit den Zwillingen, die sie geboren hatte, einem Knaben und Mädchen, kümmerlich lebte.",
+    "englishTranslation": "where Rapunzel lived miserably with the twins she had borne, a boy and a girl. (Knabe is an old word for 'boy' (today: Junge).)",
+    "startTime": 0,
+    "endTime": 5760,
+    "words": [
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zwillingen,",
+      "english": "twins",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "whom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geboren",
+      "english": "born",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einem",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Knaben",
+      "english": "boy (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen,",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kümmerlich",
+      "english": "miserably",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lebte.",
+      "english": "lived",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Er vernahm eine Stimme, und sie däuchte ihn so bekannt: da ging er darauf zu,",
+    "englishTranslation": "He heard a voice, and it seemed to him so familiar: so he went toward it,",
+    "startTime": 0,
+    "endTime": 4680,
+    "words": [
+     {
+      "german": "Er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vernahm",
+      "english": "perceived",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stimme,",
+      "english": "voice",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "däuchte",
+      "english": "seemed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bekannt:",
+      "english": "familiar",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darauf",
+      "english": "toward it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu,",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "und wie er heran kam, erkannte ihn Rapunzel und fiel ihm um den Hals und weinte.",
+    "englishTranslation": "and when he came near, Rapunzel recognized him and fell around his neck and wept.",
+    "startTime": 0,
+    "endTime": 4848,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heran",
+      "english": "came near",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erkannte",
+      "english": "recognized",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihn",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rapunzel",
+      "english": "Rapunzel",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hals",
+      "english": "neck",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weinte.",
+      "english": "wept",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "Zwei von ihren Tränen aber benetzten seine Augen, da wurden sie wieder klar, und er konnte damit sehen wie sonst.",
+    "englishTranslation": "But two of her tears wetted his eyes, then they became clear again, and he could see with them as before.",
+    "startTime": 0,
+    "endTime": 6312,
+    "words": [
+     {
+      "german": "Zwei",
+      "english": "two",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihren",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tränen",
+      "english": "tears",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "benetzten",
+      "english": "wetted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seine",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen,",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wurden",
+      "english": "became",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "klar,",
+      "english": "clear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "with it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehen",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sonst.",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rapunzel-06",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "Er führte sie in sein Reich, wo er mit Freude empfangen ward, und sie lebten noch lange glücklich und vergnügt.",
+    "englishTranslation": "He led her into his kingdom, where he was received with joy, and they lived long after happy and content.",
+    "startTime": 0,
+    "endTime": 6168,
+    "words": [
+     {
+      "german": "Er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "führte",
+      "english": "led",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Reich,",
+      "english": "kingdom",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mit",
+      "english": "with",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Freude",
+      "english": "joy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "empfangen",
+      "english": "received",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ward,",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lebten",
+      "english": "lived",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lange",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "glücklich",
+      "english": "happy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vergnügt.",
+      "english": "content",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ }
+]

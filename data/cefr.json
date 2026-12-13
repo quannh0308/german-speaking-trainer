@@ -1219,6 +1219,446 @@
     "reason": "The text employs sophisticated academic vocabulary (Rekonsolidierung, Implikationen, Plastizität), complex nested subordinate clauses with infinitive constructions, Konjunktiv I and II in formal contexts, abstract theoretical discourse on neuroscience, and dense nominal style characteristic of scientific German at advanced professional level.",
     "durationSec": 83
   },
+  "grimm-aschenputtel-01": {
+    "cefr": "B2",
+    "reason": "The text uses narrative past tense, subordinate clauses with weil/dass/und, varied vocabulary for storytelling (verschied, ersinnliche, verspotteten), and extends beyond immediate present-tense descriptions, but lacks the formal complexity, passive constructions, and abstract argumentation expected at B2. (model said B1, clamped to the advanced band)",
+    "durationSec": 95
+  },
+  "grimm-aschenputtel-02": {
+    "cefr": "B2",
+    "reason": "Regular use of Präteritum and subordinate clauses (weil, dass, wenn, als), medium sentence length with some complexity, concrete narrative with personal experience, but vocabulary and structures remain largely within familiar domains without abstract or highly formal elements. (model said B1, clamped to the advanced band)",
+    "durationSec": 65
+  },
+  "grimm-aschenputtel-03": {
+    "cefr": "B2",
+    "reason": "Complex subordinate clauses (damit sich sein Sohn, wenn du die Linsen, die guten ins Töpfchen), literary Präteritum and Konjunktiv II (möchte, wäre, hätte), archaic vocabulary (Aschenputtel, Täubchen, Linden), and abstract narrative structure typical of fairy tale prose exceed B1 but lack the dense nominalization and stylistic nuance of C1.",
+    "durationSec": 84
+  },
+  "grimm-aschenputtel-04": {
+    "cefr": "B2",
+    "reason": "The text uses narrative past tenses (Präteritum, Plusquamperfekt), regular subordinate clauses (wenn, als, und), modal verbs (dürfte, kann, müssten), and concrete storytelling with some descriptive elements, all typical of B1 level. (model said B1, clamped to the advanced band)",
+    "durationSec": 90
+  },
+  "grimm-aschenputtel-05": {
+    "cefr": "B2",
+    "reason": "The text uses regular subordinate clauses (als, und, denn, damit), past tenses (Präteritum, Perfekt), concrete narrative with some temporal complexity, and medium sentence length typical of storytelling at B1 level. (model said B1, clamped to the advanced band)",
+    "durationSec": 100
+  },
+  "grimm-aschenputtel-06": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (als, wenn, weil), consistent use of Präteritum and Perfekt, medium sentence length, and concrete storytelling with some descriptive vocabulary, but lacking the complexity and abstractness of B2+. (model said B1, clamped to the advanced band)",
+    "durationSec": 81
+  },
+  "grimm-aschenputtel-07": {
+    "cefr": "B2",
+    "reason": "Narrative uses regular subordinate clauses (als, und wenn, dass), simple Präteritum and Perfekt consistently, medium sentence complexity, and concrete storytelling with occasional descriptive vocabulary (prächtig, glänzend, zierlich), but lacks the abstract reasoning, dense syntax, and advanced modal constructions of B2+. (model said B1, clamped to the advanced band)",
+    "durationSec": 63
+  },
+  "grimm-aschenputtel-08": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (weil, denn, wann, da), mix of Präteritum and Perfekt, medium sentence length, concrete storytelling with some repetition, and familiar vocabulary appropriate to a fairy tale retelling. (model said B1, clamped to the advanced band)",
+    "durationSec": 83
+  },
+  "grimm-aschenputtel-09": {
+    "cefr": "B2",
+    "reason": "Narrative past tense with regular subordinate clauses (da, und, aber), concrete storytelling vocabulary, and straightforward chronological structure typical of fairy tale retelling at intermediate level. (model said B1, clamped to the advanced band)",
+    "durationSec": 57
+  },
+  "grimm-aschenputtel-10": {
+    "cefr": "B2",
+    "reason": "Complex narrative with frequent subordinate clauses, Präteritum throughout, passive constructions (wurden bleich, sollte gehalten werden), abstract moral themes, and sophisticated vocabulary (Bosheit, Falschheit, einschmeicheln), though lacking the density and stylistic nuance of C1.",
+    "durationSec": 67
+  },
+  "grimm-bremer-stadtmusikanten-01": {
+    "cefr": "B2",
+    "reason": "Frequent use of Plusquamperfekt and Präteritum, complex nested subordinate clauses with multiple conjunctions (weil, dass, so dass, und), abstract narrative discourse with literary register, and sophisticated vocabulary (untauglicher, Reißaus nehmen, Bartputzer) demonstrate upper-intermediate command.",
+    "durationSec": 68
+  },
+  "grimm-bremer-stadtmusikanten-02": {
+    "cefr": "B1",
+    "reason": "Regular use of subordinate clauses (weil, wo, wenn, dass), Präteritum and Perfekt tenses, medium sentence length, and narrative about personal experience, though some archaic vocabulary (Leibeskräften, Erbarmen) and complex constructions approach B2.",
+    "durationSec": 77
+  },
+  "grimm-bremer-stadtmusikanten-03": {
+    "cefr": "B1",
+    "reason": "Regular use of Präteritum, subordinate clauses (ehe, da, wo, als, und), medium sentence length, and narrative with concrete personal experience, though some archaic/literary vocabulary (däuchte, Grauschimmel, lassens) prevents higher rating.",
+    "durationSec": 64
+  },
+  "grimm-bremer-stadtmusikanten-04": {
+    "cefr": "B2",
+    "reason": "Complex narrative with frequent subordinate clauses, Präteritum and Konjunktiv II, nested structures, and abstract connectives (da, wie, weil), though some archaic spelling (müßten, Thüre) reflects the original fairy tale text rather than learner proficiency.",
+    "durationSec": 89
+  },
+  "grimm-bremer-stadtmusikanten-05": {
+    "cefr": "B2",
+    "reason": "This is a narrative passage with frequent subordinate clauses (weil, dass, und als), complex sentence structures, Präteritum throughout, passive constructions (wurde...geweckt), and abstract narrative techniques (reported speech, figurative language like 'gräuliche Hexe'), though it lacks the dense nominal style and Konjunktiv I expected at C1.",
+    "durationSec": 77
+  },
+  "grimm-dornroeschen-01": {
+    "cefr": "B2",
+    "reason": "Complex narrative with frequent subordinate clauses, sophisticated vocabulary (Pracht, Wundergaben, hold und gewogen), passive constructions, and Präteritum throughout; demonstrates control of abstract storytelling with nested relative clauses and formal register.",
+    "durationSec": 67
+  },
+  "grimm-dornroeschen-02": {
+    "cefr": "B2",
+    "reason": "Complex narrative prose with frequent subordinate clauses, passive constructions, formal vocabulary (Zauberspruch, Wendeltreppe, emsig), Präteritum throughout, and abstract concepts (curse, magic) woven into literary storytelling.",
+    "durationSec": 107
+  },
+  "grimm-dornroeschen-03": {
+    "cefr": "B2",
+    "reason": "Complex narrative with nested subordinate clauses, literary Präteritum, sophisticated vocabulary (Dornenhecke, flackerte, brutzeln), and abstract storytelling beyond personal experience.",
+    "durationSec": 68
+  },
+  "grimm-dornroeschen-04": {
+    "cefr": "B2",
+    "reason": "Complex narrative with sophisticated subordinate clauses (als hätten sie Hände, in welchem, dass schon viele...), Plusquamperfekt (wären gekommen, hätten versucht), passive constructions, and abstract storytelling typical of fairy tale prose.",
+    "durationSec": 78
+  },
+  "grimm-dornroeschen-05": {
+    "cefr": "B1",
+    "reason": "The text uses narrative past tense (Präteritum) consistently, medium-length sentences with regular subordinate clauses (als, dass, und), concrete storytelling vocabulary, and some complex constructions, but lacks the dense abstraction, sophisticated conditional forms, and nested complexity of B2+.",
+    "durationSec": 83
+  },
+  "grimm-frau-holle-01": {
+    "cefr": "B1",
+    "reason": "Mix of simple and medium sentences with regular subordinate clauses (weil, dass, wenn, wo, um), Präteritum throughout, concrete narrative with some abstract emotion, but vocabulary and structure remain grounded in familiar storytelling conventions.",
+    "durationSec": 62
+  },
+  "grimm-frau-holle-02": {
+    "cefr": "B1",
+    "reason": "Narrative text with medium sentence length, regular subordinate clauses (weil, dass, wenn, als), Präteritum throughout, concrete storytelling with some less frequent vocabulary (Backofen, Brotschieber, Plusquamperfekt 'ward'), but limited abstractness and no complex nested structures or Konjunktiv II.",
+    "durationSec": 81
+  },
+  "grimm-frau-holle-03": {
+    "cefr": "B2",
+    "reason": "Narrative employs frequent subordinate clauses, mixed tenses (Präteritum, Plusquamperfekt, passive constructions), abstract concepts (Heimweh, Verlangen), and complex sentence structures typical of literary German at upper-intermediate level.",
+    "durationSec": 64
+  },
+  "grimm-frau-holle-04": {
+    "cefr": "B1",
+    "reason": "Mix of simple and complex sentences with regular subordinate clauses (weil, als, damit), Präteritum and modal verbs used consistently, concrete narrative with some dialogue, but vocabulary and structures remain grounded in familiar storytelling rather than abstract or specialized discourse.",
+    "durationSec": 63
+  },
+  "grimm-frau-holle-05": {
+    "cefr": "B1",
+    "reason": "Mix of narrative past tenses (Präteritum, Plusquamperfekt), regular subordinate clauses (weil, wenn, das, als), and personal story with concrete events, but limited abstract vocabulary and no complex nested structures or conditional constructions beyond basic würde.",
+    "durationSec": 65
+  },
+  "grimm-froschkoenig-01": {
+    "cefr": "B2",
+    "reason": "The text uses narrative past tense, regular subordinate clauses (weil, dass, wenn, wo), medium sentence length with some complexity, and concrete storytelling with accessible vocabulary typical of a fairy tale, though with some literary/archaic elements (alten Zeiten, trug es sich zu). (model said B1, clamped to the advanced band)",
+    "durationSec": 76
+  },
+  "grimm-froschkoenig-02": {
+    "cefr": "B2",
+    "reason": "The text uses fairy-tale narrative with regular subordinate clauses (weil, wenn, als, dass), Präteritum consistently, some sophisticated vocabulary (einfältig, Zusage, erblickte), and medium-to-long sentences describing personal events and dialogue, but lacks the passive constructions, nested clauses, and abstract argumentation of B2. (model said B1, clamped to the advanced band)",
+    "durationSec": 94
+  },
+  "grimm-froschkoenig-03": {
+    "cefr": "B2",
+    "reason": "The text uses regular subordinate clauses (als, weil, dass, wenn, so), Präteritum and Perfekt tenses, some less frequent vocabulary (garstiger, nimmermehr, Hofleuten), and medium sentence length with personal narrative, though lacks complex nested structures and abstract discourse. (model said B1, clamped to the advanced band)",
+    "durationSec": 67
+  },
+  "grimm-froschkoenig-04": {
+    "cefr": "B2",
+    "reason": "Mix of narrative past tense (Präteritum and Perfekt), regular subordinate clauses (da, bis, als, dass, damit), and concrete storytelling with some less frequent vocabulary (zauderte, Bißlein, Kämmerlein), but limited abstractness and no complex nested structures. (model said B1, clamped to the advanced band)",
+    "durationSec": 54
+  },
+  "grimm-froschkoenig-05": {
+    "cefr": "B2",
+    "reason": "Mix of simple and medium sentences with regular subordinate clauses (weil, dass, wenn, als), Perfekt and Präteritum tenses, some Konjunktiv II (wäre), and narrative about personal experience, but vocabulary and structures remain relatively straightforward without abstract complexity or dense nesting. (model said B1, clamped to the advanced band)",
+    "durationSec": 58
+  },
+  "grimm-froschkoenig-06": {
+    "cefr": "B2",
+    "reason": "The text uses a range of past tenses (Präteritum, Plusquamperfekt, Perfekt), regular subordinate clauses (als, dass, weil, wenn), and narrative complexity typical of fairy tale retellings, with some less frequent vocabulary (Straußfedern, zerspränge) and abstract emotional concepts, but lacks the dense subordination, Konjunktiv I, and formal abstraction of B2+. (model said B1, clamped to the advanced band)",
+    "durationSec": 72
+  },
+  "grimm-haensel-und-gretel-01": {
+    "cefr": "B2",
+    "reason": "Mix of simple and medium-length sentences with regular subordinate clauses (weil, da, wie, als, wenn), Präteritum and Perfekt tenses, some abstract concepts (Sorgen, Teuerung), and narrative past-tense discourse, but lacks the density, passive constructions, and sophisticated mood usage of B2. (model said B1, clamped to the advanced band)",
+    "durationSec": 68
+  },
+  "grimm-haensel-und-gretel-02": {
+    "cefr": "B2",
+    "reason": "Regular use of Präteritum and Plusquamperfekt, subordinate clauses (weil, als, dass), medium-length sentences, and narrative past tense throughout, but vocabulary remains concrete and narrative-focused without abstract argumentation or complex modal constructions. (model said B1, clamped to the advanced band)",
+    "durationSec": 102
+  },
+  "grimm-haensel-und-gretel-03": {
+    "cefr": "B2",
+    "reason": "The text uses regular subordinate clauses (weil, dass, wenn, als), Präteritum consistently, some modal verbs (wollen, sollen), and describes narrative events with medium sentence complexity, though vocabulary remains concrete and narrative-focused rather than abstract or argumentative. (model said B1, clamped to the advanced band)",
+    "durationSec": 96
+  },
+  "grimm-haensel-und-gretel-04": {
+    "cefr": "B2",
+    "reason": "Complex narrative with sophisticated vocabulary (Rettung, nachgegeben, Vorwürfe), frequent subordinate clauses, Präteritum throughout, and abstract reflections on moral dilemmas, though some archaic forms limit it from C1.",
+    "durationSec": 60
+  },
+  "grimm-haensel-und-gretel-05": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (weil, dass, wenn, wo), mix of Präteritum and Perfekt tenses, medium sentence length, and concrete storytelling from personal experience, though occasionally with longer complex structures and some literary vocabulary (Täubchen, Schornstein, Bröcklein). (model said B1, clamped to the advanced band)",
+    "durationSec": 59
+  },
+  "grimm-haensel-und-gretel-06": {
+    "cefr": "B2",
+    "reason": "Regular use of Präteritum, subordinate clauses (weil, dass, wenn, als), medium-length sentences, and narrative past tense with concrete storytelling, though some archaic/literary vocabulary (schliefen ein, Bröcklein, verschmachten) elevates slightly but doesn't reach B2 complexity. (model said B1, clamped to the advanced band)",
+    "durationSec": 71
+  },
+  "grimm-haensel-und-gretel-07": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (als, weil, dass, wer), mix of Präteritum and Perfekt, medium sentence length, some literary vocabulary (steinalte, gewaltig, geschlichen), and concrete storytelling with occasional personal perspective but no abstract argumentation. (model said B1, clamped to the advanced band)",
+    "durationSec": 97
+  },
+  "grimm-haensel-und-gretel-08": {
+    "cefr": "B2",
+    "reason": "Mix of narrative past tenses (Präteritum, Plusquamperfekt), regular subordinate clauses (wenn, da, als, so), and concrete storytelling with some abstract characterization (böse, boshaft), but limited use of complex nested structures or formal discourse. (model said B1, clamped to the advanced band)",
+    "durationSec": 72
+  },
+  "grimm-haensel-und-gretel-09": {
+    "cefr": "B2",
+    "reason": "Archaic narrative prose with sophisticated past tenses (Präteritum, Plusquamperfekt), nested subordinate clauses, Konjunktiv II conditionals (hätten...gefressen, wären...gestorben), and abstract emotional content, though some vocabulary is period-specific rather than contemporary German.",
+    "durationSec": 58
+  },
+  "grimm-haensel-und-gretel-10": {
+    "cefr": "B2",
+    "reason": "Mix of simple and medium sentences with regular subordinate clauses (weil, wenn, dass, als), past tenses (Präteritum, Perfekt), and narrative about personal experience, but limited abstractness and mostly concrete storytelling without complex nested structures. (model said B1, clamped to the advanced band)",
+    "durationSec": 100
+  },
+  "grimm-haensel-und-gretel-11": {
+    "cefr": "B2",
+    "reason": "Mix of simple and medium sentences with regular subordinate clauses (weil, wenn, dass, seitdem), Perfekt and Präteritum tenses, and narrative about personal experience, though vocabulary and structures remain accessible without advanced abstractions or dense complexity. (model said B1, clamped to the advanced band)",
+    "durationSec": 79
+  },
+  "grimm-rapunzel-01": {
+    "cefr": "B1",
+    "reason": "Mix of simple and subordinate clauses with Präteritum narrative tense, some complex sentences with nested subordination (weil, dass, wenn), but vocabulary and structures remain within familiar narrative register without abstract argumentation or advanced modal constructions.",
+    "durationSec": 68
+  },
+  "grimm-rapunzel-02": {
+    "cefr": "B2",
+    "reason": "Narrative text with sophisticated vocabulary (Abenddämmerung, Begierde, gewaltig, Gelüsten), frequent subordinate clauses (als, dass, so...dass, wenn), Präteritum throughout, conditional structures (Sollte...so musste), and indirect speech, demonstrating command of complex sentence structures and formal narrative style.",
+    "durationSec": 83
+  },
+  "grimm-rapunzel-03": {
+    "cefr": "B2",
+    "reason": "The text uses sophisticated narrative structures with frequent subordinate clauses (als, dass, wenn, weil implied), archaic but precise vocabulary (ward, vernahm, sich zutrug), passive constructions, and complex nested syntax typical of formal German literature.",
+    "durationSec": 73
+  },
+  "grimm-rapunzel-04": {
+    "cefr": "B1",
+    "reason": "Mix of narrative past tenses (Präteritum, Perfekt), regular subordinate clauses (als, dass, ob, weil implied), and personal storytelling with moderate sentence complexity, though some archaic forms (Gothel, Thurm, alsbald) and occasional density suggest upper B1 rather than B2.",
+    "durationSec": 57
+  },
+  "grimm-rapunzel-05": {
+    "cefr": "B1",
+    "reason": "Regular use of subordinate clauses (wenn, dass, wo, als), mix of Perfekt and Präteritum, medium-to-long sentences, and narrative discourse about personal events, though vocabulary and structures remain grounded in familiar contexts without abstract complexity.",
+    "durationSec": 71
+  },
+  "grimm-rapunzel-06": {
+    "cefr": "B2",
+    "reason": "Complex narrative with varied tenses (Präteritum, Plusquamperfekt), multiple subordinate clauses, abstract emotional content, and sophisticated vocabulary (Verzweiflung, kümmerlich, däuchte), though some archaic fairy-tale language prevents C1 classification.",
+    "durationSec": 80
+  },
+  "grimm-rotkaeppchen-01": {
+    "cefr": "B1",
+    "reason": "The text uses narrative past tense (war, hatte, schenkte, sprach), regular subordinate clauses (weil, wenn, so), and personal narrative about familiar experiences, but vocabulary remains concrete and sentence structures are mostly simple despite occasional length.",
+    "durationSec": 69
+  },
+  "grimm-rotkaeppchen-02": {
+    "cefr": "B1",
+    "reason": "Mix of simple and medium-length sentences with regular subordinate clauses (weil, da, als wenn), Perfekt and Präteritum tenses, some literary vocabulary (zarte, Bissen, listig), and narrative about personal experience, though mostly concrete and dialogue-based rather than abstract.",
+    "durationSec": 50
+  },
+  "grimm-rotkaeppchen-03": {
+    "cefr": "B1",
+    "reason": "Mix of simple and medium-length sentences with regular subordinate clauses (wenn, dass, und), past tenses (Präteritum and Perfekt), and narrative about personal experience, though with some literary/archaic vocabulary and constructions (darnach, geriet, ohne ein Wort zu sprechen) that slightly elevate it.",
+    "durationSec": 56
+  },
+  "grimm-rotkaeppchen-04": {
+    "cefr": "B1",
+    "reason": "Mix of simple and medium-length sentences with regular subordinate clauses (dass, wie, und), Präteritum and Perfekt tenses, and concrete narrative with some emotional expression, but limited abstractness and vocabulary range typical of fairy tale style.",
+    "durationSec": 61
+  },
+  "grimm-rotkaeppchen-05": {
+    "cefr": "B2",
+    "reason": "Complex narrative with sophisticated vocabulary (Gelüsten, Sünder, Plusquamperfekt), frequent subordinate clauses, mixed tenses (Präteritum, Perfekt, Konjunktiv II), and abstract reflective closure, though some archaic constructions and less density than C1 discourse.",
+    "durationSec": 82
+  },
+  "grimm-rotkaeppchen-06": {
+    "cefr": "B2",
+    "reason": "Complex narrative with frequent subordinate clauses, passive constructions, Konjunktiv II past (hätte gewünscht, hätte mich gefressen), Plusquamperfekt (hatte gekocht), sophisticated vocabulary (Steintrog, Geruch, schnupperte), and abstract storytelling structure typical of literary German.",
+    "durationSec": 88
+  },
+  "grimm-rumpelstilzchen-01": {
+    "cefr": "B1",
+    "reason": "The text uses fairy-tale narrative with regular subordinate clauses (dass, wenn, wie), Präteritum and Plusquamperfekt tenses, medium sentence length, and familiar but literary vocabulary; it moves beyond concrete A2 description into narration of events and indirect speech, characteristic of B1.",
+    "durationSec": 81
+  },
+  "grimm-rumpelstilzchen-02": {
+    "cefr": "B2",
+    "reason": "Narrative uses Präteritum consistently, complex nested subordinate clauses (wenn, da, als, sondern), passive constructions (wurde versponnen), and maintains cohesive storytelling with sophisticated conjunctions; vocabulary and sentence length exceed B1 but lack the formal abstraction and stylistic nuance of C1.",
+    "durationSec": 79
+  },
+  "grimm-rumpelstilzchen-03": {
+    "cefr": "B1",
+    "reason": "Mix of narrative past tenses (Präteritum, Plusquamperfekt), regular subordinate clauses (wenn, dass, weil), some literary vocabulary, and personal narrative with moderate sentence complexity, though some constructions are archaic fairy-tale German.",
+    "durationSec": 60
+  },
+  "grimm-rumpelstilzchen-04": {
+    "cefr": "B1",
+    "reason": "Narrative text with regular subordinate clauses (weil, dass, wenn, als, wie, wo), consistent use of Präteritum and Perfekt, medium sentence length, concrete storytelling with some literary complexity, but limited abstract vocabulary and straightforward chronological structure.",
+    "durationSec": 94
+  },
+  "grimm-schneewittchen-01": {
+    "cefr": "B2",
+    "reason": "Regular use of Präteritum, subordinate clauses (weil, wenn, dass, und wie), medium sentence length, and narrative personal experience, but vocabulary and structures remain relatively straightforward without advanced abstractness or complex nested syntax. (model said B1, clamped to the advanced band)",
+    "durationSec": 71
+  },
+  "grimm-schneewittchen-02": {
+    "cefr": "B2",
+    "reason": "The text uses narrative past tense (Präteritum), subordinate clauses with weil/als/und, some literary/less frequent vocabulary (Hirschfänger, Neid, Hochmuth), and personal emotional narrative, but lacks the dense syntax, abstract argumentation, and advanced modal constructions of B2+. (model said B1, clamped to the advanced band)",
+    "durationSec": 72
+  },
+  "grimm-schneewittchen-03": {
+    "cefr": "B2",
+    "reason": "Mix of simple and complex sentences with regular subordinate clauses (weil, daß, bis), Präteritum and Perfekt tenses, concrete narrative with some introspection, but vocabulary remains mostly common and abstractness is limited to storytelling rather than argumentation. (model said B1, clamped to the advanced band)",
+    "durationSec": 96
+  },
+  "grimm-schneewittchen-04": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (als, dass, weil implied), Präteritum and Perfekt tenses, medium sentence length, and concrete storytelling with some literary/archaic vocabulary (Dälle, Verwunderung, Gesellen) typical of fairy tale register. (model said B1, clamped to the advanced band)",
+    "durationSec": 81
+  },
+  "grimm-schneewittchen-05": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (weil, dass, wenn), Präteritum and Plusquamperfekt tenses, medium-to-long sentences, and concrete storytelling with some personal reflection, though lacking the abstraction and dense complexity of B2+. (model said B1, clamped to the advanced band)",
+    "durationSec": 60
+  },
+  "grimm-schneewittchen-06": {
+    "cefr": "B2",
+    "reason": "Complex narrative with frequent subordinate clauses, passive constructions, Plusquamperfekt, varied vocabulary, and long nested sentences typical of literary German; abstractness and temporal complexity exceed B1 but lack the dense nominalization and stylistic nuance of C1.",
+    "durationSec": 99
+  },
+  "grimm-schneewittchen-07": {
+    "cefr": "B2",
+    "reason": "Mix of narrative past tenses (Präteritum, Plusquamperfekt), regular subordinate clauses (weil, als, dass, wenn), and concrete storytelling with some literary vocabulary, but limited abstractness and no complex nested structures or advanced modal constructions. (model said B1, clamped to the advanced band)",
+    "durationSec": 59
+  },
+  "grimm-schneewittchen-08": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (weil, dass, als, wo), mix of Präteritum and Perfekt, concrete storytelling with some literary archaisms, but lacks the abstract argumentation and complex nested syntax of B2. (model said B1, clamped to the advanced band)",
+    "durationSec": 81
+  },
+  "grimm-schneewittchen-09": {
+    "cefr": "B2",
+    "reason": "Mix of narrative past tense (Präteritum), subordinate clauses with weil/dass/wenn patterns, and some complex sentences, but vocabulary remains concrete and story-focused without abstract argumentation or advanced modal constructions. (model said B1, clamped to the advanced band)",
+    "durationSec": 52
+  },
+  "grimm-schneewittchen-10": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (weil, dass, wenn, als), past tenses (Präteritum), medium sentence length, and concrete storytelling with some literary vocabulary (lusterte, künstlich, grausig). (model said B1, clamped to the advanced band)",
+    "durationSec": 61
+  },
+  "grimm-schneewittchen-11": {
+    "cefr": "B2",
+    "reason": "Mix of simple and medium-length sentences with regular subordinate clauses (weil, dass, ob, und), Präteritum and Perfekt tenses, some modal constructions, and narrative personal experience, but limited abstract vocabulary and mostly concrete storytelling without complex nested structures or advanced morphosyntax. (model said B1, clamped to the advanced band)",
+    "durationSec": 75
+  },
+  "grimm-schneewittchen-12": {
+    "cefr": "B2",
+    "reason": "This is an archaic German fairy tale featuring sophisticated narrative structures with frequent subordinate clauses, passive constructions, complex sentence embedding, and formal register, though the vocabulary, while elevated, remains within B2 range rather than approaching C1 abstraction and density.",
+    "durationSec": 88
+  },
+  "grimm-schneewittchen-13": {
+    "cefr": "B2",
+    "reason": "Complex narrative with passive constructions, nested subordinate clauses, Präteritum/Plusquamperfekt, abstract emotional descriptions, and sophisticated vocabulary (gottlos, angst und Schrecken, rotglühenden), though some archaic forms limit the highest levels.",
+    "durationSec": 60
+  },
+  "grimm-tapferes-schneiderlein-01": {
+    "cefr": "B2",
+    "reason": "The text uses narrative past tense (Präteritum), subordinate clauses with weil/welche/dass/so dass, medium-length sentences, and familiar vocabulary with some literary/archaic elements (Loth, Wams, Bauersfrau), reflecting a classic fairy tale register that is accessible but requires B1-level comprehension of continuous past narration and narrative structure. (model said B1, clamped to the advanced band)",
+    "durationSec": 86
+  },
+  "grimm-tapferes-schneiderlein-02": {
+    "cefr": "B2",
+    "reason": "Complex narrative with varied subordinate clauses (weil, ob, als, da), Präteritum throughout, nested structures, abstract concepts (Tapferkeit, Gesellschaft), and sophisticated vocabulary (unbarmherzig, gemächlich, behend) characteristic of literary German at upper-intermediate level.",
+    "durationSec": 83
+  },
+  "grimm-tapferes-schneiderlein-03": {
+    "cefr": "B2",
+    "reason": "The text uses narrative past tense, subordinate clauses (dass, wenn, weil implied), dialogue with some formal/archaic vocabulary, and describes connected events with moderate sentence complexity, though lacking the abstract argumentation or dense syntax of B2. (model said B1, clamped to the advanced band)",
+    "durationSec": 71
+  },
+  "grimm-tapferes-schneiderlein-04": {
+    "cefr": "B2",
+    "reason": "Mix of simple and medium sentences with regular subordinate clauses (wenn, als, nachdem), Präteritum and Perfekt tenses, concrete narrative with some descriptive detail, and vocabulary appropriate for a fairy tale retelling at intermediate level. (model said B1, clamped to the advanced band)",
+    "durationSec": 84
+  },
+  "grimm-tapferes-schneiderlein-05": {
+    "cefr": "B2",
+    "reason": "Narrative text with regular subordinate clauses (weil, als, dass, wenn), past tenses (Präteritum, Perfekt), concrete storytelling with some complex sentence structures, but vocabulary and structures remain grounded in familiar narrative conventions rather than abstract or highly sophisticated discourse. (model said B1, clamped to the advanced band)",
+    "durationSec": 67
+  },
+  "grimm-tapferes-schneiderlein-06": {
+    "cefr": "B2",
+    "reason": "Narrative uses frequent subordinate clauses (als, nachdem, während, wenn), Präteritum and Plusquamperfekt consistently, Konjunktiv II (hätte, wäre, dürfte), and abstract indirect discourse, with moderately complex sentence structures typical of literary storytelling at upper-intermediate level.",
+    "durationSec": 78
+  },
+  "grimm-tapferes-schneiderlein-07": {
+    "cefr": "B2",
+    "reason": "Frequent subordinate clauses with varied conjunctions (wenn, weil, dass, und), passive voice (ward empfangen, angewiesen), Konjunktiv II (wäre, wünschte, getrauete), Präteritum throughout, and abstract narrative discourse about motivations and consequences, though some archaic subjunctive forms (ward, getrauete) and complex nested structures approach C1.",
+    "durationSec": 71
+  },
+  "grimm-tapferes-schneiderlein-08": {
+    "cefr": "B2",
+    "reason": "Complex narrative with frequent subordinate clauses, Präteritum and Konjunktiv II, abstract reasoning, and sophisticated vocabulary (Anerbieten, Ehesteuer, bändigen), though some archaic/literary features prevent C1 classification.",
+    "durationSec": 53
+  },
+  "grimm-tapferes-schneiderlein-09": {
+    "cefr": "B2",
+    "reason": "Mix of simple and medium sentences with regular subordinate clauses (als, dass, weil), Präteritum narrative tense, concrete storytelling with some less frequent vocabulary (Schläfer, zankten), but limited abstract language and no complex nested structures. (model said B1, clamped to the advanced band)",
+    "durationSec": 80
+  },
+  "grimm-tapferes-schneiderlein-10": {
+    "cefr": "B2",
+    "reason": "Narrative uses regular subordinate clauses (dass, wenn, weil implied), Präteritum consistently, some sophisticated vocabulary (Wut, Garaus, verwundet), but sentence construction remains relatively straightforward despite length, and abstraction stays within storytelling rather than argumentation. (model said B1, clamped to the advanced band)",
+    "durationSec": 59
+  },
+  "grimm-tapferes-schneiderlein-11": {
+    "cefr": "B2",
+    "reason": "Complex narrative with frequent subordinate clauses, sophisticated vocabulary (tapfer, Versprechen, Heldenthat, behendiglich), nested conditionals, and abstract storytelling conventions, though some archaic subjunctive forms (hieß, sprach) are literary rather than contemporary German.",
+    "durationSec": 78
+  },
+  "grimm-tapferes-schneiderlein-12": {
+    "cefr": "B2",
+    "reason": "Narrative uses sophisticated vocabulary, complex nested subordinate clauses, Plusquamperfekt and Konjunktiv II past tenses, and maintains formal storytelling style appropriate to a fairy tale retelling at upper-intermediate level.",
+    "durationSec": 78
+  },
+  "grimm-tapferes-schneiderlein-13": {
+    "cefr": "B2",
+    "reason": "Complex narrative with frequent subordinate clauses, passive constructions, Plusquamperfekt, and sophisticated vocabulary (Waffenträger, Anschlag, Riegel vorschieben), but lacks the dense nominalization and Konjunktiv I typical of C1.",
+    "durationSec": 90
+  },
+  "grimm-wolf-und-sieben-geisslein-01": {
+    "cefr": "B1",
+    "reason": "Mix of narrative past tenses (Präteritum), regular subordinate clauses (da, wenn, dass, und), concrete storytelling with some dialogue, and mostly simple sentence structures typical of fairy tale retelling at B1 level.",
+    "durationSec": 87
+  },
+  "grimm-wolf-und-sieben-geisslein-02": {
+    "cefr": "B1",
+    "reason": "The text uses regular subordinate clauses (wenn, dass, als, damit), Präteritum and Perfekt tenses, medium-length sentences, and familiar narrative vocabulary, with some complexity in structure but no advanced modal or abstract constructions beyond this level.",
+    "durationSec": 79
+  },
+  "grimm-wolf-und-sieben-geisslein-03": {
+    "cefr": "B1",
+    "reason": "Mix of narrative past tenses (Präteritum, Perfekt), regular subordinate clauses (dass, weil, als, so), concrete storytelling with some literary vocabulary (Ungetüm, Wanst, Jammer), but lacks the complexity, density, and abstract reasoning of B2.",
+    "durationSec": 82
+  },
+  "grimm-wolf-und-sieben-geisslein-04": {
+    "cefr": "B1",
+    "reason": "The text uses medium-length sentences with regular subordinate clauses (weil, damit, so dass, als), past tenses (Präteritum, Perfekt), and narrative structure describing personal experience, though vocabulary remains largely concrete and familiar rather than abstract or idiomatic.",
+    "durationSec": 70
+  },
   "merkel-corona-2020-01": {
     "cefr": "B2",
     "reason": "Formal register with complex subordinate clauses, abstract reasoning about societal impact, passive constructions, and sophisticated vocabulary (Normalität, Begegnungen, transparent) typical of political discourse, though not reaching C1 density or Konjunktiv I usage.",

@@ -29,6 +29,7 @@ export const TOPIC_LABELS: Record<string, string> = {
   speeches: 'Echte Reden',
   conversations: 'Alltagsgespräche',
   fun: 'Spaß & Geschichten',
+  fairytales: 'Märchen',
   daily: 'Daily Life',
   political: 'Political',
   science: 'Science',

@@ -1,0 +1,8801 @@
+[
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rotkaeppchen-01",
+   "sk": "META",
+   "id": "grimm-rotkaeppchen-01",
+   "title": "Rotkäppchen · Teil 1/6",
+   "englishTitle": "Little Red Riding Hood (Brothers Grimm, 1857) · Part 1/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rothk%C3%A4ppchen_%281857%29; modern spelling",
+   "totalSegments": 16,
+   "maxScore": 1228,
+   "durationSec": 69,
+   "createdAt": "2026-12-13T18:02:01.000Z",
+   "series": {
+    "id": "grimm-rotkaeppchen",
+    "title": "Rotkäppchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 1,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Es war einmal eine kleine süße Dirne, die hatte jedermann lieb, der sie nur ansah,",
+    "englishTranslation": "Once upon a time there was a little sweet girl, whom everyone loved who saw her, (Dirne is an old word for 'girl'; today it means 'prostitute'.)",
+    "startTime": 0,
+    "endTime": 4824,
+    "words": [
+     {
+      "german": "Es",
+      "english": "It",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kleine",
+      "english": "small",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "süße",
+      "english": "sweet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dirne,",
+      "english": "girl (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "jedermann",
+      "english": "everyone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieb,",
+      "english": "dear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ansah,",
+      "english": "looked at",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "am allerliebsten aber ihre Großmutter, die wusste gar nicht was sie alles dem Kinde geben sollte.",
+    "englishTranslation": "but especially her grandmother, who did not know what all to give to the child.",
+    "startTime": 0,
+    "endTime": 5352,
+    "words": [
+     {
+      "german": "am",
+      "english": "most of all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allerliebsten",
+      "english": "dearest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "at all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kinde",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geben",
+      "english": "give",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sollte.",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Einmal schenkte sie ihm ein Käppchen von rotem Sammet, und weil ihm das so wohl stand,",
+    "englishTranslation": "Once she gave her a little cap made of red velvet, and because it suited her so well,",
+    "startTime": 0,
+    "endTime": 4680,
+    "words": [
+     {
+      "german": "Einmal",
+      "english": "Once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schenkte",
+      "english": "gave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Käppchen",
+      "english": "cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rotem",
+      "english": "red",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sammet,",
+      "english": "velvet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weil",
+      "english": "because",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohl",
+      "english": "well",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand,",
+      "english": "suited",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "und es nichts anders mehr tragen wollte, hieß es nur das Rotkäppchen.",
+    "englishTranslation": "and she would not wear anything else, she was called only Little Red Riding Hood.",
+    "startTime": 0,
+    "endTime": 4008,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nichts",
+      "english": "nothing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anders",
+      "english": "else",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "anymore",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tragen",
+      "english": "wear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte,",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hieß",
+      "english": "was called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "only",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen.",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Eines Tages sprach seine Mutter zu ihm „komm, Rotkäppchen, da hast du ein Stück Kuchen und eine Flasche Wein,",
+    "englishTranslation": "One day her mother said to her, \"Come, Little Red Riding Hood, here you have a piece of cake and a bottle of wine,",
+    "startTime": 0,
+    "endTime": 6240,
+    "words": [
+     {
+      "german": "Eines",
+      "english": "One",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tages",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seine",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mutter",
+      "english": "mother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„komm,",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen,",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stück",
+      "english": "piece",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kuchen",
+      "english": "cake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Flasche",
+      "english": "bottle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wein,",
+      "english": "wine",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "bring das der Großmutter hinaus; sie ist krank und schwach und wird sich daran laben.",
+    "englishTranslation": "take these to your grandmother; she is sick and weak and will refresh herself with them.",
+    "startTime": 0,
+    "endTime": 4560,
+    "words": [
+     {
+      "german": "bring",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus;",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "krank",
+      "english": "sick",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwach",
+      "english": "weak",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "daran",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "laben.",
+      "english": "refresh",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Mach dich auf bevor es heiß wird, und wenn du hinaus kommst,",
+    "englishTranslation": "Set out before it gets hot, and when you go outside,",
+    "startTime": 0,
+    "endTime": 3288,
+    "words": [
+     {
+      "german": "Mach",
+      "english": "Set",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "yourself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bevor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heiß",
+      "english": "hot",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird,",
+      "english": "becomes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommst,",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "so geh hübsch sittsam und lauf nicht vom Weg ab, sonst fällst du und zerbrichst das Glas und die Großmutter hat nichts.",
+    "englishTranslation": "walk nicely and behave well and do not stray from the path, or you will fall and break the glass and your grandmother will have nothing.",
+    "startTime": 0,
+    "endTime": 6456,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geh",
+      "english": "go",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hübsch",
+      "english": "nicely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sittsam",
+      "english": "properly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lauf",
+      "english": "run",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weg",
+      "english": "path",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ab,",
+      "english": "away",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sonst",
+      "english": "otherwise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fällst",
+      "english": "fall",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zerbrichst",
+      "english": "break",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Glas",
+      "english": "glass",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nichts.",
+      "english": "nothing",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "Und wenn du in ihre Stube kommst, so vergiss nicht guten Morgen zu sagen und guck nicht erst in alle Ecken herum.“",
+    "englishTranslation": "And when you come into her room, do not forget to say good morning and do not look into all the corners first.\"",
+    "startTime": 0,
+    "endTime": 6168,
+    "words": [
+     {
+      "german": "Und",
+      "english": "And",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stube",
+      "english": "room",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kommst,",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vergiss",
+      "english": "forget",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "guten",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen",
+      "english": "morning",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagen",
+      "english": "say",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "guck",
+      "english": "look",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erst",
+      "english": "first",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ecken",
+      "english": "corners",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herum.“",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "„Ich will schon alles gut machen“ sagte Rotkäppchen zur Mutter, und gab ihr die Hand darauf.",
+    "englishTranslation": "\"I will do everything right,\" said Little Red Riding Hood to her mother, and gave her her hand on it.",
+    "startTime": 0,
+    "endTime": 4512,
+    "words": [
+     {
+      "german": "„Ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "will",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schon",
+      "english": "already",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machen“",
+      "english": "do",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mutter,",
+      "english": "mother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gab",
+      "english": "gave",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hand",
+      "english": "hand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darauf.",
+      "english": "on it",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Die Großmutter aber wohnte draußen im Wald, eine halbe Stunde vom Dorf.",
+    "englishTranslation": "Her grandmother lived far away in the forest, half an hour from the village.",
+    "startTime": 0,
+    "endTime": 4248,
+    "words": [
+     {
+      "german": "Die",
+      "english": "The",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohnte",
+      "english": "lived",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "draußen",
+      "english": "outside",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald,",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "halbe",
+      "english": "half",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stunde",
+      "english": "hour",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dorf.",
+      "english": "village",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Wie nun Rotkäppchen in den Wald kam, begegnete ihm der Wolf.",
+    "englishTranslation": "When Little Red Riding Hood came into the forest, she met the wolf.",
+    "startTime": 0,
+    "endTime": 3624,
+    "words": [
+     {
+      "german": "Wie",
+      "english": "When",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "begegnete",
+      "english": "encountered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf.",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Rotkäppchen aber wusste nicht was das für ein böses Tier war und fürchtete sich nicht vor ihm.",
+    "englishTranslation": "But Little Red Riding Hood did not know what a wicked animal it was and was not afraid of it.",
+    "startTime": 0,
+    "endTime": 5136,
+    "words": [
+     {
+      "german": "Rotkäppchen",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wusste",
+      "english": "knew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "an",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "böses",
+      "english": "evil",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tier",
+      "english": "animal",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fürchtete",
+      "english": "feared",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm.",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "„Guten Tag, Rotkäppchen,“ sprach er.",
+    "englishTranslation": "\"Good day, Little Red Riding Hood,\" said he.",
+    "startTime": 0,
+    "endTime": 2424,
+    "words": [
+     {
+      "german": "„Guten",
+      "english": "Good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag,",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen,“",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er.",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "„Schönen Dank, Wolf.“",
+    "englishTranslation": "\"Thank you kindly, Wolf.\"",
+    "startTime": 0,
+    "endTime": 1200,
+    "words": [
+     {
+      "german": "„Schönen",
+      "english": "Kind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dank,",
+      "english": "thanks",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf.“",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-01",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "„Wo hinaus so früh, Rotkäppchen?“",
+    "englishTranslation": "\"Where are you going so early, Little Red Riding Hood?\"",
+    "startTime": 0,
+    "endTime": 2232,
+    "words": [
+     {
+      "german": "„Wo",
+      "english": "Where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "früh,",
+      "english": "early",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen?“",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rotkaeppchen-02",
+   "sk": "META",
+   "id": "grimm-rotkaeppchen-02",
+   "title": "Rotkäppchen · Teil 2/6",
+   "englishTitle": "Little Red Riding Hood (Brothers Grimm, 1857) · Part 2/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rothk%C3%A4ppchen_%281857%29; modern spelling",
+   "totalSegments": 13,
+   "maxScore": 891,
+   "durationSec": 50,
+   "createdAt": "2026-12-13T18:02:02.000Z",
+   "series": {
+    "id": "grimm-rotkaeppchen",
+    "title": "Rotkäppchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 2,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "„Zur Großmutter.“",
+    "englishTranslation": "\"To grandmother's.\"",
+    "startTime": 0,
+    "endTime": 1080,
+    "words": [
+     {
+      "german": "„Zur",
+      "english": "To",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter.“",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "„Was trägst du unter der Schürze?“",
+    "englishTranslation": "\"What are you carrying under your apron?\"",
+    "startTime": 0,
+    "endTime": 1704,
+    "words": [
+     {
+      "german": "„Was",
+      "english": "What",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trägst",
+      "english": "carry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unter",
+      "english": "under",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schürze?“",
+      "english": "apron",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "„Kuchen und Wein: gestern haben wir gebacken,",
+    "englishTranslation": "\"Cake and wine: we baked yesterday,",
+    "startTime": 0,
+    "endTime": 2760,
+    "words": [
+     {
+      "german": "„Kuchen",
+      "english": "Cake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wein:",
+      "english": "wine",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gestern",
+      "english": "yesterday",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gebacken,",
+      "english": "baked",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "da soll sich die kranke und schwache Großmutter etwas zu gut tun, und sich damit stärken.“",
+    "englishTranslation": "so my sick and weak grandmother can treat herself to something nice and strengthen herself with it.\"",
+    "startTime": 0,
+    "endTime": 4800,
+    "words": [
+     {
+      "german": "da",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "soll",
+      "english": "should",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kranke",
+      "english": "sick",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwache",
+      "english": "weak",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gut",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tun,",
+      "english": "do",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stärken.“",
+      "english": "strengthen",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "„Rotkäppchen, wo wohnt deine Großmutter?“",
+    "englishTranslation": "\"Little Red Riding Hood, where does your grandmother live?\"",
+    "startTime": 0,
+    "endTime": 2520,
+    "words": [
+     {
+      "german": "„Rotkäppchen,",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wo",
+      "english": "where",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wohnt",
+      "english": "lives",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "deine",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter?“",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "„Noch eine gute Viertelstunde weiter im Wald, unter den drei großen Eichbäumen,",
+    "englishTranslation": "\"Still a good quarter hour further into the forest, under the three big oak trees,",
+    "startTime": 0,
+    "endTime": 4560,
+    "words": [
+     {
+      "german": "„Noch",
+      "english": "Still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gute",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Viertelstunde",
+      "english": "quarter hour",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald,",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unter",
+      "english": "under",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "drei",
+      "english": "three",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großen",
+      "english": "great",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Eichbäumen,",
+      "english": "oak trees",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "da steht ihr Haus, unten sind die Nusshecken, das wirst du ja wissen“ sagte Rotkäppchen.",
+    "englishTranslation": "that is where her house stands, and there are hazel bushes at the bottom, you must know that,\" said Little Red Riding Hood.",
+    "startTime": 0,
+    "endTime": 5208,
+    "words": [
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "steht",
+      "english": "stands",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus,",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "unten",
+      "english": "below",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sind",
+      "english": "are",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nusshecken,",
+      "english": "hazel hedges",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wirst",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ja",
+      "english": "surely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wissen“",
+      "english": "know",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen.",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Der Wolf dachte bei sich „das junge zarte Ding, das ist ein fetter Bissen,",
+    "englishTranslation": "The wolf thought to himself, \"This young tender thing is a fat morsel,",
+    "startTime": 0,
+    "endTime": 4320,
+    "words": [
+     {
+      "german": "Der",
+      "english": "The",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "junge",
+      "english": "young",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zarte",
+      "english": "tender",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ding,",
+      "english": "thing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fetter",
+      "english": "fat",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bissen,",
+      "english": "morsel",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "der wird noch besser schmecken als die Alte: du musst es listig anfangen, damit du beide erschnappst.“",
+    "englishTranslation": "it will taste even better than the old woman: you must go about it cleverly so you can catch both.\"",
+    "startTime": 0,
+    "endTime": 5376,
+    "words": [
+     {
+      "german": "der",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "even",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besser",
+      "english": "better",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schmecken",
+      "english": "taste",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "than",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Alte:",
+      "english": "old woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musst",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "listig",
+      "english": "cunningly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anfangen,",
+      "english": "begin",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "beide",
+      "english": "both",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschnappst.“",
+      "english": "seize",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Da ging er ein Weilchen neben Rotkäppchen her, dann sprach er „Rotkäppchen, sieh einmal die schönen Blumen,",
+    "englishTranslation": "So he walked alongside Little Red Riding Hood for a while, then he said, \"Little Red Riding Hood, look at the beautiful flowers",
+    "startTime": 0,
+    "endTime": 5928,
+    "words": [
+     {
+      "german": "Da",
+      "english": "Then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weilchen",
+      "english": "while",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "neben",
+      "english": "beside",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "her,",
+      "english": "along",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„Rotkäppchen,",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sieh",
+      "english": "look",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönen",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blumen,",
+      "english": "flowers",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "die rings umher stehen, warum guckst du dich nicht um? ich glaube du hörst gar nicht,",
+    "englishTranslation": "that stand all around, why don't you look about? I think you do not hear at all",
+    "startTime": 0,
+    "endTime": 4824,
+    "words": [
+     {
+      "german": "die",
+      "english": "which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rings",
+      "english": "all around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "umher",
+      "english": "about",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stehen,",
+      "english": "stand",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warum",
+      "english": "why",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "guckst",
+      "english": "look",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "yourself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um?",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "glaube",
+      "english": "believe",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hörst",
+      "english": "hear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gar",
+      "english": "at all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht,",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "wie die Vöglein so lieblich singen? du gehst ja für dich hin als wenn du zur Schule gingst,",
+    "englishTranslation": "how the little birds sing so sweetly? You walk along as if you were going to school,",
+    "startTime": 0,
+    "endTime": 4944,
+    "words": [
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vöglein",
+      "english": "little birds",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lieblich",
+      "english": "sweetly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "singen?",
+      "english": "sing",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gehst",
+      "english": "walk",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ja",
+      "english": "indeed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "yourself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hin",
+      "english": "along",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zur",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schule",
+      "english": "school",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gingst,",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-02",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "und ist so lustig haußen in dem Wald.“",
+    "englishTranslation": "and it is so merry out here in the forest.\"",
+    "startTime": 0,
+    "endTime": 2328,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lustig",
+      "english": "cheerful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haußen",
+      "english": "outside",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald.“",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rotkaeppchen-03",
+   "sk": "META",
+   "id": "grimm-rotkaeppchen-03",
+   "title": "Rotkäppchen · Teil 3/6",
+   "englishTitle": "Little Red Riding Hood (Brothers Grimm, 1857) · Part 3/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rothk%C3%A4ppchen_%281857%29; modern spelling",
+   "totalSegments": 13,
+   "maxScore": 995,
+   "durationSec": 56,
+   "createdAt": "2026-12-13T18:02:03.000Z",
+   "series": {
+    "id": "grimm-rotkaeppchen",
+    "title": "Rotkäppchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 3,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Rotkäppchen schlug die Augen auf, und als es sah wie die Sonnenstrahlen durch die Bäume hin und her tanzten,",
+    "englishTranslation": "Little Red Riding Hood opened her eyes, and when she saw how the sun's rays danced back and forth through the trees,",
+    "startTime": 0,
+    "endTime": 6000,
+    "words": [
+     {
+      "german": "Rotkäppchen",
+      "english": "Little Red Cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlug",
+      "english": "opened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sonnenstrahlen",
+      "english": "sunbeams",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "durch",
+      "english": "through",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bäume",
+      "english": "trees",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hin",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "her",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tanzten,",
+      "english": "danced",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "und alles voll schöner Blumen stand, dachte es „wenn ich der Großmutter einen frischen Strauß mitbringe,",
+    "englishTranslation": "and everything was full of beautiful flowers, it thought \"if I bring grandmother a fresh bouquet,",
+    "startTime": 0,
+    "endTime": 5736,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alles",
+      "english": "everything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "full of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schöner",
+      "english": "beautiful",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blumen",
+      "english": "flowers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand,",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "frischen",
+      "english": "fresh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Strauß",
+      "english": "bouquet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mitbringe,",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "der wird ihr auch Freude machen; es ist so früh am Tag,",
+    "englishTranslation": "it will make her happy too; it is so early in the day,",
+    "startTime": 0,
+    "endTime": 3096,
+    "words": [
+     {
+      "german": "der",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "will",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Freude",
+      "english": "joy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machen;",
+      "english": "make",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "früh",
+      "english": "early",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "am",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag,",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "dass ich doch zu rechter Zeit ankomme,“ lief vom Wege ab in den Wald hinein und suchte Blumen.",
+    "englishTranslation": "that I will still arrive on time,\" ran off the path into the forest and looked for flowers.",
+    "startTime": 0,
+    "endTime": 5088,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "yet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "in time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rechter",
+      "english": "right",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Zeit",
+      "english": "time",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ankomme,“",
+      "english": "arrive",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lief",
+      "english": "ran",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wege",
+      "english": "path",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ab",
+      "english": "off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "suchte",
+      "english": "searched",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blumen.",
+      "english": "flowers",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Und wenn es eine gebrochen hatte, meinte es weiter hinaus stände eine schönere,",
+    "englishTranslation": "And whenever it had picked one, it thought an even more beautiful one stood further away,",
+    "startTime": 0,
+    "endTime": 4320,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "one",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gebrochen",
+      "english": "broken",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "meinte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "weiter",
+      "english": "further",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinaus",
+      "english": "ahead",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stände",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schönere,",
+      "english": "more beautiful",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "und lief darnach, und geriet immer tiefer in den Wald hinein.",
+    "englishTranslation": "and ran after it, and kept going deeper and deeper into the forest.",
+    "startTime": 0,
+    "endTime": 3600,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lief",
+      "english": "ran",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darnach,",
+      "english": "after it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geriet",
+      "english": "got",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "immer",
+      "english": "ever",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tiefer",
+      "english": "deeper",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein.",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Der Wolf aber ging geradeswegs nach dem Haus der Großmutter, und klopfte an die Türe.",
+    "englishTranslation": "But the wolf went straight to grandmother's house and knocked on the door.",
+    "startTime": 0,
+    "endTime": 4656,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geradeswegs",
+      "english": "straight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "klopfte",
+      "english": "knocked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe.",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "„Wer ist draußen?“",
+    "englishTranslation": "\"Who is there?\"",
+    "startTime": 0,
+    "endTime": 1080,
+    "words": [
+     {
+      "german": "„Wer",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ist",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "draußen?“",
+      "english": "outside",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "„Rotkäppchen, das bringt Kuchen und Wein, mach auf.“",
+    "englishTranslation": "\"Little Red Riding Hood, I bring cake and wine, open up.\"",
+    "startTime": 0,
+    "endTime": 3504,
+    "words": [
+     {
+      "german": "„Rotkäppchen,",
+      "english": "Little Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bringt",
+      "english": "brings",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kuchen",
+      "english": "cake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wein,",
+      "english": "wine",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mach",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf.“",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "„Drück nur auf die Klinke,“ rief die Großmutter, „ich bin zu schwach und kann nicht aufstehen.“",
+    "englishTranslation": "\"Just push down the latch,\" called grandmother, \"I am too weak and cannot get up.\"",
+    "startTime": 0,
+    "endTime": 4752,
+    "words": [
+     {
+      "german": "„Drück",
+      "english": "press",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nur",
+      "english": "just",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Klinke,“",
+      "english": "latch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "too",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwach",
+      "english": "weak",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann",
+      "english": "cannot",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufstehen.“",
+      "english": "get up",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Der Wolf drückte auf die Klinke, die Türe sprang auf und er ging,",
+    "englishTranslation": "The wolf pushed down the latch, the door sprang open and he went,",
+    "startTime": 0,
+    "endTime": 3720,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "drückte",
+      "english": "pressed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Klinke,",
+      "english": "latch",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging,",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "ohne ein Wort zu sprechen, gerade zum Bett der Großmutter und verschluckte sie.",
+    "englishTranslation": "without speaking a word, straight to grandmother's bed and swallowed her.",
+    "startTime": 0,
+    "endTime": 4176,
+    "words": [
+     {
+      "german": "ohne",
+      "english": "without",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wort",
+      "english": "word",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprechen,",
+      "english": "speak",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerade",
+      "english": "straight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "of the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verschluckte",
+      "english": "swallowed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie.",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-03",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Dann tat er ihre Kleider an, setzte ihre Haube auf, legte sich in ihr Bett und zog die Vorhänge vor.",
+    "englishTranslation": "Then he put on her clothes, set her cap on, lay down in her bed and drew the curtains closed.",
+    "startTime": 0,
+    "endTime": 6024,
+    "words": [
+     {
+      "german": "Dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tat",
+      "english": "put",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kleider",
+      "english": "clothes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an,",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "setzte",
+      "english": "set",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihre",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haube",
+      "english": "cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "legte",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zog",
+      "english": "drew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vorhänge",
+      "english": "curtains",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor.",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rotkaeppchen-04",
+   "sk": "META",
+   "id": "grimm-rotkaeppchen-04",
+   "title": "Rotkäppchen · Teil 4/6",
+   "englishTitle": "Little Red Riding Hood (Brothers Grimm, 1857) · Part 4/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rothk%C3%A4ppchen_%281857%29; modern spelling",
+   "totalSegments": 16,
+   "maxScore": 1054,
+   "durationSec": 61,
+   "createdAt": "2026-12-13T18:02:04.000Z",
+   "series": {
+    "id": "grimm-rotkaeppchen",
+    "title": "Rotkäppchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 4,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Rotkäppchen aber war nach den Blumen herum gelaufen, und als es so viel zusammen hatte,",
+    "englishTranslation": "But Little Red Riding Hood had been running around after flowers, and when she had picked so many",
+    "startTime": 0,
+    "endTime": 5112,
+    "words": [
+     {
+      "german": "Rotkäppchen",
+      "english": "Little Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Blumen",
+      "english": "flowers",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herum",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gelaufen,",
+      "english": "run",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "viel",
+      "english": "much",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zusammen",
+      "english": "together",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "dass es keine mehr tragen konnte, fiel ihm die Großmutter wieder ein und es machte sich auf den Weg zu ihr.",
+    "englishTranslation": "that she could carry no more, she remembered her grandmother and set off on the way to her.",
+    "startTime": 0,
+    "endTime": 5448,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keine",
+      "english": "none",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "more",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tragen",
+      "english": "carry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Weg",
+      "english": "way",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr.",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Es wunderte sich dass die Türe aufstand, und wie es in die Stube trat, so kam es ihm so seltsam darin vor,",
+    "englishTranslation": "She was surprised that the door stood open, and when she entered the room, it seemed so strange to her",
+    "startTime": 0,
+    "endTime": 6264,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wunderte",
+      "english": "wondered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "itself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufstand,",
+      "english": "stood open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stube",
+      "english": "room",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trat,",
+      "english": "entered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seltsam",
+      "english": "strange",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darin",
+      "english": "in it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor,",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "dass es dachte „ei, du mein Gott, wie ängstlich wird mirs heute zu Mut, und bin sonst so gerne bei der Großmutter!“",
+    "englishTranslation": "that she thought \"oh, my God, how fearful I feel today, and I usually love being with grandmother so much!\"",
+    "startTime": 0,
+    "endTime": 6912,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ei,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mein",
+      "english": "my",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gott,",
+      "english": "God",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ängstlich",
+      "english": "anxious",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "becomes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mirs",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heute",
+      "english": "today",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mut,",
+      "english": "heart",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sonst",
+      "english": "otherwise",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerne",
+      "english": "gladly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bei",
+      "english": "at",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter!“",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "Es rief „guten Morgen,“ bekam aber keine Antwort.",
+    "englishTranslation": "She called out \"good morning,\" but got no answer.",
+    "startTime": 0,
+    "endTime": 3072,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "called",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„guten",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Morgen,“",
+      "english": "morning",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bekam",
+      "english": "got",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "keine",
+      "english": "no",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Antwort.",
+      "english": "answer",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Darauf ging es zum Bett und zog die Vorhänge zurück: da lag die Großmutter,",
+    "englishTranslation": "Then she went to the bed and pulled back the curtains: there lay grandmother,",
+    "startTime": 0,
+    "endTime": 4584,
+    "words": [
+     {
+      "german": "Darauf",
+      "english": "thereupon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zum",
+      "english": "to the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zog",
+      "english": "drew",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Vorhänge",
+      "english": "curtains",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zurück:",
+      "english": "back",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "there",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "und hatte die Haube tief ins Gesicht gesetzt und sah so wunderlich aus.",
+    "englishTranslation": "and had pulled the cap down over her face and looked so peculiar.",
+    "startTime": 0,
+    "endTime": 3960,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haube",
+      "english": "cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tief",
+      "english": "deep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "in the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gesicht",
+      "english": "face",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesetzt",
+      "english": "set",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wunderlich",
+      "english": "strange",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus.",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "„Ei, Großmutter, was hast du für große Ohren!“",
+    "englishTranslation": "\"Oh, grandmother, what big ears you have!\"",
+    "startTime": 0,
+    "endTime": 3144,
+    "words": [
+     {
+      "german": "„Ei,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "big",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Ohren!“",
+      "english": "ears",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "„Dass ich dich besser hören kann.“",
+    "englishTranslation": "\"The better to hear you with.\"",
+    "startTime": 0,
+    "endTime": 1656,
+    "words": [
+     {
+      "german": "„Dass",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besser",
+      "english": "better",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hören",
+      "english": "hear",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann.“",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "„Ei, Großmutter, was hast du für große Augen!“",
+    "englishTranslation": "\"Oh, grandmother, what big eyes you have!\"",
+    "startTime": 0,
+    "endTime": 3048,
+    "words": [
+     {
+      "german": "„Ei,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "big",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen!“",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "„Dass ich dich besser sehen kann.“",
+    "englishTranslation": "\"The better to see you with.\"",
+    "startTime": 0,
+    "endTime": 1656,
+    "words": [
+     {
+      "german": "„Dass",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besser",
+      "english": "better",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehen",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann.“",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "„Ei, Großmutter, was hast du für große Hände!“",
+    "englishTranslation": "\"Oh, grandmother, what big hands you have!\"",
+    "startTime": 0,
+    "endTime": 2976,
+    "words": [
+     {
+      "german": "„Ei,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "big",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hände!“",
+      "english": "hands",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "„Dass ich dich besser packen kann.“",
+    "englishTranslation": "\"The better to grab you with.\"",
+    "startTime": 0,
+    "endTime": 1584,
+    "words": [
+     {
+      "german": "„Dass",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besser",
+      "english": "better",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "packen",
+      "english": "grab",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann.“",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "„Aber, Großmutter, was hast du für ein entsetzlich großes Maul!“",
+    "englishTranslation": "\"But, grandmother, what a terribly big mouth you have!\"",
+    "startTime": 0,
+    "endTime": 3936,
+    "words": [
+     {
+      "german": "„Aber,",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hast",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "für",
+      "english": "for",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "entsetzlich",
+      "english": "terribly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großes",
+      "english": "big",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Maul!“",
+      "english": "mouth",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "„Dass ich dich besser fressen kann.“",
+    "englishTranslation": "\"The better to eat you with.\"",
+    "startTime": 0,
+    "endTime": 1680,
+    "words": [
+     {
+      "german": "„Dass",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "besser",
+      "english": "better",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fressen",
+      "english": "devour",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann.“",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-04",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "Kaum hatte der Wolf das gesagt, so tat er einen Satz aus dem Bette und verschlang das arme Rotkäppchen.",
+    "englishTranslation": "Hardly had the wolf said this when he leaped out of bed and devoured poor Little Red Riding Hood.",
+    "startTime": 0,
+    "endTime": 5760,
+    "words": [
+     {
+      "german": "Kaum",
+      "english": "hardly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesagt,",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tat",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einen",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Satz",
+      "english": "leap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "out of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bette",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verschlang",
+      "english": "devoured",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "arme",
+      "english": "poor",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen.",
+      "english": "Little Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rotkaeppchen-05",
+   "sk": "META",
+   "id": "grimm-rotkaeppchen-05",
+   "title": "Rotkäppchen · Teil 5/6",
+   "englishTitle": "Little Red Riding Hood (Brothers Grimm, 1857) · Part 5/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rothk%C3%A4ppchen_%281857%29; modern spelling",
+   "totalSegments": 16,
+   "maxScore": 1458,
+   "durationSec": 82,
+   "createdAt": "2026-12-13T18:02:05.000Z",
+   "series": {
+    "id": "grimm-rotkaeppchen",
+    "title": "Rotkäppchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 5,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Wie der Wolf sein Gelüsten gestillt hatte, legte er sich wieder ins Bett, schlief ein und fing an überlaut zu schnarchen.",
+    "englishTranslation": "When the wolf had satisfied his appetite, he lay down in bed again, fell asleep and began to snore very loudly.",
+    "startTime": 0,
+    "endTime": 6600,
+    "words": [
+     {
+      "german": "Wie",
+      "english": "when",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sein",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gelüsten",
+      "english": "appetite",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gestillt",
+      "english": "satisfied",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "legte",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ins",
+      "english": "in bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bett,",
+      "english": "slept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlief",
+      "english": "fell asleep",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "very loudly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "überlaut",
+      "english": "to snore",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnarchen.",
+      "english": "snore",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "Der Jäger ging eben an dem Haus vorbei und dachte „wie die alte Frau schnarcht,",
+    "englishTranslation": "The hunter happened to be passing the house and thought \"how that old woman is snoring,",
+    "startTime": 0,
+    "endTime": 4080,
+    "words": [
+     {
+      "german": "Der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jäger",
+      "english": "hunter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eben",
+      "english": "just",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "past",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vorbei",
+      "english": "by",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alte",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Frau",
+      "english": "woman",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnarcht,",
+      "english": "snores",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "du musst doch sehen ob ihr etwas fehlt.“",
+    "englishTranslation": "you must surely see if something is missing from her.",
+    "startTime": 0,
+    "endTime": 1968,
+    "words": [
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "musst",
+      "english": "must",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "doch",
+      "english": "surely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sehen",
+      "english": "see",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ob",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihr",
+      "english": "you all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "something",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fehlt.“",
+      "english": "is missing",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "Da trat er in die Stube, und wie er vor das Bette kam, so sah er dass der Wolf darin lag.",
+    "englishTranslation": "Then he stepped into the room, and when he came to the bed, he saw that the wolf was lying in it.",
+    "startTime": 0,
+    "endTime": 5424,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trat",
+      "english": "stepped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Stube,",
+      "english": "room",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bette",
+      "english": "bed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam,",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darin",
+      "english": "in it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lag.",
+      "english": "lay",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "„Finde ich dich hier, du alter Sünder,“ sagte er, „ich habe dich lange gesucht.“",
+    "englishTranslation": "\"If I find you here, you old sinner,\" he said, \"I have been searching for you a long time.\"",
+    "startTime": 0,
+    "endTime": 4512,
+    "words": [
+     {
+      "german": "„Finde",
+      "english": "find",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hier,",
+      "english": "here",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alter",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sünder,“",
+      "english": "sinner",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er,",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dich",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lange",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gesucht.“",
+      "english": "sought",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "Nun wollte er seine Büchse anlegen, da fiel ihm ein der Wolf könnte die Großmutter gefressen haben,",
+    "englishTranslation": "Now he wanted to load his gun, but it occurred to him that the wolf might have eaten the grandmother,",
+    "startTime": 0,
+    "endTime": 5352,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seine",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Büchse",
+      "english": "rifle",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anlegen,",
+      "english": "aim",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel",
+      "english": "occurred",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "occurred",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "könnte",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefressen",
+      "english": "eaten",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "haben,",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "und sie wäre noch zu retten: schoss nicht, sondern nahm eine Schere und fing an dem schlafenden Wolf den Bauch aufzuschneiden.",
+    "englishTranslation": "and she might still be saved: so he did not shoot, but took scissors and began to cut open the sleeping wolf's belly.",
+    "startTime": 0,
+    "endTime": 6864,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wäre",
+      "english": "would be",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "retten:",
+      "english": "rescue",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schoss",
+      "english": "shot",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht,",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sondern",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nahm",
+      "english": "took",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "eine",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schere",
+      "english": "scissors",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlafenden",
+      "english": "sleeping",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Bauch",
+      "english": "belly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufzuschneiden.",
+      "english": "cut open",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Wie er ein paar Schnitte getan hatte, da sah er das rote Käppchen leuchten, und noch ein paar Schnitte,",
+    "englishTranslation": "After he had made a few cuts, he saw the red cap shining, and after a few more cuts,",
+    "startTime": 0,
+    "endTime": 5616,
+    "words": [
+     {
+      "german": "Wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "paar",
+      "english": "couple",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schnitte",
+      "english": "cuts",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "getan",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sah",
+      "english": "saw",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rote",
+      "english": "red",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Käppchen",
+      "english": "cap",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "leuchten,",
+      "english": "gleam",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "another",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "paar",
+      "english": "couple",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Schnitte,",
+      "english": "cuts",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "da sprang das Mädchen heraus und rief „ach, wie war ich erschrocken, wie wars so dunkel in dem Wolf seinem Leib!“",
+    "englishTranslation": "the girl jumped out and cried \"oh, how I was frightened, how dark it was inside the wolf's belly!\"",
+    "startTime": 0,
+    "endTime": 6720,
+    "words": [
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mädchen",
+      "english": "girl",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heraus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„ach,",
+      "english": "oh",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erschrocken,",
+      "english": "frightened",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "how",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wars",
+      "english": "was it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dunkel",
+      "english": "dark",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seinem",
+      "english": "his",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leib!“",
+      "english": "belly",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "Und dann kam die alte Großmutter auch noch lebendig heraus und konnte kaum atmen.",
+    "englishTranslation": "And then the old grandmother also came out alive and could barely breathe.",
+    "startTime": 0,
+    "endTime": 4464,
+    "words": [
+     {
+      "german": "Und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kam",
+      "english": "came",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alte",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "noch",
+      "english": "still",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lebendig",
+      "english": "alive",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heraus",
+      "english": "out",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kaum",
+      "english": "barely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "atmen.",
+      "english": "breathe",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Rotkäppchen aber holte geschwind große Steine, damit füllten sie dem Wolf den Leib, und wie er aufwachte,",
+    "englishTranslation": "But Little Red Riding Hood quickly fetched large stones, with which they filled the wolf's belly, and when he awoke,",
+    "startTime": 0,
+    "endTime": 6048,
+    "words": [
+     {
+      "german": "Rotkäppchen",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "holte",
+      "english": "fetched",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geschwind",
+      "english": "quickly (old word)",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Steine,",
+      "english": "stones",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "with them",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "füllten",
+      "english": "filled",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leib,",
+      "english": "belly",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wie",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufwachte,",
+      "english": "awoke",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "wollte er fortspringen, aber die Steine waren so schwer, dass er gleich niedersank und sich tot fiel.",
+    "englishTranslation": "he wanted to run away, but the stones were so heavy that he immediately sank down and fell dead.",
+    "startTime": 0,
+    "endTime": 5712,
+    "words": [
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fortspringen,",
+      "english": "run away",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Steine",
+      "english": "stones",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwer,",
+      "english": "heavy",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gleich",
+      "english": "immediately",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "niedersank",
+      "english": "sank down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tot",
+      "english": "dead",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fiel.",
+      "english": "fell",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Da waren alle drei vergnügt; der Jäger zog dem Wolf den Pelz ab und ging damit heim,",
+    "englishTranslation": "Then all three were happy; the hunter skinned the wolf and took the pelt home with him,",
+    "startTime": 0,
+    "endTime": 5160,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "waren",
+      "english": "were",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alle",
+      "english": "all",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "drei",
+      "english": "three",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vergnügt;",
+      "english": "pleased",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Jäger",
+      "english": "hunter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zog",
+      "english": "stripped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Pelz",
+      "english": "pelt",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ab",
+      "english": "off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "damit",
+      "english": "with it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "heim,",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "die Großmutter aß den Kuchen und trank den Wein den Rotkäppchen gebracht hatte,",
+    "englishTranslation": "the grandmother ate the cake and drank the wine that Little Red Riding Hood had brought,",
+    "startTime": 0,
+    "endTime": 4368,
+    "words": [
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aß",
+      "english": "ate",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kuchen",
+      "english": "cake",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trank",
+      "english": "drank",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wein",
+      "english": "wine",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gebracht",
+      "english": "brought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte,",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "und erholte sich wieder, Rotkäppchen aber dachte „du willst dein Lebtag nicht wieder allein vom Wege ab in den Wald laufen,",
+    "englishTranslation": "and recovered, but Little Red Riding Hood thought \"you will never again in your life run alone off the path into the forest,",
+    "startTime": 0,
+    "endTime": 7104,
+    "words": [
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erholte",
+      "english": "recovered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder,",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dachte",
+      "english": "thought",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„du",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "willst",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dein",
+      "english": "your",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Lebtag",
+      "english": "lifetime",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "allein",
+      "english": "alone",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wege",
+      "english": "the path",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ab",
+      "english": "off",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wald",
+      "english": "forest",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "laufen,",
+      "english": "run",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-05",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "wenn dirs die Mutter verboten hat.“",
+    "englishTranslation": "if your mother has forbidden it.\"",
+    "startTime": 0,
+    "endTime": 1848,
+    "words": [
+     {
+      "german": "wenn",
+      "english": "if",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dirs",
+      "english": "it you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Mutter",
+      "english": "mother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verboten",
+      "english": "forbidden",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hat.“",
+      "english": "has",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "pk": "CONTENT#grimm-rotkaeppchen-06",
+   "sk": "META",
+   "id": "grimm-rotkaeppchen-06",
+   "title": "Rotkäppchen · Teil 6/6",
+   "englishTitle": "Little Red Riding Hood (Brothers Grimm, 1857) · Part 6/6",
+   "topic": "fairytales",
+   "difficulty": "intermediate",
+   "voiceId": "Vicki",
+   "mediaType": "audio-with-image",
+   "mediaUrl": "",
+   "coverImageUrl": "",
+   "license": "public-domain",
+   "monetizable": true,
+   "sourceAttribution": "Brüder Grimm, Kinder- und Hausmärchen (1857), public domain; https://de.wikisource.org/wiki/Rothk%C3%A4ppchen_%281857%29; modern spelling",
+   "totalSegments": 19,
+   "maxScore": 1534,
+   "durationSec": 88,
+   "createdAt": "2026-12-13T18:02:06.000Z",
+   "series": {
+    "id": "grimm-rotkaeppchen",
+    "title": "Rotkäppchen",
+    "speaker": "Brüder Grimm",
+    "date": "1857",
+    "part": 6,
+    "parts": 6
+   }
+  },
+  "segments": [
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#0",
+    "segmentIndex": 0,
+    "germanText": "Es wird auch erzählt, dass einmal, als Rotkäppchen der alten Großmutter wieder Gebackenes brachte,",
+    "englishTranslation": "It is also told that once, when Little Red Riding Hood brought baked goods to the old grandmother again,",
+    "startTime": 0,
+    "endTime": 5472,
+    "words": [
+     {
+      "german": "Es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wird",
+      "english": "is",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auch",
+      "english": "also",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "erzählt,",
+      "english": "told",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "einmal,",
+      "english": "once",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "als",
+      "english": "as",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "alten",
+      "english": "old",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wieder",
+      "english": "again",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gebackenes",
+      "english": "baked goods",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "brachte,",
+      "english": "brought",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#1",
+    "segmentIndex": 1,
+    "germanText": "ein anderer Wolf ihm zugesprochen und es vom Wege habe ableiten wollen.",
+    "englishTranslation": "another wolf spoke to her and tried to lead her away from the path.",
+    "startTime": 0,
+    "endTime": 4152,
+    "words": [
+     {
+      "german": "ein",
+      "english": "another",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anderer",
+      "english": "another",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zugesprochen",
+      "english": "accosted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wege",
+      "english": "the path",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "habe",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ableiten",
+      "english": "lead astray",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollen.",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#2",
+    "segmentIndex": 2,
+    "germanText": "Rotkäppchen aber hütete sich und ging gerade fort seines Wegs und sagte der Großmutter dass es dem Wolf begegnet wäre,",
+    "englishTranslation": "But Little Red Riding Hood was careful and went straight on her way and told the grandmother that she had met a wolf,",
+    "startTime": 0,
+    "endTime": 6552,
+    "words": [
+     {
+      "german": "Rotkäppchen",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hütete",
+      "english": "guarded",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "herself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerade",
+      "english": "straight",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fort",
+      "english": "forth",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "seines",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wegs",
+      "english": "way",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "es",
+      "english": "it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "begegnet",
+      "english": "encountered",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wäre,",
+      "english": "would have",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#3",
+    "segmentIndex": 3,
+    "germanText": "der ihm guten Tag gewünscht, aber so bös aus den Augen geguckt hätte:",
+    "englishTranslation": "who had wished her good day, but had looked at her so wickedly with his eyes:",
+    "startTime": 0,
+    "endTime": 4008,
+    "words": [
+     {
+      "german": "der",
+      "english": "who",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "guten",
+      "english": "good",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Tag",
+      "english": "day",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewünscht,",
+      "english": "wished",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bös",
+      "english": "evil",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aus",
+      "english": "from",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Augen",
+      "english": "eyes",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "geguckt",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätte:",
+      "english": "would have",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#4",
+    "segmentIndex": 4,
+    "germanText": "„wenns nicht auf offner Straße gewesen wäre, er hätte mich gefressen.“",
+    "englishTranslation": "\"if it had not been on an open road, he would have eaten me.\"",
+    "startTime": 0,
+    "endTime": 3864,
+    "words": [
+     {
+      "german": "„wenns",
+      "english": "if it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "offner",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Straße",
+      "english": "street",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gewesen",
+      "english": "been",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wäre,",
+      "english": "would have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hätte",
+      "english": "would have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mich",
+      "english": "me",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gefressen.“",
+      "english": "eaten",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#5",
+    "segmentIndex": 5,
+    "germanText": "„Komm,“ sagte die Großmutter, „wir wollen die Türe verschließen, dass er nicht herein kann.“",
+    "englishTranslation": "\"Come,\" said the grandmother, \"we will lock the door so that he cannot get in.\"",
+    "startTime": 0,
+    "endTime": 4896,
+    "words": [
+     {
+      "german": "„Komm,“",
+      "english": "come",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sagte",
+      "english": "said",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„wir",
+      "english": "we",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollen",
+      "english": "want",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "verschließen,",
+      "english": "lock",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dass",
+      "english": "so that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "kann.“",
+      "english": "can",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#6",
+    "segmentIndex": 6,
+    "germanText": "Bald darnach klopfte der Wolf an und rief „mach auf, Großmutter, ich bin das Rotkäppchen, ich bring dir Gebackenes.“",
+    "englishTranslation": "Soon after, the wolf knocked and cried \"open up, grandmother, it is I, Little Red Riding Hood, I bring you baked goods.\"",
+    "startTime": 0,
+    "endTime": 6552,
+    "words": [
+     {
+      "german": "Bald",
+      "english": "soon",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "darnach",
+      "english": "thereafter",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "klopfte",
+      "english": "knocked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "an",
+      "english": "on",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rief",
+      "english": "cried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„mach",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf,",
+      "english": "up",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter,",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bin",
+      "english": "am",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen,",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bring",
+      "english": "bring",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dir",
+      "english": "you",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Gebackenes.“",
+      "english": "baked goods",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#7",
+    "segmentIndex": 7,
+    "germanText": "Sie schwiegen aber still und machten die Türe nicht auf: da schlich der Graukopf etlichemal um das Haus,",
+    "englishTranslation": "But they stayed silent and did not open the door: then the gray-head crept around the house several times,",
+    "startTime": 0,
+    "endTime": 6000,
+    "words": [
+     {
+      "german": "Sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schwiegen",
+      "english": "stayed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "still",
+      "english": "quiet",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machten",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Türe",
+      "english": "door",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "auf:",
+      "english": "open",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schlich",
+      "english": "crept",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Graukopf",
+      "english": "gray head",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etlichemal",
+      "english": "several times",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "um",
+      "english": "around",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus,",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#8",
+    "segmentIndex": 8,
+    "germanText": "sprang endlich aufs Dach und wollte warten bis Rotkäppchen Abends nach Haus gienge,",
+    "englishTranslation": "finally jumped onto the roof and wanted to wait until Little Red Riding Hood went home in the evening,",
+    "startTime": 0,
+    "endTime": 4344,
+    "words": [
+     {
+      "german": "sprang",
+      "english": "sprang",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aufs",
+      "english": "on the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dach",
+      "english": "roof",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "warten",
+      "english": "wait",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Rotkäppchen",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Abends",
+      "english": "evenings",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "toward",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gienge,",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#9",
+    "segmentIndex": 9,
+    "germanText": "dann wollte er ihm nachschleichen und wollts in der Dunkelheit fressen.",
+    "englishTranslation": "then he wanted to follow her and eat her in the darkness.",
+    "startTime": 0,
+    "endTime": 3600,
+    "words": [
+     {
+      "german": "dann",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollte",
+      "english": "wanted",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "her",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nachschleichen",
+      "english": "sneak after",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "wollts",
+      "english": "wanted it",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dunkelheit",
+      "english": "darkness",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fressen.",
+      "english": "eat",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#10",
+    "segmentIndex": 10,
+    "germanText": "Aber die Großmutter merkte was er im Sinn hatte.",
+    "englishTranslation": "But the grandmother noticed what he had in mind.",
+    "startTime": 0,
+    "endTime": 2568,
+    "words": [
+     {
+      "german": "Aber",
+      "english": "but",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Großmutter",
+      "english": "grandmother",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "merkte",
+      "english": "noticed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "was",
+      "english": "what",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "im",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Sinn",
+      "english": "mind",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hatte.",
+      "english": "had",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#11",
+    "segmentIndex": 11,
+    "germanText": "Nun stand vor dem Haus ein großer Steintrog, da sprach sie zu dem Kind „nimm den Eimer,",
+    "englishTranslation": "Now there stood a large stone trough in front of the house, and she said to the child \"take the bucket,",
+    "startTime": 0,
+    "endTime": 5496,
+    "words": [
+     {
+      "german": "Nun",
+      "english": "now",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stand",
+      "english": "stood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vor",
+      "english": "before",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus",
+      "english": "house",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ein",
+      "english": "a",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großer",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Steintrog,",
+      "english": "stone trough",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sprach",
+      "english": "spoke",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "she",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Kind",
+      "english": "child",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "„nimm",
+      "english": "take",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Eimer,",
+      "english": "bucket",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#12",
+    "segmentIndex": 12,
+    "germanText": "Rotkäppchen, gestern hab ich Würste gekocht, da trag das Wasser, worin sie gekocht sind, in den Trog.“",
+    "englishTranslation": "Little Red Riding Hood, yesterday I cooked sausages, so carry the water in which they were cooked into the trough.\"",
+    "startTime": 0,
+    "endTime": 6072,
+    "words": [
+     {
+      "german": "Rotkäppchen,",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gestern",
+      "english": "yesterday",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hab",
+      "english": "have",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ich",
+      "english": "I",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Würste",
+      "english": "sausages",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekocht,",
+      "english": "cooked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trag",
+      "english": "carry",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "das",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wasser,",
+      "english": "water",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "worin",
+      "english": "in which",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sie",
+      "english": "they",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gekocht",
+      "english": "cooked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sind,",
+      "english": "are",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Trog.“",
+      "english": "trough",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#13",
+    "segmentIndex": 13,
+    "germanText": "Rotkäppchen trug so lange, bis der große große Trog ganz voll war.",
+    "englishTranslation": "Little Red Riding Hood carried until the large trough was completely full.",
+    "startTime": 0,
+    "endTime": 4392,
+    "words": [
+     {
+      "german": "Rotkäppchen",
+      "english": "Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "trug",
+      "english": "carried",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lange,",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "bis",
+      "english": "until",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "große",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Trog",
+      "english": "trough",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ganz",
+      "english": "completely",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "voll",
+      "english": "full",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "war.",
+      "english": "was",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#14",
+    "segmentIndex": 14,
+    "germanText": "Da stieg der Geruch von den Würsten dem Wolf in die Nase,",
+    "englishTranslation": "Then the smell of the sausages came up into the wolf's nose,",
+    "startTime": 0,
+    "endTime": 3288,
+    "words": [
+     {
+      "german": "Da",
+      "english": "then",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "stieg",
+      "english": "rose",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "der",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Geruch",
+      "english": "smell",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "von",
+      "english": "of",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Würsten",
+      "english": "sausages",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "dem",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Wolf",
+      "english": "wolf",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "die",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Nase,",
+      "english": "nose",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#15",
+    "segmentIndex": 15,
+    "germanText": "er schnupperte und guckte hinab, endlich machte er den Hals so lang,",
+    "englishTranslation": "he sniffed and looked down, and finally he stretched his neck so long,",
+    "startTime": 0,
+    "endTime": 4008,
+    "words": [
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "schnupperte",
+      "english": "sniffed",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "guckte",
+      "english": "looked",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinab,",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "endlich",
+      "english": "finally",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "machte",
+      "english": "made",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Hals",
+      "english": "neck",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "lang,",
+      "english": "long",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#16",
+    "segmentIndex": 16,
+    "germanText": "dass er sich nicht mehr halten konnte, und anfing zu rutschen:",
+    "englishTranslation": "that he could no longer hold on, and began to slip:",
+    "startTime": 0,
+    "endTime": 3384,
+    "words": [
+     {
+      "german": "dass",
+      "english": "that",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "sich",
+      "english": "himself",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nicht",
+      "english": "not",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "mehr",
+      "english": "any longer",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "halten",
+      "english": "hold",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "konnte,",
+      "english": "could",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "anfing",
+      "english": "began",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rutschen:",
+      "english": "slip",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#17",
+    "segmentIndex": 17,
+    "germanText": "so rutschte er vom Dach herab, gerade in den großen Trog hinein und ertrank.",
+    "englishTranslation": "so he slipped down from the roof, right into the large trough and drowned.",
+    "startTime": 0,
+    "endTime": 4464,
+    "words": [
+     {
+      "german": "so",
+      "english": "so",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "rutschte",
+      "english": "slipped",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "er",
+      "english": "he",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "vom",
+      "english": "from the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Dach",
+      "english": "roof",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "herab,",
+      "english": "down",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "gerade",
+      "english": "right",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "in",
+      "english": "into",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "den",
+      "english": "the",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "großen",
+      "english": "large",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Trog",
+      "english": "trough",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "hinein",
+      "english": "in",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ertrank.",
+      "english": "drowned",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   },
+   {
+    "pk": "CONTENT#grimm-rotkaeppchen-06",
+    "sk": "SEG#18",
+    "segmentIndex": 18,
+    "germanText": "Rotkäppchen aber ging fröhlich nach Haus, und tat ihm niemand etwas zu Leid.",
+    "englishTranslation": "But Little Red Riding Hood went merrily home, and no one ever did her any harm.",
+    "startTime": 0,
+    "endTime": 4416,
+    "words": [
+     {
+      "german": "Rotkäppchen",
+      "english": "Little Red Riding Hood",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "aber",
+      "english": "however",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ging",
+      "english": "went",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "fröhlich",
+      "english": "cheerfully",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "nach",
+      "english": "toward",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Haus,",
+      "english": "home",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "und",
+      "english": "and",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "tat",
+      "english": "did",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "ihm",
+      "english": "him",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "niemand",
+      "english": "nobody",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "etwas",
+      "english": "anything",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "zu",
+      "english": "to",
+      "startTime": 0,
+      "endTime": 0
+     },
+     {
+      "german": "Leid.",
+      "english": "harm",
+      "startTime": 0,
+      "endTime": 0
+     }
+    ]
+   }
+  ]
+ }
+]
