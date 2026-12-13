@@ -156,7 +156,7 @@ export class APIStack extends cdk.Stack {
     // Shared Lambda defaults
     const lambdaDefaults = {
       runtime: lambda.Runtime.NODEJS_20_X,
-      memorySize: 1024,
+      memorySize: Number(this.node.tryGetContext("lambdaMemoryMb") ?? 1024),
       architecture: lambda.Architecture.ARM_64,
       timeout: cdk.Duration.seconds(30),
       environment: sharedEnvironment,

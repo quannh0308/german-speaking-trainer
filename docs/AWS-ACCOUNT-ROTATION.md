@@ -8,19 +8,21 @@ When the burner AWS account expires, follow these steps to migrate to a new one.
 
 | Field | Value |
 |-------|-------|
-| Date | 2026-12-07 |
-| Old account | `378356707899` (expired; never exported, restored from the 2026-06-13 export of `097279985859`) |
-| New account | `191370195218` (AWS profile `gst-191370195218`) |
-| Cognito pool | `us-east-1_9Z1miPIVi` |
-| App client | `1ardg9caltbe84racfcdhivjl8` |
-| API Gateway | `https://gzv2ycqzbk.execute-api.us-east-1.amazonaws.com/prod` |
-| CloudFront | `https://d2fsiurkgkci2p.cloudfront.net` |
-| Website bucket | `germantrainer-frontend-websitebucket75c24d94-zwibadxh6wml` |
-| Distribution ID | `E28QBIMZQKX8B0` |
-| Bedrock model | `us.anthropic.claude-haiku-4-5-20251001-v1:0` |
+| Date | 2026-12-13 |
+| Old account | `191370195218` (exported to git in `e38299e5` before the move) |
+| New account | `945304529654` (AWS profile `gst-945304529654`) |
+| Cognito pool | `us-east-1_HETNC43PC` |
+| App client | `4etpfqp9cf4q2ughuoqbcr3r15` |
+| API Gateway | `https://lgks6n6uj7.execute-api.us-east-1.amazonaws.com/prod` |
+| CloudFront | `https://d15yf0mg6h79t1.cloudfront.net` |
+| Website bucket | `germantrainer-frontend-websitebucket75c24d94-amlbzexapfpq` |
+| Distribution ID | `E2KZNVY06TFZUM` |
+| Bedrock models | `us.anthropic.claude-haiku-4-5-20251001-v1:0`; grammar reviews `us.anthropic.claude-sonnet-5-5` |
+| Scoring image | `german-trainer-scoring:e38299e5` (sound-level scorer `phoneme-v1`) |
+| Lambda memory | deployed with `-c lambdaMemoryMb=512` (fresh-account limit, see Known Gotchas) |
 | Region | `us-east-1` (pinned in `bin/app.ts`) |
 | Login | `papa` / `papa00` (also mama/nami/sumo) |
-| Data volume | Content 5839 · Scores 203 · Exercises 202 · Translations 333 · Drills 457 · 250 recordings · 202 audio-cache · 1060 media |
+| Data volume | Content 11008 · Scores 266 · Exercises 202 · Translations 370 · Drills 1379 · 350 recordings · 256 audio-cache · 13228 media |
 
 ## Pre-flight Checklist (verify ALL before calling it "done")
 
@@ -97,6 +99,7 @@ bash build-and-push.sh <NEW_ACCOUNT_ID> us-east-1   # Whisper image, 5-10 min; p
 ```bash
 cd packages/infrastructure
 AWS_REGION=us-east-1 npx cdk deploy --all -c scoringImageTag=<GIT_TAG from Step 4> --require-approval never
+# Fresh account: Lambda allows only 512 MB at first, so add -c lambdaMemoryMb=512 (see Known Gotchas)
 # Or one at a time (dashboard parser prefers single clean commands):
 #   AWS_REGION=us-east-1 npx cdk deploy GermanTrainer-Storage --require-approval never
 #   ... Auth, AI, API, Frontend, Scoring (Scoring endpoint takes ~10 min)
@@ -224,5 +227,7 @@ Update the **Last Migration** table at the top of this file with the new account
 | **Bedrock AccessDenied on a fresh account, correct model id** | Model access not granted (Anthropic use-case form) or legacy model refused | Step 5b: request access, or switch `BEDROCK_MODEL_ID` to a model the account can call |
 | **Scores look too generous when SageMaker is down** | Bedrock path compares Transcribe text only; Transcribe auto-corrects mispronounced words | Deploy the Scoring stack; treat `transcribe-*` scores as rough |
 | S3 bucket / Cognito domain "already exists" | Old account still owns the name | Bucket names + domain prefix include account ID suffix (already set) |
+| **API stack fails: `MemorySize ... less than or equal to 512`** | A fresh account caps Lambda memory at 512 MB and concurrency at 5 (seen 2026-12-13) | Deploy with `-c lambdaMemoryMb=512`. Ask for concurrency 1000: `aws service-quotas request-service-quota-increase --service-code lambda --quota-code L-B99A9384 --desired-value 1000`. Redeploy without the flag once `aws lambda get-account-settings` shows the higher limit |
+| **Streak / XP show 0 on the first visit to the new site** | Streak and XP are kept in the cloud and copied into the new site's browser storage on the first load | Reload the page once. The Scores dashboard is right at once |
 | SageMaker stack fails | Docker image not in new ECR | Build & push first (Step 4) |
 | Scoring spins forever after an image change | SageMaker never re-pulls a tag; or gunicorn `--preload` deadlocks torch after fork | Deploy with `-c scoringImageTag=<git tag>` (new model name); never add `--preload` |
