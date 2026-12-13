@@ -88,6 +88,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T18:10:56.596Z"
+    },
+    "exampleUsage": {
+      "S": "Der Pilot rief: 'Kurs auf den Hafen!' (The pilot called out: 'Heading for the harbor!')"
+    },
+    "ipa": {
+      "S": "/kʊɐ̯s/"
+    },
+    "partOfSpeech": {
+      "S": "noun; interjection"
+    },
+    "pk": {
+      "S": "kurs!"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Kurs!"
+    },
+    "translation": {
+      "S": "course! / heading!"
+    },
+    "ttl": {
+      "N": "1799777456"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T19:05:22.812Z"
     },
     "exampleUsage": {
@@ -275,6 +304,35 @@
     },
     "ttl": {
       "N": "1781815433"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:15:19.748Z"
+    },
+    "exampleUsage": {
+      "S": "Pflanzen produzieren Sauerstoff durch Photosynthese."
+    },
+    "ipa": {
+      "S": "ˈzaʊ̯ɐʃtɔf"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sauerstoff."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Sauerstoff."
+    },
+    "translation": {
+      "S": "oxygen"
+    },
+    "ttl": {
+      "N": "1799774119"
     }
   },
   {
@@ -612,6 +670,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T17:14:44.335Z"
+    },
+    "exampleUsage": {
+      "S": "Ich komme aus Deutschland."
+    },
+    "ipa": {
+      "S": "aʊ̯s"
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "aus"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "aus"
+    },
+    "translation": {
+      "S": "out of, from, made of"
+    },
+    "ttl": {
+      "N": "1799774084"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-17T22:10:35.440Z"
     },
     "exampleUsage": {
@@ -773,6 +860,64 @@
     },
     "ttl": {
       "N": "1781548739"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T19:01:08.400Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch liegt zwischen den beiden Stühlen."
+    },
+    "ipa": {
+      "S": "[ˈtsvɪʃən]"
+    },
+    "partOfSpeech": {
+      "S": "preposition"
+    },
+    "pk": {
+      "S": "zwischen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zwischen"
+    },
+    "translation": {
+      "S": "between"
+    },
+    "ttl": {
+      "N": "1799780468"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T16:00:17.179Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist genau das, was ich brauche."
+    },
+    "ipa": {
+      "S": "ɡəˈnaʊ̯"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "genau"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "genau"
+    },
+    "translation": {
+      "S": "exactly"
+    },
+    "ttl": {
+      "N": "1799769617"
     }
   },
   {
@@ -2184,6 +2329,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T17:29:32.606Z"
+    },
+    "exampleUsage": {
+      "S": "Alles ist in Ordnung."
+    },
+    "ipa": {
+      "S": "ˈaləs"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "alles"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "alles"
+    },
+    "translation": {
+      "S": "everything"
+    },
+    "ttl": {
+      "N": "1799774972"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-02T21:13:42.850Z"
     },
     "exampleUsage": {
@@ -2293,6 +2467,35 @@
     },
     "ttl": {
       "N": "1781466089"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T18:06:04.297Z"
+    },
+    "exampleUsage": {
+      "S": "Welche Farbe magst du am liebsten?"
+    },
+    "ipa": {
+      "S": "ˈvɛlçə"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "welche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Welche"
+    },
+    "translation": {
+      "S": "which"
+    },
+    "ttl": {
+      "N": "1799777164"
     }
   },
   {
@@ -2714,6 +2917,61 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T17:17:14.259Z"
+    },
+    "exampleUsage": {
+      "S": "Die Wärme der Sonne tat mir gut."
+    },
+    "ipa": {
+      "S": "[ˈvɛʁmə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wärme."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wärme."
+    },
+    "translation": {
+      "S": "warmth; heat"
+    },
+    "ttl": {
+      "N": "1799774234"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:28:11.839Z"
+    },
+    "ipa": {
+      "S": "ˈkɔstət"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "kostet"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "kostet"
+    },
+    "translation": {
+      "S": "costs"
+    },
+    "ttl": {
+      "N": "1799774891"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T05:38:06.168Z"
     },
     "exampleUsage": {
@@ -2794,6 +3052,35 @@
     },
     "ttl": {
       "N": "1781814382"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:51:47.321Z"
+    },
+    "exampleUsage": {
+      "S": "Möchtest du Kaffee mit Milch?"
+    },
+    "ipa": {
+      "S": "[mɪlç]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "milch?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Milch?"
+    },
+    "translation": {
+      "S": "milk?"
+    },
+    "ttl": {
+      "N": "1799776307"
     }
   },
   {
@@ -3102,6 +3389,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T18:07:44.075Z"
+    },
+    "exampleUsage": {
+      "S": "Ich spreche Deutsch und Englisch."
+    },
+    "ipa": {
+      "S": "[ˈʃpʁɛçə]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "spreche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "spreche"
+    },
+    "translation": {
+      "S": "speak"
+    },
+    "ttl": {
+      "N": "1799777264"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T11:04:38.371Z"
     },
     "exampleUsage": {
@@ -3124,6 +3440,35 @@
     },
     "ttl": {
       "N": "1781521478"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:14:41.844Z"
+    },
+    "exampleUsage": {
+      "S": "Ich trinke ein Glas Wasser."
+    },
+    "ipa": {
+      "S": "[ˈvasɐ]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wasser"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wasser"
+    },
+    "translation": {
+      "S": "water"
+    },
+    "ttl": {
+      "N": "1799774081"
     }
   },
   {
@@ -3493,6 +3838,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T17:21:15.394Z"
+    },
+    "exampleUsage": {
+      "S": "Alle Lebewesen auf der Erde benötigen Wasser zum Überleben."
+    },
+    "ipa": {
+      "S": "ˈleːbəvɛzən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "lebewesen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Lebewesen."
+    },
+    "translation": {
+      "S": "living being; creature; organism"
+    },
+    "ttl": {
+      "N": "1799774475"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-19T21:37:17.436Z"
     },
     "exampleUsage": {
@@ -3683,6 +4057,35 @@
     },
     "ttl": {
       "N": "1781549446"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:19:38.462Z"
+    },
+    "exampleUsage": {
+      "S": "Die Pflanze wächst schnell in der Sonne."
+    },
+    "ipa": {
+      "S": "[ˈvaksən]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "wachsen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wachsen."
+    },
+    "translation": {
+      "S": "to grow"
+    },
+    "ttl": {
+      "N": "1799774378"
     }
   },
   {
@@ -4234,6 +4637,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T19:05:01.710Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist ein altes Haus."
+    },
+    "ipa": {
+      "S": "[alt]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "alt."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "alt."
+    },
+    "translation": {
+      "S": "old"
+    },
+    "ttl": {
+      "N": "1799780701"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T11:00:47.978Z"
     },
     "exampleUsage": {
@@ -4683,6 +5115,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T16:00:17.331Z"
+    },
+    "exampleUsage": {
+      "S": "Dieses Jahr ist sehr wichtig für mich."
+    },
+    "ipa": {
+      "S": "/jaːɐ̯/"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "jahr"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Jahr"
+    },
+    "translation": {
+      "S": "year"
+    },
+    "ttl": {
+      "N": "1799769617"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-07T20:37:31.001Z"
     },
     "exampleUsage": {
@@ -5042,6 +5503,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T16:01:11.883Z"
+    },
+    "exampleUsage": {
+      "S": "In unserer Schule wurde ein neuer Corona-Fall gemeldet."
+    },
+    "ipa": {
+      "S": "koˈroːnaˌfal"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "corona-fall"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Corona-Fall"
+    },
+    "translation": {
+      "S": "corona case"
+    },
+    "ttl": {
+      "N": "1799769671"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-07T20:22:15.513Z"
     },
     "exampleUsage": {
@@ -5239,6 +5729,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T17:29:07.696Z"
+    },
+    "exampleUsage": {
+      "S": "Ich kaufe jeden Morgen frisches Brot beim Bäcker."
+    },
+    "ipa": {
+      "S": "[broːt]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "brot"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Brot"
+    },
+    "translation": {
+      "S": "bread"
+    },
+    "ttl": {
+      "N": "1799774947"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-23T06:55:34.616Z"
     },
     "exampleUsage": {
@@ -5264,6 +5783,35 @@
     },
     "ttl": {
       "N": "1782111334"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:58:11.663Z"
+    },
+    "exampleUsage": {
+      "S": "Auf Wiedersehen! Bis bald!"
+    },
+    "ipa": {
+      "S": "[ˈviːdɐˌzeːən]"
+    },
+    "partOfSpeech": {
+      "S": "interjection"
+    },
+    "pk": {
+      "S": "wiedersehen!"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wiedersehen!"
+    },
+    "translation": {
+      "S": "Goodbye! / See you again!"
+    },
+    "ttl": {
+      "N": "1799776691"
     }
   },
   {
@@ -5429,6 +5977,35 @@
     },
     "ttl": {
       "N": "1781814214"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:21:21.430Z"
+    },
+    "exampleUsage": {
+      "S": "Die Pflanzen in meinem Garten wachsen sehr schnell."
+    },
+    "ipa": {
+      "S": "[ˈp͡flants̚n̩]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "pflanzen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Pflanzen"
+    },
+    "translation": {
+      "S": "plants"
+    },
+    "ttl": {
+      "N": "1799774481"
     }
   },
   {
@@ -5830,6 +6407,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T16:01:35.753Z"
+    },
+    "exampleUsage": {
+      "S": "Die Regierung hat neue Einschränkungen für Reisen angekündigt."
+    },
+    "ipa": {
+      "S": "[ˈaɪnʃʁɛŋkʊŋən]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "einschränkungen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Einschränkungen"
+    },
+    "translation": {
+      "S": "restrictions, limitations, constraints"
+    },
+    "ttl": {
+      "N": "1799769695"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-17T16:38:14.455Z"
     },
     "exampleUsage": {
@@ -6221,6 +6827,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T17:14:43.042Z"
+    },
+    "exampleUsage": {
+      "S": "Das Team besteht aus fünf Mitgliedern."
+    },
+    "ipa": {
+      "S": "bəˈʃtɛt"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "besteht"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "besteht"
+    },
+    "translation": {
+      "S": "consists of, exists, persists"
+    },
+    "ttl": {
+      "N": "1799774083"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-17T16:36:34.954Z"
     },
     "exampleUsage": {
@@ -6379,6 +7014,35 @@
     },
     "ttl": {
       "N": "1782769910"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T16:01:45.134Z"
+    },
+    "exampleUsage": {
+      "S": "Wir geben unserem Hund ein Leckerli."
+    },
+    "ipa": {
+      "S": "ˈʊnzəʁəm"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "unserem"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "unserem"
+    },
+    "translation": {
+      "S": "our (dative)"
+    },
+    "ttl": {
+      "N": "1799769705"
     }
   },
   {
@@ -6657,6 +7321,35 @@
     },
     "ttl": {
       "N": "1783424801"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:14:45.369Z"
+    },
+    "exampleUsage": {
+      "S": "Wasserstoff ist ein wichtiges Element in der Chemie."
+    },
+    "ipa": {
+      "S": "ˈvasɐʃtɔf"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "wasserstoff"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Wasserstoff"
+    },
+    "translation": {
+      "S": "hydrogen"
+    },
+    "ttl": {
+      "N": "1799774085"
     }
   },
   {
@@ -7347,6 +8040,64 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T19:02:55.062Z"
+    },
+    "exampleUsage": {
+      "S": "Das ist mein fünften Besuch in dieser Stadt."
+    },
+    "ipa": {
+      "S": "ˈfʏŋftən"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "fünften"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "fünften"
+    },
+    "translation": {
+      "S": "fifth"
+    },
+    "ttl": {
+      "N": "1799780575"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T16:00:17.501Z"
+    },
+    "exampleUsage": {
+      "S": "Ich gebe einem Kind ein Buch."
+    },
+    "ipa": {
+      "S": "[ˈaɪ̯nəm]"
+    },
+    "partOfSpeech": {
+      "S": "article/pronoun"
+    },
+    "pk": {
+      "S": "einem"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "einem"
+    },
+    "translation": {
+      "S": "to a, to one (dative singular)"
+    },
+    "ttl": {
+      "N": "1799769617"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-07T20:22:47.604Z"
     },
     "exampleUsage": {
@@ -7955,6 +8706,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T17:17:25.748Z"
+    },
+    "exampleUsage": {
+      "S": "Die Sonne scheint heute sehr hell."
+    },
+    "ipa": {
+      "S": "ˈzɔnə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sonne"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Sonne"
+    },
+    "translation": {
+      "S": "sun"
+    },
+    "ttl": {
+      "N": "1799774245"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-07T20:13:16.917Z"
     },
     "exampleUsage": {
@@ -8006,6 +8786,35 @@
     },
     "ttl": {
       "N": "1781502020"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T16:02:05.146Z"
+    },
+    "exampleUsage": {
+      "S": "Ich muss heute arbeiten."
+    },
+    "ipa": {
+      "S": "[ˈmʏsən]"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "müssen,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "müssen,"
+    },
+    "translation": {
+      "S": "must, have to, need to"
+    },
+    "ttl": {
+      "N": "1799769725"
     }
   },
   {
@@ -8378,6 +9187,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-13T16:00:17.325Z"
+    },
+    "exampleUsage": {
+      "S": "Das Buch wurde gestern gelesen."
+    },
+    "ipa": {
+      "S": "ˈvʊʁdə"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "wurde"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wurde"
+    },
+    "translation": {
+      "S": "was (past tense of 'to be')"
+    },
+    "ttl": {
+      "N": "1799769617"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-07T11:49:39.990Z"
     },
     "exampleUsage": {
@@ -8623,6 +9461,93 @@
     },
     "ttl": {
       "N": "1781819776"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:31:51.860Z"
+    },
+    "exampleUsage": {
+      "S": "Die künstliche Intelligenz entwickelt sich schnell."
+    },
+    "ipa": {
+      "S": "ˈkʏnstlɪçə"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "künstliche"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Künstliche"
+    },
+    "translation": {
+      "S": "artificial"
+    },
+    "ttl": {
+      "N": "1799775111"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T17:20:47.885Z"
+    },
+    "exampleUsage": {
+      "S": "Die Erde dreht sich um die Sonne."
+    },
+    "ipa": {
+      "S": "ˈɛɐ̯də"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "erde"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Erde"
+    },
+    "translation": {
+      "S": "earth"
+    },
+    "ttl": {
+      "N": "1799774447"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-13T18:06:21.131Z"
+    },
+    "exampleUsage": {
+      "S": "Sie spricht viele Sprachen fließend."
+    },
+    "ipa": {
+      "S": "ˈʃpʁaːxən"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "sprachen"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Sprachen"
+    },
+    "translation": {
+      "S": "languages"
+    },
+    "ttl": {
+      "N": "1799777181"
     }
   },
   {
