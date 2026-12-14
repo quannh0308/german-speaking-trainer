@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState, useCallback } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
+import { CONTENT_FILTERS_KEY, useRememberedQuery } from '../hooks/useRememberedQuery';
 import { filtersFromQuery, filtersToQuery } from '@german-trainer/shared';
 import type { ContentFacets, ContentFilters, ContentItem, ContentProgress } from '@german-trainer/shared';
 import ContentCard from '../components/ContentCard';
@@ -14,14 +15,13 @@ const PAGE_SIZE = 20;
 
 function ContentBrowser() {
   const navigate = useNavigate();
-  const [searchParams, setSearchParams] = useSearchParams();
-  const queryKey = searchParams.toString();
+  const { queryKey, setQuery } = useRememberedQuery(CONTENT_FILTERS_KEY);
   const filters = useMemo(() => filtersFromQuery(new URLSearchParams(queryKey)), [queryKey]);
   const page = Number.isInteger(filters.page) && filters.page! > 0 ? filters.page! : 1;
 
   const setFilters = useCallback(
-    (next: ContentFilters) => setSearchParams(filtersToQuery({ ...next, groupSeries: undefined, pageSize: undefined })),
-    [setSearchParams],
+    (next: ContentFilters) => setQuery(filtersToQuery({ ...next, groupSeries: undefined, pageSize: undefined })),
+    [setQuery],
   );
   const setPage = (p: number) => setFilters({ ...filters, page: p });
 
