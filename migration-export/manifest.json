@@ -7,16 +7,16 @@
       "sha256": "01d34b5d36414578a22514dd6058ed07730a662ea956117da2601a8bc1c1e392"
     },
     "GermanTrainer-Storage-Scores": {
-      "count": 266,
-      "sha256": "e055e71ebb661791bd099fe8be9d81a9fca739ba31badf14be4d14f44988a2d6"
+      "count": 270,
+      "sha256": "da949f5ae98ecbb8d25a98109260200f7758eba069ed0a23299ec29bab2805e0"
     },
     "GermanTrainer-Storage-Exercises": {
       "count": 202,
       "sha256": "dc2b4a64c9eb37f28bbce481d0476d49df316a9b3b7bb5233948d3113c7e6df4"
     },
     "GermanTrainer-Storage-Translations": {
-      "count": 370,
-      "sha256": "f2f5b7cb7be2eae5edefd9f83c03bb79ac74ebf0f1d7597c82f6dcf67c12bd67"
+      "count": 373,
+      "sha256": "86cf8eb6a902cfd75d775b0810222902ff69073c89784747499f6159ad27c59e"
     },
     "GermanTrainer-Storage-Drills": {
       "count": 1379,
@@ -51,8 +51,8 @@
       "bytes": 30106171
     },
     "germantrainer-v2-audio-cache-191370195218": {
-      "objects": 256,
-      "bytes": 1489136
+      "objects": 260,
+      "bytes": 1510624
     },
     "germantrainer-v2-sync-191370195218": {
       "objects": 0,

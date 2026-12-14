@@ -215963,6 +215963,32 @@
   },
   {
     "contentId": {
+      "S": "gen-a1-familie-d89ac7"
+    },
+    "createdAt": {
+      "S": "2026-12-14T07:04:39.522Z"
+    },
+    "pk": {
+      "S": "SESSION#9a28168a-3114-49c0-8efa-29a0ee40b3d9"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "9a28168a-3114-49c0-8efa-29a0ee40b3d9"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "easy-technology-d3a064dc"
     },
     "createdAt": {
@@ -216982,6 +217008,32 @@
     }
   },
   {
+    "contentId": {
+      "S": "dai-beg-473ea7"
+    },
+    "createdAt": {
+      "S": "2026-12-14T07:01:36.061Z"
+    },
+    "pk": {
+      "S": "SESSION#e800b955-ee52-458d-b242-40b91e8cf69e"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "e800b955-ee52-458d-b242-40b91e8cf69e"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
     "completedAt": {
       "S": "2026-06-08T22:07:47.963Z"
     },
@@ -217890,23 +217942,19 @@
     "data": {
       "M": {
         "current": {
-          "N": "1"
+          "N": "0"
         },
         "history": {
-          "L": [
-            {
-              "S": "2026-12-13"
-            }
-          ]
+          "L": []
         },
         "lastActiveDate": {
-          "S": "2026-12-13"
+          "S": "2026-12-08"
         },
         "longest": {
-          "N": "1"
+          "N": "0"
         },
         "todayCount": {
-          "N": "5"
+          "N": "2"
         }
       }
     },
@@ -217917,7 +217965,7 @@
       "S": "STATE#streak"
     },
     "updatedAt": {
-      "S": "2026-12-13T18:12:02.998Z"
+      "S": "2026-12-14T16:17:42.009Z"
     }
   },
   {
@@ -217948,7 +217996,7 @@
       "S": "STATE#theme"
     },
     "updatedAt": {
-      "S": "2026-12-08T11:11:36.876Z"
+      "S": "2026-12-13T21:50:04.490Z"
     }
   },
   {
@@ -220264,7 +220312,7 @@
       "S": "STATE#vocabulary"
     },
     "updatedAt": {
-      "S": "2026-12-13T19:04:35.346Z"
+      "S": "2026-12-14T07:19:25.285Z"
     }
   },
   {
@@ -268068,6 +268116,32 @@
     },
     "sessionId": {
       "S": "81327b15-4319-4a3e-83f3-9a2787df1d4d"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
+      "S": "gen-a1-restaurant-78b587"
+    },
+    "createdAt": {
+      "S": "2026-12-14T07:13:35.697Z"
+    },
+    "pk": {
+      "S": "SESSION#b7c10084-1a58-4765-b30e-8d0e26418345"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "b7c10084-1a58-4765-b30e-8d0e26418345"
     },
     "sk": {
       "S": "META"
@@ -377559,6 +377633,32 @@
     },
     "sessionId": {
       "S": "54d0ebf8-0d72-4e96-93f8-1274a57fcd09"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
+      "S": "v4-greetings-fdcaf6d6"
+    },
+    "createdAt": {
+      "S": "2026-12-14T07:03:12.806Z"
+    },
+    "pk": {
+      "S": "SESSION#0d486d52-274c-43a2-a3a3-581f4f099f4d"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "0d486d52-274c-43a2-a3a3-581f4f099f4d"
     },
     "sk": {
       "S": "META"

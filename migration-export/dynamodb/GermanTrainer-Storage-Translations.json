@@ -227,6 +227,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-14T07:18:27.225Z"
+    },
+    "exampleUsage": {
+      "S": "Die Person sitzt im Café."
+    },
+    "ipa": {
+      "S": "pɛɐ̯ˈzoːn"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "person,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Person,"
+    },
+    "translation": {
+      "S": "person"
+    },
+    "ttl": {
+      "N": "1799824707"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T05:39:51.177Z"
     },
     "exampleUsage": {
@@ -2888,6 +2917,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-14T07:19:36.298Z"
+    },
+    "exampleUsage": {
+      "S": "Komm zurück! (Come back!)"
+    },
+    "ipa": {
+      "S": "tsuˈʁʏk"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "zurück."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "zurück."
+    },
+    "translation": {
+      "S": "back"
+    },
+    "ttl": {
+      "N": "1799824776"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-19T20:55:57.968Z"
     },
     "exampleUsage": {
@@ -3469,6 +3527,35 @@
     },
     "ttl": {
       "N": "1799774081"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-14T07:03:26.095Z"
+    },
+    "exampleUsage": {
+      "S": "Der Kellner brachte uns die Speisekarte."
+    },
+    "ipa": {
+      "S": "ˈʃpaɪ̯zəˌkaʁtə"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "speisekarte"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Speisekarte"
+    },
+    "translation": {
+      "S": "menu"
+    },
+    "ttl": {
+      "N": "1799823806"
     }
   },
   {
