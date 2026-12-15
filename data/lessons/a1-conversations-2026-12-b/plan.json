@@ -1,0 +1,899 @@
+[
+ {
+  "id": "gen-a1-bank-e757f8",
+  "title": "Auf der Bank (Sie)",
+  "englishTitle": "At the Bank (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer wants to open a bank account. The bank clerk asks for the passport and address, explains the bank card and when it comes by post.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Keller",
+    "role": "a bank clerk",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Popescu",
+    "role": "a customer, new in the city",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-friseur-7f495f",
+  "title": "Beim Friseur (Sie)",
+  "englishTitle": "At the Hairdresser (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer has an appointment at the hairdresser. The hairdresser asks how short, if he wants his hair washed, and says the price at the end.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Albrecht",
+    "role": "a hairdresser",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Brandt",
+    "role": "a customer",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-tierarzt-c61213",
+  "title": "Beim Tierarzt (Sie)",
+  "englishTitle": "At the Vet (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A woman brings her cat to the vet because it does not eat. The vet asks how old the cat is and since when, examines it and gives tablets for one week.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Sommer",
+    "role": "a cat owner",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Doktor Meier",
+    "role": "a vet",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-wohnungsbesichtigung-59c323",
+  "title": "Die Wohnungsbesichtigung (Sie)",
+  "englishTitle": "Viewing a Flat (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A landlady shows a young man a flat: two rooms, kitchen, bathroom, balcony. He asks about the rent, the floor and when he can move in.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Vogel",
+    "role": "the landlady",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Demir",
+    "role": "a young man looking for a flat",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-nachbar-paket-709bf7",
+  "title": "Ein Paket für den Nachbarn (Sie)",
+  "englishTitle": "A Parcel for the Neighbour (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A neighbour rings the doorbell because the postman left a parcel for him with her. They introduce themselves and she gives him the parcel.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Hoffmann",
+    "role": "a neighbour",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Krüger",
+    "role": "a neighbour who just moved in",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-kind-krank-eec81a",
+  "title": "Mein Kind ist krank (Sie)",
+  "englishTitle": "My Child Is Sick (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A father calls the school secretary in the morning: his daughter is sick and cannot come to school today. The secretary asks for the name and class and wishes her get well soon.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Lorenz",
+    "role": "a school secretary",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Nowak",
+    "role": "a father",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-elterngespraech-7e5025",
+  "title": "Das Elterngespräch (Sie)",
+  "englishTitle": "The Parent-Teacher Meeting (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A mother talks to her son's teacher at a parents' evening. The teacher says he is good in maths, must read more in German, and is nice with the other children.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Yilmaz",
+    "role": "a mother",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Schulz",
+    "role": "a class teacher",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-vorstellungsgespraech-2ebe45",
+  "title": "Das Vorstellungsgespräch (Sie)",
+  "englishTitle": "The Job Interview (formal)",
+  "topic": "conversations",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A simple job interview for a job in a supermarket. The manager asks about her experience, languages and working hours; she asks about the start date. Use Perfekt for past jobs.",
+  "format": "dialog",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Costa",
+    "role": "an applicant",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Weber",
+    "role": "a supermarket manager",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-kantine-ea9d31",
+  "title": "Mittagessen in der Kantine (du)",
+  "englishTitle": "Lunch in the Canteen (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two colleagues have lunch in the canteen. They choose between pasta and fish, talk about the food and about the afternoon meeting.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Julia",
+    "role": "an office colleague",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Tobias",
+    "role": "an office colleague",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-fundbuero-e61ed8",
+  "title": "Im Fundbüro (Sie)",
+  "englishTitle": "At the Lost and Found (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A woman lost her black bag on the bus yesterday. The man at the lost-and-found office asks what is in it and what colour it is, and finds it.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Richter",
+    "role": "a woman who lost her bag",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Hahn",
+    "role": "a clerk at the lost-and-found office",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-tisch-reservieren-11f5bd",
+  "title": "Einen Tisch reservieren (Sie)",
+  "englishTitle": "Booking a Table (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A man calls a restaurant to book a table for four people on Friday evening at seven. The waitress asks for his name and phone number, said digit by digit.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Berger",
+    "role": "a waitress on the phone",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Kaya",
+    "role": "a caller",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-sportverein-98a43a",
+  "title": "Im Sportverein (du)",
+  "englishTitle": "At the Sports Club (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A young woman wants to join a football club. The trainer tells her the training days and times and what she needs to bring.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Mia",
+    "role": "a young woman, about twenty",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Jonas",
+    "role": "a football trainer, about thirty",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-bibliothek-11af7f",
+  "title": "In der Bibliothek (Sie)",
+  "englishTitle": "At the Library (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A man wants a library card. The librarian explains how many books he can borrow, for how long, and where the German books for learners are.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Kraus",
+    "role": "a librarian",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Ali",
+    "role": "a new reader",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-autowerkstatt-bef223",
+  "title": "In der Autowerkstatt (Sie)",
+  "englishTitle": "At the Car Garage (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A woman brings her car to the garage because a light does not work and the car is loud. The mechanic says what he must do, how long it takes and what it costs.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Schuster",
+    "role": "a car owner",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Franke",
+    "role": "a mechanic",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-kita-abholen-70cabb",
+  "title": "Abholen im Kindergarten (du/Sie)",
+  "englishTitle": "Pick-up at Kindergarten (child and adult)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A child waits at kindergarten. The kindergarten teacher talks with him: what he played today, what he ate, and that his mother comes soon.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du/Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Engel",
+    "role": "a kindergarten teacher",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Max",
+    "role": "a boy, five years old",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-klempner-b9b4a3",
+  "title": "Der Wasserhahn tropft (Sie)",
+  "englishTitle": "The Tap Is Dripping (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A tenant calls the caretaker because the tap in the kitchen drips and the heating in the bathroom is cold. The caretaker comes on Thursday morning.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Jung",
+    "role": "a tenant",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Peters",
+    "role": "the building caretaker",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-busfahrer-06351e",
+  "title": "Fährt dieser Bus zum Rathaus? (Sie)",
+  "englishTitle": "Does This Bus Go to the Town Hall? (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A woman asks the bus driver if the bus goes to the town hall, buys a ticket from him and asks where she must get off.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Wolf",
+    "role": "a passenger",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Baumann",
+    "role": "a bus driver",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-taxi-e69cc5",
+  "title": "Im Taxi (Sie)",
+  "englishTitle": "In the Taxi (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A passenger takes a taxi to the airport. They talk about the time, the traffic and the price, and she pays and gets a receipt.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Martin",
+    "role": "a passenger",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Aydin",
+    "role": "a taxi driver",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-kino-402b0e",
+  "title": "Gehen wir ins Kino? (du)",
+  "englishTitle": "Shall We Go to the Cinema? (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "Two friends plan to see a film tonight: which film, what time, where they meet, and who buys the popcorn.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Lena",
+    "role": "a friend",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Paul",
+    "role": "a friend",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-metzgerei-edb8b3",
+  "title": "In der Metzgerei (Sie)",
+  "englishTitle": "At the Butcher's (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A customer buys sausages, minced meat and cheese at the butcher's. She asks for quantities in grams and pays in cash.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Graf",
+    "role": "a customer",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Pohl",
+    "role": "a butcher",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-zahnarzt-a362ad",
+  "title": "Beim Zahnarzt (Sie)",
+  "englishTitle": "At the Dentist (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A patient has toothache since Monday. The dentist asks where it hurts, looks at the tooth, says it needs a small filling and gives him a new appointment.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Haas",
+    "role": "a dentist",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Neumann",
+    "role": "a patient",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-krankenhaus-besuch-266e8c",
+  "title": "Besuch im Krankenhaus (du)",
+  "englishTitle": "A Visit to the Hospital (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A man visits his friend in hospital after a small operation on her leg. He brings flowers, asks how she is, and asks when she can go home.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Anna",
+    "role": "a patient in hospital",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Felix",
+    "role": "her friend",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-sprachkurs-f3d61c",
+  "title": "Anmeldung zum Deutschkurs (Sie)",
+  "englishTitle": "Signing Up for a German Course (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A man signs up for a German course at a language school. The secretary asks his name, address and level, and tells him the days, the room and the price.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Fischer",
+    "role": "a secretary at a language school",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Tran",
+    "role": "a new student",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-handyladen-75b314",
+  "title": "Ein Ladekabel kaufen (Sie)",
+  "englishTitle": "Buying a Charging Cable (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "In an electronics shop a customer needs a charging cable for his phone. The saleswoman asks which phone he has, shows two cables and their prices.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Arnold",
+    "role": "a saleswoman",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Moreno",
+    "role": "a customer",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-eisdiele-464fbe",
+  "title": "In der Eisdiele (du/Sie)",
+  "englishTitle": "At the Ice-Cream Parlour (child and adult)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A girl buys ice cream. She asks for two scoops, chooses the flavours, cone or cup, and pays with coins. The seller says du to her, she says Sie.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "du/Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Lina",
+    "role": "a girl, eight years old",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Romano",
+    "role": "an ice-cream seller",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-flohmarkt-298b4d",
+  "title": "Auf dem Flohmarkt (du)",
+  "englishTitle": "At the Flea Market (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "At a flea market a young woman sees an old lamp. She and the young seller talk about the price, she bargains a little, and they agree.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Clara",
+    "role": "a young woman",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Ben",
+    "role": "a young seller",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-wochenende-e9d05f",
+  "title": "Was hast du am Wochenende gemacht? (du)",
+  "englishTitle": "What Did You Do at the Weekend? (informal)",
+  "topic": "conversations",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "On Monday morning two friends talk about their weekend: one visited her parents, the other went swimming and cooked with friends. Use Perfekt.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Sophie",
+    "role": "a friend",
+    "voice": "Vicki"
+   },
+   {
+    "name": "David",
+    "role": "a friend",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a2-urlaub-dad1d3",
+  "title": "Wie war dein Urlaub? (du)",
+  "englishTitle": "How Was Your Holiday? (informal)",
+  "topic": "conversations",
+  "cefr": "A2",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A colleague is back from holiday in Italy. She tells her colleague about the weather, the hotel, the food and the sea. Use Perfekt.",
+  "format": "dialog",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Laura",
+    "role": "a colleague back from holiday",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Marco",
+    "role": "a colleague",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-umzug-a9249e",
+  "title": "Hilfst du mir beim Umzug? (du)",
+  "englishTitle": "Will You Help Me Move? (informal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A man asks his friend for help with moving flats on Saturday. They talk about the time, the boxes, the van and pizza after the work.",
+  "format": "dialog",
+  "stage": "A1.2",
+  "register": "du",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Nina",
+    "role": "a friend",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Jan",
+    "role": "a man who is moving",
+    "voice": "Daniel"
+   }
+  ]
+ },
+ {
+  "id": "gen-a1-schwimmbad-4b0128",
+  "title": "Im Schwimmbad (Sie)",
+  "englishTitle": "At the Swimming Pool (formal)",
+  "topic": "conversations",
+  "cefr": "A1",
+  "difficulty": "beginner",
+  "tone": "conversational",
+  "voiceId": "Vicki",
+  "brief": "A woman wants to go swimming. At the swimming pool cash desk she asks the opening hours and the price for one adult and one child, and where the changing rooms are.",
+  "format": "dialog",
+  "stage": "A1.1",
+  "register": "Sie",
+  "lines": [
+   10,
+   16
+  ],
+  "cast": [
+   {
+    "name": "Frau Brenner",
+    "role": "a visitor with her child",
+    "voice": "Vicki"
+   },
+   {
+    "name": "Herr Ludwig",
+    "role": "a cashier at the swimming pool",
+    "voice": "Daniel"
+   }
+  ]
+ }
+]

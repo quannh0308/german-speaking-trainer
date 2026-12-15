@@ -429,6 +429,11 @@
     "reason": "Simple sentences with basic vocabulary, minimal subordination, present tense and modal verbs (müssen, können), concrete immediate context of a doctor's visit.",
     "durationSec": 32
   },
+  "gen-a1-autowerkstatt-bef223": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic vocabulary for routine service interactions, short sentences with minimal subordination, concrete immediate context.",
+    "durationSec": 36
+  },
   "gen-a1-baeckerei-4f14a4": {
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, short simple sentences with minimal subordination, only present tense and modal verb (möchte), entirely concrete here-and-now bakery transaction with no complex structures.",
@@ -443,6 +448,11 @@
     "cefr": "A2",
     "reason": "Simple present-tense sentences with basic travel vocabulary, occasional modal verbs (möchte, muss), and straightforward transactional dialogue typical of routine situations.",
     "durationSec": 28
+  },
+  "gen-a1-bank-e757f8": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic vocabulary for routine banking needs, short sentences with minimal subordination, concrete immediate context typical of service interactions.",
+    "durationSec": 25
   },
   "gen-a1-begruessung-du-dcfd04": {
     "cefr": "A1",
@@ -459,6 +469,11 @@
     "reason": "Very frequent everyday vocabulary, simple present-tense sentences with minimal subordination, concrete here-and-now topics, and short sentence structures typical of basic introductory exchanges.",
     "durationSec": 32
   },
+  "gen-a1-bibliothek-11af7f": {
+    "cefr": "A1",
+    "reason": "Very frequent everyday vocabulary, simple sentences (mostly 4–8 words), no subordinate clauses, present tense only, concrete here-and-now situation with predictable, formulaic exchanges.",
+    "durationSec": 33
+  },
   "gen-a1-brille-fc6fb1": {
     "cefr": "A1",
     "reason": "Very basic vocabulary (Brille, Küche, Bad, Sofa), simple short sentences with present tense only, no subordinate clauses, and concrete everyday situation.",
@@ -474,6 +489,11 @@
     "reason": "Simple present and perfekt tenses, basic everyday vocabulary, short sentences with minimal subordination (one 'und' conjunction), and concrete narrative suitable for beginner learners.",
     "durationSec": 25
   },
+  "gen-a1-busfahrer-06351e": {
+    "cefr": "A1",
+    "reason": "Very basic vocabulary (Bus, Fahrkarte, Euro), short simple sentences (mostly 3-6 words), only present tense, no subordinate clauses, entirely concrete immediate situation with no complexity.",
+    "durationSec": 22
+  },
   "gen-a1-cafe-434341": {
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, simple short sentences in present tense, concrete here-and-now café situation, no subordinate clauses or complex structures.",
@@ -483,6 +503,16 @@
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, short simple sentences (mostly 3-6 words), minimal subordination, present tense only, concrete immediate situation with no abstract reasoning.",
     "durationSec": 26
+  },
+  "gen-a1-eisdiele-464fbe": {
+    "cefr": "A1",
+    "reason": "Short simple sentences with basic vocabulary (ice cream shop items, numbers, polite phrases), present tense only, minimal subordination, and concrete immediate context.",
+    "durationSec": 25
+  },
+  "gen-a1-elterngespraech-7e5025": {
+    "cefr": "A2",
+    "reason": "Simple present-tense sentences with basic conjunctions (aber), concrete everyday vocabulary, and minimal subordination typical of routine conversational exchanges.",
+    "durationSec": 30
   },
   "gen-a1-erster-arbeitstag-62e2cf": {
     "cefr": "A1",
@@ -504,10 +534,30 @@
     "reason": "Simple present and modal verbs (möchte) in short sentences with basic everyday vocabulary and minimal subordination, though some humor requires inferential understanding.",
     "durationSec": 23
   },
+  "gen-a1-flohmarkt-298b4d": {
+    "cefr": "A1",
+    "reason": "Very simple vocabulary and sentence structures using only present tense, basic everyday words, and no subordinate clauses or complex grammar.",
+    "durationSec": 26
+  },
+  "gen-a1-friseur-7f495f": {
+    "cefr": "A1",
+    "reason": "Very short sentences with basic vocabulary (Friseur, Haare, Termin, Wasser), present tense only, no subordinate clauses, entirely concrete and routine situational dialogue.",
+    "durationSec": 33
+  },
+  "gen-a1-fundbuero-e61ed8": {
+    "cefr": "A1",
+    "reason": "Very frequent everyday vocabulary, simple short sentences with basic present and Perfekt tense, concrete here-and-now situation with no subordinate clauses or complex structures.",
+    "durationSec": 29
+  },
   "gen-a1-geburtstagsparty-a6cd0e": {
     "cefr": "A1",
     "reason": "Very short, simple sentences with basic vocabulary (Geschenk, Kuchen, Wasser), present tense only, no subordinate clauses, and entirely concrete, immediate interactions.",
     "durationSec": 30
+  },
+  "gen-a1-handyladen-75b314": {
+    "cefr": "A1",
+    "reason": "Very simple, concrete vocabulary (Ladekabel, Handy, Euro), short sentences with minimal conjunctions, present tense only, no subordinate clauses, immediate transactional context.",
+    "durationSec": 29
   },
   "gen-a1-herkunft-sprachen-e6f9ae": {
     "cefr": "A1",
@@ -529,15 +579,55 @@
     "reason": "Very simple vocabulary (basic animal and name words), short sentences (mostly 3-6 words), present tense only, no subordinate clauses, and entirely concrete, here-and-now context.",
     "durationSec": 20
   },
+  "gen-a1-kantine-ea9d31": {
+    "cefr": "A2",
+    "reason": "Simple present and perfekt tenses, basic vocabulary for everyday situations, short sentences joined with und/aber, few subordinate clauses (um...zu, dass implied), and concrete here-and-now topics without abstraction.",
+    "durationSec": 31
+  },
+  "gen-a1-kind-krank-eec81a": {
+    "cefr": "A2",
+    "reason": "Simple present-tense sentences with basic vocabulary (krank, Schule, Klasse), minimal subordination (one wenn-clause), and concrete, routine communication about illness absence.",
+    "durationSec": 31
+  },
+  "gen-a1-kino-402b0e": {
+    "cefr": "A1",
+    "reason": "Very frequent everyday vocabulary, exclusively short simple sentences (mostly 2–4 words), no subordinate clauses, only present tense, entirely concrete and immediate context.",
+    "durationSec": 20
+  },
+  "gen-a1-kita-abholen-70cabb": {
+    "cefr": "A1",
+    "reason": "Vocabulary is basic and concrete (spielen, Bauklötze, Hunger, Brot, Käse), sentences are short and simple (mostly 3-6 words), only present tense and simple perfekt are used, and all content concerns immediate, here-and-now situations typical of kindergarten interaction.",
+    "durationSec": 22
+  },
   "gen-a1-kleidung-670aeb": {
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, short simple sentences (mostly 4-8 words), minimal subordination, present tense with basic modals (möchte, können), and concrete here-and-now shopping scenario typical of absolute beginner level.",
     "durationSec": 31
   },
+  "gen-a1-klempner-b9b4a3": {
+    "cefr": "A1",
+    "reason": "Very simple vocabulary and short sentences about concrete, everyday situations; only present tense; minimal subordination; restricted to immediate, practical needs.",
+    "durationSec": 34
+  },
+  "gen-a1-krankenhaus-besuch-266e8c": {
+    "cefr": "A2",
+    "reason": "Simple present and Perfekt tenses, basic conjunctions (und, aber), concrete everyday hospital vocabulary, short sentences, minimal subordination, and dialogue focused on immediate personal situation.",
+    "durationSec": 34
+  },
   "gen-a1-markt-708823": {
     "cefr": "A1",
     "reason": "Vocabulary is basic everyday words (Äpfel, Tomaten, Blumen, kosten), sentences are short and simple (mostly 4–6 words), no subordinate clauses, only present tense and modal verb (möchte), and all exchanges are concrete, routine transactions.",
     "durationSec": 31
+  },
+  "gen-a1-metzgerei-edb8b3": {
+    "cefr": "A1",
+    "reason": "Vocabulary is basic everyday items (Wurst, Hackfleisch, Käse), sentences are short and simple with no subordinate clauses, only present tense and modal verbs (möchte, darf), and all exchanges are concrete, routine transactions with no abstraction.",
+    "durationSec": 35
+  },
+  "gen-a1-nachbar-paket-709bf7": {
+    "cefr": "A1",
+    "reason": "Very frequent everyday vocabulary, short simple sentences (mostly 3-6 words), no subordinate clauses, present tense only, concrete here-and-now situation of greeting and exchanging a package.",
+    "durationSec": 25
   },
   "gen-a1-name-buchstabieren-d3186e": {
     "cefr": "A1",
@@ -564,10 +654,30 @@
     "reason": "Very frequent everyday vocabulary, short simple sentences (mostly 3-8 words), minimal subordination, present tense only, and concrete here-and-now school routine with no complex structures.",
     "durationSec": 30
   },
+  "gen-a1-schwimmbad-4b0128": {
+    "cefr": "A1",
+    "reason": "Very frequent everyday vocabulary, short simple sentences with minimal subordination, present tense only, concrete here-and-now transactions in a familiar routine setting.",
+    "durationSec": 29
+  },
+  "gen-a1-sportverein-98a43a": {
+    "cefr": "A1",
+    "reason": "Very short sentences with simple present tense, basic everyday vocabulary (Fußball, Training, Sportschuhe), no subordinate clauses, and concrete immediate context typical of A1 level.",
+    "durationSec": 25
+  },
+  "gen-a1-sprachkurs-f3d61c": {
+    "cefr": "A1",
+    "reason": "Vocabulary is basic and everyday (name, address, time, price); sentences are very short and simple with minimal conjunctions; no subordinate clauses; only present tense; content is entirely concrete and administrative.",
+    "durationSec": 37
+  },
   "gen-a1-supermarkt-18e5e6": {
     "cefr": "A1",
     "reason": "Very frequent everyday vocabulary, simple short sentences with minimal conjunctions, present tense only, concrete here-and-now shopping scenario, no subordinate clauses or complex structures.",
     "durationSec": 24
+  },
+  "gen-a1-taxi-e69cc5": {
+    "cefr": "A1",
+    "reason": "Very frequent everyday vocabulary, short simple sentences (mostly under 6 words), no subordinate clauses, only present tense, concrete here-and-now situation with no complexity.",
+    "durationSec": 32
   },
   "gen-a1-telefon-75b5e0": {
     "cefr": "A1",
@@ -579,10 +689,25 @@
     "reason": "Very frequent everyday vocabulary, exclusively present tense, short simple sentences (mostly 3–6 words), no subordinate clauses, and entirely concrete here-and-now administrative interaction.",
     "durationSec": 36
   },
+  "gen-a1-tierarzt-c61213": {
+    "cefr": "A1",
+    "reason": "Very basic vocabulary (Katze, Tierarzt, Tabletten), simple present-tense sentences with minimal subordination, concrete immediate situation, and mostly formulaic exchanges typical of beginner learners.",
+    "durationSec": 30
+  },
+  "gen-a1-tisch-reservieren-11f5bd": {
+    "cefr": "A1",
+    "reason": "The text uses only high-frequency everyday vocabulary, short simple sentences (mostly 3–6 words), present tense with basic modal verb (möchte), no subordinate clauses, and concrete immediate situations typical of A1 survival communication.",
+    "durationSec": 35
+  },
   "gen-a1-uhrzeit-termin-5aed1b": {
     "cefr": "A1",
     "reason": "The text uses only high-frequency everyday vocabulary, very short simple sentences (mostly 3–6 words), present tense exclusively, no subordinate clauses, and entirely concrete, here-and-now communication about meeting a friend.",
     "durationSec": 28
+  },
+  "gen-a1-umzug-a9249e": {
+    "cefr": "A2",
+    "reason": "Vocabulary is common and concrete (Umzug, Kartons, Transporter, Pizza), sentences are short and simple with minimal subordination, only present tense and modal verbs (hilfst, brauchst, muss, wäre) used, and the dialogue stays focused on immediate, routine arrangements.",
+    "durationSec": 31
   },
   "gen-a1-weg-cd564b": {
     "cefr": "A1",
@@ -598,6 +723,16 @@
     "cefr": "A1",
     "reason": "Very basic vocabulary (rooms, furniture), exclusively simple present tense, short sentences (mostly 3–6 words), no subordinate clauses, and purely concrete, here-and-now descriptions of immediate surroundings.",
     "durationSec": 30
+  },
+  "gen-a1-wohnungsbesichtigung-59c323": {
+    "cefr": "A2",
+    "reason": "Simple present-tense sentences with basic vocabulary (Wohnung, Miete, Balkon), occasional modal verbs (kann, möchte), and minimal subordination; concrete, transactional dialogue about immediate housing needs.",
+    "durationSec": 32
+  },
+  "gen-a1-zahnarzt-a362ad": {
+    "cefr": "A1",
+    "reason": "Very frequent everyday vocabulary, simple short sentences with minimal subordination, present tense only, concrete immediate context of a routine dental visit.",
+    "durationSec": 31
   },
   "gen-a1-zeitung-hund-290bb1": {
     "cefr": "A2",
@@ -779,10 +914,20 @@
     "reason": "Simple present and perfekt tenses, basic vocabulary, short sentences with minimal subordination (one weil-clause absent here), concrete everyday situations, and simple conjunctions (und, aber understood implicitly).",
     "durationSec": 32
   },
+  "gen-a2-urlaub-dad1d3": {
+    "cefr": "A2",
+    "reason": "Simple past tense (Perfekt/Präteritum) with common vacation vocabulary, mostly short sentences joined by und/aber, minimal subordination, concrete present and past experiences, limited abstraction.",
+    "durationSec": 45
+  },
   "gen-a2-verspaetung-e09d69": {
     "cefr": "A2",
     "reason": "Mix of present and perfect tenses, some subordinate clauses (dass, wenn, ob, weil implied), concrete personal situation with modest complexity, but limited abstract vocabulary and straightforward sentence construction. (model said B1, clamped to the beginner band)",
     "durationSec": 28
+  },
+  "gen-a2-vorstellungsgespraech-2ebe45": {
+    "cefr": "A2",
+    "reason": "Simple sentences with basic vocabulary, mostly present tense and Perfekt, few subordinate clauses (dass, am), concrete job interview context with routine phrases.",
+    "durationSec": 41
   },
   "gen-a2-wecker-sonntag-0b2c34": {
     "cefr": "A2",
@@ -803,6 +948,11 @@
     "cefr": "A2",
     "reason": "Simple present and modal verbs (solltest, könntest) with basic subordinate clauses (weil, obwohl) and concrete, everyday vocabulary about weather and a phone app.",
     "durationSec": 32
+  },
+  "gen-a2-wochenende-e9d05f": {
+    "cefr": "A2",
+    "reason": "Simple past tense (Perfekt) with everyday vocabulary about weekend activities, short sentences connected by und/aber, minimal subordination, and concrete personal experiences.",
+    "durationSec": 40
   },
   "gen-a2-wohnung-suchen-799baa": {
     "cefr": "A2",

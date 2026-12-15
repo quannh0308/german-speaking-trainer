@@ -1,60 +1,60 @@
 {
-  "sourceAccount": "191370195218",
+  "sourceAccount": "945304529654",
   "region": "us-east-1",
   "tables": {
     "GermanTrainer-Storage-Content": {
-      "count": 11008,
-      "sha256": "01d34b5d36414578a22514dd6058ed07730a662ea956117da2601a8bc1c1e392"
+      "count": 11419,
+      "sha256": "1f4142bad4374175b11c6d7f7250aa1eb62fed878d83231372c9626fcca2e536"
     },
     "GermanTrainer-Storage-Scores": {
-      "count": 270,
-      "sha256": "da949f5ae98ecbb8d25a98109260200f7758eba069ed0a23299ec29bab2805e0"
+      "count": 284,
+      "sha256": "ac20c99219e7d82639d09b357eea4bbfe9fd6380b8bb4343fcc460dbd773584f"
     },
     "GermanTrainer-Storage-Exercises": {
       "count": 202,
       "sha256": "dc2b4a64c9eb37f28bbce481d0476d49df316a9b3b7bb5233948d3113c7e6df4"
     },
     "GermanTrainer-Storage-Translations": {
-      "count": 373,
-      "sha256": "86cf8eb6a902cfd75d775b0810222902ff69073c89784747499f6159ad27c59e"
+      "count": 390,
+      "sha256": "941a33c621de859e4d6b4b6696c15259d6ae01d44de35a56f0d109deed98631b"
     },
     "GermanTrainer-Storage-Drills": {
-      "count": 1379,
-      "sha256": "74630e27497dfe8cac24c667537eb030e6d1440bbf336812e6ccb3a9bc5061a6"
+      "count": 1414,
+      "sha256": "13fbb8078a4add45cb872454ec48e35951c11075a8a84e5ec82896a1b80b9ce3"
     }
   },
   "cognito": {
-    "poolId": "us-east-1_9Z1miPIVi",
+    "poolId": "us-east-1_HETNC43PC",
     "poolName": "GermanTrainer-Auth-UserPool",
     "users": [
       {
-        "username": "nami",
-        "sub": "5418e488-50a1-70af-cf6d-17e18cbcb48b"
-      },
-      {
-        "username": "papa",
-        "sub": "e4681438-c001-7077-4ad3-7c14594acb7c"
-      },
-      {
         "username": "mama",
-        "sub": "94686498-7091-7008-b9e8-d25f6d9d1f1a"
+        "sub": "c448d4f8-b011-70ff-0d02-7fb0ec4621de"
       },
       {
         "username": "sumo",
-        "sub": "64589488-0041-701b-cafd-e6a246b0b4b3"
+        "sub": "f408c4c8-60b1-7000-7dfc-4826697b13dd"
+      },
+      {
+        "username": "papa",
+        "sub": "d4f884c8-1051-7007-c338-4e40cd8b1f7a"
+      },
+      {
+        "username": "nami",
+        "sub": "24f824f8-2061-70cb-aa5c-14e8ce9989ed"
       }
     ]
   },
   "buckets": {
-    "germantrainer-v2-recordings-191370195218": {
-      "objects": 350,
-      "bytes": 30106171
+    "germantrainer-v2-recordings-945304529654": {
+      "objects": 400,
+      "bytes": 34080672
     },
-    "germantrainer-v2-audio-cache-191370195218": {
-      "objects": 260,
-      "bytes": 1510624
+    "germantrainer-v2-audio-cache-945304529654": {
+      "objects": 281,
+      "bytes": 1617388
     },
-    "germantrainer-v2-sync-191370195218": {
+    "germantrainer-v2-sync-945304529654": {
       "objects": 0,
       "bytes": 0
     }

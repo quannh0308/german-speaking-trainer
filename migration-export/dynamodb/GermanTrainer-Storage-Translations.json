@@ -88,6 +88,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T17:41:53.748Z"
+    },
+    "exampleUsage": {
+      "S": "Ich hatte einen Hund, als ich klein war."
+    },
+    "ipa": {
+      "S": "ˈhatə"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "hatte"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "hatte"
+    },
+    "translation": {
+      "S": "had"
+    },
+    "ttl": {
+      "N": "1799948513"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-12-13T18:10:56.596Z"
     },
     "exampleUsage": {
@@ -1116,6 +1145,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T13:05:50.688Z"
+    },
+    "exampleUsage": {
+      "S": "Die Eigenschaften dieses Materials machen es ideal für den Bau."
+    },
+    "ipa": {
+      "S": "[ˈaɪ̯ɡənʃaftən]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "eigenschaften"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Eigenschaften"
+    },
+    "translation": {
+      "S": "characteristics, properties, attributes, qualities"
+    },
+    "ttl": {
+      "N": "1799931950"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T18:41:54.127Z"
     },
     "exampleUsage": {
@@ -1355,6 +1413,35 @@
     },
     "ttl": {
       "N": "1783285638"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-14T18:44:08.403Z"
+    },
+    "exampleUsage": {
+      "S": "Hast du Geschwister?"
+    },
+    "ipa": {
+      "S": "ɡəˈʃvɪstɐ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "geschwister?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Geschwister?"
+    },
+    "translation": {
+      "S": "siblings?"
+    },
+    "ttl": {
+      "N": "1799865848"
     }
   },
   {
@@ -1743,6 +1830,35 @@
     },
     "ttl": {
       "N": "1782768922"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-15T21:13:15.691Z"
+    },
+    "exampleUsage": {
+      "S": "Ihr Buch ist sehr interessant."
+    },
+    "ipa": {
+      "S": "ɪɐ̯"
+    },
+    "partOfSpeech": {
+      "S": "pronoun/possessive adjective"
+    },
+    "pk": {
+      "S": "ihr"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Ihr"
+    },
+    "translation": {
+      "S": "your (formal plural) / her / its"
+    },
+    "ttl": {
+      "N": "1799961195"
     }
   },
   {
@@ -2163,6 +2279,35 @@
     },
     "ttl": {
       "N": "1781521476"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-15T17:42:29.842Z"
+    },
+    "exampleUsage": {
+      "S": "Ich habe nur zwei Euro in meiner Tasche."
+    },
+    "ipa": {
+      "S": "nuːɐ̯"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "nur"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "nur"
+    },
+    "translation": {
+      "S": "only"
+    },
+    "ttl": {
+      "N": "1799948549"
     }
   },
   {
@@ -3279,6 +3424,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T17:41:16.876Z"
+    },
+    "exampleUsage": {
+      "S": "In der Literatur des 19. Jahrhunderts wurde die Figur der Dirne oft tragisch dargestellt."
+    },
+    "ipa": {
+      "S": "[ˈdɪʁnə]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "dirne,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Dirne,"
+    },
+    "translation": {
+      "S": "prostitute"
+    },
+    "ttl": {
+      "N": "1799948476"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-17T16:29:12.368Z"
     },
     "exampleUsage": {
@@ -4365,6 +4539,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T20:56:31.538Z"
+    },
+    "exampleUsage": {
+      "S": "Ich bin noch nicht fertig."
+    },
+    "ipa": {
+      "S": "[nɔx]"
+    },
+    "partOfSpeech": {
+      "S": "adverb"
+    },
+    "pk": {
+      "S": "noch"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Noch"
+    },
+    "translation": {
+      "S": "still, yet, another"
+    },
+    "ttl": {
+      "N": "1799960191"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-17T16:25:33.910Z"
     },
     "exampleUsage": {
@@ -5092,6 +5295,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T21:13:41.627Z"
+    },
+    "exampleUsage": {
+      "S": "Ich möchte einen Kaffee trinken."
+    },
+    "ipa": {
+      "S": "ˈmœçtən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "möchten"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "möchten"
+    },
+    "translation": {
+      "S": "would like to"
+    },
+    "ttl": {
+      "N": "1799961221"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-19T20:51:45.781Z"
     },
     "exampleUsage": {
@@ -5534,6 +5766,35 @@
     },
     "ttl": {
       "N": "1781502022"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-14T18:49:09.357Z"
+    },
+    "exampleUsage": {
+      "S": "Sie wohnt in Berlin."
+    },
+    "ipa": {
+      "S": "voːnt"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "wohnt"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "wohnt"
+    },
+    "translation": {
+      "S": "lives"
+    },
+    "ttl": {
+      "N": "1799866149"
     }
   },
   {
@@ -6523,6 +6784,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T17:41:09.706Z"
+    },
+    "exampleUsage": {
+      "S": "Das Mädchen isst gerne süße Bonbons."
+    },
+    "ipa": {
+      "S": "ˈzʏsə"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "süße"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "süße"
+    },
+    "translation": {
+      "S": "sweet"
+    },
+    "ttl": {
+      "N": "1799948469"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-17T16:38:14.455Z"
     },
     "exampleUsage": {
@@ -7024,6 +7314,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T17:41:55.204Z"
+    },
+    "exampleUsage": {
+      "S": "Jedermann kann an dem Wettbewerb teilnehmen."
+    },
+    "ipa": {
+      "S": "ˈjeːdɐˌman"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "jedermann"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "jedermann"
+    },
+    "translation": {
+      "S": "everyone, everybody, anyone"
+    },
+    "ttl": {
+      "N": "1799948515"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T11:02:57.864Z"
     },
     "exampleUsage": {
@@ -7441,6 +7760,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T13:05:31.215Z"
+    },
+    "exampleUsage": {
+      "S": "Der Arzt untersucht den Patienten gründlich."
+    },
+    "ipa": {
+      "S": "ˈʊntɐzuːxt"
+    },
+    "partOfSpeech": {
+      "S": "verb (past participle)"
+    },
+    "pk": {
+      "S": "untersucht"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "untersucht"
+    },
+    "translation": {
+      "S": "examined, investigated, inspected"
+    },
+    "ttl": {
+      "N": "1799931931"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T18:56:54.749Z"
     },
     "exampleUsage": {
@@ -7738,6 +8086,35 @@
     },
     "ttl": {
       "N": "1781520262"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-15T20:56:35.701Z"
+    },
+    "exampleUsage": {
+      "S": "Möchtest du etwas trinken?"
+    },
+    "ipa": {
+      "S": "ˈɛtvas"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "etwas?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "etwas?"
+    },
+    "translation": {
+      "S": "something?"
+    },
+    "ttl": {
+      "N": "1799960195"
     }
   },
   {
@@ -8489,6 +8866,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T17:42:28.086Z"
+    },
+    "exampleUsage": {
+      "S": "Sie ist eine Lehrerin. (She is a teacher.)"
+    },
+    "ipa": {
+      "S": "ziː"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "sie"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "sie"
+    },
+    "translation": {
+      "S": "she/they"
+    },
+    "ttl": {
+      "N": "1799948548"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-17T16:37:39.449Z"
     },
     "exampleUsage": {
@@ -8709,6 +9115,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-15T17:42:12.348Z"
+    },
+    "exampleUsage": {
+      "S": "Sie ist meine liebste Person."
+    },
+    "ipa": {
+      "S": "[liːp]"
+    },
+    "partOfSpeech": {
+      "S": "adjective"
+    },
+    "pk": {
+      "S": "lieb,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "lieb,"
+    },
+    "translation": {
+      "S": "dear, beloved, sweet"
+    },
+    "ttl": {
+      "N": "1799948532"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-07T16:15:59.605Z"
     },
     "exampleUsage": {
@@ -8760,6 +9195,35 @@
     },
     "ttl": {
       "N": "1781627401"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-15T17:42:34.754Z"
+    },
+    "exampleUsage": {
+      "S": "Er ansah die Situation als hoffnungslos an."
+    },
+    "ipa": {
+      "S": "ˈanˌzaː"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "ansah,"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "ansah,"
+    },
+    "translation": {
+      "S": "looked at, regarded, considered"
+    },
+    "ttl": {
+      "N": "1799948554"
     }
   },
   {
@@ -8902,6 +9366,35 @@
     },
     "ttl": {
       "N": "1799769725"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-15T20:59:05.230Z"
+    },
+    "exampleUsage": {
+      "S": "Welcher Film möchtest du sehen?"
+    },
+    "ipa": {
+      "S": "ˈvɛlçɐ"
+    },
+    "partOfSpeech": {
+      "S": "pronoun"
+    },
+    "pk": {
+      "S": "welcher"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Welcher"
+    },
+    "translation": {
+      "S": "which"
+    },
+    "ttl": {
+      "N": "1799960345"
     }
   },
   {

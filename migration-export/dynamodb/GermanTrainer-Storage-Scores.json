@@ -214524,6 +214524,282 @@
   },
   {
     "contentId": {
+      "S": "gen-a1-baeckerei-4f14a4"
+    },
+    "createdAt": {
+      "S": "2026-12-15T20:55:07.633Z"
+    },
+    "pk": {
+      "S": "SESSION#41dabdda-46d3-477e-bd91-374c2537644f"
+    },
+    "score_seg0": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T20:55:19.083Z"
+        },
+        "maxScore": {
+          "N": "21"
+        },
+        "score": {
+          "N": "12.495"
+        },
+        "segmentIndex": {
+          "N": "0"
+        },
+        "transcribedText": {
+          "S": "Guten Morgen, Herr Lang."
+        }
+      }
+    },
+    "score_seg1": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T20:55:32.843Z"
+        },
+        "maxScore": {
+          "N": "36"
+        },
+        "score": {
+          "N": "27.936"
+        },
+        "segmentIndex": {
+          "N": "1"
+        },
+        "transcribedText": {
+          "S": "Guten Morgen für Ihre Ruhd, die geht es in."
+        }
+      }
+    },
+    "score_seg10": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:03:02.218Z"
+        },
+        "maxScore": {
+          "N": "28"
+        },
+        "score": {
+          "N": "18.508000000000003"
+        },
+        "segmentIndex": {
+          "N": "10"
+        },
+        "transcribedText": {
+          "S": "Bitte schön, Exzellen mit Katter!"
+        }
+      }
+    },
+    "score_seg11": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:03:14.655Z"
+        },
+        "maxScore": {
+          "N": "35"
+        },
+        "score": {
+          "N": "24.395"
+        },
+        "segmentIndex": {
+          "N": "11"
+        },
+        "transcribedText": {
+          "S": "Dankeschön, affiert es hierher in Frau Rose."
+        }
+      }
+    },
+    "score_seg12": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:03:23.227Z"
+        },
+        "maxScore": {
+          "N": "15"
+        },
+        "score": {
+          "N": "7.665"
+        },
+        "segmentIndex": {
+          "N": "12"
+        },
+        "transcribedText": {
+          "S": "Auf Wiedersehen."
+        }
+      }
+    },
+    "score_seg2": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T20:56:18.969Z"
+        },
+        "maxScore": {
+          "N": "41"
+        },
+        "score": {
+          "N": "26.445"
+        },
+        "segmentIndex": {
+          "N": "2"
+        },
+        "transcribedText": {
+          "S": "Danke, wir geht es gut, nicht mehr zu 5 Wochen."
+        }
+      }
+    },
+    "score_seg3": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T20:57:33.676Z"
+        },
+        "maxScore": {
+          "N": "33"
+        },
+        "score": {
+          "N": "16.764"
+        },
+        "segmentIndex": {
+          "N": "3"
+        },
+        "transcribedText": {
+          "S": "5 Brechen, der gerne, noch etwas."
+        }
+      }
+    },
+    "score_seg4": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T20:57:47.006Z"
+        },
+        "maxScore": {
+          "N": "34"
+        },
+        "score": {
+          "N": "19.924"
+        },
+        "segmentIndex": {
+          "N": "4"
+        },
+        "transcribedText": {
+          "S": "Ja, ich bin Peter und ich bin still kuchen."
+        }
+      }
+    },
+    "score_seg5": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T20:59:45.587Z"
+        },
+        "maxScore": {
+          "N": "53"
+        },
+        "score": {
+          "N": "27.878"
+        },
+        "segmentIndex": {
+          "N": "5"
+        },
+        "transcribedText": {
+          "S": "Wer so kuchen, der Afer kuchen, or der der so gladen kuchen."
+        }
+      }
+    },
+    "score_seg6": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T20:59:55.058Z"
+        },
+        "maxScore": {
+          "N": "21"
+        },
+        "score": {
+          "N": "14.931"
+        },
+        "segmentIndex": {
+          "N": "6"
+        },
+        "transcribedText": {
+          "S": "Der Afer kuchen bitte."
+        }
+      }
+    },
+    "score_seg7": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:00:14.328Z"
+        },
+        "maxScore": {
+          "N": "20"
+        },
+        "score": {
+          "N": "20"
+        },
+        "segmentIndex": {
+          "N": "7"
+        },
+        "transcribedText": {
+          "S": "Perfect! Ist das alles?"
+        }
+      }
+    },
+    "score_seg8": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:02:30.394Z"
+        },
+        "maxScore": {
+          "N": "22"
+        },
+        "score": {
+          "N": "14.234"
+        },
+        "segmentIndex": {
+          "N": "8"
+        },
+        "transcribedText": {
+          "S": "Ja, danke! Waffkusset es!"
+        }
+      }
+    },
+    "score_seg9": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:02:51.360Z"
+        },
+        "maxScore": {
+          "N": "25"
+        },
+        "score": {
+          "N": "14.149999999999999"
+        },
+        "segmentIndex": {
+          "N": "9"
+        },
+        "transcribedText": {
+          "S": "Das kostet 9 Euro für den 6."
+        }
+      }
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "41dabdda-46d3-477e-bd91-374c2537644f"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "updatedAt": {
+      "S": "2026-12-15T21:03:23.227Z"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "grimm-rotkaeppchen-01"
     },
     "createdAt": {
@@ -214993,6 +215269,339 @@
   },
   {
     "contentId": {
+      "S": "gen-a1-restaurant-78b587"
+    },
+    "createdAt": {
+      "S": "2026-12-15T21:11:44.088Z"
+    },
+    "pk": {
+      "S": "SESSION#bffa3c60-0def-4138-b199-b0094fcb82c6"
+    },
+    "score_seg0": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:11:57.333Z"
+        },
+        "maxScore": {
+          "N": "34"
+        },
+        "score": {
+          "N": "26.248"
+        },
+        "segmentIndex": {
+          "N": "0"
+        },
+        "transcribedText": {
+          "S": "Guten Abend, haben wir sie noch einen Tisch."
+        }
+      }
+    },
+    "score_seg1": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:12:36.927Z"
+        },
+        "maxScore": {
+          "N": "29"
+        },
+        "score": {
+          "N": "21.895"
+        },
+        "segmentIndex": {
+          "N": "1"
+        },
+        "transcribedText": {
+          "S": "Ja, gerne. Für wie vieler personnen."
+        }
+      }
+    },
+    "score_seg10": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:15:28.710Z"
+        },
+        "maxScore": {
+          "N": "23"
+        },
+        "score": {
+          "N": "15.892999999999999"
+        },
+        "segmentIndex": {
+          "N": "10"
+        },
+        "transcribedText": {
+          "S": "Hmm, das macht es sehr gut."
+        }
+      }
+    },
+    "score_seg11": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:15:43.689Z"
+        },
+        "maxScore": {
+          "N": "32"
+        },
+        "score": {
+          "N": "20.096"
+        },
+        "segmentIndex": {
+          "N": "11"
+        },
+        "transcribedText": {
+          "S": "Das Freud-Mitch hat es Ihnen gefallen."
+        }
+      }
+    },
+    "score_seg12": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:15:53.506Z"
+        },
+        "maxScore": {
+          "N": "32"
+        },
+        "score": {
+          "N": "21.952"
+        },
+        "segmentIndex": {
+          "N": "12"
+        },
+        "transcribedText": {
+          "S": "Ja, Felida, die rechnung bitter."
+        }
+      }
+    },
+    "score_seg13": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:16:08.665Z"
+        },
+        "maxScore": {
+          "N": "42"
+        },
+        "score": {
+          "N": "21.756"
+        },
+        "segmentIndex": {
+          "N": "13"
+        },
+        "transcribedText": {
+          "S": "Das mag, zusammen, ab und reinsegt, Euro von 6."
+        }
+      }
+    },
+    "score_seg14": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:16:18.354Z"
+        },
+        "maxScore": {
+          "N": "22"
+        },
+        "score": {
+          "N": "16.544"
+        },
+        "segmentIndex": {
+          "N": "14"
+        },
+        "transcribedText": {
+          "S": "Kann ich mit Katzer sein?"
+        }
+      }
+    },
+    "score_seg15": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:16:44.695Z"
+        },
+        "maxScore": {
+          "N": "41"
+        },
+        "score": {
+          "N": "25.666"
+        },
+        "segmentIndex": {
+          "N": "15"
+        },
+        "transcribedText": {
+          "S": "Ja, natürlich, vielleicht ein Auf Wiedersehen."
+        }
+      }
+    },
+    "score_seg2": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:12:53.173Z"
+        },
+        "maxScore": {
+          "N": "20"
+        },
+        "score": {
+          "N": "14.34"
+        },
+        "segmentIndex": {
+          "N": "2"
+        },
+        "transcribedText": {
+          "S": "für eine Person bitter."
+        }
+      }
+    },
+    "score_seg3": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:13:09.362Z"
+        },
+        "maxScore": {
+          "N": "41"
+        },
+        "score": {
+          "N": "25.297"
+        },
+        "segmentIndex": {
+          "N": "3"
+        },
+        "transcribedText": {
+          "S": "Hier ist ihr nur. Plast. Mochden Sie die Speisekarte."
+        }
+      }
+    },
+    "score_seg4": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:13:29.422Z"
+        },
+        "maxScore": {
+          "N": "9"
+        },
+        "score": {
+          "N": "7.713"
+        },
+        "segmentIndex": {
+          "N": "4"
+        },
+        "transcribedText": {
+          "S": "Ja, danke."
+        }
+      }
+    },
+    "score_seg5": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:14:13.496Z"
+        },
+        "maxScore": {
+          "N": "21"
+        },
+        "score": {
+          "N": "14.7"
+        },
+        "segmentIndex": {
+          "N": "5"
+        },
+        "transcribedText": {
+          "S": "Das Moost in Zietrinken."
+        }
+      }
+    },
+    "score_seg6": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:14:32.230Z"
+        },
+        "maxScore": {
+          "N": "16"
+        },
+        "score": {
+          "N": "12.064"
+        },
+        "segmentIndex": {
+          "N": "6"
+        },
+        "transcribedText": {
+          "S": "Ein Verserbiter."
+        }
+      }
+    },
+    "score_seg7": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:14:40.748Z"
+        },
+        "maxScore": {
+          "N": "17"
+        },
+        "score": {
+          "N": "13.600000000000001"
+        },
+        "segmentIndex": {
+          "N": "7"
+        },
+        "transcribedText": {
+          "S": "Geh, oder was du denn essen?"
+        }
+      }
+    },
+    "score_seg8": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:14:51.299Z"
+        },
+        "maxScore": {
+          "N": "27"
+        },
+        "score": {
+          "N": "20.385"
+        },
+        "segmentIndex": {
+          "N": "8"
+        },
+        "transcribedText": {
+          "S": "Ich muss da eine super und super Fisch."
+        }
+      }
+    },
+    "score_seg9": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T21:15:18.246Z"
+        },
+        "maxScore": {
+          "N": "31"
+        },
+        "score": {
+          "N": "16.461000000000002"
+        },
+        "segmentIndex": {
+          "N": "9"
+        },
+        "transcribedText": {
+          "S": "Zergane, ist Komme gleich zurück."
+        }
+      }
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "bffa3c60-0def-4138-b199-b0094fcb82c6"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "updatedAt": {
+      "S": "2026-12-15T21:16:44.695Z"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "easy-technology-d3a064dc"
     },
     "createdAt": {
@@ -215325,6 +215934,320 @@
     },
     "updatedAt": {
       "S": "2026-05-31T21:53:00.905Z"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
+      "S": "gen-a1-familie-d89ac7"
+    },
+    "createdAt": {
+      "S": "2026-12-14T18:36:41.779Z"
+    },
+    "pk": {
+      "S": "SESSION#28362ab5-3446-4f36-bc6d-f58ed4407083"
+    },
+    "score_seg0": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:37:03.367Z"
+        },
+        "maxScore": {
+          "N": "25"
+        },
+        "score": {
+          "N": "13.15"
+        },
+        "segmentIndex": {
+          "N": "0"
+        },
+        "transcribedText": {
+          "S": "Schau, das ist mein Familie."
+        }
+      }
+    },
+    "score_seg1": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:37:19.874Z"
+        },
+        "maxScore": {
+          "N": "19"
+        },
+        "score": {
+          "N": "16.397"
+        },
+        "segmentIndex": {
+          "N": "1"
+        },
+        "transcribedText": {
+          "S": "Oh, schön rätig!"
+        }
+      }
+    },
+    "score_seg10": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:46:40.478Z"
+        },
+        "maxScore": {
+          "N": "47"
+        },
+        "score": {
+          "N": "43.146"
+        },
+        "segmentIndex": {
+          "N": "10"
+        },
+        "transcribedText": {
+          "S": "Bei Buder heißt Felix und meine Schwester heißt Lara."
+        }
+      }
+    },
+    "score_seg11": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:47:50.559Z"
+        },
+        "maxScore": {
+          "N": "15"
+        },
+        "score": {
+          "N": "11.940000000000001"
+        },
+        "segmentIndex": {
+          "N": "11"
+        },
+        "transcribedText": {
+          "S": "Wir sind das Phoenix."
+        }
+      }
+    },
+    "score_seg12": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:48:21.075Z"
+        },
+        "maxScore": {
+          "N": "32"
+        },
+        "score": {
+          "N": "27.968"
+        },
+        "segmentIndex": {
+          "N": "12"
+        },
+        "transcribedText": {
+          "S": "Es 19 und Lara ist 17."
+        }
+      }
+    },
+    "score_seg13": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:49:32.943Z"
+        },
+        "maxScore": {
+          "N": "11"
+        },
+        "score": {
+          "N": "8.525"
+        },
+        "segmentIndex": {
+          "N": "13"
+        },
+        "transcribedText": {
+          "S": "Wo wohnt ihr?"
+        }
+      }
+    },
+    "score_seg14": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:50:26.196Z"
+        },
+        "maxScore": {
+          "N": "19"
+        },
+        "score": {
+          "N": "1.33"
+        },
+        "segmentIndex": {
+          "N": "14"
+        },
+        "transcribedText": {
+          "S": "Wir haben heute nicht."
+        }
+      }
+    },
+    "score_seg2": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:37:32.832Z"
+        },
+        "maxScore": {
+          "N": "19"
+        },
+        "score": {
+          "N": "14.041"
+        },
+        "segmentIndex": {
+          "N": "2"
+        },
+        "transcribedText": {
+          "S": "Das in meine Alten."
+        }
+      }
+    },
+    "score_seg3": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:38:21.209Z"
+        },
+        "maxScore": {
+          "N": "22"
+        },
+        "score": {
+          "N": "15.29"
+        },
+        "segmentIndex": {
+          "N": "3"
+        },
+        "transcribedText": {
+          "S": "Und wie ans ist da, in der Fade."
+        }
+      }
+    },
+    "score_seg4": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:40:45.833Z"
+        },
+        "maxScore": {
+          "N": "28"
+        },
+        "score": {
+          "N": "16.296"
+        },
+        "segmentIndex": {
+          "N": "4"
+        },
+        "transcribedText": {
+          "S": "Ja, ist von unfirsig. Sag rein."
+        }
+      }
+    },
+    "score_seg5": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:41:57.993Z"
+        },
+        "maxScore": {
+          "N": "15"
+        },
+        "score": {
+          "N": "12.105"
+        },
+        "segmentIndex": {
+          "N": "5"
+        },
+        "transcribedText": {
+          "S": "Unteil dem Mutter"
+        }
+      }
+    },
+    "score_seg6": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:42:59.084Z"
+        },
+        "maxScore": {
+          "N": "29"
+        },
+        "score": {
+          "N": "21.75"
+        },
+        "segmentIndex": {
+          "N": "6"
+        },
+        "transcribedText": {
+          "S": "Meine Mutter ist dreifetzig."
+        }
+      }
+    },
+    "score_seg7": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:44:20.870Z"
+        },
+        "maxScore": {
+          "N": "18"
+        },
+        "score": {
+          "N": "18"
+        },
+        "segmentIndex": {
+          "N": "7"
+        },
+        "transcribedText": {
+          "S": "Hast du gespielt da?"
+        }
+      }
+    },
+    "score_seg8": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:45:30.098Z"
+        },
+        "maxScore": {
+          "N": "38"
+        },
+        "score": {
+          "N": "29.45"
+        },
+        "segmentIndex": {
+          "N": "8"
+        },
+        "transcribedText": {
+          "S": "Ja, ich habe einen Bruder und eines Räste."
+        }
+      }
+    },
+    "score_seg9": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:46:15.070Z"
+        },
+        "maxScore": {
+          "N": "13"
+        },
+        "score": {
+          "N": "8.606"
+        },
+        "segmentIndex": {
+          "N": "9"
+        },
+        "transcribedText": {
+          "S": "Wir halten Sie!"
+        }
+      }
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "28362ab5-3446-4f36-bc6d-f58ed4407083"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "updatedAt": {
+      "S": "2026-12-14T18:50:26.196Z"
     },
     "userId": {
       "S": "papa"
@@ -216243,6 +217166,54 @@
   },
   {
     "contentId": {
+      "S": "gen-a1-familie-d89ac7"
+    },
+    "createdAt": {
+      "S": "2026-12-14T18:50:29.883Z"
+    },
+    "pk": {
+      "S": "SESSION#4a28cf9e-9cc0-4caa-9ade-f2a62ebd1b9b"
+    },
+    "score_seg14": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T18:50:49.660Z"
+        },
+        "maxScore": {
+          "N": "19"
+        },
+        "score": {
+          "N": "0.019"
+        },
+        "segmentIndex": {
+          "N": "14"
+        },
+        "transcribedText": {
+          "S": "Im Moment."
+        }
+      }
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "4a28cf9e-9cc0-4caa-9ade-f2a62ebd1b9b"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "updatedAt": {
+      "S": "2026-12-14T18:50:49.660Z"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "dai-beg-9138ea"
     },
     "createdAt": {
@@ -216931,6 +217902,32 @@
   },
   {
     "contentId": {
+      "S": "gen-a1-arzt-d0f549"
+    },
+    "createdAt": {
+      "S": "2026-12-14T21:35:32.184Z"
+    },
+    "pk": {
+      "S": "SESSION#e2c007f9-4e8e-4653-a36c-e394407db863"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "e2c007f9-4e8e-4653-a36c-e394407db863"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "easy-technology-2161260d"
     },
     "createdAt": {
@@ -217238,6 +218235,66 @@
     },
     "sk": {
       "S": "ACTIVITY#speaking#2026-12-13T17:59:58.905Z"
+    },
+    "type": {
+      "S": "speaking"
+    }
+  },
+  {
+    "completedAt": {
+      "S": "2026-12-15T21:05:38.581Z"
+    },
+    "details": {
+      "M": {
+        "contentId": {
+          "S": "gen-a1-baeckerei-4f14a4"
+        },
+        "segmentCount": {
+          "N": "13"
+        }
+      }
+    },
+    "maxScore": {
+      "N": "100"
+    },
+    "pk": {
+      "S": "USER#papa"
+    },
+    "score": {
+      "N": "67"
+    },
+    "sk": {
+      "S": "ACTIVITY#speaking#2026-12-15T21:05:38.581Z"
+    },
+    "type": {
+      "S": "speaking"
+    }
+  },
+  {
+    "completedAt": {
+      "S": "2026-12-15T21:20:21.222Z"
+    },
+    "details": {
+      "M": {
+        "contentId": {
+          "S": "gen-a1-restaurant-78b587"
+        },
+        "segmentCount": {
+          "N": "16"
+        }
+      }
+    },
+    "maxScore": {
+      "N": "100"
+    },
+    "pk": {
+      "S": "USER#papa"
+    },
+    "score": {
+      "N": "70"
+    },
+    "sk": {
+      "S": "ACTIVITY#speaking#2026-12-15T21:20:21.222Z"
     },
     "type": {
       "S": "speaking"
@@ -217948,7 +219005,7 @@
           "L": []
         },
         "lastActiveDate": {
-          "S": "2026-12-08"
+          "S": "2026-12-15"
         },
         "longest": {
           "N": "0"
@@ -217965,7 +219022,7 @@
       "S": "STATE#streak"
     },
     "updatedAt": {
-      "S": "2026-12-14T16:17:42.009Z"
+      "S": "2026-12-15T21:16:46.571Z"
     }
   },
   {
@@ -220312,7 +221369,7 @@
       "S": "STATE#vocabulary"
     },
     "updatedAt": {
-      "S": "2026-12-14T07:19:25.285Z"
+      "S": "2026-12-15T21:16:46.594Z"
     }
   },
   {
@@ -220323,16 +221380,16 @@
             {
               "M": {
                 "amount": {
-                  "N": "8"
+                  "N": "15"
                 },
                 "date": {
-                  "S": "2026-06-08"
+                  "S": "2026-12-14"
                 },
                 "source": {
-                  "S": "grammar"
+                  "S": "speaking"
                 },
                 "timestamp": {
-                  "N": "1780956360891"
+                  "N": "1797274252202"
                 }
               }
             },
@@ -220342,13 +221399,13 @@
                   "N": "15"
                 },
                 "date": {
-                  "S": "2026-12-08"
+                  "S": "2026-12-15"
                 },
                 "source": {
                   "S": "speaking"
                 },
                 "timestamp": {
-                  "N": "1796726567214"
+                  "N": "1797368604409"
                 }
               }
             },
@@ -220358,100 +221415,20 @@
                   "N": "15"
                 },
                 "date": {
-                  "S": "2026-12-08"
+                  "S": "2026-12-15"
                 },
                 "source": {
                   "S": "speaking"
                 },
                 "timestamp": {
-                  "N": "1796731665912"
-                }
-              }
-            },
-            {
-              "M": {
-                "amount": {
-                  "N": "15"
-                },
-                "date": {
-                  "S": "2026-12-13"
-                },
-                "source": {
-                  "S": "speaking"
-                },
-                "timestamp": {
-                  "N": "1797177538767"
-                }
-              }
-            },
-            {
-              "M": {
-                "amount": {
-                  "N": "15"
-                },
-                "date": {
-                  "S": "2026-12-13"
-                },
-                "source": {
-                  "S": "speaking"
-                },
-                "timestamp": {
-                  "N": "1797182650582"
-                }
-              }
-            },
-            {
-              "M": {
-                "amount": {
-                  "N": "15"
-                },
-                "date": {
-                  "S": "2026-12-13"
-                },
-                "source": {
-                  "S": "speaking"
-                },
-                "timestamp": {
-                  "N": "1797182992397"
-                }
-              }
-            },
-            {
-              "M": {
-                "amount": {
-                  "N": "15"
-                },
-                "date": {
-                  "S": "2026-12-13"
-                },
-                "source": {
-                  "S": "speaking"
-                },
-                "timestamp": {
-                  "N": "1797184713373"
-                }
-              }
-            },
-            {
-              "M": {
-                "amount": {
-                  "N": "15"
-                },
-                "date": {
-                  "S": "2026-12-13"
-                },
-                "source": {
-                  "S": "speaking"
-                },
-                "timestamp": {
-                  "N": "1797185522417"
+                  "N": "1797369405899"
                 }
               }
             }
           ]
         },
         "total": {
-          "N": "113"
+          "N": "45"
         }
       }
     },
@@ -220462,7 +221439,7 @@
       "S": "STATE#xp"
     },
     "updatedAt": {
-      "S": "2026-12-13T18:12:03.006Z"
+      "S": "2026-12-15T21:16:46.558Z"
     }
   },
   {
@@ -220513,13 +221490,13 @@
   },
   {
     "averageScore": {
-      "N": "53"
+      "N": "57"
     },
     "bestScore": {
-      "N": "69"
+      "N": "70"
     },
     "lastActivityAt": {
-      "S": "2026-12-13T17:59:58.905Z"
+      "S": "2026-12-15T21:20:21.222Z"
     },
     "pk": {
       "S": "USER#papa"
@@ -220528,7 +221505,7 @@
       "S": "SUMMARY#speaking"
     },
     "totalSessions": {
-      "N": "5"
+      "N": "7"
     },
     "type": {
       "S": "speaking"
@@ -263589,6 +264566,32 @@
   },
   {
     "contentId": {
+      "S": "dai-adv-fcd076"
+    },
+    "createdAt": {
+      "S": "2026-12-15T13:05:17.239Z"
+    },
+    "pk": {
+      "S": "SESSION#4e97f523-1559-4aa1-b2d5-d9e1388b7165"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "4e97f523-1559-4aa1-b2d5-d9e1388b7165"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "easy-technology-2161260d"
     },
     "createdAt": {
@@ -264704,6 +265707,32 @@
   },
   {
     "contentId": {
+      "S": "sci-int-020ba0"
+    },
+    "createdAt": {
+      "S": "2026-12-15T13:06:05.527Z"
+    },
+    "pk": {
+      "S": "SESSION#d5c49808-0ac6-4b1e-8f4d-32a9d9aba4db"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "d5c49808-0ac6-4b1e-8f4d-32a9d9aba4db"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "easy-culture-c9c868a7"
     },
     "createdAt": {
@@ -265456,6 +266485,111 @@
     },
     "status": {
       "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
+      "S": "gen-a1-arzt-d0f549"
+    },
+    "createdAt": {
+      "S": "2026-12-14T18:54:57.930Z"
+    },
+    "pk": {
+      "S": "SESSION#ef2ebab2-d267-46fd-befc-90be85a50339"
+    },
+    "score_seg0": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T19:06:04.033Z"
+        },
+        "maxScore": {
+          "N": "25"
+        },
+        "score": {
+          "N": "15.375"
+        },
+        "segmentIndex": {
+          "N": "0"
+        },
+        "transcribedText": {
+          "S": "Guten Tag, Herr Dr. Brown."
+        }
+      }
+    },
+    "score_seg1": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T19:06:35.705Z"
+        },
+        "maxScore": {
+          "N": "38"
+        },
+        "score": {
+          "N": "26.068"
+        },
+        "segmentIndex": {
+          "N": "1"
+        },
+        "transcribedText": {
+          "S": "Guten Tag Frau Lemon, was ist das Problem?"
+        }
+      }
+    },
+    "score_seg2": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T19:06:56.346Z"
+        },
+        "maxScore": {
+          "N": "26"
+        },
+        "score": {
+          "N": "20.28"
+        },
+        "segmentIndex": {
+          "N": "2"
+        },
+        "transcribedText": {
+          "S": "Mein Kopf, und mein Haus, tun wir!"
+        }
+      }
+    },
+    "score_seg3": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-14T19:07:11.339Z"
+        },
+        "maxScore": {
+          "N": "30"
+        },
+        "score": {
+          "N": "20.939999999999998"
+        },
+        "segmentIndex": {
+          "N": "3"
+        },
+        "transcribedText": {
+          "S": "Zeit, wenn haben Sie Kopfsmessen?"
+        }
+      }
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "ef2ebab2-d267-46fd-befc-90be85a50339"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "updatedAt": {
+      "S": "2026-12-14T19:07:11.339Z"
     },
     "userId": {
       "S": "papa"
@@ -267793,6 +268927,54 @@
   },
   {
     "contentId": {
+      "S": "grimm-rotkaeppchen-01"
+    },
+    "createdAt": {
+      "S": "2026-12-15T17:40:52.462Z"
+    },
+    "pk": {
+      "S": "SESSION#a4572372-9b76-4525-bd60-b19e7f0ae7f3"
+    },
+    "score_seg0": {
+      "M": {
+        "analyzedAt": {
+          "S": "2026-12-15T17:43:03.154Z"
+        },
+        "maxScore": {
+          "N": "68"
+        },
+        "score": {
+          "N": "48.756"
+        },
+        "segmentIndex": {
+          "N": "0"
+        },
+        "transcribedText": {
+          "S": "Es war eine andere, eine kleine Russ-Diener, die hat es einen Mann lebt. Der sie nur anzah."
+        }
+      }
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "a4572372-9b76-4525-bd60-b19e7f0ae7f3"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "updatedAt": {
+      "S": "2026-12-15T17:43:03.154Z"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "easy-food-6a307f20"
     },
     "createdAt": {
@@ -269735,6 +270917,32 @@
   },
   {
     "contentId": {
+      "S": "gen-a1-arzt-d0f549"
+    },
+    "createdAt": {
+      "S": "2026-12-15T15:14:50.591Z"
+    },
+    "pk": {
+      "S": "SESSION#d05eb030-ef03-48be-a174-ce1e5fb9154b"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "d05eb030-ef03-48be-a174-ce1e5fb9154b"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
       "S": "dai-beg-9138ea"
     },
     "createdAt": {
@@ -269933,6 +271141,32 @@
     },
     "updatedAt": {
       "S": "2026-12-07T23:45:16.821Z"
+    },
+    "userId": {
+      "S": "papa"
+    }
+  },
+  {
+    "contentId": {
+      "S": "gen-a1-apotheke-442455"
+    },
+    "createdAt": {
+      "S": "2026-12-15T21:11:39.227Z"
+    },
+    "pk": {
+      "S": "SESSION#c7dde587-258b-4432-9a64-53de89c328d5"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "c7dde587-258b-4432-9a64-53de89c328d5"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
     },
     "userId": {
       "S": "papa"
@@ -377742,6 +378976,32 @@
     },
     "userId": {
       "S": "test-user"
+    }
+  },
+  {
+    "contentId": {
+      "S": "sci-int-020ba0"
+    },
+    "createdAt": {
+      "S": "2026-12-15T13:05:25.050Z"
+    },
+    "pk": {
+      "S": "SESSION#7ab02795-ed4f-437e-910c-90cbc47e706e"
+    },
+    "segments": {
+      "L": []
+    },
+    "sessionId": {
+      "S": "7ab02795-ed4f-437e-910c-90cbc47e706e"
+    },
+    "sk": {
+      "S": "META"
+    },
+    "status": {
+      "S": "active"
+    },
+    "userId": {
+      "S": "papa"
     }
   },
   {
