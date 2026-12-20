@@ -8,21 +8,22 @@ When the burner AWS account expires, follow these steps to migrate to a new one.
 
 | Field | Value |
 |-------|-------|
-| Date | 2026-12-13 |
-| Old account | `191370195218` (exported to git in `e38299e5` before the move) |
-| New account | `945304529654` (AWS profile `gst-945304529654`) |
-| Cognito pool | `us-east-1_HETNC43PC` |
-| App client | `4etpfqp9cf4q2ughuoqbcr3r15` |
-| API Gateway | `https://lgks6n6uj7.execute-api.us-east-1.amazonaws.com/prod` |
-| CloudFront | `https://d15yf0mg6h79t1.cloudfront.net` |
-| Website bucket | `germantrainer-frontend-websitebucket75c24d94-amlbzexapfpq` |
-| Distribution ID | `E2KZNVY06TFZUM` |
-| Bedrock models | `us.anthropic.claude-haiku-4-5-20251001-v1:0`; grammar reviews `us.anthropic.claude-sonnet-5-5` |
-| Scoring image | `german-trainer-scoring:e38299e5` (sound-level scorer `phoneme-v1`) |
-| Lambda memory | deployed with `-c lambdaMemoryMb=512` (fresh-account limit, see Known Gotchas) |
+| Date | 2026-12-20 |
+| Old account | `945304529654` (expired; restored from the git export in `660db18f`) |
+| New account | `592791080864` (AWS profile `ceap-592791080864`, shared with another project: touch only `GermanTrainer-*` stacks and `germantrainer-*` buckets) |
+| Cognito pool | `us-east-1_qrWHkglO0` |
+| App client | `27mbgk8428j2096uoo0hb6p45i` |
+| API Gateway | `https://7gqgohrhtg.execute-api.us-east-1.amazonaws.com/prod` |
+| CloudFront | `https://d29oa3bqv4824i.cloudfront.net` |
+| Website bucket | `germantrainer-frontend-websitebucket75c24d94-bbzrce5ludax` |
+| Distribution ID | `E1MILY8EAH9922` |
+| Data buckets | `germantrainer-v2-{recordings,audio-cache,media,sync}-592791080864` |
+| Bedrock models | `us.anthropic.claude-haiku-4-5-20251001-v1:0`; grammar reviews `us.anthropic.claude-sonnet-5-5` (both answer) |
+| Scoring image | `german-trainer-scoring:660db18f` (sound-level scorer `phoneme-v1`, ~3.1 s per call from the CLI) |
+| Lambda memory | deployed with `-c lambdaMemoryMb=512`; concurrency limit 10, raise to 1000 requested (L-B99A9384) |
 | Region | `us-east-1` (pinned in `bin/app.ts`) |
 | Login | `papa` / `papa00` (also mama/nami/sumo) |
-| Data volume | Content 11008 · Scores 266 · Exercises 202 · Translations 370 · Drills 1379 · 350 recordings · 256 audio-cache · 13228 media |
+| Data volume | Content 11419 · Scores 284 · Exercises 202 · Translations 390 · Drills 1414 · 400 recordings · 281 audio-cache · 14020 media · papa 234 sessions |
 
 ## Pre-flight Checklist (verify ALL before calling it "done")
 
@@ -229,5 +230,6 @@ Update the **Last Migration** table at the top of this file with the new account
 | S3 bucket / Cognito domain "already exists" | Old account still owns the name | Bucket names + domain prefix include account ID suffix (already set) |
 | **API stack fails: `MemorySize ... less than or equal to 512`** | A fresh account caps Lambda memory at 512 MB and concurrency at 5 (seen 2026-12-13) | Deploy with `-c lambdaMemoryMb=512`. Ask for concurrency 1000: `aws service-quotas request-service-quota-increase --service-code lambda --quota-code L-B99A9384 --desired-value 1000`. Redeploy without the flag once `aws lambda get-account-settings` shows the higher limit |
 | **Streak / XP show 0 on the first visit to the new site** | Streak and XP are kept in the cloud and copied into the new site's browser storage on the first load | Reload the page once. The Scores dashboard is right at once |
+| Python scripts hit the wrong account while `aws` works | boto3 reads `AWS_DEFAULT_PROFILE` before `AWS_PROFILE`; the CLI reads `AWS_PROFILE` first | Set both: `AWS_DEFAULT_PROFILE=<p> AWS_PROFILE=<p> python3 scripts/...` |
 | SageMaker stack fails | Docker image not in new ECR | Build & push first (Step 4) |
 | Scoring spins forever after an image change | SageMaker never re-pulls a tag; or gunicorn `--preload` deadlocks torch after fork | Deploy with `-c scoringImageTag=<git tag>` (new model name); never add `--preload` |
