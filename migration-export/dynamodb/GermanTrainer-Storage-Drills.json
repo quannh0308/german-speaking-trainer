@@ -36622,6 +36622,105 @@
     }
   },
   {
+    "completedAt": {
+      "S": "2026-12-24T16:55:10.691Z"
+    },
+    "maxScore": {
+      "N": "600"
+    },
+    "perExercise": {
+      "L": [
+        {
+          "M": {
+            "index": {
+              "N": "0"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "66"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "1"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "2"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "3"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "4"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "5"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "DRILL_SCORE#papa#gen-a1-zu-hause-1912f8"
+    },
+    "sk": {
+      "S": "2026-12-24T16:55:10.690Z"
+    },
+    "totalScore": {
+      "N": "366"
+    }
+  },
+  {
     "createdAt": {
       "S": "2026-12-13T17:48:40.707Z"
     },
@@ -52139,6 +52238,220 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-24T16:53:59.587Z"
+    },
+    "data": {
+      "L": [
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Den Tisch decken"
+            },
+            "explanation": {
+              "S": "In Satz 9 sagt die Mutter: 'Nein, du musst den Tisch decken!' Das ist die Aufgabe vor dem Essen."
+            },
+            "hint": {
+              "S": "Mama sagt: 'Deck den Tisch, jetzt!'"
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Den Tisch decken"
+                },
+                {
+                  "S": "Sein Zimmer aufräumen"
+                },
+                {
+                  "S": "Pasta kochen"
+                },
+                {
+                  "S": "Fünf Minuten spielen"
+                }
+              ]
+            },
+            "question": {
+              "S": "Was muss Niklas vor dem Essen machen?"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Pasta mit Tomatensoße"
+            },
+            "explanation": {
+              "S": "In Satz 7 antwortet jemand: 'Pasta mit Tomatensoße. Magst du das?'"
+            },
+            "hint": {
+              "S": "Schau Satz 7!"
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Pizza mit Käse"
+                },
+                {
+                  "S": "Pasta mit Tomatensoße"
+                },
+                {
+                  "S": "Fisch mit Kartoffeln"
+                },
+                {
+                  "S": "Salat mit Öl"
+                }
+              ]
+            },
+            "question": {
+              "S": "Was gibt es zum Essen?"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "zehn"
+            },
+            "explanation": {
+              "S": "In Satz 1 sagt die Mutter: 'Niklas, komm her! Wir essen in zehn Minuten.' 'Zehn' ist die Kardinalzahl für 10."
+            },
+            "hint": {
+              "S": "Eine Zahl zwischen neun und elf"
+            },
+            "question": {
+              "S": "Niklas, komm her! Wir essen in ___ Minuten."
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "spülen"
+            },
+            "explanation": {
+              "S": "In Satz 13 sagt die Mutter: 'Danke! Und nach dem Essen musst du spülen.' Spülen bedeutet 'to wash dishes'."
+            },
+            "hint": {
+              "S": "Das macht man mit Tellern und Töpfen nach dem Essen"
+            },
+            "question": {
+              "S": "Nach dem Essen musst du ___."
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Kann ich dann nachher spielen?"
+            },
+            "explanation": {
+              "S": "In Satz 4 fragt Niklas: 'Kann ich dann nachher spielen?' Im Deutschen steht das Verb in Fragen am Anfang (Inversion)."
+            },
+            "hint": {
+              "S": "Es ist eine Frage. Das Verb kommt zuerst."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "ich"
+                },
+                {
+                  "S": "kann"
+                },
+                {
+                  "S": "dann"
+                },
+                {
+                  "S": "nachher"
+                },
+                {
+                  "S": "spielen"
+                }
+              ]
+            },
+            "question": {
+              "S": "Ordne die Wörter richtig: [ich, spielen, nachher, kann, dann]"
+            },
+            "type": {
+              "S": "word_order"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "matched"
+            },
+            "explanation": {
+              "S": "Präsens von 'müssen': ich muss, du musst, er/sie/es muss. Beispiele: 'du musst den Tisch decken' (Satz 9), 'nach dem Essen musst du spülen' (Satz 13)."
+            },
+            "hint": {
+              "S": "Schau auf die Konjugation des Verbs 'müssen' in den Sätzen."
+            },
+            "options": {
+              "L": [
+                {
+                  "M": {
+                    "left": {
+                      "S": "ich"
+                    },
+                    "right": {
+                      "S": "musst"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "du"
+                    },
+                    "right": {
+                      "S": "muss"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "er/sie/es"
+                    },
+                    "right": {
+                      "S": "müssen"
+                    }
+                  }
+                }
+              ]
+            },
+            "question": {
+              "S": "Verbinde die Pronomen mit den richtigen Verbformen von 'müssen':"
+            },
+            "type": {
+              "S": "match_pairs"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "LESSON#gen-a1-zu-hause-1912f8"
+    },
+    "sk": {
+      "S": "DRILLS"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-12-13T17:37:23.945Z"
     },
     "data": {
@@ -65987,6 +66300,227 @@
     },
     "sk": {
       "S": "GRAMMAR"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-20T21:00:57.581Z"
+    },
+    "data": {
+      "L": [
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Das Sofa ist neu. Der Tisch auch."
+            },
+            "explanation": {
+              "S": "Der Tisch ist maskulin, daher 'der Tisch'. Das Verb 'ist' steht an Position 2. 'Auch' bedeutet 'too/also'."
+            },
+            "hint": {
+              "S": "Beachte den bestimmten Artikel (der, die, das) und die Verbposition."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Das Sofa ist neu. Der Tisch auch."
+                },
+                {
+                  "S": "Das Sofa ist neu. Der Tisch auch neue."
+                },
+                {
+                  "S": "Das Sofa neue ist. Der Tisch auch."
+                },
+                {
+                  "S": "Das Sofa ist neu. Die Tisch auch."
+                }
+              ]
+            },
+            "question": {
+              "S": "Welcher Satz ist richtig?"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Das Bad ist groß."
+            },
+            "explanation": {
+              "S": "Nach dem Verb 'sein' steht das Adjektiv im Nominativ ohne besondere Endung: 'Das Bad ist groß.'"
+            },
+            "hint": {
+              "S": "Das Adjektiv nach 'ist' im Nominativ hat keine Endung."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Das Bad ist kleine."
+                },
+                {
+                  "S": "Das Bad ist groß."
+                },
+                {
+                  "S": "Das Bad ist klein."
+                },
+                {
+                  "S": "Das Bad ist großen."
+                }
+              ]
+            },
+            "question": {
+              "S": "Was sagt Anna über das Bad?"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "einen"
+            },
+            "explanation": {
+              "S": "Akkusativ maskulin: 'einen'. Nominativ wäre 'ein Herd', aber nach 'haben' brauchen wir Akkusativ: 'einen Herd'."
+            },
+            "hint": {
+              "S": "Der Herd ist maskulin. Nach 'haben' steht der Akkusativ."
+            },
+            "question": {
+              "S": "Ich habe ___ neuen Herd."
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "perfekt"
+            },
+            "explanation": {
+              "S": "'Perfekt' ist ein Adjektiv im Nominativ nach 'sein'. Es passt perfekt zum Kontext eines Kompliments."
+            },
+            "hint": {
+              "S": "Anna macht ein Kompliment. Das Adjektiv beschreibt die Wohnung."
+            },
+            "question": {
+              "S": "Deine Wohnung ist ___!"
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Das ist das Schlafzimmer."
+            },
+            "explanation": {
+              "S": "Hauptsatzwortstellung: Position 1 = Subjekt (Das), Position 2 = Verb (ist), Position 3+ = Rest (das Schlafzimmer)."
+            },
+            "hint": {
+              "S": "Das Verb 'ist' steht an Position 2. Der Satz beginnt mit dem bestimmten Artikel."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Das"
+                },
+                {
+                  "S": "ist"
+                },
+                {
+                  "S": "das"
+                },
+                {
+                  "S": "Schlafzimmer"
+                }
+              ]
+            },
+            "question": {
+              "S": "Ordne die Wörter richtig: [das, Schlafzimmer, ist, Das]"
+            },
+            "type": {
+              "S": "word_order"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "matched"
+            },
+            "explanation": {
+              "S": "das Sofa (neutral), der Herd (maskulin), die Dusche (feminin), das Bett (neutral). Das Genus muss zum bestimmten Artikel passen."
+            },
+            "hint": {
+              "S": "Denke an das Genus: maskulin (der), feminin (die), neutral (das)."
+            },
+            "options": {
+              "L": [
+                {
+                  "M": {
+                    "left": {
+                      "S": "das"
+                    },
+                    "right": {
+                      "S": "Sofa"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "der"
+                    },
+                    "right": {
+                      "S": "Herd"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "die"
+                    },
+                    "right": {
+                      "S": "Dusche"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "das"
+                    },
+                    "right": {
+                      "S": "Bett"
+                    }
+                  }
+                }
+              ]
+            },
+            "question": {
+              "S": "Welcher bestimmte Artikel passt zu welchem Nomen?"
+            },
+            "type": {
+              "S": "match_pairs"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "LESSON#gen-a1-wohnung-5edbc5"
+    },
+    "sk": {
+      "S": "DRILLS"
     }
   },
   {
@@ -103215,6 +103749,105 @@
     },
     "sk": {
       "S": "GRAMMAR#v2"
+    }
+  },
+  {
+    "completedAt": {
+      "S": "2026-12-20T21:02:00.003Z"
+    },
+    "maxScore": {
+      "N": "600"
+    },
+    "perExercise": {
+      "L": [
+        {
+          "M": {
+            "index": {
+              "N": "0"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "1"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "2"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "66"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "3"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "4"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "5"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "DRILL_SCORE#papa#gen-a1-wohnung-5edbc5"
+    },
+    "sk": {
+      "S": "2026-12-20T21:02:00.003Z"
+    },
+    "totalScore": {
+      "N": "466"
     }
   },
   {
@@ -193833,6 +194466,377 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-24T15:50:52.445Z"
+    },
+    "data": {
+      "L": [
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Gut, danke."
+            },
+            "explanation": {
+              "S": "David antwortet 'Gut, danke' am Anfang des Gesprächs. Das ist die höfliche Standardantwort."
+            },
+            "hint": {
+              "S": "David sagt, es geht ihm gut, aber das Wetter ist furchtbar."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Schlecht, danke."
+                },
+                {
+                  "S": "Gut, danke."
+                },
+                {
+                  "S": "Furchtbar, danke."
+                },
+                {
+                  "S": "Langweilig, danke."
+                }
+              ]
+            },
+            "question": {
+              "S": "Wie antwortet David auf 'Wie geht's?'"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Spazieren gehen."
+            },
+            "explanation": {
+              "S": "Nina möchte morgen spazieren gehen, und David stimmt zu: 'Ja, sehr gerne!'"
+            },
+            "hint": {
+              "S": "Nina sagt: 'Ich möchte spazieren gehen.'"
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Ins Kino gehen."
+                },
+                {
+                  "S": "Spazieren gehen."
+                },
+                {
+                  "S": "Nach Hause gehen."
+                },
+                {
+                  "S": "Einkaufen gehen."
+                }
+              ]
+            },
+            "question": {
+              "S": "Was möchte Nina morgen machen?"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "regnerisch"
+            },
+            "explanation": {
+              "S": "Regnerisch bedeutet 'mit Regen'. David beschreibt das schlechte Wetter mit 'kalt und regnerisch'."
+            },
+            "hint": {
+              "S": "Das Gegenteil von Sonnenschein. Es fällt Wasser vom Himmel."
+            },
+            "options": {
+              "L": []
+            },
+            "question": {
+              "S": "Das Wetter ist heute furchtbar! Es ist kalt und ___."
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "scheint"
+            },
+            "explanation": {
+              "S": "'Scheint' ist die richtige Konjugation für 'die Sonne' (3. Person Singular). Morgen scheint die Sonne."
+            },
+            "hint": {
+              "S": "3. Person Singular von 'scheinen'. Die Sonne ___ morgen."
+            },
+            "options": {
+              "L": []
+            },
+            "question": {
+              "S": "Morgen ist das Wetter aber besser! Ja, morgen ___ die Sonne."
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Ja, sehr gerne! Du auch?"
+            },
+            "explanation": {
+              "S": "Die richtige Antwort ist 'Ja, sehr gerne! Du auch?' - 'Ja' am Anfang, dann 'sehr gerne' als Verstärkung, dann die Gegenfrage 'Du auch?'"
+            },
+            "hint": {
+              "S": "David antwortet enthusiastisch auf Ninas Frage 'Ich möchte spazieren gehen. Du auch?'"
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Ja"
+                },
+                {
+                  "S": "sehr"
+                },
+                {
+                  "S": "gerne"
+                },
+                {
+                  "S": "Du"
+                },
+                {
+                  "S": "auch"
+                }
+              ]
+            },
+            "question": {
+              "S": "Ordne die Wörter richtig: [gerne, sehr, Ja, Du, auch]"
+            },
+            "type": {
+              "S": "word_order"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "matched"
+            },
+            "explanation": {
+              "S": "Korrekte Zuordnung: ich→möchte, du→möchtest, er/sie/es→möchte, wir→möchten. Siehe Sätze 3, 6, 10, 11."
+            },
+            "hint": {
+              "S": "Achte auf die Konjugation des Modalverbs 'möchten' in der Gegenwart."
+            },
+            "options": {
+              "L": [
+                {
+                  "M": {
+                    "left": {
+                      "S": "ich"
+                    },
+                    "right": {
+                      "S": "möchtest"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "du"
+                    },
+                    "right": {
+                      "S": "möchte"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "er/sie/es"
+                    },
+                    "right": {
+                      "S": "möchten"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "wir"
+                    },
+                    "right": {
+                      "S": "möchte"
+                    }
+                  }
+                }
+              ]
+            },
+            "question": {
+              "S": "Verbinde die Pronomen mit den richtigen Verbformen von 'möchten':"
+            },
+            "type": {
+              "S": "match_pairs"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "LESSON#gen-a1-wetter-259090"
+    },
+    "sk": {
+      "S": "DRILLS"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-24T15:50:02.924Z"
+    },
+    "data": {
+      "M": {
+        "mistakes": {
+          "L": [
+            {
+              "M": {
+                "right": {
+                  "S": "Ich möchte nach Hause gehen."
+                },
+                "why": {
+                  "S": "The second verb (infinitive) goes at the very end of the sentence."
+                },
+                "wrong": {
+                  "S": "Ich möchte gehen nach Hause."
+                }
+              }
+            },
+            {
+              "M": {
+                "right": {
+                  "S": "Was möchtest du morgen machen?"
+                },
+                "why": {
+                  "S": "In a question with Was, the conjugated verb comes directly after Was."
+                },
+                "wrong": {
+                  "S": "Was du möchtest morgen machen?"
+                }
+              }
+            }
+          ]
+        },
+        "rule": {
+          "M": {
+            "example": {
+              "S": "Ich möchte spazieren gehen."
+            },
+            "exampleEnglish": {
+              "S": "I would like to go for a walk."
+            },
+            "summary": {
+              "S": "With möchten or können, the modal verb is in second position and the second verb stays unchanged at the end."
+            },
+            "title": {
+              "S": "Modal verb plus infinitive at end"
+            }
+          }
+        },
+        "sentences": {
+          "L": []
+        },
+        "verbs": {
+          "L": [
+            {
+              "M": {
+                "english": {
+                  "S": "would like to"
+                },
+                "forms": {
+                  "M": {
+                    "du": {
+                      "S": "möchtest"
+                    },
+                    "er/sie/es": {
+                      "S": "möchte"
+                    },
+                    "ich": {
+                      "S": "möchte"
+                    },
+                    "ihr": {
+                      "S": "möchtet"
+                    },
+                    "sie/Sie": {
+                      "S": "möchten"
+                    },
+                    "wir": {
+                      "S": "möchten"
+                    }
+                  }
+                },
+                "infinitive": {
+                  "S": "möchten"
+                },
+                "irregular": {
+                  "BOOL": false
+                }
+              }
+            },
+            {
+              "M": {
+                "english": {
+                  "S": "can, to be able to"
+                },
+                "forms": {
+                  "M": {
+                    "du": {
+                      "S": "kannst"
+                    },
+                    "er/sie/es": {
+                      "S": "kann"
+                    },
+                    "ich": {
+                      "S": "kann"
+                    },
+                    "ihr": {
+                      "S": "könnt"
+                    },
+                    "sie/Sie": {
+                      "S": "können"
+                    },
+                    "wir": {
+                      "S": "können"
+                    }
+                  }
+                },
+                "infinitive": {
+                  "S": "können"
+                },
+                "irregular": {
+                  "BOOL": true
+                }
+              }
+            }
+          ]
+        },
+        "version": {
+          "N": "2"
+        }
+      }
+    },
+    "pk": {
+      "S": "LESSON#gen-a1-wetter-259090"
+    },
+    "sk": {
+      "S": "GRAMMAR#v2"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-12-13T18:04:12.836Z"
     },
     "data": {
@@ -234582,6 +235586,227 @@
     },
     "sk": {
       "S": "GRAMMAR#v2"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-24T17:01:36.571Z"
+    },
+    "data": {
+      "L": [
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Guten Morgen, Frau Wolf. Ich bin Martin Novak."
+            },
+            "explanation": {
+              "S": "Martin antwortet höflich mit der gleichen Begrüßung und nennt seinen Namen. Das ist die typische Reaktion auf eine Vorstellung."
+            },
+            "hint": {
+              "S": "Martin antwortet auch mit 'Guten Morgen' und stellt sich vor."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Guten Morgen, Frau Wolf. Ich bin Martin Novak."
+                },
+                {
+                  "S": "Guten Morgen! Ich bin Sarah Wolf."
+                },
+                {
+                  "S": "Super! Ich freue mich auf den Tag."
+                },
+                {
+                  "S": "Ja, sehr gerne!"
+                }
+              ]
+            },
+            "question": {
+              "S": "Wie antwortet Martin auf Sarahs Begrüßung?"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Um zwölf Uhr"
+            },
+            "explanation": {
+              "S": "Sarah sagt: 'Um zwölf Uhr. Wir gehen zusammen essen.' Das ist die Mittagszeit."
+            },
+            "hint": {
+              "S": "Die Antwort steht in Satz 3."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Um neun Uhr"
+                },
+                {
+                  "S": "Um zwölf Uhr"
+                },
+                {
+                  "S": "Um drei Uhr"
+                },
+                {
+                  "S": "Um sechs Uhr"
+                }
+              ]
+            },
+            "question": {
+              "S": "Wann gehen Sarah und Martin zusammen essen?"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Ich"
+            },
+            "explanation": {
+              "S": "Nach der Begrüßung folgt das Pronomen 'Ich' mit dem Verb 'bin'. Das ist die Standardform für eine Selbstvorstellung."
+            },
+            "hint": {
+              "S": "Das Personalpronomen für die erste Person Singular."
+            },
+            "question": {
+              "S": "Guten Morgen! ___ bin Sarah Wolf."
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "duzen"
+            },
+            "explanation": {
+              "S": "'Duzen' bedeutet, die informale 'du'-Form zu verwenden. Das ist das Gegenteil von 'siezen' (formale 'Sie'-Form)."
+            },
+            "hint": {
+              "S": "Ein Verb, das bedeutet, sich gegenseitig 'du' zu sagen."
+            },
+            "question": {
+              "S": "Wollen wir uns ___?"
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Hier ist Ihr Schreibtisch."
+            },
+            "explanation": {
+              "S": "Im deutschen Aussagesatz steht das Verb an zweiter Position. 'Hier ist Ihr Schreibtisch' folgt dieser Struktur."
+            },
+            "hint": {
+              "S": "Die Aussagesatzstruktur: Adverbial + Verb + Subjekt + Objekt"
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Hier"
+                },
+                {
+                  "S": "ist"
+                },
+                {
+                  "S": "Schreibtisch"
+                },
+                {
+                  "S": "Ihr"
+                }
+              ]
+            },
+            "question": {
+              "S": "Ordne die Wörter in die richtige Reihenfolge:"
+            },
+            "type": {
+              "S": "word_order"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "matched"
+            },
+            "explanation": {
+              "S": "Die Verben werden nach dem Pronomen konjugiert: ich bin, Sie sind, wir gehen, du willst. Dies sind die richtigen Konjugationen für A1-Niveau."
+            },
+            "hint": {
+              "S": "Achte auf die Konjugation der Verben 'sein', 'gehen' und 'wollen'."
+            },
+            "options": {
+              "L": [
+                {
+                  "M": {
+                    "left": {
+                      "S": "ich"
+                    },
+                    "right": {
+                      "S": "bin"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "Sie (formal)"
+                    },
+                    "right": {
+                      "S": "sind"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "wir"
+                    },
+                    "right": {
+                      "S": "gehen"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "du"
+                    },
+                    "right": {
+                      "S": "willst"
+                    }
+                  }
+                }
+              ]
+            },
+            "question": {
+              "S": "Ordne die Pronomen den richtigen Verbformen zu:"
+            },
+            "type": {
+              "S": "match_pairs"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "LESSON#gen-a1-erster-arbeitstag-62e2cf"
+    },
+    "sk": {
+      "S": "DRILLS"
     }
   },
   {
@@ -290315,6 +291540,230 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-20T20:47:59.151Z"
+    },
+    "data": {
+      "L": [
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "What can I do for you?"
+            },
+            "explanation": {
+              "S": "The phrase 'Was kann ich für Sie tun?' is a standard polite greeting/offer to help. 'Was' = what, 'kann' = can, 'ich' = I, 'für Sie' = for you, 'tun' = do."
+            },
+            "hint": {
+              "S": "This is a polite offer of service in German."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "What can I do for you?"
+                },
+                {
+                  "S": "What do you want to buy?"
+                },
+                {
+                  "S": "How are you?"
+                },
+                {
+                  "S": "What time is it?"
+                }
+              ]
+            },
+            "question": {
+              "S": "Was kann ich für Sie tun?"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "three times a day"
+            },
+            "explanation": {
+              "S": "'Dreimal am Tag' means 'three times a day' or 'three times per day'. This is used for medication instructions."
+            },
+            "hint": {
+              "S": "Drei- = three, -mal = times, am Tag = per day"
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "once a day"
+                },
+                {
+                  "S": "three times a day"
+                },
+                {
+                  "S": "three days"
+                },
+                {
+                  "S": "every day"
+                }
+              ]
+            },
+            "question": {
+              "S": "Dreimal am Tag bedeutet:"
+            },
+            "type": {
+              "S": "multiple_choice"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "habe"
+            },
+            "explanation": {
+              "S": "With the subject 'ich' (I), the verb 'haben' conjugates to 'habe'. The sentence means 'I have a cold and a cough.'"
+            },
+            "hint": {
+              "S": "Use the present tense of 'haben' (to have) with 'ich' (I)."
+            },
+            "question": {
+              "S": "Ich ___ eine Erkältung und Husten."
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "kosten"
+            },
+            "explanation": {
+              "S": "With the plural subject 'die Tabletten', the verb 'kosten' stays as 'kosten'. The sentence means 'The tablets cost eight euros.'"
+            },
+            "hint": {
+              "S": "Use the present tense of 'kosten' (to cost) with 'die Tabletten' (plural, they)."
+            },
+            "question": {
+              "S": "Die Tabletten ___ acht Euro."
+            },
+            "type": {
+              "S": "fill_blank"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "Danke, Frau Schuster! Auf Wiedersehen!"
+            },
+            "explanation": {
+              "S": "The correct order is 'Danke, Frau Schuster! Auf Wiedersehen!' - Thank you, Mrs. Schuster! Goodbye! 'Frau' (Mrs.) is used as a polite form of address."
+            },
+            "hint": {
+              "S": "Start with 'Danke' and use the name as a form of address."
+            },
+            "options": {
+              "L": [
+                {
+                  "S": "Danke"
+                },
+                {
+                  "S": "Auf"
+                },
+                {
+                  "S": "Wiedersehen"
+                },
+                {
+                  "S": "Frau"
+                },
+                {
+                  "S": "Schuster"
+                }
+              ]
+            },
+            "question": {
+              "S": "Rearrange the words to form a correct sentence:"
+            },
+            "type": {
+              "S": "word_order"
+            }
+          }
+        },
+        {
+          "M": {
+            "correctAnswer": {
+              "S": "matched"
+            },
+            "explanation": {
+              "S": "Conjugation of 'nehmen': ich nehme, Sie nehmen, er/sie/es nimmt, wir nehmen. Notice the vowel change from 'e' to 'i' in the 3rd person singular form 'nimmt'."
+            },
+            "hint": {
+              "S": "Remember: 'nehmen' is a stem-changing verb (e→i in 2nd and 3rd person singular)."
+            },
+            "options": {
+              "L": [
+                {
+                  "M": {
+                    "left": {
+                      "S": "ich"
+                    },
+                    "right": {
+                      "S": "nehme"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "Sie"
+                    },
+                    "right": {
+                      "S": "nehmen"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "er/sie/es"
+                    },
+                    "right": {
+                      "S": "nimmt"
+                    }
+                  }
+                },
+                {
+                  "M": {
+                    "left": {
+                      "S": "wir"
+                    },
+                    "right": {
+                      "S": "nehmen"
+                    }
+                  }
+                }
+              ]
+            },
+            "question": {
+              "S": "Match the subjects with the correct verb forms of 'nehmen' (to take):"
+            },
+            "type": {
+              "S": "match_pairs"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "LESSON#gen-a1-apotheke-442455"
+    },
+    "sk": {
+      "S": "DRILLS"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-12-13T17:36:17.722Z"
     },
     "data": {
@@ -305738,6 +307187,105 @@
     },
     "sk": {
       "S": "GRAMMAR#v2"
+    }
+  },
+  {
+    "completedAt": {
+      "S": "2026-12-24T15:52:09.811Z"
+    },
+    "maxScore": {
+      "N": "600"
+    },
+    "perExercise": {
+      "L": [
+        {
+          "M": {
+            "index": {
+              "N": "0"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "66"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "1"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "2"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "3"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "4"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "5"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "DRILL_SCORE#papa#gen-a1-wetter-259090"
+    },
+    "sk": {
+      "S": "2026-12-24T15:52:09.811Z"
+    },
+    "totalScore": {
+      "N": "266"
     }
   },
   {
@@ -401805,6 +403353,105 @@
     }
   },
   {
+    "completedAt": {
+      "S": "2026-12-20T20:49:15.267Z"
+    },
+    "maxScore": {
+      "N": "600"
+    },
+    "perExercise": {
+      "L": [
+        {
+          "M": {
+            "index": {
+              "N": "0"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "1"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "2"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "3"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "4"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "5"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "DRILL_SCORE#papa#gen-a1-apotheke-442455"
+    },
+    "sk": {
+      "S": "2026-12-20T20:49:15.267Z"
+    },
+    "totalScore": {
+      "N": "400"
+    }
+  },
+  {
     "createdAt": {
       "S": "2026-12-13T17:34:02.517Z"
     },
@@ -416460,6 +418107,105 @@
     },
     "sk": {
       "S": "GRAMMAR#v2"
+    }
+  },
+  {
+    "completedAt": {
+      "S": "2026-12-24T17:02:57.463Z"
+    },
+    "maxScore": {
+      "N": "600"
+    },
+    "perExercise": {
+      "L": [
+        {
+          "M": {
+            "index": {
+              "N": "0"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "1"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "2"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "3"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "4"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        },
+        {
+          "M": {
+            "index": {
+              "N": "5"
+            },
+            "maxScore": {
+              "N": "100"
+            },
+            "score": {
+              "N": "100"
+            }
+          }
+        }
+      ]
+    },
+    "pk": {
+      "S": "DRILL_SCORE#papa#gen-a1-erster-arbeitstag-62e2cf"
+    },
+    "sk": {
+      "S": "2026-12-24T17:02:57.463Z"
+    },
+    "totalScore": {
+      "N": "600"
     }
   },
   {

@@ -4649,6 +4649,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-24T16:58:14.674Z"
+    },
+    "exampleUsage": {
+      "S": "Ich arbeite jeden Tag in meinem Büro."
+    },
+    "ipa": {
+      "S": "[ˈbyːʁoː]"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "büro"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Büro"
+    },
+    "translation": {
+      "S": "office"
+    },
+    "ttl": {
+      "N": "1800723494"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-05-16T05:38:07.118Z"
     },
     "exampleUsage": {
@@ -9796,6 +9825,35 @@
   },
   {
     "createdAt": {
+      "S": "2026-12-24T16:57:33.839Z"
+    },
+    "exampleUsage": {
+      "S": "Mein Schreibtisch ist sehr groß und hat viele Schubladen."
+    },
+    "ipa": {
+      "S": "ˈʃʁaɪ̯pˌtɪʃ"
+    },
+    "partOfSpeech": {
+      "S": "noun"
+    },
+    "pk": {
+      "S": "schreibtisch?"
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Schreibtisch?"
+    },
+    "translation": {
+      "S": "desk"
+    },
+    "ttl": {
+      "N": "1800723453"
+    }
+  },
+  {
+    "createdAt": {
       "S": "2026-06-07T11:49:39.990Z"
     },
     "exampleUsage": {
@@ -9876,6 +9934,35 @@
     },
     "ttl": {
       "N": "1781466114"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-24T16:59:48.079Z"
+    },
+    "exampleUsage": {
+      "S": "Ich erkläre dir die Aufgabe und du sagst: Verstanden."
+    },
+    "ipa": {
+      "S": "[fɛɐ̯ˈʃtandən]"
+    },
+    "partOfSpeech": {
+      "S": "interjection"
+    },
+    "pk": {
+      "S": "verstanden."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "Verstanden."
+    },
+    "translation": {
+      "S": "Understood."
+    },
+    "ttl": {
+      "N": "1800723588"
     }
   },
   {
@@ -10875,6 +10962,35 @@
     },
     "ttl": {
       "N": "1783026864"
+    }
+  },
+  {
+    "createdAt": {
+      "S": "2026-12-24T15:59:15.516Z"
+    },
+    "exampleUsage": {
+      "S": "Ich spüle die Teller nach dem Essen."
+    },
+    "ipa": {
+      "S": "ˈʃpyːlən"
+    },
+    "partOfSpeech": {
+      "S": "verb"
+    },
+    "pk": {
+      "S": "spülen."
+    },
+    "sk": {
+      "S": "TRANSLATION"
+    },
+    "text": {
+      "S": "spülen."
+    },
+    "translation": {
+      "S": "to rinse"
+    },
+    "ttl": {
+      "N": "1800719955"
     }
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "sourceAccount": "945304529654",
+  "sourceAccount": "592791080864",
   "region": "us-east-1",
   "tables": {
     "GermanTrainer-Storage-Content": {
@@ -7,54 +7,54 @@
       "sha256": "1f4142bad4374175b11c6d7f7250aa1eb62fed878d83231372c9626fcca2e536"
     },
     "GermanTrainer-Storage-Scores": {
-      "count": 284,
-      "sha256": "ac20c99219e7d82639d09b357eea4bbfe9fd6380b8bb4343fcc460dbd773584f"
+      "count": 297,
+      "sha256": "d1d4e7d59c71583d754321c7e5b39b6ce9293ac284c56994bee0450bace26263"
     },
     "GermanTrainer-Storage-Exercises": {
       "count": 202,
       "sha256": "dc2b4a64c9eb37f28bbce481d0476d49df316a9b3b7bb5233948d3113c7e6df4"
     },
     "GermanTrainer-Storage-Translations": {
-      "count": 390,
-      "sha256": "941a33c621de859e4d6b4b6696c15259d6ae01d44de35a56f0d109deed98631b"
+      "count": 394,
+      "sha256": "a9e21d31e7bdc25f7e4e5069e60bea52f13073b93419bcf1f9e1257eaa5dd1ef"
     },
     "GermanTrainer-Storage-Drills": {
-      "count": 1414,
-      "sha256": "13fbb8078a4add45cb872454ec48e35951c11075a8a84e5ec82896a1b80b9ce3"
+      "count": 1425,
+      "sha256": "64650ac8579f91028d1002e6a5bfc4a987bd5630d8ccbdc71fb108f325e16a9e"
     }
   },
   "cognito": {
-    "poolId": "us-east-1_HETNC43PC",
+    "poolId": "us-east-1_qrWHkglO0",
     "poolName": "GermanTrainer-Auth-UserPool",
     "users": [
       {
-        "username": "mama",
-        "sub": "c448d4f8-b011-70ff-0d02-7fb0ec4621de"
+        "username": "sumo",
+        "sub": "e4e82418-a071-704d-37f6-ae65ec5c3810"
       },
       {
-        "username": "sumo",
-        "sub": "f408c4c8-60b1-7000-7dfc-4826697b13dd"
+        "username": "mama",
+        "sub": "d4189448-50b1-70f2-a0ab-3b87e08e4767"
       },
       {
         "username": "papa",
-        "sub": "d4f884c8-1051-7007-c338-4e40cd8b1f7a"
+        "sub": "24786418-6071-709f-57c7-4341fe0cf69d"
       },
       {
         "username": "nami",
-        "sub": "24f824f8-2061-70cb-aa5c-14e8ce9989ed"
+        "sub": "44689408-f0c1-700e-5a46-b98147e57cd6"
       }
     ]
   },
   "buckets": {
-    "germantrainer-v2-recordings-945304529654": {
-      "objects": 400,
-      "bytes": 34080672
+    "germantrainer-v2-recordings-592791080864": {
+      "objects": 470,
+      "bytes": 40960637
     },
-    "germantrainer-v2-audio-cache-945304529654": {
-      "objects": 281,
-      "bytes": 1617388
+    "germantrainer-v2-audio-cache-592791080864": {
+      "objects": 285,
+      "bytes": 1639596
     },
-    "germantrainer-v2-sync-945304529654": {
+    "germantrainer-v2-sync-592791080864": {
       "objects": 0,
       "bytes": 0
     }
