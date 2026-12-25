@@ -8,22 +8,22 @@ When the burner AWS account expires, follow these steps to migrate to a new one.
 
 | Field | Value |
 |-------|-------|
-| Date | 2026-12-20 |
-| Old account | `945304529654` (expired; restored from the git export in `660db18f`) |
-| New account | `592791080864` (AWS profile `ceap-592791080864`, shared with another project: touch only `GermanTrainer-*` stacks and `germantrainer-*` buckets) |
-| Cognito pool | `us-east-1_qrWHkglO0` |
-| App client | `27mbgk8428j2096uoo0hb6p45i` |
-| API Gateway | `https://7gqgohrhtg.execute-api.us-east-1.amazonaws.com/prod` |
-| CloudFront | `https://d29oa3bqv4824i.cloudfront.net` |
-| Website bucket | `germantrainer-frontend-websitebucket75c24d94-bbzrce5ludax` |
-| Distribution ID | `E1MILY8EAH9922` |
-| Data buckets | `germantrainer-v2-{recordings,audio-cache,media,sync}-592791080864` |
-| Bedrock models | `us.anthropic.claude-haiku-4-5-20251001-v1:0`; grammar reviews `us.anthropic.claude-sonnet-5-5` (both answer) |
-| Scoring image | `german-trainer-scoring:660db18f` (sound-level scorer `phoneme-v1`, ~3.1 s per call from the CLI) |
-| Lambda memory | deployed with `-c lambdaMemoryMb=512`; concurrency limit 10, raise to 1000 requested (L-B99A9384) |
+| Date | 2026-12-25 |
+| Old account | `592791080864` (still alive at the move; final export in `11050154`) |
+| New account | `693521547571` (AWS profile `ceap-693521547571`, shared with another project: touch only `GermanTrainer-*` stacks and `germantrainer-*` buckets; CDK bootstrap was already at version 34) |
+| Cognito pool | `us-east-1_Es6GyzIYd` |
+| App client | `34n5ev38q00t3lp9v0h8cn1agh` |
+| API Gateway | `https://j9wsxsjtvj.execute-api.us-east-1.amazonaws.com/prod` |
+| CloudFront | `https://d35t6murxhe1r7.cloudfront.net` |
+| Website bucket | `germantrainer-frontend-websitebucket75c24d94-ezezucv0w2w6` |
+| Distribution ID | `E1XAHQXCPWDIU3` |
+| Data buckets | `germantrainer-v2-{recordings,audio-cache,media,sync}-693521547571` |
+| Bedrock models | `us.anthropic.claude-haiku-4-5-20251001-v1:0`; grammar reviews `global.anthropic.claude-sonnet-5-5` (both answer) |
+| Scoring image | `german-trainer-scoring:971eab3a` (sound-level scorer `phoneme-v1`, ~2.9 s per call from the CLI) |
+| Lambda memory | deployed with `-c lambdaMemoryMb=512`; concurrency limit 10 |
 | Region | `us-east-1` (pinned in `bin/app.ts`) |
 | Login | `papa` / `papa00` (also mama/nami/sumo) |
-| Data volume | Content 11419 · Scores 284 · Exercises 202 · Translations 390 · Drills 1414 · 400 recordings · 281 audio-cache · 14020 media · papa 234 sessions |
+| Data volume | Content 11419 · Scores 297 · Exercises 202 · Translations 394 · Drills 1425 · 470 recordings · 285 audio-cache · 14020 media · papa 242 sessions |
 
 ## Pre-flight Checklist (verify ALL before calling it "done")
 
@@ -233,3 +233,7 @@ Update the **Last Migration** table at the top of this file with the new account
 | Python scripts hit the wrong account while `aws` works | boto3 reads `AWS_DEFAULT_PROFILE` before `AWS_PROFILE`; the CLI reads `AWS_PROFILE` first | Set both: `AWS_DEFAULT_PROFILE=<p> AWS_PROFILE=<p> python3 scripts/...` |
 | SageMaker stack fails | Docker image not in new ECR | Build & push first (Step 4) |
 | Scoring spins forever after an image change | SageMaker never re-pulls a tag; or gunicorn `--preload` deadlocks torch after fork | Deploy with `-c scoringImageTag=<git tag>` (new model name); never add `--preload` |
+| CLI says "profile could not be found" for a profile that is in `~/.aws/config` | The shell's `AWS_CONFIG_FILE` points at an older copy of the config | Prefix aws/cdk/python commands with `AWS_CONFIG_FILE=$HOME/.aws/config` (seen 2026-12-25) |
+| `ThrottlingException: Too many tokens` on `us.anthropic.claude-sonnet-5-5` with a 20-token ping on a fresh account | The `us.` cross-region profile is throttled on new accounts even though the quota shows 6M tokens/min | Grammar reviews use `global.anthropic.claude-sonnet-5-5` (set in `api-stack.ts`; IAM allows `*`). Ping both in Step 5b |
+| Restored streak row shows an older `lastActiveDate` than the previous export | An open browser on the old site wrote its stale local streak back to the cloud before the final export (2026-12-25 09:17Z) | Close the old site's tabs before the final export. Streak `current`/`longest` were 0 either way |
+| Playwright login check: `undefined symbol: ippValidateAttributes` | The full `chromium-*` build needs a newer libcups than this host has | Launch with `executablePath` set to `~/.cache/ms-playwright/chromium_headless_shell-<rev>/chrome-headless-shell-linux64/chrome-headless-shell` |
